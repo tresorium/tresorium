@@ -1,0 +1,39 @@
+{
+  "title": "Enable Banking (Conexiuni bancare PSD2)",
+  "badge": "Mod personal gratuit · Doar-citire",
+  "summary": "Conectează-ți conturile bancare europene în Restricted Mode personal — Tresorium citește doar soldurile și istoricul, fără permisiuni de plată.",
+  "steps": {
+    "open_panel": {
+      "title": "Autentifică-te în Enable Banking Control Panel",
+      "body": "Creează o aplicație personală gratuită în Restricted Mode, concepută pentru conectarea propriilor conturi bancare."
+    },
+    "register_callback": {
+      "title": "Adaugă Redirect URL de mai sus și descarcă cheia RSA",
+      "body": "Copiază adresa fixă de callback afișată mai sus în acest ghid, adaug-o la adresele Redirect URL permise în Enable Banking, apoi generează și descarcă fișierul cheii private RSA (PEM)."
+    },
+    "save_credentials": {
+      "title": "Sigilează Application ID și cheia PEM în seif",
+      "body": "Lipește ambele valori în cardul Enable Banking din Tresorium, salvează-le în seiful criptat și conectează-ți băncile din ecranul Conexiuni bancare."
+    }
+  },
+  "copyBoxes": {
+    "enable_banking_callback": {
+      "label": "Redirect URL fix"
+    }
+  },
+  "externalLinks": {
+    "signup": "Deschide Enable Banking Control Panel"
+  },
+  "caveat": "Accesul PSD2 este strict doar-citire și necesită reînnoirea periodică a consimțământului bancar (de regulă la 90–180 de zile). În producție, înregistrează domeniul public HTTPS al instanței tale Tresorium.",
+  "primaryCtaLabel": "Mergi la formularul Enable Banking",
+  "keywords": [
+    "enable banking",
+    "psd2",
+    "open banking",
+    "bancă",
+    "callback",
+    "redirecționare",
+    "rsa",
+    "pem"
+  ]
+}

@@ -1,0 +1,61 @@
+name: RLS Gate
+
+on:
+  push:
+    branches: [main, "feat/**"]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: rls-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  rls-matrix:
+    name: PostgreSQL 18.7 RLS Isolation Matrix
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    services:
+      postgres:
+        image: postgres:18.7-alpine@sha256:8b91ad9fee480dd9c050dd82285299bd6922db2a7cf19afb00fdb936ec561ce5
+        env:
+          POSTGRES_USER: tresorium
+          POSTGRES_PASSWORD: tresorium_ci_password
+          POSTGRES_DB: tresorium
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd="pg_isready -U tresorium -d tresorium"
+          --health-interval=5s
+          --health-timeout=5s
+          --health-retries=12
+
+    env:
+      TEST_DATABASE_URL: postgresql://tresorium:tresorium_ci_password@127.0.0.1:5432/tresorium
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "26.15.1"
+          cache: "pnpm"
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile --strict-peer-dependencies
+
+      - name: Typecheck
+        run: pnpm typecheck
+
+      - name: Run stale context and RLS matrix gates
+        run: |
+          pnpm exec vitest run tests/m1/reject_stale_context.test.ts
+          pnpm test:rls

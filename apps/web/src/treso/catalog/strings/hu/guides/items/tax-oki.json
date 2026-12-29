@@ -1,0 +1,67 @@
+{
+  "title": "Éves OKI összegzés (Lengyelország)",
+  "badge": "Lengyelország (PL) · Csak privát hatókör",
+  "summary": "Ismerd meg az öt OKI számítási állapotot, miért fontosak a napi értékelések, és hogyan egyeztesd a Tresorium becslését az intézményed hivatalos éves kimutatásával.",
+  "steps": {
+    "account_classification": {
+      "title": "Ellenőrizd az OKI számlabesorolást",
+      "body": "Kizárólag a privát hatókörödön belüli jogosult számlákat jelöld meg — a közös háztartási adatok soha nem keverednek az OKI-számításokba."
+    },
+    "daily_valuations": {
+      "title": "Zárd le a napi értékelések hiányait",
+      "body": "Az adóalap a napi átlagos eszközértékre támaszkodik. Ha az év egy részéről hiányoznak az árak, értékelési hiányra figyelmeztető jelzés jelenik meg."
+    },
+    "denominator_compare": {
+      "title": "Ellenőrizd az ideiglenes nevezőket",
+      "body": "Év közben vagy a törvényi paraméterek véglegesítése előtt a nevező ideiglenes marad, és a végső összeg még változhat."
+    },
+    "statements": {
+      "title": "Egyeztess a szolgáltatód éves kimutatásával",
+      "body": "Add meg az intézmény hivatalos éves adatát, így a Tresorium azonnal kiemeli az esetleges egyeztetési eltéréseket."
+    },
+    "forecast_payment": {
+      "title": "Tervezd meg az adótartalékodat",
+      "body": "Használd az állapotjelzőt a készpénztartalék tervezéséhez, szem előtt tartva, hogy a szimulációs és becsült állapotok nem helyettesítik a hivatalos adódokumentumokat."
+    }
+  },
+  "copyBoxes": {
+    "oki_checklist": {
+      "label": "Éves OKI ellenőrzőlista",
+      "content": "1. Csak privát hatókörű számlák szerepelnek benne\n2. Nincs értékelési hiány az árazott pozícióknál\n3. Állapot ellenőrizve: szimuláció / hiányos / ideiglenes / becsült / végleges\n4. Egyeztetve a hivatalos intézményi kimutatással"
+    }
+  },
+  "conditionalWarnings": {
+    "simulation": {
+      "title": "Állapot: Szimuláció",
+      "body": "Tájékoztató számítás előnézeti forgatókönyvhöz vagy a végleges törvényi paraméterek hatálybalépése előtt."
+    },
+    "incomplete": {
+      "title": "Állapot: Hiányos (adathiány)",
+      "body": "Hiányzó napi értékelések, FX-pillanatképek vagy műveletek akadályozzák a teljes becslést — először frissítsd a Tömeges értékeléseket."
+    },
+    "provisional": {
+      "title": "Állapot: Ideiglenes (nyitott év)",
+      "body": "A naptári nevező vagy a törvényi kulcs még nincs véglegesítve a teljes adóévre."
+    },
+    "estimated": {
+      "title": "Állapot: Becsült",
+      "body": "A helyi adatok teljesek, de az összeg még nincs egyeztetve a szolgáltató hivatalos éves kimutatásával."
+    },
+    "final": {
+      "title": "Állapot: Végleges (egyeztetve)",
+      "body": "Teljes az értékelési lefedettség, és az összeg egyeztetve lett a hivatalos éves kimutatással."
+    }
+  },
+  "caveat": "Az OKI-számítások szigorúan a privát hatókörödben maradnak, és a nyomon követést és egyeztetést segítik, nem helyettesítik a hivatalos adóbevallást.",
+  "primaryCtaLabel": "Ugrás az éves OKI összegzéshez",
+  "keywords": [
+    "oki",
+    "adó",
+    "éves",
+    "szimuláció",
+    "ideiglenes",
+    "becsült",
+    "végleges",
+    "értékelések"
+  ]
+}

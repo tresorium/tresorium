@@ -1,0 +1,31 @@
+{
+  "country": "PL",
+  "currency": "PLN",
+  "policy": "explicit_years_and_verified_macro_only_no_carryover",
+  "actCitation": "Ustawa z 3 lipca 2026 r. o osobistych kontach inwestycyjnych (Dz.U. 2026 poz. 1098)",
+  "actUrl": "https://eli.gov.pl/api/acts/DU/2026/1098/text/O/D20261098.pdf",
+  "effectiveFromYear": 2027,
+  "indexationStartYear": 2030,
+  "cpiQ1Q3SeriesKind": "cpi_q1_q3_yoy",
+  "statutoryDefaults": {
+    "baseSavingsMinor": "2500000",
+    "baseTotalMinor": "10000000",
+    "minRateBps": "10",
+    "nbpMultiplierNumerator": "19",
+    "nbpMultiplierDenominator": "100",
+    "indexationRoundingUnitMinor": "10000"
+  },
+  "years": [
+    {
+      "year": 2027,
+      "kind": "statutory",
+      "savingsMinor": "2500000",
+      "totalMinor": "10000000",
+      "rateBps": "85",
+      "version": "2027.1",
+      "source": "Ustawa z 3 lipca 2026 r. o osobistych kontach inwestycyjnych (Dz.U. 2026 poz. 1098, art. 25, 26, 43)",
+      "sourceUrl": "https://eli.gov.pl/api/acts/DU/2026/1098/text/O/D20261098.pdf",
+      "effectiveFrom": "2027-01-01"
+    }
+  ]
+}

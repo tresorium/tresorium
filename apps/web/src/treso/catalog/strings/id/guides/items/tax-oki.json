@@ -1,0 +1,67 @@
+{
+  "title": "Ringkasan Tahunan OKI (Polandia)",
+  "badge": "Polandia (PL) · Hanya cakupan pribadi",
+  "summary": "Pahami lima status perhitungan OKI, mengapa valuasi harian penting, dan cara mencocokkan estimasi Tresorium dengan laporan tahunan resmi lembaga Anda.",
+  "steps": {
+    "account_classification": {
+      "title": "Verifikasi klasifikasi rekening OKI",
+      "body": "Tandai hanya rekening yang memenuhi syarat di cakupan pribadi Anda — data rumah tangga bersama tidak pernah dicampurkan ke perhitungan OKI."
+    },
+    "daily_valuations": {
+      "title": "Tutup celah pada valuasi harian",
+      "body": "Dasar pengenaan pajak bergantung pada rata-rata nilai aset harian. Harga yang hilang pada sebagian tahun memicu peringatan celah valuasi."
+    },
+    "denominator_compare": {
+      "title": "Periksa penyebut sementara",
+      "body": "Pada pertengahan tahun atau sebelum parameter undang-undang ditetapkan, penyebut tetap bersifat sementara dan angka akhirnya masih bisa berubah."
+    },
+    "statements": {
+      "title": "Rekonsiliasi dengan laporan tahunan penyedia Anda",
+      "body": "Masukkan angka tahunan resmi dari lembaga Anda agar Tresorium langsung menyoroti selisih rekonsiliasi apa pun."
+    },
+    "forecast_payment": {
+      "title": "Rencanakan cadangan kas pajak Anda",
+      "body": "Gunakan lencana status untuk merencanakan cadangan kas sambil mengingat bahwa status simulasi dan estimasi tidak menggantikan dokumen pajak resmi."
+    }
+  },
+  "copyBoxes": {
+    "oki_checklist": {
+      "label": "Daftar periksa tahunan OKI",
+      "content": "1. Hanya rekening cakupan pribadi yang disertakan\n2. Tidak ada celah valuasi pada posisi bernilai pasar\n3. Status diperiksa: simulasi / tidak lengkap / sementara / estimasi / final\n4. Terekonsiliasi dengan laporan resmi lembaga"
+    }
+  },
+  "conditionalWarnings": {
+    "simulation": {
+      "title": "Status: Simulasi",
+      "body": "Perhitungan ilustratif yang dijalankan untuk skenario pratinjau atau sebelum parameter resmi berlaku."
+    },
+    "incomplete": {
+      "title": "Status: Tidak lengkap (ada celah data)",
+      "body": "Valuasi harian, cuplikan kurs valas, atau operasi yang hilang menghalangi estimasi penuh — perbarui Valuasi massal terlebih dahulu."
+    },
+    "provisional": {
+      "title": "Status: Sementara (tahun berjalan)",
+      "body": "Penyebut kalender atau tarif resmi belum ditetapkan final untuk seluruh tahun pajak."
+    },
+    "estimated": {
+      "title": "Status: Estimasi",
+      "body": "Data lokal sudah lengkap, tetapi angkanya belum direkonsiliasi dengan laporan tahunan resmi penyedia."
+    },
+    "final": {
+      "title": "Status: Final (terekonsiliasi)",
+      "body": "Cakupan valuasi lengkap dan sudah direkonsiliasi dengan laporan tahunan resmi."
+    }
+  },
+  "caveat": "Perhitungan OKI tetap ketat berada di cakupan pribadi Anda dan membantu pelacakan serta rekonsiliasi, bukan menggantikan pelaporan pajak resmi.",
+  "primaryCtaLabel": "Ke ringkasan tahunan OKI",
+  "keywords": [
+    "oki",
+    "pajak",
+    "tahunan",
+    "simulasi",
+    "sementara",
+    "estimasi",
+    "final",
+    "valuasi"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "name": "@tresorium/providers",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "@tresorium/source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./fx": {
+      "@tresorium/source": "./src/fx.ts",
+      "types": "./dist/fx.d.ts",
+      "import": "./dist/fx.js"
+    },
+    "./quotes": {
+      "@tresorium/source": "./src/quotes.ts",
+      "types": "./dist/quotes.d.ts",
+      "import": "./dist/quotes.js"
+    },
+    "./twelve": {
+      "@tresorium/source": "./src/twelve.ts",
+      "types": "./dist/twelve.d.ts",
+      "import": "./dist/twelve.js"
+    },
+    "./coingecko": {
+      "@tresorium/source": "./src/coingecko.ts",
+      "types": "./dist/coingecko.d.ts",
+      "import": "./dist/coingecko.js"
+    },
+    "./metals": {
+      "@tresorium/source": "./src/metals.ts",
+      "types": "./dist/metals.d.ts",
+      "import": "./dist/metals.js"
+    },
+    "./wallets": {
+      "@tresorium/source": "./src/wallets.ts",
+      "types": "./dist/wallets.d.ts",
+      "import": "./dist/wallets.js"
+    },
+    "./enable": {
+      "@tresorium/source": "./src/enable.ts",
+      "types": "./dist/enable.d.ts",
+      "import": "./dist/enable.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --emitDeclarationOnly"
+  },
+  "dependencies": {
+    "@tresorium/core": "workspace:*",
+    "@tresorium/country-packs": "workspace:*",
+    "@tresorium/imports": "workspace:*",
+    "jose": "6.3.1",
+    "lossless-json": "4.3.4",
+    "undici": "8.14.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "typescript": "6.0.3"
+  }
+}

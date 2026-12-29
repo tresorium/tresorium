@@ -1,0 +1,59 @@
+{
+  "title": "PIT-38 Working Tax Report (Poland)",
+  "badge": "Poland (PL) · Working draft only",
+  "summary": "Walk through how Tresorium pairs closed lots via FIFO, converts currencies using NBP D-1 rates, and flags gaps before you file your official return.",
+  "steps": {
+    "year_rules": {
+      "title": "Select the tax year and verify rule alignment",
+      "body": "Confirm the selected tax year matches the implemented rule set. If a rules mismatch warning appears, treat figures as indicative only."
+    },
+    "lots_fifo": {
+      "title": "Review closed lots and FIFO cost basis",
+      "body": "Tresorium matches sales against the oldest purchase lots (FIFO) and converts proceeds and costs to PLN using the official NBP rate from the preceding business day (D-1)."
+    },
+    "dividends_wht": {
+      "title": "Verify foreign dividends and WHT",
+      "body": "Confirm every foreign dividend records gross amount and withheld tax (WHT) in payout currency so the remaining Polish tax difference calculates accurately."
+    },
+    "exclusions": {
+      "title": "Confirm IKE, IKZE, PPK, and OIPE exclusions",
+      "body": "Tax-exempt Polish retirement wrappers are excluded automatically from PIT-38. Check portfolio assignments so accounts are classified properly."
+    },
+    "reconcile": {
+      "title": "Reconcile against PIT-8C and broker statements",
+      "body": "Always reconcile draft totals with official PIT-8C forms or annual broker statements before submitting your official filing."
+    }
+  },
+  "copyBoxes": {
+    "pit38_checklist": {
+      "label": "Pre-filing verification checklist",
+      "content": "1. Tax year matches implemented report rules\n2. All buys and sells recorded without gaps\n3. Complete NBP D-1 FX rates for foreign currencies\n4. Foreign dividends include WHT withheld\n5. Reconciled against PIT-8C / broker annual report"
+    }
+  },
+  "conditionalWarnings": {
+    "draft_only": {
+      "title": "Working draft only — not an official filing",
+      "body": "Tresorium prepares a working helper summary, not official tax filing or tax advice. Always verify numbers against PIT-8C or a qualified advisor before submitting."
+    },
+    "rules_mismatch": {
+      "title": "Tax year rule set mismatch",
+      "body": "The selected tax year does not match a verified rule set for that year — double-check statutory rates and thresholds manually."
+    },
+    "incomplete": {
+      "title": "Missing data or NBP FX rates detected",
+      "body": "One or more transactions are missing FX snapshots or purchase lots. Complete missing trades in Investments or refresh free NBP rates."
+    }
+  },
+  "caveat": "PIT-38 applies specifically to Polish tax residency (PL) and depends on complete trade and dividend records.",
+  "primaryCtaLabel": "Jump to PIT-38 report status",
+  "keywords": [
+    "pit-38",
+    "pit38",
+    "tax",
+    "fifo",
+    "nbp",
+    "dividends",
+    "wht",
+    "pit-8c"
+  ]
+}

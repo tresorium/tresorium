@@ -1,0 +1,52 @@
+{
+  "title": "Buchhaltungspaket: Standard-ZIP vs. verschlüsseltes .zip.age",
+  "badge": "Erneute Authentifizierung · Sicherer Versand",
+  "summary": "Exportiere ein vollständiges Monatspaket aus Rechnungen und CSV/PDF-Übersichten und wähle zwischen normalem ZIP und Ende-zu-Ende-verschlüsseltem .zip.age.",
+  "steps": {
+    "select_period": {
+      "title": "Abrechnungsmonat oder Quartal wählen",
+      "body": "Wähle den genauen Abrechnungszeitraum für die Übergabe — Tresorium stellt passende Rechnungen und Summenlisten automatisch zusammen."
+    },
+    "verify_invoices": {
+      "title": "Vollständigkeit und Summen der Rechnungen prüfen",
+      "body": "Kontrolliere, dass alle Ausgangs- und Eingangsrechnungen des gewählten Zeitraums mit korrekten Daten und Beträgen angehängt sind."
+    },
+    "choose_encryption": {
+      "title": "Normales ZIP oder verschlüsseltes .zip.age wählen",
+      "body": "Wähle .zip.age immer beim Versand per E-Mail oder Messenger mit dem öffentlichen age-Schlüssel deiner Kanzlei. Nutze normales ZIP nur für den direkten Upload in ein verschlüsseltes Kanzleiportal."
+    },
+    "reauthenticate": {
+      "title": "Vor dem Download erneut authentifizieren",
+      "body": "Das Erstellen des Pakets verlangt eine frische Passwort- oder Passkey-Bestätigung, um Geschäftsbelege auf entsperrten Geräten zu schützen."
+    },
+    "deliver_safely": {
+      "title": "Über einen sicheren Kanal übermitteln",
+      "body": "Übermittle das heruntergeladene Archiv an deine Buchhaltung und sende Schlüssel oder Passwörter niemals in derselben Nachricht wie die Datei."
+    }
+  },
+  "copyBoxes": {
+    "accountant_checklist": {
+      "label": "Vergleich ZIP vs. .zip.age",
+      "content": "• ZIP — nur für den direkten Upload in das HTTPS-Portal deiner Kanzlei\n• .zip.age — Ende-zu-Ende-verschlüsselt mit dem öffentlichen age-Schlüssel des Empfängers (auch per regulärer E-Mail sicher)"
+    }
+  },
+  "conditionalWarnings": {
+    "zip_vs_age": {
+      "title": "Wann ZIP und wann verschlüsseltes .zip.age wählen",
+      "body": "Standard-ZIP ist unverschlüsselt — lade es nur in ein vertrauenswürdiges HTTPS-Kanzleiportal hoch. Wähle für E-Mail-Anhänge immer .zip.age mit dem öffentlichen age-Schlüssel deiner Buchhaltung."
+    }
+  },
+  "caveat": "Pakete werden bei Bedarf aus den aktuellen Daten des Geschäftsbereichs erzeugt — prüfe vor dem Versand immer die Gesamtsummen.",
+  "primaryCtaLabel": "Zur Zeitraumauswahl springen",
+  "keywords": [
+    "buchhaltung",
+    "steuerbüro",
+    "paket",
+    "zip",
+    "age",
+    "verschlüsselung",
+    "rechnungen",
+    "authentifizierung",
+    "export"
+  ]
+}

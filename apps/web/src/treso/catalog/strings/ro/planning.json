@@ -1,0 +1,225 @@
+{
+  "budgets-goals-guide": {
+    "title": "Bugete calme și rezervă de urgență",
+    "body": "Urmărește plafoanele lunare pentru cele 3–5 categorii cu cel mai mare impact și combină-le cu un obiectiv pentru fondul de urgență ca să vezi un ritm lunar constant.",
+    "actionLabel": "Deschide Obiective",
+    "keywords": [
+      "buget",
+      "obiectiv",
+      "rezervă",
+      "economii"
+    ]
+  },
+  "budgets-rollover-alerts": {
+    "title": "Bugete lunare, report și alerte calme de prag",
+    "body": "Setează limite pe cele 3–5 categorii care contează cel mai mult. Activează reportul pentru a transfera soldul necheltuit în luna următoare și alege praguri personalizate de alertă (ex. 80% și 100%).",
+    "actionLabel": "Gestionează categoriile",
+    "keywords": [
+      "bugete",
+      "report",
+      "limită",
+      "alerte",
+      "praguri"
+    ]
+  },
+  "budgets-over-limit-signal": {
+    "title": "Unul sau mai multe bugete au atins 100%",
+    "body": "Verifică ce tranzacții au depășit limita categoriei sau dacă o cheltuială punctuală de proiect ar trebui exclusă din consumul lunar obișnuit.",
+    "actionLabel": "Inspectează tranzacțiile",
+    "keywords": [
+      "buget",
+      "depășire limită",
+      "alertă",
+      "cheltuieli"
+    ]
+  },
+  "goals-envelope-vs-account": {
+    "title": "Plicuri virtuale vs. conturi dedicate de economii",
+    "body": "Folosește un obiectiv de tip plic pentru a rezerva o parte dintr-un cont existent fără a deschide alt cont bancar, sau leagă un cont dedicat de economii pentru a-i urmări automat întregul sold.",
+    "actionLabel": "Verifică conturile",
+    "keywords": [
+      "obiective",
+      "plic",
+      "cont dedicat",
+      "economii",
+      "fond de urgență"
+    ]
+  },
+  "goals-balance-unknown-signal": {
+    "title": "Progresul obiectivului necesită un sold inițial cunoscut",
+    "body": "Cel puțin un cont asociat nu are un sold inițial definit. Setează soldul inițial pe ecranul Conturi ca progresul și data estimată să se calculeze exact.",
+    "actionLabel": "Deschide Conturi",
+    "keywords": [
+      "obiective",
+      "sold inițial",
+      "necunoscut",
+      "conturi"
+    ]
+  },
+  "subscriptions-recurring-audit": {
+    "title": "Auditul plăților recurente per card",
+    "body": "Urmărește abonamentele lunare și anuale împreună cu cardul pe care se debitează. Tresorium detectează automat și tiparele recurente din tranzacții, ca să nu îți scape nimic.",
+    "actionLabel": "Gestionează metodele de plată",
+    "keywords": [
+      "abonamente",
+      "recurent",
+      "carduri",
+      "audit",
+      "lunar",
+      "anual"
+    ]
+  },
+  "subscriptions-upcoming-signal": {
+    "title": "Reînnoiri apropiate de abonamente detectate",
+    "body": "Verifică reînnoirile din următoarele 1, 7 sau 30 de zile ca să pui pe pauză ori să anulezi planurile pe care nu le mai folosești înainte de următoarea facturare.",
+    "keywords": [
+      "abonamente",
+      "reînnoire",
+      "apropiat",
+      "alertă"
+    ]
+  },
+  "methods-last4-safety": {
+    "title": "Doar ultimele 4 cifre și verificarea impactului la pierderea cardului",
+    "body": "Salvează doar o etichetă, ultimele 4 cifre și luna expirării — numerele complete de card (PAN), CVV și PIN sunt blocate strict. Folosește simulatorul de impact ca să vezi imediat ce abonamente sunt afectate dacă pierzi sau înlocuiești un card.",
+    "actionLabel": "Deschide Abonamente",
+    "keywords": [
+      "metode",
+      "carduri",
+      "ultimele 4 cifre",
+      "expirare",
+      "impact",
+      "pan"
+    ]
+  },
+  "methods-expired-card-signal": {
+    "title": "Un card activ de plată a expirat",
+    "body": "Verifică abonamentele asociate și actualizează metoda lor de plată, pentru ca facturile recurente să nu eșueze pe neașteptate.",
+    "actionLabel": "Verifică Abonamentele",
+    "keywords": [
+      "card",
+      "expirat",
+      "metodă de plată",
+      "abonamente"
+    ]
+  },
+  "forecast-horizon-whatif": {
+    "title": "Proiecția fluxului de numerar și scenarii temporare „ce-ar fi dacă”",
+    "body": "Prognoza combină soldul inițial, fluxurile programate, abonamentele, ratele și cheltuielile variabile istorice pe 1–12 luni. Ajustările de scenariu rămân strict în memorie și nu îți modifică niciodată registrul.",
+    "keywords": [
+      "prognoză",
+      "proiecție",
+      "scenariu",
+      "orizont",
+      "flux de numerar"
+    ]
+  },
+  "forecast-insufficient-history-signal": {
+    "title": "Adaugă cel puțin o lună completă de istoric pentru cheltuieli variabile",
+    "body": "Fără o lună calendaristică completă de tranzacții înregistrate, cheltuielile variabile rămân implicit zero. Importă un extras CSV recent pentru o bază realistă.",
+    "actionLabel": "Ghid import CSV",
+    "keywords": [
+      "prognoză",
+      "istoric",
+      "bază",
+      "csv",
+      "import"
+    ]
+  },
+  "projects-envelope-exclude-typical": {
+    "title": "Separarea renovărilor și călătoriilor de bugetele lunare",
+    "body": "Grupează tranzacțiile reale, rambursările și cheltuielile planificate sub un singur plic de proiect. Activează excluderea din cheltuielile obișnuite ca proiectele punctuale mari să nu distorsioneze mediile tale lunare.",
+    "keywords": [
+      "proiecte",
+      "renovare",
+      "călătorie",
+      "cheltuieli obișnuite",
+      "plic"
+    ]
+  },
+  "projects-incomplete-signal": {
+    "title": "Totalurile proiectului au nevoie de cursuri FX lipsă",
+    "body": "Unul sau mai multe elemente în valută din acest proiect nu au un curs de schimb pentru data lor. Actualizează cursurile FX gratuite sau introdu un curs manual pentru totaluri complete.",
+    "actionLabel": "Deschide Evaluări",
+    "keywords": [
+      "proiecte",
+      "fx",
+      "incomplet",
+      "valută"
+    ]
+  },
+  "personal-loans-pseudonyms": {
+    "title": "Note comune și împrumuturi informale cu porecle locale",
+    "body": "Identifică prietenii sau membrii familiei prin porecle locale scurte (niciodată prin e-mail sau telefon). Comută între modul standard și modul prudent pentru a alege dacă creanțele deschise intră în averea netă.",
+    "keywords": [
+      "împrumuturi personale",
+      "datorii",
+      "împărțire",
+      "creanțe",
+      "pseudonim"
+    ]
+  },
+  "personal-loans-open-signal": {
+    "title": "Înregistrarea rambursărilor parțiale sau compensarea soldurilor",
+    "body": "Folosește decontarea pe orice creanță deschisă pentru a înregistra transferuri bancare, plăți numerar sau compensări reciproce, fără a modifica tranzacția inițială de cheltuială.",
+    "keywords": [
+      "împrumuturi personale",
+      "decontare",
+      "rambursare",
+      "compensare"
+    ]
+  },
+  "contracts-notice-windows": {
+    "title": "Nu rata niciun termen de preaviz contractual",
+    "body": "Urmărește polițe de asigurare, chirii, utilități și contracte telecom cu perioade clare de preaviz. Tresorium calculează data limită de reziliere înainte de prelungirea automată tacită.",
+    "keywords": [
+      "contracte",
+      "preaviz",
+      "termen",
+      "reînnoire automată",
+      "asigurare"
+    ]
+  },
+  "contracts-expiring-signal": {
+    "title": "Se apropie o fereastră de preaviz contractual",
+    "body": "Verifică contractele cu termene de preaviz apropiate ca să ai timp să renegociezi, să schimbi furnizorul sau să reziliezi înainte de prelungirea automată.",
+    "keywords": [
+      "contracte",
+      "expirare",
+      "termen",
+      "reînnoire"
+    ]
+  },
+  "inflation-l1-categories": {
+    "title": "Inflație personală Nivel 1 din cheltuielile recurente",
+    "body": "Nivelul 1 compară automat cheltuielile tale reale de la un an la altul pe categorii recurente și abonamente, separând efectul prețurilor de schimbările de cantitate.",
+    "keywords": [
+      "inflație",
+      "inflație personală",
+      "anual",
+      "categorii",
+      "nivel 1"
+    ]
+  },
+  "inflation-l2-basket": {
+    "title": "Coș de produse Nivel 2 și urmărirea shrinkflației",
+    "body": "Nivelul 2 urmărește prețurile unitare exacte (per kg, litru sau bucată) din pozițiile confirmate de pe bonuri și semnalează shrinkflația atunci când gramajul scade la același preț.",
+    "keywords": [
+      "inflație",
+      "coș",
+      "shrinkflație",
+      "poziții bon",
+      "nivel 2"
+    ]
+  },
+  "inflation-consent-signal": {
+    "title": "Confirmă consimțământul pentru coșul privat ca să deblochezi Nivelul 2",
+    "body": "Coșul tău de produse este strict privat. Acordă consimțământul explicit pe acest ecran pentru a începe normalizarea articolelor de pe bonuri în coșul tău de inflație personală.",
+    "keywords": [
+      "inflație",
+      "consimțământ",
+      "coș",
+      "confidențialitate"
+    ]
+  }
+}

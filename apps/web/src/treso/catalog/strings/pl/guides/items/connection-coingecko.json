@@ -1,0 +1,40 @@
+{
+  "title": "CoinGecko (notowania kryptowalut)",
+  "badge": "Plan Demo bezpłatny po rejestracji lub Pro",
+  "summary": "Pobieraj automatyczne ceny kryptowalut własnym kluczem BYOK — bez klucza nadal możesz aktualizować ceny ręcznie lub przez CSV na ekranie Wyceny zbiorcze.",
+  "steps": {
+    "open_dashboard": {
+      "title": "Otwórz CoinGecko Developer Dashboard",
+      "body": "Zaloguj się na konto CoinGecko i wybierz darmowy plan Demo API albo płatny plan Pro."
+    },
+    "generate_key": {
+      "title": "Wygeneruj nowy klucz API",
+      "body": "W zakładce API Keys utwórz nowy klucz i skopiuj go bezpośrednio do formularza Tresorium."
+    },
+    "select_tier_test": {
+      "title": "Dopasuj poziom Demo / Pro i przetestuj połączenie",
+      "body": "Wybierz poziom odpowiadający Twojemu kontu CoinGecko, uruchom test połączenia i zaszyfruj klucz w sejfie przestrzeni."
+    }
+  },
+  "copyBoxes": {
+    "coingecko_checklist": {
+      "label": "Szybka kontrola przed testem",
+      "content": "• Zgodny poziom planu: Demo API vs Pro API\n• Klucz bez dodatkowych spacji na początku/końcu\n• Bez klucza zawsze działają Wyceny zbiorcze i import CSV"
+    }
+  },
+  "externalLinks": {
+    "signup": "Otwórz CoinGecko Developer Dashboard"
+  },
+  "caveat": "Klucz API jest szyfrowany w sejfie Twojej przestrzeni i służy wyłącznie do pobierania publicznych notowań kryptowalut — nigdy do dostępu do giełd ani portfeli.",
+  "primaryCtaLabel": "Przejdź do formularza CoinGecko",
+  "keywords": [
+    "coingecko",
+    "krypto",
+    "bitcoin",
+    "eth",
+    "api",
+    "klucz",
+    "demo",
+    "pro"
+  ]
+}

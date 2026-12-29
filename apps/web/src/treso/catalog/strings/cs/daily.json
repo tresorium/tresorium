@@ -1,0 +1,268 @@
+{
+  "dash-day0-start": {
+    "title": "Jak začít za 2 minuty",
+    "body": "Přidejte svůj hlavní bankovní účet nebo nahrajte výpis CSV — váš trezor ihned spočítá přesné zůstatky, kategorie a měsíční rytmus financí.",
+    "actionLabel": "Importovat výpis CSV",
+    "keywords": [
+      "začátek",
+      "účet",
+      "csv",
+      "import",
+      "první kroky"
+    ]
+  },
+  "dash-vault-overview": {
+    "title": "Váš trezor na jeden klidný pohled",
+    "body": "Horní karta trezoru zobrazuje přesný čistý zůstatek a 12měsíční vývoj. Položky ke schválení zůstávají přehledně soustředěné pod jediným tlačítkem kontroly.",
+    "actionLabel": "Otevřít Majetek",
+    "keywords": [
+      "přehled",
+      "trezor",
+      "čisté jmění",
+      "graf vývoje"
+    ]
+  },
+  "tx-quick-entry": {
+    "title": "Rychlý zápis a automatická pravidla",
+    "body": "Kdykoli přiřadíte kategorii příjemci, Tresorium vám nabídne uložení pravidla, aby se budoucí transakce třídily automaticky.",
+    "actionLabel": "Kategorie a pravidla",
+    "keywords": [
+      "transakce",
+      "výdaj",
+      "příjem",
+      "pravidla",
+      "kategorie"
+    ]
+  },
+  "import-banks-guide": {
+    "title": "Bezpečný náhled před importem",
+    "body": "Každý import CSV nejprve zobrazí úplný náhled a označí případné duplicity dříve, než se cokoli zapíše do vaší účetní knihy.",
+    "actionLabel": "Průvodce importem CSV",
+    "keywords": [
+      "import",
+      "csv",
+      "banka",
+      "duplicity",
+      "výpis"
+    ]
+  },
+  "dash-day0-first-tx": {
+    "title": "Účet je připraven — přidejte první transakci nebo CSV",
+    "body": "Účet máte založený, ale účetní kniha je zatím prázdná. Nahrajte nedávný výpis CSV nebo zadejte výdaj v Tresu (např. „45,50 Pekárna“) a grafy okamžitě ožijí.",
+    "actionLabel": "Návod na import CSV",
+    "keywords": [
+      "začátek",
+      "první",
+      "transakce",
+      "csv",
+      "import"
+    ]
+  },
+  "accounts-opening-balance": {
+    "title": "Počáteční zůstatek a hranice rozsahů Moje / Naše",
+    "body": "Zadejte přesný počáteční zůstatek ke dni zahájení evidence, aby Tresorium sedělo s bankou na haléř. Volba Moje vs. Naše určuje viditelnost v domácnosti.",
+    "actionLabel": "Jak funguje soukromí domácnosti",
+    "keywords": [
+      "účty",
+      "účet",
+      "počáteční",
+      "zůstatek",
+      "moje",
+      "naše"
+    ]
+  },
+  "accounts-opening-unknown": {
+    "title": "Doplňte chybějící počáteční zůstatek",
+    "body": "Jeden nebo více účtů zatím nemá zadaný počáteční zůstatek. Bez něj zobrazovaný zůstatek odráží jen importované položky, nikoli skutečný stav v bance.",
+    "actionLabel": "Otevřít Účty",
+    "keywords": [
+      "počáteční",
+      "zůstatek",
+      "chybějící",
+      "účet"
+    ]
+  },
+  "tx-transfer-vs-expense": {
+    "title": "Vlastní převody nejsou výdaje",
+    "body": "Když přesouváte peníze mezi vlastními účty (např. na spoření nebo splátku kreditní karty), zvolte Převod místo Výdaj, aby měsíční výdaje zůstaly přesné.",
+    "actionLabel": "Přejít na pole kategorie",
+    "keywords": [
+      "převod",
+      "výdaj",
+      "transakce",
+      "dvojí započtení",
+      "kategorie"
+    ]
+  },
+  "import-conflicts-help": {
+    "title": "Vyřešte označené konflikty před uložením",
+    "body": "Náhled zachytil řádky, které odpovídají stávajícím záznamům v účetní knize. Před uložením dávky u každého konfliktu zvolte Přeskočit nebo Přesto importovat.",
+    "actionLabel": "Otevřít návod pro CSV",
+    "keywords": [
+      "import",
+      "konflikty",
+      "duplicity",
+      "csv",
+      "náhled"
+    ]
+  },
+  "import-invalid-rows-help": {
+    "title": "Opravte poškozené řádky v souboru CSV",
+    "body": "Některé řádky obsahují neplatné datum, částku nebo měnu. Zkontrolujte mapování sloupců v náhledu — chybně formátované řádky se nikdy potichu neimportují.",
+    "actionLabel": "Zobrazit vzorové rozložení CSV",
+    "keywords": [
+      "import",
+      "neplatné",
+      "řádky",
+      "csv",
+      "formát",
+      "oddělovač"
+    ]
+  },
+  "inbox-automation-overview": {
+    "title": "Finanční schránka: bezpečná fronta oznámení z telefonu",
+    "body": "Oznámení o platbách z aplikací MacroDroid, Tasker nebo Apple Shortcuts přistávají nejprve zde ke kontrole. Do účetní knihy se nic nedostane bez vašeho schválení.",
+    "actionLabel": "Nastavení telefonu krok za krokem",
+    "keywords": [
+      "finanční schránka",
+      "telefon",
+      "macrodroid",
+      "tasker",
+      "apple shortcuts",
+      "automatizace",
+      "oznámení"
+    ]
+  },
+  "inbox-review-queue-help": {
+    "title": "Čekající události ve Finanční schránce čekají na vaše rozhodnutí",
+    "body": "Schvalte platná oznámení o platbách, přiřaďte kategorie nebo zamítněte duplicity. Zamítnuté události se stejným klíčem idempotence se už znovu neobjeví.",
+    "actionLabel": "Jak funguje Finanční schránka",
+    "keywords": [
+      "finanční schránka",
+      "fronta",
+      "čekající",
+      "kontrola"
+    ]
+  },
+  "cashflow-sankey-overview": {
+    "title": "Jak číst Sankey diagram peněžního toku",
+    "body": "Diagram odděluje vaše příjmy vlevo od výdajů a úspor vpravo. Potvrzené interní převody mezi vlastními účty se automaticky vylučují, aby nikdy uměle nenavyšovaly součty.",
+    "actionLabel": "Prohlédnout transakce",
+    "keywords": [
+      "peněžní tok",
+      "sankey",
+      "příjmy",
+      "výdaje",
+      "úspory",
+      "převody"
+    ]
+  },
+  "cashflow-bars-mobile": {
+    "title": "Pruhy kategorií a rychlý přechod do detailu",
+    "body": "Klepnutím na libovolný pruh kategorie přejdete přímo na odpovídající transakce za zvolené období. Mezi kompaktními pruhy a plným diagramem Sankey můžete kdykoli přepínat.",
+    "keywords": [
+      "peněžní tok",
+      "pruhy",
+      "mobil",
+      "kategorie",
+      "detail"
+    ]
+  },
+  "cashflow-compare-yearly": {
+    "title": "Srovnání měsíců a roční trendy",
+    "body": "V režimu Srovnání odhalíte přesné meziměsíční změny v jednotlivých kategoriích, nebo přepněte na Roční přehled a porovnejte všech 12 měsíců vedle sebe s přesností na haléře.",
+    "keywords": [
+      "peněžní tok",
+      "srovnání",
+      "roční",
+      "trend",
+      "měsíc"
+    ]
+  },
+  "cashflow-uncategorized-signal": {
+    "title": "V tomto období jsou nezařazené položky",
+    "body": "Některé transakce v tomto rozmezí zatím nemají kategorii. Přiřaďte jim ji nebo přidejte deterministické pravidlo, aby budoucí přehledy zůstávaly čisté automaticky.",
+    "actionLabel": "Otevřít Kategorie a pravidla",
+    "keywords": [
+      "bez kategorie",
+      "pravidla",
+      "kategorie",
+      "peněžní tok"
+    ]
+  },
+  "banks-ais-readonly": {
+    "title": "Otevřené bankovnictví pouze pro čtení (AIS) a 90denní souhlas",
+    "body": "Napojení bank využívá přístup Account Information Service výhradně pro čtení — Tresorium nikdy nemůže zadávat platby. Bankovní souhlasy obvykle platí 90 dní a lze je kdykoli obnovit nebo zrušit.",
+    "actionLabel": "Průvodce Enable Banking",
+    "keywords": [
+      "banky",
+      "enable banking",
+      "ais",
+      "psd2",
+      "souhlas",
+      "pouze pro čtení"
+    ]
+  },
+  "banks-consent-expiring-signal": {
+    "title": "Bankovní souhlas vyprší do 14 dnů",
+    "body": "Obnovte autorizaci u banky ještě před vypršením platnosti, aby automatický import transakcí pokračoval bez výpadků.",
+    "keywords": [
+      "banka",
+      "souhlas",
+      "vyprší",
+      "obnovit",
+      "90 dní"
+    ]
+  },
+  "banks-connection-expired-signal": {
+    "title": "Platnost napojení banky vypršela",
+    "body": "Připojte banku znovu, aby se obnovilo načítání nových výpisů. Dříve synchronizované transakce zůstávají bezpečně uložené v účetní knize.",
+    "keywords": [
+      "banka",
+      "vypršelo",
+      "znovu připojit",
+      "synchronizace"
+    ]
+  },
+  "rules-priority-order": {
+    "title": "Jak funguje priorita deterministických pravidel",
+    "body": "Pravidla vždy běží před jakýmkoli volitelným návrhem AI v pořadí podle priority (nižší číslo má přednost). Regulární výrazy si můžete kdykoli otestovat nebo nainstalovat startovní balíček pravidel.",
+    "keywords": [
+      "pravidla",
+      "priorita",
+      "regex",
+      "kategorizace",
+      "balíček pravidel"
+    ]
+  },
+  "rules-categories-hierarchy": {
+    "title": "Dvouúrovňové kategorie a bezpečná archivace",
+    "body": "Udržujte hlavní kategorie přehledné (např. Bydlení, Jídlo, Doprava) s volitelnými podkategoriemi. Archivace skryje kategorii z výběrů, ale zachová historické přehledy.",
+    "keywords": [
+      "kategorie",
+      "hierarchie",
+      "archivace",
+      "podkategorie"
+    ]
+  },
+  "rules-tags-crosscut": {
+    "title": "Průřezové štítky bez duplikování kategorií",
+    "body": "Štítky používejte pro témata napříč kategoriemi — třeba dovolenou, daňový odpočet nebo proplácený výdaj — místo rozmnožování stromu kategorií.",
+    "keywords": [
+      "štítky",
+      "značky",
+      "filtr",
+      "kategorie"
+    ]
+  },
+  "rules-empty-signal": {
+    "title": "Zatím nemáte žádná aktivní pravidla kategorizace",
+    "body": "Vytvořte první pravidlo pro častého příjemce nebo použijte startovní balíček pravidel, aby se importované transakce třídily samy.",
+    "keywords": [
+      "pravidla",
+      "startovní",
+      "prázdné",
+      "automatizace"
+    ]
+  }
+}

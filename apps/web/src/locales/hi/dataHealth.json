@@ -1,0 +1,187 @@
+{
+  "dataHealth": {
+    "title": "डेटा स्वास्थ्य",
+    "description": "स्टेटमेंट कवरेज निरंतरता, मिलान किए गए बैलेंस, आयात टकराव, अधूरे दस्तावेज़, ट्रांसफ़र जोड़े, लॉट और मूल्यांकन ताज़गी।",
+    "emptyTitle": "कोई डेटा स्वास्थ्य समस्या नहीं",
+    "emptyDescription": "चुनी गई अवधि के लिए जांचे गए सभी खाते, स्टेटमेंट, दस्तावेज़ और बाज़ार डेटा सुसंगत हैं।",
+    "issueCount": "समीक्षा के लिए {{count}} आइटम",
+    "loadingTitle": "डेटा स्वास्थ्य जांचा जा रहा है",
+    "loadingDescription": "स्टेटमेंट कवरेज, बैलेंस, आयात, दस्तावेज़ और बाज़ार डेटा का मूल्यांकन किया जा रहा है।",
+    "errorTitle": "डेटा स्वास्थ्य लोड नहीं हो सका",
+    "errorDescription": "अपना कनेक्शन जांचें और निदान रीफ़्रेश करने का प्रयास करें।",
+    "disabledTitle": "डेटा स्वास्थ्य मॉड्यूल बंद है",
+    "disabledDescription": "स्टेटमेंट कवरेज, बैलेंस मिलान और मूल्यांकन अंतराल ट्रैक करने के लिए वर्कस्पेस सेटअप में डेटा स्वास्थ्य मॉड्यूल सक्षम करें।",
+    "enableModuleAction": "वर्कस्पेस सेटअप खोलें",
+    "refresh": "रीफ़्रेश करें",
+    "openFullView": "डेटा स्वास्थ्य खोलें",
+    "noScoreNote": "केवल कार्रवाई योग्य निदान — कोई अस्पष्ट संख्यात्मक स्कोर नहीं।",
+    "period": {
+      "from": "से",
+      "to": "तक (बहिष्कृत)",
+      "range": "{{from}} से {{to}}"
+    },
+    "summary": {
+      "coverageStatus": "स्टेटमेंट कवरेज",
+      "continuityDate": "निरंतर डेटा आरंभ",
+      "statementContinuity": "{{day}} से स्टेटमेंट निरंतर",
+      "continuityUnknown": "अभी स्थापित नहीं",
+      "affectedReports": "प्रभावित रिपोर्ट",
+      "noAffectedReports": "कोई नहीं",
+      "openIssues": "खुली समस्याएं",
+      "asOf": "{{day}} तक जांचा गया"
+    },
+    "coverageStatus": {
+      "complete": "पूर्ण",
+      "gapped": "अंतराल मिले",
+      "unknown": "अज्ञात"
+    },
+    "openingState": {
+      "known": "ज्ञात शुरुआती बैलेंस",
+      "unknown": "अज्ञात शुरुआती बैलेंस"
+    },
+    "categories": {
+      "all": "सभी",
+      "statements": "स्टेटमेंट",
+      "balances": "बैलेंस",
+      "imports": "आयात",
+      "documents": "दस्तावेज़",
+      "transfers": "ट्रांसफ़र",
+      "lots": "लॉट व लागत आधार",
+      "market": "बाज़ार व कोट्स",
+      "modules": "मॉड्यूल"
+    },
+    "severity": {
+      "error": "कार्रवाई आवश्यक",
+      "warning": "चेतावनी",
+      "info": "सूचना"
+    },
+    "reports": {
+      "accounts": "खाते",
+      "cashflow": "नकदी प्रवाह",
+      "budgets": "बजट",
+      "documents": "दस्तावेज़",
+      "net_worth": "शुद्ध संपत्ति",
+      "tax_pit38": "PIT-38"
+    },
+    "table": {
+      "coverageTitle": "खाता स्टेटमेंट कवरेज",
+      "coverageDescription": "पुष्ट और कमिट की गई स्टेटमेंट अवधियां स्वतः मर्ज हो जाती हैं। वापस लिए गए बैच बाहर रखे जाते हैं।",
+      "noAccounts": "इस दृश्य में कोई सक्रिय खाता नहीं है।",
+      "account": "खाता",
+      "status": "कवरेज",
+      "opening": "शुरुआती बैलेंस",
+      "ranges": "पुष्ट अवधियां",
+      "gaps": "अंतराल",
+      "completeSince": "निरंतर आरंभ",
+      "actions": "कार्रवाई",
+      "noRanges": "घोषित नहीं",
+      "noGaps": "कोई नहीं",
+      "importAction": "स्टेटमेंट आयात करें",
+      "accountAction": "खाता खोलें",
+      "issuesTitle": "कार्रवाई योग्य निष्कर्ष",
+      "issuesDescription": "प्रत्येक निष्कर्ष सीधे उस स्क्रीन से लिंक होता है जहां इसे हल किया जा सकता है।",
+      "finding": "निष्कर्ष",
+      "periodCol": "अवधि",
+      "reportsCol": "प्रभावित रिपोर्ट",
+      "fixAction": "जांचें व सुधारें",
+      "openSettings": "मॉड्यूल सेटिंग्स खोलें",
+      "marketGapsGroupTitle": "{{count}} बाज़ार मूल्यांकन अंतराल",
+      "marketGapsGroupDesc": "छूटे हुए भाव समूहित किए गए ताकि महत्वपूर्ण खाता त्रुटियाँ ऊपर रहें।",
+      "expandGroup": "सूची खोलें",
+      "collapseGroup": "समेटें",
+      "fixValuations": "मूल्यांकन अपडेट करें"
+    },
+    "issues": {
+      "STATEMENT_GAP": {
+        "title": "स्टेटमेंट अवधि छूटी हुई है",
+        "detail": "{{currency}} खाते के लिए पुष्ट स्टेटमेंट ({{from}} से {{to}}) के बीच अंतराल है।"
+      },
+      "STATEMENT_COVERAGE_UNKNOWN": {
+        "title": "स्टेटमेंट अवधि पुष्ट नहीं है",
+        "detail": "खाते में गतिविधि है लेकिन कोई पुष्ट स्टेटमेंट अवधि नहीं है। खर्च न होने से अंतराल का अनुमान कभी नहीं लगाया जाता।"
+      },
+      "BALANCE_UNRECONCILED": {
+        "title": "अंतिम बैलेंस स्टेटमेंट से मेल नहीं खाता",
+        "detail": "{{asOfDay}} तक लेजर बैलेंस पुष्ट स्टेटमेंट EOD बैलेंस से भिन्न है (अंतर {{delta}} {{currency}})।"
+      },
+      "OPENING_BALANCE_UNKNOWN": {
+        "title": "शुरुआती बैलेंस अज्ञात है",
+        "detail": "एक ज्ञात शुरुआती बैलेंस एंकर ({{day}} से) सेट करें ताकि क्रमिक बैलेंस और शुद्ध संपत्ति सत्यापित हो सकें।"
+      },
+      "IMPORT_PARTIAL_ROLLBACK": {
+        "title": "आंशिक रूप से वापस लिया गया आयात बैच",
+        "detail": "बैच में {{reversedCount}} वापस लिए गए और {{blockedCount}} लॉक किए गए आइटम थे; इसका स्टेटमेंट कवरेज अमान्य हो गया है।"
+      },
+      "IMPORT_CONFLICT": {
+        "title": "अनसुलझा आयात टकराव",
+        "detail": "आयात मिलान के दौरान {{count}} टकराव वाली पंक्तियां मिलीं।"
+      },
+      "IMPORT_CONFIRMATION_CONFLICT": {
+        "title": "परस्पर विरोधी बुकिंग पुष्टियां",
+        "detail": "लेन-देन में {{sources}} स्रोतों में {{count}} परस्पर विरोधी पुष्टि रिकॉर्ड हैं।"
+      },
+      "DOCUMENT_INCOMPLETE": {
+        "title": "अधूरा या असंबद्ध दस्तावेज़",
+        "detail": "दस्तावेज़ ({{docType}}) में आवश्यक मेटाडेटा या लिंक किया गया लेन-देन अनुपस्थित है।"
+      },
+      "TRANSFER_PROPOSAL_PENDING": {
+        "title": "लंबित ट्रांसफ़र जोड़ा प्रस्ताव",
+        "detail": "प्रस्तावित आंतरिक ट्रांसफ़र जोड़े की समीक्षा करें और पुष्टि या अस्वीकार करें।"
+      },
+      "TRANSFER_PAIR_INCONSISTENT": {
+        "title": "असंगत ट्रांसफ़र जोड़ा",
+        "detail": "लिंक किए गए ट्रांसफ़र जोड़े के पक्षों में असंगति है ({{reason}})।"
+      },
+      "LOT_FX_PENDING": {
+        "title": "टैक्स लॉट पर FX दर लंबित",
+        "detail": "{{symbol}} ({{currency}}) के लिए आधिकारिक FX रूपांतरण अनुपस्थित होने से पूर्ण कर और लागत आधार आउटपुट अवरुद्ध है।"
+      },
+      "COST_BASIS_GAP": {
+        "title": "अधिग्रहण लागत आधार अनुपस्थित",
+        "detail": "{{symbol}} के लिए अधिग्रहण इतिहास या लागत आधार अधूरा है ({{reason}})।"
+      },
+      "MARKET_GAP": {
+        "title": "बाज़ार या FX कोट अनुपस्थित",
+        "detail": "{{instrument}} के लिए {{source}} ({{status}}) द्वारा कोट अंतराल रिपोर्ट किया गया।"
+      },
+      "BYOK_MARKET_GAP": {
+        "title": "BYOK बाज़ार कोट अनुपस्थित",
+        "detail": "BYOK कोट प्रदाता {{source}} ने {{instrument}} के लिए {{status}} रिपोर्ट किया।"
+      },
+      "VALUATION_STALE": {
+        "title": "ट्रेडिंग सत्र की तुलना में पुराना मूल्यांकन",
+        "detail": "नवीनतम मूल्यांकन ({{lastDay}}) अपेक्षित ट्रेडिंग सत्र ({{expectedDay}}) से पुराना है।"
+      },
+      "VALUATION_GAP": {
+        "title": "शुद्ध संपत्ति गणना में मूल्यांकन अंतराल",
+        "detail": "{{instrument}} के लिए {{gapKind}} मूल्य निर्धारण अनुपस्थित है ({{daysAffected}} दिन)।"
+      },
+      "SOURCE_MODULE_DISABLED": {
+        "title": "निष्क्रिय मॉड्यूल में अतिरिक्त निदान",
+        "detail": "इस स्रोत के निष्कर्ष जांचने और हल करने के लिए वर्कस्पेस सेटिंग्स में मॉड्यूल सक्षम करें।"
+      }
+    },
+    "inline": {
+      "cleanTitle": "डेटा स्वास्थ्य पूर्ण दिखता है",
+      "cleanContinuity": "{{day}} से निरंतर",
+      "issuesTitle": "{{count}} डेटा स्वास्थ्य निष्कर्ष",
+      "unknownCoverage": "स्टेटमेंट कवरेज अभी पुष्ट नहीं है",
+      "firstAction": "शीर्ष समस्या सुधारें"
+    },
+    "statementPeriod": {
+      "toggleLabel": "स्टेटमेंट कवरेज अवधि की पुष्टि करें",
+      "toggleHint": "स्टेटमेंट अंतराल पहचानने और अंतिम बैलेंस मिलान के लिए केवल पुष्ट अवधियों का उपयोग होता है। CSV फ़ाइलें कभी स्वतः तिथियों की पुष्टि नहीं करतीं।",
+      "suggestedBadge": "स्टेटमेंट हेडर से सुझाया गया",
+      "fromDayLabel": "स्टेटमेंट आरंभ तिथि",
+      "toDayLabel": "स्टेटमेंट समाप्ति तिथि",
+      "closingBalanceLabel": "स्टेटमेंट अंतिम बैलेंस (वैकल्पिक)",
+      "closingBalancePlaceholder": "उदा. 1250.00",
+      "confirmedSummary": "पुष्ट स्टेटमेंट कवरेज: {{fromDay}} – {{toDay}}"
+    },
+    "topAction": {
+      "badge": "सर्वोच्च प्राथमिकता सुधार"
+    },
+    "emptyFilteredTitle": "No issues in this category",
+    "emptyFilteredDescription": "Switch back to all categories to review the remaining items."
+  }
+}

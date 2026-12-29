@@ -1,0 +1,978 @@
+{
+  "aiSettings": {
+    "title": "AI adatkapcsolat és hozzájárulás",
+    "subtitle": "Az AI alapértelmezés szerint ki van kapcsolva. Csatlakoztasd saját kulcsodat vagy a helyi Ollamát 3 lépésben, válaszd ki a feladatokat, vagy kapcsolj ki mindent egy kattintással.",
+    "errorTitle": "Nem sikerült betölteni az AI beállításokat",
+    "errorDescription": "A szerver nem adta vissza a privát AI hozzájárulási beállításaidat. Próbáld újra.",
+    "viewerReadOnlyBadge": "Csak olvasható megtekintő",
+    "viewerReadOnlyNotice": "A munkaterületi szerepköröd csak olvasható. A megtekintők láthatják az AI adatvédelmi tájékoztatókat, de nem engedélyezhetnek AI adatkapcsolatot és nem tárolhatnak API kulcsokat.",
+    "status": {
+      "disabled": "Kikapcsolva · Nulla kimenő forgalom",
+      "cloudByok": "Felhős BYOK aktív",
+      "localOperator": "Helyi üzemeltetői motor aktív"
+    },
+    "disclosure": {
+      "recipientTitle": "Adatfogadó / kiszolgáló",
+      "recipientNone": "Nincs (AI kikapcsolva)",
+      "recipientRemoteHint": "Titkosított közvetlen HTTPS kapcsolat kizárólag ehhez a szolgáltatóhoz.",
+      "recipientLocalHint": "Kizárólag a szerver üzemeltetője állítja be. A felhős BYOK kulcsod soha nem kerül elküldésre a helyi motor felé.",
+      "recipientDisabledHint": "Kikapcsolt állapotban nem történik DNS-lekérdezés vagy kimenő AI kérés.",
+      "transmissionTitle": "Adatküldési hatókör",
+      "activePurposesCount": "{{count}} / 4 cél engedélyezve",
+      "transmissionZeroByDefault": "Semmi sem hagyja el a Tresoriumot, amíg az adatkapcsolati módot és a konkrét feladat hozzájárulását alább kifejezetten nem engedélyezed.",
+      "costTitle": "Szolgáltatói költségelv",
+      "costCloudByok": "A felhős BYOK a saját API kulcsodat használja, és közvetlenül a választott AI szolgáltatód számlázza a saját tokenárazása szerint.",
+      "costLocalOperator": "A helyi üzemeltetői motor a szervered üzemeltetője által beállított infrastruktúrán fut, felhős API számlázás nélkül.",
+      "previewDraftLabel": "Piszkozat előnézete (nem mentett)",
+      "savedActiveLabel": "Mentett aktív konfiguráció",
+      "currentlySavedSummary": "Jelenleg mentve: {{status}} · hoszt: {{host}} · hozzájárulások: {{count}}"
+    },
+    "consents": {
+      "heading": "Célonkénti hozzájárulás",
+      "description": "Minden cél alapértelmezés szerint ki van kapcsolva, és szigorúan a privát felhasználói fiókodhoz kötött. Csak azokat engedélyezd, amelyeket kifejezetten szeretnél.",
+      "lastUpdated": "Hozzájárulási beállítások utolsó frissítése: {{date}}",
+      "receiptOcr": {
+        "title": "Blokk- és számla-OCR vázlatok",
+        "scope": "Csak a kiválasztott, megtisztított blokkot vagy számlát küldi el kereskedő, dátum, végösszeg és tételsorok vázlatos kinyeréséhez jóváhagyásodra."
+      },
+      "categorySuggestions": {
+        "title": "Kategóriajavaslatok",
+        "scope": "Csak a megtisztított partnert, közleményt, összeget és kategórialistádat küldi el kategóriajavaslathoz. Kártyaszámok és hitelesítő adatok soha nem kerülnek elküldésre."
+      },
+      "bankPdfPreview": {
+        "title": "Banki PDF kivonat előnézet",
+        "scope": "A teljes kiválasztott PDF kivonatfájlt elküldi szerkeszthető vázlat-előnézet készítéséhez kézi import előtt."
+      },
+      "assistant": {
+        "title": "Pénzügyi AI asszisztens",
+        "scope": "Csak a megadott kérdésedet és a válaszhoz vagy időkorlátos vázlatjavaslatokhoz szükséges minimális, hatókörhöz kötött mutatókat küldi el."
+      }
+    },
+    "provider": {
+      "heading": "Szolgáltató és BYOK kulcstrezor",
+      "description": "Válassz a nulla kimenő AI, a saját HTTPS BYOK szolgáltatód vagy az üzemeltetői helyi motor között.",
+      "modeLabel": "Adatkapcsolati mód",
+      "modes": {
+        "disabled": "Kikapcsolva — nulla kimenő AI forgalom",
+        "cloudByok": "Felhős BYOK — saját HTTPS szolgáltató és API kulcs",
+        "localOperatorAvailable": "Helyi üzemeltetői motor ({{host}})",
+        "localOperatorUnavailable": "Helyi üzemeltetői motor (a szerver üzemeltetője nem állította be)"
+      },
+      "localOperatorNotice": "A helyi AI motor forrását kizárólag a szerver üzemeltetője állítja be (TRESORIUM_LOCAL_AI_ORIGIN), végfelhasználó nem adhatja meg.",
+      "cloudProviderLabel": "Felhős szolgáltató formátuma",
+      "cloudProviders": {
+        "openai": "OpenAI (https://api.openai.com/v1)",
+        "openaiCompatible": "OpenAI-kompatibilis HTTPS kiszolgáló"
+      },
+      "modelLabel": "Távoli modell neve",
+      "modelPlaceholder": "pl. gpt-4.1-mini",
+      "baseUrlLabel": "Távoli HTTPS alap URL",
+      "baseUrlHint": "Csak HTTPS, nyilvános DNS állomásnév a 443-as porton, nyers IP-cím, URL-ben lévő hitelesítő adat és átirányítás nélkül.",
+      "apiKeyLabel": "API-kulcsod",
+      "apiKeyStored": "Kulcs lezárva ({{hint}})",
+      "apiKeyNotSet": "Nincs tárolt kulcs",
+      "apiKeyPlaceholder": "Illeszd be a szolgáltatói API kulcsot…",
+      "apiKeyReplacePlaceholder": "Adj meg új kulcsot a lezárt kulcs cseréjéhez…",
+      "removeKey": "Kulcs törlése",
+      "removingKey": "Törlés…",
+      "apiKeySecurityHint": "A kulcsod AES-256-GCM titkosítással a privát hatókörű DEK kulcsoddal van lezárva, soha nem szerepel API válaszban vagy exportban, és mentés után azonnal törlődik a böngésző memóriájából.",
+      "localConfiguredTitle": "Üzemeltetői helyi motor kész: {{host}}",
+      "localUnconfiguredTitle": "A helyi üzemeltetői motor nincs beállítva",
+      "localNoCloudKeyHint": "A Tresorium eltávolít minden felhős Authorization fejlécet, amikor a helyi üzemeltetői motort hívja.",
+      "localModelLabel": "Helyi modell neve",
+      "localModelPlaceholder": "pl. llama3.2-vision"
+    },
+    "actions": {
+      "save": "AI beállítások mentése",
+      "discardDraft": "Piszkozat elvetése"
+    },
+    "revoke": {
+      "heading": "Összes AI hozzájárulás visszavonása",
+      "description": "Kapcsold ki azonnal mind a négy AI célt és az AI adatkapcsolatot egyetlen kattintással.",
+      "wipeKeyLabel": "A tárolt BYOK API kulcsom végleges törlése is",
+      "guarantee": "Azonnal hatályba lép — visszavonás után nulla kimenő AI kérés engedélyezett.",
+      "button": "Összes AI hozzájárulás visszavonása",
+      "revoking": "Visszavonás…"
+    },
+    "notices": {
+      "saved": "AI beállítások és privát hozzájárulások elmentve.",
+      "keyRemoved": "A lezárt BYOK API kulcs véglegesen törölve.",
+      "consentRevoked": "Minden AI hozzájárulás visszavonva és az AI adatkapcsolat kikapcsolva."
+    },
+    "errors": {
+      "urlForbidden": "A távoli alap URL-nek érvényes nyilvános HTTPS állomásnévnek kell lennie a 443-as porton, hitelesítő adatok, IP-cím vagy helyi cím nélkül.",
+      "localUnconfigured": "A szerver üzemeltetője nem állított be helyi AI motort ezen a példányon.",
+      "cardSecretForbidden": "Kártyaszám (PAN), CVV/CVC és PIN értékek szigorúan tiltottak a beállítási mezőkben.",
+      "revisionConflict": "A beállításaid egy másik lapon megváltoztak. Frissíts és próbáld újra.",
+      "forbidden": "A munkaterületi szerepköröd nem engedi az AI beállítások módosítását.",
+      "keyTooShort": "A BYOK API kulcsnak legalább 8 karakter hosszúnak kell lennie.",
+      "generic": "Nem sikerült frissíteni az AI beállításokat. Próbáld újra.",
+      "keyRotationRequired": "Másik AI szolgáltatóra vagy szerverre váltáskor új API-kulcs megadása kötelező ugyanabban a mentésben.",
+      "capabilityUnsupported": "A választott szolgáltató vagy formátum nem támogatja ezt a dokumentumtípust (pl. teljes PDF banki kivonat)."
+    },
+    "steps": {
+      "step1Title": "1. lépés · AI szolgáltató választása",
+      "step1Desc": "A Tresorium 100%-ban működik AI nélkül is. Válassz felhős szolgáltatót saját kulccsal, helyi Ollamát, vagy hagyd kikapcsolva.",
+      "step2Title": "2. lépés · Kulcs, modell és kapcsolat",
+      "step2Desc": "Add meg az API-kulcsot és válassz modellt. A kulcs biztonságosan tárolódik és nem jelenik meg újra.",
+      "step3Title": "3. lépés · Válaszd ki, miben segíthet az AI",
+      "step3Desc": "Minden feladathoz külön hozzájárulás tartozik. Az AI mindig csak jóváhagyásra váró vázlatot készít.",
+      "step2LocalTitle": "2. Helyi motor állapota (felhős kulcs nem szükséges)",
+      "step2LocalDesc": "Ez a mód a rendszergazda által beállított helyi operátort használja — külső API-kulcs nem kell."
+    },
+    "cards": {
+      "disabledTitle": "AI kikapcsolva",
+      "disabledDesc": "Nincs kimenő forgalom. A Tresorium teljesen AI nélkül működik.",
+      "anthropicTitle": "Anthropic Claude",
+      "anthropicDesc": "Erős pénzügyi elemzés, nyugta-OCR és teljes PDF-kivonat előnézet.",
+      "openaiTitle": "OpenAI ChatGPT",
+      "openaiDesc": "Gyors asszisztens, nyugtaolvasás és PDF banki kivonat előnézet.",
+      "geminiTitle": "Google Gemini",
+      "geminiDesc": "Gyors, költséghatékony modell nyugta-OCR és natív PDF támogatással.",
+      "openaiCompatibleTitle": "OpenRouter / saját szerver",
+      "openaiCompatibleDesc": "Bármely kompatibilis HTTPS szerver, pl. OpenRouter, Groq vagy Mistral.",
+      "localOperatorTitle": "Helyi Ollama",
+      "localOperatorDesc": "A rendszergazda által üzemeltetett privát motor tokendíjak nélkül.",
+      "selectedBadge": "Kiválasztva",
+      "pinnedHostBadge": "Hivatalos cím: {{host}}",
+      "unavailableBadge": "Nincs beállítva",
+      "pdfSupportedTag": "Nyugták + PDF",
+      "imageOnlyTag": "Nyugták (képek)"
+    },
+    "protocol": {
+      "label": "Kapcsolati formátum",
+      "chatCompletions": "Szabványos csevegés (OpenRouter / Groq / Mistral)",
+      "responses": "OpenAI Responses (PDF-kivonatokat is támogat)",
+      "hint": "A legtöbb külső szolgáltató (pl. OpenRouter) a szabványos csevegés formátumot használja.",
+      "suggestedModels": "Ajánlott modellek:"
+    },
+    "recipientChange": {
+      "title": "Megváltoztatod az AI adatfogadót",
+      "description": "Átváltasz innen: {{from}} ide: {{to}}. A biztonság érdekében illessz be új API-kulcsot és erősítsd meg a hozzájárulásokat.",
+      "confirmLabel": "Megerősítem a kiválasztott feladatok küldését ide: {{host}} az új kulccsal",
+      "freshKeyRequiredHint": "A mentéshez illessz be fent új API-kulcsot ehhez: {{host}}."
+    },
+    "capabilities": {
+      "bankPdfUnsupportedBadge": "Ebben a formátumban nem elérhető",
+      "bankPdfUnsupportedNote": "Ez a formátum támogatja az asszisztenst, kategóriajavaslatokat és nyugtaképeket, de teljes PDF-kivonatokat nem. PDF-hez válaszd az Anthropic Claude, OpenAI vagy Google Gemini szolgáltatót."
+    },
+    "disabledCardHint": "Az AI jelenleg ki van kapcsolva. Válassz szolgáltatót az 1. lépésben, vagy mentsd el a kikapcsolt állapotot.",
+    "techNote": {
+      "summary": "Technikai biztonsági és adatvédelmi részletek",
+      "encryption": "Az API-kulcsot AES-256-GCM titkosítja a privát széfkulcsoddal, nem kerül exportba vagy naplóba, és mentés után azonnal törlődik a böngésző memóriájából.",
+      "network": "A felhős kérések kizárólag HTTPS 443 porton futnak rögzített DNS-sel, TLS/SNI ellenőrzéssel, privát IP és átirányítás tiltással, proxy nélkül."
+    },
+    "unsavedBannerTitle": "Mentetlen módosításaid vannak",
+    "unsavedBannerDesc": "Az aktív beállítások csak a Mentés gombra kattintva változnak."
+  },
+  "suggestions": {
+    "title": "AI javaslatok és jóváhagyási sor",
+    "subtitle": "Minden AI kinyerés függő vázlat marad, amíg át nem nézed, szerkeszted és kifejezetten jóvá nem hagyod. A determinisztikus M1 szabályok mindig elsőként futnak, nulla AI hívással.",
+    "humanInLoopBadge": "AI vázlat · emberi jóváhagyás szükséges",
+    "readOnlyBadge": "Csak olvasható",
+    "errorTitle": "Nem sikerült betölteni az AI javaslatokat",
+    "errorDescription": "Próbáld újra betölteni a munkaterület AI javaslati sorát.",
+    "emptyTitle": "Nincs a szűrőknek megfelelő AI vázlat",
+    "emptyDescription": "Futtass opcionális AI OCR vázlatot egy blokkon, vagy kérj kategóriajavaslatot, ha a privát AI hozzájárulásod be van kapcsolva.",
+    "modulePartialNotice": "Egy vagy több opcionális modul (Blokkok és számlák vagy AI asszisztens) ki van kapcsolva. A vázlatokat megtekintheted, de a kikapcsolt modulokhoz a jóváhagyás zárolva van.",
+    "untitledReceipt": "Blokk OCR vázlat",
+    "bankPdfTitle": "Banki PDF kivonat előnézet ({{count}} sor)",
+    "expiresAt": "Lejár: {{date}}",
+    "optInBanner": {
+      "offTitle": "Az AI javaslatok alapértelmezés szerint kikapcsoltak (nulla kimenő forgalom)",
+      "offDescription": "A Tresorium 100%-ban működik AI nélkül is. Vázlatok generálásához engedélyezd a célonkénti hozzájárulást, és állítsd be a BYOK szolgáltatódat vagy a helyi üzemeltetői motort.",
+      "configureCta": "AI és hozzájárulás beállítása",
+      "activeLabel": "Privát AI hozzájárulás:",
+      "on": "BE",
+      "off": "KI",
+      "partialOffTitle": "Az automatikus dokumentum- és kategóriajavaslatok ki vannak kapcsolva",
+      "partialOffDescription": "Az AI csevegés aktív marad, de a blokk-OCR, a kategóriajavaslatok és a PDF-kivonat-előnézetek hozzájárulása ki van kapcsolva. Kapcsold be a kívánt hozzájárulásokat az AI beállításokban, hogy vázlatok jelenjenek meg ebben a sorban."
+    },
+    "badges": {
+      "aiDraftRequiresApproval": "AI javaslat (vázlat — jóváhagyás szükséges)"
+    },
+    "kinds": {
+      "receipt_ocr": "Blokk OCR",
+      "category_suggestion": "Kategóriajavaslat",
+      "bank_pdf_preview": "Banki PDF előnézet"
+    },
+    "kindDescriptions": {
+      "receipt_ocr": "Szerkeszd a kereskedőt, dátumot, végösszeget és tételsorokat a dokumentumba mentés előtt. Semmi sem kapcsolódik vagy könyvelődik automatikusan.",
+      "category_suggestion": "Csak akkor javasolt, ha egyetlen determinisztikus szabály sem illeszkedett. Jóváhagyás előtt válassz vagy erősíts meg azonos hatókörű kategóriát.",
+      "bank_pdf_preview": "PDF bankkivonatból kinyert szerkeszthető előnézeti sorok. A jóváhagyás csak az előnézeti sorokat erősíti meg, soha nem könyvel tranzakciót automatikusan."
+    },
+    "statuses": {
+      "pending": "Jóváhagyásra vár",
+      "approved": "Jóváhagyva",
+      "rejected": "Elutasítva",
+      "expired": "Lejárt"
+    },
+    "providers": {
+      "cloud_byok": "Felhős BYOK",
+      "local_operator": "Helyi üzemeltetői"
+    },
+    "filters": {
+      "statusLabel": "Vázlat állapota",
+      "allStatuses": "Minden állapot",
+      "kindLabel": "Javaslat típusa",
+      "allKinds": "Minden típus",
+      "documentScoped": "Dokumentumra szűrve",
+      "clearDocument": "Összes dokumentum"
+    },
+    "receipt": {
+      "vendorLabel": "Kereskedő / Eladó",
+      "vendorPlaceholder": "pl. Gyógyszertár, Szupermarket",
+      "dayLabel": "Blokk dátuma",
+      "totalLabel": "Végösszeg",
+      "currencyLabel": "Pénznem",
+      "itemsHeading": "Kinyert tételsorok ({{count}})",
+      "addItem": "Tétel hozzáadása",
+      "noItems": "Nem lett kinyerve tételsor. Jóváhagyhatod csak a metaadatokat, vagy hozzáadhatsz tételeket kézzel.",
+      "itemLabel": "Tétel neve",
+      "itemAmount": "Összeg",
+      "itemCategory": "Kategória",
+      "noCategory": "Nincs kategória",
+      "removeItem": "Tétel törlése",
+      "sumMismatchHint": "A tételsorok összegének ({{itemsSum}}) mentés előtt egyeznie kell a blokk végösszegével.",
+      "suggestedHints": "{{count}} egyező könyvelt tranzakciójelölt található (csak tájékoztató).",
+      "suggestedHintsNote": "A jelöltek soha nem kapcsolódnak automatikusan — ellenőrizd és kapcsold őket a blokk adatlapján.",
+      "applySplitsLabel": "Tételsorok alkalmazása bontásként a kapcsolt tranzakción is (számlaegyenleg változtatása nélkül)"
+    },
+    "category": {
+      "rationaleLabel": "Modell indoklása",
+      "selectLabel": "Jóváhagyáskor hozzárendelendő kategória"
+    },
+    "bankPdf": {
+      "noAutoPostNote": "A jóváhagyás ezeket a szerkeszthető előnézeti sorokat erősíti meg kézi importhoz — nulla főkönyvi tranzakció könyvelődik automatikusan.",
+      "emptyRows": "Nem lettek kinyerve kivonatsorok.",
+      "bookedOn": "Könyvelési dátum",
+      "amount": "Összeg",
+      "payee": "Partner",
+      "memo": "Közlemény / megjegyzés",
+      "removeRow": "Sor törlése",
+      "openImport": "Kivonat import megnyitása"
+    },
+    "actions": {
+      "refresh": "Frissítés",
+      "openAiSettings": "AI és hozzájárulás",
+      "openSetup": "Munkaterület",
+      "openDocument": "Dokumentum megnyitása",
+      "reject": "Vázlat elutasítása",
+      "approveAndSave": "Jóváhagyás és mentés",
+      "saving": "Mentés…",
+      "openAssistantQueue": "Treso műveletek",
+      "showAllDrafts": "Összes állapot mutatása",
+      "addReceiptCta": "Blokk hozzáadása",
+      "openTransactionsCta": "Tranzakciók megnyitása"
+    },
+    "notices": {
+      "approved": "AI vázlat jóváhagyva és a módosítások mentve.",
+      "bankPdfApproved": "Banki PDF előnézeti sorok jóváhagyva kézi importhoz (nulla tranzakció könyvelődött automatikusan).",
+      "rejected": "AI vázlat elutasítva, az adataid változatlanok maradtak."
+    },
+    "errors": {
+      "cardSecretForbidden": "Kártyaszám (PAN), CVV/CVC és PIN megadása szigorúan tilos.",
+      "draftExpired": "Ez az AI vázlat lejárt. Készíts új vázlatot, ha még szükséges.",
+      "alreadyDecided": "Ezt az AI vázlatot már jóváhagyták vagy elutasították.",
+      "settlementManaged": "Elszámolás által kezelt dokumentumok nem módosíthatók AI OCR vázlattal.",
+      "splitCategoryConflict": "Ennek a tranzakciónak már vannak bontásai, ezért nem kaphat egyetlen kategóriát.",
+      "transferCategoryForbidden": "Jóváhagyott belső átvezetéshez nem rendelhető kategória.",
+      "moduleDisabled": "Jóváhagyás előtt kapcsold be a szükséges modult a Munkaterület beállításaiban.",
+      "invalidDraft": "A vázlat értékei elbuktak a szigorú ellenőrzésen (ellenőrizd az összegeket, dátumokat és kategóriákat).",
+      "invalidCategory": "Válassz aktív, pontosan azonos hatókörbe tartozó kategóriát.",
+      "itemLabelRequired": "Minden blokktételnek nem üres megnevezéssel kell rendelkeznie.",
+      "invalidAmount": "Adj meg érvényes tizedes összeget a pénznem pontosságával.",
+      "sumMismatch": "A tételsorok összegének jóváhagyás előtt egyeznie kell a blokk végösszegével.",
+      "forbidden": "A munkaterületi szerepköröd nem engedi az AI vázlatok jóváhagyását vagy elutasítását.",
+      "generic": "Nem sikerült feldolgozni az AI vázlatot. Ellenőrizd a mezőket és próbáld újra."
+    },
+    "emptyQueueTitle": "A javaslati sor üres"
+  },
+  "assistant": {
+    "loadErrorTitle": "Nem sikerült betölteni az asszisztens felületét",
+    "loadErrorDescription": "Ellenőrizd a kapcsolatod és próbáld újra.",
+    "retry": "Újra",
+    "eyebrow": "Csak olvasható eszközök · 1 kattintásos javaslatok · Beépített MCP",
+    "title": "AI asszisztens és nyílt képességek",
+    "subtitle": "Tegyél fel kérdéseket az aktív nézeted determinisztikus legkisebb pénzegységű számításaira alapozva. Az asszisztens közvetlenül nem módosíthat számlákat, tranzakciókat, költségvetéseket, szabályokat vagy célokat.",
+    "viewBadge": "Aktív nézet: {{view}}",
+    "moduleDisabledTitle": "Az AI asszisztens modul ki van kapcsolva",
+    "moduleDisabledDescription": "Kapcsold be az AI asszisztens és MCP modult a Munkaterület beállításaiban lekérdezésekhez, javaslatok áttekintéséhez vagy külső MCP kliensek csatlakoztatásához. Kikapcsolva nulla AI kérés történik.",
+    "openSetup": "Munkaterület beállításai",
+    "optInRequiredTitle": "Az AI asszisztenshez kifejezett hozzájárulás szükséges",
+    "optInRequiredDescription": "Az AI hívások szigorúan tiltottak, amíg nem választasz szolgáltatót (felhős BYOK vagy helyi üzemeltetői Ollama) és nem engedélyezed az AI asszisztens hozzájárulást az AI és hozzájárulás beállításokban. Nulla kérés történt.",
+    "localUnavailableTitle": "A helyi AI motor nincs beállítva ezen a szerveren",
+    "localUnavailableDescription": "A profilod a Helyi üzemeltetői motorra van állítva, amely jelenleg nem elérhető. A Tresorium soha nem vált át csendben felhős API-ra — válassz más szolgáltatót, vagy kérdezd meg a szerver üzemeltetőjét.",
+    "openAiSettings": "AI és hozzájárulás megnyitása",
+    "providerBadgeLocal": "Helyi üzemeltetői · {{model}}",
+    "providerBadgeCloud": "Felhős BYOK · {{model}}",
+    "providerBadgeOff": "AI kikapcsolva",
+    "skillsTitle": "Nyílt Agent Skills (SKILL.md)",
+    "skillsDescription": "Áttekinthető elemzési forgatókönyvek a Tresorium részeként. Minden képesség kizárólag engedélyezett determinisztikus eszközöket használ, külső hívások nélkül.",
+    "skillGeneral": "Általános kérdés",
+    "skillGeneralDescription": "Kérdezz szabadon a munkaterülethez engedélyezett legfeljebb {{count}} determinisztikus, csak olvasható pénzügyi eszközzel.",
+    "skillToolsLabel": "Engedélyezett eszközök",
+    "skillSelectedBadge": "Kiválasztva",
+    "skillCatalog": {
+      "subscription-audit": {
+        "title": "Előfizetés-audit",
+        "description": "Vizsgáld át az aktív ismétlődő előfizetéseket fizetési mód szerint, számold ki az éves költséget, és készíts opcionális költségvetési vagy szabályjavaslatokat."
+      },
+      "monthly-review": {
+        "title": "Havi áttekintés",
+        "description": "Összegezd a havi bevételt, kiadásokat, kategóriabontást, költségvetés állását és kapcsolódó blokkokat opcionális szabály- vagy költségvetési javaslatokkal."
+      },
+      "lifestyle-creep": {
+        "title": "Életszínvonal-infláció ellenőrzése",
+        "description": "Vesd össze a közelmúltbeli költéseket egy korábbi bázissal, vizsgáld az előfizetések elcsúszását és költségvetési nyomását, és készíts korlát- vagy megtakarítási javaslatot."
+      },
+      "big-purchase": {
+        "title": "Nagyobb vásárlás szimulátor",
+        "description": "Szimulálj egy tervezett nagyobb vásárlást a determinisztikus cashflow-előrejelzésen, és opcionálisan javasolj megtakarítási borítékcélt."
+      },
+      "debt-payoff": {
+        "title": "Adósságtörlesztési tervező",
+        "description": "Hasonlítsd össze a determinisztikus lavina és hógolyó törlesztési ütemterveket felszabaduló törlesztők automatikus átgörgetésével a látható hiteleken."
+      },
+      "pl-ike-ikze-year-end": {
+        "title": "PL IKE / IKZE év végi limitellenőrzés",
+        "description": "Értékeld a lengyel IKE, IKZE, OIPE, PPE és PPK fennmaradó éves befizetési kereteit, és nézd át a tervezett PIT-38 adókitettséget csak olvasható eszközökkel."
+      },
+      "pl-mortgage-vs-edo": {
+        "title": "PL jelzálog-előtörlesztés vs. EDO kötvény",
+        "description": "Vesd össze a determinisztikus jelzálog-előtörlesztési kamatmegtakarítást a szimulált 10 éves inflációkövető lengyel EDO állampapírokkal és a 19%-os Belka-adó hatásával."
+      },
+      "vehicle-tco": {
+        "title": "Jármű teljes fenntartási költsége (TCO)",
+        "description": "Elemezd a valódi járműfenntartási költséget a pénzkiáramlás, üzemeltetési költségek, finanszírozási kamat, értékváltozás, gazdasági TCO és kilométerköltség szétválasztásával."
+      },
+      "rental-performance": {
+        "title": "Bérbeadott ingatlan teljesítménye",
+        "description": "Értékeld a bérbeadott ingatlan nettó működési jövedelmét, finanszírozás utáni cashflow-ját, ROI-ját, tőkearányos készpénzhozamát, XIRR-jét, tőketörlesztését és értékváltozását."
+      },
+      "contribution-rebalance": {
+        "title": "Befizetéses egyensúlyozási tervező",
+        "description": "Számolj ki pontos, csak vételi elosztást egy új portfólió-befizetéshez célsúlyok, kötésegységek és brókerdíjak figyelembevételével eladás nélkül."
+      },
+      "financial-independence": {
+        "title": "Pénzügyi függetlenség (FIRE) szimulátor",
+        "description": "Modellezd a pénzügyi függetlenségi céltőkét, fedezettségi arányt, várható célévet, szükséges havi többletmegtakarítást, likviditási hidat és reálvagyon-pályát."
+      },
+      "pl-oki-year-end": {
+        "title": "PL OKI év végi áttekintés",
+        "description": "Tekintsd át a lengyel OKI éves megtakarítási és befektetési limiteket, eszközérték-adó előrejelzést, külföldi forrásadókat, egyeztetési eltéréseket és a PIT-38 elkülönítést."
+      },
+      "contract-deadlines": {
+        "title": "Szerződéses felmondási és megújítási áttekintés",
+        "description": "Tekintsd át a közelgő szerződéses felmondási ablakokat, végső lemondási határidőket, megújítási költségeket és a háztartási cashflow-ra gyakorolt hatásukat."
+      },
+      "accountant-checklist": {
+        "title": "Könyvelői számlateljességi ellenőrzés",
+        "description": "Ellenőrizd a vállalkozási munkaterület likviditását, a kifizetetlen ZUS/PIT/VAT tartalékokat és a jóváhagyásra váró számlák számát kézi könyvelői átadás előtt."
+      },
+      "receipt-intake": {
+        "title": "Receipt intake & companion actions",
+        "description": "Inspect a staged receipt or invoice, match accounts, categories, and assets, and draft optional split, loan, or cost proposals."
+      },
+      "quick-ledger-entry": {
+        "title": "Quick ledger entry & edit",
+        "description": "Look up visible accounts, categories, and recent transactions, then prepare a draft proposal to add or update an entry."
+      },
+      "inbox-triage": {
+        "title": "Inbox notification triage",
+        "description": "Review pending private inbox events, match them with visible accounts and categories, and draft booking proposals for approval."
+      },
+      "wealth-valuation-checkup": {
+        "title": "Wealth valuation checkup",
+        "description": "Inspect FX, gold, portfolio, and asset valuations for staleness and draft free quote refreshes or manual valuation updates."
+      },
+      "household-split-helper": {
+        "title": "Household & shared split helper",
+        "description": "Inspect visible accounts, shared transactions, personal loans, and subscriptions to draft settlements, IOUs, or split subscriptions."
+      },
+      "workspace-setup-coach": {
+        "title": "Workspace setup coach",
+        "description": "Review enabled workspace modules and help workspace owners draft safe proposals to enable or disable optional domain modules."
+      }
+    },
+    "skillStarterPrompts": {
+      "subscription-audit": "Vizsgáld át az összes ismétlődő előfizetést kártyánként, és emeld ki az átfedő vagy drága csomagokat.",
+      "monthly-review": "Készíts determinisztikus havi költési és költségvetési áttekintést az aktuális hónapra.",
+      "lifestyle-creep": "Hasonlítsd össze a legutóbbi költési kategóriáimat és ismétlődő vállalásaimat az életszínvonal-infláció kiszűréséhez.",
+      "big-purchase": "Modellezz egy nagyobb közelgő vásárlást a 6 havi cashflow-előrejelzésben, és ellenőrizd, hogy pozitív marad-e az egyenleg.",
+      "debt-payoff": "Hasonlítsd össze a lavina és a hógolyó törlesztési ütemterveket az aktív hiteleimen havi extra előtörlesztéssel.",
+      "pl-ike-ikze-year-end": "Ellenőrizd az idei fennmaradó lengyel IKE, IKZE, OIPE, PPE és PPK limitjeimet, és foglald össze a tervezett PIT-38 kitettséget.",
+      "pl-mortgage-vs-edo": "Vesd össze a jelzálog-előtörlesztés megtakarítását a 10 éves inflációkövető lengyel EDO állampapírokkal a 19%-os Belka-adó után.",
+      "vehicle-tco": "Mennyibe kerül valójában a járművem pénzkiáramlásban, gazdasági TCO-ban és kilométerenként ebben az időszakban?",
+      "rental-performance": "Megéri még a bérbeadott ingatlanom, ha szétválasztjuk az üzemeltetési költségeket, finanszírozást, CAPEX-et, adókat és értékváltozást?",
+      "contribution-rebalance": "Hogyan osszam szét a következő portfólió-befizetésemet a célsúlyaim között diszkrét egységekkel és díjakkal eladás nélkül?",
+      "financial-independence": "Mikor érhetem el a pénzügyi függetlenséget a jelenlegi feltételezéseimmel, és mekkora likviditási hídra van szükségem?",
+      "pl-oki-year-end": "Készíts év végi lengyel OKI áttekintést a limitekről, eszközérték-adóról, külföldi forrásadóról és egyeztetési eltérésekről.",
+      "contract-deadlines": "Mely szerződéses felmondási ablakok és lemondási határidők közelednek, és hogyan hatnak a megújítások a cashflow-ra?",
+      "accountant-checklist": "Minden vállalkozási számlám jóvá van hagyva a könyvelőmnek, és fedezve vannak a ZUS, PIT és VAT tartalékok erre az időszakra?",
+      "receipt-intake": "Review my latest staged receipt and prepare a matching expense, asset cost, or shared split proposal.",
+      "quick-ledger-entry": "Help me draft a new transaction or update an existing uncategorized entry in my ledger.",
+      "inbox-triage": "Review my pending inbox notifications and draft booking proposals with matching accounts and categories.",
+      "wealth-valuation-checkup": "Check which asset valuations or market quotes are stale and draft a free refresh or manual valuation update.",
+      "household-split-helper": "Review recent shared expenses and subscriptions, and draft a household settlement or personal loan split proposal.",
+      "workspace-setup-coach": "Review which workspace modules are enabled and suggest safe optional modules I might enable or turn off."
+    },
+    "composerTitle": "Kérdezd az asszisztenst",
+    "composerDescription": "Minden végösszeget a Tresorium determinisztikusan, legkisebb pénzegységben számol ki. A tranzakciós szövegek nem megbízható adatként kezeltek, így prompt injekció nem indíthat írást.",
+    "promptLabel": "Pénzügyi kérdésed",
+    "promptPlaceholder": "pl. Mennyit költök havonta streaming előfizetésekre kártyánként, és mi történik a 6 havi egyenlegemmel, ha jövő hónapban 2000 PLN-t költök?",
+    "submitButton": "Kérdezés",
+    "submittingButton": "Determinisztikus elemzés…",
+    "clearSkill": "Képesség törlése",
+    "safetyNote": "Nulla közvetlen adatbázis-írás · store=false · Soha ne illessz be kártyaszámot (PAN), CVV-t vagy PIN-t.",
+    "answerTitle": "Asszisztens válasza",
+    "answerMeta": "{{provider}} · {{model}} · Nézet: {{view}}",
+    "answerUntrustedReminder": "Minden javasolt módosítás jóváhagyása előtt ellenőrizd az ajánlásokat.",
+    "toolCitationsTitle": "Futtatott determinisztikus eszközök ({{count}})",
+    "toolCitationReadonly": "Csak olvasható",
+    "toolCitationProposal": "Vázlatjavaslat",
+    "toolCitationError": "Blokkolva / hiba",
+    "proposalsCreatedBanner": "{{count}} függő javaslat készült alább — ellenőrizd és hagyd jóvá 1 kattintással.",
+    "proposalsTitle": "Függő javaslatok (1 kattintásos jóváhagyás)",
+    "proposalsDescription": "Az asszisztens csak átmeneti vázlatjavaslatokat hozhat létre (TTL <= 7 nap). Semmi sem változik a főkönyvedben, szabályaidban, költségvetésedben vagy céljaidban kifejezett jóváhagyásod nélkül.",
+    "proposalsEmptyTitle": "Még nincs javaslat",
+    "proposalsEmptyDescription": "Amikor az asszisztens új kategorizálási szabályt, költségvetési keretet vagy megtakarítási célt javasol, a vázlat itt jelenik meg 1 kattintásos ellenőrzésre.",
+    "viewerReadOnlyNote": "A munkaterületi szerepköröd Megtekintő (csak olvasható). Csak Tulajdonosok és Tagok hagyhatnak jóvá vagy utasíthatnak el javaslatokat.",
+    "proposalKinds": {
+      "propose_rule": "Szabályjavaslat",
+      "propose_budget": "Költségvetési javaslat",
+      "propose_goal": "Megtakarítási céljavaslat",
+      "propose_transaction": "Transaction proposal",
+      "propose_transaction_update": "Transaction update",
+      "propose_receipt_commit": "Receipt commit",
+      "propose_refresh_free_quotes": "Free quote refresh",
+      "propose_account": "Account proposal",
+      "propose_account_archive": "Archive / restore account",
+      "propose_category": "Category proposal",
+      "propose_tag": "Tag proposal",
+      "propose_subscription": "Subscription proposal",
+      "propose_subscription_update": "Subscription update",
+      "propose_contract": "Contract proposal",
+      "propose_contract_update": "Contract update",
+      "propose_project": "Project proposal",
+      "propose_personal_loan": "Personal loan / split proposal",
+      "propose_household_settlement": "Household settlement share",
+      "propose_inbox_book": "Inbox item booking",
+      "propose_manual_valuation": "Manual valuation",
+      "propose_crypto_holding": "Crypto holding proposal",
+      "propose_metal_holding": "Precious metal holding",
+      "propose_bond_lot": "Treasury bond lot",
+      "propose_portfolio_trade": "Portfolio trade",
+      "propose_property_asset": "Property / vehicle asset",
+      "propose_asset_cost": "Asset cost allocation",
+      "propose_business_cost": "Business cost allocation",
+      "propose_budget_update": "Budget update",
+      "propose_goal_update": "Goal update",
+      "propose_rule_update": "Rule update",
+      "propose_workspace_modules": "Workspace module change"
+    },
+    "proposalStatus": {
+      "pending": "Jóváhagyásra vár",
+      "approved": "Jóváhagyva",
+      "rejected": "Elutasítva",
+      "expired": "Lejárt",
+      "applying": "Applying…"
+    },
+    "proposalFields": {
+      "rationale": "Indoklás",
+      "scope": "Hatókör",
+      "scopePrivate": "Privát",
+      "scopeShared": "Közös",
+      "pattern": "Minta",
+      "matchField": "Egyezési mező",
+      "priority": "Prioritás",
+      "categoryId": "Kategória ID",
+      "limit": "Havi limit",
+      "month": "Kezdő hónap",
+      "goalName": "Cél neve",
+      "target": "Célösszeg",
+      "targetDate": "Céldátum",
+      "notes": "Megjegyzés",
+      "expiresAt": "Lejár: {{time}}",
+      "appliedResource": "Alkalmazott erőforrás ID: {{id}}",
+      "matchFieldValues": {
+        "payee": "Partner",
+        "title": "Megnevezés",
+        "both": "Partner és megnevezés"
+      }
+    },
+    "approveButton": "Jóváhagyás és alkalmazás",
+    "approvingButton": "Alkalmazás…",
+    "rejectButton": "Elutasítás",
+    "rejectingButton": "Elutasítás…",
+    "refreshProposals": "Frissítés",
+    "mcpTitle": "Beépített csak olvasható MCP szerver",
+    "mcpDescription": "Csatlakoztass külső AI ügynököket (Claude Desktop, Cursor, OpenAI Agents) Streamable HTTP-n keresztül, hatókörhöz kötött PAT tokennel. Szigorúan csak olvasható — egyetlen módosító vagy javaslatkészítő eszköz sincs kitéve.",
+    "mcpEndpointLabel": "Streamable HTTP végpont",
+    "mcpCopyEndpoint": "URL másolása",
+    "mcpCopiedEndpoint": "Másolva",
+    "mcpAuthRequirement": "Kötelező fejléc: Authorization: Bearer <PAT> read:finance jogosultsággal (a süti munkamenetek elutasításra kerülnek; minden hívás naplózott).",
+    "mcpToolsHeading": "Csak olvasható eszközkatalógus (aktív munkaterületi modulokra és országra szűrve, max. {{count}})",
+    "mcpCreatePatButton": "read:finance tokenek kezelése a Biztonságnál",
+    "feedback": {
+      "approved": "Javaslat jóváhagyva és alkalmazva a munkaterületen.",
+      "rejected": "Javaslat elutasítva, az adataid változatlanok maradtak."
+    },
+    "errors": {
+      "cardSecretForbidden": "Kártyaszám (PAN), CVV/CVC és PIN megadása szigorúan tilos.",
+      "moduleDisabled": "Előbb kapcsold be az AI asszisztens modult a Munkaterület beállításaiban.",
+      "consentRequired": "Előbb engedélyezd az AI asszisztens hozzájárulást az AI és hozzájárulás beállításokban.",
+      "localUnavailable": "A helyi üzemeltetői AI motor nincs beállítva ezen a szerveren.",
+      "proposalExpired": "Ez a javaslat lejárt, és már nem alkalmazható.",
+      "alreadyDecided": "Ezt a javaslatot már jóváhagyták vagy elutasították.",
+      "forbidden": "A munkaterületi szerepköröd nem engedi ezt a műveletet.",
+      "queryFailed": "Nem sikerült teljesíteni az asszisztens lekérdezését. Ellenőrizd az AI szolgáltató beállításait és próbáld újra.",
+      "decisionFailed": "Nem sikerült frissíteni a javaslatot. Frissíts és próbáld újra."
+    },
+    "openLocalTreso": "Helyi Treso megnyitása (AI nélkül)",
+    "disabledSkillsHint": "AI bekapcsolása után elérhető ({{count}} képesség)",
+    "mcpAdvancedTitle": "Haladóknak (MCP)",
+    "mcpExpandToggle": "MCP részletek",
+    "mcpCollapseToggle": "MCP elrejtése",
+    "reviewInQueueBelow": "Áttekintés lent",
+    "openSuggestionsQueue": "Dokumentum- és kategóriavázlatok",
+    "proposalsHistoryTitle": "Javaslatok előzményei ({{count}})",
+    "proposalsHistoryShow": "Előzmények megjelenítése",
+    "proposalsHistoryHide": "Előzmények elrejtése",
+    "skillOperationalBadge": "Action"
+  },
+  "tresoChat": {
+    "modeBBadge": "AI csevegés",
+    "modeBSubtitle": "Pénzügyi elemző · ideiglenes munkamenet memóriában",
+    "tabChat": "AI csevegés",
+    "tabGuide": "Útmutató",
+    "expandFullView": "Teljes asszisztens nézet megnyitása",
+    "clearConversation": "Csevegés törlése",
+    "privacyShieldButton": "Mi kerül elküldésre?",
+    "privacyShieldTitle": "Mi hagyja el most a Tresoriumot?",
+    "privacyShieldRecipient": "Aktív címzett: {{host}}",
+    "privacyShieldScope": "Csak a kérdésed, legfeljebb 6 memóriában lévő forduló és a válaszhoz szükséges pontos számok kerülnek elküldésre. A kártyaszámok és jelszavak tiltottak.",
+    "privacyShieldEphemeralNote": "Ez a beszélgetés csak memóriában létezik — nem mentődik adatbázisba vagy böngészőbe, és kijelentkezéskor, munkaterület-/nézetváltáskor, szolgáltatóváltáskor vagy offline módban azonnal törlődik.",
+    "privacyShieldDisableAi": "AI kikapcsolása",
+    "privacyShieldDisablingAi": "Kikapcsolás…",
+    "privacyShieldTechSummary": "Technikai biztonsági részletek",
+    "privacyShieldTechBody": "A kérések a Tresorium rögzített HTTPS-csatornáján haladnak (DNS/TLS ellenőrzés, átirányítás nélkül, store=false). Az eszközök csak olvashatók.",
+    "contextScreenLabel": "Képernyő: {{screen}}",
+    "topicsHeading": "Ajánlott témák",
+    "topicsShowAll": "Összes téma ({{count}})",
+    "topicsShowLess": "Kevesebb",
+    "emptyGreetingTitle": "Kérdezd Tresót a számaidról",
+    "emptyGreetingBody": "Válassz fenti témát vagy kérdezz természetes nyelven. Minden összeg az aktív nézet pontos számításaiból származik.",
+    "composerPlaceholder": "Kérdezz kiadásokról, előfizetésekről, keretekről vagy előrejelzésről…",
+    "sendButton": "Küldés",
+    "citationsSummary": "Ellenőrzött pontos eszközök ({{count}})",
+    "inFlightError": "Treso még az előző üzeneteden dolgozik. Várj egy pillanatot.",
+    "offlineClearedNotice": "Megszakadt a kapcsolat — a beszélgetés adatvédelmi okokból törlődött a memóriából.",
+    "providerPills": {
+      "anthropic": "Claude · felhő",
+      "openai": "GPT · felhő",
+      "gemini": "Gemini · felhő",
+      "openai_compatible": "Egyéni szerver · felhő",
+      "local_operator": "Ollama · helyi"
+    },
+    "thinkingStages": {
+      "stage1": "Tranzakcióid ellenőrzése…",
+      "stage2": "Költségkeretek és kategóriák összehasonlítása…",
+      "stage3": "Összegzés készítése…"
+    },
+    "receiptAttachedUserMessage": "Attached receipt: {{filename}}",
+    "receiptStagedAssistantMessage": "Receipt staged safely. Review the fields below and confirm how to save it.",
+    "receiptWithPromptPlaceholder": "Optional note for Treso about this receipt (or press Send to review)…",
+    "multiProposalHeading": "Javasolt módosítások ({{count}})",
+    "multiProposalReview": "Áttekintés",
+    "multiProposalCollapse": "Összecsukás",
+    "multiProposalMaskedItem": "#{{index}} javaslat (összeg rejtve)",
+    "multiProposalStatusPending": "Függőben",
+    "multiProposalStatusApproved": "Jóváhagyva",
+    "multiProposalStatusRejected": "Elutasítva",
+    "multiProposalStatusExpired": "Lejárt",
+    "privacyShieldAttachmentsNote": "A csatolt blokkok helyben titkosítva tárolódnak; a kép csak akkor kerül az AI-szolgáltatóhoz, ha az OCR hozzájárulás aktív és a csak helyi mód ki van kapcsolva.",
+    "privacyShieldRevokeDetail": "Az Összes AI kikapcsolása azonnal visszavon minden AI hozzájárulást (chat, OCR, kategóriák, PDF). A mentett API-kulcs az AI-beállításokban törölhető.",
+    "privacyShieldMaskNote": "Az összegek elrejtése a képernyőt védi. Nem módosítja az AI hozzájárulásait.",
+    "partialProposalFailure": "{{saved}} javaslat mentve · {{failed}} nem készíthető elő. Ellenőrizd a hiányzó adatokat, vagy próbáld újra.",
+    "allProposalsFailed": "Nem sikerült előkészíteni {{failed}} javaslatot — nem történt mentés."
+  },
+  "tresoProposal": {
+    "affectedCount": "{{count}} látható tranzakcióra illeszkedik ebben a nézetben",
+    "approveAction": "Jóváhagyás",
+    "editAction": "Szerkesztés",
+    "rejectAction": "Elutasítás",
+    "approvedTitle": "Jóváhagyva és alkalmazva — nézet frissítve",
+    "rejectedTitle": "Elutasítva változtatás nélkül",
+    "editingHintBanner": "Előre kitöltve Treso javaslatából. Mentéskor a függő javaslat lezárul.",
+    "categoryLabel": "Kategória"
+  },
+  "tresoAction": {
+    "deterministicImpactLabel": "Exact change preview",
+    "cautionBanner": "High-impact action — verify amounts, accounts, and scope carefully before confirming.",
+    "confirmAction": "Confirm",
+    "reviewInApp": "Open view",
+    "conflictBanner": "This record was modified elsewhere while you were reviewing it. Refresh to load the latest version before trying again.",
+    "cooldownBanner": "Free quotes were refreshed recently. Wait {{seconds}} seconds and try again.",
+    "diffField": "Field",
+    "diffBefore": "Before",
+    "diffAfter": "After",
+    "pickAccount": "Select account",
+    "transactionKindLabel": "Entry type",
+    "fromAccountLabel": "From account",
+    "toAccountLabel": "To account",
+    "counterAmountLabel": "Destination amount",
+    "refreshHint": "Refreshes free NBP/ECB exchange rates, NBP gold price, and local Polish retail bond valuations.",
+    "refreshSummary": "Updated {{fx}} FX rates and {{bonds}} bond series.",
+    "txKinds": {
+      "expense": "Expense",
+      "income": "Income",
+      "transfer": "Transfer"
+    },
+    "receipt": {
+      "thumbnailAlt": "Staged receipt preview",
+      "ocrBadgeActive": "OCR extracted",
+      "ocrBadgeLocal": "Local staging",
+      "ocrFallbackNotice": "Automatic reading was unavailable — enter the amount manually or link this file to an existing bank transaction.",
+      "commitModeLabel": "How to save this receipt",
+      "modes": {
+        "create_transaction": "Expense + Archive",
+        "link_existing": "Link to transaction",
+        "archive_only": "Archive only"
+      },
+      "linkTransactionLabel": "Matching transaction",
+      "linkTransactionPlaceholder": "Choose a transaction to link",
+      "noCandidatesHint": "No recent unlinked transactions found in this scope — create a new expense or archive only.",
+      "docTypeLabel": "Document type",
+      "docTypes": {
+        "receipt": "Receipt",
+        "invoice": "Invoice",
+        "bill": "Bill"
+      },
+      "warrantyMonthsLabel": "Warranty (months)",
+      "warrantyPlaceholder": "e.g. 24"
+    },
+    "validation": {
+      "accountRequired": "Select an account matching the chosen scope.",
+      "counterAccountRequired": "Select a different destination account in the same scope.",
+      "amountRequired": "Enter a valid positive amount.",
+      "counterAmountRequired": "Enter a valid positive destination amount.",
+      "dateRequired": "Select a valid date.",
+      "categoryRequired": "Select a category matching the chosen scope.",
+      "patternRequired": "Enter a matching pattern.",
+      "nameRequired": "Enter a name.",
+      "linkTransactionRequired": "Choose a transaction to link this receipt to.",
+      "warrantyInvalid": "Enter a warranty duration between 0 and 240 months.",
+      "moduleRequired": "Keep at least one module to enable or disable.",
+      "splitAmountInvalid": "Az előfizetés összege nem kompatibilis a beállított költségmegosztással."
+    },
+    "errors": {
+      "scopeMismatch": "Selected account or category does not match the chosen scope. Pick a matching item and confirm again."
+    },
+    "modifiedBadge": "Jóváhagyás előtt módosítva",
+    "fieldModifiedTag": "módosítva",
+    "invalidDraftSummary": "Javítsd a kiemelt mezőket a pontos hatás újraszámításához és a jóváhagyáshoz.",
+    "applyingBanner": "A művelet mentése folyamatban van. Megszakadt kapcsolat esetén frissítse az állapotot.",
+    "applyingRefreshAction": "Állapot frissítése",
+    "fields": {
+      "name": "Name",
+      "kind": "Type",
+      "currency": "Currency",
+      "openingBalance": "Opening balance",
+      "color": "Color",
+      "cadence": "Cadence",
+      "nextDueOn": "Next due date",
+      "status": "Status",
+      "paymentMethod": "Payment method",
+      "noneSelected": "None",
+      "provider": "Provider",
+      "decision": "Decision",
+      "endsOn": "End date",
+      "renewalAmount": "Renewal amount",
+      "noticePeriod": "Notice period",
+      "noticeUnit": "Unit",
+      "autoRenew": "Auto-renew",
+      "budget": "Budget",
+      "party": "Person / counterparty",
+      "dueOn": "Due date",
+      "label": "Label",
+      "includeReceipt": "Include attached receipt",
+      "price": "Unit price",
+      "valuationDay": "Valuation date",
+      "quantityAtoms": "Quantity (base units)",
+      "costBasis": "Acquisition cost",
+      "form": "Form",
+      "units": "Units",
+      "weight": "Gross weight",
+      "weightUnit": "Weight unit",
+      "series": "Bond series",
+      "portfolio": "Portfolio",
+      "postCashMovement": "Post settlement cash movement",
+      "asset": "Asset",
+      "netAmount": "Net amount",
+      "vatAmount": "VAT amount",
+      "costCenter": "Cost center",
+      "period": "Period",
+      "rollover": "Carry over unused balance",
+      "fundingMode": "Funding mode",
+      "ruleEnabled": "Rule active",
+      "enableModules": "Modules to enable",
+      "disableModules": "Modules to disable",
+      "autoAddedParents": "Also enables required: {{modules}}",
+      "subscriptionSplitTitle": "Ismétlődő költségmegosztás",
+      "dueOffsetBadge": "Határidő +{{days}} n",
+      "autoAccrueOn": "Automatikus elszámolás",
+      "autoAccrueOff": "Kézi elszámolás",
+      "splitDisabled": "Megosztás kikapcsolva",
+      "ownShareBadge": "Saját részed: {{amount}}",
+      "shareToHousehold": "Közzététel a közös háztartási elszámolásokban is",
+      "shareToHouseholdWarning": "Figyelmeztetés: a jóváhagyás közzéteszi ezt a privát tranzakciót a közös háztartási főkönyvben minden tag számára.",
+      "shareLabelPlaceholder": "Opcionális megosztott elszámolási címke",
+      "forcePostNew": "Új tranzakcióként könyvelés kényszerítése (egyeztetés kihagyása)",
+      "matchTransactionDisclosure": "Egy meglévő egyező tranzakcióhoz kapcsolódik új létrehozása helyett.",
+      "unlinkTransaction": "Kapcsolat törlése"
+    },
+    "archiveActions": {
+      "archive": "Archive account",
+      "restore": "Restore account"
+    },
+    "accountKinds": {
+      "checking": "Checking",
+      "savings": "Savings",
+      "cash": "Cash",
+      "credit": "Credit card",
+      "payment": "Payment wallet",
+      "subaccount": "Sub-account"
+    },
+    "cadences": {
+      "weekly": "Weekly",
+      "monthly": "Monthly",
+      "quarterly": "Quarterly",
+      "yearly": "Yearly",
+      "custom": "Custom"
+    },
+    "subscriptionStatuses": {
+      "active": "Active",
+      "paused": "Paused",
+      "cancelled": "Cancelled"
+    },
+    "contractKinds": {
+      "life_insurance": "Life insurance",
+      "home_insurance": "Home insurance",
+      "auto_insurance": "Auto insurance",
+      "telecom": "Internet & telecom",
+      "utilities": "Utilities",
+      "lease": "Lease / rental",
+      "loyalty": "Membership",
+      "other": "Other"
+    },
+    "contractDecisions": {
+      "undecided": "Undecided",
+      "keep": "Keep",
+      "cancel": "Cancel",
+      "renewed": "Renewed"
+    },
+    "noticeUnits": {
+      "days": "Days",
+      "months": "Months",
+      "manual": "Manual date"
+    },
+    "projectStatuses": {
+      "planned": "Planned",
+      "active": "Active",
+      "completed": "Completed"
+    },
+    "loanKinds": {
+      "expense": "Shared expense",
+      "lent": "Lent",
+      "borrowed": "Borrowed"
+    },
+    "inboxActions": {
+      "book": "Book to ledger",
+      "dismiss": "Dismiss without booking"
+    },
+    "inboxDismissNote": "Marks the inbox notification dismissed with zero ledger entries.",
+    "metalForms": {
+      "coin": "Coin",
+      "bar": "Bar",
+      "other": "Other"
+    },
+    "propertyKinds": {
+      "real_estate": "Real estate",
+      "vehicle": "Vehicle"
+    },
+    "assetCostKinds": {
+      "fuel": "Fuel",
+      "charging": "EV charging",
+      "insurance": "Insurance",
+      "service": "Service",
+      "tires": "Tires",
+      "parking_tolls": "Parking & tolls",
+      "inspection": "Inspection",
+      "wash_other": "Wash & other",
+      "financing_fee": "Financing fee",
+      "utilities": "Utilities",
+      "admin_hoa": "HOA / admin",
+      "property_tax": "Property tax",
+      "maintenance": "Maintenance",
+      "renovation": "Renovation",
+      "capex": "Capital expenditure",
+      "other": "Other"
+    },
+    "goalFundingModes": {
+      "envelope": "Virtual envelope",
+      "dedicated_account": "Dedicated account"
+    },
+    "visibility": {
+      "private": "Privát",
+      "shared": "Közös"
+    }
+  },
+  "tresoWorkbench": {
+    "tabWorkbench": "Actions",
+    "commandPlaceholder": "48.20 Coffee · +5000 salary · spending…",
+    "commandSubmit": "Run local command",
+    "attachReceipt": "Attach receipt or PDF",
+    "scopeToggleLabel": "Switch scope between Mine and Ours",
+    "noAiToggle": "Csak helyben (AI nélkül)",
+    "stagingReceiptStatus": "Encrypting and preparing receipt…",
+    "receiptsDisabledNotice": "The Receipts & invoices module is turned off for this workspace. Enable it in Workspace setup to attach and archive receipts.",
+    "quickActionsHeading": "Quick actions & instant reports",
+    "zeroLlmBadge": "Helyi mód (AI nélkül)",
+    "localDraftRationale": "Prepared locally in Mode A — review fields and confirm to save.",
+    "transferTemplate": "transfer 100 ",
+    "defaultGoalName": "Savings goal",
+    "quickActions": {
+      "new_expense": "+ Expense",
+      "new_income": "+ Income",
+      "new_transfer": "+ Transfer",
+      "attach_receipt": "Receipt / PDF",
+      "new_budget": "+ Budget",
+      "new_goal": "+ Goal",
+      "refresh_free_quotes": "Refresh free quotes",
+      "report_spending": "Spending",
+      "report_budgets": "Budgets",
+      "report_forecast": "Forecast"
+    },
+    "reports": {
+      "get_spending_breakdown": "Spending summary",
+      "get_budget_status": "Budget progress",
+      "run_cashflow_forecast": "Cashflow forecast",
+      "get_subscriptions_by_card": "Recurring subscriptions",
+      "get_data_health": "Data health",
+      "generic": "Instant report"
+    },
+    "reportLabels": {
+      "expenses": "Expenses",
+      "income": "Income",
+      "net": "Net",
+      "noBudgets": "No active budgets in this view yet.",
+      "closingBalance": "Projected closing",
+      "lowestBalance": "Lowest point",
+      "forecastNegativeWarning": "Projected balance dips below zero during this horizon.",
+      "readySummary": "Report calculated locally from your ledger.",
+      "uncategorizedCategory": "Kategória nélkül"
+    },
+    "ambiguous": {
+      "defaultHint": "I could not match that phrase locally. Pick one of the quick actions below or connect optional AI for natural language.",
+      "accountNotFound": "No matching active account found in this currency and scope. Create an account or pick a quick action below.",
+      "transferAccountsNotFound": "Could not match two accounts in the same scope for this transfer. Try the transfer quick action below.",
+      "crossCurrencyTransfer": "Cross-currency transfers need the destination amount — open the transfer card below to fill both currencies.",
+      "categoryNotFound": "Could not match that category in this scope. Pick a quick action below.",
+      "ambiguousAccount": "Több számla is illeszkedik ebben a hatókörben. Adj meg pontosabb számlanevet vagy válassz kézzel.",
+      "ambiguousTransferAccounts": "Több számlapár is illeszkedik ehhez az átutaláshoz. Adj meg pontosabb számlaneveket.",
+      "ambiguousCategory": "Több kategória is illeszkedik ebben a hatókörben. Adj meg pontosabb kategórianevet."
+    },
+    "errors": {
+      "fileTooLarge": "File exceeds the 20 MB limit. Choose a smaller image or PDF.",
+      "unsupportedFile": "Unsupported file format. Attach a JPEG, PNG, WebP image, or PDF document.",
+      "generic": "Could not complete this local action. Please check your input and try again."
+    },
+    "targetVisibilityToggle": "Az új tételek mentése: {{scope}} (kattints a váltáshoz)",
+    "targetVisibilityReadonly": "Az új tételek mentése: {{scope}}",
+    "localOnlyReceiptBadge": "Csak helyben (0 AI OCR)",
+    "scopeMissing": {
+      "noAccountInScope": "Nincs aktív számla a kiválasztott hatókörben ({{scope}}). A hatókör nem vált automatikusan.",
+      "noTransferAccountsInScope": "Átutalás előkészítéséhez legalább 2 aktív számla szükséges a(z) {{scope}} hatókörben.",
+      "noCategoryInScope": "Nincs aktív kiadási kategória a kiválasztott hatókörben ({{scope}}). A hatókör nem vált automatikusan.",
+      "switchScopeCta": "Váltás erre a hatókörre: {{scope}}",
+      "openAccountsCta": "Számla hozzáadása",
+      "openRulesCta": "Kategória hozzáadása"
+    },
+    "quickForm": {
+      "title_new_expense": "Új kiadás",
+      "title_new_income": "Új bevétel",
+      "title_new_transfer": "Új átutalás",
+      "title_new_budget": "Új költségkeret",
+      "title_new_goal": "Új megtakarítási cél",
+      "hint": "Add meg a valódi összeget — a javaslat csak a „Javaslat előkészítése” gombra kattintás után jön létre.",
+      "amountLabel": "Összeg ({{currency}})",
+      "amountPlaceholder": "pl. 45,50",
+      "counterAmountLabel": "Célösszeg ({{currency}})",
+      "limitLabel": "Havi keret ({{currency}})",
+      "targetLabel": "Célösszeg ({{currency}})",
+      "accountLabel": "Számla",
+      "fromAccountLabel": "Forrásszámla",
+      "toAccountLabel": "Célszámla",
+      "categoryLabel": "Kategória",
+      "payeeLabel": "Partner vagy megjegyzés (opcionális)",
+      "payeePlaceholder": "pl. Élelmiszer, kávé, bérleti díj",
+      "goalNameLabel": "Cél neve",
+      "goalNamePlaceholder": "pl. Vésztartalék",
+      "dateLabel": "Dátum",
+      "submitAction": "Javaslat előkészítése",
+      "cancelAction": "Mégse",
+      "privacyBlockedHint": "Fedd fel az űrlapot az összeg megadásához adatvédelmi módban."
+    },
+    "securityScreenHelpHint": "Biztonsági képernyőn van — itt a helyi útmutató élvez elsőbbséget.",
+    "commandPlaceholderMasked": "Írj be egy parancsot (pl. kiadás, költségvetés, riport)…",
+    "showQuickActions": "Műveletek mutatása",
+    "hideQuickActions": "Műveletek elrejtése",
+    "receiptsDisabledMemberNotice": "The Receipts & invoices module is turned off for this workspace. Ask a workspace owner to enable it in Workspace setup.",
+    "enableReceiptsQuickProposal": "Prepare proposal to enable Receipts",
+    "enableReceiptsProposalTitle": "Enable Receipts & invoices module",
+    "enableReceiptsProposalRationale": "Owner requested enabling the Receipts & invoices module to attach and archive receipts in Treso.",
+    "enableReceiptsProposalChatMessage": "I prepared a workspace module proposal below. Confirm it to enable Receipts & invoices."
+  },
+  "tresoPrivacy": {
+    "maskedNotice": "Az Adatvédelmi mód elrejti az összegeket ezen a képernyőn.",
+    "revealAction": "Összegek megjelenítése",
+    "hideAction": "Elrejtés újra",
+    "confirmBlockedHint": "A jóváhagyáshoz előbb jelenítsd meg az összegeket ezen a kártyán.",
+    "receiptThumbnailHidden": "Dokumentum-előnézet elrejtve Adatvédelmi módban",
+    "chatMaskedPlaceholder": "Üzenet elrejtve Adatvédelmi módban",
+    "chatRevealAction": "Csevegés megjelenítése",
+    "chatHideAction": "Csevegés elrejtése",
+    "attachmentHidden": "Melléklet elrejtve",
+    "amountPlaceholderNeutral": "Összeg megadása"
+  },
+  "tresoGuide": {
+    "stripHeading": "Útmutató ehhez a képernyőhöz",
+    "openTopic": "Útmutató megnyitása",
+    "collapseStrip": "Útmutató sáv összecsukása",
+    "expandStrip": "Útmutató megjelenítése ehhez a képernyőhöz",
+    "focusedTopicBadge": "Kiválasztott téma",
+    "howItWorksButton": "Hogyan működik?",
+    "interactiveBadge": "Lépésről lépésre útmutató",
+    "loopbackCallbackWarning": "Ez a cím helyi fejlesztői környezetre mutat (localhost/127.0.0.1). Élesben a Tresorium példány nyilvános HTTPS címét használd.",
+    "copyFailedManualHint": "Az automatikus másolás sikertelen — jelöld ki a fenti szöveget és másold kézzel (Ctrl/Cmd+C).",
+    "copyTemplateLabel": "Másolható sablon",
+    "copyButton": "Másolás",
+    "stepsHeadingCount": "{{count}} beállítási lépés",
+    "variantsHeading": "Válassz változatot",
+    "statusMeaningsHeading": "Állapotok jelentése",
+    "sectionActiveSignals": "Most aktuális tippek",
+    "sectionForScreen": "Ehhez a nézethez",
+    "sectionInteractiveGuides": "Lépésről lépésre útmutatók",
+    "sectionRelated": "Kapcsolódó",
+    "sectionGeneral": "Általános",
+    "openInteractiveGuide": "Útmutató megnyitása",
+    "hiddenTipsHeading": "Elrejtett tippek ({{count}})",
+    "restoreSingleTip": "Visszaállítás",
+    "restoreScreenTips": "Visszaállítás ehhez a nézethez",
+    "dragHandleLabel": "Treso panel kibontása vagy összecsukása",
+    "moduleDisabledTitle": "Ez a modul jelenleg ki van kapcsolva",
+    "moduleDisabledBody": "Az opcionális modul kikapcsolása elrejti a nézetet adatok törlése nélkül. Bármikor visszakapcsolható a Beállításokban.",
+    "readOnlyFallbackNote": "Szerepköre Megtekintő (csak olvasható). Az útmutató biztonságos, írásmentes tippeket mutat."
+  }
+}

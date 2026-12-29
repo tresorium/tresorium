@@ -1,0 +1,56 @@
+{
+  "title": "Bezpieczny import wyciągu CSV",
+  "badge": "Lokalnie bez AI · Podgląd przed zapisem",
+  "summary": "Zaimportuj transakcje z banku bez ryzyka duplikatów. Tresorium najpierw buduje pełny podgląd, sprawdza daty i kwoty oraz pokazuje konflikty przed jakimkolwiek zapisem w księdze.",
+  "steps": {
+    "select_file": {
+      "title": "Wybierz docelowe konto i plik CSV",
+      "body": "Wskaż dokładnie jedno konto w wybranym zakresie (Moje albo Nasze) oraz pobierz plik CSV z historii banku w kodowaniu UTF-8 lub Windows-1250."
+    },
+    "mapping": {
+      "title": "Sprawdź mapowanie kolumn i separator",
+      "body": "Upewnij się, że kolumny daty, kwoty, waluty i odbiorcy zgadzają się z układem pliku. Przykładowy minimalny układ kolumn znajdziesz poniżej."
+    },
+    "preview": {
+      "title": "Uruchom podgląd importu",
+      "body": "Kliknij Podgląd — nic jeszcze nie trafia do księgi. Zobaczysz liczbę nowych wierszy, potencjalnych duplikatów oraz wierszy z błędami formatu."
+    },
+    "conflicts": {
+      "title": "Rozwiąż konflikty i błędne wiersze",
+      "body": "Dla każdego wykrytego duplikatu wybierz Pomijaj albo Zaimportuj mimo to. Wiersze z niepoprawną datą lub kwotą popraw w pliku albo pomiń."
+    },
+    "verify": {
+      "title": "Zatwierdź paczkę i zweryfikuj saldo",
+      "body": "Po zatwierdzeniu porównaj końcowe saldo konta w Tresorium z saldem w banku. Jeśli różni się o historię sprzed wyciągu, uzupełnij saldo otwarcia na ekranie Konta."
+    }
+  },
+  "copyBoxes": {
+    "csv_sample": {
+      "label": "Przykładowy minimalny plik CSV",
+      "hint": "Użyj tego układu, jeśli przygotowujesz własny arkusz przed wgraniem.",
+      "content": "date,amount,currency,payee,title\n2026-12-10,-42.50,PLN,Piekarnia,Pieczywo\n2026-12-11,4500.00,PLN,Pracodawca,Wynagrodzenie"
+    }
+  },
+  "conditionalWarnings": {
+    "conflicts": {
+      "title": "Wykryto potencjalne duplikaty w podglądzie",
+      "body": "Część wierszy pasuje do transakcji już obecnych w księdze. Przejrzyj listę konfliktów przed zatwierdzeniem, aby uniknąć podwójnego naliczenia wydatku."
+    },
+    "invalid_rows": {
+      "title": "Niektóre wiersze mają błąd formatu",
+      "body": "Sprawdź separator dziesiętny, format daty RRRR-MM-DD oraz walutę w podświetlonych wierszach — błędne rekordy nie zostaną zaimportowane po cichu."
+    }
+  },
+  "caveat": "Import CSV nigdy nie modyfikuje istniejących transakcji bez Twojej decyzji i zawsze zapisuje wyłącznie w zakresie wybranego konta.",
+  "primaryCtaLabel": "Przejdź do podglądu importu",
+  "keywords": [
+    "csv",
+    "import",
+    "wyciąg",
+    "bank",
+    "duplikaty",
+    "konflikty",
+    "mapowanie",
+    "kolumny"
+  ]
+}

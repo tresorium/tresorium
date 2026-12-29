@@ -1,0 +1,60 @@
+{
+  "title": "Egyéni vállalkozás (JDG): ZUS, PIT, VAT és költségek",
+  "badge": "Különálló vállalkozási munkaterület",
+  "summary": "Tarts világos határt a teljes vállalkozási pénzállomány és a havi ZUS, PIT és VAT tartalékok félretétele után valóban szabadon felhasználható pénz között.",
+  "steps": {
+    "workspace_month": {
+      "title": "Győződj meg róla, hogy vállalkozási munkaterületen vagy",
+      "body": "A vállalkozási eszközök szigorúan egy külön Vállalkozási munkaterületen futnak, így a számlák és adótartalékok elkülönülnek a háztartási költségvetéstől."
+    },
+    "profile_or_manual": {
+      "title": "Állítsd be az adóprofilodat vagy kézi tartalékokat",
+      "body": "Add meg az adózási formádat, VAT-státuszodat és járulék-alapértékeidet a Profil részben — vagy írd be a havi tartalékcélokat kézzel."
+    },
+    "invoices_costs": {
+      "title": "Rögzítsd a bevételi számlákat és erősítsd meg a költségeket",
+      "body": "Csatold a bejövő költségszámlákat a Költségek fülön és jelöld őket megerősítettként — a meg nem erősített vázlatok külön jelennek meg."
+    },
+    "check_reserves": {
+      "title": "Ellenőrizd az adótartalékok utáni szabad készpénzt",
+      "body": "A Tartalékok nézet levonja a függő ZUS, PIT és VAT kötelezettségeket a vállalkozási készpénzből, így pontosan látod, mi áll biztonságosan rendelkezésre."
+    },
+    "record_payment": {
+      "title": "Jelöld befizetettnek az adókat és exportálj a könyvelődnek",
+      "body": "Az utalások elküldése után jelöld befizetettként a tartalékokat, majd generáld a havi csomagot a Könyvelőnek fülön."
+    }
+  },
+  "copyBoxes": {
+    "jdg_checklist": {
+      "label": "Havi vállalkozási rutin",
+      "content": "1. Rögzítsd a hónap összes bevételi és költségszámláját\n2. Erősítsd meg a számlákat a Költségek fülön\n3. Ellenőrizd a ZUS / PIT / VAT tartalékokat és a szabad készpénzt\n4. Jelöld befizetettként az elutalt közterheket\n5. Exportáld a Könyvelői csomagot"
+    }
+  },
+  "conditionalWarnings": {
+    "workspace_required": {
+      "title": "Különálló Vállalkozási munkaterület szükséges",
+      "body": "Jelenleg személyes vagy háztartási munkaterületen vagy. Az egyéni vállalkozási eszközökhöz válts át egy Vállalkozási munkaterületre, vagy hozz létre egyet."
+    },
+    "unpaid_reserves": {
+      "title": "Kifizetetlen ZUS / PIT / VAT tartalékaid vannak",
+      "body": "Tartsd elkülönítve a félretett adóösszegeket, mielőtt többletnyereséget utalsz át a személyes számládra."
+    },
+    "unconfirmed_invoices": {
+      "title": "Néhány számla megerősítésre vár",
+      "body": "Erősítsd meg a függő költségszámlákat a Költségek fülön, mielőtt elkészíted a havi könyvelői csomagot."
+    }
+  },
+  "caveat": "A tartalékbecslések a cashflow védelmét segítik — a hivatalos bevallásokat mindig a könyvelőddel egyeztetve véglegesítsd.",
+  "primaryCtaLabel": "Ugrás a vállalkozási tartalékokhoz",
+  "keywords": [
+    "vállalkozás",
+    "jdg",
+    "zus",
+    "pit",
+    "vat",
+    "tartalékok",
+    "költségek",
+    "számlák",
+    "cashflow"
+  ]
+}

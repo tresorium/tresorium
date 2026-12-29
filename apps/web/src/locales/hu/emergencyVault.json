@@ -1,0 +1,126 @@
+{
+  "emergencyVault": {
+    "title": "Vészhelyzeti trezor",
+    "description": "Újrahitelesítéssel védett folytonossági ellenőrzőlista és alapvető utasítások megbízható családtagok számára.",
+    "emptyTitle": "A vészhelyzeti trezor üres",
+    "emptyDescription": "Tárolj kulcsfontosságú intézményi hivatkozásokat és időszakos felülvizsgálati emlékeztetőket friss újrahitelesítés mögött.",
+    "reviewInterval": "Időszakos felülvizsgálat {{days}} naponta",
+    "reviewNeeded": "Felülvizsgálat ajánlott",
+    "upToDate": "Naprakész",
+    "reviewReasonsTitle": "Felülvizsgálati okok",
+    "reviewReasons": {
+      "empty_vault": "Még nincs elmentett folytonossági tétel",
+      "review_date_due": "Elérkezett az ütemezett felülvizsgálati dátum",
+      "wealth_changed": "A számlák vagy eszközök megváltoztak a trezor utolsó frissítése óta"
+    },
+    "forbiddenTitle": "Jelszavak, PIN-ek, teljes kártyaszámok, CVV-k, 2FA titkok, helyreállítási kódok, API tokenek, privát kulcsok és seed kifejezések megadása szigorúan tilos.",
+    "limitationNotice": "A mintaellenőrzés blokkolja az ismert hitelesítő formátumokat, kártyaszámokat, privát kulcsokat, seedeket és tokeneket, de nem garantálja a hétköznapi szavakként beírt tetszőleges jelszavak felismerését. Soha ne adj meg jelszót vagy titkot; nyers megjegyzések és csatolmányszövegek soha nem importálódnak automatikusan.",
+    "addItemTitle": "Ellenőrzött folytonossági bejegyzés hozzáadása",
+    "editItemTitle": "Folytonossági bejegyzés frissítése",
+    "formHint": "Rövid leírások legfeljebb 240 karakterben. Csak az utolsó 4 számjegy és hálózatra ellenőrzött nyilvános kriptocím fogadható el.",
+    "itemsTitle": "Mentett folytonossági tételek",
+    "itemsDescription": "A hatóköröd DEK kulcsával titkosítva; soha nem kerül bele a szokásos ZIP biztonsági mentésekbe.",
+    "inventoryTitle": "Észlelt eszköz- és szerződéshivatkozások",
+    "inventoryDescription": "Magas szintű hivatkozások a látható hatóköreidből (nyers megjegyzések és csatolmányszövegek nélkül).",
+    "inventoryCount": "{{count}} látható tétel",
+    "actions": "Műveletek",
+    "saveBtn": "Bejegyzés mentése",
+    "updateBtn": "Bejegyzés frissítése",
+    "saving": "Mentés…",
+    "editBtn": "Szerkesztés",
+    "cancelEdit": "Mégse",
+    "savedNotice": "Folytonossági bejegyzés titkosítva és mentve.",
+    "updatedNotice": "Folytonossági bejegyzés frissítve.",
+    "loadError": "Nem sikerült betölteni a Vészhelyzeti trezor bejegyzéseit.",
+    "saveError": "Nem sikerült menteni a Vészhelyzeti trezor bejegyzését.",
+    "visibility": {
+      "private": "Privát (csak én)",
+      "shared": "Közös (háztartás)"
+    },
+    "fields": {
+      "section": "Szakasz",
+      "visibility": "Hatókör",
+      "label": "Intézmény vagy tétel neve",
+      "contact": "Kapcsolati csatorna",
+      "instruction": "Folytonossági utasítás",
+      "last4": "Utolsó 4 számjegy (opcionális)",
+      "location": "Dokumentum vagy hardver helye (opcionális)",
+      "publicAddress": "Nyilvános kriptocím (opcionális)",
+      "reviewOn": "Következő felülvizsgálat dátuma (opcionális)"
+    },
+    "placeholders": {
+      "label": "pl. Fő banki folyószámla",
+      "contact": "pl. Hagyatéki ügyfélszolgálat vagy tanácsadó telefonszáma",
+      "instruction": "pl. Dokumentumok bemutatása bankfiókban; jelszó és PIN nélkül",
+      "location": "pl. Otthoni irattartó 2. polc",
+      "publicAddress": "pl. bc1... vagy 0x... vagy solana:..."
+    },
+    "sections": {
+      "banks": "Bankok",
+      "brokers": "Brókerek",
+      "bonds": "Állampapírok",
+      "crypto": "Kriptó",
+      "metals": "Nemesfémek",
+      "real_estate": "Ingatlanok",
+      "vehicles": "Járművek",
+      "loans": "Hitelek és kötelezettségek",
+      "policies": "Biztosítások és kötvények",
+      "business": "Vállalkozás és könyvelés",
+      "instructions": "Utasítások és kapcsolatok"
+    },
+    "export": {
+      "title": "Újrahitelesített nyomtatható HTML/PDF export",
+      "description": "Önálló offline HTML dokumentumot készít helyi PDF nyomtatáshoz, külső erőforrások, PWA gyorsítótár nélkül és szigorú hatóköri elkülönítéssel.",
+      "scopeLabel": "Bevont vagyoni hatókör",
+      "views": {
+        "mine": "Saját vagyonom (csak privát)",
+        "ours": "Közös (csak háztartás)",
+        "all": "Saját + Közös (soha nem partner privátja)"
+      },
+      "amountsLabel": "Összegek megjelenítése",
+      "amounts": {
+        "none": "Összegek nélkül (alapértelmezett)",
+        "approximate": "Közelítő (ezresre kerekítve)",
+        "full": "Teljes pontos összegek"
+      },
+      "includeLocations": "Értéktárgyak és hardverek fizikai helyének belevétele",
+      "includeAddresses": "Nyilvános kriptocímek belevétele",
+      "selectCol": "Belevétel",
+      "selectionModeLabel": "Export kijelölési módja",
+      "selectionModes": {
+        "explicit": "Csak a kifejezetten bejelölt tételek ({{items}} trezortétel, {{inventory}} eszközhivatkozás)",
+        "allInView": "Minden látható a választott hatókörben (kifejezett megerősítéssel)"
+      },
+      "selectionRequired": "Jelölj ki legalább egy trezortételt vagy eszközhivatkozást fent, vagy válts kifejezetten a teljes hatókör exportálására.",
+      "reauthPasswordLabel": "Erősítsd meg a jelszavad az egyszer használatos export engedélyezéséhez",
+      "noAutoDeliveryNotice": "A Tresorium soha nem küldi el automatikusan a Vészhelyzeti trezor fájljait, és nem alkalmaz halottkéz-kapcsolót. Minden partner maga hagyja jóvá és exportálja a saját privát részét.",
+      "downloadHtmlBtn": "Megerősítés és nyomtatható HTML letöltése",
+      "exporting": "Engedélyezés és exportálás…",
+      "downloadedNotice": "Nyomtatható Vészhelyzeti trezor HTML helyben letöltve. Nyisd meg offline, és ha szeretnéd, nyomtasd PDF-be.",
+      "passwordRequired": "Add meg a jelenlegi jelszavad az export megerősítéséhez.",
+      "reauthFailed": "Az újrahitelesítés sikertelen. Ellenőrizd a jelszavad és próbáld újra.",
+      "failed": "A Vészhelyzeti trezor exportja sikertelen vagy blokkolva lett.",
+      "outOfScopeBadge": "Az export hatókörén kívül",
+      "summaryTitle": "Export összegzése",
+      "summaryIncluded": "{{total}} bejegyzés kerül exportálásra ({{items}} trezor elem, {{inventory}} leltár tétel) a következő hatókörben: {{scope}}.",
+      "scopeMismatchWarning": "{{excluded}} kijelölt tétel kívül esik a(z) {{scope}} hatókörön, ezért kimaradna. Bővítsd a hatókört az Összes opcióra vagy töröld a kijelölésüket export előtt.",
+      "expandScopeAction": "Összes hatókör bevonása",
+      "pruneExcludedAction": "Hatókörön kívüliek kijelölésének törlése",
+      "scopeSyncing": "Összegzés szinkronizálása a kiválasztott hatókörhöz…",
+      "scopeSyncError": "Nem sikerült betölteni a tételeket a kiválasztott exporthatókörhöz. Próbálja újra."
+    },
+    "bundle": {
+      "recipientLabel": "Offline age nyilvános címzett (opcionális, .zip.age csomaghoz)",
+      "recipientPlaceholder": "age1pq1... vagy age1...",
+      "separateChannelHint": "CSAK a nyilvános age címzettet illeszd be (soha ne AGE-SECRET-KEY-...). A privát visszafejtő kulcsot külön fizikai vagy eltérő csatornán add át, és egyszer teszteld az offline visszafejtést.",
+      "downloadAgeBtn": "Megerősítés és titkosított .zip.age letöltése",
+      "recipientRequired": "Titkosított csomaghoz adj meg érvényes nyilvános age címzettet (age1pq1... vagy age1...).",
+      "downloadedNotice": "Titkosított .zip.age Vészhelyzeti trezor csomag letöltve. Teszteld az offline visszafejtést a hivatalos age v1.4.0 eszközzel, és ellenőrizd a manifest.json SHA-256 hash-eit.",
+      "failed": "A titkosított Vészhelyzeti trezor csomag exportja sikertelen vagy blokkolva lett."
+    },
+    "statusChecking": "Ellenőrzés...",
+    "statusError": "Állapot nem elérhető",
+    "statusEmpty": "Még nincs beállítva",
+    "closeFormBtn": "Űrlap elrejtése"
+  }
+}

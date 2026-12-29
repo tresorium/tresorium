@@ -1,0 +1,146 @@
+{
+  "name": "@tresorium/core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "license": "AGPL-3.0-only",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "@tresorium/source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./types": {
+      "@tresorium/source": "./src/types.ts",
+      "types": "./dist/types.d.ts",
+      "import": "./dist/types.js"
+    },
+    "./ports": {
+      "@tresorium/source": "./src/ports.ts",
+      "types": "./dist/ports.d.ts",
+      "import": "./dist/ports.js"
+    },
+    "./modules": {
+      "@tresorium/source": "./src/modules.ts",
+      "types": "./dist/modules.d.ts",
+      "import": "./dist/modules.js"
+    },
+    "./money": {
+      "@tresorium/source": "./src/money.ts",
+      "types": "./dist/money.d.ts",
+      "import": "./dist/money.js"
+    },
+    "./ledger": {
+      "@tresorium/source": "./src/ledger.ts",
+      "types": "./dist/ledger.d.ts",
+      "import": "./dist/ledger.js"
+    },
+    "./reconcile": {
+      "@tresorium/source": "./src/reconcile.ts",
+      "types": "./dist/reconcile.d.ts",
+      "import": "./dist/reconcile.js"
+    },
+    "./rules-types": {
+      "@tresorium/source": "./src/rules-types.ts",
+      "types": "./dist/rules-types.d.ts",
+      "import": "./dist/rules-types.js"
+    },
+    "./rules": {
+      "@tresorium/source": "./src/rules.ts",
+      "types": "./dist/rules.d.ts",
+      "import": "./dist/rules.js"
+    },
+    "./analytics": {
+      "@tresorium/source": "./src/analytics.ts",
+      "types": "./dist/analytics.d.ts",
+      "import": "./dist/analytics.js"
+    },
+    "./budgets": {
+      "@tresorium/source": "./src/budgets.ts",
+      "types": "./dist/budgets.d.ts",
+      "import": "./dist/budgets.js"
+    },
+    "./cardSecrets": {
+      "@tresorium/source": "./src/cardSecrets.ts",
+      "types": "./dist/cardSecrets.d.ts",
+      "import": "./dist/cardSecrets.js"
+    },
+    "./subscriptions": {
+      "@tresorium/source": "./src/subscriptions.ts",
+      "types": "./dist/subscriptions.d.ts",
+      "import": "./dist/subscriptions.js"
+    },
+    "./aiTools": {
+      "@tresorium/source": "./src/aiTools.ts",
+      "types": "./dist/aiTools.d.ts",
+      "import": "./dist/aiTools.js"
+    },
+    "./wealth/trades": {
+      "@tresorium/source": "./src/wealth/trades.ts",
+      "types": "./dist/wealth/trades.d.ts",
+      "import": "./dist/wealth/trades.js"
+    },
+    "./wealth/fifo": {
+      "@tresorium/source": "./src/wealth/fifo.ts",
+      "types": "./dist/wealth/fifo.d.ts",
+      "import": "./dist/wealth/fifo.js"
+    },
+    "./wealth/dividends": {
+      "@tresorium/source": "./src/wealth/dividends.ts",
+      "types": "./dist/wealth/dividends.d.ts",
+      "import": "./dist/wealth/dividends.js"
+    },
+    "./wealth/crypto": {
+      "@tresorium/source": "./src/wealth/crypto.ts",
+      "types": "./dist/wealth/crypto.d.ts",
+      "import": "./dist/wealth/crypto.js"
+    },
+    "./wealth/metals": {
+      "@tresorium/source": "./src/wealth/metals.ts",
+      "types": "./dist/wealth/metals.d.ts",
+      "import": "./dist/wealth/metals.js"
+    },
+    "./wealth/loans": {
+      "@tresorium/source": "./src/wealth/loans.ts",
+      "types": "./dist/wealth/loans.d.ts",
+      "import": "./dist/wealth/loans.js"
+    },
+    "./wealth/debtPayoff": {
+      "@tresorium/source": "./src/wealth/debtPayoff.ts",
+      "types": "./dist/wealth/debtPayoff.d.ts",
+      "import": "./dist/wealth/debtPayoff.js"
+    },
+    "./wealth/netWorth": {
+      "@tresorium/source": "./src/wealth/netWorth.ts",
+      "types": "./dist/wealth/netWorth.d.ts",
+      "import": "./dist/wealth/netWorth.js"
+    },
+    "./wealth/performance": {
+      "@tresorium/source": "./src/wealth/performance.ts",
+      "types": "./dist/wealth/performance.d.ts",
+      "import": "./dist/wealth/performance.js"
+    },
+    "./broker": {
+      "@tresorium/source": "./src/broker.ts",
+      "types": "./dist/broker.d.ts",
+      "import": "./dist/broker.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --emitDeclarationOnly"
+  },
+  "devDependencies": {
+    "typescript": "6.0.3"
+  },
+  "dependencies": {
+    "re2": "1.27.2",
+    "zod": "4.6.7"
+  }
+}

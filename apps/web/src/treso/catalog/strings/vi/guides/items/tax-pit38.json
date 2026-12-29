@@ -1,0 +1,59 @@
+{
+  "title": "Bảng tính nháp thuế PIT-38 (Ba Lan)",
+  "badge": "Ba Lan (PL) · Chỉ là bản nháp tham khảo",
+  "summary": "Tìm hiểu cách Tresorium ghép các lô đã đóng theo FIFO, quy đổi ngoại tệ bằng tỷ giá NBP D-1 và cảnh báo dữ liệu thiếu trước khi bạn nộp tờ khai thuế chính thức.",
+  "steps": {
+    "year_rules": {
+      "title": "Chọn năm tính thuế và kiểm tra sự khớp quy tắc",
+      "body": "Xác nhận năm tính thuế đã chọn khớp với bộ quy tắc đang áp dụng. Nếu xuất hiện cảnh báo lệch năm quy tắc, hãy xem các con số chỉ mang tính tham khảo."
+    },
+    "lots_fifo": {
+      "title": "Rà soát các lô đã đóng và giá vốn FIFO",
+      "body": "Tresorium ghép các lệnh bán với lô mua cũ nhất (FIFO) và quy đổi doanh thu cũng như chi phí sang PLN theo tỷ giá NBP chính thức của ngày làm việc liền trước (D-1)."
+    },
+    "dividends_wht": {
+      "title": "Kiểm tra cổ tức nước ngoài và thuế WHT",
+      "body": "Đảm bảo mỗi khoản cổ tức nước ngoài đều ghi đủ số tiền gộp và thuế đã khấu trừ tại nguồn (WHT) theo đồng tiền chi trả để phần thuế chênh lệch phải nộp tại Ba Lan được tính chính xác."
+    },
+    "exclusions": {
+      "title": "Xác nhận các khung miễn trừ IKE, IKZE, PPK và OIPE",
+      "body": "Các tài khoản hưu trí ưu đãi thuế của Ba Lan được tự động loại trừ khỏi PIT-38. Hãy kiểm tra thiết lập danh mục để đảm bảo mọi tài khoản được phân loại đúng."
+    },
+    "reconcile": {
+      "title": "Đối chiếu với biểu mẫu PIT-8C và sao kê sàn",
+      "body": "Luôn đối chiếu tổng số trên bản nháp với biểu mẫu PIT-8C chính thức hoặc báo cáo năm của sàn chứng khoán trước khi nộp tờ khai thuế."
+    }
+  },
+  "copyBoxes": {
+    "pit38_checklist": {
+      "label": "Danh sách kiểm tra trước khi kê khai",
+      "content": "1. Năm tính thuế khớp với bộ quy tắc báo cáo đang áp dụng\n2. Đầy đủ mọi lệnh mua và bán, không bị gián đoạn\n3. Có đủ tỷ giá NBP D-1 cho tất cả giao dịch ngoại tệ\n4. Cổ tức nước ngoài đã ghi nhận đầy đủ thuế WHT khấu trừ\n5. Đã đối chiếu với PIT-8C / báo cáo năm từ sàn chứng khoán"
+    }
+  },
+  "conditionalWarnings": {
+    "draft_only": {
+      "title": "Chỉ là bảng tính nháp — không phải tờ khai chính thức",
+      "body": "Tresorium tạo bảng tổng hợp hỗ trợ đối chiếu, không phải tờ khai thuế chính thức hay tư vấn thuế. Luôn kiểm tra lại số liệu với PIT-8C hoặc chuyên gia thuế trước khi nộp."
+    },
+    "rules_mismatch": {
+      "title": "Lệch bộ quy tắc so với năm tính thuế",
+      "body": "Năm tính thuế đã chọn chưa khớp với bộ quy tắc đã xác minh cho năm đó — hãy tự đối chiếu lại thuế suất và ngưỡng luật định chính thức."
+    },
+    "incomplete": {
+      "title": "Phát hiện thiếu dữ liệu hoặc tỷ giá NBP",
+      "body": "Một hoặc nhiều giao dịch đang thiếu tỷ giá ngoại tệ hoặc lô mua tương ứng. Hãy bổ sung giao dịch còn thiếu trong mục Đầu tư hoặc làm mới tỷ giá NBP miễn phí."
+    }
+  },
+  "caveat": "PIT-38 áp dụng riêng cho cư trú thuế tại Ba Lan (PL) và phụ thuộc vào độ đầy đủ của lịch sử giao dịch và cổ tức.",
+  "primaryCtaLabel": "Đi tới trạng thái báo cáo PIT-38",
+  "keywords": [
+    "pit-38",
+    "pit38",
+    "thuế",
+    "fifo",
+    "nbp",
+    "cổ tức",
+    "wht",
+    "pit-8c"
+  ]
+}

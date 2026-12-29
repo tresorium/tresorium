@@ -1,0 +1,67 @@
+{
+  "title": "Roczne zestawienie OKI (Polska)",
+  "badge": "Polska (PL) · Tylko zakres prywatny",
+  "summary": "Zrozum pięć statusów wyliczenia OKI, znaczenie dziennych wycen oraz sposób porównania szacunku z oficjalnym sprawozdaniem instytucji prowadzącej rachunek.",
+  "steps": {
+    "account_classification": {
+      "title": "Sprawdź klasyfikację rachunków OKI",
+      "body": "Oznacz tylko rachunki objęte reżimem OKI w Twoim zakresie prywatnym — dane wspólne domowników nigdy nie mieszają się z obliczeniem OKI."
+    },
+    "daily_valuations": {
+      "title": "Uzupełnij luki w dziennych wycenach",
+      "body": "Podstawa opodatkowania zależy od średniej dziennej wartości aktywów. Jeśli brakuje wycen w części dni, raport oznaczy lukę w podstawie."
+    },
+    "denominator_compare": {
+      "title": "Zwróć uwagę na mianownik i prowizoryczność",
+      "body": "W trakcie roku lub przy braku pełnego kalendarza mianownik może mieć status prowizoryczny — końcowa kwota może się jeszcze zmienić po zamknięciu roku."
+    },
+    "statements": {
+      "title": "Uzgodnij wynik ze sprawozdaniem instytucji",
+      "body": "Wpisz kwotę z rocznego zestawienia instytucji finansowej, aby Tresorium pokazało dokładną różnicę między własnym wyliczeniem a dokumentem."
+    },
+    "forecast_payment": {
+      "title": "Zaplanuj rezerwę gotówkową na podatek",
+      "body": "Na podstawie aktualnego statusu oszacuj rezerwę gotówkową — pamiętaj, że statusy symulacji i szacunku nie zastępują ostatecznego rozliczenia."
+    }
+  },
+  "copyBoxes": {
+    "oki_checklist": {
+      "label": "Checklista roczna OKI",
+      "content": "1. Wyłącznie rachunki w zakresie prywatnym (Moje)\n2. Brak luk w wycenach instrumentów\n3. Sprawdzony status: symulacja / niekompletny / prowizoryczny / szacowany / finalny\n4. Porównanie z oficjalnym sprawozdaniem instytucji"
+    }
+  },
+  "conditionalWarnings": {
+    "simulation": {
+      "title": "Status: Symulacja",
+      "body": "Wyliczenie ma charakter poglądowy (przed wejściem w życie docelowych parametrów lub dla niepełnego scenariusza testowego)."
+    },
+    "incomplete": {
+      "title": "Status: Niekompletny (luki w danych)",
+      "body": "Brakuje części wycen dziennych, kursów walut lub historii operacji — uzupełnij Wyceny zbiorcze przed interpretacją wyniku."
+    },
+    "provisional": {
+      "title": "Status: Prowizoryczny (niepełny rok)",
+      "body": "Mianownik kalendarzowy lub stawka nie są jeszcze ostatecznie zamknięte dla całego roku podatkowego."
+    },
+    "estimated": {
+      "title": "Status: Szacowany",
+      "body": "Wszystkie dane lokalne są spójne, ale kwota nie została jeszcze uzgodniona z końcowym sprawozdaniem instytucji finansowej."
+    },
+    "final": {
+      "title": "Status: Finalny (uzgodniony)",
+      "body": "Wyliczenie ma pełne pokrycie wycen i zostało uzgodnione z oficjalnym zestawieniem za dany rok."
+    }
+  },
+  "caveat": "Moduł OKI działa ściśle w zakresie prywatnym i służy do monitorowania oraz uzgadniania wyliczeń, nie zastępując oficjalnych dokumentów podatkowych.",
+  "primaryCtaLabel": "Przejdź do podsumowania OKI",
+  "keywords": [
+    "oki",
+    "podatek",
+    "roczne",
+    "symulacja",
+    "prowizoryczny",
+    "szacowany",
+    "finalny",
+    "wyceny"
+  ]
+}

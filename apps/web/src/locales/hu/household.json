@@ -1,0 +1,232 @@
+{
+  "household": {
+    "title": "Háztartás és munkaterületek",
+    "subtitle": "Válts munkaterületet, hozz létre közös háztartási trezort, hívj meg ellenőrzött tagokat egyszer használatos 48 órás linkekkel, és kezelj szerepköröket azonnali epoch érvénytelenítéssel.",
+    "errorTitle": "Nem sikerült betölteni a háztartási munkaterületeket",
+    "errorDescription": "A szerver nem adta vissza a munkaterületi tagságaidat. Próbáld újra.",
+    "kinds": {
+      "personal": "Személyes",
+      "household": "Háztartási",
+      "business": "Vállalkozási"
+    },
+    "roles": {
+      "owner": "Tulajdonos",
+      "member": "Tag",
+      "viewer": "Megtekintő"
+    },
+    "disabledNotice": {
+      "title": "A Háztartás modul ki van kapcsolva",
+      "description": "Kapcsold be a Háztartás modult a Munkaterület beállításaiban tagok meghívásához vagy szerepkörök kezeléséhez. A munkaterület-váltás, meghívók elfogadása, adatexport és önkéntes kilépés mindig elérhető marad.",
+      "openSetup": "Munkaterület beállításai"
+    },
+    "workspaces": {
+      "title": "Munkaterületeid",
+      "description": "Váltáskor a memóriában lévő pénzügyi nézetek azonnal törlődnek, és az alkalmazás szigorúan a cél munkaterületen töltődik újra.",
+      "createButton": "Új háztartás",
+      "current": "Aktuális",
+      "switch": "Váltás",
+      "switching": "Váltás…",
+      "isolationHint": "Minden munkaterület független PostgreSQL sor-szintű elkülönítést érvényesít. A privát adatok szigorúan a tulajdonosukhoz kötöttek."
+    },
+    "createDialog": {
+      "title": "Háztartási munkaterület létrehozása",
+      "description": "A személyes munkaterületek egyetlen tulajdonos számára maradnak privátak. Hozz létre külön háztartási munkaterületet a közös és privát hatókörű együttműködéshez.",
+      "nameLabel": "Háztartás neve",
+      "namePlaceholder": "pl. Családi trezor",
+      "currencyLabel": "Alappénznem",
+      "countryLabel": "Ország",
+      "timezoneLabel": "Időzóna",
+      "nameRequired": "Adj meg egy háztartásnevet (1–120 karakter).",
+      "submit": "Létrehozás és váltás",
+      "submitting": "Létrehozás…",
+      "createdToast": "„{{name}}” háztartási munkaterület létrehozva és aktiválva."
+    },
+    "accept": {
+      "title": "Meghívó elfogadása",
+      "description": "Illessz be egy ellenőrzött e-mail címedre kiállított háztartási meghívó linket vagy tokent.",
+      "tokenLabel": "Meghívó link vagy token",
+      "tokenPlaceholder": "Illeszd be a linket vagy trs_inv_…",
+      "submit": "Meghívó elfogadása",
+      "submitting": "Elfogadás…",
+      "securityNote": "A meghívók 48 óra után lejárnak, kizárólag egyszer használhatók, és a meghívott címhez illeszkedő ellenőrzött e-mailt igényelnek.",
+      "joinedToast": "Csatlakoztál a(z) {{workspace}} munkaterülethez ({{role}})."
+    },
+    "members": {
+      "title": "Munkaterület tagjai",
+      "description": "A szerepkörmódosítások és eltávolítások azonnal érvénybe lépnek a munkamenetekben, PAT tokeneknél és háttérfeladatoknál.",
+      "count": "{{count}} aktív",
+      "youBadge": "Te",
+      "joinedOn": "Csatlakozott: {{date}}",
+      "roleSelectAria": "{{member}} szerepkörének módosítása",
+      "remove": "Eltávolítás",
+      "roleUpdatedToast": "Tag szerepköre frissítve és az epoch növelve.",
+      "memberRemovedToast": "Tag eltávolítva, munkaterületi hozzáférése visszavonva.",
+      "privateDataGuarantee": "Egy tag eltávolítása vagy visszaminősítése soha nem törli és nem adja át a privát adatait vagy privát titkosító kulcsait egyetlen tulajdonosnak sem."
+    },
+    "invites": {
+      "title": "Meghívók",
+      "description": "Csak munkaterület-tulajdonosok állíthatnak ki meghívót. Az adatbázis csak az SHA-256 hash-t tárolja; a kimásolt linket kézzel oszd meg.",
+      "personalOnlyTitle": "Személyes munkaterületbe nem hívhatók meg tagok",
+      "personalOnlyDescription": "Hozz létre vagy válts háztartási munkaterületre partnerek vagy családtagok meghívásához közös és privát hatókörökkel.",
+      "emailLabel": "Címzett e-mail címe",
+      "emailPlaceholder": "partner@example.com",
+      "roleLabel": "Szerepkör",
+      "createButton": "Meghívó link létrehozása",
+      "creating": "Létrehozás…",
+      "generatedTitle": "Egyszer használatos meghívó link kész: {{email}}",
+      "shownOnceHint": "Másold ki és küldd el kézzel ezt a linket. Biztonsági okból a teljes link csak egyszer jelenik meg, és 48 óra múlva lejár.",
+      "linkInputAria": "Generált meghívó link",
+      "copyLink": "Link másolása",
+      "copied": "Másolva",
+      "expiresAt": "Lejár: {{time}}",
+      "listTitle": "Meghívási előzmények",
+      "empty": "Még nem készült meghívó ehhez a munkaterülethez.",
+      "revoke": "Visszavonás",
+      "statuses": {
+        "pending": "Függőben",
+        "accepted": "Elfogadva",
+        "revoked": "Visszavonva",
+        "expired": "Lejárt"
+      },
+      "headerInviteCta": "Invite household member"
+    },
+    "removeDialog": {
+      "title": "Munkaterületi tag eltávolítása",
+      "description": "Azonnal visszavonod {{member}} hozzáférését ehhez a munkaterülethez? Az aktív epoch, tokenek, függő meghívók és sorba állított feladatok azonnal leállnak.",
+      "privacyNote": "A privát számlái, privát tranzakciói és privát hatókörű DEK kulcsa érintetlenek és más tagok számára hozzáférhetetlenek maradnak.",
+      "confirm": "Tag eltávolítása"
+    },
+    "leave": {
+      "button": "Kilépés a munkaterületből"
+    },
+    "leaveDialog": {
+      "title": "Kilépés ebből a munkaterületből",
+      "description": "Mielőtt kilépsz a(z) {{workspace}} munkaterületből, letölthetsz egy teljes hordozható ZIP exportot az összes közös és saját privát adatodról.",
+      "exportTitle": "Előbb exportáld az adataidat (ajánlott)",
+      "exportDescription": "Töltsd le az UTF-8 CSV, veszteségmentes JSON és SHA-256 jegyzék archívumot a tagságod megszűnése előtt.",
+      "exportButton": "Export letöltése (.zip)",
+      "exporting": "Archívum készítése…",
+      "openExportPage": "Teljes export megnyitása",
+      "exportSuccess": "Letöltve: {{filename}} ({{size}}).",
+      "exportError": "Nem sikerült letölteni az archívumot. Próbáld újra, vagy nyisd meg a teljes Export oldalt.",
+      "soleOwnerWarning": "Te vagy a munkaterület utolsó aktív tulajdonosa. Kilépés előtt léptess elő egy másik tagot Tulajdonossá.",
+      "confirm": "Kilépés",
+      "leaving": "Kilépés…",
+      "leftToast": "Kiléptél a munkaterületből, és visszaváltottál az alapértelmezett munkaterületedre."
+    },
+    "errors": {
+      "personalWorkspaceForbidden": "Személyes munkaterületbe nem hívhatók meg további tagok. Hozz létre inkább egy háztartási munkaterületet.",
+      "moduleDisabled": "Kapcsold be a Háztartás modult a Munkaterület beállításaiban tagok meghívása vagy szerepkörváltás előtt.",
+      "forbidden": "Nincs jogosultságod ehhez a művelethez.",
+      "lastOwnerRequired": "Minden munkaterületnek meg kell őriznie legalább egy aktív tulajdonost. Előbb léptess elő másik tulajdonost.",
+      "alreadyMember": "Már aktív tagja vagy ennek a munkaterületnek. Szerepkörmódosítást tulajdonos végezhet a taglistában.",
+      "emailNotVerified": "A meghívó elfogadása előtt erősítsd meg az e-mail címedet.",
+      "emailMismatch": "Ezt a meghívót másik e-mail címre állították ki.",
+      "inviteExpired": "Ez a meghívó lejárt (48 órás érvényesség).",
+      "inviteRevoked": "Ezt a meghívót visszavonták.",
+      "inviteAlreadyUsed": "Ezt a meghívót már elfogadták.",
+      "invalidInvite": "Érvénytelen meghívó token vagy link.",
+      "invalidEmail": "Adj meg érvényes címzett e-mail címet.",
+      "memberLimitReached": "A munkaterület elérte a maximális taglétszámot.",
+      "generic": "A művelet sikertelen. Ellenőrizd az adatokat és próbáld újra."
+    },
+    "privacy": {
+      "title": "How family privacy works",
+      "technicalDetails": "Technical security details",
+      "technicalBody": "Each workspace enforces independent PostgreSQL row-level security (RLS) with per-user private encryption keys (DEK) and immediate epoch invalidation on role changes."
+    },
+    "roleConfirmDialog": {
+      "title": "Confirm role change",
+      "description": "Change {{member}}'s role to {{role}}? Owners can manage invitations, shared settings, and member roles.",
+      "confirm": "Update role"
+    }
+  },
+  "settlements": {
+    "title": "Egytételes elszámolások",
+    "subtitle": "Oszd meg egyetlen privát vásárlás minimális pillanatképét (megnevezés, dátum, összeg, elszigetelt azonosító) a háztartás tagjaival anélkül, hogy más tranzakciókat, privát egyenlegeket vagy azonosítókat felfednél. Soha nem számolódik duplán az egyenlegekben vagy cashflow-ban.",
+    "isolationBadge": "Külön nézet · Nulla egyenleghatás",
+    "refresh": "Frissítés",
+    "errorTitle": "Nem sikerült betölteni az elszámolásokat",
+    "errorDescription": "A szerver nem adta vissza a közös elszámolási pillanatképeket. Próbáld újra.",
+    "disabledNotice": {
+      "title": "A Háztartás modul ki van kapcsolva",
+      "description": "Kapcsold be a Háztartás modult a Munkaterület beállításaiban új tételek megosztásához vagy frissítéséhez. A korábban megosztott pillanatképek megtekintése és visszavonása mindig elérhető marad.",
+      "openSetup": "Munkaterület beállításai"
+    },
+    "shareForm": {
+      "title": "Egy privát vásárlás megosztása",
+      "description": "Válassz egyetlen privát tranzakciót a pontos 4 mezős közös előnézet megtekintéséhez közzététel előtt.",
+      "transactionLabel": "Privát tranzakció",
+      "transactionPlaceholder": "Válassz privát vásárlást…",
+      "noPrivateTransactions": "Nincs megosztható privát tranzakció",
+      "labelOverride": "Megosztott felirat (opcionális)",
+      "labelPlaceholder": "Alapból a partner és közlemény",
+      "receiptLabel": "Blokkmásolat csatolása",
+      "receiptOffBadge": "Alapból kikapcsolva",
+      "receiptUnavailableHint": "A blokkmásolat megosztása alapértelmezés szerint kikapcsolt, és a titkosított dokumentumtárral (M2-12) válik elérhetővé.",
+      "privacyGuarantee": "A forrás-hozzárendelés szigorúan a privát hatókörödben marad; más tagok soha nem látják a többi tételt vagy számlaegyenleget.",
+      "personalLoanShareHint": "Magánkölcsönök vagy közös költségkövetelések visszaigazolt részei szelektíven a Magánkölcsönök oldalról is megoszthatók helyi álnevek vagy privát előzmények felfedése nélkül.",
+      "previewButton": "Pillanatkép előnézete",
+      "previewing": "Előnézet készítése…",
+      "selectRequired": "Előbb válassz egy privát tranzakciót az előnézethez.",
+      "publishedToast": "Közös elszámolási pillanatkép közzétéve elszigetelt azonosítóval."
+    },
+    "previewDialog": {
+      "title": "Minimális közös pillanatkép előnézete",
+      "description": "A háztartás tagjai KIZÁRÓLAG az alábbi 4 mezőt fogják látni — semmi mást a privát számládról.",
+      "fieldLabel": "Megnevezés",
+      "fieldDay": "Dátum",
+      "fieldAmount": "Összeg",
+      "fieldId": "Pillanatkép ID",
+      "newIdAssigned": "Közzétételkor vadonatúj, elszigetelt UUID jön létre",
+      "receiptOffNote": "A blokkcsatolás ki van kapcsolva (alapból letiltva az M2-12 mérföldkőig).",
+      "noAutoSyncNote": "Az eredeti privát tranzakció szerkesztése nem frissíti automatikusan ezt a pillanatképet; kifejezetten újra kell tenned közzé.",
+      "downloadedCopyCaveat": "A pillanatképet bármikor visszavonhatod, de a már letöltött vagy elmentett másolatok nem hívhatók vissza.",
+      "confirmPublish": "Pillanatkép közzététele",
+      "publishing": "Közzététel…"
+    },
+    "republishDialog": {
+      "title": "Frissített közös pillanatkép előnézete",
+      "description": "Ellenőrizd a pontos 4 mezőt, amelyet a háztartás tagjai látnak majd a frissítés közzététele előtt. Az egyéni kitakart feliratok megmaradnak, hacsak itt nem módosítod őket.",
+      "labelInputLabel": "Megosztott felirat",
+      "keepCurrentLabel": "Jelenlegi megosztott felirat megtartása",
+      "labelRequired": "Újraközzététel előtt adj meg egy megosztott feliratot (1–240 karakter).",
+      "customLabelPreservedNote": "A megadott egyéni feliratok kitakarva maradnak, és soha nem íródnak felül a privát partnerrel vagy közleménnyel, hacsak nem változtatod meg.",
+      "confirmRepublish": "Jóváhagyás és újraközzététel"
+    },
+    "list": {
+      "title": "Közös elszámolási pillanatképek",
+      "description": "Minimális háztartási elszámolási tételek, a számláktól, költségvetésektől és cashflow jelentésektől elkülönítve tárolva.",
+      "count": "{{count}} megosztva",
+      "emptyTitle": "Még nincs közös elszámolás",
+      "emptyDescription": "Ossz meg egy privát vásárlást fent egy közös kiadás elszámolásához a privát főkönyved többi részének felfedése nélkül.",
+      "sharedByYou": "Általad megosztva",
+      "outdatedBadge": "Eredeti szerkesztve",
+      "sourceVoidedBadge": "Eredeti sztornózva",
+      "snapshotId": "ID {{id}}…",
+      "republish": "Újraközzététel",
+      "republishing": "Újraközzététel…",
+      "republishedToast": "Közös pillanatkép frissítve a privát tranzakciód alapján.",
+      "revoke": "Visszavonás"
+    },
+    "revokeDialog": {
+      "title": "Közös elszámolás visszavonása",
+      "description": "Törlöd a(z) „{{label}}” közös pillanatképet, azonnal érvényteleníted a megosztási linket, és elindítod a közös másolat tisztítását?",
+      "downloadedCopyCaveat": "Visszavonás után a közös másolat és link azonnal 404 választ ad. A címzettek által már letöltött vagy elmentett másolatok nem hívhatók vissza.",
+      "confirm": "Pillanatkép visszavonása",
+      "revoking": "Visszavonás…",
+      "revokedToast": "Közös pillanatkép visszavonva és a linkek érvénytelenítve."
+    },
+    "errors": {
+      "moduleDisabled": "Kapcsold be a Háztartás modult a Munkaterület beállításaiban elszámolások megosztása vagy újraközzététele előtt.",
+      "receiptNotAvailable": "A blokkcsatolás megosztása a titkosított dokumentumtár (M2-12) aktiválásáig nem elérhető.",
+      "alreadyShared": "Ez a privát tranzakció már meg van osztva. Használd inkább a meglévő pillanatkép újraközzétételét vagy visszavonását.",
+      "privateRequired": "Csak privát tranzakció osztható meg elszámolási pillanatképként.",
+      "transactionVoided": "Sztornózott tranzakció nem osztható meg és nem tehető újra közzé.",
+      "forbidden": "Csak a pillanatképet megosztó tag módosíthatja vagy vonhatja vissza azt.",
+      "notFound": "Ez a közös elszámolási pillanatkép már nem létezik vagy visszavonták.",
+      "generic": "Az elszámolási művelet sikertelen. Próbáld újra.",
+      "previewStale": "A forrástranzakció megváltozott az előnézet elkészítése óta. Az előnézet frissült — közzététel előtt ellenőrizze az új összeget, dátumot és megnevezést."
+    }
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "budgets-goals-guide": {
+    "title": "Klidné rozpočty a finanční rezerva",
+    "body": "Hlídání měsíčních limitů u 3–5 nejdůležitějších kategorií ve spojení s cílem finanční rezervy vám ukáže plynulý měsíční pokrok.",
+    "actionLabel": "Otevřít Cíle",
+    "keywords": [
+      "rozpočet",
+      "cíl",
+      "rezerva",
+      "spoření"
+    ]
+  },
+  "budgets-rollover-alerts": {
+    "title": "Měsíční rozpočty, převod zůstatku a klidná upozornění",
+    "body": "Nastavte limity pro 3–5 klíčových kategorií. Zapněte převod zůstatku do dalšího měsíce a zvolte vlastní prahy upozornění (např. 80 % a 100 %).",
+    "actionLabel": "Spravovat kategorie",
+    "keywords": [
+      "rozpočty",
+      "převod zůstatku",
+      "limit",
+      "upozornění",
+      "prahy"
+    ]
+  },
+  "budgets-over-limit-signal": {
+    "title": "Jeden nebo více rozpočtů dosáhlo 100 %",
+    "body": "Podívejte se, které transakce limit překročily, nebo zkontrolujte, zda by jednorázový projektový výdaj neměl být vyloučen z běžných měsíčních výdajů.",
+    "actionLabel": "Prohlédnout transakce",
+    "keywords": [
+      "rozpočet",
+      "překročený limit",
+      "upozornění",
+      "přečerpání"
+    ]
+  },
+  "goals-envelope-vs-account": {
+    "title": "Virtuální obálky vs. samostatné spořicí účty",
+    "body": "Obálkovým cílem vyčleníte část zůstatku stávajícího účtu bez zakládání nového účtu v bance, nebo propojíte vyhrazený spořicí účet a jeho stav se bude sledovat automaticky.",
+    "actionLabel": "Zkontrolovat Účty",
+    "keywords": [
+      "cíle",
+      "obálka",
+      "spořicí účet",
+      "spoření",
+      "nouzová rezerva"
+    ]
+  },
+  "goals-balance-unknown-signal": {
+    "title": "Pro výpočet cíle je potřeba počáteční zůstatek účtu",
+    "body": "Alespoň jeden propojený účet nemá zadaný počáteční zůstatek. Doplňte jej na obrazovce Účty, aby se pokrok a odhad splnění cíle počítaly přesně.",
+    "actionLabel": "Otevřít Účty",
+    "keywords": [
+      "cíle",
+      "počáteční zůstatek",
+      "neznámý",
+      "účty"
+    ]
+  },
+  "subscriptions-recurring-audit": {
+    "title": "Kontrola opakovaných plateb podle platební karty",
+    "body": "Sledujte měsíční a roční předplatná spolu s kartou, ze které se strhávají. Tresorium navíc automaticky rozpoznává opakované vzory transakcí, takže nic neunikne vaší pozornosti.",
+    "actionLabel": "Spravovat Karty a metody",
+    "keywords": [
+      "předplatná",
+      "opakované platby",
+      "karty",
+      "audit",
+      "měsíční",
+      "roční"
+    ]
+  },
+  "subscriptions-upcoming-signal": {
+    "title": "Blíží se obnovení předplatného",
+    "body": "Zkontrolujte obnovení plánovaná na příští 1, 7 nebo 30 dní a včas pozastavte či zrušte služby, které už nevyužíváte.",
+    "keywords": [
+      "předplatná",
+      "obnovení",
+      "nadcházející",
+      "upozornění"
+    ]
+  },
+  "methods-last4-safety": {
+    "title": "Jen poslední 4 číslice a kontrola dopadu ztráty karty",
+    "body": "Ukládejte pouze štítek, poslední 4 číslice a měsíc platnosti — celá čísla karet (PAN), CVV a PIN jsou přísně blokována. Pomocí simulátoru dopadu ihned zjistíte, která předplatná je třeba při ztrátě nebo výměně karty aktualizovat.",
+    "actionLabel": "Otevřít Předplatná",
+    "keywords": [
+      "metody",
+      "karty",
+      "poslední 4 číslice",
+      "platnost",
+      "dopad",
+      "pan"
+    ]
+  },
+  "methods-expired-card-signal": {
+    "title": "Vypršela platnost aktivní platební karty",
+    "body": "Zkontrolujte navázaná předplatná a aktualizujte u nich platební metodu, aby opakované platby nečekaně neselhaly.",
+    "actionLabel": "Zkontrolovat Předplatná",
+    "keywords": [
+      "karta",
+      "vypršelá",
+      "platební metoda",
+      "předplatná"
+    ]
+  },
+  "forecast-horizon-whatif": {
+    "title": "Prognóza peněžního toku a dočasné scénáře „co kdyby“",
+    "body": "Prognóza spojuje váš výchozí zůstatek, plánované toky, předplatná, úvěry a historické variabilní výdaje na 1–12 měsíců dopředu. Úpravy „co kdyby“ zůstávají jen v paměti a nikdy nemění účetní knihu.",
+    "keywords": [
+      "prognóza",
+      "projekce",
+      "co kdyby",
+      "horizont",
+      "peněžní tok"
+    ]
+  },
+  "forecast-insufficient-history-signal": {
+    "title": "Pro variabilní výdaje přidejte alespoň celý měsíc historie",
+    "body": "Bez alespoň jednoho celého kalendářního měsíce zaúčtovaných transakcí jsou variabilní výdaje nulové. Importujte nedávný výpis CSV, aby byla základna realistická.",
+    "actionLabel": "Průvodce importem CSV",
+    "keywords": [
+      "prognóza",
+      "historie",
+      "základna",
+      "csv",
+      "import"
+    ]
+  },
+  "projects-envelope-exclude-typical": {
+    "title": "Oddělte rekonstrukce a cesty od běžných rozpočtů",
+    "body": "Seskupte skutečné transakce, vratky a plánované náklady do jedné projektové obálky. Zapněte volbu Vyloučit z běžných výdajů, aby velké jednorázové projekty nezkreslovaly měsíční průměry.",
+    "keywords": [
+      "projekty",
+      "rekonstrukce",
+      "dovolená",
+      "běžné výdaje",
+      "obálka"
+    ]
+  },
+  "projects-incomplete-signal": {
+    "title": "Součtům projektu chybí směnné kurzy",
+    "body": "Jedné nebo více položkám v cizí měně v tomto projektu chybí kurz k jejich datu. Obnovte bezplatné kurzy FX nebo zadejte ruční kurz, aby se součty spočítaly úplně.",
+    "actionLabel": "Otevřít Ocenění",
+    "keywords": [
+      "projekty",
+      "fx",
+      "neúplné",
+      "měna"
+    ]
+  },
+  "personal-loans-pseudonyms": {
+    "title": "Sdílené účty a neformální půjčky pod místními přezdívkami",
+    "body": "Přátele či známé označujte krátkými lokálními přezdívkami (nikdy e-mailem ani telefonem). Přepínáním mezi běžným a opatrným režimem určíte, zda se otevřené pohledávky započítají do čistého jmění.",
+    "keywords": [
+      "osobní půjčky",
+      "dluhy",
+      "rozpočítání",
+      "pohledávky",
+      "přezdívka"
+    ]
+  },
+  "personal-loans-open-signal": {
+    "title": "Evidence částečných splátek nebo vzájemných zápočtů",
+    "body": "U libovolné otevřené pohledávky klikněte na Vyrovnat a zapište bankovní převod, splátku v hotovosti nebo vzájemný zápočet beze změny původní výdajové transakce.",
+    "keywords": [
+      "osobní půjčky",
+      "vyrovnat",
+      "splátka",
+      "zápočet"
+    ]
+  },
+  "contracts-notice-windows": {
+    "title": "Už nezmeškáte výpovědní lhůtu žádné smlouvy",
+    "body": "Sledujte pojistky, nájmy, energie a telekomunikační smlouvy včetně výpovědních lhůt. Tresorium spočítá poslední den pro podání výpovědi dříve, než se smlouva automaticky prodlouží.",
+    "keywords": [
+      "smlouvy",
+      "výpověď",
+      "termín",
+      "automatické prodloužení",
+      "pojištění"
+    ]
+  },
+  "contracts-expiring-signal": {
+    "title": "Blíží se konec výpovědní lhůty smlouvy",
+    "body": "Zkontrolujte smlouvy s blížícím se termínem výpovědi, abyste měli čas vyjednat lepší podmínky, změnit dodavatele nebo smlouvu zrušit před prodloužením.",
+    "keywords": [
+      "smlouvy",
+      "končící",
+      "termín",
+      "prodloužení"
+    ]
+  },
+  "inflation-l1-categories": {
+    "title": "Úroveň 1: osobní inflace z opakovaných výdajů",
+    "body": "Úroveň 1 automaticky porovnává vaše skutečné meziroční výdaje v opakovaných kategoriích a předplatných a odděluje růst cen od změny nakupovaného množství.",
+    "keywords": [
+      "inflace",
+      "osobní inflace",
+      "meziroční",
+      "kategorie",
+      "úroveň 1"
+    ]
+  },
+  "inflation-l2-basket": {
+    "title": "Úroveň 2: spotřební koš a sledování zmenšování balení",
+    "body": "Úroveň 2 sleduje přesné jednotkové ceny (za kg, litr nebo kus) z potvrzených položek účtenek a upozorňuje na shrinkflaci, když se balení zmenší při zachování ceny.",
+    "keywords": [
+      "inflace",
+      "koš",
+      "shrinkflace",
+      "položky účtenek",
+      "úroveň 2"
+    ]
+  },
+  "inflation-consent-signal": {
+    "title": "Pro odemknutí Úrovně 2 potvrďte souhlas se soukromým košem",
+    "body": "Váš produktový koš je přísně soukromý. Udělte na této obrazovce výslovný souhlas, aby se položky účtenek začaly převádět do vašeho osobního inflačního koše.",
+    "keywords": [
+      "inflace",
+      "souhlas",
+      "koš",
+      "soukromí"
+    ]
+  }
+}

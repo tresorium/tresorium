@@ -1,0 +1,320 @@
+{
+  "capture": {
+    "title": "Kamera-Erfassung & sicherer Upload",
+    "subtitle": "Fotografiere einen Beleg oder lade JPEG, PNG, WebP oder PDF hoch (max. 20 MiB). Bilder werden ausgerichtet und ohne EXIF-, GPS- und Kameradaten als WebP neu kodiert.",
+    "badgeExifStrip": "EXIF & GPS entfernt",
+    "badgeMaxSize": "Max. 20 MiB · 30 MP",
+    "disabledTitle": "Modul „Belege & Rechnungen“ ist aus",
+    "disabledDescription": "Aktiviere „Belege & Rechnungen“ in der Einrichtung, um Belege und Rechnungen zu erfassen oder hochzuladen.",
+    "enableModuleAction": "Einrichtung öffnen",
+    "privacyWarning": {
+      "title": "Sensible Daten vor Upload prüfen (kein automatisches OCR oder KI)",
+      "body": "Ohne OCR kann Tresorium nicht garantieren, Kartennummern (PAN), CVV/CVC oder sensible Texte in Bildpixeln oder gescannten PDFs zu erkennen. Schwärze sensible Stellen unten oder verwirf die Datei vor dem Upload.",
+      "noAutoAi": "KI wird niemals automatisch ohne deine ausdrückliche Einwilligung für Belegscans aktiviert."
+    },
+    "stage": {
+      "title": "Foto aufnehmen oder Datei wählen",
+      "description": "Einzelbild-JPEG, PNG, WebP oder nicht vertrauenswürdiger PDF-Anhang. SVG, animierte WebP/APNG und gefälschte Dateiendungen werden blockiert.",
+      "emptyTitle": "Keine Datei gewählt",
+      "emptyHint": "Nutze die Rückkamera oder wähle eine JPEG-, PNG-, WebP- oder PDF-Datei bis 20 MiB. Zeichne vor dem Upload schwarze Schwärzungsfelder über sensible Bereiche.",
+      "ephemeralMemoryNote": "Vorschauen liegen nur im flüchtigen RAM und werden bei Verwerfen, Upload, Schließen, Bereichswechsel, Abmeldung oder Offline sofort gelöscht."
+    },
+    "actions": {
+      "takePhoto": "Foto aufnehmen",
+      "chooseFile": "Datei wählen",
+      "discard": "Verwerfen",
+      "verifyAndUpload": "Bereinigen & prüfen",
+      "verifying": "Wird bereinigt…",
+      "verifyAndUploadPrivate": "Als Privat hochladen",
+      "verifyAndUploadShared": "Als Geteilt hochladen"
+    },
+    "redaction": {
+      "hint": "Ziehe unten über das Bild, um Kartennummern, Adressen oder persönliche Daten vor dem Upload dauerhaft schwarz zu verdecken.",
+      "canvasAria": "Bildfläche zur Schwärzung vor Upload",
+      "countBadge": "{{count}} Schwärzung(en)",
+      "undo": "Rückgängig",
+      "clear": "Leeren"
+    },
+    "pdf": {
+      "untrustedNotice": "Nicht vertrauenswürdiger Nur-Download-Anhang: Tresorium rendert PDFs nie inline, führt keine PDF-Skripte aus und parst PDFs nie als Kontoauszüge. Verwirf die Datei, falls sensible Kartennummern enthalten sind."
+    },
+    "metadata": {
+      "title": "Dokumentdetails",
+      "description": "Wähle Dokumenttyp und optionale Rechnungsdaten. Kartengeheimnisse sind strikt gesperrt.",
+      "docTypeLabel": "Dokumenttyp",
+      "scopeLabel": "Sichtbarkeit",
+      "notesLabel": "Notizen (optional)",
+      "notesPlaceholder": "Kurze Beschreibung (niemals Kartennummern oder CVV)"
+    },
+    "docTypes": {
+      "receipt": "Beleg (Haushalt)",
+      "invoice": "Rechnung (B2B / VAT)",
+      "bill": "Versorger / Rechnung"
+    },
+    "scopes": {
+      "shared": "Gemeinsam (Haushalt)",
+      "private": "Privat (ich)",
+      "privateHint": "Nur für dich sichtbar",
+      "sharedHint": "Für Haushaltsmitglieder sichtbar"
+    },
+    "b2b": {
+      "heading": "Optionale B2B- / VAT-Felder",
+      "hint": "In optionalen Spalten gespeichert; bleibt bei Haushaltsbelegen leer.",
+      "taxIdLabel": "Steuer-ID Gegenpartei (NIP / VAT)",
+      "taxIdPlaceholder": "z. B. PL5261040828",
+      "netLabel": "Nettobetrag ({{currency}})",
+      "vatLabel": "VAT-Betrag ({{currency}})",
+      "vatRateLabel": "VAT-Satz (%)"
+    },
+    "result": {
+      "title": "Dokument bereinigt und geprüft",
+      "mime": "Ausgabe-MIME",
+      "size": "Bereinigte Größe",
+      "dimensions": "Ausgerichtete Maße",
+      "exif": "Metadaten",
+      "exifStrippedYes": "EXIF / GPS / ICC entfernt",
+      "pdfUntrusted": "PDF (nur Download)",
+      "sha256": "SHA-256",
+      "memoryCleared": "Originalvorschau und Dateipuffer wurden aus dem Browserspeicher gelöscht.",
+      "openDetails": "Belegdetails öffnen"
+    },
+    "errors": {
+      "noFile": "Wähle oder fotografiere zuerst eine Datei.",
+      "empty": "Die gewählte Datei ist leer.",
+      "tooLarge": "Datei überschreitet das Limit von 20 MiB.",
+      "unsupportedType": "Dateityp nicht unterstützt. Nur Einzelbild-JPEG, PNG, WebP und PDF sind erlaubt (SVG und GIF sind gesperrt).",
+      "spoofedType": "Dateiendung oder MIME-Typ passt nicht zur tatsächlichen Binärsignatur.",
+      "animatedNotAllowed": "Animierte PNG (APNG) und animierte WebP sind nicht zulässig. Lade ein Einzelbild hoch.",
+      "pixelLimitExceeded": "Das Bild überschreitet das Sicherheitslimit von 30 Megapixeln (30 MP).",
+      "decodeTimeout": "Die Bilddekodierung hat das Zeitlimit überschritten.",
+      "decodeFailed": "Das Bild konnte nicht sicher dekodiert werden und ist eventuell beschädigt.",
+      "invalidPdf": "Die PDF-Datei wirkt fehlerhaft oder unvollständig.",
+      "cardSecretForbidden": "Vollständige Kartennummern (PAN), CVV/CVC und PIN sind in Dateinamen, Steuer-IDs und Notizen strikt verboten.",
+      "invalidB2bAmount": "Gib einen gültigen Betrag passend zur Währungsgenauigkeit ein.",
+      "invalidVatRate": "Gib einen gültigen VAT-Satz zwischen 0 und 100 % ein (max. 2 Nachkommastellen).",
+      "moduleDisabled": "Aktiviere zuerst „Belege & Rechnungen“ in der Einrichtung.",
+      "forbidden": "Deine Rolle oder dein Token darf keine Belege hochladen (write:receipts erforderlich).",
+      "generic": "Dokumentprüfung fehlgeschlagen. Bitte erneut versuchen."
+    },
+    "privacyShortNote": "Wird lokal auf deinem Server verarbeitet; EXIF/GPS-Metadaten werden entfernt."
+  },
+  "receipt": {
+    "untitled": "Unbenanntes Dokument",
+    "subtitle": "Ordne diesen Beleg oder diese Rechnung verbuchten Transaktionen zu, bearbeite N:M-Aufteilungen und kategorisiere Positionen ohne erneute Kontobelastung.",
+    "backToCapture": "Zur Erfassung",
+    "readOnlyBadge": "Nur Lesen",
+    "moduleDisabledReadonly": "Das Modul „Belege & Rechnungen“ ist derzeit aus. Bestehende Dokumente lassen sich ansehen und laden, aber nicht bearbeiten.",
+    "errorTitle": "Dokument konnte nicht geladen werden",
+    "errorDescription": "Das Dokument wurde eventuell gelöscht oder liegt außerhalb deiner Zugriffsrechte.",
+    "actions": {
+      "download": "Geprüfte Datei laden",
+      "downloading": "Wird geprüft & geladen…",
+      "saveMetadata": "Metadaten speichern",
+      "runAiOcr": "KI-OCR-Entwurf",
+      "runningAiOcr": "Entwurf läuft…",
+      "viewSuggestions": "KI-Vorschläge",
+      "openAiSettings": "KI & Freigaben"
+    },
+    "metadata": {
+      "title": "Metadaten & Garantien",
+      "description": "Bearbeite Händler, Datum, Summe, Garantien und Notizen. Der Volltextindex wird beim Speichern sofort aktualisiert.",
+      "vendorLabel": "Händler / Lieferant",
+      "vendorPlaceholder": "z. B. Supermarkt, Elektronikmarkt",
+      "dateLabel": "Belegdatum",
+      "totalLabel": "Belegsumme",
+      "currencyLabel": "Währung",
+      "warrantyHeading": "Garantie- & Gewährleistungsfristen",
+      "warrantyUntilLabel": "Herstellergarantie bis",
+      "statutoryWarrantyLabel": "Gesetzl. Gewährleistung bis"
+    },
+    "matching": {
+      "title": "Buchungszuordnung & Verknüpfungen",
+      "description": "Kandidaten entsprechen exakt Betrag und Währung, sortiert nach Datumsabstand. Nichts wird ohne deine Bestätigung verknüpft.",
+      "suggestionsHeading": "Passende Kandidaten",
+      "noAutoLinkBadge": "Kein Auto-Link",
+      "noCandidates": "Keine passenden Buchungen innerhalb von ±7 Tagen für diesen Betrag und diese Währung gefunden.",
+      "unnamedTx": "Unbenannte Buchung",
+      "sameDay": "Gleicher Tag",
+      "dayDistance": "±{{days}}T",
+      "remainingHint": "Nicht zugeordnet: {{amount}}",
+      "confirmLink": "Verknüpfen",
+      "linkedBadge": "Verknüpft",
+      "createNewTx": "Neue Buchung"
+    },
+    "createTx": {
+      "title": "Neue Ausgabenbuchung erstellen & verknüpfen",
+      "expenseAmountLabel": "Ausgabenbetrag",
+      "submit": "Buchen & verknüpfen"
+    },
+    "links": {
+      "heading": "Verknüpfte Buchungen (N:M)",
+      "allocatedTotal": "Zugeordnet: {{amount}}",
+      "empty": "Noch keine Buchungen verknüpft. Bestätige einen Vorschlag, wähle eine bestehende Buchung oder erstelle eine neue.",
+      "allocatedLabel": "Zugeordneter Betrag",
+      "remove": "Entfernen",
+      "addExistingLabel": "Buchung im selben Bereich wählen",
+      "addExistingPlaceholder": "Buchung zum Verknüpfen wählen…",
+      "addButton": "Link +",
+      "saveAtomic": "Links atomar speichern",
+      "noRedebitNote": "Ändern oder Ersetzen von Verknüpfungen läuft atomar und verändert niemals Kontostände."
+    },
+    "items": {
+      "title": "Manuelle Belegpositionen & Splits",
+      "description": "Erfasse Positionen, Rabatte und Kategorien manuell. Die exakte Nettosumme wird strikt geprüft, bevor Splits übernommen werden.",
+      "netSumBadge": "Positionen netto: {{amount}}",
+      "balancedBadge": "Exakt gleich",
+      "mismatchBadge": "Differenz: {{delta}}",
+      "empty": "Noch keine Positionen. Füge unten Artikel hinzu, um Einzelposten, Rabatte und Kategorie-Splits zu erfassen.",
+      "colLabel": "Position",
+      "labelPlaceholder": "z. B. Bio-Brot",
+      "colQty": "Menge",
+      "colGross": "Brutto",
+      "colDiscount": "Rabatt",
+      "notesPlaceholder": "Optionale Notiz",
+      "removeRow": "Position entfernen",
+      "addRow": "Position +",
+      "saveItems": "Positionen speichern",
+      "applySplits": "Als Buchungs-Split anwenden",
+      "splitInvariantNote": "Übernehmen der Belegpositionen aktualisiert die Kategorie-Splits über M1-11 split(), ohne Kontostände erneut zu belasten.",
+      "moreFields": "Rabatt / Asset / Notizen",
+      "hideMoreFields": "Zusatzfelder ausblenden"
+    },
+    "toasts": {
+      "metadataSaved": "Dokument-Metadaten und Suchindex gespeichert.",
+      "linksSaved": "Buchungsverknüpfungen atomar aktualisiert.",
+      "transactionCreated": "Neue Buchung erfasst und verknüpft.",
+      "itemsSaved": "Belegpositionen gespeichert.",
+      "splitsApplied": "{{count}} Split-Zeile(n) auf die verknüpfte Buchung angewendet.",
+      "aiDraftCreated": "KI-OCR-Entwurf erstellt – prüfe und bestätige ihn unter „KI-Vorschläge“, bevor etwas gespeichert wird."
+    },
+    "errors": {
+      "itemsSumMismatch": "Die Summe der Belegpositionen entspricht nicht dem Dokument oder der Buchung (422).",
+      "itemsEmpty": "Füge mindestens eine Position hinzu, bevor du Splits anwendest.",
+      "notLinked": "Verknüpfe das Dokument erst mit einer verbuchten Transaktion.",
+      "multipleLinks": "Dokument ist mit mehreren Buchungen verknüpft; für Positions-Splits ist eine volle 1:1-Verknüpfung nötig.",
+      "categoryRequired": "Ordne jeder Belegposition eine Kategorie zu, bevor du Splits anwendest.",
+      "exceedsTransaction": "Die zugeordneten Beträge würden die Buchungssumme übersteigen.",
+      "exceedsDocument": "Die zugeordneten Beträge würden die Dokumentsumme übersteigen.",
+      "scopeMismatch": "Dokument, Konto, Kategorie und Buchung müssen im selben Bereich liegen.",
+      "currencyMismatch": "Die Dokumentwährung muss zur verknüpften Buchung oder zum Konto passen.",
+      "transferForbidden": "Interne Umbuchungen dürfen nicht mit Belegen oder Rechnungen verknüpft werden.",
+      "cardSecretForbidden": "Vollständige Kartennummern (PAN), CVV/CVC und PIN sind strikt verboten.",
+      "moduleDisabled": "Aktiviere „Belege & Rechnungen“ in der Einrichtung, um Änderungen vorzunehmen.",
+      "accountRequired": "Wähle ein aktives Konto im Bereich dieses Dokuments.",
+      "itemLabelRequired": "Jede Belegposition braucht eine Bezeichnung.",
+      "invalidAmount": "Gib einen gültigen Dezimalbetrag passend zur Währungsgenauigkeit ein.",
+      "downloadFailed": "Das verschlüsselte Dokument konnte nicht geprüft und geladen werden.",
+      "forbidden": "Deine Rolle erlaubt keine Bearbeitung von Belegen.",
+      "aiConsentRequired": "KI-Beleg-OCR ist deaktiviert. Aktiviere zuerst Beleg-OCR-Freigabe und Anbieter unter „KI & Freigaben“.",
+      "aiLocalUnavailable": "Die lokale KI-Engine ist nicht erreichbar oder nicht kompatibel mit striktem Responses-OCR.",
+      "aiExtractionInvalid": "Die KI-Antwort hat Schema- oder Sicherheitsprüfung nicht bestanden. Keine Änderungen gespeichert.",
+      "itemInBasketError": "Diese Belegposition steckt in deinem Inflationswarenkorb. Entferne sie zuerst dort.",
+      "resourceInUse": "Diese Belegposition wird noch verwendet und kann nicht gelöscht werden.",
+      "generic": "Vorgang fehlgeschlagen. Prüfe deine Eingaben und versuche es erneut."
+    },
+    "unsavedBadge": "Ungespeicherte Änderungen",
+    "backToArchive": "Zurück zum Archiv",
+    "tabs": {
+      "summary": "Übersicht & Verknüpfung",
+      "items": "Positionen ({{count}})",
+      "metadata": "Metadaten & Garantie"
+    },
+    "summaryKpi": {
+      "total": "Belegsumme",
+      "date": "Ausstellungsdatum",
+      "links": "Verknüpfte Buchungen",
+      "items": "Positionen",
+      "unset": "Nicht festgelegt",
+      "itemsSum": "Summe der Positionen:"
+    },
+    "dirtyNavDialog": {
+      "title": "Ungespeicherte Änderungen verwerfen?",
+      "description": "Sie haben ungespeicherte Änderungen an diesem Dokument. Wenn Sie die Seite jetzt verlassen, gehen diese verloren.",
+      "stay": "Auf der Seite bleiben",
+      "discard": "Verwerfen und verlassen"
+    }
+  },
+  "archive": {
+    "title": "Dokumentenarchiv & Garantien",
+    "subtitle": "Volltextsuche über sichtbare Händler, Belegpositionen, Notizen und Steuer-IDs. Private Dokumente und Zähler bleiben für andere unsichtbar.",
+    "readOnlyBadge": "Nur Lesen",
+    "moduleDisabledReadonly": "Das Modul „Belege & Rechnungen“ ist derzeit deaktiviert. Du kannst bestehende Dokumente suchen, ansehen und laden; Warnaktionen sind gesperrt.",
+    "enableModuleAction": "Einrichtung öffnen",
+    "errorTitle": "Dokumentenarchiv konnte nicht geladen werden",
+    "errorDescription": "Der Server hat keine Archivergebnisse geliefert. Bitte erneut versuchen.",
+    "actions": {
+      "captureNew": "Erfassen / Upload",
+      "openDocument": "Details öffnen",
+      "download": "Download"
+    },
+    "alerts": {
+      "title": "Garantie- & Gewährleistungserinnerungen",
+      "description": "Automatische 30-Tage- und 7-Tage-Erinnerungen für Herstellergarantie und gesetzliche Gewährleistung. Jeder Link öffnet das Dokument.",
+      "checkNow": "Warnungen prüfen",
+      "showAcknowledged": "Bestätigte zeigen",
+      "hideAcknowledged": "Bestätigte ausblenden",
+      "loading": "Garantiewarnungen werden geladen…",
+      "empty": "Keine aktiven 30- oder 7-Tage-Garantiewarnungen in dieser Ansicht.",
+      "windowBadge": "{{days}}T-Fenster",
+      "acknowledgedBadge": "Bestätigt",
+      "acknowledge": "Bestätigen",
+      "acknowledgedToast": "Garantieerinnerung bestätigt.",
+      "evaluatedToast": "Garantieerinnerungen aktualisiert ({{count}} neu).",
+      "compactEmptyTitle": "Keine anstehenden Garantie-Erinnerungen",
+      "expandToggle": "Details anzeigen",
+      "collapseToggle": "Ausblenden"
+    },
+    "warranty": {
+      "kind": {
+        "warranty": "Garantie",
+        "statutory": "Gewährleistung"
+      },
+      "today": "Läuft heute ab",
+      "inDays": "In {{count}}T",
+      "expiredDaysAgo": "Vor {{count}}T abgelaufen",
+      "warrantyDateBadge": "Garantie {{date}} ({{remaining}})",
+      "statutoryDateBadge": "Gewährl. {{date}} ({{remaining}})"
+    },
+    "search": {
+      "title": "Archiv durchsuchen",
+      "description": "Suche nach Händlern, Belegpositionen, Notizen, Dateinamen und Steuer-IDs strikt im aktiven Bereich.",
+      "label": "Dokumente suchen",
+      "placeholder": "Händler, Artikel, Notiz oder Steuer-ID…",
+      "submit": "Suchen",
+      "clear": "Leeren"
+    },
+    "filters": {
+      "docTypeLabel": "Dokumenttyp",
+      "docTypeAll": "Alle Typen",
+      "warrantyLabel": "Garantiestatus",
+      "warrantyAll": "Alle Stati",
+      "warrantyActive": "Aktiv ({{count}})",
+      "warrantyExpiring30": "Läuft in 30T ab ({{count}})",
+      "warrantyExpiring7": "Läuft in 7T ab ({{count}})",
+      "warrantyExpired": "Abgelaufen ({{count}})",
+      "fromLabel": "Belegdatum von",
+      "toLabel": "Belegdatum bis",
+      "reset": "Filter zurücksetzen"
+    },
+    "results": {
+      "heading": "Dokumente ({{count}})",
+      "queryActive": "Treffer für „{{query}}“",
+      "emptyTitle": "Noch keine Dokumente in dieser Ansicht",
+      "emptyDescription": "Fotografiere oder lade einen Beleg oder eine Rechnung hoch, um dein durchsuchbares verschlüsseltes Archiv aufzubauen.",
+      "noMatchTitle": "Keine passenden Dokumente",
+      "noMatchDescription": "Passe Suchbegriff, Dokumenttyp, Garantiefilter oder Zeitraum an.",
+      "dateLabel": "Datum: {{date}}",
+      "taxIdLabel": "Steuer-ID: {{taxId}}",
+      "itemsCount": "{{count}} Position(en)",
+      "activeAlertsBadge": "{{count}} Hinweis(e)",
+      "limitNotice": "Erste {{shown}} von {{total}} Dokumenten angezeigt. Verfeinere Suche oder Datumsfilter."
+    },
+    "errors": {
+      "invalidDateRange": "Das Enddatum muss am oder nach dem Startdatum liegen.",
+      "moduleDisabled": "Aktiviere „Belege & Rechnungen“ in der Einrichtung, um Garantiewarnungen zu aktualisieren.",
+      "forbidden": "Deine Rolle erlaubt kein Aktualisieren von Garantiewarnungen.",
+      "downloadFailed": "Das verschlüsselte Dokument konnte nicht geprüft und geladen werden.",
+      "generic": "Archivaktion fehlgeschlagen. Bitte erneut versuchen."
+    }
+  }
+}

@@ -1,0 +1,320 @@
+{
+  "capture": {
+    "title": "Focení a bezpečný příjem dokumentů",
+    "subtitle": "Vyfoťte účtenku nebo nahrajte JPEG, PNG, WebP či PDF (max. 20 MiB). Obrázky se automaticky otočí a překódují do WebP s odstraněním metadat EXIF, GPS a fotoaparátu.",
+    "badgeExifStrip": "EXIF a GPS odstraněny",
+    "badgeMaxSize": "Max. 20 MiB · 30 MP",
+    "disabledTitle": "Modul Účtenky a faktury je vypnutý",
+    "disabledDescription": "Zapněte modul Účtenky a faktury v Nastavení prostoru, abyste mohli fotit nebo nahrávat účtenky a faktury.",
+    "enableModuleAction": "Otevřít nastavení prostoru",
+    "privacyWarning": {
+      "title": "Zkontrolujte citlivé údaje před nahráním (bez automatického OCR či AI)",
+      "body": "Bez OCR nemůže Tresorium zaručit rozpoznání čísel karet (PAN), CVV/CVC nebo jiného citlivého textu v pixelech obrázku či naskenovaného PDF. Před nahráním citlivá místa níže začerněte nebo soubor zahoďte.",
+      "noAutoAi": "AI se bez vašeho výslovného volitelného souhlasu nikdy automaticky nezapíná ke skenování ani prohlížení dokumentů."
+    },
+    "stage": {
+      "title": "Vyfotit nebo vybrat soubor",
+      "description": "Jednosnímkový JPEG, PNG, WebP nebo nedůvěryhodná příloha PDF. SVG, animované WebP/APNG a podvržené přípony souborů jsou blokovány.",
+      "emptyTitle": "Není vybrán žádný soubor",
+      "emptyHint": "Použijte zadní fotoaparát nebo vyberte soubor JPEG, PNG, WebP či PDF do 20 MiB. Na obrázcích můžete před nahráním nakreslit černé začerňovací obdélníky přes citlivé údaje.",
+      "ephemeralMemoryNote": "Náhledy žijí výhradně v dočasné paměti RAM a okamžitě se mažou při zahození, nahrání, zavření, přepnutí prostoru, odhlášení nebo přechodu do offline režimu."
+    },
+    "actions": {
+      "takePhoto": "Vyfotit",
+      "chooseFile": "Vybrat soubor",
+      "discard": "Zahodit soubor",
+      "verifyAndUpload": "Vyčistit a ověřit soubor",
+      "verifying": "Čištění…",
+      "verifyAndUploadPrivate": "Uložit jako Soukromé",
+      "verifyAndUploadShared": "Uložit jako Sdílené"
+    },
+    "redaction": {
+      "hint": "Tažením přes obrázek níže trvale zakryjte čísla karet, adresy nebo osobní údaje černými poli před nahráním.",
+      "canvasAria": "Plátno pro začernění obrázku před nahráním",
+      "countBadge": "{{count}} začernění",
+      "undo": "Zpět",
+      "clear": "Vymazat"
+    },
+    "pdf": {
+      "untrustedNotice": "Nedůvěryhodná příloha pouze ke stažení: Tresorium nikdy nevykresluje PDF vloženě, nespouští skripty PDF a neparsuje PDF jako bankovní výpisy. Obsahuje-li citlivá čísla karet, soubor zahoďte."
+    },
+    "metadata": {
+      "title": "Podrobnosti dokumentu",
+      "description": "Vyberte typ dokumentu a volitelná metadata faktury či účtu. Tajné údaje karet jsou přísně blokovány.",
+      "docTypeLabel": "Typ dokumentu",
+      "scopeLabel": "Rozsah",
+      "notesLabel": "Poznámky (volitelné)",
+      "notesPlaceholder": "Krátký popis (nikdy nezadávejte celá čísla karet ani CVV)"
+    },
+    "docTypes": {
+      "receipt": "Účtenka (domácnost)",
+      "invoice": "Faktura (B2B / VAT)",
+      "bill": "Vyúčtování / Energie"
+    },
+    "scopes": {
+      "shared": "Sdílené (domácnost)",
+      "private": "Soukromé (moje)",
+      "privateHint": "Viditelné jen pro vás",
+      "sharedHint": "Viditelné pro domácnost"
+    },
+    "b2b": {
+      "heading": "Volitelná pole B2B / VAT",
+      "hint": "Ukládáno do volitelných sloupců; u účtenek domácnosti zůstává prázdné.",
+      "taxIdLabel": "Daňové ID protistrany (DIČ / NIP / VAT)",
+      "taxIdPlaceholder": "např. PL5261040828",
+      "netLabel": "Částka bez daně ({{currency}})",
+      "vatLabel": "Částka VAT ({{currency}})",
+      "vatRateLabel": "Sazba VAT (%)"
+    },
+    "result": {
+      "title": "Dokument byl vyčištěn a ověřen",
+      "mime": "Výstupní MIME",
+      "size": "Vyčištěná velikost",
+      "dimensions": "Orientované rozměry",
+      "exif": "Metadata",
+      "exifStrippedYes": "EXIF / GPS / ICC odstraněny",
+      "pdfUntrusted": "Nedůvěryhodné PDF (pouze ke stažení)",
+      "sha256": "SHA-256",
+      "memoryCleared": "Původní náhled a vyrovnávací paměť souboru byly vymazány z paměti prohlížeče.",
+      "openDetails": "Otevřít detail účtenky"
+    },
+    "errors": {
+      "noFile": "Nejprve vyberte nebo vyfoťte soubor.",
+      "empty": "Vybraný soubor je prázdný.",
+      "tooLarge": "Soubor překračuje maximální povolenou velikost 20 MiB.",
+      "unsupportedType": "Nepodporovaný typ souboru. Povoleny jsou pouze jednosnímkové JPEG, PNG, WebP a PDF (SVG a GIF jsou blokovány).",
+      "spoofedType": "Přípona souboru nebo typ MIME neodpovídá skutečnému binárnímu podpisu souboru.",
+      "animatedNotAllowed": "Animované PNG (APNG) a animované WebP obrázky nejsou povoleny. Nahrajte jednosnímkový obrázek.",
+      "pixelLimitExceeded": "Obrázek překračuje bezpečnostní limit 30 megapixelů (30 MP).",
+      "decodeTimeout": "Dekódování obrázku překročilo bezpečnostní časový limit.",
+      "decodeFailed": "Obrázek se nepodařilo bezpečně dekódovat a může být poškozen.",
+      "invalidPdf": "Soubor PDF vypadá poškozený nebo neúplný.",
+      "cardSecretForbidden": "Celá čísla karet (PAN), CVV/CVC a PIN jsou přísně zakázány v názvech souborů, daňových ID i poznámkách.",
+      "invalidB2bAmount": "Zadejte platnou peněžní částku odpovídající přesnosti měny.",
+      "invalidVatRate": "Zadejte platnou sazbu VAT mezi 0 a 100 % (až 2 desetinná místa).",
+      "moduleDisabled": "Nejprve zapněte modul Účtenky a faktury v Nastavení prostoru.",
+      "forbidden": "Vaše role nebo token nemá oprávnění nahrávat účtenky (vyžaduje write:receipts).",
+      "generic": "Ověření dokumentu selhalo. Zkuste to prosím znovu."
+    },
+    "privacyShortNote": "Zpracováno lokálně na vašem serveru; EXIF/GPS metadata jsou odstraněna."
+  },
+  "receipt": {
+    "untitled": "Dokument bez názvu",
+    "subtitle": "Spárujte tuto účtenku nebo fakturu se zaúčtovanými transakcemi, upravte vazby N:M a rozdělte kategorizované položky bez opakovaného stržení zůstatku účtu.",
+    "backToCapture": "Zpět na zachycení",
+    "readOnlyBadge": "Pouze pro čtení",
+    "moduleDisabledReadonly": "Modul Účtenky a faktury je aktuálně vypnutý. Stávající dokumenty můžete prohlížet a stahovat, ale úpravy jsou uzamčeny.",
+    "errorTitle": "Dokument se nepodařilo načíst",
+    "errorDescription": "Tento dokument mohl být smazán nebo patří do rozsahu, ke kterému nemáte přístup.",
+    "actions": {
+      "download": "Stáhnout ověřený soubor",
+      "downloading": "Ověřování a stahování…",
+      "saveMetadata": "Uložit metadata",
+      "runAiOcr": "Spustit návrh AI OCR",
+      "runningAiOcr": "Vytváření návrhu AI…",
+      "viewSuggestions": "Návrhy AI",
+      "openAiSettings": "Otevřít AI a souhlas"
+    },
+    "metadata": {
+      "title": "Metadata a záruky",
+      "description": "Upravte obchodníka, datum, celkovou částku, záruky a poznámky. Fulltextový vyhledávací index se aktualizuje ihned při uložení.",
+      "vendorLabel": "Obchodník / Dodavatel",
+      "vendorPlaceholder": "např. Potraviny, Elektro",
+      "dateLabel": "Datum dokumentu",
+      "totalLabel": "Celková částka dokumentu",
+      "currencyLabel": "Měna",
+      "warrantyHeading": "Data záruky a zákonné odpovědnosti za vady",
+      "warrantyUntilLabel": "Záruka výrobce do",
+      "statutoryWarrantyLabel": "Zákonná záruka do"
+    },
+    "matching": {
+      "title": "Párování a vazby transakcí",
+      "description": "Kandidáti odpovídají přesné částce a měně seřazeni podle časové vzdálenosti. Nic se nepropojí, dokud to výslovně nepotvrdíte.",
+      "suggestionsHeading": "Seřazení kandidáti shody",
+      "noAutoLinkBadge": "Bez automatického párování",
+      "noCandidates": "V rozmezí ±7 dnů nebyly pro tuto částku a měnu nalezeny žádné odpovídající zaúčtované transakce.",
+      "unnamedTx": "Transakce bez názvu",
+      "sameDay": "Přesný den",
+      "dayDistance": "±{{days}} d",
+      "remainingHint": "Nealokováno: {{amount}}",
+      "confirmLink": "Potvrdit vazbu",
+      "linkedBadge": "Propojeno",
+      "createNewTx": "Nová transakce"
+    },
+    "createTx": {
+      "title": "Vytvořit a propojit novou výdajovou transakci",
+      "expenseAmountLabel": "Výše výdaje",
+      "submit": "Zaúčtovat a propojit transakci"
+    },
+    "links": {
+      "heading": "Propojené transakce (alokace N:M)",
+      "allocatedTotal": "Alokováno: {{amount}}",
+      "empty": "Zatím nejsou propojeny žádné transakce. Potvrďte seřazený návrh, vyberte stávající transakci nebo vytvořte novou.",
+      "allocatedLabel": "Alokovaná částka",
+      "remove": "Odebrat vazbu",
+      "addExistingLabel": "Vyberte transakci ze stejného rozsahu",
+      "addExistingPlaceholder": "Vyberte transakci k propojení…",
+      "addButton": "Přidat vazbu",
+      "saveAtomic": "Uložit vazby atomicky",
+      "noRedebitNote": "Úprava nebo nahrazení vazeb probíhá v jedné atomické databázové transakci a nikdy nemění zůstatky účtů."
+    },
+    "items": {
+      "title": "Ruční položky účtenky a rozdělení",
+      "description": "Zadejte položky, slevy a kategorie ručně. Před uplatněním rozdělení na propojenou transakci se přísně ověřuje přesný čistý součet.",
+      "netSumBadge": "Čistý součet položek: {{amount}}",
+      "balancedBadge": "Přesná shoda",
+      "mismatchBadge": "Rozdíl: {{delta}}",
+      "empty": "Zatím žádné položky. Přidejte položky níže pro sledování položkových nákupů, slev a rozdělení kategorií.",
+      "colLabel": "Název položky",
+      "labelPlaceholder": "např. Kváskový chléb",
+      "colQty": "Množ.",
+      "colGross": "Brutto",
+      "colDiscount": "Sleva",
+      "notesPlaceholder": "Volitelná poznámka k položce",
+      "removeRow": "Odebrat položku",
+      "addRow": "Přidat položku",
+      "saveItems": "Uložit položky",
+      "applySplits": "Uplatnit položky do rozdělení transakce",
+      "splitInvariantNote": "Uplatnění položek účtenky aktualizuje rozdělení kategorií transakce přes M1-11 split() bez opakovaného stržení nebo změny zůstatků účtů.",
+      "moreFields": "Sleva / majetek / poznámky",
+      "hideMoreFields": "Skrýt další pole"
+    },
+    "toasts": {
+      "metadataSaved": "Metadata dokumentu a vyhledávací index byly uloženy.",
+      "linksSaved": "Vazby transakcí byly atomicky aktualizovány.",
+      "transactionCreated": "Nová transakce byla zaúčtována a propojena.",
+      "itemsSaved": "Položky účtenky byly uloženy.",
+      "splitsApplied": "Na propojenou transakci bylo uplatněno {{count}} řádků rozdělení.",
+      "aiDraftCreated": "Návrh AI OCR byl vytvořen — před uložením jakýchkoli změn jej zkontrolujte a schvalte v Návrzích AI."
+    },
+    "errors": {
+      "itemsSumMismatch": "Součet položek účtenky neodpovídá celkové částce dokumentu ani propojené transakce (422).",
+      "itemsEmpty": "Před uplatněním rozdělení přidejte alespoň jednu položku.",
+      "notLinked": "Před uplatněním rozdělení propojte tento dokument se zaúčtovanou transakcí.",
+      "multipleLinks": "Dokument je propojen s více transakcemi; před uplatněním rozdělení položek použijte plnou vazbu 1:1.",
+      "categoryRequired": "Před uplatněním rozdělení přiřaďte kategorii každé položce účtenky.",
+      "exceedsTransaction": "Alokované vazby by překročily celkovou částku transakce.",
+      "exceedsDocument": "Alokované vazby by překročily celkovou částku dokumentu.",
+      "scopeMismatch": "Dokument, účet, kategorie a transakce musí patřit do zcela stejného rozsahu.",
+      "currencyMismatch": "Měna dokumentu se musí shodovat s měnou propojené transakce nebo účtu.",
+      "transferForbidden": "Transakce interních převodů nelze propojit s účtenkami ani fakturami.",
+      "cardSecretForbidden": "Celá čísla karet (PAN), CVV/CVC a PIN jsou přísně zakázány.",
+      "moduleDisabled": "Pro provádění změn zapněte modul Účtenky a faktury v Nastavení prostoru.",
+      "accountRequired": "Vyberte aktivní účet v rozsahu tohoto dokumentu.",
+      "itemLabelRequired": "Každá položka účtenky musí mít neprázdný název.",
+      "invalidAmount": "Zadejte platnou desetinnou částku odpovídající přesnosti měny.",
+      "downloadFailed": "Šifrovaný dokument se nepodařilo ověřit a stáhnout.",
+      "forbidden": "Vaše role v pracovním prostoru neumožňuje upravovat účtenky.",
+      "aiConsentRequired": "AI OCR účtenek je vypnuto. Nejprve povolte souhlas s OCR účtenek a poskytovatele v nastavení AI a souhlas.",
+      "aiLocalUnavailable": "Lokální AI engine operátora je nedostupný nebo nekompatibilní s přísným Responses OCR.",
+      "aiExtractionInvalid": "Odpověď AI neprošla přísnou validací schématu nebo bezpečnosti. Nebyly uloženy žádné změny.",
+      "itemInBasketError": "Tato položka účtenky je použita ve vašem košíku osobní inflace. Před smazáním řádku ji odeberte z košíku.",
+      "resourceInUse": "Tato položka účtenky se aktuálně používá a nelze ji odebrat.",
+      "generic": "Operace selhala. Zkontrolujte prosím zadané údaje a zkuste to znovu."
+    },
+    "unsavedBadge": "Neuložené změny",
+    "backToArchive": "Zpět do Archivu",
+    "tabs": {
+      "summary": "Souhrn a vazby",
+      "items": "Položky ({{count}})",
+      "metadata": "Metadata a záruka"
+    },
+    "summaryKpi": {
+      "total": "Celkem na dokladu",
+      "date": "Datum vystavení",
+      "links": "Propojené transakce",
+      "items": "Položky",
+      "unset": "Nenastaveno",
+      "itemsSum": "Součet položek:"
+    },
+    "dirtyNavDialog": {
+      "title": "Zahodit neuložené změny?",
+      "description": "V tomto dokumentu máte neuložené změny. Pokud stránku nyní opustíte, neuložené úpravy budou ztraceny.",
+      "stay": "Zůstat na stránce",
+      "discard": "Zahodit a odejít"
+    }
+  },
+  "archive": {
+    "title": "Archiv dokumentů a záruky",
+    "subtitle": "Fulltextové vyhledávání napříč viditelnými dodavateli, položkami účtenek, poznámkami a daňovými ID. Soukromé dokumenty a počty se nikdy neprozrazují mezi členy.",
+    "readOnlyBadge": "Pouze pro čtení",
+    "moduleDisabledReadonly": "Modul Účtenky a faktury je aktuálně vypnutý. Stávající dokumenty můžete stále vyhledávat, prohlížet a stahovat, ale akce upozornění jsou uzamčeny.",
+    "enableModuleAction": "Otevřít nastavení prostoru",
+    "errorTitle": "Archiv dokumentů se nepodařilo načíst",
+    "errorDescription": "Server nevrátil výsledky vašeho archivu. Zkuste to znovu.",
+    "actions": {
+      "captureNew": "Vyfotit nebo nahrát",
+      "openDocument": "Otevřít detail",
+      "download": "Stáhnout"
+    },
+    "alerts": {
+      "title": "Připomínky záruk a zákonné odpovědnosti",
+      "description": "Automatické 30denní a 7denní připomínky pro data záruky výrobce a zákonné záruky. Každý odkaz otevírá autorizovaný náhled dokumentu.",
+      "checkNow": "Zkontrolovat upozornění na záruky",
+      "showAcknowledged": "Zobrazit potvrzené",
+      "hideAcknowledged": "Skrýt potvrzené",
+      "loading": "Načítání upozornění na záruky…",
+      "empty": "V tomto zobrazení nejsou žádná aktivní 30denní ani 7denní upozornění na záruky.",
+      "windowBadge": "Okno {{days}} d",
+      "acknowledgedBadge": "Potvrzeno",
+      "acknowledge": "Potvrdit",
+      "acknowledgedToast": "Připomínka záruky byla potvrzena.",
+      "evaluatedToast": "Připomínky záruk obnoveny ({{count}} nových).",
+      "compactEmptyTitle": "Žádná blížící se upozornění na záruky",
+      "expandToggle": "Zobrazit podrobnosti",
+      "collapseToggle": "Skrýt"
+    },
+    "warranty": {
+      "kind": {
+        "warranty": "Záruka",
+        "statutory": "Zákonná záruka"
+      },
+      "today": "Vyprší dnes",
+      "inDays": "Za {{count}} d",
+      "expiredDaysAgo": "Vypršela před {{count}} d",
+      "warrantyDateBadge": "Záruka {{date}} ({{remaining}})",
+      "statutoryDateBadge": "Zákonná {{date}} ({{remaining}})"
+    },
+    "search": {
+      "title": "Prohledat archiv",
+      "description": "Hledejte názvy dodavatelů, ruční položky účtenek, poznámky, názvy souborů a daňová ID striktně v rámci aktivního zobrazení rozsahu.",
+      "label": "Hledat dokumenty",
+      "placeholder": "Hledat dodavatele, položku, poznámku nebo DIČ…",
+      "submit": "Hledat",
+      "clear": "Vymazat"
+    },
+    "filters": {
+      "docTypeLabel": "Typ dokumentu",
+      "docTypeAll": "Všechny typy",
+      "warrantyLabel": "Stav záruky",
+      "warrantyAll": "Všechny stavy záruk",
+      "warrantyActive": "Aktivní ({{count}})",
+      "warrantyExpiring30": "Končí do 30 d ({{count}})",
+      "warrantyExpiring7": "Končí do 7 d ({{count}})",
+      "warrantyExpired": "Expirované ({{count}})",
+      "fromLabel": "Datum dokumentu od",
+      "toLabel": "Datum dokumentu do",
+      "reset": "Obnovit filtry"
+    },
+    "results": {
+      "heading": "Dokumenty ({{count}})",
+      "queryActive": "Odpovídá „{{query}}“",
+      "emptyTitle": "V tomto zobrazení zatím nejsou žádné dokumenty",
+      "emptyDescription": "Vyfoťte nebo nahrajte účtenku, fakturu či vyúčtování a začněte budovat prohledávatelný šifrovaný archiv.",
+      "noMatchTitle": "Žádné odpovídající dokumenty",
+      "noMatchDescription": "Upravte hledaný výraz, typ dokumentu, filtr záruky nebo rozsah dat.",
+      "dateLabel": "Datum: {{date}}",
+      "taxIdLabel": "DIČ / Tax ID: {{taxId}}",
+      "itemsCount": "{{count}} položek",
+      "activeAlertsBadge": "{{count}} upozornění",
+      "limitNotice": "Zobrazeno prvních {{shown}} z {{total}} dokumentů. Zpřesněte hledání nebo filtr dat."
+    },
+    "errors": {
+      "invalidDateRange": "Koncové datum musí být stejné nebo pozdější než počáteční datum.",
+      "moduleDisabled": "Pro aktualizaci upozornění na záruky zapněte Účtenky a faktury v Nastavení prostoru.",
+      "forbidden": "Vaše role v pracovním prostoru neumožňuje aktualizovat upozornění na záruky.",
+      "downloadFailed": "Šifrovaný dokument se nepodařilo ověřit a stáhnout.",
+      "generic": "Operace archivu selhala. Zkuste to prosím znovu."
+    }
+  }
+}

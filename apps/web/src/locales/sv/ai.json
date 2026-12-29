@@ -1,0 +1,978 @@
+{
+  "aiSettings": {
+    "title": "AI-transport & frivilligt samtycke",
+    "subtitle": "AI är avstängt som standard. Anslut din egen nyckel eller lokal Ollama i 3 enkla steg, välj vad AI får hjälpa till med eller stäng av allt med ett klick.",
+    "errorTitle": "Det gick inte att läsa in AI-inställningar",
+    "errorDescription": "Servern returnerade inte din privata samtyckeskonfiguration för AI. Försök igen.",
+    "viewerReadOnlyBadge": "Skrivskyddad läsare",
+    "viewerReadOnlyNotice": "Din roll i arbetsytan är skrivskyddad. Läsare kan granska AI-integritetsupplysningar men kan inte aktivera AI-transport eller lagra API-nycklar.",
+    "status": {
+      "disabled": "Inaktiverad · Noll utgående trafik",
+      "cloudByok": "Moln-BYOK aktiv",
+      "localOperator": "Lokal operatörsmotor aktiv"
+    },
+    "disclosure": {
+      "recipientTitle": "Datamottagare / värd",
+      "recipientNone": "Ingen (AI inaktiverat)",
+      "recipientRemoteHint": "Krypterad direkt HTTPS-anslutning enbart till denna leverantör.",
+      "recipientLocalHint": "Konfigureras strikt av serveroperatören. Din BYOK-molnnyckel överförs aldrig till den lokala motorn.",
+      "recipientDisabledHint": "Inga DNS-uppslagningar eller utgående AI-anrop görs när tjänsten är inaktiverad.",
+      "transmissionTitle": "Överföringsomfång",
+      "activePurposesCount": "{{count}} av 4 ändamål valda",
+      "transmissionZeroByDefault": "Ingenting lämnar Tresorium om inte både transportläget och samtycket för den specifika uppgiften nedan är uttryckligen aktiverade.",
+      "costTitle": "Leverantörens kostnadspolicy",
+      "costCloudByok": "Moln-BYOK använder din egen API-nyckel och faktureras direkt av din valda AI-leverantör enligt deras tokenprissättning.",
+      "costLocalOperator": "Den lokala operatörsmotorn körs på infrastruktur konfigurerad av din serveroperatör utan API-debitering från molnleverantörer.",
+      "previewDraftLabel": "Utkastsvisning (osparad)",
+      "savedActiveLabel": "Sparad aktiv konfiguration",
+      "currentlySavedSummary": "Sparat nu: {{status}} · värd: {{host}} · samtycken: {{count}}"
+    },
+    "consents": {
+      "heading": "Samtycke per ändamål",
+      "description": "Varje ändamål är avstängt som standard och avgränsat strikt till ditt privata användarkonto. Aktivera bara de uppgifter du uttryckligen vill ha.",
+      "lastUpdated": "Samtyckesval senast uppdaterade: {{date}}",
+      "receiptOcr": {
+        "title": "OCR-utkast för kvitton & fakturor",
+        "scope": "Skickar endast den valda sanerade kvitto- eller fakturafilen för att extrahera utkast till handlare, datum, summor och rader för din granskning."
+      },
+      "categorySuggestions": {
+        "title": "Kategoriförslag",
+        "scope": "Skickar endast sanerad mottagare, rubrik, belopp och din kategorilista för att föreslå kategorier. Kortnummer och inloggningsuppgifter skickas aldrig."
+      },
+      "bankPdfPreview": {
+        "title": "Förhandsvisning av kontoutdrag i PDF",
+        "scope": "Skickar hela den valda PDF-filen med kontoutdraget för att skapa ett redigerbart utkast före manuell import."
+      },
+      "assistant": {
+        "title": "Ekonomisk AI-assistent",
+        "scope": "Skickar endast din uttryckliga fråga och minimala avgränsade nyckeltal som krävs för att besvara frågor eller skapa tidsbegränsade utkastförslag."
+      }
+    },
+    "provider": {
+      "heading": "Leverantör & valv för BYOK-nyckel",
+      "description": "Välj mellan noll utgående AI, din egen HTTPS BYOK-leverantör eller en operatörskonfigurerad lokal motor.",
+      "modeLabel": "Transportläge",
+      "modes": {
+        "disabled": "Inaktiverad — noll utgående AI-trafik",
+        "cloudByok": "Moln-BYOK — din egen HTTPS-leverantör & API-nyckel",
+        "localOperatorAvailable": "Lokal operatörsmotor ({{host}})",
+        "localOperatorUnavailable": "Lokal operatörsmotor (ej konfigurerad av serveroperatören)"
+      },
+      "localOperatorNotice": "Adresser till lokala AI-motorer konfigureras strikt av serveroperatören (TRESORIUM_LOCAL_AI_ORIGIN) och kan inte anges av slutanvändare.",
+      "cloudProviderLabel": "Format för molnleverantör",
+      "cloudProviders": {
+        "openai": "OpenAI (https://api.openai.com/v1)",
+        "openaiCompatible": "OpenAI-kompatibel HTTPS-värd"
+      },
+      "modelLabel": "Fjärrnamn på modell",
+      "modelPlaceholder": "t.ex. gpt-4.1-mini",
+      "baseUrlLabel": "Fjärrbas-URL över HTTPS",
+      "baseUrlHint": "Endast HTTPS, publikt DNS-värdnamn på port 443, inga råa IP-adresser, inga inloggningsuppgifter i URL och inga omdirigeringar.",
+      "apiKeyLabel": "Din API-nyckel",
+      "apiKeyStored": "Nyckel förseglad ({{hint}})",
+      "apiKeyNotSet": "Ingen nyckel sparad",
+      "apiKeyPlaceholder": "Klistra in din leverantörs API-nyckel…",
+      "apiKeyReplacePlaceholder": "Ange en ny nyckel för att rotera den förseglade nyckeln…",
+      "removeKey": "Ta bort nyckel",
+      "removingKey": "Tar bort…",
+      "apiKeySecurityHint": "Din nyckel krypteras med AES-256-GCM under ditt privata omfångs DEK, returneras aldrig i API-svar eller exporter och rensas ur webbläsarens minne direkt efter sparning.",
+      "localConfiguredTitle": "Operatörens lokala motor är redo: {{host}}",
+      "localUnconfiguredTitle": "Lokal operatörsmotor är inte konfigurerad",
+      "localNoCloudKeyHint": "Tresorium tar bort alla Authorization-huvuden för molntjänster vid anrop till den lokala operatörsmotorn.",
+      "localModelLabel": "Lokalt modellnamn",
+      "localModelPlaceholder": "t.ex. llama3.2-vision"
+    },
+    "actions": {
+      "save": "Spara AI-inställningar",
+      "discardDraft": "Kassera utkast"
+    },
+    "revoke": {
+      "heading": "Återkalla alla AI-samtycken",
+      "description": "Stäng omedelbart av alla fyra AI-ändamål och inaktivera AI-transport med ett enda klick.",
+      "wipeKeyLabel": "Radera även min sparade BYOK API-nyckel permanent",
+      "guarantee": "Träder i kraft omedelbart — noll utgående AI-anrop tillåts efter återkallelse.",
+      "button": "Återkalla alla AI-samtycken",
+      "revoking": "Återkallar…"
+    },
+    "notices": {
+      "saved": "AI-inställningar och privata samtyckesval sparades.",
+      "keyRemoved": "Den förseglade BYOK API-nyckeln raderades permanent.",
+      "consentRevoked": "Alla AI-samtycken återkallades och AI-transporten inaktiverades."
+    },
+    "errors": {
+      "urlForbidden": "Fjärrbas-URL måste vara ett giltigt publikt HTTPS-värdnamn på port 443 utan inloggningsuppgifter, IP-adresser eller lokala adresser.",
+      "localUnconfigured": "Serveroperatören har inte konfigurerat någon lokal AI-motor på denna instans.",
+      "cardSecretForbidden": "Kortnummer (PAN), CVV/CVC eller PIN-värden är strikt förbjudna i inställningsfält.",
+      "revisionConflict": "Dina inställningar ändrades i en annan flik. Ladda om och försök igen.",
+      "forbidden": "Din roll i arbetsytan tillåter inte ändring av AI-inställningar.",
+      "keyTooShort": "BYOK API-nyckeln måste vara minst 8 tecken lång.",
+      "generic": "Det gick inte att uppdatera AI-inställningarna. Försök igen.",
+      "keyRotationRequired": "Byte till en annan leverantör eller server kräver en ny API-nyckel i samma sparande.",
+      "capabilityUnsupported": "Den valda leverantören eller anslutningsformatet stöder inte denna dokumenttyp (som hela PDF-kontoutdrag)."
+    },
+    "steps": {
+      "step1Title": "Steg 1 · Välj AI-leverantör",
+      "step1Desc": "Tresorium fungerar helt utan AI. Välj en molnleverantör med egen nyckel, lokal Ollama eller låt AI vara avstängt.",
+      "step2Title": "Steg 2 · Nyckel, modell och anslutning",
+      "step2Desc": "Ange din API-nyckel och välj en modell. Nyckeln lagras säkert och visas aldrig igen.",
+      "step3Title": "Steg 3 · Välj vad AI får hjälpa till med",
+      "step3Desc": "Varje uppgift har ett eget samtycke. AI skapar alltid ett utkast för din granskning först.",
+      "step2LocalTitle": "2. Status för lokal motor (ingen molnnyckel krävs)",
+      "step2LocalDesc": "Detta läge använder den lokala operatören på din instans — ingen extern API-nyckel behövs."
+    },
+    "cards": {
+      "disabledTitle": "AI av",
+      "disabledDesc": "Ingen utgående trafik. Tresorium fungerar helt utan AI.",
+      "anthropicTitle": "Anthropic Claude",
+      "anthropicDesc": "Stark ekonomisk analys, kvitto-OCR och fullständiga PDF-kontoutdrag.",
+      "openaiTitle": "OpenAI ChatGPT",
+      "openaiDesc": "Snabb assistent, kvittoläsning och PDF-kontoutdrag.",
+      "geminiTitle": "Google Gemini",
+      "geminiDesc": "Snabb och prisvärd modell med kvitto-OCR och inbyggt PDF-stöd.",
+      "openaiCompatibleTitle": "OpenRouter / egen server",
+      "openaiCompatibleDesc": "Valfri kompatibel HTTPS-server som OpenRouter, Groq eller Mistral.",
+      "localOperatorTitle": "Lokal Ollama",
+      "localOperatorDesc": "Privat motor konfigurerad av administratören utan tokenkostnader.",
+      "selectedBadge": "Vald",
+      "pinnedHostBadge": "Officiell adress: {{host}}",
+      "unavailableBadge": "Ej konfigurerad",
+      "pdfSupportedTag": "Kvitton + PDF",
+      "imageOnlyTag": "Kvitton (bilder)"
+    },
+    "protocol": {
+      "label": "Anslutningsformat",
+      "chatCompletions": "Standardchatt (OpenRouter / Groq / Mistral)",
+      "responses": "OpenAI Responses (stöder även PDF-utdrag)",
+      "hint": "De flesta tredjepartsleverantörer som OpenRouter använder standardchatt.",
+      "suggestedModels": "Rekommenderade modeller:"
+    },
+    "recipientChange": {
+      "title": "Du byter mottagare av AI-data",
+      "description": "Du byter från {{from}} till {{to}}. Klistra in en ny API-nyckel för den nya leverantören och bekräfta ändringen.",
+      "confirmLabel": "Jag bekräftar att valda uppgifter skickas till {{host}} med denna nya nyckel",
+      "freshKeyRequiredHint": "Klistra in en ny API-nyckel för {{host}} ovan för att spara."
+    },
+    "capabilities": {
+      "bankPdfUnsupportedBadge": "Ej tillgängligt i detta format",
+      "bankPdfUnsupportedNote": "Detta format stöder assistenten, kategoriförslag och kvittobilder, men inte fullständiga PDF-utdrag. Välj Anthropic Claude, OpenAI eller Google Gemini för PDF."
+    },
+    "disabledCardHint": "AI är avstängt. Välj en leverantör i Steg 1 eller spara för att fortsätta utan AI.",
+    "techNote": {
+      "summary": "Tekniska säkerhets- och integritetsdetaljer",
+      "encryption": "Din API-nyckel krypteras med AES-256-GCM under din privata valvnyckel, utesluts från exporter och loggar och rensas direkt ur webbläsarens minne efter sparande.",
+      "network": "Molnanrop använder endast HTTPS på port 443 med låst DNS, TLS/SNI-kontroll, blockering av privata IP-adresser och omdirigeringar utan proxy."
+    },
+    "unsavedBannerTitle": "Du har osparade ändringar",
+    "unsavedBannerDesc": "Aktiva inställningar ändras först när du klickar på Spara."
+  },
+  "suggestions": {
+    "title": "AI-förslag & granskningskö",
+    "subtitle": "Varje AI-utläsning förblir ett väntande utkast tills du granskar, redigerar och uttryckligen godkänner det. Deterministiska M1-regler körs alltid först utan några AI-anrop.",
+    "humanInLoopBadge": "AI-utkast · mänskligt godkännande krävs",
+    "readOnlyBadge": "Skrivskyddad",
+    "errorTitle": "Det gick inte att läsa in AI-förslag",
+    "errorDescription": "Försök igen att läsa in arbetsytans kö med AI-förslag.",
+    "emptyTitle": "Inga AI-utkast matchar dessa filter",
+    "emptyDescription": "Kör ett frivilligt AI OCR-utkast från ett kvitto eller begär ett kategoriförslag när ditt privata AI-samtycke är aktiverat.",
+    "modulePartialNotice": "En eller flera valfria moduler (Kvitton & fakturor eller AI-assistent) är inaktiverade. Du kan granska utkast, men godkännande är låst för inaktiverade moduler.",
+    "untitledReceipt": "Kvitto-OCR-utkast",
+    "bankPdfTitle": "Förhandsvisning av PDF-kontoutdrag ({{count}} rader)",
+    "expiresAt": "Löper ut: {{date}}",
+    "optInBanner": {
+      "offTitle": "AI-förslag är avstängda som standard (noll utgående trafik)",
+      "offDescription": "Tresorium fungerar till 100 % utan AI. Aktivera samtycke per ändamål och konfigurera din BYOK-leverantör eller lokala operatörsmotor för att skapa utkast.",
+      "configureCta": "Konfigurera AI & samtycke",
+      "activeLabel": "Privat AI-tillval:",
+      "on": "PÅ",
+      "off": "AV",
+      "partialOffTitle": "Automatiska dokument- och kategoriförslag är avstängda",
+      "partialOffDescription": "AI-chatt är fortsatt aktiv, medan samtycken för kvitto-OCR, kategoriförslag och förhandsvisning av PDF-kontoutdrag är avstängda. Aktivera önskade samtycken i AI-inställningarna för att skapa utkast i den här kön."
+    },
+    "badges": {
+      "aiDraftRequiresApproval": "AI-förslag (utkast — kräver godkännande)"
+    },
+    "kinds": {
+      "receipt_ocr": "Kvitto-OCR",
+      "category_suggestion": "Kategoriförslag",
+      "bank_pdf_preview": "PDF-förhandsvisning"
+    },
+    "kindDescriptions": {
+      "receipt_ocr": "Redigera handlare, datum, totalbelopp och kvittorader innan de sparas till dokumentet. Ingenting kopplas eller bokförs automatiskt.",
+      "category_suggestion": "Föreslås endast när ingen deterministisk regel matchade. Välj eller bekräfta en kategori i samma omfång före godkännande.",
+      "bank_pdf_preview": "Redigerbara förhandsvisningsrader utlästa ur ett PDF-kontoutdrag. Godkännande bekräftar enbart förhandsvisningsraderna och bokför aldrig transaktioner automatiskt."
+    },
+    "statuses": {
+      "pending": "Väntar på granskning",
+      "approved": "Godkänd",
+      "rejected": "Avvisad",
+      "expired": "Utgången"
+    },
+    "providers": {
+      "cloud_byok": "Moln-BYOK",
+      "local_operator": "Lokal operatör"
+    },
+    "filters": {
+      "statusLabel": "Utkaststatus",
+      "allStatuses": "Alla statusar",
+      "kindLabel": "Förslagstyp",
+      "allKinds": "Alla typer",
+      "documentScoped": "Filtrerat per dokument",
+      "clearDocument": "Visa alla dokument"
+    },
+    "receipt": {
+      "vendorLabel": "Handlare / Leverantör",
+      "vendorPlaceholder": "t.ex. Apotek, Matbutik",
+      "dayLabel": "Kvittodatum",
+      "totalLabel": "Totalbelopp",
+      "currencyLabel": "Valuta",
+      "itemsHeading": "Extraherade rader ({{count}})",
+      "addItem": "Lägg till rad",
+      "noItems": "Inga rader extraherades. Du kan godkänna enbart metadata eller lägga till rader manuellt.",
+      "itemLabel": "Radbeskrivning",
+      "itemAmount": "Belopp",
+      "itemCategory": "Kategori",
+      "noCategory": "Ingen kategori",
+      "removeItem": "Ta bort rad",
+      "sumMismatchHint": "Radernas summa ({{itemsSum}}) måste matcha kvittots totalbelopp innan du sparar.",
+      "suggestedHints": "{{count}} matchande bokförda transaktionskandidat(er) hittades (skrivskyddat tips).",
+      "suggestedHintsNote": "Kandidater kopplas aldrig automatiskt — granska och koppla dem uttryckligen på kvittots detaljsida.",
+      "applySplitsLabel": "Tillämpa även raderna som uppdelningar på den kopplade transaktionen (utan att ändra kontosaldot)"
+    },
+    "category": {
+      "rationaleLabel": "Modellens motivering",
+      "selectLabel": "Kategori att tilldela vid godkännande"
+    },
+    "bankPdf": {
+      "noAutoPostNote": "Godkännande bekräftar dessa redigerbara förhandsvisningsrader för manuell import — noll huvudbokstransaktioner bokförs automatiskt.",
+      "emptyRows": "Inga utdragsrader extraherades.",
+      "bookedOn": "Bokföringsdatum",
+      "amount": "Belopp",
+      "payee": "Mottagare",
+      "memo": "Meddelande / rubrik",
+      "removeRow": "Ta bort rad",
+      "openImport": "Öppna kontoutdragsimport"
+    },
+    "actions": {
+      "refresh": "Uppdatera",
+      "openAiSettings": "AI & samtycke",
+      "openSetup": "Konfigurera arbetsyta",
+      "openDocument": "Öppna dokument",
+      "reject": "Avvisa utkast",
+      "approveAndSave": "Godkänn & spara",
+      "saving": "Sparar…",
+      "openAssistantQueue": "Treso-åtgärder",
+      "showAllDrafts": "Visa alla statusar",
+      "addReceiptCta": "Lägg till kvitto",
+      "openTransactionsCta": "Öppna transaktioner"
+    },
+    "notices": {
+      "approved": "AI-utkastet godkändes och ändringarna sparades.",
+      "bankPdfApproved": "Förhandsvisningsraderna från PDF godkändes för manuell import (noll transaktioner bokfördes automatiskt).",
+      "rejected": "AI-utkastet avvisades utan några ändringar i din data."
+    },
+    "errors": {
+      "cardSecretForbidden": "Kortnummer (PAN), CVV/CVC och PIN är strikt förbjudna.",
+      "draftExpired": "Det här AI-utkastet har löpt ut. Skapa ett nytt utkast om det fortfarande behövs.",
+      "alreadyDecided": "Det här AI-utkastet har redan godkänts eller avvisats.",
+      "settlementManaged": "Dokument som hanteras i avräkningar kan inte ändras via AI OCR-utkast.",
+      "splitCategoryConflict": "Den här transaktionen är redan uppdelad och kan inte få en enskild kategori tilldelad.",
+      "transferCategoryForbidden": "Bekräftade interna överföringar kan inte tilldelas någon kategori.",
+      "moduleDisabled": "Aktivera den nödvändiga modulen under Konfigurera arbetsyta innan du godkänner detta utkast.",
+      "invalidDraft": "Utkastets värden klarade inte strikt validering (kontrollera summor, datum och kategorier).",
+      "invalidCategory": "Välj en aktiv kategori som tillhör exakt samma omfång.",
+      "itemLabelRequired": "Varje kvittorad måste ha en icke-tom beskrivning.",
+      "invalidAmount": "Ange ett giltigt decimalbelopp enligt valutans precision.",
+      "sumMismatch": "Radernas summa måste vara lika med kvittots totalbelopp före godkännande.",
+      "forbidden": "Din roll i arbetsytan tillåter inte att godkänna eller avvisa AI-utkast.",
+      "generic": "Det gick inte att behandla AI-utkastet. Kontrollera dina uppgifter och försök igen."
+    },
+    "emptyQueueTitle": "Din förslagskö är tom"
+  },
+  "assistant": {
+    "loadErrorTitle": "Det gick inte att läsa in assistentytan",
+    "loadErrorDescription": "Kontrollera din anslutning och försök igen.",
+    "retry": "Försök igen",
+    "eyebrow": "Skrivskyddade verktyg · 1-klicksförslag · Inbyggd MCP",
+    "title": "AI-assistent & öppna färdigheter",
+    "subtitle": "Ställ frågor som bygger på deterministiska beräkningar i minsta valutaenhet inom din aktiva vy. Assistenten kan inte direkt ändra konton, transaktioner, budgetar, regler eller sparmål.",
+    "viewBadge": "Aktiv vy: {{view}}",
+    "moduleDisabledTitle": "Modulen AI-assistent är avstängd",
+    "moduleDisabledDescription": "Aktivera modulen AI-assistent & MCP under Konfigurera arbetsyta för att köra frågor, granska förslag eller ansluta externa MCP-klienter. Noll AI-anrop görs när modulen är avstängd.",
+    "openSetup": "Öppna arbetsytans inställningar",
+    "optInRequiredTitle": "AI-assistenten kräver ditt uttryckliga samtycke",
+    "optInRequiredDescription": "AI-anrop förblir strikt inaktiverade tills du väljer en leverantör (moln-BYOK eller lokal operatörs-Ollama) och ger samtycke för AI-assistenten under AI & samtycke. Noll anrop skickades.",
+    "localUnavailableTitle": "Ingen lokal AI-motor är konfigurerad på den här servern",
+    "localUnavailableDescription": "Din profil är inställd på Lokal operatörsmotor, som för närvarande inte är tillgänglig. Tresorium faller aldrig tyst tillbaka till moln-API:er — byt leverantör eller fråga din serveroperatör.",
+    "openAiSettings": "Öppna inställningar för AI & samtycke",
+    "providerBadgeLocal": "Lokal operatör · {{model}}",
+    "providerBadgeCloud": "Moln-BYOK · {{model}}",
+    "providerBadgeOff": "AI inaktiverat",
+    "skillsTitle": "Öppna Agent Skills (SKILL.md)",
+    "skillsDescription": "Granskningsbara analysguider som följer med Tresorium. Varje färdighet använder enbart godkända deterministiska verktyg utan externa anrop.",
+    "skillGeneral": "Allmän fråga",
+    "skillGeneralDescription": "Fråga fritt med upp till {{count}} deterministiska skrivskyddade ekonomiverktyg som är aktiverade för den här arbetsytan.",
+    "skillToolsLabel": "Tillåtna verktyg",
+    "skillSelectedBadge": "Vald",
+    "skillCatalog": {
+      "subscription-audit": {
+        "title": "Prenumerationsgranskning",
+        "description": "Granska aktiva återkommande prenumerationer grupperade per betalningsmetod, beräkna årskostnad och utforma valfria budget- eller regelförslag."
+      },
+      "monthly-review": {
+        "title": "Månadsgenomgång",
+        "description": "Sammanfatta månadens inkomster, utgifter, kategorifördelning, budgetutfall och matchande kvitton med valfria regel- eller budgetutkast."
+      },
+      "lifestyle-creep": {
+        "title": "Kontroll av utgiftsglidning",
+        "description": "Jämför den senaste periodens utgifter mot en tidigare baslinje, kontrollera kostnadsglidning i prenumerationer och budgettryck samt ta fram förslag på tak eller sparande."
+      },
+      "big-purchase": {
+        "title": "Simulator för större köp",
+        "description": "Simulera ett planerat större inköp i den deterministiska kassaflödesprognosen och föreslå vid behov ett sparmålskuvert."
+      },
+      "debt-payoff": {
+        "title": "Återbetalningsplan för skulder",
+        "description": "Jämför deterministiska lavin- och snöbollsplaner för skuldavbetalning med automatisk överföring av frigjorda amorteringar över synliga lån."
+      },
+      "pl-ike-ikze-year-end": {
+        "title": "PL IKE / IKZE årsslutskontroll",
+        "description": "Utvärdera kvarvarande polskt årsutrymme för IKE, IKZE, OIPE, PPE och PPK samt granska preliminär PIT-38-skatt med skrivskyddade verktyg."
+      },
+      "pl-mortgage-vs-edo": {
+        "title": "PL extraamortering mot EDO-obligationer",
+        "description": "Jämför deterministisk räntebesparing vid extraamortering på bolån mot simulerade 10-åriga inflationsindexerade polska EDO-statsobligationer efter 19 % Belka-skatt."
+      },
+      "vehicle-tco": {
+        "title": "Total ägandekostnad för fordon (TCO)",
+        "description": "Analysera verklig ägandekostnad för fordon genom att separera kassautflöde, driftkostnader, finansieringsränta, värdeförändring, ekonomisk TCO och kostnad per kilometer."
+      },
+      "rental-performance": {
+        "title": "Utvärdering av hyresfastighet",
+        "description": "Analysera hyresfastighetens driftsnetto, kassaflöde efter finansiering, ROI, direktavkastning på eget kapital, XIRR, amortering och värdeförändring."
+      },
+      "contribution-rebalance": {
+        "title": "Ombalanseringsplan för insättning",
+        "description": "Beräkna en exakt köp-enbart-fördelning för en ny portföljinsättning utifrån målvikter, handelsposter och courtage utan att utlösa försäljningar."
+      },
+      "financial-independence": {
+        "title": "Simulator för ekonomisk frihet",
+        "description": "Modellera målkapital för ekonomisk frihet (FIRE), täckningsgrad, beräknat målår, nödvändigt extra månadssparande, likviditetsbrygga och real förmögenhetsutveckling."
+      },
+      "pl-oki-year-end": {
+        "title": "PL OKI årsslutsgenomgång",
+        "description": "Gå igenom polska årliga spar- och investeringsgränser för OKI, prognos för tillgångsvärdeskatt, utländsk källskatt, avstämningsskillnader och separation från PIT-38."
+      },
+      "contract-deadlines": {
+        "title": "Genomgång av uppsägning & förnyelse av avtal",
+        "description": "Granska kommande uppsägningsfönster, sista uppsägningsdagar, förnyelsekostnader och deras påverkan på hushållets kommande kassaflöde."
+      },
+      "accountant-checklist": {
+        "title": "Fakturakontroll inför redovisning",
+        "description": "Kontrollera företagsarbetsytans likviditet, obetalda reserver för ZUS/PIT/VAT samt antal obekräftade fakturor inför manuell överlämning till redovisningskonsult."
+      },
+      "receipt-intake": {
+        "title": "Receipt intake & companion actions",
+        "description": "Inspect a staged receipt or invoice, match accounts, categories, and assets, and draft optional split, loan, or cost proposals."
+      },
+      "quick-ledger-entry": {
+        "title": "Quick ledger entry & edit",
+        "description": "Look up visible accounts, categories, and recent transactions, then prepare a draft proposal to add or update an entry."
+      },
+      "inbox-triage": {
+        "title": "Inbox notification triage",
+        "description": "Review pending private inbox events, match them with visible accounts and categories, and draft booking proposals for approval."
+      },
+      "wealth-valuation-checkup": {
+        "title": "Wealth valuation checkup",
+        "description": "Inspect FX, gold, portfolio, and asset valuations for staleness and draft free quote refreshes or manual valuation updates."
+      },
+      "household-split-helper": {
+        "title": "Household & shared split helper",
+        "description": "Inspect visible accounts, shared transactions, personal loans, and subscriptions to draft settlements, IOUs, or split subscriptions."
+      },
+      "workspace-setup-coach": {
+        "title": "Workspace setup coach",
+        "description": "Review enabled workspace modules and help workspace owners draft safe proposals to enable or disable optional domain modules."
+      }
+    },
+    "skillStarterPrompts": {
+      "subscription-audit": "Granska alla återkommande prenumerationer per kort och lyft fram överlappande eller dyra abonnemang.",
+      "monthly-review": "Ge mig en deterministisk månadsgenomgång av utgifter och budgetutfall för innevarande månad.",
+      "lifestyle-creep": "Jämför mina senaste utgiftskategorier och återkommande åtaganden för att upptäcka utgiftsglidning.",
+      "big-purchase": "Modellera ett större kommande inköp i 6-månadersprognosen för kassaflöde och kontrollera om saldot förblir positivt.",
+      "debt-payoff": "Jämför lavin- och snöbollsplaner över mina aktiva lån med en extra månatlig amortering.",
+      "pl-ike-ikze-year-end": "Kontrollera mina återstående polska gränser för IKE, IKZE, OIPE, PPE och PPK i år och sammanfatta preliminär PIT-38-skatt.",
+      "pl-mortgage-vs-edo": "Jämför räntebesparing vid extraamortering på bolån mot 10-åriga inflationsindexerade polska EDO-statsobligationer efter 19 % Belka-skatt.",
+      "vehicle-tco": "Vad kostar mitt fordon egentligen i kassautflöde, ekonomisk TCO och per kilometer under den här perioden?",
+      "rental-performance": "Lönar sig min hyresfastighet fortfarande när driftkostnader, finansiering, CAPEX, skatter och värdeförändring hålls åtskilda?",
+      "contribution-rebalance": "Hur bör jag fördela min nästa portföljinsättning mellan mina målvikter med hela andelar och courtage utan att sälja?",
+      "financial-independence": "När kan jag nå ekonomisk frihet med mina nuvarande antaganden, och vilken likviditetsbrygga behöver jag?",
+      "pl-oki-year-end": "Ge mig en årsslutsgenomgång för polsk OKI som täcker gränser, tillgångsvärdeskatt, utländsk källskatt och avstämningsskillnader.",
+      "contract-deadlines": "Vilka uppsägningsfönster och sista datum för uppsägning närmar sig, och hur påverkar förnyelserna kassaflödet?",
+      "accountant-checklist": "Har jag alla företagsfakturor bekräftade för min redovisningskonsult, och räcker reserverna för ZUS, PIT och VAT för perioden?",
+      "receipt-intake": "Review my latest staged receipt and prepare a matching expense, asset cost, or shared split proposal.",
+      "quick-ledger-entry": "Help me draft a new transaction or update an existing uncategorized entry in my ledger.",
+      "inbox-triage": "Review my pending inbox notifications and draft booking proposals with matching accounts and categories.",
+      "wealth-valuation-checkup": "Check which asset valuations or market quotes are stale and draft a free refresh or manual valuation update.",
+      "household-split-helper": "Review recent shared expenses and subscriptions, and draft a household settlement or personal loan split proposal.",
+      "workspace-setup-coach": "Review which workspace modules are enabled and suggest safe optional modules I might enable or turn off."
+    },
+    "composerTitle": "Fråga assistenten",
+    "composerDescription": "Alla summor beräknas deterministiskt av Tresorium i minsta valutaenhet. Transaktionstext kapslas in som obetrodd data så att promptinjektion aldrig kan utlösa skrivningar.",
+    "promptLabel": "Din ekonomifråga",
+    "promptPlaceholder": "t.ex. Hur mycket lägger jag varje månad på streamingprenumerationer per kort, och vad händer med mitt 6-månaderssaldo om jag spenderar 2 000 PLN nästa månad?",
+    "submitButton": "Fråga assistenten",
+    "submittingButton": "Analyserar deterministiskt…",
+    "clearSkill": "Rensa färdighet",
+    "safetyNote": "Noll direkta databasskrivningar · store=false · Klistra aldrig in kort-PAN, CVV eller PIN.",
+    "answerTitle": "Assistentens svar",
+    "answerMeta": "{{provider}} · {{model}} · Vy: {{view}}",
+    "answerUntrustedReminder": "Verifiera rekommendationerna innan du godkänner en föreslagen ändring.",
+    "toolCitationsTitle": "Körda deterministiska verktyg ({{count}})",
+    "toolCitationReadonly": "Skrivskyddad",
+    "toolCitationProposal": "Utkastförslag",
+    "toolCitationError": "Blockerad / fel",
+    "proposalsCreatedBanner": "{{count}} väntande förslag utformades nedan — granska och godkänn uttryckligen med 1 klick.",
+    "proposalsTitle": "Väntande förslag (1-klicksgodkännande)",
+    "proposalsDescription": "Assistenten kan bara skapa tillfälliga utkastförslag (TTL <= 7 dagar). Ingenting ändras i din huvudbok, dina regler, budgetar eller sparmål förrän du uttryckligen godkänner.",
+    "proposalsEmptyTitle": "Inga förslag ännu",
+    "proposalsEmptyDescription": "När assistenten rekommenderar en ny kategoriseringsregel, ett budgettak eller ett sparmål visas utkastet här för granskning med 1 klick.",
+    "viewerReadOnlyNote": "Din roll i arbetsytan är Läsare (skrivskyddad). Endast Ägare och Medlemmar kan godkänna eller avvisa förslag.",
+    "proposalKinds": {
+      "propose_rule": "Regelförslag",
+      "propose_budget": "Budgetförslag",
+      "propose_goal": "Sparmålsförslag",
+      "propose_transaction": "Transaction proposal",
+      "propose_transaction_update": "Transaction update",
+      "propose_receipt_commit": "Receipt commit",
+      "propose_refresh_free_quotes": "Free quote refresh",
+      "propose_account": "Account proposal",
+      "propose_account_archive": "Archive / restore account",
+      "propose_category": "Category proposal",
+      "propose_tag": "Tag proposal",
+      "propose_subscription": "Subscription proposal",
+      "propose_subscription_update": "Subscription update",
+      "propose_contract": "Contract proposal",
+      "propose_contract_update": "Contract update",
+      "propose_project": "Project proposal",
+      "propose_personal_loan": "Personal loan / split proposal",
+      "propose_household_settlement": "Household settlement share",
+      "propose_inbox_book": "Inbox item booking",
+      "propose_manual_valuation": "Manual valuation",
+      "propose_crypto_holding": "Crypto holding proposal",
+      "propose_metal_holding": "Precious metal holding",
+      "propose_bond_lot": "Treasury bond lot",
+      "propose_portfolio_trade": "Portfolio trade",
+      "propose_property_asset": "Property / vehicle asset",
+      "propose_asset_cost": "Asset cost allocation",
+      "propose_business_cost": "Business cost allocation",
+      "propose_budget_update": "Budget update",
+      "propose_goal_update": "Goal update",
+      "propose_rule_update": "Rule update",
+      "propose_workspace_modules": "Workspace module change"
+    },
+    "proposalStatus": {
+      "pending": "Väntar på granskning",
+      "approved": "Godkänt",
+      "rejected": "Avvisat",
+      "expired": "Utgånget",
+      "applying": "Applying…"
+    },
+    "proposalFields": {
+      "rationale": "Motivering",
+      "scope": "Omfång",
+      "scopePrivate": "Privat",
+      "scopeShared": "Delat",
+      "pattern": "Mönster",
+      "matchField": "Matchningsfält",
+      "priority": "Prioritet",
+      "categoryId": "Kategori-ID",
+      "limit": "Månadsgräns",
+      "month": "Startmånad",
+      "goalName": "Målnamn",
+      "target": "Målbelopp",
+      "targetDate": "Måldatum",
+      "notes": "Anteckningar",
+      "expiresAt": "Löper ut: {{time}}",
+      "appliedResource": "Tillämpat resurs-ID: {{id}}",
+      "matchFieldValues": {
+        "payee": "Mottagare",
+        "title": "Titel",
+        "both": "Mottagare & titel"
+      }
+    },
+    "approveButton": "Godkänn & tillämpa",
+    "approvingButton": "Tillämpar…",
+    "rejectButton": "Avvisa",
+    "rejectingButton": "Avvisar…",
+    "refreshProposals": "Uppdatera",
+    "mcpTitle": "Inbyggd skrivskyddad MCP-server",
+    "mcpDescription": "Anslut externa AI-agenter (Claude Desktop, Cursor, OpenAI Agents) över Streamable HTTP med en avgränsad Personal Access Token (PAT). Strikt skrivskyddad — inga ändrings- eller förslagsverktyg exponeras.",
+    "mcpEndpointLabel": "Slutpunkt för Streamable HTTP",
+    "mcpCopyEndpoint": "Kopiera URL",
+    "mcpCopiedEndpoint": "Kopierad",
+    "mcpAuthRequirement": "Obligatoriskt huvud: Authorization: Bearer <PAT> med omfånget read:finance (cookie-sessioner avvisas; varje anrop granskningsloggas).",
+    "mcpToolsHeading": "Skrivskyddad verktygskatalog (filtrerad efter arbetsytans aktiva moduler & land, upp till {{count}})",
+    "mcpCreatePatButton": "Hantera read:finance-nycklar under Säkerhet",
+    "feedback": {
+      "approved": "Förslaget godkändes och tillämpades i din arbetsyta.",
+      "rejected": "Förslaget avvisades utan några ändringar i din data."
+    },
+    "errors": {
+      "cardSecretForbidden": "Kortnummer (PAN), CVV/CVC och PIN är strikt förbjudna.",
+      "moduleDisabled": "Aktivera modulen AI-assistent under Konfigurera arbetsyta först.",
+      "consentRequired": "Aktivera samtycke för AI-assistenten under AI & samtycke först.",
+      "localUnavailable": "Lokal operatörs-AI-motor är inte konfigurerad på den här servern.",
+      "proposalExpired": "Det här förslaget har löpt ut och kan inte längre tillämpas.",
+      "alreadyDecided": "Det här förslaget har redan godkänts eller avvisats.",
+      "forbidden": "Din roll i arbetsytan tillåter inte denna åtgärd.",
+      "queryFailed": "Det gick inte att slutföra frågan till assistenten. Kontrollera inställningarna för din AI-leverantör och försök igen.",
+      "decisionFailed": "Det gick inte att uppdatera förslaget. Ladda om och försök igen."
+    },
+    "openLocalTreso": "Öppna lokal Treso (utan AI)",
+    "disabledSkillsHint": "Tillgängligt när AI aktiveras ({{count}} verktyg)",
+    "mcpAdvancedTitle": "För avancerade användare (MCP)",
+    "mcpExpandToggle": "Visa MCP-detaljer",
+    "mcpCollapseToggle": "Dölj MCP-detaljer",
+    "reviewInQueueBelow": "Granska nedan",
+    "openSuggestionsQueue": "Dokument- & kategoriutkast",
+    "proposalsHistoryTitle": "Förslagshistorik ({{count}})",
+    "proposalsHistoryShow": "Visa historik",
+    "proposalsHistoryHide": "Dölj historik",
+    "skillOperationalBadge": "Action"
+  },
+  "tresoChat": {
+    "modeBBadge": "AI-chatt",
+    "modeBSubtitle": "Finansanalytiker · tillfällig session i minnet",
+    "tabChat": "AI-chatt",
+    "tabGuide": "Guide",
+    "expandFullView": "Öppna fullständig assistentvy",
+    "clearConversation": "Rensa chatt",
+    "privacyShieldButton": "Vad skickas?",
+    "privacyShieldTitle": "Vad lämnar Tresorium just nu?",
+    "privacyShieldRecipient": "Aktiv mottagare: {{host}}",
+    "privacyShieldScope": "Endast din fråga, upp till 6 senaste turer i minnet och minimala exakta siffror lämnar Tresorium. Kortnummer och lösenord blockeras.",
+    "privacyShieldEphemeralNote": "Samtalet finns bara i minnet — sparas aldrig i databasen eller webbläsaren och rensas vid utloggning, byte av arbetsyta/vy, leverantörsbyte eller offline-läge.",
+    "privacyShieldDisableAi": "Stäng av AI",
+    "privacyShieldDisablingAi": "Stänger av…",
+    "privacyShieldTechSummary": "Tekniska säkerhetsdetaljer",
+    "privacyShieldTechBody": "Anrop går via Tresoriums fästa HTTPS-transport (DNS/TLS-validering, inga omdirigeringar, store=false). Verktyg är strikt skrivskyddade.",
+    "contextScreenLabel": "Skärm: {{screen}}",
+    "topicsHeading": "Föreslagna ämnen",
+    "topicsShowAll": "Alla ämnen ({{count}})",
+    "topicsShowLess": "Visa färre",
+    "emptyGreetingTitle": "Fråga Treso om dina siffror",
+    "emptyGreetingBody": "Välj ett ämne ovan eller fråga med egna ord. Varje belopp kommer från exakta beräkningar i den aktiva vyn.",
+    "composerPlaceholder": "Fråga om utgifter, prenumerationer, gränser eller prognoser…",
+    "sendButton": "Skicka",
+    "citationsSummary": "Kontrollerade exakta verktyg ({{count}})",
+    "inFlightError": "Treso arbetar fortfarande med ditt förra meddelande. Vänta ett ögonblick.",
+    "offlineClearedNotice": "Anslutningen bröts — konversationen rensades från minnet för din integritet.",
+    "providerPills": {
+      "anthropic": "Claude · moln",
+      "openai": "GPT · moln",
+      "gemini": "Gemini · moln",
+      "openai_compatible": "Egen server · moln",
+      "local_operator": "Ollama · lokalt"
+    },
+    "thinkingStages": {
+      "stage1": "Kontrollerar dina transaktioner…",
+      "stage2": "Jämför budgetar och kategorier…",
+      "stage3": "Förbereder sammanfattning…"
+    },
+    "receiptAttachedUserMessage": "Attached receipt: {{filename}}",
+    "receiptStagedAssistantMessage": "Receipt staged safely. Review the fields below and confirm how to save it.",
+    "receiptWithPromptPlaceholder": "Optional note for Treso about this receipt (or press Send to review)…",
+    "multiProposalHeading": "Föreslagna ändringar ({{count}})",
+    "multiProposalReview": "Granska",
+    "multiProposalCollapse": "Fäll ihop",
+    "multiProposalMaskedItem": "Förslag #{{index}} (belopp dolt)",
+    "multiProposalStatusPending": "Väntar",
+    "multiProposalStatusApproved": "Godkänt",
+    "multiProposalStatusRejected": "Avvisat",
+    "multiProposalStatusExpired": "Utgånget",
+    "privacyShieldAttachmentsNote": "Bifogade kvitton krypteras och lagras lokalt; en bild skickas bara till AI när OCR-samtycke är på och endast-lokalt är av.",
+    "privacyShieldRevokeDetail": "Stäng av all AI återkallar omedelbart alla AI-samtycken (chatt, OCR, kategorier, PDF). Din API-nyckel kan raderas i AI-inställningar.",
+    "privacyShieldMaskNote": "Att dölja belopp skyddar skärmen. Det ändrar inte dina AI-samtycken.",
+    "partialProposalFailure": "Sparade {{saved}} förslag · {{failed}} kunde inte förberedas. Kontrollera uppgifter som saknas eller försök igen.",
+    "allProposalsFailed": "Kunde inte förbereda {{failed}} förslag — inga ändringar sparades."
+  },
+  "tresoProposal": {
+    "affectedCount": "Matchar {{count}} synliga transaktioner i denna vy",
+    "approveAction": "Godkänn",
+    "editAction": "Redigera",
+    "rejectAction": "Avvisa",
+    "approvedTitle": "Godkänd och tillämpad — översikt uppdaterad",
+    "rejectedTitle": "Avvisad utan ändringar",
+    "editingHintBanner": "Förifylld från Treso-förslaget. Att spara ersätter det väntande förslaget.",
+    "categoryLabel": "Kategori"
+  },
+  "tresoAction": {
+    "deterministicImpactLabel": "Exact change preview",
+    "cautionBanner": "High-impact action — verify amounts, accounts, and scope carefully before confirming.",
+    "confirmAction": "Confirm",
+    "reviewInApp": "Open view",
+    "conflictBanner": "This record was modified elsewhere while you were reviewing it. Refresh to load the latest version before trying again.",
+    "cooldownBanner": "Free quotes were refreshed recently. Wait {{seconds}} seconds and try again.",
+    "diffField": "Field",
+    "diffBefore": "Before",
+    "diffAfter": "After",
+    "pickAccount": "Select account",
+    "transactionKindLabel": "Entry type",
+    "fromAccountLabel": "From account",
+    "toAccountLabel": "To account",
+    "counterAmountLabel": "Destination amount",
+    "refreshHint": "Refreshes free NBP/ECB exchange rates, NBP gold price, and local Polish retail bond valuations.",
+    "refreshSummary": "Updated {{fx}} FX rates and {{bonds}} bond series.",
+    "txKinds": {
+      "expense": "Expense",
+      "income": "Income",
+      "transfer": "Transfer"
+    },
+    "receipt": {
+      "thumbnailAlt": "Staged receipt preview",
+      "ocrBadgeActive": "OCR extracted",
+      "ocrBadgeLocal": "Local staging",
+      "ocrFallbackNotice": "Automatic reading was unavailable — enter the amount manually or link this file to an existing bank transaction.",
+      "commitModeLabel": "How to save this receipt",
+      "modes": {
+        "create_transaction": "Expense + Archive",
+        "link_existing": "Link to transaction",
+        "archive_only": "Archive only"
+      },
+      "linkTransactionLabel": "Matching transaction",
+      "linkTransactionPlaceholder": "Choose a transaction to link",
+      "noCandidatesHint": "No recent unlinked transactions found in this scope — create a new expense or archive only.",
+      "docTypeLabel": "Document type",
+      "docTypes": {
+        "receipt": "Receipt",
+        "invoice": "Invoice",
+        "bill": "Bill"
+      },
+      "warrantyMonthsLabel": "Warranty (months)",
+      "warrantyPlaceholder": "e.g. 24"
+    },
+    "validation": {
+      "accountRequired": "Select an account matching the chosen scope.",
+      "counterAccountRequired": "Select a different destination account in the same scope.",
+      "amountRequired": "Enter a valid positive amount.",
+      "counterAmountRequired": "Enter a valid positive destination amount.",
+      "dateRequired": "Select a valid date.",
+      "categoryRequired": "Select a category matching the chosen scope.",
+      "patternRequired": "Enter a matching pattern.",
+      "nameRequired": "Enter a name.",
+      "linkTransactionRequired": "Choose a transaction to link this receipt to.",
+      "warrantyInvalid": "Enter a warranty duration between 0 and 240 months.",
+      "moduleRequired": "Keep at least one module to enable or disable.",
+      "splitAmountInvalid": "Prenumerationsbeloppet är oförenligt med den konfigurerade kostnadsdelningen."
+    },
+    "errors": {
+      "scopeMismatch": "Selected account or category does not match the chosen scope. Pick a matching item and confirm again."
+    },
+    "modifiedBadge": "Ändrad före godkännande",
+    "fieldModifiedTag": "redigerad",
+    "invalidDraftSummary": "Rätta de markerade fälten för att beräkna exakt påverkan och bekräfta.",
+    "applyingBanner": "Åtgärden tillämpas. Uppdatera status om anslutningen avbröts.",
+    "applyingRefreshAction": "Uppdatera status",
+    "fields": {
+      "name": "Name",
+      "kind": "Type",
+      "currency": "Currency",
+      "openingBalance": "Opening balance",
+      "color": "Color",
+      "cadence": "Cadence",
+      "nextDueOn": "Next due date",
+      "status": "Status",
+      "paymentMethod": "Payment method",
+      "noneSelected": "None",
+      "provider": "Provider",
+      "decision": "Decision",
+      "endsOn": "End date",
+      "renewalAmount": "Renewal amount",
+      "noticePeriod": "Notice period",
+      "noticeUnit": "Unit",
+      "autoRenew": "Auto-renew",
+      "budget": "Budget",
+      "party": "Person / counterparty",
+      "dueOn": "Due date",
+      "label": "Label",
+      "includeReceipt": "Include attached receipt",
+      "price": "Unit price",
+      "valuationDay": "Valuation date",
+      "quantityAtoms": "Quantity (base units)",
+      "costBasis": "Acquisition cost",
+      "form": "Form",
+      "units": "Units",
+      "weight": "Gross weight",
+      "weightUnit": "Weight unit",
+      "series": "Bond series",
+      "portfolio": "Portfolio",
+      "postCashMovement": "Post settlement cash movement",
+      "asset": "Asset",
+      "netAmount": "Net amount",
+      "vatAmount": "VAT amount",
+      "costCenter": "Cost center",
+      "period": "Period",
+      "rollover": "Carry over unused balance",
+      "fundingMode": "Funding mode",
+      "ruleEnabled": "Rule active",
+      "enableModules": "Modules to enable",
+      "disableModules": "Modules to disable",
+      "autoAddedParents": "Also enables required: {{modules}}",
+      "subscriptionSplitTitle": "Återkommande kostnadsdelning",
+      "dueOffsetBadge": "Förfaller +{{days}} d",
+      "autoAccrueOn": "Auto-periodisering",
+      "autoAccrueOff": "Manuell periodisering",
+      "splitDisabled": "Uppdelning inaktiverad",
+      "ownShareBadge": "Din andel: {{amount}}",
+      "shareToHousehold": "Publicera även till hushållets gemensamma avräkningar",
+      "shareToHouseholdWarning": "Varning: bekräftelse publicerar denna privata transaktion i hushållets gemensamma huvudbok som är synlig för alla medlemmar.",
+      "shareLabelPlaceholder": "Valfri etikett för gemensam avräkning",
+      "forcePostNew": "Tvinga bokföring som ny transaktion (hoppa över matchning)",
+      "matchTransactionDisclosure": "Kopplas till en befintlig matchad transaktion i stället för att skapa en ny.",
+      "unlinkTransaction": "Rensa koppling"
+    },
+    "archiveActions": {
+      "archive": "Archive account",
+      "restore": "Restore account"
+    },
+    "accountKinds": {
+      "checking": "Checking",
+      "savings": "Savings",
+      "cash": "Cash",
+      "credit": "Credit card",
+      "payment": "Payment wallet",
+      "subaccount": "Sub-account"
+    },
+    "cadences": {
+      "weekly": "Weekly",
+      "monthly": "Monthly",
+      "quarterly": "Quarterly",
+      "yearly": "Yearly",
+      "custom": "Custom"
+    },
+    "subscriptionStatuses": {
+      "active": "Active",
+      "paused": "Paused",
+      "cancelled": "Cancelled"
+    },
+    "contractKinds": {
+      "life_insurance": "Life insurance",
+      "home_insurance": "Home insurance",
+      "auto_insurance": "Auto insurance",
+      "telecom": "Internet & telecom",
+      "utilities": "Utilities",
+      "lease": "Lease / rental",
+      "loyalty": "Membership",
+      "other": "Other"
+    },
+    "contractDecisions": {
+      "undecided": "Undecided",
+      "keep": "Keep",
+      "cancel": "Cancel",
+      "renewed": "Renewed"
+    },
+    "noticeUnits": {
+      "days": "Days",
+      "months": "Months",
+      "manual": "Manual date"
+    },
+    "projectStatuses": {
+      "planned": "Planned",
+      "active": "Active",
+      "completed": "Completed"
+    },
+    "loanKinds": {
+      "expense": "Shared expense",
+      "lent": "Lent",
+      "borrowed": "Borrowed"
+    },
+    "inboxActions": {
+      "book": "Book to ledger",
+      "dismiss": "Dismiss without booking"
+    },
+    "inboxDismissNote": "Marks the inbox notification dismissed with zero ledger entries.",
+    "metalForms": {
+      "coin": "Coin",
+      "bar": "Bar",
+      "other": "Other"
+    },
+    "propertyKinds": {
+      "real_estate": "Real estate",
+      "vehicle": "Vehicle"
+    },
+    "assetCostKinds": {
+      "fuel": "Fuel",
+      "charging": "EV charging",
+      "insurance": "Insurance",
+      "service": "Service",
+      "tires": "Tires",
+      "parking_tolls": "Parking & tolls",
+      "inspection": "Inspection",
+      "wash_other": "Wash & other",
+      "financing_fee": "Financing fee",
+      "utilities": "Utilities",
+      "admin_hoa": "HOA / admin",
+      "property_tax": "Property tax",
+      "maintenance": "Maintenance",
+      "renovation": "Renovation",
+      "capex": "Capital expenditure",
+      "other": "Other"
+    },
+    "goalFundingModes": {
+      "envelope": "Virtual envelope",
+      "dedicated_account": "Dedicated account"
+    },
+    "visibility": {
+      "private": "Privat",
+      "shared": "Delad"
+    }
+  },
+  "tresoWorkbench": {
+    "tabWorkbench": "Actions",
+    "commandPlaceholder": "48.20 Coffee · +5000 salary · spending…",
+    "commandSubmit": "Run local command",
+    "attachReceipt": "Attach receipt or PDF",
+    "scopeToggleLabel": "Switch scope between Mine and Ours",
+    "noAiToggle": "Endast lokalt (utan AI)",
+    "stagingReceiptStatus": "Encrypting and preparing receipt…",
+    "receiptsDisabledNotice": "The Receipts & invoices module is turned off for this workspace. Enable it in Workspace setup to attach and archive receipts.",
+    "quickActionsHeading": "Quick actions & instant reports",
+    "zeroLlmBadge": "Lokalt läge (utan AI)",
+    "localDraftRationale": "Prepared locally in Mode A — review fields and confirm to save.",
+    "transferTemplate": "transfer 100 ",
+    "defaultGoalName": "Savings goal",
+    "quickActions": {
+      "new_expense": "+ Expense",
+      "new_income": "+ Income",
+      "new_transfer": "+ Transfer",
+      "attach_receipt": "Receipt / PDF",
+      "new_budget": "+ Budget",
+      "new_goal": "+ Goal",
+      "refresh_free_quotes": "Refresh free quotes",
+      "report_spending": "Spending",
+      "report_budgets": "Budgets",
+      "report_forecast": "Forecast"
+    },
+    "reports": {
+      "get_spending_breakdown": "Spending summary",
+      "get_budget_status": "Budget progress",
+      "run_cashflow_forecast": "Cashflow forecast",
+      "get_subscriptions_by_card": "Recurring subscriptions",
+      "get_data_health": "Data health",
+      "generic": "Instant report"
+    },
+    "reportLabels": {
+      "expenses": "Expenses",
+      "income": "Income",
+      "net": "Net",
+      "noBudgets": "No active budgets in this view yet.",
+      "closingBalance": "Projected closing",
+      "lowestBalance": "Lowest point",
+      "forecastNegativeWarning": "Projected balance dips below zero during this horizon.",
+      "readySummary": "Report calculated locally from your ledger.",
+      "uncategorizedCategory": "Okategoriserad"
+    },
+    "ambiguous": {
+      "defaultHint": "I could not match that phrase locally. Pick one of the quick actions below or connect optional AI for natural language.",
+      "accountNotFound": "No matching active account found in this currency and scope. Create an account or pick a quick action below.",
+      "transferAccountsNotFound": "Could not match two accounts in the same scope for this transfer. Try the transfer quick action below.",
+      "crossCurrencyTransfer": "Cross-currency transfers need the destination amount — open the transfer card below to fill both currencies.",
+      "categoryNotFound": "Could not match that category in this scope. Pick a quick action below.",
+      "ambiguousAccount": "Fler än ett konto matchar i det här omfånget. Ange ett tydligare kontonamn eller välj manuellt.",
+      "ambiguousTransferAccounts": "Fler än ett kontopar matchar överföringen. Ange tydligare kontonamn.",
+      "ambiguousCategory": "Fler än en kategori matchar i det här omfånget. Ange ett tydligare kategorinamn."
+    },
+    "errors": {
+      "fileTooLarge": "File exceeds the 20 MB limit. Choose a smaller image or PDF.",
+      "unsupportedFile": "Unsupported file format. Attach a JPEG, PNG, WebP image, or PDF document.",
+      "generic": "Could not complete this local action. Please check your input and try again."
+    },
+    "targetVisibilityToggle": "Nya poster sparas som: {{scope}} (klicka för att byta)",
+    "targetVisibilityReadonly": "Nya poster sparas som: {{scope}}",
+    "localOnlyReceiptBadge": "Endast lokalt (0 AI-OCR)",
+    "scopeMissing": {
+      "noAccountInScope": "Inget aktivt konto i valt omfång ({{scope}}). Omfånget byts inte automatiskt.",
+      "noTransferAccountsInScope": "Du behöver minst 2 aktiva konton i omfånget {{scope}} för att skapa en överföring.",
+      "noCategoryInScope": "Ingen aktiv utgiftskategori i valt omfång ({{scope}}). Omfånget byts inte automatiskt.",
+      "switchScopeCta": "Byt till omfång: {{scope}}",
+      "openAccountsCta": "Lägg till konto",
+      "openRulesCta": "Lägg till kategori"
+    },
+    "quickForm": {
+      "title_new_expense": "Ny utgift",
+      "title_new_income": "Ny inkomst",
+      "title_new_transfer": "Ny överföring",
+      "title_new_budget": "Ny budget",
+      "title_new_goal": "Nytt sparmål",
+      "hint": "Ange ett riktigt belopp — förslaget skapas först när du klickar på \"Förbered förslag\".",
+      "amountLabel": "Belopp ({{currency}})",
+      "amountPlaceholder": "t.ex. 45,50",
+      "counterAmountLabel": "Mottaget belopp ({{currency}})",
+      "limitLabel": "Månadsgräns ({{currency}})",
+      "targetLabel": "Målbelopp ({{currency}})",
+      "accountLabel": "Konto",
+      "fromAccountLabel": "Från konto",
+      "toAccountLabel": "Till konto",
+      "categoryLabel": "Kategori",
+      "payeeLabel": "Mottagare eller anteckning (valfritt)",
+      "payeePlaceholder": "t.ex. Matvaror, kaffe, hyra",
+      "goalNameLabel": "Målnamn",
+      "goalNamePlaceholder": "t.ex. Buffert",
+      "dateLabel": "Datum",
+      "submitAction": "Förbered förslag",
+      "cancelAction": "Avbryt",
+      "privacyBlockedHint": "Visa formuläret för att ange ett belopp i sekretessläget."
+    },
+    "securityScreenHelpHint": "Du är på en säkerhetssida — den lokala guiden prioriteras här.",
+    "commandPlaceholderMasked": "Skriv ett kommando (t.ex. utgift, budget, rapport)…",
+    "showQuickActions": "Visa åtgärder",
+    "hideQuickActions": "Dölj åtgärder",
+    "receiptsDisabledMemberNotice": "The Receipts & invoices module is turned off for this workspace. Ask a workspace owner to enable it in Workspace setup.",
+    "enableReceiptsQuickProposal": "Prepare proposal to enable Receipts",
+    "enableReceiptsProposalTitle": "Enable Receipts & invoices module",
+    "enableReceiptsProposalRationale": "Owner requested enabling the Receipts & invoices module to attach and archive receipts in Treso.",
+    "enableReceiptsProposalChatMessage": "I prepared a workspace module proposal below. Confirm it to enable Receipts & invoices."
+  },
+  "tresoPrivacy": {
+    "maskedNotice": "Sekretessläget döljer belopp på den här skärmen.",
+    "revealAction": "Visa belopp",
+    "hideAction": "Dölj igen",
+    "confirmBlockedHint": "Visa beloppen på det här kortet för att granska och bekräfta.",
+    "receiptThumbnailHidden": "Dokumentförhandsvisning dold i sekretessläge",
+    "chatMaskedPlaceholder": "Meddelande dolt i sekretessläge",
+    "chatRevealAction": "Visa chatt",
+    "chatHideAction": "Dölj chatt",
+    "attachmentHidden": "Bilaga dold",
+    "amountPlaceholderNeutral": "Ange belopp"
+  },
+  "tresoGuide": {
+    "stripHeading": "Guide för den här vyn",
+    "openTopic": "Öppna guide",
+    "collapseStrip": "Fäll ihop guidefältet",
+    "expandStrip": "Visa guide för den här vyn",
+    "focusedTopicBadge": "Valt ämne",
+    "howItWorksButton": "Hur fungerar det?",
+    "interactiveBadge": "Steg-för-steg-guide",
+    "loopbackCallbackWarning": "Den här adressen pekar på en lokal utvecklingsmiljö (localhost/127.0.0.1). I produktion ska du använda din Tresorium-instans publika HTTPS-adress.",
+    "copyFailedManualHint": "Automatisk kopiering blockerades — markera texten ovan och kopiera manuellt (Ctrl/Cmd+C).",
+    "copyTemplateLabel": "Mall att kopiera",
+    "copyButton": "Kopiera",
+    "stepsHeadingCount": "{{count}} konfigurationssteg",
+    "variantsHeading": "Välj variant",
+    "statusMeaningsHeading": "Statusbetydelser",
+    "sectionActiveSignals": "Aktiva tips just nu",
+    "sectionForScreen": "För den här vyn",
+    "sectionInteractiveGuides": "Steg-för-steg-guider",
+    "sectionRelated": "Relaterat",
+    "sectionGeneral": "Allmänt",
+    "openInteractiveGuide": "Öppna guide",
+    "hiddenTipsHeading": "Dolda tips ({{count}})",
+    "restoreSingleTip": "Återställ",
+    "restoreScreenTips": "Återställ för den här vyn",
+    "dragHandleLabel": "Expandera eller minimera Treso-panelen",
+    "moduleDisabledTitle": "Denna modul är avstängd",
+    "moduleDisabledBody": "Att stänga av en valfri modul döljer vyn utan att radera data. Du kan slå på den igen när som helst.",
+    "readOnlyFallbackNote": "Din roll är Läsare (skrivskyddad). Guiden visar säkra tips utan skrivåtgärder."
+  }
+}

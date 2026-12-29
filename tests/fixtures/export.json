@@ -1,0 +1,73 @@
+{
+  "description": "Fixtures for M1-20 streaming ZIP export, formula neutralization, scope isolation, and zero-secret leakage checks",
+  "formulaPayloads": [
+    {
+      "label": "direct-equals-formula",
+      "raw": "=SUM(1)",
+      "expectedCsv": "'=SUM(1)",
+      "expectedJson": "=SUM(1)",
+      "amountMinor": "-1234"
+    },
+    {
+      "label": "leading-spaces-equals-formula",
+      "raw": "  =SUM(1)",
+      "expectedCsv": "'  =SUM(1)",
+      "expectedJson": "  =SUM(1)",
+      "amountMinor": "-2500"
+    },
+    {
+      "label": "leading-tab-plus-formula",
+      "raw": "\t+1+1",
+      "expectedCsv": "'\t+1+1",
+      "expectedJson": "\t+1+1",
+      "amountMinor": "-3100"
+    },
+    {
+      "label": "leading-dash-dde-formula",
+      "raw": "-cmd|'/c calc'!A0",
+      "expectedCsv": "'-cmd|'/c calc'!A0",
+      "expectedJson": "-cmd|'/c calc'!A0",
+      "amountMinor": "-4200"
+    },
+    {
+      "label": "leading-at-hyperlink-formula",
+      "raw": "@HYPERLINK(\"http://evil.example\",\"click\")",
+      "expectedCsv": "'@HYPERLINK(\"http://evil.example\",\"click\")",
+      "expectedJson": "@HYPERLINK(\"http://evil.example\",\"click\")",
+      "amountMinor": "-5300"
+    },
+    {
+      "label": "nbsp-leading-equals-formula",
+      "raw": "\u00a0=2+2",
+      "expectedCsv": "'\u00a0=2+2",
+      "expectedJson": "\u00a0=2+2",
+      "amountMinor": "-6400"
+    }
+  ],
+  "polishUnicodeRow": {
+    "payee": "Żabka Łódź — piekarnia Świętokrzyska",
+    "title": "Zakupy spożywcze 12,34 zł (zażółć gęślą jaźń)",
+    "amountMinor": "-1234"
+  },
+  "privateMemberRow": {
+    "accountName": "Member Secret Vault Account",
+    "categoryName": "Member Private Medical",
+    "budgetName": "Member Private Budget",
+    "tagName": "MemberPrivateTag",
+    "ruleName": "Member Private Rule",
+    "payee": "PRIVATE_MEMBER_MERCHANT_DO_NOT_EXPORT",
+    "title": "Top secret private member note",
+    "amountMinor": "-7777"
+  },
+  "ownerPrivateRow": {
+    "accountName": "Owner Personal Stash",
+    "payee": "OWNER_PRIVATE_MERCHANT_VISIBLE_TO_OWNER_ONLY",
+    "title": "Visible only to owner",
+    "amountMinor": "-8888"
+  },
+  "secretCanaries": {
+    "ownerPasswordMarker": "OwnerUltraSecretPass!9941",
+    "memberPasswordMarker": "MemberUltraSecretPass!8832",
+    "patName": "Export Test PAT"
+  }
+}

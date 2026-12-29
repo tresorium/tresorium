@@ -1,0 +1,187 @@
+{
+  "dataHealth": {
+    "title": "데이터 건전성",
+    "description": "명세서 커버리지 연속성, 잔액 대사, 가져오기 충돌, 미완성 문서, 이체 쌍, 취득원가 로트 및 시세 최신성을 점검합니다.",
+    "emptyTitle": "데이터 건전성 문제가 없습니다",
+    "emptyDescription": "선택한 기간 동안 점검한 모든 계좌, 명세서, 문서 및 시장 데이터가 일관된 상태입니다.",
+    "issueCount": "검토 필요 항목 {{count}}건",
+    "loadingTitle": "데이터 건전성 점검 중",
+    "loadingDescription": "명세서 커버리지, 잔액, 가져오기, 문서 및 시장 데이터를 평가하고 있습니다.",
+    "errorTitle": "데이터 건전성을 불러오지 못했습니다",
+    "errorDescription": "연결 상태를 확인하고 진단을 새로고침해 보세요.",
+    "disabledTitle": "데이터 건전성 모듈이 꺼져 있습니다",
+    "disabledDescription": "명세서 커버리지, 잔액 대사 및 평가 공백을 추적하려면 워크스페이스 설정에서 데이터 건전성 모듈을 활성화하세요.",
+    "enableModuleAction": "워크스페이스 설정 열기",
+    "refresh": "새로고침",
+    "openFullView": "데이터 건전성 열기",
+    "noScoreNote": "불투명한 점수 없이 조치 가능한 진단 항목만 제공합니다.",
+    "period": {
+      "from": "시작일",
+      "to": "종료일 (제외)",
+      "range": "{{from}} ~ {{to}}"
+    },
+    "summary": {
+      "coverageStatus": "명세서 커버리지",
+      "continuityDate": "연속 데이터 시작일",
+      "statementContinuity": "{{day}}부터 명세서 연속성 유지",
+      "continuityUnknown": "아직 확립되지 않음",
+      "affectedReports": "영향받는 리포트",
+      "noAffectedReports": "없음",
+      "openIssues": "미해결 진단 항목",
+      "asOf": "{{day}} 기준 점검"
+    },
+    "coverageStatus": {
+      "complete": "완전함",
+      "gapped": "공백 감지됨",
+      "unknown": "미확인"
+    },
+    "openingState": {
+      "known": "기초 잔액 확인됨",
+      "unknown": "기초 잔액 미확인"
+    },
+    "categories": {
+      "all": "전체",
+      "statements": "명세서",
+      "balances": "잔액",
+      "imports": "가져오기",
+      "documents": "문서",
+      "transfers": "이체",
+      "lots": "로트 및 취득원가",
+      "market": "시장 및 시세",
+      "modules": "모듈"
+    },
+    "severity": {
+      "error": "조치 필요",
+      "warning": "경고",
+      "info": "안내"
+    },
+    "reports": {
+      "accounts": "계좌",
+      "cashflow": "현금흐름",
+      "budgets": "예산",
+      "documents": "문서",
+      "net_worth": "순자산",
+      "tax_pit38": "PIT-38"
+    },
+    "table": {
+      "coverageTitle": "계좌별 명세서 커버리지",
+      "coverageDescription": "확정 반영된 명세서 기간은 자동으로 병합되며 롤백된 배치는 제외됩니다.",
+      "noAccounts": "이 보기에 활성 계좌가 없습니다.",
+      "account": "계좌",
+      "status": "커버리지",
+      "opening": "기초 잔액",
+      "ranges": "확정 기간",
+      "gaps": "공백 구간",
+      "completeSince": "연속 시작일",
+      "actions": "작업",
+      "noRanges": "미신고",
+      "noGaps": "없음",
+      "importAction": "명세서 가져오기",
+      "accountAction": "계좌 열기",
+      "issuesTitle": "조치 가능한 진단 항목",
+      "issuesDescription": "모든 항목은 해결 가능한 권한 화면으로 바로 연결됩니다.",
+      "finding": "진단 항목",
+      "periodCol": "기간",
+      "reportsCol": "영향받는 리포트",
+      "fixAction": "검토 및 해결",
+      "openSettings": "모듈 설정 열기",
+      "marketGapsGroupTitle": "시장 시세 누락 {{count}}건",
+      "marketGapsGroupDesc": "중요한 장부 오류가 위에 보이도록 시세 누락을 묶어 표시합니다.",
+      "expandGroup": "목록 펼치기",
+      "collapseGroup": "접기",
+      "fixValuations": "평가액 업데이트"
+    },
+    "issues": {
+      "STATEMENT_GAP": {
+        "title": "명세서 기간 누락",
+        "detail": "{{currency}} 계좌의 확정 명세서 사이 공백 구간({{from}} ~ {{to}})이 있습니다."
+      },
+      "STATEMENT_COVERAGE_UNKNOWN": {
+        "title": "명세서 기간 미확정",
+        "detail": "계좌에 거래가 있지만 확정된 명세서 기간이 없습니다. 지출이 없는 구간으로 공백을 임의 추정하지 않습니다."
+      },
+      "BALANCE_UNRECONCILED": {
+        "title": "마감 잔액이 명세서와 불일치",
+        "detail": "{{asOfDay}} 기준 장부 잔액이 확정 명세서 마감 잔액과 다릅니다(차이 {{delta}} {{currency}})."
+      },
+      "OPENING_BALANCE_UNKNOWN": {
+        "title": "기초 잔액 미확인",
+        "detail": "누적 잔액과 순자산을 검증할 수 있도록 알려진 기초 잔액 기준({{day}}부터)을 설정하세요."
+      },
+      "IMPORT_PARTIAL_ROLLBACK": {
+        "title": "부분 되돌림된 가져오기 배치",
+        "detail": "배치에서 {{reversedCount}}건이 되돌려졌고 {{blockedCount}}건이 잠금 유지되어 해당 명세서 커버리지가 무효화되었습니다."
+      },
+      "IMPORT_CONFLICT": {
+        "title": "미해결 가져오기 충돌",
+        "detail": "가져오기 대사 중 충돌 행 {{count}}건이 감지되었습니다."
+      },
+      "IMPORT_CONFIRMATION_CONFLICT": {
+        "title": "충돌하는 기장 확정 기록",
+        "detail": "거래에 {{sources}}개 출처 간 충돌하는 확정 기록 {{count}}건이 있습니다."
+      },
+      "DOCUMENT_INCOMPLETE": {
+        "title": "미완성 또는 미연결 문서",
+        "detail": "문서({{docType}})에 필수 메타데이터 또는 연결된 거래가 누락되어 있습니다."
+      },
+      "TRANSFER_PROPOSAL_PENDING": {
+        "title": "대기 중인 이체 쌍 제안",
+        "detail": "제안된 내부 이체 쌍을 검토해 확정하거나 거부하세요."
+      },
+      "TRANSFER_PAIR_INCONSISTENT": {
+        "title": "일관되지 않은 이체 쌍",
+        "detail": "연결된 이체 쌍에 불일치가 있습니다({{reason}})."
+      },
+      "LOT_FX_PENDING": {
+        "title": "과세 로트 환율 대기 중",
+        "detail": "{{symbol}}({{currency}})의 공식 환율 환산이 누락되어 세금 및 취득원가 산출이 완료되지 않았습니다."
+      },
+      "COST_BASIS_GAP": {
+        "title": "취득원가 누락",
+        "detail": "{{symbol}}의 취득 이력 또는 취득원가가 불완전합니다({{reason}})."
+      },
+      "MARKET_GAP": {
+        "title": "시장 시세 또는 환율 누락",
+        "detail": "{{instrument}}에 대해 {{source}}에서 시세 공백({{status}})을 보고했습니다."
+      },
+      "BYOK_MARKET_GAP": {
+        "title": "BYOK 시장 시세 누락",
+        "detail": "BYOK 시세 제공자 {{source}}가 {{instrument}}에 대해 {{status}} 상태를 보고했습니다."
+      },
+      "VALUATION_STALE": {
+        "title": "거래일 대비 오래된 평가 시점",
+        "detail": "최신 평가일({{lastDay}})이 예상 거래일({{expectedDay}})보다 이전입니다."
+      },
+      "VALUATION_GAP": {
+        "title": "순자산 계산 내 평가 공백",
+        "detail": "{{instrument}}의 {{gapKind}} 시세가 누락되었습니다({{daysAffected}}일)."
+      },
+      "SOURCE_MODULE_DISABLED": {
+        "title": "비활성화된 모듈의 추가 진단 항목",
+        "detail": "이 출처의 진단 항목을 확인하고 해결하려면 워크스페이스 설정에서 해당 모듈을 활성화하세요."
+      }
+    },
+    "inline": {
+      "cleanTitle": "데이터 건전성이 양호합니다",
+      "cleanContinuity": "{{day}}부터 연속 유지",
+      "issuesTitle": "데이터 건전성 점검 항목 {{count}}건",
+      "unknownCoverage": "명세서 커버리지 아직 미확정",
+      "firstAction": "최우선 항목 해결"
+    },
+    "statementPeriod": {
+      "toggleLabel": "명세서 커버리지 기간 확정",
+      "toggleHint": "확정된 기간만 명세서 공백 감지와 마감 잔액 대사에 사용됩니다. CSV 파일은 날짜를 자동 확정하지 않습니다.",
+      "suggestedBadge": "명세서 헤더에서 추천됨",
+      "fromDayLabel": "명세서 시작일",
+      "toDayLabel": "명세서 종료일",
+      "closingBalanceLabel": "명세서 마감 잔액 (선택)",
+      "closingBalancePlaceholder": "예: 1250.00",
+      "confirmedSummary": "확정된 명세서 커버리지: {{fromDay}} – {{toDay}}"
+    },
+    "topAction": {
+      "badge": "최우선 수정"
+    },
+    "emptyFilteredTitle": "No issues in this category",
+    "emptyFilteredDescription": "Switch back to all categories to review the remaining items."
+  }
+}

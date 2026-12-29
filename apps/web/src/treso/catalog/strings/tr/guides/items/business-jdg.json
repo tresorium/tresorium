@@ -1,0 +1,60 @@
+{
+  "title": "Şahıs Şirketi (JDG): ZUS, PIT, VAT ve Giderler",
+  "badge": "Özel işletme çalışma alanı",
+  "summary": "Aylık ZUS, PIT ve VAT karşılıklarını ayırdıktan sonra toplam işletme nakdi ile gerçekten kullanılabilir fonlar arasında net bir sınır tutun.",
+  "steps": {
+    "workspace_month": {
+      "title": "Bir İşletme çalışma alanında olduğunuzu doğrulayın",
+      "body": "Faturaların ve vergi karşılıklarının hane bütçelerinden ayrı kalması için işletme araçları yalnızca özel bir İşletme çalışma alanında çalışır."
+    },
+    "profile_or_manual": {
+      "title": "Vergi profilinizi veya manuel karşılıkları yapılandırın",
+      "body": "Profil bölümünde vergilendirme biçiminizi, VAT durumunuzu ve sosyal prim varsayılanlarını ayarlayın — ya da aylık karşılık hedeflerini elle girin."
+    },
+    "invoices_costs": {
+      "title": "Satış faturalarını kaydedin ve alış giderlerini onaylayın",
+      "body": "Alış faturalarını Giderler sekmesine ekleyin ve onaylandı olarak işaretleyin — onaylanmamış taslaklar ayrı olarak gösterilir."
+    },
+    "check_reserves": {
+      "title": "Vergi karşılıkları sonrası serbest nakdi inceleyin",
+      "body": "Karşılıklar görünümü bekleyen ZUS, PIT ve VAT yükümlülüklerini işletme nakdinden düşerek güvenle harcanabilecek tutarı gösterir."
+    },
+    "record_payment": {
+      "title": "Vergi ödemelerini ödendi işaretleyin ve muhasebeciniz için dışa aktarın",
+      "body": "Havaleler gönderildikten sonra karşılıkları ödendi olarak işaretleyin ve Muhasebeci sekmesinden aylık paketi oluşturun."
+    }
+  },
+  "copyBoxes": {
+    "jdg_checklist": {
+      "label": "Aylık işletme ritmi",
+      "content": "1. Tüm aylık gelir ve alış faturalarını kaydedin\n2. Giderler sekmesinde faturaları onaylayın\n3. ZUS / PIT / VAT karşılıklarını ve serbest nakdi doğrulayın\n4. Ödenen yasal havaleleri işaretleyin\n5. Muhasebeci paketini dışa aktarın"
+    }
+  },
+  "conditionalWarnings": {
+    "workspace_required": {
+      "title": "Özel İşletme çalışma alanı gereklidir",
+      "body": "Şu anda kişisel veya hane çalışma alanındasınız. Şahıs şirketi araçlarını kullanmak için bir İşletme çalışma alanına geçin veya yeni bir tane oluşturun."
+    },
+    "unpaid_reserves": {
+      "title": "Ödenmemiş ZUS / PIT / VAT karşılıklarınız var",
+      "body": "Kâr fazlasını kişisel hesabınıza aktarmadan önce ayrılan vergi fonlarını koruma altında tutun."
+    },
+    "unconfirmed_invoices": {
+      "title": "Onay bekleyen faturalar var",
+      "body": "Aylık muhasebeci paketini oluşturmadan önce Giderler sekmesinde bekleyen alış faturalarını onaylayın."
+    }
+  },
+  "caveat": "Karşılık tahminleri nakit akışını korumaya yardımcı olur — resmî beyannameler her zaman muhasebeciniz tarafından doğrulanmalıdır.",
+  "primaryCtaLabel": "İşletme karşılıklarına git",
+  "keywords": [
+    "işletme",
+    "jdg",
+    "zus",
+    "pit",
+    "vat",
+    "karşılıklar",
+    "giderler",
+    "faturalar",
+    "nakit akışı"
+  ]
+}

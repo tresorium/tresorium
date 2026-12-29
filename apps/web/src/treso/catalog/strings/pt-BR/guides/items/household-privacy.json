@@ -1,0 +1,65 @@
+{
+  "title": "Privacidade do domicílio: Meu, Nosso e Tudo",
+  "badge": "Isolamento rigoroso por membro",
+  "summary": "Entenda exatamente quem vê o quê em um espaço familiar compartilhado e como coordenar contas em comum sem expor contas privadas.",
+  "steps": {
+    "check_role": {
+      "title": "Revise os papéis dos membros do domicílio",
+      "body": "Proprietários gerenciam a configuração do espaço, Membros editam itens compartilhados junto com seu escopo privado Meu, e Leitores têm acesso somente leitura aos dados compartilhados."
+    },
+    "pick_view": {
+      "title": "Entenda o seletor de visão no topo",
+      "body": "Alterne entre Meu, Nosso e Tudo abaixo para ver o limite exato de visibilidade de cada visão."
+    },
+    "check_target_visibility": {
+      "title": "Sempre confira o escopo de destino ao criar registros",
+      "body": "Na visão Tudo, os formulários mostram explicitamente se o novo lançamento será salvo em Meu ou Nosso — o Tresorium nunca troca o escopo silenciosamente."
+    },
+    "preview_settlement": {
+      "title": "Acertos nunca expõem contas privadas",
+      "body": "Os acertos do domicílio leem apenas transações compartilhadas ou valores marcados explicitamente para divisão em comum."
+    },
+    "republish_or_revoke": {
+      "title": "Revogue convites ou saia quando quiser",
+      "body": "Revogar o acesso encerra imediatamente a visibilidade compartilhada no espaço, mantendo os limites privados intactos."
+    }
+  },
+  "copyBoxes": {
+    "privacy_checklist": {
+      "label": "3 regras invioláveis de privacidade do domicílio",
+      "content": "• Meu = estritamente suas contas, transações e documentos privados\n• Nosso = contas, orçamentos e recibos compartilhados do domicílio\n• Tudo = seu Meu + Nosso (NUNCA mostra dados privados de outro membro)"
+    }
+  },
+  "variants": {
+    "mine": {
+      "label": "Visão: Meu",
+      "body": "Mostra estritamente suas contas, transações, documentos e carteiras privados. Nenhum outro membro do domicílio pode acessar este escopo."
+    },
+    "ours": {
+      "label": "Visão: Nosso",
+      "body": "Mostra contas, orçamentos, despesas e recibos compartilhados do domicílio visíveis aos membros autorizados."
+    },
+    "all": {
+      "label": "Visão: Tudo",
+      "body": "Combina o seu escopo Meu com o compartilhado Nosso para sua visão pessoal completa — nunca expõe as finanças privadas de outra pessoa."
+    }
+  },
+  "conditionalWarnings": {
+    "all_never_exposes_others": {
+      "title": "A visão Tudo nunca expõe finanças privadas de terceiros",
+      "body": "Cada membro que abre a visão Tudo vê apenas os seus próprios dados Meu somados aos dados compartilhados Nosso."
+    }
+  },
+  "caveat": "O isolamento entre privado e compartilhado é imposto no servidor em toda consulta da API, incluindo ações rápidas e o chat do Treso.",
+  "primaryCtaLabel": "Ir para o cartão de privacidade do domicílio",
+  "keywords": [
+    "domicílio",
+    "família",
+    "meu",
+    "nosso",
+    "tudo",
+    "privacidade",
+    "visibilidade",
+    "papéis"
+  ]
+}

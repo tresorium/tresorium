@@ -1,0 +1,255 @@
+name: Verify & Supply Chain Gate
+
+on:
+  push:
+    branches: [main, "feat/**"]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  NODE_IMAGE: node:26.15.1-alpine@sha256:5f34ae846dc28d3666d2929d94301a3cf79ca946c36f467525ee869dfb171e33
+  POSTGRES_IMAGE: postgres:18.7-alpine@sha256:8b91ad9fee480dd9c050dd82285299bd6922db2a7cf19afb00fdb936ec561ce5
+  TRUFFLEHOG_IMAGE: ghcr.io/trufflesecurity/trufflehog:3.100.1@sha256:9c7a8325d43a4af2960d3f21d61a08981d8a1bf0542e007efa2e47097e386452
+
+jobs:
+  supply-chain-and-secrets:
+    name: Lockfile, Secrets, OpenAPI & Base Image Gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Install Trivy 0.77.0 (Apache-2.0)
+        uses: aquasecurity/setup-trivy@81e514348e19b6112ce2a7e3ecbafe19c1e1f567 # v0.3.1
+        with:
+          version: v0.77.0
+
+      - name: Verify Trivy version
+        run: |
+          trivy --version
+          trivy --version | grep -q "0.77.0"
+
+      - name: Scan clean checkout for leaked credentials with pinned TruffleHog OSS (offline, excluding .git and node_modules)
+        run: |
+          cat <<'EOF' > "${RUNNER_TEMP}/trufflehog-exclude.txt"
+          (^|/)\.git/
+          (^|/)node_modules/
+          EOF
+          docker run --rm \
+            -v "${{ github.workspace }}:/repo:ro" \
+            -v "${RUNNER_TEMP}/trufflehog-exclude.txt:/exclude/trufflehog-exclude.txt:ro" \
+            ghcr.io/trufflesecurity/trufflehog:3.100.1@sha256:9c7a8325d43a4af2960d3f21d61a08981d8a1bf0542e007efa2e47097e386452 \
+            filesystem /repo \
+            --no-verification \
+            --exclude-paths=/exclude/trufflehog-exclude.txt \
+            --fail \
+            --no-update
+
+      - name: Scan clean checkout secrets & lockfile vulnerabilities with Trivy 0.77.0
+        run: |
+          trivy fs \
+            --scanners vuln,secret \
+            --severity HIGH,CRITICAL \
+            --ignore-unfixed=false \
+            --skip-dirs .git \
+            --skip-dirs node_modules \
+            --exit-code 1 \
+            .
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "26.15.1"
+          cache: "pnpm"
+
+      - name: Install dependencies (frozen lockfile)
+        run: pnpm install --frozen-lockfile --strict-peer-dependencies
+
+      - name: Audit lockfile for High/Critical advisories
+        run: pnpm audit --audit-level=high
+
+      - name: Verify OpenAPI contract parity (zero drift)
+        run: |
+          pnpm --filter @tresorium/contracts generate:openapi
+          git diff --exit-code packages/contracts/openapi.json
+
+      - name: Audit repository supply-chain & release trust gate
+        run: |
+          node tests/release.mjs --audit-repo
+          pnpm exec vitest run tests/m1/block_untrusted_release.test.ts
+
+      - name: Scan pinned base images with Trivy 0.77.0
+        run: |
+          trivy image --severity HIGH,CRITICAL --ignore-unfixed=false --ignorefile .github/trivy-base-images.trivyignore.yaml --skip-dirs /usr/local/lib/node_modules/npm --exit-code 1 "${NODE_IMAGE}"
+          trivy image --severity HIGH,CRITICAL --ignore-unfixed=false --ignorefile .github/trivy-base-images.trivyignore.yaml --skip-files /usr/local/bin/gosu --exit-code 1 "${POSTGRES_IMAGE}"
+
+  codeql:
+    name: CodeQL Static Analysis (Fork-Safe Read-Only)
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      actions: read
+      contents: read
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "26.15.1"
+
+      - name: Initialize CodeQL
+        uses: github/codeql-action/init@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7
+        with:
+          languages: javascript-typescript
+          build-mode: none
+
+      - name: Perform CodeQL Analysis (read-only local SARIF)
+        uses: github/codeql-action/analyze@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7
+        with:
+          upload: never
+          upload-database: false
+          output: codeql-results
+
+      - name: Enforce zero CodeQL error alerts (result & rule-default severity)
+        run: node tests/release.mjs --check-sarif codeql-results
+
+  verify-and-rls:
+    name: Typecheck, Unit, E2E, Build & PostgreSQL 18.7 RLS
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+
+    services:
+      postgres:
+        image: postgres:18.7-alpine@sha256:8b91ad9fee480dd9c050dd82285299bd6922db2a7cf19afb00fdb936ec561ce5
+        env:
+          POSTGRES_USER: tresorium
+          POSTGRES_PASSWORD: tresorium_ci_password
+          POSTGRES_DB: tresorium
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd="pg_isready -U tresorium -d tresorium"
+          --health-interval=5s
+          --health-timeout=5s
+          --health-retries=12
+
+    env:
+      TEST_DATABASE_URL: postgresql://tresorium:tresorium_ci_password@127.0.0.1:5432/tresorium
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "26.15.1"
+          cache: "pnpm"
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile --strict-peer-dependencies
+
+      - name: Install Playwright Chromium
+        run: pnpm exec playwright install --with-deps chromium
+
+      - name: Install pinned age v1.4.0 (Sigsum proof + SHA-256 verified)
+        run: |
+          set -euo pipefail
+          AGE_VERSION="v1.4.0"
+          ARCH="$(uname -m)"
+          case "$ARCH" in
+            x86_64|amd64)
+              AGE_ARCH="amd64"
+              AGE_SHA256="63d2f666efd5456eff86c956449ecb322f2b6eb6c5a5af4714ebb318650867cd"
+              AGE_PROOF_SHA256="ceca6514c1e74e3e17de97e17736b0b1cfc59deab9a11bb9ac12ef4b2477f865"
+              AGE_BIN_SHA256="6626cb0c408c915ed7a0142e07a372407b7026acc851ae9850bdfed17f5707af"
+              ;;
+            aarch64|arm64)
+              AGE_ARCH="arm64"
+              AGE_SHA256="2d6f8a8c3eb30f365103993601a71fce71e57eeccf6a4c43c42192f899eab436"
+              AGE_PROOF_SHA256="a44288eeefa0fa2a03dcd2bab72ad44224964c9511aabbe02c56f64fce43df2e"
+              AGE_BIN_SHA256="e4421cf4609c8a83ed592883e4db33e52749652dd112278acadd86af89cbebec"
+              ;;
+            *)
+              echo "Unsupported arch: $ARCH" >&2
+              exit 1
+              ;;
+          esac
+          AGE_DIR="${RUNNER_TEMP}/age-${AGE_VERSION}"
+          mkdir -p "${AGE_DIR}"
+          curl -fsSL -o "${AGE_DIR}/age.tar.gz" \
+            "https://github.com/FiloSottile/age/releases/download/${AGE_VERSION}/age-${AGE_VERSION}-linux-${AGE_ARCH}.tar.gz"
+          curl -fsSL -o "${AGE_DIR}/age.tar.gz.proof" \
+            "https://github.com/FiloSottile/age/releases/download/${AGE_VERSION}/age-${AGE_VERSION}-linux-${AGE_ARCH}.tar.gz.proof"
+          echo "${AGE_SHA256}  ${AGE_DIR}/age.tar.gz" | sha256sum -c -
+          echo "${AGE_PROOF_SHA256}  ${AGE_DIR}/age.tar.gz.proof" | sha256sum -c -
+          node scripts/verify-age-sigsum.mjs "${AGE_DIR}/age.tar.gz" "${AGE_DIR}/age.tar.gz.proof"
+          tar -xzf "${AGE_DIR}/age.tar.gz" -C "${AGE_DIR}" age/age age/age-keygen
+          echo "${AGE_BIN_SHA256}  ${AGE_DIR}/age/age" | sha256sum -c -
+          chmod 0755 "${AGE_DIR}/age/age" "${AGE_DIR}/age/age-keygen"
+          "${AGE_DIR}/age/age" --version | grep -qx "${AGE_VERSION}"
+          echo "TRESORIUM_AGE_BIN=${AGE_DIR}/age/age" >> "${GITHUB_ENV}"
+
+      - name: Run full verify and RLS matrix gate
+        run: pnpm verify && pnpm test:rls
+
+      - name: Enforce initial JS shell gzip budget (<= 250 KiB)
+        run: node tests/m3v2/shell.mjs
+
+      - name: Run mobile 390px and M3v2 release acceptance E2E gate
+        run: pnpm exec playwright test tests/e2e/m3v2-acceptance.spec.ts tests/e2e/m3v2.spec.ts
+
+  compose-and-image-gate:
+    name: OCI Image Scan, SBOM & 2-Container Compose Smoke
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "26.15.1"
+
+      - name: Install Trivy 0.77.0 (Apache-2.0)
+        uses: aquasecurity/setup-trivy@81e514348e19b6112ce2a7e3ecbafe19c1e1f567 # v0.3.1
+        with:
+          version: v0.77.0
+
+      - name: Build OCI image locally and scan with Trivy 0.77.0
+        run: |
+          docker build -t tresorium:ci .
+          trivy image \
+            --severity HIGH,CRITICAL \
+            --ignore-unfixed=false \
+            --ignorefile .github/trivy-age.trivyignore.yaml \
+            --exit-code 1 \
+            tresorium:ci
+          trivy image \
+            --format cyclonedx \
+            --output sbom-ci.cdx.json \
+            tresorium:ci
+          test -s sbom-ci.cdx.json
+
+      - name: Boot clean 2-container Compose stack (zero Redis, zero hosting calls)
+        run: node --test tests/m1/boot_two_services.test.mjs

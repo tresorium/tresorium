@@ -1,0 +1,65 @@
+{
+  "title": "Privacy familiare: Miei, Nostri e Tutti",
+  "badge": "Isolamento rigoroso tra membri",
+  "summary": "Scopri con precisione chi vede cosa in uno spazio familiare condiviso e come coordinare le spese comuni senza esporre i conti privati.",
+  "steps": {
+    "check_role": {
+      "title": "Controlla i ruoli dei membri della famiglia",
+      "body": "I Proprietari gestiscono la configurazione dello spazio, i Membri modificano gli elementi condivisi oltre al proprio ambito privato Miei, e i Lettori hanno accesso in sola lettura ai dati condivisi."
+    },
+    "pick_view": {
+      "title": "Comprendi il selettore vista in alto",
+      "body": "Alterna qui sotto tra Miei, Nostri e Tutti per vedere l'esatto confine di visibilità di ogni vista."
+    },
+    "check_target_visibility": {
+      "title": "Controlla sempre l'ambito di destinazione quando crei voci",
+      "body": "Nella vista Tutti i moduli mostrano esplicitamente se le nuove voci vengono salvate in Miei o Nostri — Tresorium non cambia mai ambito in silenzio."
+    },
+    "preview_settlement": {
+      "title": "I conguagli non espongono mai i conti privati",
+      "body": "I conguagli familiari leggono soltanto movimenti condivisi o importi contrassegnati esplicitamente per la ripartizione."
+    },
+    "republish_or_revoke": {
+      "title": "Revoca inviti o lascia lo spazio in qualsiasi momento",
+      "body": "Revocare l'accesso interrompe immediatamente la visibilità dello spazio condiviso mantenendo intatti i confini privati."
+    }
+  },
+  "copyBoxes": {
+    "privacy_checklist": {
+      "label": "3 regole ferree di privacy familiare",
+      "content": "• Miei = rigorosamente i tuoi conti, movimenti e documenti privati\n• Nostri = conti, budget e scontrini condivisi della famiglia\n• Tutti = i tuoi Miei + Nostri (non mostra MAI i dati privati di un altro membro)"
+    }
+  },
+  "variants": {
+    "mine": {
+      "label": "Vista: Miei",
+      "body": "Mostra rigorosamente i tuoi conti, movimenti, documenti e portafogli privati. Nessun altro membro della famiglia può accedere a questo ambito."
+    },
+    "ours": {
+      "label": "Vista: Nostri",
+      "body": "Mostra conti, budget, bollette e scontrini condivisi della famiglia visibili ai membri autorizzati."
+    },
+    "all": {
+      "label": "Vista: Tutti",
+      "body": "Combina il tuo ambito Miei con i dati condivisi Nostri per una panoramica personale — senza mai esporre le finanze private di altre persone."
+    }
+  },
+  "conditionalWarnings": {
+    "all_never_exposes_others": {
+      "title": "La vista Tutti non espone mai le finanze private di nessun altro",
+      "body": "Ogni membro che visualizza Tutti vede soltanto i propri dati Miei combinati con i dati condivisi Nostri."
+    }
+  },
+  "caveat": "L'isolamento tra privato e condiviso viene applicato lato server su ogni richiesta API, comprese azioni rapide e chat Treso.",
+  "primaryCtaLabel": "Vai alla scheda privacy familiare",
+  "keywords": [
+    "famiglia",
+    "nucleo",
+    "miei",
+    "nostri",
+    "tutti",
+    "privacy",
+    "visibilità",
+    "ruoli"
+  ]
+}

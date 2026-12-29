@@ -1,0 +1,232 @@
+{
+  "household": {
+    "title": "Hogar y espacios de trabajo",
+    "subtitle": "Cambia de espacio, crea una bóveda compartida del hogar, invita a miembros verificados con enlaces de un solo uso de 48 horas y gestiona roles con invalidación inmediata de época.",
+    "errorTitle": "No se pudieron cargar los espacios del hogar",
+    "errorDescription": "El servidor no devolvió tus membresías de espacio. Inténtalo de nuevo.",
+    "kinds": {
+      "personal": "Personal",
+      "household": "Hogar",
+      "business": "Empresa"
+    },
+    "roles": {
+      "owner": "Propietario",
+      "member": "Miembro",
+      "viewer": "Lector"
+    },
+    "disabledNotice": {
+      "title": "El módulo de Hogar está desactivado",
+      "description": "Activa el módulo de Hogar en Configuración del espacio para invitar miembros o gestionar roles. Cambiar de espacio, aceptar invitaciones, exportar datos y salir voluntariamente siempre siguen disponibles.",
+      "openSetup": "Abrir configuración"
+    },
+    "workspaces": {
+      "title": "Tus espacios de trabajo",
+      "description": "Cambiar de espacio limpia inmediatamente las vistas financieras en memoria y recarga estrictamente dentro del espacio de destino.",
+      "createButton": "Nuevo hogar",
+      "current": "Actual",
+      "switch": "Cambiar",
+      "switching": "Cambiando…",
+      "isolationHint": "Cada espacio aplica aislamiento independiente a nivel de fila en PostgreSQL. Los registros privados permanecen estrictamente ligados a su titular."
+    },
+    "createDialog": {
+      "title": "Crear espacio del hogar",
+      "description": "Los espacios personales permanecen privados para un único propietario. Crea un espacio de hogar dedicado para colaborar con ámbitos compartidos y privados.",
+      "nameLabel": "Nombre del hogar",
+      "namePlaceholder": "p. ej., Bóveda familiar",
+      "currencyLabel": "Divisa base",
+      "countryLabel": "País",
+      "timezoneLabel": "Zona horaria",
+      "nameRequired": "Introduce un nombre para el hogar (1–120 caracteres).",
+      "submit": "Crear y cambiar",
+      "submitting": "Creando…",
+      "createdToast": "Se creó el espacio de hogar «{{name}}» y se cambió a él."
+    },
+    "accept": {
+      "title": "Aceptar una invitación",
+      "description": "Pega un enlace o token de invitación del hogar emitido para tu correo verificado.",
+      "tokenLabel": "Enlace o token de invitación",
+      "tokenPlaceholder": "Pega el enlace o trs_inv_…",
+      "submit": "Aceptar invitación",
+      "submitting": "Aceptando…",
+      "securityNote": "Las invitaciones caducan a las 48 horas, funcionan una sola vez y requieren un correo verificado que coincida con el destinatario invitado.",
+      "joinedToast": "Te uniste a {{workspace}} como {{role}}."
+    },
+    "members": {
+      "title": "Miembros del espacio",
+      "description": "Los cambios de rol y expulsiones surten efecto inmediato en sesiones, PAT y tareas en segundo plano.",
+      "count": "{{count}} activos",
+      "youBadge": "Tú",
+      "joinedOn": "Se unió el {{date}}",
+      "roleSelectAria": "Cambiar rol de {{member}}",
+      "remove": "Quitar",
+      "roleUpdatedToast": "Rol del miembro actualizado y época incrementada.",
+      "memberRemovedToast": "Miembro eliminado y acceso al espacio revocado.",
+      "privateDataGuarantee": "Eliminar o degradar a un miembro nunca borra ni transfiere sus registros privados ni sus claves privadas de cifrado a ningún propietario."
+    },
+    "invites": {
+      "title": "Invitaciones",
+      "description": "Solo los propietarios del espacio pueden emitir invitaciones. En la base de datos solo se guarda el hash SHA-256; comparte manualmente el enlace copiado.",
+      "personalOnlyTitle": "Los espacios personales no permiten invitar miembros",
+      "personalOnlyDescription": "Crea o cambia a un espacio de hogar para invitar a tu pareja o familiares con ámbitos compartidos y privados.",
+      "emailLabel": "Correo del destinatario",
+      "emailPlaceholder": "pareja@ejemplo.com",
+      "roleLabel": "Rol",
+      "createButton": "Crear enlace de invitación",
+      "creating": "Creando…",
+      "generatedTitle": "Enlace de invitación de un solo uso listo para {{email}}",
+      "shownOnceHint": "Copia y envía este enlace manualmente. Por seguridad, el enlace completo se muestra una sola vez y caduca en 48 horas.",
+      "linkInputAria": "Enlace de invitación generado",
+      "copyLink": "Copiar enlace",
+      "copied": "Copiado",
+      "expiresAt": "Caduca {{time}}",
+      "listTitle": "Historial de invitaciones",
+      "empty": "Aún no se han emitido invitaciones para este espacio.",
+      "revoke": "Revocar",
+      "statuses": {
+        "pending": "Pendiente",
+        "accepted": "Aceptada",
+        "revoked": "Revocada",
+        "expired": "Caducada"
+      },
+      "headerInviteCta": "Invite household member"
+    },
+    "removeDialog": {
+      "title": "Eliminar miembro del espacio",
+      "description": "¿Revocar de inmediato el acceso de {{member}} a este espacio? Su época activa, tokens del espacio, invitaciones pendientes y tareas en cola se detendrán al instante.",
+      "privacyNote": "Sus cuentas privadas, transacciones privadas y clave DEK de ámbito privado permanecen intactas e inaccesibles para los demás miembros.",
+      "confirm": "Eliminar miembro"
+    },
+    "leave": {
+      "button": "Salir del espacio"
+    },
+    "leaveDialog": {
+      "title": "Salir de este espacio",
+      "description": "Antes de salir de {{workspace}}, puedes descargar una exportación ZIP portátil completa con todos los registros compartidos y tus propios registros privados.",
+      "exportTitle": "Exporta tus datos primero (recomendado)",
+      "exportDescription": "Descarga tu archivo con CSV UTF-8, JSON sin pérdidas y manifiesto SHA-256 antes de que se revoque tu membresía.",
+      "exportButton": "Descargar exportación (.zip)",
+      "exporting": "Preparando archivo…",
+      "openExportPage": "Abrir exportación completa",
+      "exportSuccess": "Descargado {{filename}} ({{size}}).",
+      "exportError": "No se pudo descargar el archivo. Puedes reintentarlo o abrir la página completa de Exportación.",
+      "soleOwnerWarning": "Eres el último propietario activo de este espacio. Asciende a otro miembro a Propietario antes de salir.",
+      "confirm": "Salir del espacio",
+      "leaving": "Saliendo…",
+      "leftToast": "Has salido del espacio y regresado a tu espacio predeterminado."
+    },
+    "errors": {
+      "personalWorkspaceForbidden": "Los espacios personales no pueden invitar a más miembros. Crea un espacio de hogar en su lugar.",
+      "moduleDisabled": "Activa el módulo de Hogar en Configuración del espacio antes de invitar miembros o cambiar roles.",
+      "forbidden": "No tienes permiso para realizar esta acción.",
+      "lastOwnerRequired": "Cada espacio debe conservar al menos un propietario activo. Asciende primero a otro propietario.",
+      "alreadyMember": "Ya eres miembro activo de este espacio. Los cambios de rol debe realizarlos un propietario desde la lista de miembros.",
+      "emailNotVerified": "Verifica tu dirección de correo antes de aceptar una invitación.",
+      "emailMismatch": "Esta invitación se emitió para una dirección de correo diferente.",
+      "inviteExpired": "Esta invitación ha caducado (validez de 48 horas).",
+      "inviteRevoked": "Esta invitación ha sido revocada.",
+      "inviteAlreadyUsed": "Esta invitación ya fue aceptada.",
+      "invalidInvite": "Token o enlace de invitación no válido.",
+      "invalidEmail": "Introduce una dirección de correo de destinatario válida.",
+      "memberLimitReached": "Se ha alcanzado el límite de miembros del espacio.",
+      "generic": "La acción falló. Revisa los datos e inténtalo de nuevo."
+    },
+    "privacy": {
+      "title": "How family privacy works",
+      "technicalDetails": "Technical security details",
+      "technicalBody": "Each workspace enforces independent PostgreSQL row-level security (RLS) with per-user private encryption keys (DEK) and immediate epoch invalidation on role changes."
+    },
+    "roleConfirmDialog": {
+      "title": "Confirm role change",
+      "description": "Change {{member}}'s role to {{role}}? Owners can manage invitations, shared settings, and member roles.",
+      "confirm": "Update role"
+    }
+  },
+  "settlements": {
+    "title": "Liquidaciones por elemento",
+    "subtitle": "Comparte una instantánea mínima de una sola compra privada (etiqueta, fecha, importe, ID aislado) con los miembros del hogar sin exponer otras transacciones, saldos privados ni IDs privados. Nunca se duplica en saldos ni en flujo de caja.",
+    "isolationBadge": "Vista separada · Cero impacto en saldos",
+    "refresh": "Actualizar",
+    "errorTitle": "No se pudieron cargar las liquidaciones",
+    "errorDescription": "El servidor no devolvió las instantáneas de liquidación compartida. Inténtalo de nuevo.",
+    "disabledNotice": {
+      "title": "El módulo de Hogar está desactivado",
+      "description": "Activa el módulo de Hogar en Configuración del espacio para compartir nuevos elementos o republicar cambios. Ver y revocar instantáneas ya compartidas siempre sigue disponible.",
+      "openSetup": "Abrir configuración"
+    },
+    "shareForm": {
+      "title": "Compartir una compra privada",
+      "description": "Elige una única transacción privada para previsualizar su proyección compartida exacta de 4 campos antes de publicarla.",
+      "transactionLabel": "Transacción privada",
+      "transactionPlaceholder": "Selecciona una compra privada…",
+      "noPrivateTransactions": "No hay transacciones privadas sin compartir disponibles",
+      "labelOverride": "Etiqueta compartida (opcional)",
+      "labelPlaceholder": "Usa beneficiario y concepto por defecto",
+      "receiptLabel": "Adjuntar copia del recibo",
+      "receiptOffBadge": "Desactivado por defecto",
+      "receiptUnavailableHint": "Compartir adjuntos de recibos está desactivado por defecto y se desbloqueará con el almacenamiento documental cifrado (M2-12).",
+      "privacyGuarantee": "La asociación de origen permanece estrictamente en tu ámbito privado; los demás miembros nunca ven otros movimientos ni saldos de cuenta.",
+      "personalLoanShareHint": "Las partes confirmadas de préstamos personales o gastos compartidos también pueden publicarse selectivamente desde Préstamos personales sin exponer seudónimos locales ni historial privado.",
+      "previewButton": "Previsualizar instantánea",
+      "previewing": "Preparando vista previa…",
+      "selectRequired": "Selecciona primero una transacción privada para previsualizar.",
+      "publishedToast": "Instantánea de liquidación compartida publicada con un ID aislado."
+    },
+    "previewDialog": {
+      "title": "Previsualizar instantánea compartida mínima",
+      "description": "Los miembros del hogar verán SOLO los 4 campos de abajo y nada más de tu cuenta privada.",
+      "fieldLabel": "Etiqueta",
+      "fieldDay": "Fecha",
+      "fieldAmount": "Importe",
+      "fieldId": "ID de instantánea",
+      "newIdAssigned": "Nuevo UUID aislado asignado al publicar",
+      "receiptOffNote": "El adjunto del recibo está desactivado (inactivo por defecto hasta M2-12).",
+      "noAutoSyncNote": "Editar la transacción privada original no actualizará automáticamente esta instantánea; deberás republicarla explícitamente.",
+      "downloadedCopyCaveat": "Puedes revocar esta instantánea en cualquier momento, pero las copias ya descargadas o guardadas fuera no pueden retirarse.",
+      "confirmPublish": "Publicar instantánea",
+      "publishing": "Publicando…"
+    },
+    "republishDialog": {
+      "title": "Previsualizar instantánea compartida actualizada",
+      "description": "Revisa los 4 campos exactos que verán los miembros del hogar antes de publicar la actualización. Las etiquetas personalizadas censuradas se conservan salvo que las edites aquí.",
+      "labelInputLabel": "Etiqueta compartida",
+      "keepCurrentLabel": "Mantener etiqueta compartida actual",
+      "labelRequired": "Introduce una etiqueta compartida (1–240 caracteres) antes de republicar.",
+      "customLabelPreservedNote": "Las etiquetas personalizadas explícitas permanecen censuradas y nunca se sobrescriben con tu beneficiario o concepto privado salvo que elijas cambiarlas.",
+      "confirmRepublish": "Confirmar y republicar"
+    },
+    "list": {
+      "title": "Instantáneas de liquidación compartida",
+      "description": "Elementos mínimos de liquidación del hogar guardados por separado de cuentas, presupuestos e informes de flujo.",
+      "count": "{{count}} compartidos",
+      "emptyTitle": "Aún no hay liquidaciones compartidas",
+      "emptyDescription": "Comparte arriba una compra privada para liquidar un gasto común sin exponer el resto de tu libro mayor privado.",
+      "sharedByYou": "Compartido por ti",
+      "outdatedBadge": "Original editado",
+      "sourceVoidedBadge": "Original anulado",
+      "snapshotId": "ID {{id}}…",
+      "republish": "Republicar",
+      "republishing": "Republicando…",
+      "republishedToast": "Instantánea compartida actualizada desde tu transacción privada.",
+      "revoke": "Revocar"
+    },
+    "revokeDialog": {
+      "title": "Revocar liquidación compartida",
+      "description": "¿Eliminar la instantánea compartida «{{label}}», invalidar su enlace de inmediato y encolar la limpieza de cualquier copia compartida?",
+      "downloadedCopyCaveat": "Tras la revocación, la copia compartida y su enlace devuelven 404 de inmediato. Las copias ya descargadas o guardadas por destinatarios no pueden retirarse.",
+      "confirm": "Revocar instantánea",
+      "revoking": "Revocando…",
+      "revokedToast": "Instantánea compartida revocada y enlaces invalidados."
+    },
+    "errors": {
+      "moduleDisabled": "Activa el módulo de Hogar en Configuración del espacio antes de compartir o republicar liquidaciones.",
+      "receiptNotAvailable": "Compartir adjuntos de recibos no está disponible hasta activar el almacenamiento documental cifrado (M2-12).",
+      "alreadyShared": "Esta transacción privada ya está compartida. Republica o revoca la instantánea existente.",
+      "privateRequired": "Solo las transacciones privadas pueden compartirse como instantánea de liquidación.",
+      "transactionVoided": "Las transacciones anuladas no pueden compartirse ni republicarse.",
+      "forbidden": "Solo el miembro que compartió esta instantánea puede modificarla o revocarla.",
+      "notFound": "Esta instantánea de liquidación compartida ya no existe o fue revocada.",
+      "generic": "La acción de liquidación falló. Inténtalo de nuevo.",
+      "previewStale": "La transacción de origen cambió desde que se generó esta vista previa. La vista previa se ha actualizado: revisa el nuevo importe, la fecha y la etiqueta antes de publicar."
+    }
+  }
+}

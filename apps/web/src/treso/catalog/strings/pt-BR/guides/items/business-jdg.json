@@ -1,0 +1,60 @@
+{
+  "title": "Atividade individual (JDG): ZUS, PIT, VAT e custos",
+  "badge": "Espaço empresarial dedicado",
+  "summary": "Mantenha uma separação clara entre o saldo total da empresa e o caixa realmente livre após reservar mensalmente ZUS, PIT e VAT.",
+  "steps": {
+    "workspace_month": {
+      "title": "Confirme que você está em um Espaço empresarial",
+      "body": "As ferramentas empresariais funcionam estritamente dentro de um Espaço empresarial dedicado, mantendo faturas e reservas fiscais separadas do orçamento familiar."
+    },
+    "profile_or_manual": {
+      "title": "Configure seu perfil fiscal ou reservas manuais",
+      "body": "Defina sua forma de tributação, status de VAT e padrões de contribuição previdenciária em Perfil — ou informe manualmente as metas mensais de reserva."
+    },
+    "invoices_costs": {
+      "title": "Registre faturas de venda e confirme custos de compra",
+      "body": "Anexe as faturas de compra na aba Custos e marque-as como confirmadas — rascunhos não confirmados ficam destacados à parte."
+    },
+    "check_reserves": {
+      "title": "Revise o caixa livre após as reservas fiscais",
+      "body": "A visão Reservas desconta obrigações pendentes de ZUS, PIT e VAT do caixa da empresa para mostrar o que está realmente disponível."
+    },
+    "record_payment": {
+      "title": "Marque os impostos como pagos e exporte para o contador",
+      "body": "Assim que realizar as transferências, marque as reservas como pagas e gere o pacote mensal na aba Para contador."
+    }
+  },
+  "copyBoxes": {
+    "jdg_checklist": {
+      "label": "Rotina empresarial mensal",
+      "content": "1. Registrar todas as receitas e faturas de compra do mês\n2. Confirmar as faturas na aba Custos\n3. Conferir reservas de ZUS / PIT / VAT e caixa livre\n4. Marcar tributos já pagos\n5. Exportar o pacote Para contador"
+    }
+  },
+  "conditionalWarnings": {
+    "workspace_required": {
+      "title": "Requer um Espaço empresarial dedicado",
+      "body": "No momento você está em um espaço pessoal ou familiar. Alterne para um Espaço empresarial ou crie um para usar as ferramentas de atividade individual (JDG)."
+    },
+    "unpaid_reserves": {
+      "title": "Você tem reservas de ZUS / PIT / VAT ainda não pagas",
+      "body": "Mantenha os valores reservados para impostos protegidos antes de transferir o excedente de lucro para sua conta pessoal."
+    },
+    "unconfirmed_invoices": {
+      "title": "Algumas faturas aguardam confirmação",
+      "body": "Confirme as faturas de compra pendentes na aba Custos antes de gerar o pacote mensal para o contador."
+    }
+  },
+  "caveat": "As estimativas de reserva ajudam a proteger o fluxo de caixa — as apurações oficiais devem sempre ser conferidas pelo seu contador.",
+  "primaryCtaLabel": "Ir para reservas empresariais",
+  "keywords": [
+    "empresa",
+    "jdg",
+    "zus",
+    "pit",
+    "vat",
+    "reservas",
+    "custos",
+    "faturas",
+    "fluxo de caixa"
+  ]
+}

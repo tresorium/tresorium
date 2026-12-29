@@ -1,0 +1,40 @@
+{
+  "title": "CoinGecko (Cotații piețe crypto)",
+  "badge": "Plan Demo gratuit la înregistrare sau Pro",
+  "summary": "Actualizează automat prețurile crypto cu propria cheie BYOK — fără cheie poți actualiza în continuare prețurile manual sau prin CSV în Evaluări în lot.",
+  "steps": {
+    "open_dashboard": {
+      "title": "Deschide CoinGecko Developer Dashboard",
+      "body": "Autentifică-te în CoinGecko și alege fie planul gratuit Demo API, fie un plan plătit Pro."
+    },
+    "generate_key": {
+      "title": "Generează o nouă cheie API",
+      "body": "Deschide fila API Keys, creează o cheie nouă și copiaz-o direct în Tresorium."
+    },
+    "select_tier_test": {
+      "title": "Potrivește nivelul Demo sau Pro și testează",
+      "body": "Selectează nivelul care corespunde planului tău CoinGecko, rulează testul de conexiune și sigilează cheia în seiful spațiului de lucru."
+    }
+  },
+  "copyBoxes": {
+    "coingecko_checklist": {
+      "label": "Verificare rapidă înainte de test",
+      "content": "• Potrivește nivelul planului: Demo API vs. Pro API\n• Verifică să nu existe spații la început sau la final la lipire\n• Evaluările manuale în bloc și importul CSV funcționează mereu fără cheie"
+    }
+  },
+  "externalLinks": {
+    "signup": "Deschide CoinGecko Developer Dashboard"
+  },
+  "caveat": "Cheia ta API este sigilată în seiful spațiului de lucru și folosită exclusiv pentru cotații publice de preț — niciodată pentru acces la burse sau portofele.",
+  "primaryCtaLabel": "Mergi la formularul CoinGecko",
+  "keywords": [
+    "coingecko",
+    "cripto",
+    "bitcoin",
+    "eth",
+    "api",
+    "cheie",
+    "demo",
+    "pro"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "title": "Životný cyklus dokladu a faktúry: snímanie, prepojenie, záruka",
+  "badge": "Lokálne bez AI · Šifrovaný archív",
+  "summary": "Sledujte cestu dokumentu od odfotenia alebo nahratia PDF cez bezpečné začiernenie a overenie polí až po prepojenie s bankovou transakciou a sledovanie záruky.",
+  "steps": {
+    "choose_file": {
+      "title": "Nahrajte fotografiu dokladu alebo PDF faktúru",
+      "body": "Priložte čitateľný obrázok JPEG, PNG, WebP alebo PDF dokument do 20 MB. Súbory sú šifrované v trezore vášho pracovného priestoru."
+    },
+    "redact_scope": {
+      "title": "Vyberte rozsah Moje/Naše a začiernite citlivé oblasti",
+      "body": "Na obrázkoch pred uložením zamaskujte koncovky kariet alebo osobné adresy a dôkladne skontrolujte rozsah viditeľnosti."
+    },
+    "verify_fields": {
+      "title": "Skontrolujte dodávateľa, dátum, celkovú sumu a položky",
+      "body": "Overte celkovú sumu a voliteľné jednotlivé položky. Ak sa súčet položiek líši od celkovej sumy dokumentu, Tresorium rozdiel zvýrazní."
+    },
+    "link_transactions": {
+      "title": "Prepojte s existujúcou transakciou alebo vytvorte výdavok",
+      "body": "Ak banková transakcia už existuje, doklad s ňou prepojte namiesto duplikovania výdavku — alebo ho uložte iba do Archívu."
+    },
+    "warranty": {
+      "title": "Pridajte dĺžku záruky a štítky",
+      "body": "Pri elektronike, spotrebičoch alebo službách zapíšte počet mesiacov záruky, aby bol doklad o kúpe vždy na jedno vyhľadanie."
+    }
+  },
+  "copyBoxes": {
+    "receipt_checklist": {
+      "label": "Kontrolný zoznam dokumentu v archíve",
+      "content": "1. Správny rozsah viditeľnosti (Moje / Naše)\n2. Citlivé oblasti na fotografiách začiernené\n3. Dátum a celková suma overené\n4. Prepojené s bankovou transakciou (bez duplicity)\n5. Pri dlhodobom tovare doplnená dĺžka záruky"
+    }
+  },
+  "conditionalWarnings": {
+    "pdf_no_redaction": {
+      "title": "Súbory PDF nepodporujú pixelové začiernenie",
+      "body": "Na rozdiel od obrázkov sa PDF ukladajú v pôvodnej podobe. Pred nahratím overte, že dokument neobsahuje zbytočné citlivé údaje."
+    },
+    "items_mismatch": {
+      "title": "Súčet položiek sa líši od celkovej sumy dokumentu",
+      "body": "Skontrolujte zľavy, zálohy alebo preklepy v položkách dokladu, aby rozdelené kategórie zostali presné."
+    }
+  },
+  "caveat": "Predvolené spracovanie dokladov beží na 100 % lokálne bez odosielania súborov do externej AI, pokiaľ výslovne nezapnete súhlas pre OCR.",
+  "primaryCtaLabel": "Prejsť na prepojenia dokumentu",
+  "keywords": [
+    "doklad",
+    "faktúra",
+    "archív",
+    "snímanie",
+    "začiernenie",
+    "záruka",
+    "pdf",
+    "prepojenie"
+  ]
+}

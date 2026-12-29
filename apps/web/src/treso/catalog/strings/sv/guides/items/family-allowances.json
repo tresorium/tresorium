@@ -1,0 +1,52 @@
+{
+  "title": "Vecko- & månadspeng och barnens sparbössor",
+  "badge": "Vårdnadshavarstyrt · Inga barnkonton",
+  "summary": "Skapa återkommande vecko- eller månadspeng, procentuell fördelning i burkar (spendera, spara, ge) och en tydlig historik utan att skapa inloggningskonton för barn.",
+  "steps": {
+    "create_program": {
+      "title": "Skapa ett program för vecko- eller månadspeng",
+      "body": "Ange barnets namn, valuta och omfång. Vårdnadshavare hanterar allt tillsammans i en lugn och tydlig vy."
+    },
+    "cadence_amount": {
+      "title": "Ställ in intervall och återkommande belopp",
+      "body": "Välj vecko- eller månadsutbetalningar samt ett fast grundbelopp för en förutsägbar vardagsekonomi."
+    },
+    "jar_split": {
+      "title": "Konfigurera burkarnas procentsatser (totalt 100 %)",
+      "body": "Fördela varje utbetalning mellan burkar som fickpengar, sparmål och givande. Procentsatserna måste summera till exakt 100 %."
+    },
+    "record_entry": {
+      "title": "Registrera utbetalningar, köp eller flyttar",
+      "body": "Varje utbetalning, utgift och flytt mellan burkar sparas i fliken Historik med en tydlig logg."
+    },
+    "guardians": {
+      "title": "Kontrollera vårdnadshavarnas behörigheter",
+      "body": "Öppna avsnittet Vårdnadshavare för att se vilka hushållsmedlemmar som får bokföra poster och vilka som enbart har läsbehörighet."
+    }
+  },
+  "copyBoxes": {
+    "jar_split_template": {
+      "label": "Klassisk 3-burksfördelning (60 / 30 / 10)",
+      "hint": "En enkel startfördelning — anpassa andelarna efter barnets ålder.",
+      "content": "Fickpengar: 60 %\nSpara / större mål: 30 %\nGe / presenter: 10 %"
+    }
+  },
+  "conditionalWarnings": {
+    "guardian_managed_only": {
+      "title": "Hanteras enbart av vårdnadshavare",
+      "body": "Barn får inga egna inloggningsuppgifter eller åtkomst till vuxnas konton — titta på burkarna tillsammans på en vårdnadshavares enhet."
+    }
+  },
+  "caveat": "Sparbössorna fungerar som en separat familjelogg och ändrar aldrig dina riktiga bankkontosaldon om du inte bokför en egen transaktion.",
+  "primaryCtaLabel": "Gå till sparbössorna",
+  "keywords": [
+    "veckopeng",
+    "månadspeng",
+    "burkar",
+    "sparbössor",
+    "barn",
+    "familj",
+    "vårdnadshavare",
+    "historik"
+  ]
+}

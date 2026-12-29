@@ -1,0 +1,978 @@
+{
+  "aiSettings": {
+    "title": "KI-Transport & Einwilligungen",
+    "subtitle": "KI ist standardmäßig deaktiviert. Verbinden Sie Ihren eigenen Anbieter-Schlüssel oder lokales Ollama in 3 Schritten, wählen Sie erlaubte Aufgaben oder schalten Sie alles mit einem Klick aus.",
+    "errorTitle": "KI-Einstellungen konnten nicht geladen werden",
+    "errorDescription": "Der Server hat deine private KI-Konfiguration nicht zurückgegeben. Bitte erneut versuchen.",
+    "viewerReadOnlyBadge": "Nur Lesen",
+    "viewerReadOnlyNotice": "Deine Rolle ist schreibgeschützt. Leser können KI-Datenschutzhinweise prüfen, aber keinen KI-Transport aktivieren oder API-Schlüssel speichern.",
+    "status": {
+      "disabled": "Aus · Kein ausgehender Verkehr",
+      "cloudByok": "Cloud BYOK aktiv",
+      "localOperator": "Lokale Server-KI aktiv"
+    },
+    "disclosure": {
+      "recipientTitle": "Datenempfänger / Host",
+      "recipientNone": "Keiner (KI aus)",
+      "recipientRemoteHint": "Verschlüsselte direkte HTTPS-Verbindung ausschließlich zu diesem Anbieter.",
+      "recipientLocalHint": "Strikt vom Serverbetreiber konfiguriert. Dein Cloud-BYOK-Schlüssel wird niemals an die lokale Engine gesendet.",
+      "recipientDisabledHint": "Im deaktivierten Zustand erfolgen weder DNS-Abfragen noch ausgehende KI-Aufrufe.",
+      "transmissionTitle": "Übertragungsumfang",
+      "activePurposesCount": "{{count}} von 4 Zwecken freigegeben",
+      "transmissionZeroByDefault": "Nichts verlässt Tresorium, solange nicht sowohl der Transportmodus als auch die jeweilige Einwilligung unten ausdrücklich aktiv sind.",
+      "costTitle": "Anbieter-Kostenmodell",
+      "costCloudByok": "Cloud BYOK nutzt deinen eigenen API-Schlüssel und wird direkt über deinen gewählten KI-Anbieter nach Token-Tarif abgerechnet.",
+      "costLocalOperator": "Die lokale Server-KI läuft auf der Infrastruktur deines Serverbetreibers ohne Cloud-API-Abrechnung.",
+      "previewDraftLabel": "Entwurfsvorschau (ungespeichert)",
+      "savedActiveLabel": "Gespeicherte aktive Konfiguration",
+      "currentlySavedSummary": "Aktuell gespeichert: {{status}} · Host: {{host}} · Einwilligungen: {{count}}"
+    },
+    "consents": {
+      "heading": "Einwilligung je Verwendungszweck",
+      "description": "Jeder Zweck ist standardmäßig aus und gilt strikt für dein privates Konto. Aktiviere nur Aufgaben, die du ausdrücklich möchtest.",
+      "lastUpdated": "Einwilligungen zuletzt geändert: {{date}}",
+      "receiptOcr": {
+        "title": "Beleg- & Rechnungs-OCR-Entwürfe",
+        "scope": "Überträgt nur die ausgewählte bereinigte Beleg- oder Rechnungsdatei, um Händler, Datum, Summe und Positionen als Entwurf zur Prüfung zu extrahieren."
+      },
+      "categorySuggestions": {
+        "title": "Kategorievorschläge",
+        "scope": "Überträgt nur bereinigten Empfänger, Titel, Betrag und deine Kategorieliste für Entwurfsvorschläge. Kartennummern und Zugangsdaten werden nie gesendet."
+      },
+      "bankPdfPreview": {
+        "title": "PDF-Kontoauszugs-Vorschau",
+        "scope": "Überträgt die vollständige ausgewählte PDF-Auszugsdatei, um vor dem manuellen Import eine bearbeitbare Vorschau zu erstellen."
+      },
+      "assistant": {
+        "title": "KI-Finanzassistent",
+        "scope": "Überträgt nur deine Frage und minimale Bereichskennzahlen für Antworten oder zeitlich begrenzte Entwurfsvorschläge."
+      }
+    },
+    "provider": {
+      "heading": "Anbieter & BYOK-Schlüsseltresor",
+      "description": "Wähle zwischen keiner ausgehenden KI, deinem eigenen HTTPS-BYOK-Anbieter oder einer lokal betriebenen Engine.",
+      "modeLabel": "Transportmodus",
+      "modes": {
+        "disabled": "Aus — kein ausgehender KI-Verkehr",
+        "cloudByok": "Cloud BYOK — eigener HTTPS-Anbieter & API-Schlüssel",
+        "localOperatorAvailable": "Lokale Server-KI ({{host}})",
+        "localOperatorUnavailable": "Lokale Server-KI (vom Serverbetreiber nicht eingerichtet)"
+      },
+      "localOperatorNotice": "Lokale KI-Ziele werden ausschließlich vom Serverbetreiber (TRESORIUM_LOCAL_AI_ORIGIN) festgelegt und können nicht von Nutzern gesetzt werden.",
+      "cloudProviderLabel": "Cloud-Anbieterformat",
+      "cloudProviders": {
+        "openai": "OpenAI (https://api.openai.com/v1)",
+        "openaiCompatible": "OpenAI-kompatibler HTTPS-Host"
+      },
+      "modelLabel": "Remote-Modellname",
+      "modelPlaceholder": "z. B. gpt-4.1-mini",
+      "baseUrlLabel": "Remote HTTPS-Basis-URL",
+      "baseUrlHint": "Nur HTTPS, öffentlicher DNS-Host auf Port 443, keine rohen IP-Adressen, keine Zugangsdaten in der URL, keine Weiterleitungen.",
+      "apiKeyLabel": "Ihr API-Schlüssel",
+      "apiKeyStored": "Schlüssel versiegelt ({{hint}})",
+      "apiKeyNotSet": "Kein Schlüssel gespeichert",
+      "apiKeyPlaceholder": "Anbieter-API-Schlüssel einfügen…",
+      "apiKeyReplacePlaceholder": "Neuen Schlüssel zum Rotieren eingeben…",
+      "removeKey": "Schlüssel löschen",
+      "removingKey": "Wird gelöscht…",
+      "apiKeySecurityHint": "Dein Schlüssel wird mit AES-256-GCM unter deinem privaten DEK verschlüsselt, niemals in API-Antworten oder Exporten ausgegeben und nach dem Speichern sofort aus dem Browserspeicher gelöscht.",
+      "localConfiguredTitle": "Lokale Server-KI bereit: {{host}}",
+      "localUnconfiguredTitle": "Lokale Server-KI nicht eingerichtet",
+      "localNoCloudKeyHint": "Tresorium entfernt beim Aufruf der lokalen Engine sämtliche Cloud-Authorization-Header.",
+      "localModelLabel": "Lokaler Modellname",
+      "localModelPlaceholder": "z. B. llama3.2-vision"
+    },
+    "actions": {
+      "save": "KI-Einstellungen speichern",
+      "discardDraft": "Entwurf verwerfen"
+    },
+    "revoke": {
+      "heading": "Alle KI-Einwilligungen widerrufen",
+      "description": "Schalte mit einem Klick alle vier KI-Zwecke ab und deaktiviere den gesamten KI-Transport sofort.",
+      "wipeKeyLabel": "Meinen gespeicherten BYOK-API-Schlüssel ebenfalls dauerhaft löschen",
+      "guarantee": "Wirkt sofort – nach dem Widerruf sind null ausgehende KI-Anfragen erlaubt.",
+      "button": "Alle KI-Freigaben widerrufen",
+      "revoking": "Wird widerrufen…"
+    },
+    "notices": {
+      "saved": "KI-Einstellungen und private Einwilligungen gespeichert.",
+      "keyRemoved": "Versiegelter BYOK-API-Schlüssel dauerhaft gelöscht.",
+      "consentRevoked": "Alle KI-Einwilligungen widerrufen und KI-Transport deaktiviert."
+    },
+    "errors": {
+      "urlForbidden": "Die Basis-URL muss ein gültiger öffentlicher HTTPS-Host auf Port 443 ohne Zugangsdaten, IP-Literale oder lokale Adressen sein.",
+      "localUnconfigured": "Der Serverbetreiber hat auf dieser Instanz keine lokale KI-Engine eingerichtet.",
+      "cardSecretForbidden": "Kartennummern (PAN), CVV/CVC oder PINs sind in Einstellungsfeldern strikt verboten.",
+      "revisionConflict": "Deine Einstellungen wurden in einem anderen Tab geändert. Lade neu und versuche es erneut.",
+      "forbidden": "Deine Rolle erlaubt keine Änderung der KI-Einstellungen.",
+      "keyTooShort": "Der BYOK-API-Schlüssel muss mindestens 8 Zeichen lang sein.",
+      "generic": "KI-Einstellungen konnten nicht aktualisiert werden. Bitte erneut versuchen.",
+      "keyRotationRequired": "Der Wechsel zu einem anderen KI-Anbieter oder Server erfordert einen neuen API-Schlüssel im selben Speichervorgang.",
+      "capabilityUnsupported": "Der gewählte Anbieter oder das Verbindungsformat unterstützt diesen Dokumenttyp (z. B. vollständige PDF-Auszüge) nicht."
+    },
+    "steps": {
+      "step1Title": "Schritt 1 · KI-Anbieter wählen",
+      "step1Desc": "Tresorium funktioniert vollständig ohne KI. Wählen Sie einen Cloud-Anbieter mit eigenem Schlüssel, lokales Ollama oder lassen Sie KI aus.",
+      "step2Title": "Schritt 2 · Schlüssel, Modell & Verbindung",
+      "step2Desc": "Geben Sie Ihren API-Schlüssel ein und wählen Sie ein Modell. Ihr Schlüssel wird sicher gespeichert und nie wieder angezeigt.",
+      "step3Title": "Schritt 3 · Aufgaben für KI festlegen",
+      "step3Desc": "Jede Aufgabe hat eine eigene Einwilligung. KI erstellt immer zuerst einen Entwurf zur Prüfung.",
+      "step2LocalTitle": "2. Status der lokalen Engine (kein Cloud-Schlüssel nötig)",
+      "step2LocalDesc": "Dieser Modus nutzt den selbst gehosteten lokalen Operator — kein externer API-Schlüssel erforderlich."
+    },
+    "cards": {
+      "disabledTitle": "KI aus",
+      "disabledDesc": "Keine ausgehenden Anfragen. Tresorium arbeitet komplett ohne KI.",
+      "anthropicTitle": "Anthropic Claude",
+      "anthropicDesc": "Starke Finanzanalyse, Beleg-OCR und vollständige PDF-Kontoauszugsvorschau.",
+      "openaiTitle": "OpenAI ChatGPT",
+      "openaiDesc": "Schneller Assistent, Belegerkennung und PDF-Kontoauszugsvorschau.",
+      "geminiTitle": "Google Gemini",
+      "geminiDesc": "Schnelles, günstiges Modell mit Beleg-OCR und nativer PDF-Unterstützung.",
+      "openaiCompatibleTitle": "OpenRouter / eigener Server",
+      "openaiCompatibleDesc": "Jeder kompatible HTTPS-Server wie OpenRouter, Groq oder Mistral.",
+      "localOperatorTitle": "Lokales Ollama",
+      "localOperatorDesc": "Privater vom Administrator bereitgestellter Server ohne Token-Gebühren.",
+      "selectedBadge": "Ausgewählt",
+      "pinnedHostBadge": "Offizielle Adresse: {{host}}",
+      "unavailableBadge": "Nicht konfiguriert",
+      "pdfSupportedTag": "Belege + PDF",
+      "imageOnlyTag": "Belege (Bilder)"
+    },
+    "protocol": {
+      "label": "Verbindungsformat",
+      "chatCompletions": "Standard-Chat (OpenRouter / Groq / Mistral)",
+      "responses": "OpenAI Responses (unterstützt auch PDF-Auszüge)",
+      "hint": "Die meisten Drittanbieter wie OpenRouter nutzen das Standard-Chat-Format.",
+      "suggestedModels": "Empfohlene Modelle:"
+    },
+    "recipientChange": {
+      "title": "Sie ändern den KI-Datenempfänger",
+      "description": "Sie wechseln von {{from}} zu {{to}}. Fügen Sie aus Sicherheitsgründen einen neuen API-Schlüssel ein und bestätigen Sie die Übernahme der Einwilligungen.",
+      "confirmLabel": "Ich bestätige die Übertragung ausgewählter Aufgaben an {{host}} mit diesem neuen Schlüssel",
+      "freshKeyRequiredHint": "Fügen Sie oben einen neuen API-Schlüssel für {{host}} ein, um zu speichern."
+    },
+    "capabilities": {
+      "bankPdfUnsupportedBadge": "In diesem Format nicht verfügbar",
+      "bankPdfUnsupportedNote": "Dieses Verbindungsformat unterstützt Assistent, Kategorievorschläge und Belegbilder, aber keine vollständigen PDF-Auszüge. Wählen Sie Anthropic Claude, OpenAI oder Google Gemini für PDF."
+    },
+    "disabledCardHint": "KI ist derzeit ausgeschaltet. Wählen Sie in Schritt 1 einen Anbieter oder speichern Sie, um ohne KI-Verbindungen zu bleiben.",
+    "techNote": {
+      "summary": "Technische Sicherheits- und Datenschutzdetails",
+      "encryption": "Ihr Schlüssel wird mit AES-256-GCM unter Ihrem privaten Tresor-Schlüssel verschlüsselt, aus Exporten und Protokollen ausgeschlossen und nach dem Speichern sofort aus dem Browser-Speicher gelöscht.",
+      "network": "Cloud-Verbindungen nutzen ausschließlich HTTPS auf Port 443 mit gepinntem DNS, TLS/SNI-Prüfung, Blockade privater IPs und Weiterleitungen sowie ohne Proxy."
+    },
+    "unsavedBannerTitle": "Du hast ungespeicherte Änderungen",
+    "unsavedBannerDesc": "Die aktive Konfiguration ändert sich erst nach Klick auf Speichern."
+  },
+  "suggestions": {
+    "title": "KI-Vorschläge & Prüfqueue",
+    "subtitle": "Jede KI-Extraktion bleibt ein offener Entwurf, bis du sie prüfst, bearbeitest und ausdrücklich bestätigst. Deterministische M1-Regeln laufen stets zuerst ohne KI.",
+    "humanInLoopBadge": "KI-Entwurf · Freigabe nötig",
+    "readOnlyBadge": "Nur Lesen",
+    "errorTitle": "KI-Vorschläge konnten nicht geladen werden",
+    "errorDescription": "Versuche erneut, die KI-Vorschlagsliste zu laden.",
+    "emptyTitle": "Keine passenden KI-Entwürfe",
+    "emptyDescription": "Starte einen optionalen KI-OCR-Entwurf an einem Beleg oder fordere einen Kategorievorschlag an, wenn deine KI-Einwilligung aktiv ist.",
+    "modulePartialNotice": "Mindestens ein optionales Modul (Belege & Rechnungen oder KI-Assistent) ist deaktiviert. Du kannst Entwürfe ansehen, aber für ausgeschaltete Module nicht freigeben.",
+    "untitledReceipt": "Beleg-OCR-Entwurf",
+    "bankPdfTitle": "PDF-Kontoauszugs-Vorschau ({{count}} Zeilen)",
+    "expiresAt": "Läuft ab: {{date}}",
+    "optInBanner": {
+      "offTitle": "KI-Vorschläge sind standardmäßig aus (kein Datenverkehr)",
+      "offDescription": "Tresorium funktioniert 100 % ohne KI. Aktiviere zweckgebundene Einwilligungen und deinen BYOK-Anbieter oder die lokale Engine, um Entwürfe zu erstellen.",
+      "configureCta": "KI & Freigaben öffnen",
+      "activeLabel": "Private KI-Freigabe:",
+      "on": "EIN",
+      "off": "AUS",
+      "partialOffTitle": "Automatische Dokument- und Kategorievorschläge sind aus",
+      "partialOffDescription": "Der KI-Chat bleibt aktiv, während die Einwilligungen für Beleg-OCR, Kategorievorschläge und PDF-Vorschauen deaktiviert sind. Aktiviere gewünschte Einwilligungen in den KI-Einstellungen."
+    },
+    "badges": {
+      "aiDraftRequiresApproval": "KI-Vorschlag (Entwurf – Freigabe nötig)"
+    },
+    "kinds": {
+      "receipt_ocr": "Beleg-OCR",
+      "category_suggestion": "Kategorievorschlag",
+      "bank_pdf_preview": "Bank-PDF-Vorschau"
+    },
+    "kindDescriptions": {
+      "receipt_ocr": "Bearbeite Händler, Datum, Summe und Positionen vor dem Speichern. Nichts wird automatisch verknüpft oder gebucht.",
+      "category_suggestion": "Nur vorgeschlagen, wenn keine deterministische Regel passte. Wähle oder bestätige vor der Freigabe eine Kategorie im selben Bereich.",
+      "bank_pdf_preview": "Bearbeitbare Vorschauzeilen aus einem PDF-Auszug. Die Freigabe bestätigt nur die Vorschau und bucht niemals automatisch."
+    },
+    "statuses": {
+      "pending": "Offen",
+      "approved": "Freigegeben",
+      "rejected": "Abgelehnt",
+      "expired": "Abgelaufen"
+    },
+    "providers": {
+      "cloud_byok": "Cloud BYOK",
+      "local_operator": "Lokal"
+    },
+    "filters": {
+      "statusLabel": "Entwurfsstatus",
+      "allStatuses": "Alle Stati",
+      "kindLabel": "Vorschlagstyp",
+      "allKinds": "Alle Typen",
+      "documentScoped": "Nach Dokument gefiltert",
+      "clearDocument": "Alle Dokumente zeigen"
+    },
+    "receipt": {
+      "vendorLabel": "Händler / Lieferant",
+      "vendorPlaceholder": "z. B. Apotheke, Supermarkt",
+      "dayLabel": "Belegdatum",
+      "totalLabel": "Gesamtbetrag",
+      "currencyLabel": "Währung",
+      "itemsHeading": "Erkannte Positionen ({{count}})",
+      "addItem": "Position +",
+      "noItems": "Keine Positionen erkannt. Du kannst nur die Metadaten freigeben oder Artikel manuell ergänzen.",
+      "itemLabel": "Position",
+      "itemAmount": "Betrag",
+      "itemCategory": "Kategorie",
+      "noCategory": "Keine Kategorie",
+      "removeItem": "Entfernen",
+      "sumMismatchHint": "Die Positionssumme ({{itemsSum}}) muss vor dem Speichern der Belegsumme entsprechen.",
+      "suggestedHints": "{{count}} passende verbuchte Transaktionskandidat(en) gefunden (nur Hinweis).",
+      "suggestedHintsNote": "Kandidaten werden nie automatisch verknüpft – prüfe und verknüpfe sie gezielt auf der Belegdetailseite.",
+      "applySplitsLabel": "Positionen auch als Splits auf die verknüpfte Buchung anwenden (ohne Saldoänderung)"
+    },
+    "category": {
+      "rationaleLabel": "Begründung des Modells",
+      "selectLabel": "Kategorie bei Freigabe"
+    },
+    "bankPdf": {
+      "noAutoPostNote": "Die Freigabe bestätigt diese bearbeitbaren Zeilen für den manuellen Import – es werden null Buchungen automatisch erstellt.",
+      "emptyRows": "Keine Auszugszeilen extrahiert.",
+      "bookedOn": "Buchungsdatum",
+      "amount": "Betrag",
+      "payee": "Empfänger",
+      "memo": "Verwendungszweck",
+      "removeRow": "Zeile entfernen",
+      "openImport": "Auszugsimport öffnen"
+    },
+    "actions": {
+      "refresh": "Aktualisieren",
+      "openAiSettings": "KI & Freigaben",
+      "openSetup": "Einrichtung",
+      "openDocument": "Dokument öffnen",
+      "reject": "Ablehnen",
+      "approveAndSave": "Freigeben & speichern",
+      "saving": "Wird gespeichert…",
+      "openAssistantQueue": "Treso-Aktionen",
+      "showAllDrafts": "Alle Status anzeigen",
+      "addReceiptCta": "Beleg hinzufügen",
+      "openTransactionsCta": "Transaktionen öffnen"
+    },
+    "notices": {
+      "approved": "KI-Entwurf freigegeben und Änderungen gespeichert.",
+      "bankPdfApproved": "PDF-Auszugsvorschau für manuellen Import freigegeben (keine automatische Buchung).",
+      "rejected": "KI-Entwurf abgelehnt – deine Daten blieben unverändert."
+    },
+    "errors": {
+      "cardSecretForbidden": "Kartennummern (PAN), CVV/CVC und PIN sind strikt verboten.",
+      "draftExpired": "Dieser KI-Entwurf ist abgelaufen. Erstelle bei Bedarf einen neuen.",
+      "alreadyDecided": "Dieser KI-Entwurf wurde bereits freigegeben oder abgelehnt.",
+      "settlementManaged": "Ausgleichs-Dokumente können nicht über KI-OCR-Entwürfe geändert werden.",
+      "splitCategoryConflict": "Diese Buchung hat bereits Splits und kann keine einzelne Kategorie erhalten.",
+      "transferCategoryForbidden": "Bestätigte interne Umbuchungen dürfen keine Kategorie erhalten.",
+      "moduleDisabled": "Aktiviere das benötigte Modul in der Einrichtung, bevor du diesen Entwurf freigibst.",
+      "invalidDraft": "Die Entwurfswerte haben die strikte Prüfung nicht bestanden (Summen, Daten und Kategorien prüfen).",
+      "invalidCategory": "Wähle eine aktive Kategorie aus genau demselben Bereich.",
+      "itemLabelRequired": "Jede Belegposition braucht eine Bezeichnung.",
+      "invalidAmount": "Gib einen gültigen Dezimalbetrag passend zur Währungsgenauigkeit ein.",
+      "sumMismatch": "Die Summe der Positionen muss vor Freigabe der Belegsumme entsprechen.",
+      "forbidden": "Deine Rolle erlaubt keine Freigabe oder Ablehnung von KI-Entwürfen.",
+      "generic": "KI-Entwurf konnte nicht verarbeitet werden. Prüfe deine Eingaben und versuche es erneut."
+    },
+    "emptyQueueTitle": "Ihre Vorschlagswarteschlange ist leer"
+  },
+  "assistant": {
+    "loadErrorTitle": "Assistent konnte nicht geladen werden",
+    "loadErrorDescription": "Prüfe deine Verbindung und versuche es erneut.",
+    "retry": "Erneut",
+    "eyebrow": "Nur-Lese-Tools · 1-Klick-Vorschläge · Integriertes MCP",
+    "title": "KI-Assistent & offene Skills",
+    "subtitle": "Stelle Fragen auf Basis deterministischer Berechnungen in deiner aktiven Ansicht. Der Assistent kann Konten, Buchungen, Budgets, Regeln oder Ziele nie direkt ändern.",
+    "viewBadge": "Aktive Ansicht: {{view}}",
+    "moduleDisabledTitle": "KI-Assistent ist ausgeschaltet",
+    "moduleDisabledDescription": "Aktiviere das Modul „KI-Assistent & MCP“ in der Einrichtung für Abfragen, Vorschläge oder externe MCP-Clients. Solange deaktiviert, erfolgen null KI-Anfragen.",
+    "openSetup": "Einrichtung öffnen",
+    "optInRequiredTitle": "KI-Assistent benötigt deine Einwilligung",
+    "optInRequiredDescription": "KI-Aufrufe bleiben gesperrt, bis du unter „KI & Freigaben“ einen Anbieter (BYOK Cloud oder lokales Ollama) wählst und dem Assistenten zustimmst. Es wurden null Anfragen gesendet.",
+    "localUnavailableTitle": "Lokale KI-Engine auf diesem Server nicht eingerichtet",
+    "localUnavailableDescription": "Dein Profil nutzt die lokale Server-KI, die derzeit nicht verfügbar ist. Tresorium wechselt nie still auf Cloud-APIs – ändere den Anbieter oder frage deinen Betreiber.",
+    "openAiSettings": "KI & Freigaben öffnen",
+    "providerBadgeLocal": "Lokal · {{model}}",
+    "providerBadgeCloud": "Cloud BYOK · {{model}}",
+    "providerBadgeOff": "KI aus",
+    "skillsTitle": "Offene Agent Skills (SKILL.md)",
+    "skillsDescription": "Einsehbare Analyse-Playbooks direkt in Tresorium. Jeder Skill nutzt nur freigegebene deterministische Tools ohne externe Aufrufe.",
+    "skillGeneral": "Freie Frage",
+    "skillGeneralDescription": "Frage frei mit bis zu {{count}} deterministischen Nur-Lese-Finanztools deines Arbeitsbereichs.",
+    "skillToolsLabel": "Erlaubte Tools",
+    "skillSelectedBadge": "Gewählt",
+    "skillCatalog": {
+      "subscription-audit": {
+        "title": "Abo-Prüfung",
+        "description": "Prüfe aktive Abos je Zahlungsmethode, beziffere Jahreskosten und entwerfe optionale Budget- oder Regelvorschläge."
+      },
+      "monthly-review": {
+        "title": "Monatsrückblick",
+        "description": "Fasse monatliche Einnahmen, Ausgaben, Kategorien, Budgetstand und passende Belege mit optionalen Regel- oder Budgetentwürfen zusammen."
+      },
+      "lifestyle-creep": {
+        "title": "Lifestyle-Inflation prüfen",
+        "description": "Vergleiche aktuelle Ausgaben mit einer früheren Basis, erkenne Abo-Wachstum und Budgetdruck und entwerfe Spar- oder Limitvorschläge."
+      },
+      "big-purchase": {
+        "title": "Großkauf-Simulator",
+        "description": "Simuliere eine geplante größere Anschaffung in der deterministischen Cashflow-Prognose und schlage optional ein Sparziel vor."
+      },
+      "debt-payoff": {
+        "title": "Tilgungsplaner",
+        "description": "Vergleiche Lawinen- und Schneeball-Tilgung deterministisch mit automatischer Ratenweitergabe über sichtbare Kredite."
+      },
+      "pl-ike-ikze-year-end": {
+        "title": "PL IKE / IKZE Jahresend-Check",
+        "description": "Prüfe offene polnische Jahreslimits für IKE, IKZE, OIPE, PPE und PPK sowie den vorläufigen PIT-38-Stand per Nur-Lese-Tools."
+      },
+      "pl-mortgage-vs-edo": {
+        "title": "PL Sondertilgung vs. EDO-Anleihen",
+        "description": "Vergleiche Zinsersparnis einer Hypotheken-Sondertilgung mit 10-jährigen inflationsindexierten polnischen EDO-Anleihen nach 19 % Belka-Steuer."
+      },
+      "vehicle-tco": {
+        "title": "Fahrzeug-Gesamtkosten (TCO)",
+        "description": "Analysiere echte Fahrzeugkosten getrennt nach Geldabfluss, Betrieb, Kreditzinsen, Wertverlust, wirtschaftlichem TCO und Kosten pro Kilometer."
+      },
+      "rental-performance": {
+        "title": "Vermietungs-Renditecheck",
+        "description": "Bewerte Nettobetriebsergebnis (NOI), Cashflow nach Finanzierung, ROI, Cash-on-Cash, XIRR, Tilgung und Wertentwicklung einer Mietimmobilie."
+      },
+      "contribution-rebalance": {
+        "title": "Einzahlungs-Rebalancing",
+        "description": "Berechne eine reine Kaufaufteilung für eine neue Einzahlung anhand von Zielgewichten, Stückelungen und Brokergebühren ohne Verkäufe."
+      },
+      "financial-independence": {
+        "title": "FIRE-Simulator",
+        "description": "Modelliere FIRE-Zielkapital, Deckungsgrad, Zieljahr, nötige Zusatzeinzahlung, Liquiditätsbrücke und realen Vermögenspfad."
+      },
+      "pl-oki-year-end": {
+        "title": "PL OKI Jahresend-Check",
+        "description": "Prüfe polnische Spar- und Investment-Freibeträge, Prognose der Vermögenswertsteuer, ausländische Quellensteuer, Abgleichsdifferenzen und PIT-38-Trennung."
+      },
+      "contract-deadlines": {
+        "title": "Vertragsfristen & Verlängerungen",
+        "description": "Prüfe anstehende Kündigungsfenster, letzte Kündigungstage, Folgekosten und deren Einfluss auf deinen Haushalts-Cashflow."
+      },
+      "accountant-checklist": {
+        "title": "Steuerberater-Vollständigkeitscheck",
+        "description": "Prüfe Liquidität im Geschäftsbereich, offene ZUS/PIT/VAT-Rücklagen und unbestätigte Rechnungen vor der manuellen Übergabe."
+      },
+      "receipt-intake": {
+        "title": "Receipt intake & companion actions",
+        "description": "Inspect a staged receipt or invoice, match accounts, categories, and assets, and draft optional split, loan, or cost proposals."
+      },
+      "quick-ledger-entry": {
+        "title": "Quick ledger entry & edit",
+        "description": "Look up visible accounts, categories, and recent transactions, then prepare a draft proposal to add or update an entry."
+      },
+      "inbox-triage": {
+        "title": "Inbox notification triage",
+        "description": "Review pending private inbox events, match them with visible accounts and categories, and draft booking proposals for approval."
+      },
+      "wealth-valuation-checkup": {
+        "title": "Wealth valuation checkup",
+        "description": "Inspect FX, gold, portfolio, and asset valuations for staleness and draft free quote refreshes or manual valuation updates."
+      },
+      "household-split-helper": {
+        "title": "Household & shared split helper",
+        "description": "Inspect visible accounts, shared transactions, personal loans, and subscriptions to draft settlements, IOUs, or split subscriptions."
+      },
+      "workspace-setup-coach": {
+        "title": "Workspace setup coach",
+        "description": "Review enabled workspace modules and help workspace owners draft safe proposals to enable or disable optional domain modules."
+      }
+    },
+    "skillStarterPrompts": {
+      "subscription-audit": "Prüfe alle wiederkehrenden Abos nach Karte und markiere Überschneidungen oder teure Tarife.",
+      "monthly-review": "Erstelle einen deterministischen Monatsrückblick über Ausgaben und Budgets für den laufenden Monat.",
+      "lifestyle-creep": "Vergleiche meine jüngsten Ausgabenkategorien und Fixkosten, um schleichende Ausgabensteigerungen zu erkennen.",
+      "big-purchase": "Simuliere eine größere Anschaffung in der 6-Monats-Prognose und prüfe, ob mein Saldo positiv bleibt.",
+      "debt-payoff": "Vergleiche Lawinen- und Schneeball-Tilgung meiner aktiven Kredite bei einer monatlichen Sondertilgung.",
+      "pl-ike-ikze-year-end": "Prüfe meine restlichen polnischen IKE-, IKZE-, OIPE-, PPE- und PPK-Limits für dieses Jahr und fasse den PIT-38-Entwurf zusammen.",
+      "pl-mortgage-vs-edo": "Vergleiche die Zinsersparnis einer Hypotheken-Sondertilgung mit 10-jährigen EDO-Staatsanleihen nach 19 % Belka-Steuer.",
+      "vehicle-tco": "Was kostet mich mein Fahrzeug in diesem Zeitraum wirklich an Geldabfluss, wirtschaftlichem TCO und pro Kilometer?",
+      "rental-performance": "Lohnt sich meine Mietimmobilie noch, wenn Betriebskosten, Finanzierung, CAPEX, Steuern und Wertänderung getrennt werden?",
+      "contribution-rebalance": "Wie sollte ich meine nächste Einzahlung ohne Verkäufe mit Stückelungen und Gebühren auf meine Zielgewichte verteilen?",
+      "financial-independence": "Wann erreiche ich unter meinen aktuellen Annahmen finanzielle Unabhängigkeit und welche Liquiditätsbrücke brauche ich?",
+      "pl-oki-year-end": "Gib mir einen Jahresend-Check zur Vermögenswertsteuer inkl. Freibeträgen, Quellensteuer und Abgleichsdifferenzen.",
+      "contract-deadlines": "Welche Kündigungsfenster und Fristen stehen an und wie wirken sich Verlängerungen auf meinen Cashflow aus?",
+      "accountant-checklist": "Sind alle Geschäftsrechnungen für den Steuerberater bestätigt und decken meine Rücklagen ZUS, PIT und VAT?",
+      "receipt-intake": "Review my latest staged receipt and prepare a matching expense, asset cost, or shared split proposal.",
+      "quick-ledger-entry": "Help me draft a new transaction or update an existing uncategorized entry in my ledger.",
+      "inbox-triage": "Review my pending inbox notifications and draft booking proposals with matching accounts and categories.",
+      "wealth-valuation-checkup": "Check which asset valuations or market quotes are stale and draft a free refresh or manual valuation update.",
+      "household-split-helper": "Review recent shared expenses and subscriptions, and draft a household settlement or personal loan split proposal.",
+      "workspace-setup-coach": "Review which workspace modules are enabled and suggest safe optional modules I might enable or turn off."
+    },
+    "composerTitle": "Assistent fragen",
+    "composerDescription": "Alle Summen berechnet Tresorium deterministisch in Untereinheiten. Buchungstexte gelten als nicht vertrauenswürdig, damit Prompt-Injection keine Schreibvorgänge auslöst.",
+    "promptLabel": "Deine Finanzfrage",
+    "promptPlaceholder": "z. B. Wie viel gebe ich monatlich je Karte für Streaming-Abos aus und wie entwickelt sich mein 6-Monats-Saldo bei 2.000 PLN Sonderausgabe nächsten Monat?",
+    "submitButton": "Fragen",
+    "submittingButton": "Analysiert deterministisch…",
+    "clearSkill": "Skill leeren",
+    "safetyNote": "Keine direkten DB-Schreibzugriffe · store=false · Niemals PAN, CVV oder PIN einfügen.",
+    "answerTitle": "Antwort des Assistenten",
+    "answerMeta": "{{provider}} · {{model}} · Ansicht: {{view}}",
+    "answerUntrustedReminder": "Prüfe Empfehlungen stets, bevor du einen Änderungsvorschlag freigibst.",
+    "toolCitationsTitle": "Ausgeführte deterministische Tools ({{count}})",
+    "toolCitationReadonly": "Nur Lesen",
+    "toolCitationProposal": "Entwurf",
+    "toolCitationError": "Blockiert / Fehler",
+    "proposalsCreatedBanner": "{{count}} offene(r) Vorschlag/Vorschläge unten erstellt – prüfe und bestätige per 1-Klick.",
+    "proposalsTitle": "Offene Vorschläge (1-Klick-Freigabe)",
+    "proposalsDescription": "Der Assistent kann nur befristete Entwürfe erstellen (TTL <= 7 Tage). Ohne deine Freigabe ändert sich nichts an Journal, Regeln, Budgets oder Zielen.",
+    "proposalsEmptyTitle": "Noch keine Vorschläge",
+    "proposalsEmptyDescription": "Empfiehlt der Assistent eine neue Regel, ein Budgetlimit oder ein Sparziel, erscheint der Entwurf hier zur 1-Klick-Prüfung.",
+    "viewerReadOnlyNote": "Deine Rolle ist Leser (schreibgeschützt). Nur Eigentümer und Mitglieder können Vorschläge freigeben oder ablehnen.",
+    "proposalKinds": {
+      "propose_rule": "Regelvorschlag",
+      "propose_budget": "Budgetvorschlag",
+      "propose_goal": "Sparzielvorschlag",
+      "propose_transaction": "Transaction proposal",
+      "propose_transaction_update": "Transaction update",
+      "propose_receipt_commit": "Receipt commit",
+      "propose_refresh_free_quotes": "Free quote refresh",
+      "propose_account": "Account proposal",
+      "propose_account_archive": "Archive / restore account",
+      "propose_category": "Category proposal",
+      "propose_tag": "Tag proposal",
+      "propose_subscription": "Subscription proposal",
+      "propose_subscription_update": "Subscription update",
+      "propose_contract": "Contract proposal",
+      "propose_contract_update": "Contract update",
+      "propose_project": "Project proposal",
+      "propose_personal_loan": "Personal loan / split proposal",
+      "propose_household_settlement": "Household settlement share",
+      "propose_inbox_book": "Inbox item booking",
+      "propose_manual_valuation": "Manual valuation",
+      "propose_crypto_holding": "Crypto holding proposal",
+      "propose_metal_holding": "Precious metal holding",
+      "propose_bond_lot": "Treasury bond lot",
+      "propose_portfolio_trade": "Portfolio trade",
+      "propose_property_asset": "Property / vehicle asset",
+      "propose_asset_cost": "Asset cost allocation",
+      "propose_business_cost": "Business cost allocation",
+      "propose_budget_update": "Budget update",
+      "propose_goal_update": "Goal update",
+      "propose_rule_update": "Rule update",
+      "propose_workspace_modules": "Workspace module change"
+    },
+    "proposalStatus": {
+      "pending": "Offen",
+      "approved": "Freigegeben",
+      "rejected": "Abgelehnt",
+      "expired": "Abgelaufen",
+      "applying": "Applying…"
+    },
+    "proposalFields": {
+      "rationale": "Begründung",
+      "scope": "Sichtbarkeit",
+      "scopePrivate": "Privat",
+      "scopeShared": "Gemeinsam",
+      "pattern": "Muster",
+      "matchField": "Suchfeld",
+      "priority": "Priorität",
+      "categoryId": "Kategorie-ID",
+      "limit": "Monatslimit",
+      "month": "Startmonat",
+      "goalName": "Zielname",
+      "target": "Zielbetrag",
+      "targetDate": "Zieldatum",
+      "notes": "Notizen",
+      "expiresAt": "Läuft ab: {{time}}",
+      "appliedResource": "Angewendete Ressourcen-ID: {{id}}",
+      "matchFieldValues": {
+        "payee": "Empfänger",
+        "title": "Verwendungszweck",
+        "both": "Empfänger & Titel"
+      }
+    },
+    "approveButton": "Freigeben & anwenden",
+    "approvingButton": "Wird angewendet…",
+    "rejectButton": "Ablehnen",
+    "rejectingButton": "Wird abgelehnt…",
+    "refreshProposals": "Aktualisieren",
+    "mcpTitle": "Integrierter Nur-Lese-MCP-Server",
+    "mcpDescription": "Verbinde externe KI-Agenten (Claude Desktop, Cursor, OpenAI Agents) über Streamable HTTP mit einem begrenzten Personal Access Token. Strikt Nur-Lese – keine schreibenden oder Vorschlagstools.",
+    "mcpEndpointLabel": "Streamable-HTTP-Endpunkt",
+    "mcpCopyEndpoint": "URL kopieren",
+    "mcpCopiedEndpoint": "Kopiert",
+    "mcpAuthRequirement": "Erforderlicher Header: Authorization: Bearer <PAT> mit Scope read:finance (Cookie-Sitzungen werden abgelehnt; jeder Aufruf wird protokolliert).",
+    "mcpToolsHeading": "Nur-Lese-Toolkatalog (gefiltert nach aktiven Modulen & Land, bis zu {{count}})",
+    "mcpCreatePatButton": "Tokens (read:finance) verwalten",
+    "feedback": {
+      "approved": "Vorschlag freigegeben und im Arbeitsbereich angewendet.",
+      "rejected": "Vorschlag abgelehnt – deine Daten blieben unverändert."
+    },
+    "errors": {
+      "cardSecretForbidden": "Kartennummern (PAN), CVV/CVC und PIN sind strikt verboten.",
+      "moduleDisabled": "Aktiviere zuerst den KI-Assistenten in der Einrichtung.",
+      "consentRequired": "Aktiviere zuerst die Einwilligung für den KI-Assistenten unter „KI & Freigaben“.",
+      "localUnavailable": "Auf diesem Server ist keine lokale KI-Engine eingerichtet.",
+      "proposalExpired": "Dieser Vorschlag ist abgelaufen und kann nicht mehr angewendet werden.",
+      "alreadyDecided": "Dieser Vorschlag wurde bereits freigegeben oder abgelehnt.",
+      "forbidden": "Deine Rolle erlaubt diese Aktion nicht.",
+      "queryFailed": "Assistenten-Abfrage fehlgeschlagen. Prüfe deine KI-Anbietereinstellungen und versuche es erneut.",
+      "decisionFailed": "Vorschlag konnte nicht aktualisiert werden. Lade neu und versuche es erneut."
+    },
+    "openLocalTreso": "Lokales Treso öffnen (ohne KI)",
+    "disabledSkillsHint": "Verfügbar nach Aktivierung der KI ({{count}} Fähigkeiten)",
+    "mcpAdvancedTitle": "Für Fortgeschrittene (MCP)",
+    "mcpExpandToggle": "MCP-Details anzeigen",
+    "mcpCollapseToggle": "MCP-Details ausblenden",
+    "reviewInQueueBelow": "Unten prüfen",
+    "openSuggestionsQueue": "Dokument- & Kategorie-Entwürfe",
+    "proposalsHistoryTitle": "Vorschlagsverlauf ({{count}})",
+    "proposalsHistoryShow": "Verlauf anzeigen",
+    "proposalsHistoryHide": "Verlauf ausblenden",
+    "skillOperationalBadge": "Action"
+  },
+  "tresoChat": {
+    "modeBBadge": "KI-Chat",
+    "modeBSubtitle": "Finanzanalyst · flüchtige Sitzung im Arbeitsspeicher",
+    "tabChat": "KI-Chat",
+    "tabGuide": "Leitfaden",
+    "expandFullView": "Vollansicht des Assistenten öffnen",
+    "clearConversation": "Chat leeren",
+    "privacyShieldButton": "Was wird gesendet?",
+    "privacyShieldTitle": "Was verlässt Tresorium gerade?",
+    "privacyShieldRecipient": "Aktiver Empfänger: {{host}}",
+    "privacyShieldScope": "Nur deine Frage, bis zu 6 letzte Züge im Speicher und minimale exakte Kennzahlen verlassen Tresorium. Kartennummern und Zugangsdaten werden blockiert.",
+    "privacyShieldEphemeralNote": "Dieses Gespräch bleibt nur im Arbeitsspeicher — nie in der Datenbank oder im Browser gespeichert und wird bei Abmeldung, Bereichs-/Ansichtswechsel, Anbieterwechsel oder offline sofort gelöscht.",
+    "privacyShieldDisableAi": "KI ausschalten",
+    "privacyShieldDisablingAi": "Wird ausgeschaltet…",
+    "privacyShieldTechSummary": "Technische Sicherheitsdetails",
+    "privacyShieldTechBody": "Anfragen laufen über den gepinnten HTTPS-Transport von Tresorium (DNS/TLS-Prüfung, keine Weiterleitungen, store=false). Werkzeuge sind rein lesend.",
+    "contextScreenLabel": "Ansicht: {{screen}}",
+    "topicsHeading": "Empfohlene Themen",
+    "topicsShowAll": "Alle Themen ({{count}})",
+    "topicsShowLess": "Weniger anzeigen",
+    "emptyGreetingTitle": "Frag Treso zu deinen Zahlen",
+    "emptyGreetingBody": "Wähle ein Thema oben oder frage in Alltagssprache. Jede Zahl stammt aus exakten Berechnungen deiner aktiven Ansicht.",
+    "composerPlaceholder": "Frage nach Ausgaben, Abos, Limits oder Prognosen…",
+    "sendButton": "Senden",
+    "citationsSummary": "Exakte Werkzeuge geprüft ({{count}})",
+    "inFlightError": "Treso bearbeitet noch deine vorherige Nachricht. Bitte warte einen Moment.",
+    "offlineClearedNotice": "Verbindung verloren — Chat aus Datenschutzgründen aus dem Speicher gelöscht.",
+    "providerPills": {
+      "anthropic": "Claude · Cloud",
+      "openai": "GPT · Cloud",
+      "gemini": "Gemini · Cloud",
+      "openai_compatible": "Eigener Server · Cloud",
+      "local_operator": "Ollama · lokal"
+    },
+    "thinkingStages": {
+      "stage1": "Prüfe deine Transaktionen…",
+      "stage2": "Vergleiche Budgets und Kategorien…",
+      "stage3": "Erstelle deine Zusammenfassung…"
+    },
+    "receiptAttachedUserMessage": "Attached receipt: {{filename}}",
+    "receiptStagedAssistantMessage": "Receipt staged safely. Review the fields below and confirm how to save it.",
+    "receiptWithPromptPlaceholder": "Optional note for Treso about this receipt (or press Send to review)…",
+    "multiProposalHeading": "Vorgeschlagene Änderungen ({{count}})",
+    "multiProposalReview": "Prüfen",
+    "multiProposalCollapse": "Einklappen",
+    "multiProposalMaskedItem": "Vorschlag #{{index}} (Betrag verborgen)",
+    "multiProposalStatusPending": "Offen",
+    "multiProposalStatusApproved": "Bestätigt",
+    "multiProposalStatusRejected": "Abgelehnt",
+    "multiProposalStatusExpired": "Abgelaufen",
+    "privacyShieldAttachmentsNote": "Angehängte Belege werden lokal verschlüsselt gespeichert; ein Bild wird nur bei aktiver OCR-Zustimmung und deaktiviertem Lokal-Modus gesendet.",
+    "privacyShieldRevokeDetail": "Alle KI-Funktionen ausschalten widerruft sofort alle KI-Einwilligungen (Chat, Beleg-OCR, Kategorien, PDF). Ihren API-Schlüssel können Sie in den KI-Einstellungen löschen.",
+    "privacyShieldMaskNote": "Beträge ausblenden schützt Ihren Bildschirm. Es ändert keine KI-Einwilligungen.",
+    "partialProposalFailure": "{{saved}} Vorschlag/Vorschläge gespeichert · {{failed}} konnte(n) nicht vorbereitet werden. Prüfe fehlende Angaben oder versuche es erneut.",
+    "allProposalsFailed": "{{failed}} Vorschlag/Vorschläge konnten nicht vorbereitet werden — es wurden keine Änderungen gespeichert."
+  },
+  "tresoProposal": {
+    "affectedCount": "Betrifft {{count}} sichtbare Transaktionen in diesem Bereich",
+    "approveAction": "Genehmigen",
+    "editAction": "Bearbeiten",
+    "rejectAction": "Ablehnen",
+    "approvedTitle": "Genehmigt und angewendet — Übersicht aktualisiert",
+    "rejectedTitle": "Ohne Änderungen verworfen",
+    "editingHintBanner": "Aus Tresos Vorschlag vorausgefüllt. Beim Speichern wird der offene Vorschlag ersetzt.",
+    "categoryLabel": "Kategorie"
+  },
+  "tresoAction": {
+    "deterministicImpactLabel": "Exakte Änderungsvorschau",
+    "cautionBanner": "High-impact action — verify amounts, accounts, and scope carefully before confirming.",
+    "confirmAction": "Bestätigen",
+    "reviewInApp": "Open view",
+    "conflictBanner": "This record was modified elsewhere while you were reviewing it. Refresh to load the latest version before trying again.",
+    "cooldownBanner": "Free quotes were refreshed recently. Wait {{seconds}} seconds and try again.",
+    "diffField": "Field",
+    "diffBefore": "Before",
+    "diffAfter": "After",
+    "pickAccount": "Select account",
+    "transactionKindLabel": "Entry type",
+    "fromAccountLabel": "From account",
+    "toAccountLabel": "To account",
+    "counterAmountLabel": "Destination amount",
+    "refreshHint": "Refreshes free NBP/ECB exchange rates, NBP gold price, and local Polish retail bond valuations.",
+    "refreshSummary": "Updated {{fx}} FX rates and {{bonds}} bond series.",
+    "txKinds": {
+      "expense": "Expense",
+      "income": "Income",
+      "transfer": "Transfer"
+    },
+    "receipt": {
+      "thumbnailAlt": "Staged receipt preview",
+      "ocrBadgeActive": "OCR extracted",
+      "ocrBadgeLocal": "Local staging",
+      "ocrFallbackNotice": "Automatic reading was unavailable — enter the amount manually or link this file to an existing bank transaction.",
+      "commitModeLabel": "How to save this receipt",
+      "modes": {
+        "create_transaction": "Expense + Archive",
+        "link_existing": "Link to transaction",
+        "archive_only": "Archive only"
+      },
+      "linkTransactionLabel": "Matching transaction",
+      "linkTransactionPlaceholder": "Choose a transaction to link",
+      "noCandidatesHint": "No recent unlinked transactions found in this scope — create a new expense or archive only.",
+      "docTypeLabel": "Document type",
+      "docTypes": {
+        "receipt": "Receipt",
+        "invoice": "Invoice",
+        "bill": "Bill"
+      },
+      "warrantyMonthsLabel": "Warranty (months)",
+      "warrantyPlaceholder": "e.g. 24"
+    },
+    "validation": {
+      "accountRequired": "Select an account matching the chosen scope.",
+      "counterAccountRequired": "Select a different destination account in the same scope.",
+      "amountRequired": "Enter a valid positive amount.",
+      "counterAmountRequired": "Enter a valid positive destination amount.",
+      "dateRequired": "Select a valid date.",
+      "categoryRequired": "Select a category matching the chosen scope.",
+      "patternRequired": "Enter a matching pattern.",
+      "nameRequired": "Enter a name.",
+      "linkTransactionRequired": "Choose a transaction to link this receipt to.",
+      "warrantyInvalid": "Enter a warranty duration between 0 and 240 months.",
+      "moduleRequired": "Keep at least one module to enable or disable.",
+      "splitAmountInvalid": "Der Abobetrag ist mit der konfigurierten Kostenaufteilung nicht vereinbar."
+    },
+    "errors": {
+      "scopeMismatch": "Selected account or category does not match the chosen scope. Pick a matching item and confirm again."
+    },
+    "modifiedBadge": "Vor Freigabe geändert",
+    "fieldModifiedTag": "geändert",
+    "invalidDraftSummary": "Korrigiere die markierten Felder, um die genaue Auswirkung neu zu berechnen und zu bestätigen.",
+    "applyingBanner": "Vorgang wird angewendet. Bei Verbindungsabbruch aktualisieren Sie kurz den Status.",
+    "applyingRefreshAction": "Status aktualisieren",
+    "fields": {
+      "name": "Name",
+      "kind": "Type",
+      "currency": "Currency",
+      "openingBalance": "Opening balance",
+      "color": "Color",
+      "cadence": "Cadence",
+      "nextDueOn": "Next due date",
+      "status": "Status",
+      "paymentMethod": "Payment method",
+      "noneSelected": "None",
+      "provider": "Provider",
+      "decision": "Decision",
+      "endsOn": "End date",
+      "renewalAmount": "Renewal amount",
+      "noticePeriod": "Notice period",
+      "noticeUnit": "Unit",
+      "autoRenew": "Auto-renew",
+      "budget": "Budget",
+      "party": "Person / counterparty",
+      "dueOn": "Due date",
+      "label": "Label",
+      "includeReceipt": "Include attached receipt",
+      "price": "Unit price",
+      "valuationDay": "Valuation date",
+      "quantityAtoms": "Quantity (base units)",
+      "costBasis": "Acquisition cost",
+      "form": "Form",
+      "units": "Units",
+      "weight": "Gross weight",
+      "weightUnit": "Weight unit",
+      "series": "Bond series",
+      "portfolio": "Portfolio",
+      "postCashMovement": "Post settlement cash movement",
+      "asset": "Asset",
+      "netAmount": "Net amount",
+      "vatAmount": "VAT amount",
+      "costCenter": "Cost center",
+      "period": "Period",
+      "rollover": "Carry over unused balance",
+      "fundingMode": "Funding mode",
+      "ruleEnabled": "Rule active",
+      "enableModules": "Modules to enable",
+      "disableModules": "Modules to disable",
+      "autoAddedParents": "Also enables required: {{modules}}",
+      "subscriptionSplitTitle": "Wiederkehrende Kostenaufteilung",
+      "dueOffsetBadge": "Fällig +{{days}} T.",
+      "autoAccrueOn": "Auto-Abrechnung",
+      "autoAccrueOff": "Manuelle Abrechnung",
+      "splitDisabled": "Aufteilung deaktiviert",
+      "ownShareBadge": "Dein Anteil: {{amount}}",
+      "shareToHousehold": "Auch in gemeinsamen Haushaltsabrechnungen veröffentlichen",
+      "shareToHouseholdWarning": "Warnung: Durch Bestätigen wird diese private Transaktion im gemeinsamen Haushaltsbuch für alle Mitglieder sichtbar.",
+      "shareLabelPlaceholder": "Optionale Bezeichnung für gemeinsame Abrechnung",
+      "forcePostNew": "Als neue Transaktion erzwingen (Abgleich überspringen)",
+      "matchTransactionDisclosure": "Wird mit einer bestehenden passenden Transaktion verknüpft, statt einen neuen Eintrag zu erstellen.",
+      "unlinkTransaction": "Verknüpfung entfernen"
+    },
+    "archiveActions": {
+      "archive": "Archive account",
+      "restore": "Restore account"
+    },
+    "accountKinds": {
+      "checking": "Checking",
+      "savings": "Savings",
+      "cash": "Cash",
+      "credit": "Credit card",
+      "payment": "Payment wallet",
+      "subaccount": "Sub-account"
+    },
+    "cadences": {
+      "weekly": "Weekly",
+      "monthly": "Monthly",
+      "quarterly": "Quarterly",
+      "yearly": "Yearly",
+      "custom": "Custom"
+    },
+    "subscriptionStatuses": {
+      "active": "Active",
+      "paused": "Paused",
+      "cancelled": "Cancelled"
+    },
+    "contractKinds": {
+      "life_insurance": "Life insurance",
+      "home_insurance": "Home insurance",
+      "auto_insurance": "Auto insurance",
+      "telecom": "Internet & telecom",
+      "utilities": "Utilities",
+      "lease": "Lease / rental",
+      "loyalty": "Membership",
+      "other": "Other"
+    },
+    "contractDecisions": {
+      "undecided": "Undecided",
+      "keep": "Keep",
+      "cancel": "Cancel",
+      "renewed": "Renewed"
+    },
+    "noticeUnits": {
+      "days": "Days",
+      "months": "Months",
+      "manual": "Manual date"
+    },
+    "projectStatuses": {
+      "planned": "Planned",
+      "active": "Active",
+      "completed": "Completed"
+    },
+    "loanKinds": {
+      "expense": "Shared expense",
+      "lent": "Lent",
+      "borrowed": "Borrowed"
+    },
+    "inboxActions": {
+      "book": "Book to ledger",
+      "dismiss": "Dismiss without booking"
+    },
+    "inboxDismissNote": "Marks the inbox notification dismissed with zero ledger entries.",
+    "metalForms": {
+      "coin": "Coin",
+      "bar": "Bar",
+      "other": "Other"
+    },
+    "propertyKinds": {
+      "real_estate": "Real estate",
+      "vehicle": "Vehicle"
+    },
+    "assetCostKinds": {
+      "fuel": "Fuel",
+      "charging": "EV charging",
+      "insurance": "Insurance",
+      "service": "Service",
+      "tires": "Tires",
+      "parking_tolls": "Parking & tolls",
+      "inspection": "Inspection",
+      "wash_other": "Wash & other",
+      "financing_fee": "Financing fee",
+      "utilities": "Utilities",
+      "admin_hoa": "HOA / admin",
+      "property_tax": "Property tax",
+      "maintenance": "Maintenance",
+      "renovation": "Renovation",
+      "capex": "Capital expenditure",
+      "other": "Other"
+    },
+    "goalFundingModes": {
+      "envelope": "Virtual envelope",
+      "dedicated_account": "Dedicated account"
+    },
+    "visibility": {
+      "private": "Privat",
+      "shared": "Gemeinsam"
+    }
+  },
+  "tresoWorkbench": {
+    "tabWorkbench": "Aktionen",
+    "commandPlaceholder": "48.20 Coffee · +5000 salary · spending…",
+    "commandSubmit": "Run local command",
+    "attachReceipt": "Attach receipt or PDF",
+    "scopeToggleLabel": "Switch scope between Mine and Ours",
+    "noAiToggle": "Nur lokal (ohne KI)",
+    "stagingReceiptStatus": "Encrypting and preparing receipt…",
+    "receiptsDisabledNotice": "The Receipts & invoices module is turned off for this workspace. Enable it in Workspace setup to attach and archive receipts.",
+    "quickActionsHeading": "Quick actions & instant reports",
+    "zeroLlmBadge": "Lokaler Modus (ohne KI)",
+    "localDraftRationale": "Prepared locally in Mode A — review fields and confirm to save.",
+    "transferTemplate": "transfer 100 ",
+    "defaultGoalName": "Savings goal",
+    "quickActions": {
+      "new_expense": "+ Expense",
+      "new_income": "+ Income",
+      "new_transfer": "+ Transfer",
+      "attach_receipt": "Receipt / PDF",
+      "new_budget": "+ Budget",
+      "new_goal": "+ Goal",
+      "refresh_free_quotes": "Refresh free quotes",
+      "report_spending": "Spending",
+      "report_budgets": "Budgets",
+      "report_forecast": "Forecast"
+    },
+    "reports": {
+      "get_spending_breakdown": "Spending summary",
+      "get_budget_status": "Budget progress",
+      "run_cashflow_forecast": "Cashflow forecast",
+      "get_subscriptions_by_card": "Recurring subscriptions",
+      "get_data_health": "Data health",
+      "generic": "Instant report"
+    },
+    "reportLabels": {
+      "expenses": "Expenses",
+      "income": "Income",
+      "net": "Net",
+      "noBudgets": "No active budgets in this view yet.",
+      "closingBalance": "Projected closing",
+      "lowestBalance": "Lowest point",
+      "forecastNegativeWarning": "Projected balance dips below zero during this horizon.",
+      "readySummary": "Report calculated locally from your ledger.",
+      "uncategorizedCategory": "Ohne Kategorie"
+    },
+    "ambiguous": {
+      "defaultHint": "I could not match that phrase locally. Pick one of the quick actions below or connect optional AI for natural language.",
+      "accountNotFound": "No matching active account found in this currency and scope. Create an account or pick a quick action below.",
+      "transferAccountsNotFound": "Could not match two accounts in the same scope for this transfer. Try the transfer quick action below.",
+      "crossCurrencyTransfer": "Cross-currency transfers need the destination amount — open the transfer card below to fill both currencies.",
+      "categoryNotFound": "Could not match that category in this scope. Pick a quick action below.",
+      "ambiguousAccount": "In diesem Bereich passen mehrere Konten. Gib einen genaueren Kontonamen an oder wähle manuell.",
+      "ambiguousTransferAccounts": "Für diese Umbuchung passen mehrere Kontopaare. Gib genauere Kontonamen an.",
+      "ambiguousCategory": "In diesem Bereich passen mehrere Kategorien. Gib einen genaueren Kategorienamen an."
+    },
+    "errors": {
+      "fileTooLarge": "File exceeds the 20 MB limit. Choose a smaller image or PDF.",
+      "unsupportedFile": "Unsupported file format. Attach a JPEG, PNG, WebP image, or PDF document.",
+      "generic": "Could not complete this local action. Please check your input and try again."
+    },
+    "targetVisibilityToggle": "Neue Einträge werden gespeichert als: {{scope}} (zum Wechseln klicken)",
+    "targetVisibilityReadonly": "Neue Einträge werden gespeichert als: {{scope}}",
+    "localOnlyReceiptBadge": "Nur lokal (0 KI-OCR)",
+    "scopeMissing": {
+      "noAccountInScope": "Kein aktives Konto im gewählten Bereich ({{scope}}). Der Bereich wird nicht automatisch gewechselt.",
+      "noTransferAccountsInScope": "Für eine Umbuchung benötigst du mindestens 2 aktive Konten im Bereich {{scope}}.",
+      "noCategoryInScope": "Keine aktive Ausgabenkategorie im gewählten Bereich ({{scope}}). Der Bereich wird nicht automatisch gewechselt.",
+      "switchScopeCta": "Zu Bereich wechseln: {{scope}}",
+      "openAccountsCta": "Konto hinzufügen",
+      "openRulesCta": "Kategorie hinzufügen"
+    },
+    "quickForm": {
+      "title_new_expense": "Neue Ausgabe",
+      "title_new_income": "Neue Einnahme",
+      "title_new_transfer": "Neue Umbuchung",
+      "title_new_budget": "Neues Budget",
+      "title_new_goal": "Neues Sparziel",
+      "hint": "Gib einen echten Betrag ein — der Vorschlag wird erst nach Klick auf „Vorschlag vorbereiten“ erstellt.",
+      "amountLabel": "Betrag ({{currency}})",
+      "amountPlaceholder": "z. B. 45,50",
+      "counterAmountLabel": "Zielbetrag ({{currency}})",
+      "limitLabel": "Monatslimit ({{currency}})",
+      "targetLabel": "Zielbetrag ({{currency}})",
+      "accountLabel": "Konto",
+      "fromAccountLabel": "Von Konto",
+      "toAccountLabel": "Auf Konto",
+      "categoryLabel": "Kategorie",
+      "payeeLabel": "Empfänger oder Notiz (optional)",
+      "payeePlaceholder": "z. B. Supermarkt, Kaffee, Miete",
+      "goalNameLabel": "Zielname",
+      "goalNamePlaceholder": "z. B. Notgroschen",
+      "dateLabel": "Datum",
+      "submitAction": "Vorschlag vorbereiten",
+      "cancelAction": "Abbrechen",
+      "privacyBlockedHint": "Blende das Formular ein, um im Privatsphäre-Modus Beträge einzugeben."
+    },
+    "securityScreenHelpHint": "Sie befinden sich auf einer Sicherheitsseite — der lokale Leitfaden hat hier Vorrang.",
+    "commandPlaceholderMasked": "Befehl eingeben (z. B. Ausgabe, Budget, Bericht)…",
+    "showQuickActions": "Aktionen zeigen",
+    "hideQuickActions": "Aktionen ausblenden",
+    "receiptsDisabledMemberNotice": "The Receipts & invoices module is turned off for this workspace. Ask a workspace owner to enable it in Workspace setup.",
+    "enableReceiptsQuickProposal": "Prepare proposal to enable Receipts",
+    "enableReceiptsProposalTitle": "Enable Receipts & invoices module",
+    "enableReceiptsProposalRationale": "Owner requested enabling the Receipts & invoices module to attach and archive receipts in Treso.",
+    "enableReceiptsProposalChatMessage": "I prepared a workspace module proposal below. Confirm it to enable Receipts & invoices."
+  },
+  "tresoPrivacy": {
+    "maskedNotice": "Der Datenschutzmodus blendet Beträge auf diesem Bildschirm aus.",
+    "revealAction": "Beträge einblenden",
+    "hideAction": "Wieder ausblenden",
+    "confirmBlockedHint": "Blende die Beträge auf dieser Karte ein, um den Vorgang zu prüfen und zu bestätigen.",
+    "receiptThumbnailHidden": "Dokumentvorschau im Datenschutzmodus ausgeblendet",
+    "chatMaskedPlaceholder": "Nachricht im Datenschutzmodus ausgeblendet",
+    "chatRevealAction": "Chat einblenden",
+    "chatHideAction": "Chat ausblenden",
+    "attachmentHidden": "Anhang ausgeblendet",
+    "amountPlaceholderNeutral": "Betrag eingeben"
+  },
+  "tresoGuide": {
+    "stripHeading": "Leitfaden für diese Ansicht",
+    "openTopic": "Leitfaden öffnen",
+    "collapseStrip": "Leitfadenleiste einklappen",
+    "expandStrip": "Leitfaden für diese Ansicht anzeigen",
+    "focusedTopicBadge": "Ausgewähltes Thema",
+    "howItWorksButton": "Wie funktioniert das?",
+    "interactiveBadge": "Schritt-für-Schritt-Anleitung",
+    "loopbackCallbackWarning": "Diese URL verweist auf eine lokale Umgebung (localhost/127.0.0.1). Verwende im Produktivbetrieb die öffentliche HTTPS-Adresse deiner Tresorium-Instanz.",
+    "copyFailedManualHint": "Automatisches Kopieren wurde blockiert — markiere den Text oben und kopiere ihn manuell (Ctrl/Cmd+C).",
+    "copyTemplateLabel": "Vorlage zum Kopieren",
+    "copyButton": "Kopieren",
+    "stepsHeadingCount": "{{count}} Einrichtungsschritte",
+    "variantsHeading": "Variante wählen",
+    "statusMeaningsHeading": "Bedeutung der Status",
+    "sectionActiveSignals": "Aktuelle Hinweise",
+    "sectionForScreen": "Für diese Ansicht",
+    "sectionInteractiveGuides": "Schritt-für-Schritt-Anleitungen",
+    "sectionRelated": "Verwandt",
+    "sectionGeneral": "Allgemein",
+    "openInteractiveGuide": "Anleitung öffnen",
+    "hiddenTipsHeading": "Ausgeblendete Tipps ({{count}})",
+    "restoreSingleTip": "Wiederherstellen",
+    "restoreScreenTips": "Für diese Ansicht wiederherstellen",
+    "dragHandleLabel": "Treso-Bereich erweitern oder minimieren",
+    "moduleDisabledTitle": "Dieses Modul ist derzeit deaktiviert",
+    "moduleDisabledBody": "Das Deaktivieren eines optionalen Moduls blendet die Ansicht aus, ohne Daten zu löschen. Sie können es jederzeit wieder aktivieren.",
+    "readOnlyFallbackNote": "Ihre Rolle ist Betrachter (nur Lesen). Der Leitfaden zeigt sichere Hinweise ohne Schreibaktionen."
+  }
+}

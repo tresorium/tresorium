@@ -1,0 +1,58 @@
+{
+  "title": "Emergency Vault & Offline age Recovery",
+  "badge": "Offline .zip.age encryption · Zero passwords",
+  "summary": "Prepare an encrypted map of essential instructions for loved ones using age public-key encryption that decrypts completely offline without Tresorium servers.",
+  "steps": {
+    "add_instructions": {
+      "title": "Document accounts, contacts, and locations (no passwords!)",
+      "body": "List which banks, insurers, and advisors hold your assets and where paper documents live — without writing passwords or PINs."
+    },
+    "recipient_keygen": {
+      "title": "Trusted recipient generates an age keypair",
+      "body": "Run age-keygen offline to produce a keypair. Store the private key file strictly outside Tresorium (for example in a physical safe)."
+    },
+    "verify_public_key": {
+      "title": "Paste only the public key (age1…) in Tresorium",
+      "body": "Add only the public key beginning with age1… to your Emergency Vault recipients — never paste the private key."
+    },
+    "export_bundle": {
+      "title": "Export the encrypted .zip.age bundle",
+      "body": "Confirm re-authentication, download the encrypted .zip.age archive, and hand it to your trusted contact or store it offline."
+    },
+    "offline_drill": {
+      "title": "Run an offline decryption drill",
+      "body": "Every 6–12 months test decrypting the bundle with the command below so you know recovery works smoothly in an emergency."
+    }
+  },
+  "copyBoxes": {
+    "age_keygen_cmd": {
+      "label": "Generate an age keypair (run locally)",
+      "hint": "Store emergency-recipient.key safely offline. Paste only the printed public key (age1…) into Tresorium."
+    },
+    "age_decrypt_cmd": {
+      "label": "Decrypt the recovery bundle offline",
+      "hint": "Works completely offline with zero dependency on Tresorium servers."
+    }
+  },
+  "conditionalWarnings": {
+    "never_store_secrets": {
+      "title": "NEVER store private keys, PINs, or crypto seed phrases here",
+      "body": "Emergency Vault is an instruction map (what exists and who to contact), not a password manager. Never put age private keys, banking passwords, CVV codes, or 12/24-word seed phrases inside."
+    }
+  },
+  "externalLinks": {
+    "age_docs": "Official age encryption documentation"
+  },
+  "caveat": "Reviewing instructions every 6–12 months and practicing decryption once ensures your recovery kit works when it matters.",
+  "primaryCtaLabel": "Jump to emergency bundle export",
+  "keywords": [
+    "emergency",
+    "vault",
+    "age",
+    "age-keygen",
+    "decrypt",
+    "recovery",
+    "offline",
+    "backup"
+  ]
+}

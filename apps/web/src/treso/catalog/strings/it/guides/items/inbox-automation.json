@@ -1,0 +1,78 @@
+{
+  "title": "Automazione Posta in arrivo dal telefono",
+  "badge": "Locale senza IA · Solo alias + token",
+  "summary": "Inoltra gli avvisi di pagamento da Android o iOS direttamente nella coda di revisione della Posta in arrivo di Tresorium. Gli eventi in ingresso attendono la tua conferma prima di entrare nel libro mastro.",
+  "steps": {
+    "enable_module": {
+      "title": "Verifica che il modulo Posta in arrivo sia attivo",
+      "body": "Controlla in Configurazione che il modulo Posta in arrivo sia attivato per lo spazio di lavoro desiderato."
+    },
+    "create_alias": {
+      "title": "Crea un alias conto in Sicurezza",
+      "body": "Nella schermata Sicurezza aggiungi un alias breve e leggibile (es. personal-card) collegato a un conto — il telefono non invia mai IBAN in chiaro né ID interni."
+    },
+    "create_token": {
+      "title": "Genera un token dispositivo a privilegi minimi",
+      "body": "Crea un Personal Access Token dedicato limitato esclusivamente alle scritture in Posta in arrivo e copialo una sola volta direttamente nella tua app di automazione sul telefono."
+    },
+    "configure_device": {
+      "title": "Configura la richiesta HTTP POST sul telefono",
+      "body": "Usa i modelli di intestazioni e corpo JSON qui sotto (con un Idempotency-Key univoco per evento) e scegli la variante della tua app."
+    },
+    "test_event": {
+      "title": "Invia un evento di prova e approvalo in Posta in arrivo",
+      "body": "Invia una piccola notifica di prova, apri Posta in arrivo in Tresorium e approvala o scartala — i tentativi ripetuti con lo stesso Idempotency-Key vengono deduplicati in sicurezza."
+    }
+  },
+  "copyBoxes": {
+    "inbox_json_template": {
+      "label": "Modello payload JSON (senza segreti)",
+      "hint": "Le unità minori negative indicano una spesa (es. -4299 = -42,99). Sostituisci accountAlias con l'alias creato in Sicurezza."
+    },
+    "inbox_headers_template": {
+      "label": "Modello intestazioni HTTP",
+      "hint": "Sostituisci <device-inbox-token> con il tuo PAT solo dentro l'app sul telefono — non incollare mai token attivi in note o chat."
+    }
+  },
+  "variants": {
+    "macrodroid": {
+      "label": "MacroDroid (Android)",
+      "body": "Trigger: notifica ricevuta dall'app bancaria. Azione: richiesta HTTP (POST) con application/json, intestazione Authorization Bearer e un Idempotency-Key costruito da timestamp + importo."
+    },
+    "tasker": {
+      "label": "Tasker (Android)",
+      "body": "Profilo: Event → UI → Notification (app bancaria). Attività: richiesta HTTP POST con il corpo JSON sopra usando variabili locali per importo ed esercente."
+    },
+    "apple_shortcuts": {
+      "label": "Apple Shortcuts (iOS)",
+      "body": "Automazione: transazione Apple Pay (Wallet). Azione: Ottieni contenuto dell'URL con POST, imposta le intestazioni Authorization e Idempotency-Key e passa importo ed esercente."
+    },
+    "custom": {
+      "label": "Script personalizzato / webhook",
+      "body": "Invia un HTTPS POST a /api/v1/inbox sulla tua istanza Tresorium con un'intestazione Idempotency-Key univoca così i tentativi di rete ripetuti non creano mai duplicati."
+    }
+  },
+  "conditionalWarnings": {
+    "no_sensitive_payload": {
+      "title": "Non inviare mai numeri completi di carta o codici SMS",
+      "body": "Includi nel corpo JSON solo importo, valuta, timestamp, esercente e alias. Numeri di carta (PAN), CVV/CVC e codici monouso sono rigorosamente vietati."
+    },
+    "no_aliases": {
+      "title": "Nessun alias conto configurato finora",
+      "body": "Non hai ancora creato un alias in Sicurezza. Aggiungi almeno un alias prima di inviare eventi dal telefono."
+    }
+  },
+  "caveat": "Ogni evento di Posta in arrivo arriva prima in revisione — Tresorium non contabilizza mai notifiche esterne senza la tua approvazione o una regola esplicita.",
+  "primaryCtaLabel": "Vai agli alias in Sicurezza",
+  "keywords": [
+    "posta in arrivo",
+    "macrodroid",
+    "tasker",
+    "apple shortcuts",
+    "shortcuts",
+    "alias",
+    "telefono",
+    "automazione",
+    "token"
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "projects": {
+    "title": "Dự án & sự kiện",
+    "description": "Theo dõi cải tạo nhà nhiều tháng, chuyến đi và dự án đột xuất qua ba loại tiền tệ mà không làm sai lệch dòng tiền sổ cái thực.",
+    "emptyTitle": "Chưa có dự án nào",
+    "emptyDescription": "Tạo ngân sách dự án hoặc chuyến đi để theo dõi chi phí, mốc dự kiến và hoàn tiền theo tiền tệ quyết toán của dự án.",
+    "activeCount": "{{count}} dự án đang hoạt động",
+    "loadingTitle": "Đang tải dự án",
+    "loadingDescription": "Đang đọc ngân sách dự án và phân bổ ba loại tiền tệ của bạn.",
+    "errorTitle": "Không thể tải dự án",
+    "errorDescription": "Đã xảy ra lỗi khi tải dự án. Hãy thử lại.",
+    "createButton": "Dự án mới",
+    "editButton": "Sửa dự án",
+    "addPlannedButton": "Thêm mục dự kiến",
+    "assignTxButton": "Gán vào dự án",
+    "openProjectsButton": "Mở dự án",
+    "showArchived": "Hiện đã lưu trữ",
+    "statuses": {
+      "planned": "Dự kiến",
+      "active": "Đang triển khai",
+      "completed": "Hoàn thành",
+      "archived": "Đã lưu trữ"
+    },
+    "partKinds": {
+      "expense": "Chi phí",
+      "refund": "Hoàn tiền",
+      "planned_expense": "Chi phí dự kiến",
+      "expected_refund": "Hoàn tiền dự kiến"
+    },
+    "kpi": {
+      "budget": "Ngân sách",
+      "spent": "Đã chi",
+      "baseSpent": "Đã chi theo tiền cơ sở",
+      "received": "Hoàn tiền đã nhận",
+      "planned": "Chi phí dự kiến",
+      "expected": "Hoàn tiền dự kiến",
+      "remaining": "Ngân sách còn lại",
+      "estimate": "Chi phí cuối dự tính",
+      "incompleteValue": "Chưa đủ (thiếu tỷ giá FX)"
+    },
+    "flags": {
+      "excludedFromTypical": "Đã loại khỏi chi tiêu tháng thông thường",
+      "includedInTypical": "Đã tính vào chi tiêu tháng thông thường",
+      "linkedAsset": "Đã liên kết tài sản"
+    },
+    "provenance": {
+      "trigger": "Con số này lấy từ đâu?",
+      "period": "Kỳ phân tích: {{from}} – {{to}}",
+      "asOf": "Định giá tính đến: {{day}}",
+      "currency": "Tiền tệ dự án: {{currency}}",
+      "version": "Phiên bản công thức: {{version}}",
+      "sourcesTitle": "Nguồn dữ liệu & tỷ giá FX",
+      "assumptionsTitle": "Giả định",
+      "incompleteTitle": "Dữ liệu tỷ giá FX chưa đầy đủ — không tự điền 0",
+      "incompleteDescription": "Một hoặc nhiều mục dự kiến bằng ngoại tệ thiếu tỷ giá kịch bản hoặc tỷ giá chốt: {{missing}}"
+    },
+    "overruns": {
+      "title": "Hạn mức danh mục & vượt chi",
+      "empty": "Chưa cấu hình hạn mức theo danh mục cho dự án này.",
+      "colCategory": "Danh mục",
+      "colLimit": "Hạn mức",
+      "colSpent": "Chi ròng",
+      "colStatus": "Trạng thái",
+      "overrunBadge": "Vượt {{amount}}",
+      "withinLimitBadge": "Trong hạn mức"
+    },
+    "topExpenses": {
+      "title": "Các khoản chi lớn nhất",
+      "empty": "Chưa có khoản chi thực tế nào được phân bổ cho dự án này.",
+      "colItem": "Mục",
+      "colDate": "Ngày",
+      "colOriginal": "Nguyên tệ",
+      "colProject": "Giá trị dự án",
+      "colBase": "Giá trị cơ sở",
+      "colFx": "Nguồn FX"
+    },
+    "parts": {
+      "title": "Mục dự án & mốc dự kiến",
+      "empty": "Chưa có mục nào được liên kết hoặc lên kế hoạch.",
+      "colKind": "Loại",
+      "colLabel": "Mô tả",
+      "colDate": "Ngày",
+      "colOriginal": "Nguyên tệ",
+      "colProject": "Giá trị dự án",
+      "colFx": "FX / Kịch bản",
+      "colActions": "Thao tác",
+      "removeButton": "Xóa",
+      "scenarioTag": "Kịch bản: {{source}}",
+      "frozenTag": "Cố định: {{source}}",
+      "cachedTag": "Tỷ giá lưu đệm: {{source}}",
+      "filterLabel": "Filter project items",
+      "filterAll": "All",
+      "filterLargest": "Largest expenses",
+      "filterPlanned": "Planned"
+    },
+    "documents": {
+      "title": "Tài liệu dự án",
+      "empty": "Chưa có tài liệu nào đính kèm vào dự án này."
+    },
+    "typical": {
+      "title": "So sánh chi tiêu tháng thông thường",
+      "description": "Các dự án đánh dấu loại trừ được bỏ khỏi mức tiêu dùng thường lệ, mốc dự báo và FIRE mặc định — trong khi dòng tiền lịch sử, số dư và tổng năm giữ nguyên.",
+      "withoutExcluded": "Chi tiêu thường lệ (không gồm dự án loại trừ)",
+      "withProjects": "Tổng chi tiêu (gồm mọi dự án)",
+      "delta": "Chi phí dự án loại trừ trong kỳ"
+    },
+    "form": {
+      "createTitle": "Tạo ngân sách dự án",
+      "editTitle": "Sửa ngân sách dự án",
+      "nameLabel": "Tên dự án",
+      "namePlaceholder": "VD: Chuyến đi Praha hoặc Sửa phòng tắm",
+      "currencyLabel": "Tiền tệ dự án",
+      "budgetLabel": "Tổng ngân sách ({{currency}})",
+      "statusLabel": "Trạng thái",
+      "startsOnLabel": "Ngày bắt đầu (tùy chọn)",
+      "endsOnLabel": "Ngày kết thúc (tùy chọn)",
+      "visibilityLabel": "Phạm vi",
+      "visibilityPrivate": "Riêng tư",
+      "visibilityShared": "Chung",
+      "excludeTypicalLabel": "Loại trừ khỏi chi tiêu tháng thông thường",
+      "excludeTypicalHint": "Loại dự án này khỏi mức chi tiêu trung bình thông thường và nền dự báo mà không đổi dòng tiền lịch sử hay số dư tài khoản.",
+      "saveButton": "Lưu dự án",
+      "saving": "Đang lưu…",
+      "cancelButton": "Hủy",
+      "plannedTitle": "Thêm mục dự kiến hoặc hoàn tiền dự kiến",
+      "plannedKindLabel": "Loại mục",
+      "plannedLabel": "Mô tả",
+      "plannedLabelPlaceholder": "VD: Phần còn lại tiền khách sạn hoặc hoàn cọc vé bay",
+      "plannedDateLabel": "Ngày dự kiến",
+      "plannedCurrencyLabel": "Tiền tệ",
+      "plannedAmountLabel": "Số tiền",
+      "scenarioFxLabel": "Tỷ giá kịch bản sang {{currency}} (tùy chọn, VD: 0.04)",
+      "scenarioFxHint": "Chỉ áp dụng cho mục dự kiến tương lai; không bao giờ đổi chi phí lịch sử.",
+      "addPlannedSubmit": "Thêm mục dự kiến",
+      "quickAssignLabel": "Dự án (tùy chọn)",
+      "quickAssignNone": "Không gắn dự án"
+    },
+    "errors": {
+      "overAllocation": "Phần phân bổ vượt quá số tiền chưa phân bổ còn lại của giao dịch nguồn.",
+      "notFound": "Không tìm thấy dự án hoặc mục nguồn trong phạm vi hiển thị của bạn.",
+      "revisionConflict": "Dự án này đã thay đổi ở thẻ khác. Hãy làm mới và thử lại.",
+      "invalidAmount": "Nhập số tiền hợp lệ cho {{currency}}.",
+      "nameRequired": "Nhập tên dự án.",
+      "quickAssignFailed": "Đã lưu giao dịch, nhưng gán vào dự án thất bại. Hãy gán lại trong mục Dự án.",
+      "generic": "Thao tác thất bại. Vui lòng thử lại."
+    },
+    "fxSources": {
+      "identity": "No FX conversion",
+      "scenarioUser": "Custom rate"
+    }
+  }
+}

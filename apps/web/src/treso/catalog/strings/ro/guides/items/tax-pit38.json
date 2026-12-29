@@ -1,0 +1,59 @@
+{
+  "title": "Raport fiscal de lucru PIT-38 (Polonia)",
+  "badge": "Polonia (PL) · Doar ciornă de lucru",
+  "summary": "Vezi pas cu pas cum potrivește Tresorium loturile închise prin FIFO, convertește valutele la cursurile NBP D-1 și semnalează lipsurile înainte să depui declarația oficială.",
+  "steps": {
+    "year_rules": {
+      "title": "Selectează anul fiscal și verifică potrivirea regulilor",
+      "body": "Confirmă că anul fiscal selectat coincide cu setul de reguli implementat. Dacă apare un avertisment de neconcordanță a regulilor, tratează cifrele doar ca orientative."
+    },
+    "lots_fifo": {
+      "title": "Verifică loturile închise și baza de cost FIFO",
+      "body": "Tresorium potrivește vânzările cu cele mai vechi loturi cumpărate (FIFO) și convertește veniturile și costurile în PLN la cursul oficial NBP din ziua lucrătoare anterioară (D-1)."
+    },
+    "dividends_wht": {
+      "title": "Verifică dividendele din străinătate și WHT",
+      "body": "Confirmă că fiecare dividend străin are înregistrată suma brută și impozitul reținut la sursă (WHT) în moneda plății, ca diferența de impozit datorată în Polonia să se calculeze corect."
+    },
+    "exclusions": {
+      "title": "Confirmă excluderile IKE, IKZE, PPK și OIPE",
+      "body": "Conturile poloneze de pensie scutite de impozit sunt excluse automat din PIT-38. Verifică alocarea portofoliilor pentru ca toate conturile să fie clasificate corect."
+    },
+    "reconcile": {
+      "title": "Reconciliază cu PIT-8C și extrasele brokerului",
+      "body": "Reconciliază întotdeauna totalurile din ciornă cu formularele oficiale PIT-8C sau cu situațiile anuale ale brokerului înainte de depunerea oficială."
+    }
+  },
+  "copyBoxes": {
+    "pit38_checklist": {
+      "label": "Listă de verificare înainte de depunere",
+      "content": "1. Anul fiscal coincide cu regulile implementate în raport\n2. Toate cumpărările și vânzările sunt înregistrate fără goluri\n3. Cursuri NBP D-1 complete pentru valutele străine\n4. Dividendele din străinătate includ WHT reținut\n5. Reconciliat cu PIT-8C / raportul anual al brokerului"
+    }
+  },
+  "conditionalWarnings": {
+    "draft_only": {
+      "title": "Doar ciornă de lucru — nu este declarație oficială",
+      "body": "Tresorium pregătește un rezumat de lucru orientativ, nu o declarație fiscală oficială sau consultanță fiscală. Verifică întotdeauna cifrele cu PIT-8C sau cu un consultant autorizat înainte de depunere."
+    },
+    "rules_mismatch": {
+      "title": "Neconcordanță între anul fiscal și setul de reguli",
+      "body": "Anul fiscal selectat nu corespunde unui set verificat de reguli pentru acel an — verifică manual cotele și plafoanele legale aplicabile."
+    },
+    "incomplete": {
+      "title": "Au fost detectate date sau cursuri NBP lipsă",
+      "body": "Uneia sau mai multor tranzacții le lipsesc cursurile FX sau loturile de achiziție. Completează tranzacțiile lipsă în Investiții sau actualizează cursurile gratuite NBP."
+    }
+  },
+  "caveat": "PIT-38 se aplică specific rezidenței fiscale poloneze (PL) și depinde de înregistrarea completă a tranzacțiilor și dividendelor.",
+  "primaryCtaLabel": "Mergi la starea raportului PIT-38",
+  "keywords": [
+    "pit-38",
+    "pit38",
+    "taxe",
+    "fifo",
+    "nbp",
+    "dividende",
+    "wht",
+    "pit-8c"
+  ]
+}

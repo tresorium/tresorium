@@ -1,0 +1,187 @@
+{
+  "dataHealth": {
+    "title": "Salud de datos",
+    "description": "Continuidad de cobertura de extractos, saldos conciliados, conflictos de importación, documentos incompletos, pares de transferencias, lotes y frescura de valoraciones.",
+    "emptyTitle": "Sin incidencias de salud de datos",
+    "emptyDescription": "Todas las cuentas, extractos, documentos y datos de mercado revisados parecen coherentes en el periodo seleccionado.",
+    "issueCount": "{{count}} elemento(s) por revisar",
+    "loadingTitle": "Comprobando salud de datos",
+    "loadingDescription": "Evaluando cobertura de extractos, saldos, importaciones, documentos y datos de mercado.",
+    "errorTitle": "No se pudo cargar la salud de datos",
+    "errorDescription": "Comprueba tu conexión e intenta actualizar el diagnóstico.",
+    "disabledTitle": "El módulo de Salud de datos está desactivado",
+    "disabledDescription": "Activa el módulo de Salud de datos en Configuración del espacio para controlar cobertura de extractos, conciliación de saldos y brechas de valoración.",
+    "enableModuleAction": "Abrir configuración",
+    "refresh": "Actualizar",
+    "openFullView": "Abrir salud de datos",
+    "noScoreNote": "Solo diagnósticos accionables: sin puntuaciones numéricas opacas.",
+    "period": {
+      "from": "Desde",
+      "to": "Hasta (excluido)",
+      "range": "{{from}} a {{to}}"
+    },
+    "summary": {
+      "coverageStatus": "Cobertura de extractos",
+      "continuityDate": "Datos continuos desde",
+      "statementContinuity": "Extractos continuos desde {{day}}",
+      "continuityUnknown": "Aún no establecida",
+      "affectedReports": "Informes afectados",
+      "noAffectedReports": "Ninguno",
+      "openIssues": "Hallazgos abiertos",
+      "asOf": "Comprobado a {{day}}"
+    },
+    "coverageStatus": {
+      "complete": "Completa",
+      "gapped": "Huecos detectados",
+      "unknown": "Desconocida"
+    },
+    "openingState": {
+      "known": "Saldo inicial conocido",
+      "unknown": "Saldo inicial desconocido"
+    },
+    "categories": {
+      "all": "Todo",
+      "statements": "Extractos",
+      "balances": "Saldos",
+      "imports": "Importaciones",
+      "documents": "Documentos",
+      "transfers": "Transferencias",
+      "lots": "Lotes y base de coste",
+      "market": "Mercado y precios",
+      "modules": "Módulos"
+    },
+    "severity": {
+      "error": "Acción requerida",
+      "warning": "Aviso",
+      "info": "Nota"
+    },
+    "reports": {
+      "accounts": "Cuentas",
+      "cashflow": "Flujo de caja",
+      "budgets": "Presupuestos",
+      "documents": "Documentos",
+      "net_worth": "Patrimonio neto",
+      "tax_pit38": "PIT-38"
+    },
+    "table": {
+      "coverageTitle": "Cobertura de extractos por cuenta",
+      "coverageDescription": "Los rangos de extractos confirmados y aplicados se combinan automáticamente. Se excluyen los lotes revertidos.",
+      "noAccounts": "No hay cuentas activas en esta vista.",
+      "account": "Cuenta",
+      "status": "Cobertura",
+      "opening": "Saldo inicial",
+      "ranges": "Rangos confirmados",
+      "gaps": "Huecos",
+      "completeSince": "Continuo desde",
+      "actions": "Acción",
+      "noRanges": "No declarado",
+      "noGaps": "Ninguno",
+      "importAction": "Importar extracto",
+      "accountAction": "Abrir cuenta",
+      "issuesTitle": "Hallazgos accionables",
+      "issuesDescription": "Cada hallazgo enlaza directamente con la pantalla autorizada donde puede resolverse.",
+      "finding": "Hallazgo",
+      "periodCol": "Periodo",
+      "reportsCol": "Informes afectados",
+      "fixAction": "Revisar y corregir",
+      "openSettings": "Abrir ajustes de módulos",
+      "marketGapsGroupTitle": "{{count}} vacíos de valoración",
+      "marketGapsGroupDesc": "Precios faltantes agrupados para priorizar incidencias críticas del libro.",
+      "expandGroup": "Expandir lista",
+      "collapseGroup": "Contraer",
+      "fixValuations": "Actualizar valoraciones"
+    },
+    "issues": {
+      "STATEMENT_GAP": {
+        "title": "Periodo de extracto faltante",
+        "detail": "Hueco entre extractos confirmados ({{from}} a {{to}}) en la cuenta en {{currency}}."
+      },
+      "STATEMENT_COVERAGE_UNKNOWN": {
+        "title": "Periodo de extracto sin confirmar",
+        "detail": "La cuenta tiene movimientos sin ningún rango de extracto confirmado. Los huecos nunca se adivinan por falta de gastos."
+      },
+      "BALANCE_UNRECONCILED": {
+        "title": "El saldo de cierre no coincide con el extracto",
+        "detail": "A {{asOfDay}}, el saldo contable difiere del saldo al cierre confirmado en el extracto (diferencia {{delta}} {{currency}})."
+      },
+      "OPENING_BALANCE_UNKNOWN": {
+        "title": "Saldo inicial desconocido",
+        "detail": "Define un saldo inicial de referencia conocido (desde {{day}}) para poder verificar los saldos acumulados y el patrimonio neto."
+      },
+      "IMPORT_PARTIAL_ROLLBACK": {
+        "title": "Lote de importación parcialmente revertido",
+        "detail": "El lote tuvo {{reversedCount}} elemento(s) revertido(s) y {{blockedCount}} bloqueado(s); su cobertura de extracto queda invalidada."
+      },
+      "IMPORT_CONFLICT": {
+        "title": "Conflicto de importación sin resolver",
+        "detail": "Se detectaron {{count}} fila(s) en conflicto durante la conciliación de la importación."
+      },
+      "IMPORT_CONFIRMATION_CONFLICT": {
+        "title": "Confirmaciones contables en conflicto",
+        "detail": "La transacción tiene {{count}} registro(s) de confirmación en conflicto entre {{sources}} fuente(s)."
+      },
+      "DOCUMENT_INCOMPLETE": {
+        "title": "Documento incompleto o sin vincular",
+        "detail": "Al documento ({{docType}}) le faltan metadatos obligatorios o una transacción vinculada."
+      },
+      "TRANSFER_PROPOSAL_PENDING": {
+        "title": "Propuesta pendiente de par de transferencia",
+        "detail": "Revisa y confirma o rechaza el par de transferencia interna propuesto."
+      },
+      "TRANSFER_PAIR_INCONSISTENT": {
+        "title": "Par de transferencia inconsistente",
+        "detail": "Las dos patas del par de transferencia vinculado presentan una inconsistencia ({{reason}})."
+      },
+      "LOT_FX_PENDING": {
+        "title": "Tipo de cambio pendiente en lote fiscal",
+        "detail": "La falta de conversión FX oficial para {{symbol}} ({{currency}}) bloquea el cálculo completo de impuestos y base de coste."
+      },
+      "COST_BASIS_GAP": {
+        "title": "Base de coste de adquisición faltante",
+        "detail": "El historial de adquisición o la base de coste está incompleto para {{symbol}} ({{reason}})."
+      },
+      "MARKET_GAP": {
+        "title": "Cotización de mercado o FX faltante",
+        "detail": "Hueco de cotización reportado por {{source}} ({{status}}) para {{instrument}}."
+      },
+      "BYOK_MARKET_GAP": {
+        "title": "Cotización de mercado BYOK faltante",
+        "detail": "El proveedor de cotizaciones BYOK {{source}} informó {{status}} para {{instrument}}."
+      },
+      "VALUATION_STALE": {
+        "title": "Valoración desactualizada respecto a la sesión bursátil",
+        "detail": "La última valoración ({{lastDay}}) es anterior a la sesión de mercado esperada ({{expectedDay}})."
+      },
+      "VALUATION_GAP": {
+        "title": "Hueco de valoración en cálculo patrimonial",
+        "detail": "Falta precio {{gapKind}} para {{instrument}} ({{daysAffected}} día(s))."
+      },
+      "SOURCE_MODULE_DISABLED": {
+        "title": "Diagnósticos adicionales en módulo desactivado",
+        "detail": "Activa el módulo en la configuración del espacio para inspeccionar y resolver hallazgos de esta fuente."
+      }
+    },
+    "inline": {
+      "cleanTitle": "La salud de datos está completa",
+      "cleanContinuity": "Continuo desde {{day}}",
+      "issuesTitle": "{{count}} hallazgo(s) de salud de datos",
+      "unknownCoverage": "Cobertura de extractos aún sin confirmar",
+      "firstAction": "Resolver principal"
+    },
+    "statementPeriod": {
+      "toggleLabel": "Confirmar periodo de cobertura del extracto",
+      "toggleHint": "Solo los periodos confirmados se usan para detectar huecos y conciliar saldos de cierre. Los archivos CSV nunca confirman fechas automáticamente.",
+      "suggestedBadge": "Sugerido por cabecera del extracto",
+      "fromDayLabel": "Fecha de inicio del extracto",
+      "toDayLabel": "Fecha de fin del extracto",
+      "closingBalanceLabel": "Saldo de cierre del extracto (opcional)",
+      "closingBalancePlaceholder": "p. ej., 1250.00",
+      "confirmedSummary": "Cobertura de extracto confirmada: {{fromDay}} – {{toDay}}"
+    },
+    "topAction": {
+      "badge": "Corrección prioritaria"
+    },
+    "emptyFilteredTitle": "No issues in this category",
+    "emptyFilteredDescription": "Switch back to all categories to review the remaining items."
+  }
+}

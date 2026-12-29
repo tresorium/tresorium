@@ -1,0 +1,77 @@
+{
+  "provider": "trading212",
+  "docsUrl": "https://docs.trading212.com/api/section/authentication",
+  "verifiedDate": "2026-12-22",
+  "authMethod": "api",
+  "account": "T212-INVEST",
+  "expectedAccounts": ["T212-INVEST", "T212-ISA"],
+  "expectedFills": 3,
+  "expectedPages": 2,
+  "expectedGaps": 0,
+  "accountInfo": {
+    "id": "T212-INVEST",
+    "currencyCode": "EUR",
+    "accounts": [
+      { "id": "T212-INVEST", "type": "INVEST", "currencyCode": "EUR" },
+      { "id": "T212-ISA", "type": "ISA", "currencyCode": "GBP" },
+      { "id": "T212-CFD", "type": "CFD", "currencyCode": "EUR" }
+    ],
+    "permissions": ["read:history", "read:portfolio"]
+  },
+  "pages": {
+    "page1": {
+      "items": [
+        {
+          "id": "ORD-1001",
+          "ticker": "VWCE_EQ",
+          "type": "BUY",
+          "status": "FILLED",
+          "filledQuantity": "2.0",
+          "filledValue": "220.00",
+          "currency": "EUR",
+          "dateExecuted": "2026-06-10T09:00:00Z",
+          "taxes": []
+        },
+        {
+          "id": "ORD-SHARED",
+          "ticker": "EUNL_EQ",
+          "type": "BUY",
+          "status": "FILLED",
+          "filledQuantity": "1.0",
+          "filledValue": "100.00",
+          "currency": "EUR",
+          "dateExecuted": "2026-06-11T10:00:00Z",
+          "taxes": []
+        }
+      ],
+      "nextPagePath": "/api/v0/equity/history/orders?cursor=p2"
+    },
+    "page2": {
+      "items": [
+        {
+          "id": "ORD-SHARED",
+          "ticker": "EUNL_EQ",
+          "type": "BUY",
+          "status": "FILLED",
+          "filledQuantity": "1.0",
+          "filledValue": "100.00",
+          "currency": "EUR",
+          "dateExecuted": "2026-06-11T10:00:00Z",
+          "taxes": []
+        },
+        {
+          "id": "ORD-1003",
+          "ticker": "CSPX_EQ",
+          "type": "SELL",
+          "status": "FILLED",
+          "filledQuantity": "0.5",
+          "filledValue": "250.00",
+          "currency": "EUR",
+          "dateExecuted": "2026-06-12T11:00:00Z",
+          "taxes": []
+        }
+      ],
+      "nextPagePath": null
+    }
+  }
+}

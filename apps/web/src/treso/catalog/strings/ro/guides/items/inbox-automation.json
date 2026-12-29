@@ -1,0 +1,78 @@
+{
+  "title": "Automatizarea Inbox de pe telefon",
+  "badge": "Local fără AI · Doar alias + token",
+  "summary": "Redirecționează alertele de plată de pe Android sau iOS direct în coada de verificare Inbox din Tresorium. Evenimentele primite așteaptă confirmarea ta înainte să intre în registru.",
+  "steps": {
+    "enable_module": {
+      "title": "Confirmă că modulul Inbox este activat",
+      "body": "Verifică în Configurare spațiu dacă modulul Inbox financiar este pornit pentru spațiul de lucru dorit."
+    },
+    "create_alias": {
+      "title": "Creează un alias de cont în Securitate",
+      "body": "Pe ecranul Securitate adaugă un alias scurt ușor de recunoscut (ex. card-personal) legat de un cont — telefonul nu trimite niciodată IBAN-uri brute sau ID-uri interne."
+    },
+    "create_token": {
+      "title": "Generează un token de dispozitiv cu permisiuni minime",
+      "body": "Creează un token personal de acces (PAT) dedicat strict scrierii în Inbox și copiază-l o singură dată direct în aplicația ta de automatizare de pe telefon."
+    },
+    "configure_device": {
+      "title": "Configurează cererea HTTP POST pe telefon",
+      "body": "Folosește șabloanele de antete și corp JSON de mai jos (cu o cheie Idempotency-Key unică pentru fiecare eveniment) și alege varianta aplicației tale de automatizare."
+    },
+    "test_event": {
+      "title": "Trimite un eveniment de test și aprobă-l în Inbox",
+      "body": "Trimite o notificare mică de test, deschide Inbox în Tresorium și aprobă-o sau respinge-o — reîncercările cu aceeași cheie de idempotență sunt deduplicate automat în siguranță."
+    }
+  },
+  "copyBoxes": {
+    "inbox_json_template": {
+      "label": "Șablon corp JSON (fără secrete)",
+      "hint": "Subdiviziunile monetare negative reprezintă o cheltuială (ex. -4299 = -42,99). Înlocuiește accountAlias cu aliasul creat în Securitate."
+    },
+    "inbox_headers_template": {
+      "label": "Șablon antete HTTP",
+      "hint": "Înlocuiește <device-inbox-token> cu tokenul tău PAT strict în aplicația de pe telefon — nu lipi niciodată tokenuri active în notițe sau chat."
+    }
+  },
+  "variants": {
+    "macrodroid": {
+      "label": "MacroDroid (Android)",
+      "body": "Declanșator: Notificare primită de la aplicația bancară. Acțiune: HTTP Request (POST) cu application/json, antet Authorization Bearer și un Idempotency-Key construit din marcaj temporal + sumă."
+    },
+    "tasker": {
+      "label": "Tasker (Android)",
+      "body": "Profil: Event → UI → Notification (aplicația bancară). Sarcină: HTTP Request POST cu corpul JSON de mai sus, folosind variabile locale pentru sumă și comerciant."
+    },
+    "apple_shortcuts": {
+      "label": "Apple Shortcuts (iOS)",
+      "body": "Automatizare: Tranzacție Apple Pay (Wallet). Acțiune: Obține conținutul URL folosind POST, setează antetele Authorization și Idempotency-Key și transmite suma și comerciantul tranzacției."
+    },
+    "custom": {
+      "label": "Script personalizat / webhook",
+      "body": "Trimite o cerere HTTPS POST către /api/v1/inbox pe instanța ta Tresorium cu un antet Idempotency-Key unic, astfel încât reîncercările de rețea să nu creeze niciodată duplicate."
+    }
+  },
+  "conditionalWarnings": {
+    "no_sensitive_payload": {
+      "title": "Nu trimite niciodată numere complete de card sau coduri SMS",
+      "body": "Include în corpul JSON doar suma, moneda, data/ora, comerciantul și aliasul. Numerele de card (PAN), codurile CVV/CVC și codurile unice de securitate sunt strict interzise."
+    },
+    "no_aliases": {
+      "title": "Nu există încă aliasuri de cont configurate",
+      "body": "Nu ai creat încă un alias de Inbox în Securitate. Adaugă cel puțin un alias înainte să trimiți evenimente de pe telefon."
+    }
+  },
+  "caveat": "Fiecare eveniment din Inbox ajunge mai întâi în coada de verificare — Tresorium nu înregistrează niciodată notificări externe fără aprobarea ta sau o regulă explicită.",
+  "primaryCtaLabel": "Mergi la aliasuri în Securitate",
+  "keywords": [
+    "inbox",
+    "macrodroid",
+    "tasker",
+    "apple shortcuts",
+    "shortcuts",
+    "alias",
+    "telefon",
+    "automatizare",
+    "token"
+  ]
+}

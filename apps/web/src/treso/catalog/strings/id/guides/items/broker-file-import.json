@@ -1,0 +1,54 @@
+{
+  "title": "Impor Riwayat Broker (Kebijakan Berkas Saja)",
+  "badge": "Hanya berkas CSV/XLSX · Tanpa kunci API broker",
+  "summary": "Impor transaksi saham, dividen, dan mutasi kas dari laporan broker tanpa pernah membagikan kata sandi atau kunci API broker.",
+  "steps": {
+    "choose_portfolio": {
+      "title": "Pilih portofolio target dan cakupannya",
+      "body": "Pilih portofolio investasi yang tepat sebelum mengunggah agar rekening broker kena pajak biasa tidak pernah tercampur dengan skema pensiun."
+    },
+    "upload_file": {
+      "title": "Ekspor mutasi dari broker Anda lalu unggah",
+      "body": "Unduh riwayat perdagangan dalam format CSV atau XLSX langsung dari portal broker Anda (mis. IBKR, XTB, Trading 212) lalu unggah ke Tresorium."
+    },
+    "resolve_instruments": {
+      "title": "Periksa instrumen yang cocok (ISIN, ticker, MIC)",
+      "body": "Konfirmasi kode MIC bursa dan mata uang pencatatan setiap efek agar valuasi dan lot pajak terhitung dengan rapi."
+    },
+    "check_cash_fees": {
+      "title": "Periksa biaya, dividen, dan pajak dipotong",
+      "body": "Pastikan komisi, konversi kurs valas, dan pajak dividen (WHT) sudah akurat sebelum menerapkan."
+    },
+    "verify_lots": {
+      "title": "Terapkan dan periksa posisi terbuka",
+      "body": "Bandingkan jumlah lembar saham pada tab Posisi dengan laporan broker Anda — impor yang tumpang tindih akan melewati duplikat dengan aman."
+    }
+  },
+  "copyBoxes": {
+    "broker_checklist": {
+      "label": "Daftar periksa impor berkas broker",
+      "content": "1. Portofolio yang benar dipilih (kena pajak vs pensiun)\n2. Mutasi diekspor sebagai CSV/XLSX langsung dari broker\n3. ISIN, MIC, dan mata uang pencatatan telah diverifikasi\n4. Jumlah posisi akhir cocok dengan laporan broker"
+    }
+  },
+  "conditionalWarnings": {
+    "file_only_policy": {
+      "title": "Kebijakan sengaja berbasis berkas saja (tanpa kunci API broker)",
+      "body": "Tresorium sengaja TIDAK PERNAH meminta kunci API broker, rahasia Flex, atau login perdagangan. Impor berbasis berkas menghilangkan risiko kebocoran kredensial."
+    }
+  },
+  "caveat": "Impor berkas aman diulang kapan saja — jangan pernah membagikan kata sandi broker atau token API perdagangan.",
+  "primaryCtaLabel": "Ke impor berkas broker",
+  "keywords": [
+    "broker",
+    "impor",
+    "berkas",
+    "csv",
+    "xlsx",
+    "ibkr",
+    "xtb",
+    "trading212",
+    "isin",
+    "mic",
+    "portofolio"
+  ]
+}

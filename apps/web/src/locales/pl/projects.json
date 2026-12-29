@@ -1,0 +1,152 @@
+{
+  "projects": {
+    "title": "Projekty i wydarzenia",
+    "description": "Kontroluj wielomiesięczne remonty, wyjazdy i jednorazowe przedsięwzięcia w trzech walutach bez zniekształcania rzeczywistego cashflow.",
+    "emptyTitle": "Brak projektów",
+    "emptyDescription": "Utwórz budżet projektu lub wyjazdu, aby śledzić wydatki, planowane koszty i zwroty w walucie rozliczeniowej.",
+    "activeCount": "Aktywne projekty: {{count}}",
+    "loadingTitle": "Ładowanie projektów",
+    "loadingDescription": "Pobieranie budżetów projektowych i trzywalutowych alokacji.",
+    "errorTitle": "Nie udało się pobrać projektów",
+    "errorDescription": "Wystąpił błąd podczas ładowania projektów. Spróbuj ponownie.",
+    "createButton": "Nowy projekt",
+    "editButton": "Edytuj projekt",
+    "addPlannedButton": "Dodaj pozycję planowaną",
+    "assignTxButton": "Przypisz do projektu",
+    "openProjectsButton": "Otwórz projekty",
+    "showArchived": "Pokaż archiwalne",
+    "statuses": {
+      "planned": "Planowany",
+      "active": "Aktywny",
+      "completed": "Zakończony",
+      "archived": "Archiwalny"
+    },
+    "partKinds": {
+      "expense": "Wydatek",
+      "refund": "Zwrot",
+      "planned_expense": "Wydatek planowany",
+      "expected_refund": "Oczekiwany zwrot"
+    },
+    "kpi": {
+      "budget": "Budżet",
+      "spent": "Wydano",
+      "baseSpent": "Wydano w walucie bazowej",
+      "received": "Zwroty otrzymane",
+      "planned": "Koszty zaplanowane",
+      "expected": "Zwroty oczekiwane",
+      "remaining": "Pozostało z budżetu",
+      "estimate": "Przewidywany koszt końcowy",
+      "incompleteValue": "Niekompletne (brak kursu FX)"
+    },
+    "flags": {
+      "excludedFromTypical": "Pominięty w typowych wydatkach miesięcznych",
+      "includedInTypical": "Uwzględniony w typowych wydatkach miesięcznych",
+      "linkedAsset": "Powiązany z aktywem"
+    },
+    "provenance": {
+      "trigger": "Skąd ten wynik?",
+      "period": "Okres analizy: {{from}} – {{to}}",
+      "asOf": "Stan na dzień: {{day}}",
+      "currency": "Waluta projektu: {{currency}}",
+      "version": "Wersja wzoru: {{version}}",
+      "sourcesTitle": "Źródła danych i kursów FX",
+      "assumptionsTitle": "Założenia obliczeń",
+      "incompleteTitle": "Niekompletne dane kursowe — bez technicznego zera",
+      "incompleteDescription": "Co najmniej jedna planowana pozycja walutowa nie ma kursu scenariuszowego ani fixingu: {{missing}}"
+    },
+    "overruns": {
+      "title": "Limity kategorii i przekroczenia",
+      "empty": "Dla tego projektu nie ustawiono limitów kategorii.",
+      "colCategory": "Kategoria",
+      "colLimit": "Limit",
+      "colSpent": "Wydano netto",
+      "colStatus": "Status",
+      "overrunBadge": "Przekroczenie o {{amount}}",
+      "withinLimitBadge": "W limicie"
+    },
+    "topExpenses": {
+      "title": "Największe pozycje wydatków",
+      "empty": "Do tego projektu nie przypisano jeszcze żadnych wydatków.",
+      "colItem": "Pozycja",
+      "colDate": "Data",
+      "colOriginal": "Oryginał",
+      "colProject": "W walucie projektu",
+      "colBase": "W walucie bazowej",
+      "colFx": "Źródło kursu"
+    },
+    "parts": {
+      "title": "Pozycje projektu i planowane etapy",
+      "empty": "Brak przypisanych lub zaplanowanych pozycji.",
+      "colKind": "Typ",
+      "colLabel": "Opis",
+      "colDate": "Data",
+      "colOriginal": "Oryginał",
+      "colProject": "Wartość projektu",
+      "colFx": "Kurs / Scenariusz",
+      "colActions": "Akcje",
+      "removeButton": "Usuń",
+      "scenarioTag": "Scenariusz: {{source}}",
+      "frozenTag": "Zamrożony: {{source}}",
+      "cachedTag": "Kurs z pamięci: {{source}}",
+      "filterLabel": "Filtruj pozycje projektu",
+      "filterAll": "Wszystkie",
+      "filterLargest": "Największe wydatki",
+      "filterPlanned": "Planowane"
+    },
+    "documents": {
+      "title": "Dokumenty projektu",
+      "empty": "Do tego projektu nie przypięto jeszcze dokumentów."
+    },
+    "typical": {
+      "title": "Porównanie typowych wydatków miesięcznych",
+      "description": "Projekty oznaczone do pominięcia nie zawyżają typowej konsumpcji, bazy prognozy ani domyślnego FIRE — natomiast historyczny cashflow, salda i roczne sumy pozostają prawdziwe.",
+      "withoutExcluded": "Typowe wydatki (bez wyłączonych projektów)",
+      "withProjects": "Łączne wydatki (z projektami)",
+      "delta": "Wyłączone wydatki projektowe w okresie"
+    },
+    "form": {
+      "createTitle": "Nowy budżet projektu",
+      "editTitle": "Edycja budżetu projektu",
+      "nameLabel": "Nazwa projektu",
+      "namePlaceholder": "np. Wyjazd do Pragi lub Remont łazienki",
+      "currencyLabel": "Waluta projektu",
+      "budgetLabel": "Budżet całkowity ({{currency}})",
+      "statusLabel": "Status",
+      "startsOnLabel": "Data rozpoczęcia (opcjonalnie)",
+      "endsOnLabel": "Data zakończenia (opcjonalnie)",
+      "visibilityLabel": "Zakres",
+      "visibilityPrivate": "Prywatny",
+      "visibilityShared": "Wspólny",
+      "excludeTypicalLabel": "Pomiń w typowych wydatkach miesięcznych",
+      "excludeTypicalHint": "Wyłącza ten projekt ze średniej konsumpcji i bazy prognozy bez zmieniania historycznego cashflow i sald kont.",
+      "saveButton": "Zapisz projekt",
+      "saving": "Zapisywanie…",
+      "cancelButton": "Anuluj",
+      "plannedTitle": "Dodaj wydatek planowany lub oczekiwany zwrot",
+      "plannedKindLabel": "Typ pozycji",
+      "plannedLabel": "Opis",
+      "plannedLabelPlaceholder": "np. Dopłata za nocleg lub zwrot kaucji",
+      "plannedDateLabel": "Planowana data",
+      "plannedCurrencyLabel": "Waluta",
+      "plannedAmountLabel": "Kwota",
+      "scenarioFxLabel": "Kurs scenariuszowy do {{currency}} (opcjonalnie, np. 0.04)",
+      "scenarioFxHint": "Dotyczy wyłącznie przyszłych pozycji planowanych; nigdy nie zmienia historycznych wydatków.",
+      "addPlannedSubmit": "Dodaj pozycję planowaną",
+      "quickAssignLabel": "Projekt (opcjonalnie)",
+      "quickAssignNone": "Bez projektu"
+    },
+    "errors": {
+      "overAllocation": "Alokacja przekracza pozostałą nieprzypisaną kwotę źródłowej transakcji.",
+      "notFound": "Projekt lub źródłowy wpis nie został znaleziony w widocznym zakresie.",
+      "revisionConflict": "Projekt został zmieniony w innej karcie. Odśwież i spróbuj ponownie.",
+      "invalidAmount": "Podaj poprawną kwotę w walucie {{currency}}.",
+      "nameRequired": "Podaj nazwę projektu.",
+      "quickAssignFailed": "Transakcja została zapisana, ale przypisanie jej do projektu nie powiodło się. Przypisz ją w widoku Projektów.",
+      "generic": "Operacja nie powiodła się. Spróbuj ponownie."
+    },
+    "fxSources": {
+      "identity": "Bez przewalutowania",
+      "scenarioUser": "Kurs własny"
+    }
+  }
+}

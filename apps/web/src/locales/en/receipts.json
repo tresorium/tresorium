@@ -1,0 +1,320 @@
+{
+  "capture": {
+    "title": "Camera capture & safe document ingest",
+    "subtitle": "Capture a receipt photo or upload JPEG, PNG, WebP, or PDF (max 20 MiB). Images are auto-oriented and re-encoded to WebP with EXIF, GPS, and camera metadata stripped.",
+    "badgeExifStrip": "EXIF & GPS stripped",
+    "badgeMaxSize": "Max 20 MiB · 30 MP",
+    "disabledTitle": "Receipts & invoices module is disabled",
+    "disabledDescription": "Enable the Receipts & invoices module in Workspace setup to capture or upload receipts and invoices.",
+    "enableModuleAction": "Open workspace setup",
+    "privacyWarning": {
+      "title": "Review sensitive data before upload (no automatic OCR or AI)",
+      "body": "Without OCR, Tresorium cannot guarantee detecting card numbers (PAN), CVV/CVC, or other sensitive text inside image pixels or scanned PDFs. Black out sensitive areas below or discard the file before uploading.",
+      "noAutoAi": "AI is never enabled automatically for scanning or inspecting documents without your explicit opt-in consent."
+    },
+    "stage": {
+      "title": "Capture or choose file",
+      "description": "Single-frame JPEG, PNG, WebP, or untrusted PDF attachment. SVG, animated WebP/APNG, and spoofed file extensions are blocked.",
+      "emptyTitle": "No file selected",
+      "emptyHint": "Use your rear camera or pick a JPEG, PNG, WebP, or PDF file up to 20 MiB. Draw black redaction boxes over sensitive areas on images before uploading.",
+      "ephemeralMemoryNote": "Previews live strictly in ephemeral RAM and are cleared immediately on discard, upload, close, workspace switch, logout, or offline."
+    },
+    "actions": {
+      "takePhoto": "Take photo",
+      "chooseFile": "Choose file",
+      "discard": "Discard file",
+      "verifyAndUpload": "Sanitize & verify file",
+      "verifying": "Sanitizing…",
+      "verifyAndUploadPrivate": "Upload as Private",
+      "verifyAndUploadShared": "Upload as Shared"
+    },
+    "redaction": {
+      "hint": "Drag across the image below to permanently cover card numbers, addresses, or personal details with black boxes before upload.",
+      "canvasAria": "Pre-upload image redaction canvas",
+      "countBadge": "{{count}} redaction(s)",
+      "undo": "Undo",
+      "clear": "Clear"
+    },
+    "pdf": {
+      "untrustedNotice": "Untrusted download-only attachment: Tresorium never renders PDFs inline, never executes PDF scripts, and never parses PDFs as bank statements. Discard the file if it contains sensitive card numbers."
+    },
+    "metadata": {
+      "title": "Document details",
+      "description": "Choose document type and optional invoice/bill metadata. Card secrets are strictly blocked.",
+      "docTypeLabel": "Document type",
+      "scopeLabel": "Scope",
+      "notesLabel": "Notes (optional)",
+      "notesPlaceholder": "Short description (never enter full card numbers or CVV)"
+    },
+    "docTypes": {
+      "receipt": "Receipt (household)",
+      "invoice": "Invoice (B2B / VAT)",
+      "bill": "Bill / Utility"
+    },
+    "scopes": {
+      "shared": "Shared (household)",
+      "private": "Private (mine)",
+      "privateHint": "Visible only to you",
+      "sharedHint": "Visible to household members"
+    },
+    "b2b": {
+      "heading": "Optional B2B / VAT fields",
+      "hint": "Stored in nullable columns; kept empty for household receipts.",
+      "taxIdLabel": "Counterparty tax ID (NIP / VAT)",
+      "taxIdPlaceholder": "e.g. PL5261040828",
+      "netLabel": "Net amount ({{currency}})",
+      "vatLabel": "VAT amount ({{currency}})",
+      "vatRateLabel": "VAT rate (%)"
+    },
+    "result": {
+      "title": "Document sanitized and verified",
+      "mime": "Output MIME",
+      "size": "Sanitized size",
+      "dimensions": "Oriented dimensions",
+      "exif": "Metadata",
+      "exifStrippedYes": "EXIF / GPS / ICC stripped",
+      "pdfUntrusted": "Untrusted PDF (download-only)",
+      "sha256": "SHA-256",
+      "memoryCleared": "Original preview and file buffer have been wiped from browser memory.",
+      "openDetails": "Open receipt details"
+    },
+    "errors": {
+      "noFile": "Select or capture a file first.",
+      "empty": "The selected file is empty.",
+      "tooLarge": "File exceeds the 20 MiB maximum size limit.",
+      "unsupportedType": "Unsupported file type. Only single-frame JPEG, PNG, WebP, and PDF are allowed (SVG and GIF are blocked).",
+      "spoofedType": "File extension or MIME type does not match the actual binary file signature.",
+      "animatedNotAllowed": "Animated PNG (APNG) and animated WebP images are not allowed. Upload a single-frame image.",
+      "pixelLimitExceeded": "Image exceeds the 30 megapixel (30 MP) safety limit.",
+      "decodeTimeout": "Image decoding exceeded the safety time limit.",
+      "decodeFailed": "The image could not be decoded safely and may be corrupted.",
+      "invalidPdf": "The PDF file appears malformed or truncated.",
+      "cardSecretForbidden": "Full card numbers (PAN), CVV/CVC, and PIN are strictly forbidden in filenames, tax IDs, and notes.",
+      "invalidB2bAmount": "Enter a valid monetary amount matching currency precision.",
+      "invalidVatRate": "Enter a valid VAT rate between 0 and 100% (up to 2 decimal places).",
+      "moduleDisabled": "Enable the Receipts & invoices module in Workspace setup first.",
+      "forbidden": "Your role or token does not have permission to upload receipts (write:receipts required).",
+      "generic": "Document verification failed. Please try again."
+    },
+    "privacyShortNote": "Processed locally on your server; EXIF/GPS metadata is stripped before storage."
+  },
+  "receipt": {
+    "untitled": "Untitled document",
+    "subtitle": "Match this receipt or invoice to posted transactions, edit N:M link allocations, and split categorized line items without re-debiting account balances.",
+    "backToCapture": "Back to capture",
+    "readOnlyBadge": "Read-only",
+    "moduleDisabledReadonly": "Receipts & invoices module is currently disabled. You can inspect and download existing documents, but editing is locked.",
+    "errorTitle": "Could not load document",
+    "errorDescription": "This document may have been deleted or belongs to a scope you cannot access.",
+    "actions": {
+      "download": "Download verified file",
+      "downloading": "Verifying & downloading…",
+      "saveMetadata": "Save metadata",
+      "runAiOcr": "Run AI OCR draft",
+      "runningAiOcr": "Creating AI draft…",
+      "viewSuggestions": "AI suggestions",
+      "openAiSettings": "Open AI & consent"
+    },
+    "metadata": {
+      "title": "Metadata & warranties",
+      "description": "Edit merchant, date, total, warranties, and notes. Full-text search index updates immediately on save.",
+      "vendorLabel": "Merchant / Vendor",
+      "vendorPlaceholder": "e.g. Grocery Store, Electronics Shop",
+      "dateLabel": "Document date",
+      "totalLabel": "Document total",
+      "currencyLabel": "Currency",
+      "warrantyHeading": "Warranty & statutory guarantee dates",
+      "warrantyUntilLabel": "Manufacturer warranty until",
+      "statutoryWarrantyLabel": "Statutory warranty until"
+    },
+    "matching": {
+      "title": "Transaction matching & links",
+      "description": "Candidates match exact amount and currency ranked by date distance. Nothing is linked until you explicitly confirm.",
+      "suggestionsHeading": "Ranked match candidates",
+      "noAutoLinkBadge": "Zero auto-linking",
+      "noCandidates": "No matching posted transactions found within ±7 days for this amount and currency.",
+      "unnamedTx": "Untitled transaction",
+      "sameDay": "Exact day",
+      "dayDistance": "±{{days}}d",
+      "remainingHint": "Unallocated: {{amount}}",
+      "confirmLink": "Confirm link",
+      "linkedBadge": "Linked",
+      "createNewTx": "New transaction"
+    },
+    "createTx": {
+      "title": "Create & link new expense transaction",
+      "expenseAmountLabel": "Expense amount",
+      "submit": "Post & link transaction"
+    },
+    "links": {
+      "heading": "Linked transactions (N:M allocated)",
+      "allocatedTotal": "Allocated: {{amount}}",
+      "empty": "No transactions linked yet. Confirm a ranked suggestion, pick an existing transaction, or create a new one.",
+      "allocatedLabel": "Allocated amount",
+      "remove": "Remove link",
+      "addExistingLabel": "Select same-scope transaction",
+      "addExistingPlaceholder": "Select transaction to link…",
+      "addButton": "Add link",
+      "saveAtomic": "Save links atomically",
+      "noRedebitNote": "Editing or replacing links runs in a single atomic database transaction and never modifies account balances."
+    },
+    "items": {
+      "title": "Manual receipt line items & splits",
+      "description": "Enter items, discounts, and categories manually. Full net sum is strictly validated before applying splits to the linked transaction.",
+      "netSumBadge": "Items net: {{amount}}",
+      "balancedBadge": "Exact match",
+      "mismatchBadge": "Mismatch: {{delta}}",
+      "empty": "No line items yet. Add items below to track itemized purchases, discounts, and category splits.",
+      "colLabel": "Item label",
+      "labelPlaceholder": "e.g. Organic bread",
+      "colQty": "Qty",
+      "colGross": "Gross",
+      "colDiscount": "Discount",
+      "notesPlaceholder": "Optional item note",
+      "removeRow": "Remove line item",
+      "addRow": "Add line item",
+      "saveItems": "Save items",
+      "applySplits": "Apply items to transaction split",
+      "splitInvariantNote": "Applying receipt items updates transaction category splits via M1-11 split() without re-debiting or altering account balances.",
+      "moreFields": "Discount / asset / notes",
+      "hideMoreFields": "Hide extra fields"
+    },
+    "toasts": {
+      "metadataSaved": "Document metadata and search index saved.",
+      "linksSaved": "Transaction links updated atomically.",
+      "transactionCreated": "New transaction posted and linked.",
+      "itemsSaved": "Receipt line items saved.",
+      "splitsApplied": "Applied {{count}} split line(s) to the linked transaction.",
+      "aiDraftCreated": "AI OCR draft created — review and approve it in AI suggestions before any changes are saved."
+    },
+    "errors": {
+      "itemsSumMismatch": "Receipt items sum does not match the document or linked transaction total (422).",
+      "itemsEmpty": "Add at least one line item before applying splits.",
+      "notLinked": "Link this document to a posted transaction before applying splits.",
+      "multipleLinks": "Document is linked to multiple transactions; use a 1:1 full link before applying receipt item splits.",
+      "categoryRequired": "Assign a category to every receipt line item before applying splits.",
+      "exceedsTransaction": "Allocated links would exceed the transaction's total amount.",
+      "exceedsDocument": "Allocated links would exceed the document's total amount.",
+      "scopeMismatch": "Document, account, category, and transaction must belong to the exact same scope.",
+      "currencyMismatch": "Document currency must match the linked transaction or account currency.",
+      "transferForbidden": "Internal transfer transactions cannot be linked to receipts or invoices.",
+      "cardSecretForbidden": "Full card numbers (PAN), CVV/CVC, and PIN are strictly forbidden.",
+      "moduleDisabled": "Enable the Receipts & invoices module in Workspace setup to make changes.",
+      "accountRequired": "Select an active account in this document's scope.",
+      "itemLabelRequired": "Every receipt line item must have a non-empty label.",
+      "invalidAmount": "Enter a valid decimal amount matching currency precision.",
+      "downloadFailed": "Could not verify and download the encrypted document.",
+      "forbidden": "Your workspace role does not allow modifying receipts.",
+      "aiConsentRequired": "AI receipt OCR is disabled. Enable receipt OCR consent and a provider in AI & consent settings first.",
+      "aiLocalUnavailable": "The local operator AI engine is unavailable or incompatible with strict Responses OCR.",
+      "aiExtractionInvalid": "The AI response failed strict schema or safety validation. Zero changes were saved.",
+      "itemInBasketError": "This receipt item is used in your personal inflation basket. Remove it from the basket before deleting the line.",
+      "resourceInUse": "This receipt item is currently in use and cannot be removed.",
+      "generic": "Operation failed. Please check your inputs and try again."
+    },
+    "unsavedBadge": "Unsaved changes",
+    "backToArchive": "Back to Archive",
+    "tabs": {
+      "summary": "Summary & links",
+      "items": "Items ({{count}})",
+      "metadata": "Metadata & warranty"
+    },
+    "summaryKpi": {
+      "total": "Document total",
+      "date": "Issue date",
+      "links": "Linked transactions",
+      "items": "Line items",
+      "unset": "Not set",
+      "itemsSum": "Items sum:"
+    },
+    "dirtyNavDialog": {
+      "title": "Discard unsaved changes?",
+      "description": "You have unsaved changes on this document. If you leave now, your unsaved edits will be lost.",
+      "stay": "Stay on page",
+      "discard": "Discard and leave"
+    }
+  },
+  "archive": {
+    "title": "Document archive & warranties",
+    "subtitle": "Full-text search across visible vendors, receipt items, notes, and tax IDs. Private documents and counts are never exposed across members.",
+    "readOnlyBadge": "Read-only",
+    "moduleDisabledReadonly": "Receipts & invoices module is currently disabled. You can still search, inspect, and download existing documents, while alert actions are locked.",
+    "enableModuleAction": "Open workspace setup",
+    "errorTitle": "Could not load document archive",
+    "errorDescription": "The server did not return your archive results. Try again.",
+    "actions": {
+      "captureNew": "Capture or upload",
+      "openDocument": "Open details",
+      "download": "Download"
+    },
+    "alerts": {
+      "title": "Warranty & statutory guarantee reminders",
+      "description": "Automatic 30-day and 7-day reminders for manufacturer warranty and statutory guarantee dates. Every link opens the authorized document view.",
+      "checkNow": "Check warranty alerts",
+      "showAcknowledged": "Show acknowledged",
+      "hideAcknowledged": "Hide acknowledged",
+      "loading": "Loading warranty alerts…",
+      "empty": "No active 30-day or 7-day warranty reminders in this view.",
+      "windowBadge": "{{days}}d window",
+      "acknowledgedBadge": "Acknowledged",
+      "acknowledge": "Acknowledge",
+      "acknowledgedToast": "Warranty reminder acknowledged.",
+      "evaluatedToast": "Warranty reminders refreshed ({{count}} new).",
+      "compactEmptyTitle": "No upcoming warranty alerts",
+      "expandToggle": "Show details",
+      "collapseToggle": "Hide"
+    },
+    "warranty": {
+      "kind": {
+        "warranty": "Warranty",
+        "statutory": "Statutory guarantee"
+      },
+      "today": "Expires today",
+      "inDays": "In {{count}}d",
+      "expiredDaysAgo": "Expired {{count}}d ago",
+      "warrantyDateBadge": "Warranty {{date}} ({{remaining}})",
+      "statutoryDateBadge": "Statutory {{date}} ({{remaining}})"
+    },
+    "search": {
+      "title": "Search archive",
+      "description": "Search vendor names, manual receipt line items, notes, filenames, and tax IDs strictly within your active scope view.",
+      "label": "Search documents",
+      "placeholder": "Search vendor, item, note, or tax ID…",
+      "submit": "Search",
+      "clear": "Clear"
+    },
+    "filters": {
+      "docTypeLabel": "Document type",
+      "docTypeAll": "All types",
+      "warrantyLabel": "Warranty status",
+      "warrantyAll": "All warranty states",
+      "warrantyActive": "Active ({{count}})",
+      "warrantyExpiring30": "Expiring in 30d ({{count}})",
+      "warrantyExpiring7": "Expiring in 7d ({{count}})",
+      "warrantyExpired": "Expired ({{count}})",
+      "fromLabel": "Document date from",
+      "toLabel": "Document date to",
+      "reset": "Reset filters"
+    },
+    "results": {
+      "heading": "Documents ({{count}})",
+      "queryActive": "Matching \"{{query}}\"",
+      "emptyTitle": "No documents in this view yet",
+      "emptyDescription": "Capture or upload a receipt, invoice, or bill to start building your searchable encrypted archive.",
+      "noMatchTitle": "No matching documents",
+      "noMatchDescription": "Adjust your search terms, document type, warranty filter, or date range.",
+      "dateLabel": "Date: {{date}}",
+      "taxIdLabel": "Tax ID: {{taxId}}",
+      "itemsCount": "{{count}} line item(s)",
+      "activeAlertsBadge": "{{count}} alert(s)",
+      "limitNotice": "Showing first {{shown}} of {{total}} documents. Refine your search or date filter to narrow results."
+    },
+    "errors": {
+      "invalidDateRange": "End date must be on or after start date.",
+      "moduleDisabled": "Enable Receipts & invoices in Workspace setup to update warranty alerts.",
+      "forbidden": "Your workspace role does not allow updating warranty alerts.",
+      "downloadFailed": "Could not verify and download the encrypted document.",
+      "generic": "Archive operation failed. Please try again."
+    }
+  }
+}

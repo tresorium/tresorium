@@ -1,0 +1,978 @@
+{
+  "aiSettings": {
+    "title": "AI ट्रांसपोर्ट व ऑप्ट-इन सहमति",
+    "subtitle": "AI डिफ़ॉल्ट रूप से बंद है। 3 आसान चरणों में अपनी API कुंजी या लोकल Ollama जोड़ें, चुनें कि AI किन कार्यों में मदद करे, या एक क्लिक में सब कुछ बंद करें।",
+    "errorTitle": "AI सेटिंग्स लोड नहीं हो सकीं",
+    "errorDescription": "सर्वर ने आपकी निजी AI सहमति कॉन्फ़िगरेशन नहीं भेजी। कृपया पुनः प्रयास करें।",
+    "viewerReadOnlyBadge": "केवल-पठनीय दर्शक",
+    "viewerReadOnlyNotice": "आपकी वर्कस्पेस भूमिका केवल-पठनीय है। दर्शक AI गोपनीयता विवरण देख सकते हैं, लेकिन AI ट्रांसपोर्ट सक्षम या API कुंजी सहेज नहीं सकते।",
+    "status": {
+      "disabled": "बंद · शून्य आउटबाउंड ट्रैफ़िक",
+      "cloudByok": "क्लाउड BYOK सक्रिय",
+      "localOperator": "स्थानीय ऑपरेटर इंजन सक्रिय"
+    },
+    "disclosure": {
+      "recipientTitle": "डेटा प्राप्तकर्ता / होस्ट",
+      "recipientNone": "कोई नहीं (AI बंद)",
+      "recipientRemoteHint": "केवल इस प्रदाता से सीधा एन्क्रिप्टेड HTTPS कनेक्शन।",
+      "recipientLocalHint": "सख्ती से सर्वर ऑपरेटर द्वारा कॉन्फ़िगर किया गया। आपकी क्लाउड BYOK कुंजी स्थानीय इंजन को कभी नहीं भेजी जाती।",
+      "recipientDisabledHint": "बंद रहने पर कोई DNS लुकअप या आउटबाउंड AI अनुरोध नहीं किया जाता।",
+      "transmissionTitle": "प्रेषण स्कोप",
+      "activePurposesCount": "4 में से {{count}} उद्देश्यों के लिए ऑप्ट-इन",
+      "transmissionZeroByDefault": "जब तक नीचे ट्रांसपोर्ट मोड और विशिष्ट कार्य सहमति दोनों स्पष्ट रूप से सक्षम न हों, Tresorium से कुछ भी बाहर नहीं जाता।",
+      "costTitle": "प्रदाता लागत नीति",
+      "costCloudByok": "क्लाउड BYOK आपकी अपनी API कुंजी का उपयोग करता है और आपके चुने गए AI प्रदाता द्वारा उनकी टोकन दरों के अनुसार सीधे बिल किया जाता है।",
+      "costLocalOperator": "स्थानीय ऑपरेटर इंजन आपके सर्वर ऑपरेटर द्वारा कॉन्फ़िगर बुनियादी ढांचे पर चलता है और इसमें कोई क्लाउड प्रदाता API बिलिंग नहीं होती।",
+      "previewDraftLabel": "ड्राफ़्ट पूर्वावलोकन (असहेजा)",
+      "savedActiveLabel": "सहेजा गया सक्रिय विन्यास",
+      "currentlySavedSummary": "वर्तमान में सहेजा गया: {{status}} · होस्ट: {{host}} · सहमतियाँ: {{count}}"
+    },
+    "consents": {
+      "heading": "प्रति-उद्देश्य ऑप्ट-इन सहमति",
+      "description": "प्रत्येक उद्देश्य डिफ़ॉल्ट रूप से बंद है और सख्ती से आपके निजी उपयोगकर्ता खाते तक सीमित है। केवल वही कार्य सक्षम करें जो आप स्पष्ट रूप से चाहते हैं।",
+      "lastUpdated": "सहमति प्राथमिकताएं अंतिम बार अपडेट: {{date}}",
+      "receiptOcr": {
+        "title": "रसीद व चालान OCR ड्राफ्ट",
+        "scope": "आपकी समीक्षा के लिए ड्राफ्ट व्यापारी, तिथि, कुल राशि और लाइन आइटम निकालने हेतु केवल चयनित सैनिटाइज़्ड रसीद या चालान फ़ाइल भेजता है।"
+      },
+      "categorySuggestions": {
+        "title": "श्रेणी सुझाव",
+        "scope": "ड्राफ्ट श्रेणियां सुझाने के लिए केवल सैनिटाइज़्ड प्राप्तकर्ता, शीर्षक, राशि और आपकी श्रेणी सूची भेजता है। कार्ड नंबर और क्रेडेंशियल कभी नहीं भेजे जाते।"
+      },
+      "bankPdfPreview": {
+        "title": "बैंक PDF स्टेटमेंट प्रीव्यू",
+        "scope": "मैन्युअल आयात से पहले संपादन-योग्य ड्राफ्ट प्रीव्यू बनाने के लिए चुनी गई पूरी PDF स्टेटमेंट फ़ाइल भेजता है।"
+      },
+      "assistant": {
+        "title": "वित्तीय AI सहायक",
+        "scope": "प्रश्नों का उत्तर देने या TTL-सीमित ड्राफ्ट प्रस्ताव बनाने के लिए केवल आपका स्पष्ट प्रॉम्प्ट और न्यूनतम स्कोप मापदंड भेजता है।"
+      }
+    },
+    "provider": {
+      "heading": "प्रदाता व BYOK कुंजी वॉल्ट",
+      "description": "शून्य आउटबाउंड AI, अपने स्वयं के HTTPS BYOK प्रदाता, या ऑपरेटर-कॉन्फ़िगर स्थानीय इंजन में से चुनें।",
+      "modeLabel": "ट्रांसपोर्ट मोड",
+      "modes": {
+        "disabled": "बंद — शून्य आउटबाउंड AI ट्रैफ़िक",
+        "cloudByok": "क्लाउड BYOK — आपका अपना HTTPS प्रदाता व API कुंजी",
+        "localOperatorAvailable": "स्थानीय ऑपरेटर इंजन ({{host}})",
+        "localOperatorUnavailable": "स्थानीय ऑपरेटर इंजन (सर्वर ऑपरेटर द्वारा कॉन्फ़िगर नहीं)"
+      },
+      "localOperatorNotice": "स्थानीय AI इंजन ऑरिजिन सख्ती से सर्वर ऑपरेटर (TRESORIUM_LOCAL_AI_ORIGIN) द्वारा कॉन्फ़िगर किए जाते हैं और अंतिम उपयोगकर्ता द्वारा नहीं दिए जा सकते।",
+      "cloudProviderLabel": "क्लाउड प्रदाता फ़ॉर्मेट",
+      "cloudProviders": {
+        "openai": "OpenAI (https://api.openai.com/v1)",
+        "openaiCompatible": "OpenAI-संगत HTTPS होस्ट"
+      },
+      "modelLabel": "रिमोट मॉडल नाम",
+      "modelPlaceholder": "उदा. gpt-4.1-mini",
+      "baseUrlLabel": "रिमोट HTTPS बेस URL",
+      "baseUrlHint": "केवल HTTPS, पोर्ट 443 पर सार्वजनिक DNS होस्टनाम, कोई कच्चा IP पता नहीं, URL में कोई क्रेडेंशियल नहीं और कोई रीडायरेक्ट नहीं।",
+      "apiKeyLabel": "आपकी API कुंजी",
+      "apiKeyStored": "कुंजी सील है ({{hint}})",
+      "apiKeyNotSet": "कोई कुंजी सहेजी नहीं",
+      "apiKeyPlaceholder": "अपनी प्रदाता API कुंजी पेस्ट करें…",
+      "apiKeyReplacePlaceholder": "सील की गई कुंजी बदलने के लिए नई कुंजी दर्ज करें…",
+      "removeKey": "कुंजी हटाएं",
+      "removingKey": "हटाई जा रही है…",
+      "apiKeySecurityHint": "आपकी कुंजी आपके निजी स्कोप DEK के तहत AES-256-GCM से एन्क्रिप्ट होती है, API उत्तर या निर्यात में कभी वापस नहीं आती और सहेजते ही ब्राउज़र मेमोरी से मिट जाती है।",
+      "localConfiguredTitle": "ऑपरेटर स्थानीय इंजन तैयार: {{host}}",
+      "localUnconfiguredTitle": "स्थानीय ऑपरेटर इंजन कॉन्फ़िगर नहीं है",
+      "localNoCloudKeyHint": "स्थानीय ऑपरेटर इंजन को कॉल करते समय Tresorium सभी क्लाउड Authorization हेडर हटा देता है।",
+      "localModelLabel": "स्थानीय मॉडल नाम",
+      "localModelPlaceholder": "उदा. llama3.2-vision"
+    },
+    "actions": {
+      "save": "AI सेटिंग्स सहेजें",
+      "discardDraft": "ड्राफ़्ट छोड़ें"
+    },
+    "revoke": {
+      "heading": "सभी AI सहमति निरस्त करें",
+      "description": "एक क्लिक में सभी चार AI उद्देश्य तुरंत बंद करें और AI ट्रांसपोर्ट निष्क्रिय करें।",
+      "wipeKeyLabel": "मेरी सहेजी गई BYOK API कुंजी भी स्थायी रूप से हटाएं",
+      "guarantee": "तुरंत प्रभावी होता है — निरस्त करने के बाद शून्य आउटबाउंड AI अनुरोध अनुमत हैं।",
+      "button": "सभी AI सहमति निरस्त करें",
+      "revoking": "निरस्त हो रहा है…"
+    },
+    "notices": {
+      "saved": "AI सेटिंग्स और निजी सहमति प्राथमिकताएं सहेजी गईं।",
+      "keyRemoved": "सील की गई BYOK API कुंजी स्थायी रूप से हटाई गई।",
+      "consentRevoked": "सभी AI सहमतियां निरस्त हुईं और AI ट्रांसपोर्ट बंद किया गया।"
+    },
+    "errors": {
+      "urlForbidden": "रिमोट बेस URL पोर्ट 443 पर क्रेडेंशियल, IP लिटरल या स्थानीय पतों के बिना मान्य सार्वजनिक HTTPS होस्टनाम होना चाहिए।",
+      "localUnconfigured": "सर्वर ऑपरेटर ने इस इंस्टेंस पर स्थानीय AI इंजन कॉन्फ़िगर नहीं किया है।",
+      "cardSecretForbidden": "सेटिंग्स फ़ील्ड में कार्ड नंबर (PAN), CVV/CVC या PIN मान सख्त वर्जित हैं।",
+      "revisionConflict": "आपकी सेटिंग्स किसी अन्य टैब में बदल गईं। रीफ़्रेश करें और पुनः प्रयास करें।",
+      "forbidden": "आपकी वर्कस्पेस भूमिका AI सेटिंग्स बदलने की अनुमति नहीं देती।",
+      "keyTooShort": "BYOK API कुंजी कम से कम 8 अक्षरों की होनी चाहिए।",
+      "generic": "AI सेटिंग्स अपडेट नहीं हो सकीं। कृपया पुनः प्रयास करें।",
+      "keyRotationRequired": "किसी दूसरे प्रदाता या सर्वर पर बदलने के लिए उसी सेव में नई API कुंजी दर्ज करना आवश्यक है।",
+      "capabilityUnsupported": "सक्रिय प्रदाता या कनेक्शन फ़ॉर्मेट इस दस्तावेज़ प्रकार (जैसे पूर्ण PDF बैंक स्टेटमेंट) का समर्थन नहीं करता।"
+    },
+    "steps": {
+      "step1Title": "चरण 1 · अपना AI प्रदाता चुनें",
+      "step1Desc": "Tresorium बिना AI के 100% काम करता है। अपनी कुंजी के साथ क्लाउड प्रदाता, लोकल Ollama चुनें या AI बंद रखें।",
+      "step2Title": "चरण 2 · कुंजी, मॉडल और कनेक्शन",
+      "step2Desc": "अपनी API कुंजी दर्ज करें और मॉडल चुनें। आपकी कुंजी सुरक्षित रूप से संग्रहीत होती है और दोबारा नहीं दिखाई जाती।",
+      "step3Title": "चरण 3 · चुनें कि AI किन कामों में मदद करे",
+      "step3Desc": "हर कार्य के लिए अलग सहमति है। AI हमेशा पहले आपकी समीक्षा के लिए ड्राफ़्ट बनाता है।",
+      "step2LocalTitle": "2. स्थानीय इंजन स्थिति (क्लाउड कुंजी आवश्यक नहीं)",
+      "step2LocalDesc": "यह मोड एडमिन द्वारा सेट किए गए स्थानीय ऑपरेटर का उपयोग करता है — बाहरी API कुंजी की आवश्यकता नहीं है।"
+    },
+    "cards": {
+      "disabledTitle": "AI बंद",
+      "disabledDesc": "कोई बाहरी अनुरोध नहीं। Tresorium पूरी तरह AI के बिना रहता है।",
+      "anthropicTitle": "Anthropic Claude",
+      "anthropicDesc": "मजबूत वित्तीय विश्लेषण, रसीद OCR और पूर्ण PDF स्टेटमेंट प्रीव्यू।",
+      "openaiTitle": "OpenAI ChatGPT",
+      "openaiDesc": "तेज़ सहायक, रसीद पढ़ना और PDF बैंक स्टेटमेंट प्रीव्यू।",
+      "geminiTitle": "Google Gemini",
+      "geminiDesc": "रसीद OCR और नेटिव PDF सपोर्ट के साथ तेज़ व किफ़ायती मॉडल।",
+      "openaiCompatibleTitle": "OpenRouter / कस्टम सर्वर",
+      "openaiCompatibleDesc": "OpenRouter, Groq या Mistral जैसा कोई भी संगत HTTPS सर्वर।",
+      "localOperatorTitle": "लोकल Ollama",
+      "localOperatorDesc": "आपके सर्वर एडमिन द्वारा सेट किया गया निजी इंजन, बिना टोकन शुल्क।",
+      "selectedBadge": "चयनित",
+      "pinnedHostBadge": "आधिकारिक पता: {{host}}",
+      "unavailableBadge": "कॉन्फ़िगर नहीं",
+      "pdfSupportedTag": "रसीद + PDF",
+      "imageOnlyTag": "रसीद (छवियाँ)"
+    },
+    "protocol": {
+      "label": "कनेक्शन फ़ॉर्मेट",
+      "chatCompletions": "मानक चैट (OpenRouter / Groq / Mistral)",
+      "responses": "OpenAI Responses (PDF स्टेटमेंट भी समर्थित)",
+      "hint": "OpenRouter जैसे अधिकांश प्रदाता मानक चैट फ़ॉर्मेट उपयोग करते हैं।",
+      "suggestedModels": "सुझाए गए मॉडल:"
+    },
+    "recipientChange": {
+      "title": "आप AI डेटा प्राप्तकर्ता बदल रहे हैं",
+      "description": "आप {{from}} से {{to}} पर जा रहे हैं। सुरक्षा के लिए नए प्रदाता की नई API कुंजी पेस्ट करें और सहमति की पुष्टि करें।",
+      "confirmLabel": "मैं इस नई कुंजी के साथ चुने गए कार्य {{host}} पर भेजने की पुष्टि करता हूँ",
+      "freshKeyRequiredHint": "बदलाव सहेजने के लिए ऊपर {{host}} की नई API कुंजी पेस्ट करें।"
+    },
+    "capabilities": {
+      "bankPdfUnsupportedBadge": "इस फ़ॉर्मेट में उपलब्ध नहीं",
+      "bankPdfUnsupportedNote": "यह फ़ॉर्मेट सहायक, श्रेणी सुझाव और रसीद छवियों का समर्थन करता है, लेकिन पूर्ण PDF स्टेटमेंट नहीं पढ़ता। PDF के लिए Anthropic Claude, OpenAI या Google Gemini चुनें।"
+    },
+    "disabledCardHint": "AI अभी बंद है। AI सक्षम करने के लिए चरण 1 में प्रदाता चुनें या बिना AI के रहने के लिए सहेजें।",
+    "techNote": {
+      "summary": "सुरक्षा और गोपनीयता के तकनीकी विवरण",
+      "encryption": "आपकी API कुंजी आपके निजी वॉल्ट की के तहत AES-256-GCM से एन्क्रिप्ट होती है, बैकअप व लॉग से बाहर रहती है और सहेजने के तुरंत बाद ब्राउज़र मेमोरी से साफ़ हो जाती है।",
+      "network": "क्लाउड अनुरोध केवल पोर्ट 443 पर पिन किए गए DNS, TLS/SNI सत्यापन, निजी IP व रीडायरेक्ट अवरोध और बिना प्रॉक्सी के HTTPS का उपयोग करते हैं।"
+    },
+    "unsavedBannerTitle": "आपके पास सहेजे न गए ड्राफ़्ट बदलाव हैं",
+    "unsavedBannerDesc": "सहेजें पर क्लिक करने तक सक्रिय सेटिंग्स नहीं बदलेंगी।"
+  },
+  "suggestions": {
+    "title": "AI सुझाव व समीक्षा कतार",
+    "subtitle": "प्रत्येक AI निष्कर्षण तब तक लंबित ड्राफ्ट रहता है जब तक आप उसकी समीक्षा, संपादन और स्पष्ट स्वीकृति न दें। निर्धारित M1 नियम हमेशा शून्य AI कॉल के साथ पहले चलते हैं।",
+    "humanInLoopBadge": "AI ड्राफ्ट · मानवीय स्वीकृति आवश्यक",
+    "readOnlyBadge": "केवल-पठनीय",
+    "errorTitle": "AI सुझाव लोड नहीं हो सके",
+    "errorDescription": "कृपया अपने वर्कस्पेस की AI सुझाव कतार पुनः लोड करने का प्रयास करें।",
+    "emptyTitle": "इन फ़िल्टर से कोई AI ड्राफ्ट मेल नहीं खाता",
+    "emptyDescription": "जब आपकी निजी AI सहमति चालू हो, तो रसीद से वैकल्पिक AI OCR ड्राफ्ट चलाएं या श्रेणी सुझाव का अनुरोध करें।",
+    "modulePartialNotice": "एक या अधिक वैकल्पिक मॉड्यूल (रसीदें व चालान या AI सहायक) बंद हैं। आप ड्राफ्ट देख सकते हैं, जबकि बंद मॉड्यूल के लिए स्वीकृति लॉक है।",
+    "untitledReceipt": "रसीद OCR ड्राफ्ट",
+    "bankPdfTitle": "बैंक PDF स्टेटमेंट प्रीव्यू ({{count}} पंक्तियां)",
+    "expiresAt": "समाप्ति: {{date}}",
+    "optInBanner": {
+      "offTitle": "AI सुझाव डिफ़ॉल्ट रूप से बंद हैं (शून्य आउटबाउंड ट्रैफ़िक)",
+      "offDescription": "Tresorium 100% बिना AI के काम करता है। ड्राफ्ट बनाने के लिए प्रति-उद्देश्य ऑप्ट-इन सहमति सक्षम करें और अपना BYOK प्रदाता या स्थानीय ऑपरेटर इंजन कॉन्फ़िगर करें।",
+      "configureCta": "AI व सहमति कॉन्फ़िगर करें",
+      "activeLabel": "निजी AI ऑप्ट-इन:",
+      "on": "चालू",
+      "off": "बंद",
+      "partialOffTitle": "स्वचालित दस्तावेज़ और श्रेणी सुझाव बंद हैं",
+      "partialOffDescription": "AI चैट सक्रिय है, जबकि रसीद OCR, श्रेणी सुझाव और PDF स्टेटमेंट पूर्वावलोकन के लिए सहमतियां बंद हैं। इस कतार में ड्राफ्ट बनाने के लिए AI व सहमति सेटिंग्स में वांछित सहमतियां चालू करें।"
+    },
+    "badges": {
+      "aiDraftRequiresApproval": "AI सुझाव (ड्राफ्ट — स्वीकृति आवश्यक)"
+    },
+    "kinds": {
+      "receipt_ocr": "रसीद OCR",
+      "category_suggestion": "श्रेणी सुझाव",
+      "bank_pdf_preview": "बैंक PDF प्रीव्यू"
+    },
+    "kindDescriptions": {
+      "receipt_ocr": "दस्तावेज़ में सहेजने से पहले व्यापारी, तिथि, कुल राशि और लाइन आइटम संपादित करें। कुछ भी स्वतः लिंक या दर्ज नहीं होता।",
+      "category_suggestion": "केवल तब सुझाया गया जब कोई निर्धारित नियम मेल न खाया हो। स्वीकृत करने से पहले उसी स्कोप की श्रेणी चुनें या पुष्टि करें।",
+      "bank_pdf_preview": "PDF बैंक स्टेटमेंट से निकाली गई संपादन-योग्य प्रीव्यू पंक्तियां। स्वीकृत करने से केवल प्रीव्यू पंक्तियां पुष्ट होती हैं और कभी स्वतः लेन-देन दर्ज नहीं होते।"
+    },
+    "statuses": {
+      "pending": "समीक्षा लंबित",
+      "approved": "स्वीकृत",
+      "rejected": "अस्वीकृत",
+      "expired": "समाप्त"
+    },
+    "providers": {
+      "cloud_byok": "क्लाउड BYOK",
+      "local_operator": "स्थानीय ऑपरेटर"
+    },
+    "filters": {
+      "statusLabel": "ड्राफ्ट स्थिति",
+      "allStatuses": "सभी स्थितियां",
+      "kindLabel": "सुझाव प्रकार",
+      "allKinds": "सभी प्रकार",
+      "documentScoped": "दस्तावेज़ द्वारा फ़िल्टर",
+      "clearDocument": "सभी दस्तावेज़ दिखाएं"
+    },
+    "receipt": {
+      "vendorLabel": "व्यापारी / विक्रेता",
+      "vendorPlaceholder": "उदा. फ़ार्मेसी, किराना स्टोर",
+      "dayLabel": "रसीद तिथि",
+      "totalLabel": "कुल राशि",
+      "currencyLabel": "मुद्रा",
+      "itemsHeading": "निकाले गए लाइन आइटम ({{count}})",
+      "addItem": "आइटम जोड़ें",
+      "noItems": "कोई लाइन आइटम नहीं निकला। आप केवल मेटाडेटा स्वीकृत कर सकते हैं या मैन्युअल रूप से आइटम जोड़ सकते हैं।",
+      "itemLabel": "आइटम नाम",
+      "itemAmount": "राशि",
+      "itemCategory": "श्रेणी",
+      "noCategory": "कोई श्रेणी नहीं",
+      "removeItem": "आइटम हटाएं",
+      "sumMismatchHint": "सहेजने से पहले लाइन आइटम का योग ({{itemsSum}}) रसीद की कुल राशि से मेल खाना चाहिए।",
+      "suggestedHints": "{{count}} मेल खाने वाले दर्ज लेन-देन उम्मीदवार मिले (केवल-पठनीय संकेत)।",
+      "suggestedHintsNote": "उम्मीदवार कभी स्वतः लिंक नहीं होते — रसीद विवरण पृष्ठ पर उनकी समीक्षा करें और स्पष्ट रूप से लिंक करें।",
+      "applySplitsLabel": "लिंक किए गए लेन-देन पर लाइन आइटम को विभाजन के रूप में भी लागू करें (खाता बैलेंस बदले बिना)"
+    },
+    "category": {
+      "rationaleLabel": "मॉडल का तर्क",
+      "selectLabel": "स्वीकृति पर असाइन करने हेतु श्रेणी"
+    },
+    "bankPdf": {
+      "noAutoPostNote": "स्वीकृत करने से मैन्युअल आयात के लिए ये संपादन-योग्य प्रीव्यू पंक्तियां पुष्ट होती हैं — कोई भी लेजर लेन-देन स्वतः दर्ज नहीं होता।",
+      "emptyRows": "कोई स्टेटमेंट पंक्ति नहीं निकली।",
+      "bookedOn": "बुकिंग तिथि",
+      "amount": "राशि",
+      "payee": "प्राप्तकर्ता",
+      "memo": "विवरण / शीर्षक",
+      "removeRow": "पंक्ति हटाएं",
+      "openImport": "स्टेटमेंट आयात खोलें"
+    },
+    "actions": {
+      "refresh": "रीफ़्रेश करें",
+      "openAiSettings": "AI व सहमति",
+      "openSetup": "वर्कस्पेस सेटअप",
+      "openDocument": "दस्तावेज़ खोलें",
+      "reject": "ड्राफ्ट अस्वीकार करें",
+      "approveAndSave": "स्वीकृत करें व सहेजें",
+      "saving": "सहेजा जा रहा है…",
+      "openAssistantQueue": "Treso क्रियाएं",
+      "showAllDrafts": "सभी स्थितियां दिखाएं",
+      "addReceiptCta": "रसीद जोड़ें",
+      "openTransactionsCta": "लेन-देन खोलें"
+    },
+    "notices": {
+      "approved": "AI ड्राफ्ट स्वीकृत हुआ और परिवर्तन सहेजे गए।",
+      "bankPdfApproved": "मैन्युअल आयात के लिए बैंक PDF प्रीव्यू पंक्तियां स्वीकृत की गईं (शून्य लेन-देन स्वतः दर्ज हुए)।",
+      "rejected": "आपके डेटा में बिना किसी बदलाव के AI ड्राफ्ट अस्वीकार किया गया।"
+    },
+    "errors": {
+      "cardSecretForbidden": "कार्ड नंबर (PAN), CVV/CVC और PIN सख्त वर्जित हैं।",
+      "draftExpired": "यह AI ड्राफ्ट समाप्त हो चुका है। यदि आवश्यक हो तो नया ड्राफ्ट बनाएं।",
+      "alreadyDecided": "यह AI ड्राफ्ट पहले ही स्वीकृत या अस्वीकृत किया जा चुका है।",
+      "settlementManaged": "निपटान-प्रबंधित दस्तावेज़ AI OCR ड्राफ्ट द्वारा नहीं बदले जा सकते।",
+      "splitCategoryConflict": "इस लेन-देन में पहले से विभाजन हैं और इसे एकल श्रेणी नहीं दी जा सकती।",
+      "transferCategoryForbidden": "पुष्ट आंतरिक ट्रांसफ़र को कोई श्रेणी नहीं दी जा सकती।",
+      "moduleDisabled": "इस ड्राफ्ट को स्वीकृत करने से पहले वर्कस्पेस सेटअप में आवश्यक मॉड्यूल सक्षम करें।",
+      "invalidDraft": "ड्राफ्ट मान सख्त सत्यापन में विफल रहे (योग, तिथियां और श्रेणियां जांचें)।",
+      "invalidCategory": "बिल्कुल उसी स्कोप की एक सक्रिय श्रेणी चुनें।",
+      "itemLabelRequired": "प्रत्येक रसीद आइटम का गैर-रिक्त नाम होना चाहिए।",
+      "invalidAmount": "मुद्रा सटीकता के अनुरूप मान्य दशमलव राशि दर्ज करें।",
+      "sumMismatch": "स्वीकृति से पहले लाइन आइटम का योग रसीद के कुल के बराबर होना चाहिए।",
+      "forbidden": "आपकी वर्कस्पेस भूमिका AI ड्राफ्ट स्वीकृत या अस्वीकृत करने की अनुमति नहीं देती।",
+      "generic": "यह AI ड्राफ्ट संसाधित नहीं हो सका। कृपया अपनी प्रविष्टियां जांचें और पुनः प्रयास करें।"
+    },
+    "emptyQueueTitle": "सुझाव कतार खाली है"
+  },
+  "assistant": {
+    "loadErrorTitle": "सहायक वर्कस्पेस लोड नहीं हो सका",
+    "loadErrorDescription": "कृपया अपना कनेक्शन जांचें और पुनः प्रयास करें।",
+    "retry": "पुनः प्रयास करें",
+    "eyebrow": "केवल-पठनीय टूल · 1-क्लिक प्रस्ताव · अंतर्निहित MCP",
+    "title": "AI सहायक व ओपन स्किल्स",
+    "subtitle": "अपने सक्रिय दृश्य में सटीक लघु-इकाई गणनाओं पर आधारित प्रश्न पूछें। सहायक सीधे खातों, लेन-देन, बजट, नियमों या लक्ष्यों को बदल नहीं सकता।",
+    "viewBadge": "सक्रिय दृश्य: {{view}}",
+    "moduleDisabledTitle": "AI सहायक मॉड्यूल बंद है",
+    "moduleDisabledDescription": "प्रश्न पूछने, प्रस्ताव जांचने या बाहरी MCP क्लाइंट कनेक्ट करने के लिए वर्कस्पेस सेटअप में AI सहायक व MCP मॉड्यूल सक्षम करें। बंद रहने पर शून्य AI अनुरोध भेजे जाते हैं।",
+    "openSetup": "वर्कस्पेस सेटअप खोलें",
+    "optInRequiredTitle": "AI सहायक के लिए आपकी स्पष्ट ऑप्ट-इन सहमति आवश्यक है",
+    "optInRequiredDescription": "जब तक आप प्रदाता (BYOK क्लाउड या स्थानीय ऑपरेटर Ollama) न चुनें और AI व सहमति सेटिंग्स में AI सहायक सहमति चालू न करें, AI कॉल पूरी तरह बंद रहते हैं। कोई अनुरोध नहीं भेजा गया।",
+    "localUnavailableTitle": "इस सर्वर पर स्थानीय AI इंजन कॉन्फ़िगर नहीं है",
+    "localUnavailableDescription": "आपकी प्रोफ़ाइल स्थानीय ऑपरेटर इंजन पर सेट है, जो अभी अनुपलब्ध है। Tresorium कभी चुपचाप क्लाउड API पर स्विच नहीं करता — प्रदाता बदलें या अपने सर्वर ऑपरेटर से पूछें।",
+    "openAiSettings": "AI व सहमति सेटिंग्स खोलें",
+    "providerBadgeLocal": "स्थानीय ऑपरेटर · {{model}}",
+    "providerBadgeCloud": "क्लाउड BYOK · {{model}}",
+    "providerBadgeOff": "AI बंद",
+    "skillsTitle": "ओपन Agent Skills (SKILL.md)",
+    "skillsDescription": "Tresorium के साथ शामिल जांचने योग्य विश्लेषणात्मक प्लेबुक। प्रत्येक स्किल शून्य बाहरी कॉल के साथ केवल अनुमोदित निर्धारित टूल का उपयोग करती है।",
+    "skillGeneral": "सामान्य प्रश्न",
+    "skillGeneralDescription": "इस वर्कस्पेस के लिए सक्षम {{count}} तक निर्धारित केवल-पठनीय वित्तीय टूल का उपयोग करके बेझिझक पूछें।",
+    "skillToolsLabel": "अनुमत टूल",
+    "skillSelectedBadge": "चयनित",
+    "skillCatalog": {
+      "subscription-audit": {
+        "title": "सदस्यता ऑडिट",
+        "description": "भुगतान माध्यम के अनुसार सक्रिय आवर्ती सदस्यताओं का ऑडिट करें, वार्षिक लागत मापें और वैकल्पिक बजट या नियम प्रस्ताव तैयार करें।"
+      },
+      "monthly-review": {
+        "title": "मासिक समीक्षा",
+        "description": "वैकल्पिक ड्राफ्ट नियम या बजट प्रस्तावों के साथ मासिक आय, खर्च, श्रेणी विवरण, बजट प्रगति और मिलान रसीदों का सारांश दें।"
+      },
+      "lifestyle-creep": {
+        "title": "जीवनशैली खर्च वृद्धि जांच",
+        "description": "हालिया अवधि के खर्च की पिछली आधाररेखा से तुलना करें, आवर्ती सदस्यता वृद्धि व बजट दबाव जांचें और सीमा या बचत प्रस्ताव तैयार करें।"
+      },
+      "big-purchase": {
+        "title": "बड़ी खरीद सिमुलेटर",
+        "description": "निर्धारित नकदी प्रवाह पूर्वानुमान पर किसी नियोजित बड़ी खरीद का सिमुलेशन करें और वैकल्पिक रूप से बचत लक्ष्य लिफ़ाफ़े का प्रस्ताव दें।"
+      },
+      "debt-payoff": {
+        "title": "कर्ज भुगतान योजनाकार",
+        "description": "दृश्यमान ऋणों में मुक्त किस्तों के स्वचालित रोलओवर के साथ एवलांच बनाम स्नोबॉल कर्ज भुगतान शेड्यूल की तुलना करें।"
+      },
+      "pl-ike-ikze-year-end": {
+        "title": "PL IKE / IKZE वर्षांत सीमा जांच",
+        "description": "केवल-पठनीय टूल से शेष पोलिश IKE, IKZE, OIPE, PPE और PPK वार्षिक योगदान सीमाओं का मूल्यांकन करें और ड्राफ्ट PIT-38 कर स्थिति जांचें।"
+      },
+      "pl-mortgage-vs-edo": {
+        "title": "PL होम लोन पूर्वभुगतान बनाम EDO बॉन्ड",
+        "description": "19% Belka कर प्रभाव के साथ 10-वर्षीय मुद्रास्फीति-सूचकांकित पोलिश EDO सरकारी बॉन्ड के मुकाबले होम लोन पूर्वभुगतान ब्याज बचत की तुलना करें।"
+      },
+      "vehicle-tco": {
+        "title": "वाहन कुल स्वामित्व लागत",
+        "description": "नकद बहिर्वाह, परिचालन लागत, वित्तपोषण ब्याज, मूल्य परिवर्तन, आर्थिक TCO और प्रति किलोमीटर लागत को अलग करके वाहन की वास्तविक स्वामित्व लागत का विश्लेषण करें।"
+      },
+      "rental-performance": {
+        "title": "किराया संपत्ति प्रदर्शन समीक्षा",
+        "description": "किराया संपत्ति की शुद्ध परिचालन आय, वित्तपोषण-पश्चात नकदी प्रवाह, ROI, Cash-on-Cash रिटर्न, XIRR, मूलधन भुगतान और मूल्य परिवर्तन का मूल्यांकन करें।"
+      },
+      "contribution-rebalance": {
+        "title": "योगदान पुनर्संतुलन योजनाकार",
+        "description": "बिक्री किए बिना लक्ष्य भार, लॉट आकार और ब्रोकर शुल्क के साथ नए पोर्टफोलियो योगदान के लिए सटीक केवल-खरीद आवंटन की गणना करें।"
+      },
+      "financial-independence": {
+        "title": "वित्तीय स्वतंत्रता सिमुलेटर",
+        "description": "वित्तीय स्वतंत्रता लक्ष्य पूंजी, कवरेज अनुपात, अनुमानित लक्ष्य वर्ष, आवश्यक अतिरिक्त मासिक बचत, तरलता ब्रिज और वास्तविक संपत्ति पथ का मॉडल बनाएं।"
+      },
+      "pl-oki-year-end": {
+        "title": "PL OKI वर्षांत समीक्षा",
+        "description": "पोलिश OKI वार्षिक बचत व निवेश सीमाओं, संपत्ति मूल्य कर प्रक्षेपण, विदेशी कर कटौती, मिलान अंतर और PIT-38 पृथक्करण की समीक्षा करें।"
+      },
+      "contract-deadlines": {
+        "title": "अनुबंध नोटिस व नवीनीकरण समीक्षा",
+        "description": "आगामी अनुबंध नोटिस विंडो, अंतिम रद्दीकरण समय-सीमा, नवीनीकरण लागत और आगामी घरेलू नकदी प्रवाह पर उनके प्रभाव की समीक्षा करें।"
+      },
+      "accountant-checklist": {
+        "title": "अकाउंटेंट चालान पूर्णता जांच",
+        "description": "मैन्युअल अकाउंटेंट हैंडऑफ़ तैयार करने से पहले व्यवसाय वर्कस्पेस तरलता, अदत्त ZUS/PIT/VAT रिज़र्व और लंबित अपुष्ट चालान संख्या जांचें।"
+      },
+      "receipt-intake": {
+        "title": "Receipt intake & companion actions",
+        "description": "Inspect a staged receipt or invoice, match accounts, categories, and assets, and draft optional split, loan, or cost proposals."
+      },
+      "quick-ledger-entry": {
+        "title": "Quick ledger entry & edit",
+        "description": "Look up visible accounts, categories, and recent transactions, then prepare a draft proposal to add or update an entry."
+      },
+      "inbox-triage": {
+        "title": "Inbox notification triage",
+        "description": "Review pending private inbox events, match them with visible accounts and categories, and draft booking proposals for approval."
+      },
+      "wealth-valuation-checkup": {
+        "title": "Wealth valuation checkup",
+        "description": "Inspect FX, gold, portfolio, and asset valuations for staleness and draft free quote refreshes or manual valuation updates."
+      },
+      "household-split-helper": {
+        "title": "Household & shared split helper",
+        "description": "Inspect visible accounts, shared transactions, personal loans, and subscriptions to draft settlements, IOUs, or split subscriptions."
+      },
+      "workspace-setup-coach": {
+        "title": "Workspace setup coach",
+        "description": "Review enabled workspace modules and help workspace owners draft safe proposals to enable or disable optional domain modules."
+      }
+    },
+    "skillStarterPrompts": {
+      "subscription-audit": "कार्ड के अनुसार सभी आवर्ती सदस्यताओं का ऑडिट करें और दोहराव वाली या महंगी योजनाओं को चिह्नित करें।",
+      "monthly-review": "वर्तमान माह के लिए मुझे निर्धारित मासिक खर्च और बजट समीक्षा दें।",
+      "lifestyle-creep": "जीवनशैली खर्च में वृद्धि पहचानने के लिए मेरी हालिया खर्च श्रेणियों और आवर्ती प्रतिबद्धताओं की तुलना करें।",
+      "big-purchase": "6-माह के नकदी प्रवाह पूर्वानुमान में एक बड़ी आगामी खरीद का मॉडल बनाएं और जांचें कि बैलेंस धनात्मक रहता है या नहीं।",
+      "debt-payoff": "अतिरिक्त मासिक पूर्वभुगतान के साथ मेरे सक्रिय ऋणों में एवलांच बनाम स्नोबॉल भुगतान समय-सीमा की तुलना करें।",
+      "pl-ike-ikze-year-end": "इस वर्ष के लिए मेरी शेष पोलिश IKE, IKZE, OIPE, PPE और PPK सीमाएं जांचें और ड्राफ्ट PIT-38 कर स्थिति का सारांश दें।",
+      "pl-mortgage-vs-edo": "19% Belka कर के बाद 10-वर्षीय मुद्रास्फीति-सूचकांकित पोलिश EDO सरकारी बॉन्ड के मुकाबले होम लोन पूर्वभुगतान बचत की तुलना करें।",
+      "vehicle-tco": "इस अवधि में नकद बहिर्वाह, आर्थिक TCO और प्रति किलोमीटर के हिसाब से मेरे वाहन की वास्तविक लागत कितनी है?",
+      "rental-performance": "परिचालन लागत, वित्तपोषण, CAPEX, कर और मूल्य परिवर्तन अलग करने के बाद क्या मेरी किराया संपत्ति अभी भी लाभदायक है?",
+      "contribution-rebalance": "बिक्री किए बिना लॉट आकार और शुल्क के साथ मैं अपना अगला पोर्टफोलियो योगदान लक्ष्यों में कैसे बांटूं?",
+      "financial-independence": "अपने वर्तमान अनुमानों के तहत मैं वित्तीय स्वतंत्रता कब हासिल कर सकता/सकती हूं, और मुझे कितना तरलता ब्रिज चाहिए?",
+      "pl-oki-year-end": "सीमाओं, संपत्ति मूल्य कर, विदेशी कर कटौती और मिलान अंतर को कवर करते हुए मुझे पोलिश OKI वर्षांत समीक्षा दें।",
+      "contract-deadlines": "कौन सी अनुबंध नोटिस विंडो और रद्दीकरण समय-सीमाएं आ रही हैं, और नवीनीकरण नकदी प्रवाह को कैसे प्रभावित करते हैं?",
+      "accountant-checklist": "क्या मेरे अकाउंटेंट के लिए सभी व्यवसाय चालान पुष्ट हैं, और क्या इस अवधि के लिए ZUS, PIT और VAT रिज़र्व पर्याप्त हैं?",
+      "receipt-intake": "Review my latest staged receipt and prepare a matching expense, asset cost, or shared split proposal.",
+      "quick-ledger-entry": "Help me draft a new transaction or update an existing uncategorized entry in my ledger.",
+      "inbox-triage": "Review my pending inbox notifications and draft booking proposals with matching accounts and categories.",
+      "wealth-valuation-checkup": "Check which asset valuations or market quotes are stale and draft a free refresh or manual valuation update.",
+      "household-split-helper": "Review recent shared expenses and subscriptions, and draft a household settlement or personal loan split proposal.",
+      "workspace-setup-coach": "Review which workspace modules are enabled and suggest safe optional modules I might enable or turn off."
+    },
+    "composerTitle": "सहायक से पूछें",
+    "composerDescription": "सभी योग Tresorium द्वारा लघु इकाइयों में निर्धारित रूप से गिने जाते हैं। लेन-देन पाठ अविश्वसनीय डेटा के रूप में सीमित रहता है ताकि प्रॉम्प्ट इंजेक्शन से लेखन न हो सके।",
+    "promptLabel": "आपका वित्तीय प्रश्न",
+    "promptPlaceholder": "उदा. मैं प्रति कार्ड स्ट्रीमिंग सदस्यताओं पर मासिक कितना खर्च कर रहा/रही हूं, और अगले महीने 2,000 PLN खर्च करने पर मेरे 6-माह के बैलेंस पर क्या असर पड़ेगा?",
+    "submitButton": "सहायक से पूछें",
+    "submittingButton": "निर्धारित विश्लेषण हो रहा है…",
+    "clearSkill": "स्किल साफ़ करें",
+    "safetyNote": "शून्य प्रत्यक्ष DB लेखन · store=false · कभी कार्ड PAN, CVV या PIN पेस्ट न करें।",
+    "answerTitle": "सहायक का उत्तर",
+    "answerMeta": "{{provider}} · {{model}} · दृश्य: {{view}}",
+    "answerUntrustedReminder": "किसी भी प्रस्तावित परिवर्तन को स्वीकृत करने से पहले अनुशंसाओं को सत्यापित करें।",
+    "toolCitationsTitle": "चलाए गए निर्धारित टूल ({{count}})",
+    "toolCitationReadonly": "केवल-पठनीय",
+    "toolCitationProposal": "ड्राफ्ट प्रस्ताव",
+    "toolCitationError": "अवरुद्ध / त्रुटि",
+    "proposalsCreatedBanner": "नीचे {{count}} लंबित प्रस्ताव तैयार हुए — समीक्षा करें और 1 क्लिक से स्पष्ट स्वीकृति दें।",
+    "proposalsTitle": "लंबित प्रस्ताव (1-क्लिक स्वीकृति)",
+    "proposalsDescription": "सहायक केवल अस्थायी ड्राफ्ट प्रस्ताव (TTL <= 7 दिन) बना सकता है। आपकी स्पष्ट स्वीकृति तक आपके लेजर, नियमों, बजट या लक्ष्यों में कुछ नहीं बदलता।",
+    "proposalsEmptyTitle": "अभी कोई प्रस्ताव नहीं",
+    "proposalsEmptyDescription": "जब सहायक कोई नया वर्गीकरण नियम, बजट सीमा या बचत लक्ष्य सुझाता है, तो ड्राफ्ट आपकी 1-क्लिक समीक्षा के लिए यहां दिखता है।",
+    "viewerReadOnlyNote": "आपकी वर्कस्पेस भूमिका दर्शक (केवल-पठनीय) है। केवल स्वामी और सदस्य ही प्रस्ताव स्वीकृत या अस्वीकार कर सकते हैं।",
+    "proposalKinds": {
+      "propose_rule": "नियम प्रस्ताव",
+      "propose_budget": "बजट प्रस्ताव",
+      "propose_goal": "बचत लक्ष्य प्रस्ताव",
+      "propose_transaction": "Transaction proposal",
+      "propose_transaction_update": "Transaction update",
+      "propose_receipt_commit": "Receipt commit",
+      "propose_refresh_free_quotes": "Free quote refresh",
+      "propose_account": "Account proposal",
+      "propose_account_archive": "Archive / restore account",
+      "propose_category": "Category proposal",
+      "propose_tag": "Tag proposal",
+      "propose_subscription": "Subscription proposal",
+      "propose_subscription_update": "Subscription update",
+      "propose_contract": "Contract proposal",
+      "propose_contract_update": "Contract update",
+      "propose_project": "Project proposal",
+      "propose_personal_loan": "Personal loan / split proposal",
+      "propose_household_settlement": "Household settlement share",
+      "propose_inbox_book": "Inbox item booking",
+      "propose_manual_valuation": "Manual valuation",
+      "propose_crypto_holding": "Crypto holding proposal",
+      "propose_metal_holding": "Precious metal holding",
+      "propose_bond_lot": "Treasury bond lot",
+      "propose_portfolio_trade": "Portfolio trade",
+      "propose_property_asset": "Property / vehicle asset",
+      "propose_asset_cost": "Asset cost allocation",
+      "propose_business_cost": "Business cost allocation",
+      "propose_budget_update": "Budget update",
+      "propose_goal_update": "Goal update",
+      "propose_rule_update": "Rule update",
+      "propose_workspace_modules": "Workspace module change"
+    },
+    "proposalStatus": {
+      "pending": "समीक्षा लंबित",
+      "approved": "स्वीकृत",
+      "rejected": "अस्वीकृत",
+      "expired": "समाप्त",
+      "applying": "Applying…"
+    },
+    "proposalFields": {
+      "rationale": "तर्क",
+      "scope": "स्कोप",
+      "scopePrivate": "निजी",
+      "scopeShared": "साझा",
+      "pattern": "पैटर्न",
+      "matchField": "मिलान फ़ील्ड",
+      "priority": "प्राथमिकता",
+      "categoryId": "श्रेणी ID",
+      "limit": "मासिक सीमा",
+      "month": "आरंभ माह",
+      "goalName": "लक्ष्य नाम",
+      "target": "लक्ष्य राशि",
+      "targetDate": "लक्ष्य तिथि",
+      "notes": "नोट्स",
+      "expiresAt": "समाप्ति: {{time}}",
+      "appliedResource": "लागू संसाधन ID: {{id}}",
+      "matchFieldValues": {
+        "payee": "प्राप्तकर्ता",
+        "title": "शीर्षक",
+        "both": "प्राप्तकर्ता और शीर्षक"
+      }
+    },
+    "approveButton": "स्वीकृत करें व लागू करें",
+    "approvingButton": "लागू हो रहा है…",
+    "rejectButton": "अस्वीकार करें",
+    "rejectingButton": "अस्वीकार हो रहा है…",
+    "refreshProposals": "रीफ़्रेश करें",
+    "mcpTitle": "अंतर्निहित केवल-पठनीय MCP सर्वर",
+    "mcpDescription": "स्कोप किए गए पर्सनल एक्सेस टोकन का उपयोग करके Streamable HTTP पर बाहरी AI एजेंट (Claude Desktop, Cursor, OpenAI Agents) कनेक्ट करें। सख्ती से केवल-पठनीय — कोई परिवर्तन या प्रस्ताव टूल उजागर नहीं होते।",
+    "mcpEndpointLabel": "Streamable HTTP एंडपॉइंट",
+    "mcpCopyEndpoint": "URL कॉपी करें",
+    "mcpCopiedEndpoint": "कॉपी हो गया",
+    "mcpAuthRequirement": "आवश्यक हेडर: Authorization: Bearer <PAT> स्कोप read:finance के साथ (कुकी सत्र अस्वीकृत हैं; प्रत्येक कॉल ऑडिट होती है)।",
+    "mcpToolsHeading": "केवल-पठनीय टूल सूची (सक्रिय वर्कस्पेस मॉड्यूल व देश से फ़िल्टर, अधिकतम {{count}})",
+    "mcpCreatePatButton": "सुरक्षा में read:finance टोकन प्रबंधित करें",
+    "feedback": {
+      "approved": "प्रस्ताव स्वीकृत हुआ और आपके वर्कस्पेस में लागू किया गया।",
+      "rejected": "आपके डेटा में बिना किसी बदलाव के प्रस्ताव अस्वीकार किया गया।"
+    },
+    "errors": {
+      "cardSecretForbidden": "कार्ड नंबर (PAN), CVV/CVC और PIN सख्त वर्जित हैं।",
+      "moduleDisabled": "पहले वर्कस्पेस सेटअप में AI सहायक मॉड्यूल सक्षम करें।",
+      "consentRequired": "पहले AI व सहमति सेटिंग्स में AI सहायक ऑप्ट-इन सहमति सक्षम करें।",
+      "localUnavailable": "इस सर्वर पर स्थानीय AI ऑपरेटर इंजन कॉन्फ़िगर नहीं है।",
+      "proposalExpired": "यह प्रस्ताव समाप्त हो चुका है और अब लागू नहीं किया जा सकता।",
+      "alreadyDecided": "यह प्रस्ताव पहले ही स्वीकृत या अस्वीकृत किया जा चुका है।",
+      "forbidden": "आपकी वर्कस्पेस भूमिका इस कार्रवाई की अनुमति नहीं देती।",
+      "queryFailed": "सहायक प्रश्न पूरा नहीं हो सका। अपनी AI प्रदाता सेटिंग्स जांचें और पुनः प्रयास करें।",
+      "decisionFailed": "यह प्रस्ताव अपडेट नहीं हो सका। कृपया रीफ़्रेश करें और पुनः प्रयास करें।"
+    },
+    "openLocalTreso": "स्थानीय Treso खोलें (बिना AI)",
+    "disabledSkillsHint": "AI सक्षम होने पर उपलब्ध ({{count}} कौशल)",
+    "mcpAdvancedTitle": "उन्नत उपयोगकर्ताओं के लिए (MCP)",
+    "mcpExpandToggle": "MCP विवरण दिखाएँ",
+    "mcpCollapseToggle": "MCP विवरण छिपाएँ",
+    "reviewInQueueBelow": "नीचे जांचें",
+    "openSuggestionsQueue": "दस्तावेज़ और श्रेणी ड्राफ्ट",
+    "proposalsHistoryTitle": "प्रस्ताव इतिहास ({{count}})",
+    "proposalsHistoryShow": "इतिहास दिखाएँ",
+    "proposalsHistoryHide": "इतिहास छिपाएँ",
+    "skillOperationalBadge": "Action"
+  },
+  "tresoChat": {
+    "modeBBadge": "AI चैट",
+    "modeBSubtitle": "वित्तीय विश्लेषक · केवल मेमोरी में अस्थायी सत्र",
+    "tabChat": "AI चैट",
+    "tabGuide": "मार्गदर्शिका",
+    "expandFullView": "पूर्ण सहायक दृश्य खोलें",
+    "clearConversation": "चैट साफ़ करें",
+    "privacyShieldButton": "क्या भेजा जाता है?",
+    "privacyShieldTitle": "अभी Tresorium से बाहर क्या जाता है?",
+    "privacyShieldRecipient": "सक्रिय प्राप्तकर्ता: {{host}}",
+    "privacyShieldScope": "केवल आपका प्रश्न, मेमोरी में अधिकतम 6 हालिया बारी और उत्तर के लिए आवश्यक न्यूनतम सटीक आंकड़े भेजे जाते हैं। कार्ड नंबर और पासवर्ड अवरुद्ध हैं।",
+    "privacyShieldEphemeralNote": "यह बातचीत केवल मेमोरी में रहती है — डेटाबेस या ब्राउज़र में कभी सहेजी नहीं जाती और लॉगआउट, कार्यक्षेत्र/दृश्य बदलाव, प्रदाता बदलाव या ऑफ़लाइन होने पर तुरंत मिट जाती है।",
+    "privacyShieldDisableAi": "AI बंद करें",
+    "privacyShieldDisablingAi": "बंद किया जा रहा है…",
+    "privacyShieldTechSummary": "तकनीकी सुरक्षा विवरण",
+    "privacyShieldTechBody": "अनुरोध Tresorium के पिन किए गए HTTPS ट्रांसपोर्ट से जाते हैं (DNS/TLS सत्यापन, कोई रीडायरेक्ट नहीं, store=false)। टूल केवल पढ़ने योग्य रहते हैं।",
+    "contextScreenLabel": "स्क्रीन: {{screen}}",
+    "topicsHeading": "सुझाए गए विषय",
+    "topicsShowAll": "सभी विषय ({{count}})",
+    "topicsShowLess": "कम दिखाएं",
+    "emptyGreetingTitle": "अपने आंकड़ों के बारे में Treso से पूछें",
+    "emptyGreetingBody": "ऊपर कोई विषय चुनें या सरल भाषा में पूछें। हर राशि सक्रिय दृश्य की सटीक गणना से आती है।",
+    "composerPlaceholder": "खर्च, सब्सक्रिप्शन, सीमा या पूर्वानुमान के बारे में पूछें…",
+    "sendButton": "भेजें",
+    "citationsSummary": "जांचे गए सटीक टूल ({{count}})",
+    "inFlightError": "Treso अभी आपके पिछले संदेश पर काम कर रहा है। कृपया थोड़ा प्रतीक्षा करें।",
+    "offlineClearedNotice": "कनेक्शन टूट गया — आपकी गोपनीयता के लिए बातचीत मेमोरी से साफ़ कर दी गई।",
+    "providerPills": {
+      "anthropic": "Claude · क्लाउड",
+      "openai": "GPT · क्लाउड",
+      "gemini": "Gemini · क्लाउड",
+      "openai_compatible": "कस्टम सर्वर · क्लाउड",
+      "local_operator": "Ollama · स्थानीय"
+    },
+    "thinkingStages": {
+      "stage1": "आपके लेनदेन की जांच हो रही है…",
+      "stage2": "बजट और श्रेणियों की तुलना हो रही है…",
+      "stage3": "सारांश तैयार किया जा रहा है…"
+    },
+    "receiptAttachedUserMessage": "Attached receipt: {{filename}}",
+    "receiptStagedAssistantMessage": "Receipt staged safely. Review the fields below and confirm how to save it.",
+    "receiptWithPromptPlaceholder": "Optional note for Treso about this receipt (or press Send to review)…",
+    "multiProposalHeading": "प्रस्तावित बदलाव ({{count}})",
+    "multiProposalReview": "समीक्षा करें",
+    "multiProposalCollapse": "समेटें",
+    "multiProposalMaskedItem": "प्रस्ताव #{{index}} (राशि छिपी हुई)",
+    "multiProposalStatusPending": "लंबित",
+    "multiProposalStatusApproved": "स्वीकृत",
+    "multiProposalStatusRejected": "अस्वीकृत",
+    "multiProposalStatusExpired": "समय समाप्त",
+    "privacyShieldAttachmentsNote": "संलग्न रसीदें स्थानीय रूप से एन्क्रिप्ट की जाती हैं; छवि केवल तब AI को भेजी जाती है जब OCR सहमति चालू और केवल-स्थानीय बंद हो।",
+    "privacyShieldRevokeDetail": "सभी AI सुविधाएं बंद करने से सभी AI सहमतियां (चैट, OCR, श्रेणी, PDF) तुरंत रद्द हो जाती हैं। API कुंजी AI सेटिंग्स में हटाई जा सकती है।",
+    "privacyShieldMaskNote": "राशि छिपाना स्क्रीन की सुरक्षा करता है। यह आपकी AI सहमतियां नहीं बदलता।",
+    "partialProposalFailure": "{{saved}} प्रस्ताव सहेजे गए · {{failed}} तैयार नहीं हो सके। छूटे हुए विवरण जांचें या पुनः प्रयास करें।",
+    "allProposalsFailed": "{{failed}} प्रस्ताव तैयार नहीं हो सके — कोई बदलाव नहीं सहेजा गया।"
+  },
+  "tresoProposal": {
+    "affectedCount": "इस दायरे में {{count}} दृश्य लेनदेन से मेल खाता है",
+    "approveAction": "स्वीकृत करें",
+    "editAction": "संपादित करें",
+    "rejectAction": "अस्वीकार करें",
+    "approvedTitle": "स्वीकृत और लागू — डैशबोर्ड अपडेट किया गया",
+    "rejectedTitle": "बिना किसी बदलाव के खारिज किया गया",
+    "editingHintBanner": "Treso के सुझाव से पहले से भरा हुआ। सहेजने पर लंबित प्रस्ताव बदल जाएगा।",
+    "categoryLabel": "श्रेणी"
+  },
+  "tresoAction": {
+    "deterministicImpactLabel": "Exact change preview",
+    "cautionBanner": "High-impact action — verify amounts, accounts, and scope carefully before confirming.",
+    "confirmAction": "Confirm",
+    "reviewInApp": "Open view",
+    "conflictBanner": "This record was modified elsewhere while you were reviewing it. Refresh to load the latest version before trying again.",
+    "cooldownBanner": "Free quotes were refreshed recently. Wait {{seconds}} seconds and try again.",
+    "diffField": "Field",
+    "diffBefore": "Before",
+    "diffAfter": "After",
+    "pickAccount": "Select account",
+    "transactionKindLabel": "Entry type",
+    "fromAccountLabel": "From account",
+    "toAccountLabel": "To account",
+    "counterAmountLabel": "Destination amount",
+    "refreshHint": "Refreshes free NBP/ECB exchange rates, NBP gold price, and local Polish retail bond valuations.",
+    "refreshSummary": "Updated {{fx}} FX rates and {{bonds}} bond series.",
+    "txKinds": {
+      "expense": "Expense",
+      "income": "Income",
+      "transfer": "Transfer"
+    },
+    "receipt": {
+      "thumbnailAlt": "Staged receipt preview",
+      "ocrBadgeActive": "OCR extracted",
+      "ocrBadgeLocal": "Local staging",
+      "ocrFallbackNotice": "Automatic reading was unavailable — enter the amount manually or link this file to an existing bank transaction.",
+      "commitModeLabel": "How to save this receipt",
+      "modes": {
+        "create_transaction": "Expense + Archive",
+        "link_existing": "Link to transaction",
+        "archive_only": "Archive only"
+      },
+      "linkTransactionLabel": "Matching transaction",
+      "linkTransactionPlaceholder": "Choose a transaction to link",
+      "noCandidatesHint": "No recent unlinked transactions found in this scope — create a new expense or archive only.",
+      "docTypeLabel": "Document type",
+      "docTypes": {
+        "receipt": "Receipt",
+        "invoice": "Invoice",
+        "bill": "Bill"
+      },
+      "warrantyMonthsLabel": "Warranty (months)",
+      "warrantyPlaceholder": "e.g. 24"
+    },
+    "validation": {
+      "accountRequired": "Select an account matching the chosen scope.",
+      "counterAccountRequired": "Select a different destination account in the same scope.",
+      "amountRequired": "Enter a valid positive amount.",
+      "counterAmountRequired": "Enter a valid positive destination amount.",
+      "dateRequired": "Select a valid date.",
+      "categoryRequired": "Select a category matching the chosen scope.",
+      "patternRequired": "Enter a matching pattern.",
+      "nameRequired": "Enter a name.",
+      "linkTransactionRequired": "Choose a transaction to link this receipt to.",
+      "warrantyInvalid": "Enter a warranty duration between 0 and 240 months.",
+      "moduleRequired": "Keep at least one module to enable or disable.",
+      "splitAmountInvalid": "सदस्यता राशि कॉन्फ़िगर किए गए लागत विभाजन के अनुकूल नहीं है।"
+    },
+    "errors": {
+      "scopeMismatch": "Selected account or category does not match the chosen scope. Pick a matching item and confirm again."
+    },
+    "modifiedBadge": "मंजूरी से पहले संशोधित",
+    "fieldModifiedTag": "संपादित",
+    "invalidDraftSummary": "सटीक प्रभाव की पुनः गणना और पुष्टि के लिए चिह्नित फ़ील्ड ठीक करें।",
+    "applyingBanner": "यह क्रिया लागू हो रही है। यदि कनेक्शन टूट गया हो, तो क्षण भर में स्थिति रीफ़्रेश करें।",
+    "applyingRefreshAction": "स्थिति रीफ़्रेश करें",
+    "fields": {
+      "name": "Name",
+      "kind": "Type",
+      "currency": "Currency",
+      "openingBalance": "Opening balance",
+      "color": "Color",
+      "cadence": "Cadence",
+      "nextDueOn": "Next due date",
+      "status": "Status",
+      "paymentMethod": "Payment method",
+      "noneSelected": "None",
+      "provider": "Provider",
+      "decision": "Decision",
+      "endsOn": "End date",
+      "renewalAmount": "Renewal amount",
+      "noticePeriod": "Notice period",
+      "noticeUnit": "Unit",
+      "autoRenew": "Auto-renew",
+      "budget": "Budget",
+      "party": "Person / counterparty",
+      "dueOn": "Due date",
+      "label": "Label",
+      "includeReceipt": "Include attached receipt",
+      "price": "Unit price",
+      "valuationDay": "Valuation date",
+      "quantityAtoms": "Quantity (base units)",
+      "costBasis": "Acquisition cost",
+      "form": "Form",
+      "units": "Units",
+      "weight": "Gross weight",
+      "weightUnit": "Weight unit",
+      "series": "Bond series",
+      "portfolio": "Portfolio",
+      "postCashMovement": "Post settlement cash movement",
+      "asset": "Asset",
+      "netAmount": "Net amount",
+      "vatAmount": "VAT amount",
+      "costCenter": "Cost center",
+      "period": "Period",
+      "rollover": "Carry over unused balance",
+      "fundingMode": "Funding mode",
+      "ruleEnabled": "Rule active",
+      "enableModules": "Modules to enable",
+      "disableModules": "Modules to disable",
+      "autoAddedParents": "Also enables required: {{modules}}",
+      "subscriptionSplitTitle": "आवर्ती लागत विभाजन",
+      "dueOffsetBadge": "देय +{{days}} दिन",
+      "autoAccrueOn": "ऑटो-संचय",
+      "autoAccrueOff": "मैनुअल संचय",
+      "splitDisabled": "विभाजन अक्षम",
+      "ownShareBadge": "आपका हिस्सा: {{amount}}",
+      "shareToHousehold": "घरेलू साझा निपटान में भी प्रकाशित करें",
+      "shareToHouseholdWarning": "चेतावनी: पुष्टि करने पर यह निजी लेनदेन सभी सदस्यों को दिखाई देने वाले साझा घरेलू खाते में प्रकाशित हो जाएगा।",
+      "shareLabelPlaceholder": "वैकल्पिक साझा निपटान लेबल",
+      "forcePostNew": "नए लेनदेन के रूप में दर्ज करना अनिवार्य करें (मिलान छोड़ें)",
+      "matchTransactionDisclosure": "नया लेनदेन बनाने के बजाय मौजूदा मिलान वाले लेनदेन से जोड़ा जाएगा।",
+      "unlinkTransaction": "लिंक हटाएं"
+    },
+    "archiveActions": {
+      "archive": "Archive account",
+      "restore": "Restore account"
+    },
+    "accountKinds": {
+      "checking": "Checking",
+      "savings": "Savings",
+      "cash": "Cash",
+      "credit": "Credit card",
+      "payment": "Payment wallet",
+      "subaccount": "Sub-account"
+    },
+    "cadences": {
+      "weekly": "Weekly",
+      "monthly": "Monthly",
+      "quarterly": "Quarterly",
+      "yearly": "Yearly",
+      "custom": "Custom"
+    },
+    "subscriptionStatuses": {
+      "active": "Active",
+      "paused": "Paused",
+      "cancelled": "Cancelled"
+    },
+    "contractKinds": {
+      "life_insurance": "Life insurance",
+      "home_insurance": "Home insurance",
+      "auto_insurance": "Auto insurance",
+      "telecom": "Internet & telecom",
+      "utilities": "Utilities",
+      "lease": "Lease / rental",
+      "loyalty": "Membership",
+      "other": "Other"
+    },
+    "contractDecisions": {
+      "undecided": "Undecided",
+      "keep": "Keep",
+      "cancel": "Cancel",
+      "renewed": "Renewed"
+    },
+    "noticeUnits": {
+      "days": "Days",
+      "months": "Months",
+      "manual": "Manual date"
+    },
+    "projectStatuses": {
+      "planned": "Planned",
+      "active": "Active",
+      "completed": "Completed"
+    },
+    "loanKinds": {
+      "expense": "Shared expense",
+      "lent": "Lent",
+      "borrowed": "Borrowed"
+    },
+    "inboxActions": {
+      "book": "Book to ledger",
+      "dismiss": "Dismiss without booking"
+    },
+    "inboxDismissNote": "Marks the inbox notification dismissed with zero ledger entries.",
+    "metalForms": {
+      "coin": "Coin",
+      "bar": "Bar",
+      "other": "Other"
+    },
+    "propertyKinds": {
+      "real_estate": "Real estate",
+      "vehicle": "Vehicle"
+    },
+    "assetCostKinds": {
+      "fuel": "Fuel",
+      "charging": "EV charging",
+      "insurance": "Insurance",
+      "service": "Service",
+      "tires": "Tires",
+      "parking_tolls": "Parking & tolls",
+      "inspection": "Inspection",
+      "wash_other": "Wash & other",
+      "financing_fee": "Financing fee",
+      "utilities": "Utilities",
+      "admin_hoa": "HOA / admin",
+      "property_tax": "Property tax",
+      "maintenance": "Maintenance",
+      "renovation": "Renovation",
+      "capex": "Capital expenditure",
+      "other": "Other"
+    },
+    "goalFundingModes": {
+      "envelope": "Virtual envelope",
+      "dedicated_account": "Dedicated account"
+    },
+    "visibility": {
+      "private": "निजी",
+      "shared": "साझा"
+    }
+  },
+  "tresoWorkbench": {
+    "tabWorkbench": "Actions",
+    "commandPlaceholder": "48.20 Coffee · +5000 salary · spending…",
+    "commandSubmit": "Run local command",
+    "attachReceipt": "Attach receipt or PDF",
+    "scopeToggleLabel": "Switch scope between Mine and Ours",
+    "noAiToggle": "केवल स्थानीय (बिना AI)",
+    "stagingReceiptStatus": "Encrypting and preparing receipt…",
+    "receiptsDisabledNotice": "The Receipts & invoices module is turned off for this workspace. Enable it in Workspace setup to attach and archive receipts.",
+    "quickActionsHeading": "Quick actions & instant reports",
+    "zeroLlmBadge": "स्थानीय मोड (बिना AI)",
+    "localDraftRationale": "Prepared locally in Mode A — review fields and confirm to save.",
+    "transferTemplate": "transfer 100 ",
+    "defaultGoalName": "Savings goal",
+    "quickActions": {
+      "new_expense": "+ Expense",
+      "new_income": "+ Income",
+      "new_transfer": "+ Transfer",
+      "attach_receipt": "Receipt / PDF",
+      "new_budget": "+ Budget",
+      "new_goal": "+ Goal",
+      "refresh_free_quotes": "Refresh free quotes",
+      "report_spending": "Spending",
+      "report_budgets": "Budgets",
+      "report_forecast": "Forecast"
+    },
+    "reports": {
+      "get_spending_breakdown": "Spending summary",
+      "get_budget_status": "Budget progress",
+      "run_cashflow_forecast": "Cashflow forecast",
+      "get_subscriptions_by_card": "Recurring subscriptions",
+      "get_data_health": "Data health",
+      "generic": "Instant report"
+    },
+    "reportLabels": {
+      "expenses": "Expenses",
+      "income": "Income",
+      "net": "Net",
+      "noBudgets": "No active budgets in this view yet.",
+      "closingBalance": "Projected closing",
+      "lowestBalance": "Lowest point",
+      "forecastNegativeWarning": "Projected balance dips below zero during this horizon.",
+      "readySummary": "Report calculated locally from your ledger.",
+      "uncategorizedCategory": "बिना श्रेणी"
+    },
+    "ambiguous": {
+      "defaultHint": "I could not match that phrase locally. Pick one of the quick actions below or connect optional AI for natural language.",
+      "accountNotFound": "No matching active account found in this currency and scope. Create an account or pick a quick action below.",
+      "transferAccountsNotFound": "Could not match two accounts in the same scope for this transfer. Try the transfer quick action below.",
+      "crossCurrencyTransfer": "Cross-currency transfers need the destination amount — open the transfer card below to fill both currencies.",
+      "categoryNotFound": "Could not match that category in this scope. Pick a quick action below.",
+      "ambiguousAccount": "इस दायरे में एक से अधिक खाते मेल खाते हैं। अधिक स्पष्ट नाम लिखें या मैन्युअल चुनें।",
+      "ambiguousTransferAccounts": "इस ट्रांसफ़र के लिए एक से अधिक खाता जोड़े मेल खाते हैं। अधिक स्पष्ट नाम दर्ज करें।",
+      "ambiguousCategory": "इस दायरे में एक से अधिक श्रेणियाँ मेल खाती हैं। अधिक स्पष्ट श्रेणी नाम दर्ज करें।"
+    },
+    "errors": {
+      "fileTooLarge": "File exceeds the 20 MB limit. Choose a smaller image or PDF.",
+      "unsupportedFile": "Unsupported file format. Attach a JPEG, PNG, WebP image, or PDF document.",
+      "generic": "Could not complete this local action. Please check your input and try again."
+    },
+    "targetVisibilityToggle": "नई प्रविष्टियाँ ऐसे सहेजी जाएँगी: {{scope}} (बदलने के लिए क्लिक करें)",
+    "targetVisibilityReadonly": "नई प्रविष्टियाँ ऐसे सहेजी जाएँगी: {{scope}}",
+    "localOnlyReceiptBadge": "केवल लोकल (0 AI OCR)",
+    "scopeMissing": {
+      "noAccountInScope": "चयनित दायरे ({{scope}}) में कोई सक्रिय खाता नहीं है। दायरा अपने आप नहीं बदलेगा।",
+      "noTransferAccountsInScope": "{{scope}} दायरे में ट्रांसफ़र बनाने के लिए कम से कम 2 सक्रिय खाते चाहिए।",
+      "noCategoryInScope": "चयनित दायरे ({{scope}}) में कोई सक्रिय व्यय श्रेणी नहीं है। दायरा अपने आप नहीं बदलेगा।",
+      "switchScopeCta": "दायरा बदलें: {{scope}}",
+      "openAccountsCta": "खाता जोड़ें",
+      "openRulesCta": "श्रेणी जोड़ें"
+    },
+    "quickForm": {
+      "title_new_expense": "नया खर्च",
+      "title_new_income": "नई आय",
+      "title_new_transfer": "नया ट्रांसफर",
+      "title_new_budget": "नया बजट",
+      "title_new_goal": "नया बचत लक्ष्य",
+      "hint": "वास्तविक राशि दर्ज करें — प्रस्ताव केवल \"प्रस्ताव तैयार करें\" पर क्लिक करने के बाद ही बनता है।",
+      "amountLabel": "राशि ({{currency}})",
+      "amountPlaceholder": "जैसे 45.50",
+      "counterAmountLabel": "गंतव्य राशि ({{currency}})",
+      "limitLabel": "मासिक सीमा ({{currency}})",
+      "targetLabel": "लक्ष्य राशि ({{currency}})",
+      "accountLabel": "खाता",
+      "fromAccountLabel": "स्रोत खाता",
+      "toAccountLabel": "गंतव्य खाता",
+      "categoryLabel": "श्रेणी",
+      "payeeLabel": "प्राप्तकर्ता या नोट (वैकल्पिक)",
+      "payeePlaceholder": "जैसे किराना, कॉफ़ी, किराया",
+      "goalNameLabel": "लक्ष्य का नाम",
+      "goalNamePlaceholder": "जैसे आपातकालीन निधि",
+      "dateLabel": "तारीख",
+      "submitAction": "प्रस्ताव तैयार करें",
+      "cancelAction": "रद्द करें",
+      "privacyBlockedHint": "गोपनीयता मोड में राशि दर्ज करने के लिए फ़ॉर्म दिखाएँ।"
+    },
+    "securityScreenHelpHint": "आप सुरक्षा स्क्रीन पर हैं — यहां स्थानीय मार्गदर्शिका को प्राथमिकता है।",
+    "commandPlaceholderMasked": "कमांड लिखें (जैसे खर्च, बजट, रिपोर्ट)…",
+    "showQuickActions": "क्रियाएँ दिखाएँ",
+    "hideQuickActions": "क्रियाएँ छिपाएँ",
+    "receiptsDisabledMemberNotice": "The Receipts & invoices module is turned off for this workspace. Ask a workspace owner to enable it in Workspace setup.",
+    "enableReceiptsQuickProposal": "Prepare proposal to enable Receipts",
+    "enableReceiptsProposalTitle": "Enable Receipts & invoices module",
+    "enableReceiptsProposalRationale": "Owner requested enabling the Receipts & invoices module to attach and archive receipts in Treso.",
+    "enableReceiptsProposalChatMessage": "I prepared a workspace module proposal below. Confirm it to enable Receipts & invoices."
+  },
+  "tresoPrivacy": {
+    "maskedNotice": "प्राइवेसी मोड इस स्क्रीन पर राशियों को छिपाता है।",
+    "revealAction": "राशियाँ दिखाएँ",
+    "hideAction": "फिर से छिपाएँ",
+    "confirmBlockedHint": "समीक्षा और पुष्टि करने के लिए पहले इस कार्ड की राशियाँ दिखाएँ।",
+    "receiptThumbnailHidden": "प्राइवेसी मोड में दस्तावेज़ पूर्वावलोकन छिपा है",
+    "chatMaskedPlaceholder": "प्राइवेसी मोड में संदेश छिपा है",
+    "chatRevealAction": "चैट दिखाएँ",
+    "chatHideAction": "चैट छिपाएँ",
+    "attachmentHidden": "अटैचमेंट छिपा है",
+    "amountPlaceholderNeutral": "राशि दर्ज करें"
+  },
+  "tresoGuide": {
+    "stripHeading": "इस स्क्रीन की मार्गदर्शिका",
+    "openTopic": "मार्गदर्शिका खोलें",
+    "collapseStrip": "मार्गदर्शिका पट्टी समेटें",
+    "expandStrip": "इस स्क्रीन की मार्गदर्शिका दिखाएँ",
+    "focusedTopicBadge": "चयनित विषय",
+    "howItWorksButton": "यह कैसे काम करता है?",
+    "interactiveBadge": "चरण-दर-चरण मार्गदर्शिका",
+    "loopbackCallbackWarning": "यह URL स्थानीय विकास परिवेश (localhost/127.0.0.1) की ओर इशारा करता है। उत्पादन में अपने Tresorium का सार्वजनिक HTTPS पता उपयोग करें।",
+    "copyFailedManualHint": "स्वचालित कॉपी अवरुद्ध हो गई — ऊपर का टेक्स्ट चुनकर मैन्युअल रूप से कॉपी करें (Ctrl/Cmd+C)।",
+    "copyTemplateLabel": "कॉपी करने के लिए टेम्पलेट",
+    "copyButton": "कॉपी करें",
+    "stepsHeadingCount": "{{count}} सेटअप चरण",
+    "variantsHeading": "विकल्प चुनें",
+    "statusMeaningsHeading": "स्थिति के अर्थ",
+    "sectionActiveSignals": "अभी सक्रिय सुझाव",
+    "sectionForScreen": "इस स्क्रीन के लिए",
+    "sectionInteractiveGuides": "चरण-दर-चरण मार्गदर्शिकाएँ",
+    "sectionRelated": "संबंधित",
+    "sectionGeneral": "सामान्य",
+    "openInteractiveGuide": "मार्गदर्शिका खोलें",
+    "hiddenTipsHeading": "छिपाए गए सुझाव ({{count}})",
+    "restoreSingleTip": "वापस लाएँ",
+    "restoreScreenTips": "इस स्क्रीन के सुझाव वापस लाएँ",
+    "dragHandleLabel": "Treso पैनल बड़ा या छोटा करें",
+    "moduleDisabledTitle": "यह मॉड्यूल अभी बंद है",
+    "moduleDisabledBody": "वैकल्पिक मॉड्यूल बंद करने से कोई डेटा नहीं मिटता। आप इसे सेटअप में कभी भी फिर चालू कर सकते हैं।",
+    "readOnlyFallbackNote": "आपकी भूमिका व्यूअर (केवल पढ़ने योग्य) है। मार्गदर्शिका बिना लेखन क्रियाओं के सुरक्षित सुझाव दिखाती है।"
+  }
+}

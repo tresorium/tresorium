@@ -1,0 +1,56 @@
+{
+  "name": "@tresorium/ui",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "@tresorium/source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./Controls": {
+      "@tresorium/source": "./src/Controls.tsx",
+      "types": "./dist/Controls.d.ts",
+      "import": "./dist/Controls.js"
+    },
+    "./formatMoney": {
+      "@tresorium/source": "./src/formatMoney.ts",
+      "types": "./dist/formatMoney.d.ts",
+      "import": "./dist/formatMoney.js"
+    },
+    "./motion": {
+      "@tresorium/source": "./src/motion.tsx",
+      "types": "./dist/motion.d.ts",
+      "import": "./dist/motion.js"
+    },
+    "./tokens.css": "./src/tokens.css"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@tresorium/core": "workspace:*",
+    "lucide-react": "1.94.0",
+    "motion": "^15.0.3",
+    "radix-ui": "1.8.4"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "typescript": "6.0.3"
+  }
+}

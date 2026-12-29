@@ -1,0 +1,263 @@
+{
+  "csv-import": {
+    "title": "Bezpieczny import wyciągu CSV",
+    "badge": "Lokalnie bez AI · Podgląd przed zapisem",
+    "summary": "Zaimportuj transakcje z banku bez ryzyka duplikatów. Tresorium najpierw buduje pełny podgląd, sprawdza daty i kwoty oraz pokazuje konflikty przed jakimkolwiek zapisem w księdze.",
+    "keywords": [
+      "csv",
+      "import",
+      "wyciąg",
+      "bank",
+      "duplikaty",
+      "konflikty",
+      "mapowanie",
+      "kolumny"
+    ]
+  },
+  "inbox-automation": {
+    "title": "Automatyzacja Skrzynki z telefonu",
+    "badge": "Lokalnie bez AI · Tylko alias + token",
+    "summary": "Przesyłaj powiadomienia płatności z Androida lub iOS prosto do kolejki Skrzynki w Tresorium. Wpisy zawsze czekają na Twoją akceptację zanim trafią do księgi.",
+    "keywords": [
+      "skrzynka",
+      "inbox",
+      "macrodroid",
+      "tasker",
+      "skróty apple",
+      "shortcuts",
+      "alias",
+      "telefon",
+      "automatyzacja",
+      "token"
+    ]
+  },
+  "tax-pit38": {
+    "title": "Roboczy raport PIT-38 (Polska)",
+    "badge": "Polska (PL) · Wyłącznie roboczy szkic",
+    "summary": "Sprawdź krok po kroku, jak Tresorium paruje zamknięte pozycje metodą FIFO, przelicza waluty po kursie NBP z dnia D-1 i oznacza potencjalne luki przed Twoim oficjalnym rozliczeniem.",
+    "keywords": [
+      "pit-38",
+      "pit38",
+      "podatek",
+      "belka",
+      "fifo",
+      "nbp",
+      "dywidendy",
+      "wht",
+      "pit-8c"
+    ]
+  },
+  "tax-oki": {
+    "title": "Roczne zestawienie OKI (Polska)",
+    "badge": "Polska (PL) · Tylko zakres prywatny",
+    "summary": "Zrozum pięć statusów wyliczenia OKI, znaczenie dziennych wycen oraz sposób porównania szacunku z oficjalnym sprawozdaniem instytucji prowadzącej rachunek.",
+    "keywords": [
+      "oki",
+      "podatek",
+      "roczne",
+      "symulacja",
+      "prowizoryczny",
+      "szacowany",
+      "finalny",
+      "wyceny"
+    ]
+  },
+  "receipt-lifecycle": {
+    "title": "Obieg paragonu i faktury: skan, powiązanie, gwarancja",
+    "badge": "Lokalnie bez AI · Szyfrowane Archiwum",
+    "summary": "Przejdź pełną ścieżkę dokumentu od zdjęcia lub PDF, przez bezpieczną redakcję i sprawdzenie pozycji, aż po dopięcie do transakcji bankowej i przypomnienie o gwarancji.",
+    "keywords": [
+      "paragon",
+      "faktura",
+      "archiwum",
+      "skan",
+      "redakcja",
+      "gwarancja",
+      "pdf",
+      "powiązanie"
+    ]
+  },
+  "family-allowances": {
+    "title": "Kieszonkowe i słoiki dla dzieci",
+    "badge": "Prowadzone przez opiekunów · Bez kont dzieci",
+    "summary": "Skonfiguruj cykliczne kieszonkowe, podział na słoiki (wydatki, oszczędności, cel/darowizny) oraz przejrzystą historię wypłat bez zakładania dzieciom osobnych kont logowania.",
+    "keywords": [
+      "kieszonkowe",
+      "słoiki",
+      "dzieci",
+      "rodzina",
+      "opiekunowie",
+      "historia",
+      "podział"
+    ]
+  },
+  "household-privacy": {
+    "title": "Prywatność domowa: Moje, Nasze i Całość",
+    "badge": "Ścisła izolacja danych domowników",
+    "summary": "Zobacz dokładnie, kto widzi jakie dane w przestrzeni rodzinnej i jak bezpiecznie dzielić wspólne wydatki bez ujawniania swoich prywatnych kont.",
+    "keywords": [
+      "rodzina",
+      "domownicy",
+      "moje",
+      "nasze",
+      "całość",
+      "prywatność",
+      "widoczność",
+      "role"
+    ]
+  },
+  "business-jdg": {
+    "title": "Prowadzenie JDG: rezerwy ZUS, PIT, VAT i koszty",
+    "badge": "Oddzielna przestrzeń firmowa",
+    "summary": "Utrzymuj stałą jasność między pieniędzmi na koncie firmowym a tym, co faktycznie możesz wydać po odłożeniu ZUS, PIT i VAT.",
+    "keywords": [
+      "jdg",
+      "firma",
+      "zus",
+      "pit",
+      "vat",
+      "rezerwy",
+      "koszty",
+      "faktury",
+      "wolna gotówka"
+    ]
+  },
+  "accountant-pack": {
+    "title": "Paczka dla księgowej: ZIP czy szyfrowane .zip.age",
+    "badge": "Re-autentykacja · Bezpieczne przekazanie",
+    "summary": "Przygotuj kompletne zestawienie miesiąca z fakturami i podsumowaniem CSV/PDF oraz wybierz między zwykłym ZIP a szyfrowanym archiwum .zip.age.",
+    "keywords": [
+      "księgowa",
+      "paczka",
+      "zip",
+      "age",
+      "szyfrowanie",
+      "faktury",
+      "reautentykacja",
+      "eksport"
+    ]
+  },
+  "broker-file-import": {
+    "title": "Import historii od brokera (wyłącznie z plików)",
+    "badge": "Tylko pliki CSV/XLSX · Zero kluczy API brokera",
+    "summary": "Zaimportuj transakcje giełdowe, dywidendy i przepływy gotówkowe z raportów brokera bez udostępniania haseł ani kluczy API do rachunku maklerskiego.",
+    "keywords": [
+      "broker",
+      "import",
+      "plik",
+      "csv",
+      "xlsx",
+      "ibkr",
+      "xtb",
+      "trading212",
+      "isin",
+      "mic",
+      "portfel"
+    ]
+  },
+  "emergency-recovery": {
+    "title": "Teczka awaryjna i szyfrowanie age dla bliskich",
+    "badge": "Szyfrowanie offline .zip.age · Zero haseł",
+    "summary": "Przygotuj bezpieczny zestaw instrukcji dla bliskich zaszyfrowany kluczem publicznym age, który da się odszyfrować offline bez serwerów Tresorium.",
+    "keywords": [
+      "teczka",
+      "awaryjna",
+      "age",
+      "age-keygen",
+      "odszyfrowanie",
+      "odzyskiwanie",
+      "bliscy",
+      "backup",
+      "offline"
+    ]
+  },
+  "connection-enable-banking": {
+    "title": "Enable Banking (Open Banking PSD2)",
+    "badge": "Darmowy tryb osobisty · Tylko odczyt",
+    "summary": "Podłącz własne rachunki bankowe w Europie w trybie osobistym (Restricted Mode) — Tresorium pobiera wyłącznie historię i salda, bez uprawnień do przelewów.",
+    "keywords": [
+      "enable banking",
+      "psd2",
+      "open banking",
+      "bank",
+      "callback",
+      "redirect",
+      "rsa",
+      "pem"
+    ]
+  },
+  "connection-coingecko": {
+    "title": "CoinGecko (notowania kryptowalut)",
+    "badge": "Plan Demo bezpłatny po rejestracji lub Pro",
+    "summary": "Pobieraj automatyczne ceny kryptowalut własnym kluczem BYOK — bez klucza nadal możesz aktualizować ceny ręcznie lub przez CSV na ekranie Wyceny zbiorcze.",
+    "keywords": [
+      "coingecko",
+      "krypto",
+      "bitcoin",
+      "eth",
+      "api",
+      "klucz",
+      "demo",
+      "pro"
+    ]
+  },
+  "connection-twelvedata": {
+    "title": "Twelve Data (akcje i ETF)",
+    "badge": "Darmowy plan Basic głównie dla giełd US",
+    "summary": "Opcjonalny klucz do odświeżania notowań akcji i ETF. Dla giełd spoza planu (np. części ETF-ów europejskich) Tresorium nie zgaduje cen — uzupełnisz je jednym kliknięciem w Wycenach zbiorczych.",
+    "keywords": [
+      "twelvedata",
+      "twelve data",
+      "akcje",
+      "etf",
+      "giełda",
+      "mic",
+      "wyceny"
+    ]
+  },
+  "connection-metalpriceapi": {
+    "title": "MetalpriceAPI (metale szlachetne)",
+    "badge": "Złoto NBP za darmo · Klucz opcjonalny",
+    "summary": "Złoto w PLN/g z fixingu NBP działa całkowicie za darmo bez klucza. MetalpriceAPI przydaje się, gdy chcesz automatycznie pobierać ceny srebra, platyny, palladu lub złota w USD/EUR za uncję.",
+    "keywords": [
+      "metalpriceapi",
+      "metale",
+      "złoto",
+      "srebro",
+      "platyna",
+      "uncja",
+      "nbp"
+    ]
+  },
+  "connection-ai": {
+    "title": "Opcjonalne AI (własny klucz BYOK lub lokalny Ollama)",
+    "badge": "Domyślnie wyłączone · Zgody opt-in",
+    "summary": "Całe Tresorium, lokalne komendy Treso i poradniki działają bez AI. Jeśli chcesz włączyć rozmowę analityczną lub OCR paragonów, podepnij własnego dostawcę chmurowego albo lokalny Ollama.",
+    "keywords": [
+      "ai",
+      "byok",
+      "ollama",
+      "claude",
+      "openai",
+      "gemini",
+      "zgody",
+      "czat"
+    ]
+  },
+  "backup-restore": {
+    "title": "Kopia zapasowa i bezpieczne przywracanie danych",
+    "badge": "Lokalnie bez AI · Podgląd przed zapisem",
+    "summary": "Pobierz pełne archiwum przestrzeni roboczej (CSV, JSON, załączniki i manifest SHA-256) albo przetestuj przywracanie z podglądem rekordów przed jakimkolwiek nadpisaniem danych.",
+    "keywords": [
+      "kopia",
+      "backup",
+      "eksport",
+      "przywracanie",
+      "restore",
+      "zip",
+      "archiwum",
+      "sha256",
+      "manifest"
+    ]
+  }
+}

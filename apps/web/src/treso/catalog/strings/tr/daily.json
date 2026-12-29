@@ -1,0 +1,269 @@
+{
+  "dash-day0-start": {
+    "title": "2 dakikada nasıl başlanır",
+    "body": "Ana banka hesabınızı ekleyin veya bir CSV ekstresi yükleyin — kasanız kesin bakiyeleri, kategorileri ve aylık finansal nabzınızı anında hesaplar.",
+    "actionLabel": "CSV ekstresi içe aktar",
+    "keywords": [
+      "başlangıç",
+      "hesap",
+      "csv",
+      "içe aktar",
+      "ilk adımlar"
+    ]
+  },
+  "dash-vault-overview": {
+    "title": "Kasanıza sakin bir bakış",
+    "body": "Üstteki kasa kartı kesin net bakiyenizi ve 12 aylık eğiliminizi gösterir. Onay bekleyen öğeler tek bir inceleme düğmesinin altında düzenli biçimde durur.",
+    "actionLabel": "Varlık Merkezini aç",
+    "keywords": [
+      "özet",
+      "kasa",
+      "net varlık",
+      "eğilim"
+    ]
+  },
+  "tx-quick-entry": {
+    "title": "Hızlı giriş ve otomatik kurallar",
+    "body": "Bir alıcıya kategori atadığınızda Tresorium bir kural kaydedebilir; böylece gelecekteki işlemler otomatik olarak kategorilenir.",
+    "actionLabel": "Kategoriler ve kurallar",
+    "keywords": [
+      "işlemler",
+      "gider",
+      "gelir",
+      "kurallar",
+      "kategoriler"
+    ]
+  },
+  "import-banks-guide": {
+    "title": "İçe aktarmadan önce güvenli önizleme",
+    "body": "Her CSV içe aktarımı önce tam bir önizleme gösterir ve defterinize hiçbir şey işlenmeden önce olası yinelenen kayıtları işaretler.",
+    "actionLabel": "CSV içe aktarma rehberi",
+    "keywords": [
+      "içe aktar",
+      "csv",
+      "banka",
+      "yinelenenler",
+      "ekstre"
+    ]
+  },
+  "dash-day0-first-tx": {
+    "title": "Hesap hazır — ilk işleminizi veya CSV dosyanızı ekleyin",
+    "body": "Hesabınız kuruldu ancak defter hâlâ boş. Grafiklere hayat vermek için güncel bir CSV ekstresi yükleyin veya Treso'ya bir gider yazın (örn. '45,50 Fırın').",
+    "actionLabel": "CSV içe aktarma adımları",
+    "keywords": [
+      "başlangıç",
+      "ilk",
+      "işlem",
+      "csv",
+      "içe aktar"
+    ]
+  },
+  "accounts-opening-balance": {
+    "title": "Açılış bakiyesi ve Benim / Bizim kapsam sınırı",
+    "body": "Tresorium'un bankanızla kuruşu kuruşuna eşleşmesi için takibe başladığınız günün kesin açılış bakiyesini girin. Benim ve Bizim seçimi hane görünürlüğünü belirler.",
+    "actionLabel": "Hane gizliliği nasıl çalışır?",
+    "keywords": [
+      "hesaplar",
+      "hesap",
+      "açılış",
+      "bakiye",
+      "benim",
+      "bizim"
+    ]
+  },
+  "accounts-opening-unknown": {
+    "title": "Eksik açılış bakiyesini tamamlayın",
+    "body": "Bir veya daha fazla hesabın henüz açılış bakiyesi yok. Bu değer olmadan hesaplanan bakiye, tam banka bakiyeniz yerine yalnızca içe aktarılan kayıtları yansıtır.",
+    "actionLabel": "Hesapları aç",
+    "keywords": [
+      "açılış",
+      "bakiye",
+      "eksik",
+      "hesap"
+    ]
+  },
+  "tx-transfer-vs-expense": {
+    "title": "Kendi hesaplarınız arası transferler gider değildir",
+    "body": "Kendi hesaplarınız arasında para taşırken (birikim aktarımı veya kredi kartı ödemesi gibi), aylık harcamaların doğru kalması için Gider yerine Transfer seçin.",
+    "actionLabel": "Kategori alanına odaklan",
+    "keywords": [
+      "transfer",
+      "gider",
+      "işlemler",
+      "çift sayım",
+      "kategori"
+    ]
+  },
+  "import-conflicts-help": {
+    "title": "Kaydetmeden önce işaretlenen çakışmaları çözün",
+    "body": "Önizleme, mevcut defter kayıtlarıyla eşleşen satırları tespit etti. Toplu işlemi kaydetmeden önce her çakışmayı inceleyip Atla veya Yine de içe aktar seçeneğini belirleyin.",
+    "actionLabel": "CSV adım adım rehberini aç",
+    "keywords": [
+      "içe aktar",
+      "çakışmalar",
+      "yinelenenler",
+      "csv",
+      "önizleme"
+    ]
+  },
+  "import-invalid-rows-help": {
+    "title": "CSV dosyanızdaki hatalı satırları düzeltin",
+    "body": "Bazı satırlarda geçersiz tarih, tutar veya para birimi var. Önizlemede sütun eşleştirmesini kontrol edin — hatalı satırlar asla sessizce içe aktarılmaz.",
+    "actionLabel": "Örnek CSV düzenini gör",
+    "keywords": [
+      "içe aktar",
+      "geçersiz",
+      "satırlar",
+      "csv",
+      "biçim",
+      "ayırıcı"
+    ]
+  },
+  "inbox-automation-overview": {
+    "title": "Gelen Kutusu: telefon bildirimleri için güvenli inceleme kuyruğu",
+    "body": "MacroDroid, Tasker veya Apple Shortcuts'tan gelen ödeme uyarıları önce incelemeniz için buraya düşer. Siz onaylamadan defterinize hiçbir şey işlenmez.",
+    "actionLabel": "Adım adım telefon kurulumu",
+    "keywords": [
+      "gelen kutusu",
+      "telefon",
+      "macrodroid",
+      "tasker",
+      "apple shortcuts",
+      "kısayollar",
+      "otomasyon",
+      "bildirimler"
+    ]
+  },
+  "inbox-review-queue-help": {
+    "title": "Bekleyen Gelen Kutusu olayları kararınızı bekliyor",
+    "body": "Geçerli ödeme uyarılarını onaylayın, kategori atayın veya yinelenenleri reddedin. Aynı idempotency anahtarını paylaşan reddedilmiş olaylar tekrar görünmez.",
+    "actionLabel": "Gelen Kutusu nasıl çalışır?",
+    "keywords": [
+      "gelen kutusu",
+      "kuyruk",
+      "bekleyen",
+      "inceleme"
+    ]
+  },
+  "cashflow-sankey-overview": {
+    "title": "Sankey nakit akışı diyagramını okuma",
+    "body": "Akış, soldaki gelir girişlerinizi sağdaki gider ve birikimlerden ayırır. Kendi hesaplarınız arasındaki onaylı iç transferler toplamları şişirmemek için otomatik olarak hariç tutulur.",
+    "actionLabel": "İşlemleri incele",
+    "keywords": [
+      "nakit akışı",
+      "sankey",
+      "gelir",
+      "giderler",
+      "birikim",
+      "transferler"
+    ]
+  },
+  "cashflow-bars-mobile": {
+    "title": "Kategori çubukları ve hızlı detay inceleme",
+    "body": "Seçili döneme ait işlemlere doğrudan atlamak için herhangi bir kategori çubuğuna dokunun. Kompakt çubuk görünümü ile tam Sankey akışı arasında istediğiniz zaman geçiş yapabilirsiniz.",
+    "keywords": [
+      "nakit akışı",
+      "çubuklar",
+      "mobil",
+      "kategoriler",
+      "detay"
+    ]
+  },
+  "cashflow-compare-yearly": {
+    "title": "Ayları ve yıllık eğilimleri karşılaştırma",
+    "body": "Kategori bazında aydan aya kesin değişimleri görmek için Karşılaştır'ı kullanın ya da 12 ayın tamamını en küçük para biriminde yan yana incelemek için Yıllık görünümüne geçin.",
+    "keywords": [
+      "nakit akışı",
+      "karşılaştır",
+      "yıllık",
+      "eğilim",
+      "ay"
+    ]
+  },
+  "cashflow-uncategorized-signal": {
+    "title": "Bu dönemde kategorisiz öğeler var",
+    "body": "Bu aralıktaki bazı işlemlerin henüz kategorisi yok. Gelecek raporların otomatik olarak temiz kalması için kategori atayın veya deterministik bir kural ekleyin.",
+    "actionLabel": "Kategoriler ve kuralları aç",
+    "keywords": [
+      "kategorisiz",
+      "kurallar",
+      "kategoriler",
+      "nakit akışı"
+    ]
+  },
+  "banks-ais-readonly": {
+    "title": "Salt okunur açık bankacılık (AIS) ve 90 günlük onay",
+    "body": "Banka bağlantıları yalnızca salt okunur Hesap Bilgi Hizmeti (AIS) erişimi kullanır — Tresorium asla ödeme başlatamaz. Banka onayları genellikle 90 gün geçerlidir ve istediğiniz zaman yenilenebilir veya iptal edilebilir.",
+    "actionLabel": "Enable Banking rehberi",
+    "keywords": [
+      "bankalar",
+      "enable banking",
+      "ais",
+      "psd2",
+      "onay",
+      "salt okunur"
+    ]
+  },
+  "banks-consent-expiring-signal": {
+    "title": "Banka onayının süresi 14 gün içinde doluyor",
+    "body": "Otomatik işlem içe aktarımının kesintisiz devam etmesi için banka yetkilendirmenizi süresi dolmadan yenileyin.",
+    "keywords": [
+      "banka",
+      "onay",
+      "süresi doluyor",
+      "yenile",
+      "90 gün"
+    ]
+  },
+  "banks-connection-expired-signal": {
+    "title": "Bir banka bağlantısının süresi doldu",
+    "body": "Yeni ekstreleri almaya devam etmek için bankayı yeniden bağlayın. Daha önce eşitlenmiş işlemler defterinizde güvenle saklanmaya devam eder.",
+    "keywords": [
+      "banka",
+      "süresi doldu",
+      "yeniden bağla",
+      "eşitleme"
+    ]
+  },
+  "rules-priority-order": {
+    "title": "Deterministik kural önceliği nasıl çalışır?",
+    "body": "Kurallar her zaman isteğe bağlı AI önerilerinden önce ve öncelik sırasına göre çalışır (daha küçük sayı önce eşleşir). Regex desenlerini test edebilir veya istediğiniz zaman bölgesel bir başlangıç paketi kurabilirsiniz.",
+    "keywords": [
+      "kurallar",
+      "öncelik",
+      "regex",
+      "kategorileme",
+      "kural paketi"
+    ]
+  },
+  "rules-categories-hierarchy": {
+    "title": "İki düzeyli kategoriler ve güvenli arşivleme",
+    "body": "Üst düzey kategorileri sade tutun (örn. Konut, Gıda, Ulaşım) ve altlarına isteğe bağlı alt kategoriler ekleyin. Bir kategoriyi arşivlemek onu seçim listelerinden gizlerken geçmiş raporları korur.",
+    "keywords": [
+      "kategoriler",
+      "hiyerarşi",
+      "arşiv",
+      "alt kategoriler"
+    ]
+  },
+  "rules-tags-crosscut": {
+    "title": "Kategorileri çoğaltmadan kesişen etiketler kullanın",
+    "body": "Kategori ağacınızı şişirmek yerine seyahat, vergi indirimi veya geri ödenecek masraf gibi birden fazla kategoriye yayılan konular için etiketleri kullanın.",
+    "keywords": [
+      "etiketler",
+      "filtre",
+      "kategoriler",
+      "gruplama"
+    ]
+  },
+  "rules-empty-signal": {
+    "title": "Henüz etkin kategorileme kuralı yok",
+    "body": "İçe aktarılan işlemlerin kendiliğinden kategorilenmesi için düzenli bir alıcıya ilk kuralınızı oluşturun veya bir başlangıç kural paketi uygulayın.",
+    "keywords": [
+      "kurallar",
+      "başlangıç",
+      "boş",
+      "otomasyon"
+    ]
+  }
+}

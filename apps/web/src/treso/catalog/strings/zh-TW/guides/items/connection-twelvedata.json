@@ -1,0 +1,39 @@
+{
+  "title": "Twelve Data（股票與 ETF）",
+  "badge": "免費 Basic 方案主要涵蓋美股",
+  "summary": "自動重新整理股票與 ETF 報價的選用金鑰。針對超出方案範圍的標的，Tresorium 絕不猜測價格 — 隨時可於「批次估值」數秒內更新。",
+  "steps": {
+    "create_account": {
+      "title": "建立 Twelve Data 帳號",
+      "body": "在 Twelve Data 註冊 — 免費 Basic 方案提供每日額度，主要涵蓋美國交易所。"
+    },
+    "copy_key": {
+      "title": "從 API Keys 複製主金鑰",
+      "body": "開啟您的 Twelve Data 儀表板，進入 API Keys 並複製個人金鑰。"
+    },
+    "test_or_manual": {
+      "title": "選擇等級並測試，或使用批次估值",
+      "body": "將金鑰貼入 Twelve Data 卡片，選擇對應方案等級並測試。超出 API 方案的標的隨時可手動或以 CSV 更新。"
+    }
+  },
+  "copyBoxes": {
+    "twelvedata_checklist": {
+      "label": "股票與 ETF 小提示",
+      "content": "• 於「投資」畫面為每檔標的指定交易所 MIC 代碼\n• 免費 Basic 主要涵蓋美國市場\n• 歐洲交易所（GPW / XETRA）可透過「批次估值」輕鬆更新"
+    }
+  },
+  "externalLinks": {
+    "signup": "註冊 Twelve Data"
+  },
+  "caveat": "免費 Basic 等級設有每日請求上限且主要涵蓋美國交易所。歐洲 ETF 與華沙掛牌標的 (XETR/XWAR) 需付費方案或使用批次手動估值。",
+  "primaryCtaLabel": "前往 Twelve Data 表單",
+  "keywords": [
+    "twelvedata",
+    "twelve data",
+    "股票",
+    "etf",
+    "交易所",
+    "mic",
+    "報價"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Enable Banking (PSD2)",
+  "badge": "Personnel (Restricted Mode)",
+  "summary": "Lecture directe des soldes et transactions des banques européennes via l'open banking (AIS uniquement).",
+  "steps": {
+    "open_panel": {
+      "title": "Connectez-vous à Enable Banking Control Panel",
+      "body": "Créez une application personnelle en Restricted Mode — conçue pour connecter vos propres comptes bancaires."
+    },
+    "register_callback": {
+      "title": "Autorisez la Redirect URL et téléchargez la clé RSA",
+      "body": "Collez l'URL de rappel copiée ci-dessus dans les réglages de votre app, puis générez et téléchargez le fichier de clé privée RSA (PEM)."
+    },
+    "save_credentials": {
+      "title": "Scellez Application ID et clé PEM dans le coffre",
+      "body": "Collez les deux champs dans Tresorium et enregistrez — ensuite, connectez vos banques depuis « Connexions bancaires »."
+    }
+  },
+  "copyBoxes": {
+    "enable_banking_callback": {
+      "label": "URL de redirection fixe"
+    }
+  },
+  "externalLinks": {
+    "signup": "Ouvrir le panneau Enable Banking"
+  },
+  "caveat": "La durée du consentement PSD2 dépend de votre banque et demande un renouvellement périodique. Le mode Restricted Mode connecte vos comptes personnels strictement en lecture seule.",
+  "primaryCtaLabel": "Aller au formulaire de clé",
+  "keywords": [
+    "enable banking",
+    "psd2",
+    "open banking",
+    "banque",
+    "callback",
+    "redirection",
+    "rsa",
+    "pem"
+  ]
+}

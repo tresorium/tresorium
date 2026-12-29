@@ -1,0 +1,126 @@
+{
+  "emergencyVault": {
+    "title": "Bóveda de emergencia",
+    "description": "Lista de continuidad protegida por reautenticación e instrucciones esenciales para contactos familiares de confianza.",
+    "emptyTitle": "La bóveda de emergencia está vacía",
+    "emptyDescription": "Guarda referencias clave de entidades y recordatorios de revisión periódica tras una reautenticación reciente.",
+    "reviewInterval": "Revisión periódica cada {{days}} día(s)",
+    "reviewNeeded": "Revisión recomendada",
+    "upToDate": "Al día",
+    "reviewReasonsTitle": "Motivos de revisión",
+    "reviewReasons": {
+      "empty_vault": "Aún no hay elementos de continuidad guardados",
+      "review_date_due": "Se ha alcanzado la fecha de revisión programada",
+      "wealth_changed": "Las cuentas o activos cambiaron desde la última actualización"
+    },
+    "forbiddenTitle": "Están estrictamente prohibidos contraseñas, PIN, números completos de tarjeta, CVV, secretos 2FA, códigos de recuperación, tokens de API, claves privadas y frases semilla.",
+    "limitationNotice": "La validación por patrones bloquea formatos conocidos de credenciales, tarjetas, claves privadas, semillas y tokens, pero no garantiza detectar contraseñas escritas como palabras comunes. Nunca introduzcas contraseñas ni secretos; las notas sin procesar y el texto de adjuntos nunca se importan automáticamente.",
+    "addItemTitle": "Añadir entrada controlada de continuidad",
+    "editItemTitle": "Actualizar entrada de continuidad",
+    "formHint": "Descripciones breves de hasta 240 caracteres. Solo se admiten los últimos 4 dígitos y direcciones cripto públicas validadas por red.",
+    "itemsTitle": "Elementos de continuidad guardados",
+    "itemsDescription": "Cifrados con tu clave DEK de ámbito; nunca se incluyen en copias de seguridad ZIP estándar.",
+    "inventoryTitle": "Referencias detectadas de activos y contratos",
+    "inventoryDescription": "Referencias generales de tus ámbitos visibles (sin notas sin procesar ni texto de adjuntos).",
+    "inventoryCount": "{{count}} elemento(s) visible(s)",
+    "actions": "Acciones",
+    "saveBtn": "Guardar entrada",
+    "updateBtn": "Actualizar entrada",
+    "saving": "Guardando…",
+    "editBtn": "Editar",
+    "cancelEdit": "Cancelar",
+    "savedNotice": "Entrada de continuidad cifrada y guardada.",
+    "updatedNotice": "Entrada de continuidad actualizada.",
+    "loadError": "No se pudieron cargar las entradas de la Bóveda de emergencia.",
+    "saveError": "No se pudo guardar la entrada de la Bóveda de emergencia.",
+    "visibility": {
+      "private": "Privado (solo yo)",
+      "shared": "Compartido (hogar)"
+    },
+    "fields": {
+      "section": "Sección",
+      "visibility": "Ámbito",
+      "label": "Entidad o nombre del elemento",
+      "contact": "Canal de contacto",
+      "instruction": "Instrucción de continuidad",
+      "last4": "Últimos 4 dígitos (opcional)",
+      "location": "Ubicación del documento o dispositivo (opcional)",
+      "publicAddress": "Dirección cripto pública (opcional)",
+      "reviewOn": "Próxima fecha de revisión (opcional)"
+    },
+    "placeholders": {
+      "label": "p. ej., Cuenta corriente del banco principal",
+      "contact": "p. ej., Línea de sucesiones o teléfono del asesor",
+      "instruction": "p. ej., Presentar documentación en sucursal; sin contraseñas ni PIN",
+      "location": "p. ej., Archivador de casa, estante 2",
+      "publicAddress": "p. ej., bc1… o 0x… o solana:…"
+    },
+    "sections": {
+      "banks": "Bancos",
+      "brokers": "Brókeres",
+      "bonds": "Bonos del Tesoro",
+      "crypto": "Cripto",
+      "metals": "Metales preciosos",
+      "real_estate": "Inmuebles",
+      "vehicles": "Vehículos",
+      "loans": "Préstamos y pasivos",
+      "policies": "Seguros y pólizas",
+      "business": "Empresa y contabilidad",
+      "instructions": "Instrucciones y contactos"
+    },
+    "export": {
+      "title": "Exportación imprimible HTML/PDF con reautenticación",
+      "description": "Genera un documento HTML independiente sin conexión para imprimir localmente a PDF sin recursos externos, sin caché PWA y con aislamiento estricto de ámbito.",
+      "scopeLabel": "Ámbito patrimonial incluido",
+      "views": {
+        "mine": "Mi patrimonio (solo privado)",
+        "ours": "Compartido (solo hogar)",
+        "all": "Mío + Compartido (nunca privado de la pareja)"
+      },
+      "amountsLabel": "Nivel de detalle de importes",
+      "amounts": {
+        "none": "Sin importes (predeterminado)",
+        "approximate": "Aproximados (redondeados a miles)",
+        "full": "Importes exactos completos"
+      },
+      "includeLocations": "Incluir ubicaciones físicas de objetos de valor y hardware",
+      "includeAddresses": "Incluir direcciones cripto públicas",
+      "selectCol": "Incluir",
+      "selectionModeLabel": "Modo de selección para exportar",
+      "selectionModes": {
+        "explicit": "Solo entradas marcadas explícitamente ({{items}} elemento(s) de bóveda, {{inventory}} referencia(s) de activos)",
+        "allInView": "Todo lo visible en el ámbito elegido (confirmación explícita)"
+      },
+      "selectionRequired": "Selecciona al menos un elemento de la bóveda o una referencia de activo arriba, o cambia explícitamente el modo de selección para exportar todo el ámbito.",
+      "reauthPasswordLabel": "Confirma tu contraseña para autorizar esta exportación de un solo uso",
+      "noAutoDeliveryNotice": "Tresorium nunca envía automáticamente archivos de la Bóveda de emergencia ni implementa mecanismos de envío póstumo. Cada miembro confirma y exporta su parte privada.",
+      "downloadHtmlBtn": "Confirmar y descargar HTML imprimible",
+      "exporting": "Autorizando y exportando…",
+      "downloadedNotice": "HTML imprimible de la Bóveda de emergencia descargado localmente. Ábrelo sin conexión e imprímelo en PDF si lo deseas.",
+      "passwordRequired": "Introduce tu contraseña actual para confirmar esta exportación.",
+      "reauthFailed": "Falló la reautenticación. Verifica tu contraseña e inténtalo de nuevo.",
+      "failed": "La exportación de la Bóveda de emergencia falló o fue bloqueada.",
+      "outOfScopeBadge": "Fuera del alcance de exportación",
+      "summaryTitle": "Resumen de exportación",
+      "summaryIncluded": "Se exportarán {{total}} registros ({{items}} elementos de bóveda, {{inventory}} registros de inventario) en el ámbito: {{scope}}.",
+      "scopeMismatchWarning": "{{excluded}} elementos seleccionados están fuera del ámbito ({{scope}}) y se omitirían. Amplía el ámbito a Todos o quita esas selecciones antes de exportar.",
+      "expandScopeAction": "Incluir todos los ámbitos",
+      "pruneExcludedAction": "Desmarcar elementos fuera del ámbito",
+      "scopeSyncing": "Sincronizando el resumen para el ámbito seleccionado…",
+      "scopeSyncError": "No se pudieron cargar los elementos para el ámbito de exportación seleccionado. Inténtalo de nuevo."
+    },
+    "bundle": {
+      "recipientLabel": "Destinatario público age sin conexión (opcional, para paquete .zip.age)",
+      "recipientPlaceholder": "age1pq1... o age1...",
+      "separateChannelHint": "Pega SOLO el destinatario público age (nunca AGE-SECRET-KEY-…). Entrega la clave privada de descifrado por un canal físico o independiente y prueba una vez el descifrado sin conexión.",
+      "downloadAgeBtn": "Confirmar y descargar paquete cifrado .zip.age",
+      "recipientRequired": "Introduce un destinatario público age válido (age1pq1... o age1...) para crear un paquete cifrado.",
+      "downloadedNotice": "Paquete cifrado .zip.age de la Bóveda de emergencia descargado. Prueba el descifrado sin conexión con age v1.4.0 oficial y verifica los hashes SHA-256 de manifest.json.",
+      "failed": "La exportación del paquete cifrado de la Bóveda de emergencia falló o fue bloqueada."
+    },
+    "statusChecking": "Comprobando...",
+    "statusError": "Estado no disponible",
+    "statusEmpty": "Aún no configurado",
+    "closeFormBtn": "Ocultar formulario"
+  }
+}

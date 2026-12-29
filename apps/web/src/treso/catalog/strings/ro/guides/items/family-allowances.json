@@ -1,0 +1,51 @@
+{
+  "title": "Alocații de familie și borcanele copiilor",
+  "badge": "Gestionat de tutori · Fără conturi pentru copii",
+  "summary": "Configurează alocații recurente, împărțiri procentuale pe borcane (cheltuieli, economii, dăruire) și un registru transparent fără a crea conturi de conectare pentru copii.",
+  "steps": {
+    "create_program": {
+      "title": "Creează un program de alocație",
+      "body": "Introdu numele copilului, moneda și domeniul. Tutorii gestionează împreună registrul într-o singură vedere calmă."
+    },
+    "cadence_amount": {
+      "title": "Setează frecvența și suma recurentă",
+      "body": "Alege acordări săptămânale sau lunare și o sumă de bază constantă, astfel încât bugetarea să fie previzibilă."
+    },
+    "jar_split": {
+      "title": "Configurează procentele borcanelor (total 100%)",
+      "body": "Împarte fiecare acordare pe borcane precum cheltuieli, obiectiv de economii și dăruire. Procentele borcanelor trebuie să însumeze exact 100%."
+    },
+    "record_entry": {
+      "title": "Înregistrează acordări, cheltuieli sau transferuri",
+      "body": "Fiecare plată, cumpărătură sau transfer între borcane este consemnat în fila Istoric, cu o trasabilitate clară."
+    },
+    "guardians": {
+      "title": "Verifică permisiunile tutorilor",
+      "body": "Deschide secțiunea Tutori pentru a verifica ce membri ai gospodăriei pot înregistra operațiuni față de cei cu acces doar-citire."
+    }
+  },
+  "copyBoxes": {
+    "jar_split_template": {
+      "label": "Împărțire clasică pe 3 borcane (60 / 30 / 10)",
+      "hint": "Un punct de plecare simplu — ajustează proporțiile în funcție de vârsta copilului.",
+      "content": "Borcan cheltuieli: 60%\nEconomii / obiectiv mare: 30%\nDăruire / cadouri: 10%"
+    }
+  },
+  "conditionalWarnings": {
+    "guardian_managed_only": {
+      "title": "Gestionat exclusiv de tutori",
+      "body": "Copiii nu primesc date separate de conectare și nici acces la conturile adulților — analizați borcanele împreună pe dispozitivul unui tutore."
+    }
+  },
+  "caveat": "Borcanele de alocații funcționează ca un registru familial dedicat și nu modifică niciodată soldurile reale ale conturilor tale bancare decât dacă înregistrezi o tranzacție separată.",
+  "primaryCtaLabel": "Mergi la borcanele de alocații",
+  "keywords": [
+    "alocații",
+    "borcane",
+    "copii",
+    "familie",
+    "tutori",
+    "istoric",
+    "împărțire"
+  ]
+}

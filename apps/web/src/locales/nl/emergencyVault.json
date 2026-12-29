@@ -1,0 +1,126 @@
+{
+  "emergencyVault": {
+    "title": "Noodkluis",
+    "description": "Door herauthenticatie beschermde continuïteitschecklist en essentiële instructies voor vertrouwde familiecontacten.",
+    "emptyTitle": "Noodkluis is leeg",
+    "emptyDescription": "Bewaar kritieke instellingsverwijzingen en periodieke controleherinneringen achter een verse herauthenticatie.",
+    "reviewInterval": "Periodieke controle elke {{days}} dag(en)",
+    "reviewNeeded": "Controle aanbevolen",
+    "upToDate": "Actueel",
+    "reviewReasonsTitle": "Aanleidingen voor controle",
+    "reviewReasons": {
+      "empty_vault": "Nog geen continuïteitsitems opgeslagen",
+      "review_date_due": "Geplande controledatum bereikt",
+      "wealth_changed": "Rekeningen of activa gewijzigd sinds laatste kluisupdate"
+    },
+    "forbiddenTitle": "Wachtwoorden, pincodes, volledige kaartnummers, CVV-codes, 2FA-geheimen, herstelcodes, API-tokens, privésleutels en seed phrases zijn strikt verboden.",
+    "limitationNotice": "Patroonvalidatie blokkeert bekende inlogformaten, kaartnummers, privésleutels, seeds en tokens, maar kan niet garanderen dat willekeurige wachtwoorden in gewone woorden worden herkend. Voer nooit wachtwoorden of geheimen in; ruwe notities en bijlagetekst worden nooit automatisch geïmporteerd.",
+    "addItemTitle": "Gecontroleerd continuïteitsitem toevoegen",
+    "editItemTitle": "Continuïteitsitem bijwerken",
+    "formHint": "Korte beschrijvingen tot 240 tekens. Alleen de laatste 4 cijfers en netwerkgevalideerde publieke cryptoadressen worden geaccepteerd.",
+    "itemsTitle": "Opgeslagen continuïteitsitems",
+    "itemsDescription": "Versleuteld met je bereik-DEK; nooit opgenomen in standaard ZIP-back-ups.",
+    "inventoryTitle": "Gedetecteerde verwijzingen naar activa & contracten",
+    "inventoryDescription": "Verwijzingen op hoofdlijnen uit je zichtbare bereiken (zonder ruwe notities of bijlagetekst).",
+    "inventoryCount": "{{count}} zichtbare item(s)",
+    "actions": "Acties",
+    "saveBtn": "Item opslaan",
+    "updateBtn": "Item bijwerken",
+    "saving": "Opslaan…",
+    "editBtn": "Bewerken",
+    "cancelEdit": "Annuleren",
+    "savedNotice": "Continuïteitsitem versleuteld en opgeslagen.",
+    "updatedNotice": "Continuïteitsitem bijgewerkt.",
+    "loadError": "Kan items uit de Noodkluis niet laden.",
+    "saveError": "Kan item niet opslaan in de Noodkluis.",
+    "visibility": {
+      "private": "Privé (alleen ik)",
+      "shared": "Gedeeld (huishouden)"
+    },
+    "fields": {
+      "section": "Sectie",
+      "visibility": "Bereik",
+      "label": "Instelling of itemlabel",
+      "contact": "Contactkanaal",
+      "instruction": "Continuïteitsinstructie",
+      "last4": "Laatste 4 cijfers (optioneel)",
+      "location": "Locatie van document of hardware (optioneel)",
+      "publicAddress": "Publiek cryptoadres (optioneel)",
+      "reviewOn": "Volgende controledatum (optioneel)"
+    },
+    "placeholders": {
+      "label": "bijv. Hoofdbetaalrekening bank",
+      "contact": "bijv. Nabestaandendesk of telefoon adviseur",
+      "instruction": "bijv. Documenten tonen op kantoor; geen wachtwoorden of pincodes",
+      "location": "bijv. Thuisordner plank 2",
+      "publicAddress": "bijv. bc1… of 0x… of solana:…"
+    },
+    "sections": {
+      "banks": "Banken",
+      "brokers": "Brokers",
+      "bonds": "Staatsobligaties",
+      "crypto": "Crypto",
+      "metals": "Edelmetalen",
+      "real_estate": "Vastgoed",
+      "vehicles": "Voertuigen",
+      "loans": "Leningen & schulden",
+      "policies": "Verzekeringen & polissen",
+      "business": "Zakelijk & boekhouding",
+      "instructions": "Instructies & contacten"
+    },
+    "export": {
+      "title": "Hergeauthenticeerde afdrukbare HTML/PDF-export",
+      "description": "Genereert een zelfstandig offline HTML-document om lokaal naar PDF af te drukken zonder externe bronnen, zonder PWA-cache en met strikte bereikisolatie.",
+      "scopeLabel": "Opgenomen vermogensbereik",
+      "views": {
+        "mine": "Mijn vermogen (alleen privé)",
+        "ours": "Gedeeld (alleen huishouden)",
+        "all": "Mijn + gedeeld (nooit privé van partner)"
+      },
+      "amountsLabel": "Weergave bedragen",
+      "amounts": {
+        "none": "Geen bedragen (standaard)",
+        "approximate": "Globale bedragen (afgerond op duizendtallen)",
+        "full": "Volledige exacte bedragen"
+      },
+      "includeLocations": "Fysieke locaties van kostbaarheden & hardware opnemen",
+      "includeAddresses": "Publieke cryptoadressen opnemen",
+      "selectCol": "Opnemen",
+      "selectionModeLabel": "Selectiemodus export",
+      "selectionModes": {
+        "explicit": "Alleen expliciet aangevinkte items ({{items}} kluisitem(s), {{inventory}} activaverwijzing(en))",
+        "allInView": "Alles zichtbaar binnen gekozen bereik (expliciete bevestiging)"
+      },
+      "selectionRequired": "Selecteer hierboven minimaal één kluisitem of activaverwijzing, of schakel expliciet over naar alles binnen bereik exporteren.",
+      "reauthPasswordLabel": "Bevestig je wachtwoord om deze eenmalige export te autoriseren",
+      "noAutoDeliveryNotice": "Tresorium verstuurt Noodkluis-bestanden nooit automatisch en gebruikt geen dead-man's switches. Elke partner bevestigt en exporteert het eigen privédeel.",
+      "downloadHtmlBtn": "Bevestigen & afdrukbare HTML downloaden",
+      "exporting": "Autoriseren en exporteren…",
+      "downloadedNotice": "Afdrukbare Noodkluis-HTML lokaal gedownload. Open het bestand offline en druk desgewenst af naar PDF.",
+      "passwordRequired": "Voer je huidige wachtwoord in om deze export te bevestigen.",
+      "reauthFailed": "Herauthenticatie mislukt. Controleer je wachtwoord en probeer het opnieuw.",
+      "failed": "Export van Noodkluis mislukt of geblokkeerd.",
+      "outOfScopeBadge": "Buiten exportbereik",
+      "summaryTitle": "Exportsamenvatting",
+      "summaryIncluded": "Er worden {{total}} items geëxporteerd ({{items}} kluisitems, {{inventory}} inventarisitems) binnen bereik: {{scope}}.",
+      "scopeMismatchWarning": "{{excluded}} geselecteerde items vallen buiten bereik ({{scope}}) en zouden worden weggelaten. Breid het bereik uit naar Alles of verwijder ze vóór export.",
+      "expandScopeAction": "Alle bereiken opnemen",
+      "pruneExcludedAction": "Items buiten bereik uitvinken",
+      "scopeSyncing": "Samenvatting synchroniseren voor het geselecteerde bereik…",
+      "scopeSyncError": "Kan items voor het geselecteerde exportbereik niet laden. Probeer opnieuw."
+    },
+    "bundle": {
+      "recipientLabel": "Offline age publieke ontvanger (optioneel, voor .zip.age-bundel)",
+      "recipientPlaceholder": "age1pq1… of age1…",
+      "separateChannelHint": "Plak ALLEEN de publieke age-ontvanger (nooit AGE-SECRET-KEY-…). Lever de privésleutel voor ontsleuteling via een apart fysiek of out-of-band kanaal en test offline ontsleuteling eenmalig.",
+      "downloadAgeBtn": "Bevestigen & versleutelde .zip.age-bundel downloaden",
+      "recipientRequired": "Voer een geldige publieke age-ontvanger in (age1pq1… of age1…) om een versleutelde bundel te maken.",
+      "downloadedNotice": "Versleutelde .zip.age Noodkluis-bundel gedownload. Test offline ontsleuteling met officiële age v1.4.0 en controleer de SHA-256-hashes in manifest.json.",
+      "failed": "Export van versleutelde Noodkluis-bundel mislukt of geblokkeerd."
+    },
+    "statusChecking": "Controleren...",
+    "statusError": "Status niet beschikbaar",
+    "statusEmpty": "Nog niet ingesteld",
+    "closeFormBtn": "Formulier verbergen"
+  }
+}

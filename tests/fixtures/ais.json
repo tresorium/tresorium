@@ -1,0 +1,148 @@
+{
+  "accountUid": "eb-acct-pl-mbank-001",
+  "iban": "PL61109010140000071219812874",
+  "balances": {
+    "balances": [
+      {
+        "name": "Closing Booked",
+        "balance_type": "CLBD",
+        "balance_amount": {
+          "amount": "2450.75",
+          "currency": "PLN"
+        },
+        "reference_date": "2027-03-10",
+        "last_change_date_time": "2027-03-10T08:00:00Z"
+      },
+      {
+        "name": "Closing Available",
+        "balance_type": "CLAV",
+        "balance_amount": {
+          "amount": "2330.75",
+          "currency": "PLN"
+        },
+        "reference_date": "2027-03-10",
+        "last_change_date_time": "2027-03-10T08:00:00Z"
+      }
+    ]
+  },
+  "transactionsPage1": {
+    "transactions": [
+      {
+        "entry_reference": "a",
+        "transaction_id": "tx-eb-a-001",
+        "status": "BOOK",
+        "booking_date": "2027-03-08",
+        "value_date": "2027-03-08",
+        "transaction_date": "2027-03-07",
+        "credit_debit_indicator": "DBIT",
+        "transaction_amount": {
+          "amount": "49.50",
+          "currency": "PLN"
+        },
+        "creditor": {
+          "name": "Biedronka 1042"
+        },
+        "remittance_information": ["Zakupy spożywcze"]
+      },
+      {
+        "entry_reference": "b",
+        "transaction_id": "tx-eb-b-002",
+        "status": "PDNG",
+        "booking_date": null,
+        "value_date": "2027-03-09",
+        "transaction_date": "2027-03-09",
+        "credit_debit_indicator": "DBIT",
+        "transaction_amount": {
+          "amount": "120.00",
+          "currency": "PLN"
+        },
+        "creditor": {
+          "name": "PKP Intercity"
+        },
+        "remittance_information": ["Bilet kolejowy Warszawa-Kraków"]
+      }
+    ],
+    "continuation_key": "cursor-page-2"
+  },
+  "transactionsPage2AfterResume": {
+    "transactions": [
+      {
+        "entry_reference": "b",
+        "transaction_id": "tx-eb-b-002",
+        "status": "BOOK",
+        "booking_date": "2027-03-10",
+        "value_date": "2027-03-10",
+        "transaction_date": "2027-03-09",
+        "credit_debit_indicator": "DBIT",
+        "transaction_amount": {
+          "amount": "120.00",
+          "currency": "PLN"
+        },
+        "creditor": {
+          "name": "PKP Intercity"
+        },
+        "remittance_information": ["Bilet kolejowy Warszawa-Kraków"]
+      },
+      {
+        "entry_reference": "a",
+        "transaction_id": "tx-eb-a-001",
+        "status": "BOOK",
+        "booking_date": "2027-03-08",
+        "value_date": "2027-03-08",
+        "transaction_date": "2027-03-07",
+        "credit_debit_indicator": "DBIT",
+        "transaction_amount": {
+          "amount": "49.50",
+          "currency": "PLN"
+        },
+        "creditor": {
+          "name": "Biedronka 1042"
+        },
+        "remittance_information": ["Zakupy spożywcze"]
+      }
+    ],
+    "continuation_key": null
+  },
+  "transactionsLoopPages": {
+    "page1": {
+      "transactions": [
+        {
+          "entry_reference": "loop-tx-1",
+          "status": "BOOK",
+          "booking_date": "2027-03-08",
+          "credit_debit_indicator": "DBIT",
+          "transaction_amount": {
+            "amount": "10.00",
+            "currency": "PLN"
+          },
+          "creditor": {
+            "name": "Kiosk Ruch"
+          },
+          "remittance_information": ["Prasa"]
+        }
+      ],
+      "continuation_key": "cursor-loop-1"
+    },
+    "page2Cycle": {
+      "transactions": [],
+      "continuation_key": "cursor-loop-1"
+    }
+  },
+  "consents": {
+    "days90": {
+      "issuedAt": "2027-03-01T12:00:00.000Z",
+      "validUntil": "2027-05-30T12:00:00.000Z",
+      "days": 90
+    },
+    "days180": {
+      "issuedAt": "2027-03-01T12:00:00.000Z",
+      "validUntil": "2027-08-28T12:00:00.000Z",
+      "days": 180
+    },
+    "days45": {
+      "issuedAt": "2027-03-01T12:00:00.000Z",
+      "validUntil": "2027-04-15T12:00:00.000Z",
+      "days": 45
+    }
+  }
+}

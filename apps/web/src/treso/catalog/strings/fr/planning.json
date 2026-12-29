@@ -1,0 +1,225 @@
+{
+  "budgets-goals-guide": {
+    "title": "Budgets sereins et épargne de précaution",
+    "body": "Suivez des plafonds mensuels pour vos 3 à 5 catégories clés et associez-les à un objectif d'épargne de précaution pour observer une progression régulière chaque mois.",
+    "actionLabel": "Ouvrir Objectifs",
+    "keywords": [
+      "budget",
+      "objectif",
+      "précaution",
+      "épargne"
+    ]
+  },
+  "budgets-rollover-alerts": {
+    "title": "Budgets mensuels, report et alertes de seuil",
+    "body": "Fixez des plafonds sur les 3 à 5 catégories qui comptent le plus. Activez le report pour transférer le solde non dépensé au mois suivant et choisissez vos seuils d'alerte (ex. 80 % et 100 %).",
+    "actionLabel": "Gérer les catégories",
+    "keywords": [
+      "budgets",
+      "report",
+      "plafond",
+      "alertes",
+      "seuils"
+    ]
+  },
+  "budgets-over-limit-signal": {
+    "title": "Un ou plusieurs budgets ont atteint 100 %",
+    "body": "Vérifiez quelles opérations ont fait dépasser le plafond ou si une dépense de projet ponctuelle devrait être exclue de vos dépenses mensuelles habituelles.",
+    "actionLabel": "Consulter les opérations",
+    "keywords": [
+      "budget",
+      "dépassement",
+      "alerte",
+      "plafond"
+    ]
+  },
+  "goals-envelope-vs-account": {
+    "title": "Enveloppes virtuelles ou comptes d'épargne dédiés",
+    "body": "Utilisez un objectif en enveloppe pour réserver une partie d'un compte existant sans ouvrir de nouveau compte bancaire, ou liez un livret dédié pour suivre son solde entier automatiquement.",
+    "actionLabel": "Vérifier les comptes",
+    "keywords": [
+      "objectifs",
+      "enveloppe",
+      "compte dédié",
+      "épargne",
+      "fonds d'urgence"
+    ]
+  },
+  "goals-balance-unknown-signal": {
+    "title": "Le suivi d'objectif requiert un solde d'ouverture connu",
+    "body": "Au moins un compte lié n'a pas de solde d'ouverture renseigné. Indiquez-le sur l'écran Comptes afin que l'avancement et la date estimée de votre objectif soient exacts.",
+    "actionLabel": "Ouvrir Comptes",
+    "keywords": [
+      "objectifs",
+      "solde d'ouverture",
+      "inconnu",
+      "comptes"
+    ]
+  },
+  "subscriptions-recurring-audit": {
+    "title": "Vérifier les prélèvements récurrents par carte",
+    "body": "Suivez vos abonnements mensuels et annuels aux côtés de la carte utilisée. Tresorium détecte aussi automatiquement les paiements récurrents afin que rien ne vous échappe.",
+    "actionLabel": "Gérer les moyens de paiement",
+    "keywords": [
+      "abonnements",
+      "récurrent",
+      "cartes",
+      "audit",
+      "mensuel",
+      "annuel"
+    ]
+  },
+  "subscriptions-upcoming-signal": {
+    "title": "Renouvellements d'abonnements imminents détectés",
+    "body": "Passez en revue les renouvellements prévus sous 1, 7 ou 30 jours pour suspendre ou résilier les offres inutilisées avant la prochaine facturation.",
+    "keywords": [
+      "abonnements",
+      "renouvellement",
+      "à venir",
+      "alerte"
+    ]
+  },
+  "methods-last4-safety": {
+    "title": "4 derniers chiffres seulement et impact en cas de perte",
+    "body": "Enregistrez uniquement un libellé, les 4 derniers chiffres et le mois d'expiration — tout numéro de carte complet (PAN), CVV ou PIN est strictement bloqué. Utilisez le simulateur d'impact pour voir tous les abonnements touchés si une carte est perdue ou remplacée.",
+    "actionLabel": "Ouvrir Abonnements",
+    "keywords": [
+      "moyens",
+      "cartes",
+      "4 derniers chiffres",
+      "expiration",
+      "impact",
+      "pan"
+    ]
+  },
+  "methods-expired-card-signal": {
+    "title": "Une carte de paiement active a expiré",
+    "body": "Passez en revue les abonnements associés et mettez à jour leur moyen de paiement pour éviter tout échec de prélèvement.",
+    "actionLabel": "Vérifier Abonnements",
+    "keywords": [
+      "carte",
+      "expirée",
+      "moyen de paiement",
+      "abonnements"
+    ]
+  },
+  "forecast-horizon-whatif": {
+    "title": "Projection de trésorerie et scénarios de simulation",
+    "body": "Les prévisions combinent votre solde initial, vos flux planifiés, abonnements, prêts et dépenses variables historiques sur 1 à 12 mois. Les ajustements de simulation restent en mémoire et ne modifient jamais votre grand livre.",
+    "keywords": [
+      "prévisions",
+      "projection",
+      "simulation",
+      "horizon",
+      "trésorerie"
+    ]
+  },
+  "forecast-insufficient-history-signal": {
+    "title": "Ajoutez au moins un mois complet d'historique",
+    "body": "Sans mois civil complet d'opérations enregistrées, les dépenses variables restent à zéro par défaut. Importez un relevé CSV récent pour obtenir une base réaliste.",
+    "actionLabel": "Guide d'import CSV",
+    "keywords": [
+      "prévisions",
+      "historique",
+      "base",
+      "csv",
+      "import"
+    ]
+  },
+  "projects-envelope-exclude-typical": {
+    "title": "Isoler travaux et voyages de vos budgets mensuels",
+    "body": "Regroupez dépenses réelles, remboursements et frais prévus dans une même enveloppe de projet. Activez « Exclure des dépenses habituelles » pour que les grands projets ponctuels ne faussent pas vos moyennes mensuelles.",
+    "keywords": [
+      "projets",
+      "travaux",
+      "voyage",
+      "dépenses habituelles",
+      "enveloppe"
+    ]
+  },
+  "projects-incomplete-signal": {
+    "title": "Des taux de change manquent pour ce projet",
+    "body": "Au moins un élément en devise étrangère dans ce projet n'a pas de taux de change pour sa date. Actualisez les taux gratuits ou saisissez un taux manuel pour obtenir des totaux complets.",
+    "actionLabel": "Ouvrir Valorisations",
+    "keywords": [
+      "projets",
+      "change",
+      "incomplet",
+      "devise"
+    ]
+  },
+  "personal-loans-pseudonyms": {
+    "title": "Frais partagés et prêts entre proches avec pseudonymes locaux",
+    "body": "Identifiez vos proches par de courts surnoms locaux (jamais d'e-mail ni de numéro de téléphone). Basculez entre le mode standard et prudent pour décider si les créances ouvertes comptent dans votre patrimoine net.",
+    "keywords": [
+      "prêts personnels",
+      "reconnaissance de dette",
+      "partage",
+      "créances",
+      "pseudonyme"
+    ]
+  },
+  "personal-loans-open-signal": {
+    "title": "Solder des remboursements partiels ou compenser des soldes",
+    "body": "Utilisez Régler sur une créance ouverte pour consigner un virement, un paiement en espèces ou une compensation mutuelle sans altérer la dépense d'origine.",
+    "keywords": [
+      "prêts personnels",
+      "régler",
+      "remboursement",
+      "compensation"
+    ]
+  },
+  "contracts-notice-windows": {
+    "title": "Ne manquez plus aucune date limite de résiliation",
+    "body": "Suivez assurances, baux, énergie et contrats télécom avec leurs préavis explicites. Tresorium calcule la date limite de résiliation avant le renouvellement tacite.",
+    "keywords": [
+      "contrats",
+      "préavis",
+      "échéance",
+      "reconduction",
+      "assurance"
+    ]
+  },
+  "contracts-expiring-signal": {
+    "title": "Une fenêtre de préavis approche",
+    "body": "Examinez les contrats dont la date limite de préavis approche afin d'avoir le temps de renégocier, changer de fournisseur ou résilier avant reconduction automatique.",
+    "keywords": [
+      "contrats",
+      "expiration",
+      "échéance",
+      "renouvellement"
+    ]
+  },
+  "inflation-l1-categories": {
+    "title": "Niveau 1 : inflation personnelle sur vos dépenses récurrentes",
+    "body": "Le niveau 1 compare automatiquement vos dépenses réelles d'une année sur l'autre par catégories récurrentes et abonnements, en distinguant l'effet prix de l'effet volume.",
+    "keywords": [
+      "inflation",
+      "inflation personnelle",
+      "annuel",
+      "catégories",
+      "niveau 1"
+    ]
+  },
+  "inflation-l2-basket": {
+    "title": "Niveau 2 : panier produits et suivi de la réduflation",
+    "body": "Le niveau 2 suit les prix unitaires exacts (au kg, litre ou pièce) issus des lignes de reçus validées et signale la réduflation lorsque le format diminue à prix égal.",
+    "keywords": [
+      "inflation",
+      "panier",
+      "réduflation",
+      "lignes de reçu",
+      "niveau 2"
+    ]
+  },
+  "inflation-consent-signal": {
+    "title": "Confirmez votre consentement privé pour activer le niveau 2",
+    "body": "Votre panier produits reste strictement privé. Accordez votre consentement explicite sur cet écran pour normaliser les lignes de reçus dans votre panier d'inflation personnelle.",
+    "keywords": [
+      "inflation",
+      "consentement",
+      "panier",
+      "confidentialité"
+    ]
+  }
+}

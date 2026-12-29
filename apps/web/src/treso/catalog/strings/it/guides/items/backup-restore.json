@@ -1,0 +1,55 @@
+{
+  "title": "Backup e ripristino sicuro",
+  "badge": "Locale senza IA · Anteprima prima di scrivere",
+  "summary": "Scarica un archivio portatile completo (CSV, JSON, allegati e manifest SHA-256) oppure esegui prima un'anteprima di ripristino a secco per verificare i conteggi di ogni tabella prima di scrivere dati.",
+  "steps": {
+    "choose_archive_type": {
+      "title": "Scegli l'archivio giusto per lo scopo",
+      "body": "Il Backup dell'applicazione qui esporta e ripristina l'intero spazio Tresorium. Il Pacchetto commercialista (/business/accountant) esporta fatture aziendali mensili e riepiloghi per il contabile, mentre la Cassaforte di emergenza (/emergency-vault) crea un pacchetto di ripristino cifrato con age per i familiari."
+    },
+    "download_zip_verify": {
+      "title": "Scarica l'archivio ZIP completo e verifica il manifest",
+      "body": "Clicca Scarica backup dati — per impostazione predefinita l'archivio include tutti i dati accessibili nello spazio (ambito Tutti), indipendentemente dalla scheda attiva Miei / Nostri, insieme a un manifest SHA-256."
+    },
+    "store_offline": {
+      "title": "Conserva l'archivio al sicuro (contiene documenti decifrati)",
+      "body": "Lo ZIP di backup contiene scontrini e documenti decifrati, quindi conservalo su un supporto cifrato. Credenziali di accesso, chiavi API BYOK e dati di mercato commerciali non ridistribuibili sono esclusi dall'esportazione."
+    },
+    "preview_restore": {
+      "title": "Esegui prima un'anteprima di ripristino a secco",
+      "body": "Nella sezione Ripristino qui sotto seleziona il file ZIP e gli ambiti di destinazione (privato / condiviso), poi clicca Anteprima piano di ripristino per verificare l'impronta SHA-256, i conteggi e gli eventuali flussi commerciali omessi prima di confermare."
+    },
+    "reauth_commit": {
+      "title": "Riautenticati e conferma il ripristino",
+      "body": "Il ripristino richiede il ruolo Proprietario e una nuova conferma della password. Applica il ripristino solo dopo aver controllato i conteggi dell'anteprima."
+    }
+  },
+  "copyBoxes": {
+    "backup_restore_checklist": {
+      "label": "Checklist backup e ripristino",
+      "content": "• Backup applicazione (/export): archivio portatile completo CSV + JSON + allegati + manifest SHA-256\n• Pacchetto commercialista (/business/accountant): fatture aziendali mensili e riepilogo per il contabile\n• Cassaforte di emergenza (/emergency-vault): pacchetto di ripristino cifrato age per familiari di fiducia\n• Esegui sempre l'anteprima del piano di ripristino e tieni pronta la password del Proprietario"
+    }
+  },
+  "conditionalWarnings": {
+    "archive_vs_packs": {
+      "title": "Backup app ≠ Pacchetto commercialista ≠ Cassaforte di emergenza",
+      "body": "Usa questa schermata per backup portatili completi e ripristini dello spazio. Usa il Pacchetto commercialista per la contabilità e la Cassaforte di emergenza per il ripristino familiare cifrato. Chiavi API provider e flussi commerciali sono esclusi per scelta progettuale."
+    },
+    "scope_all_default": {
+      "title": "Il backup include tutti i dati accessibili nello spazio",
+      "body": "Anche quando il selettore vista è su Miei o Nostri, lo ZIP di backup completo esporta tutti gli ambiti a cui hai accesso. I dati privati degli altri membri della famiglia restano rigorosamente isolati."
+    }
+  },
+  "caveat": "Il ripristino non scrive mai dati finché non confermi esplicitamente dopo l'anteprima del piano e la riautenticazione con password del Proprietario.",
+  "primaryCtaLabel": "Vai alla sezione Ripristino",
+  "keywords": [
+    "backup",
+    "esporta",
+    "ripristino",
+    "zip",
+    "archivio",
+    "sha256",
+    "manifest",
+    "recupero"
+  ]
+}

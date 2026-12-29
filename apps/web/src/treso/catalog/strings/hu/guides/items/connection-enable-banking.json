@@ -1,0 +1,39 @@
+{
+  "title": "Enable Banking (nyílt bankolás PSD2)",
+  "badge": "Ingyenes személyes mód · Csak olvasható",
+  "summary": "Kapcsold össze európai bankszámláidat személyes Restricted Mode-ban — a Tresorium kizárólag egyenlegeket és előzményeket olvas, fizetési jogosultság nélkül.",
+  "steps": {
+    "open_panel": {
+      "title": "Jelentkezz be az Enable Banking Control Panelbe",
+      "body": "Hozz létre ingyenes személyes Restricted Mode alkalmazást saját bankszámláid összekapcsolásához."
+    },
+    "register_callback": {
+      "title": "Engedélyezd a fenti Redirect URL-t és töltsd le az RSA kulcsot",
+      "body": "Másold ki a fenti fix callback URL-t az útmutatóból, add hozzá az engedélyezett átirányítási címekhez az Enable Bankingben, majd generáld és töltsd le a privát RSA kulcs (PEM) fájlt."
+    },
+    "save_credentials": {
+      "title": "Zárd az Application ID-t és a PEM kulcsot a trezorba",
+      "body": "Illeszd be mindkét értéket az Enable Banking kártyára a Tresoriumban, mentsd a titkosított trezorba, majd csatlakoztasd bankjaidat a Bankkapcsolatok képernyőn."
+    }
+  },
+  "copyBoxes": {
+    "enable_banking_callback": {
+      "label": "Rögzített Redirect URL"
+    }
+  },
+  "externalLinks": {
+    "signup": "Enable Banking Control Panel megnyitása"
+  },
+  "caveat": "A PSD2 hozzáférés szigorúan csak olvasható, és időszakos banki hozzájárulás-megújítást igényel (jellemzően 90–180 naponta). Éles környezetben a Tresorium példányod nyilvános HTTPS domainjét regisztráld.",
+  "primaryCtaLabel": "Ugrás az Enable Banking űrlaphoz",
+  "keywords": [
+    "enable banking",
+    "psd2",
+    "nyílt bankolás",
+    "bank",
+    "callback",
+    "átirányítás",
+    "rsa",
+    "pem"
+  ]
+}

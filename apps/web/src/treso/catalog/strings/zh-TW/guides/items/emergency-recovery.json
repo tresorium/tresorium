@@ -1,0 +1,58 @@
+{
+  "title": "應急檔案與離線 age 復原",
+  "badge": "離線 .zip.age 加密 · 零密碼儲存",
+  "summary": "運用完全離線即可解密、無須仰賴 Tresorium 伺服器的 age 公鑰加密技術，為摯愛親友準備一份加密的重要財務指引地圖。",
+  "steps": {
+    "add_instructions": {
+      "title": "記錄帳戶、聯絡人與存放位置（嚴禁密碼！）",
+      "body": "列出您的資產存放於哪些銀行、保險公司或顧問處，以及紙本文件的保管地點 — 切勿寫下任何密碼或 PIN。"
+    },
+    "recipient_keygen": {
+      "title": "受信任收件人離線產生 age 金鑰對",
+      "body": "於離線環境執行 age-keygen 產生金鑰對。私鑰檔案務必妥善保存於 Tresorium 之外（例如實體保險箱）。"
+    },
+    "verify_public_key": {
+      "title": "僅將公鑰 (age1…) 貼入 Tresorium",
+      "body": "於應急檔案收件人中僅新增以 age1… 開頭的公鑰 — 絕不可貼入私鑰。"
+    },
+    "export_bundle": {
+      "title": "匯出加密的 .zip.age 套件",
+      "body": "完成重新驗證並下載加密的 .zip.age 封存檔，交付給受信任聯絡人或離線妥善保存。"
+    },
+    "offline_drill": {
+      "title": "定期執行離線解密演練",
+      "body": "每 6–12 個月使用下方指令測試一次離線解密，確保真正緊急時復原流程順利無礙。"
+    }
+  },
+  "copyBoxes": {
+    "age_keygen_cmd": {
+      "label": "產生 age 金鑰對（本機執行）",
+      "hint": "請將 emergency-recipient.key 離線妥善保管，僅把印出的公鑰 (age1…) 貼入 Tresorium。"
+    },
+    "age_decrypt_cmd": {
+      "label": "離線解密復原套件",
+      "hint": "完全離線運作，零依賴 Tresorium 伺服器。"
+    }
+  },
+  "conditionalWarnings": {
+    "never_store_secrets": {
+      "title": "切勿在此儲存私鑰、PIN 或加密助記詞",
+      "body": "應急檔案是一份說明「有哪些資產、該聯絡誰」的指引地圖，並非密碼管理器。絕不可放入 age 私鑰、網銀密碼、CVV 安全碼或 12/24 字助記詞。"
+    }
+  },
+  "externalLinks": {
+    "age_docs": "age 加密官方說明文件"
+  },
+  "caveat": "每 6–12 個月檢視一次指引並親手演練一次解密，才能確保復原套件在關鍵時刻發揮作用。",
+  "primaryCtaLabel": "前往應急套件匯出",
+  "keywords": [
+    "應急檔案",
+    "應急",
+    "age",
+    "age-keygen",
+    "解密",
+    "復原",
+    "離線",
+    "備份"
+  ]
+}

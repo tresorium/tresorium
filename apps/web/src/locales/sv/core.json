@@ -1,0 +1,1191 @@
+{
+  "brand": {
+    "name": "Tresorium",
+    "subtitle": "Privatekonomi & förmögenhets-OS"
+  },
+  "common": {
+    "cancel": "Avbryt",
+    "close": "Stäng",
+    "save": "Spara",
+    "saving": "Sparar…",
+    "retry": "Försök igen",
+    "signOut": "Logga ut",
+    "skipToContent": "Hoppa till huvudinnehåll",
+    "navigation": "Huvudnavigering",
+    "toggleMenu": "Växla navigeringsmeny",
+    "switchLanguage": "Byt gränssnittsspråk",
+    "optIn": "Tillval",
+    "active": "Aktiv",
+    "enabledCount": "{{count}} aktiva",
+    "delete": "Ta bort",
+    "loading": "Laddar…"
+  },
+  "nav": {
+    "dashboard": "Översikt",
+    "cashflow": "Kassaflöde & Sankey",
+    "budgets": "Budgetar",
+    "goals": "Sparmål",
+    "investments": "Investeringar",
+    "netWorth": "Nettoförmögenhet",
+    "crypto": "Kryptosaldon",
+    "metals": "Ädelmetaller",
+    "property": "Fastigheter & lån",
+    "retirement": "Pensionsgränser",
+    "bonds": "Statsobligationer",
+    "taxReport": "Skatterapport (PIT-38)",
+    "capture": "Kvitton & skanning",
+    "archive": "Arkiv & garantier",
+    "subscriptions": "Prenumerationer",
+    "methods": "Kort & metoder",
+    "forecast": "Prognos",
+    "household": "Hushåll",
+    "settlements": "Avräkningar",
+    "transactions": "Snabbregistrering",
+    "import": "Importera utdrag",
+    "banks": "Bankkopplingar",
+    "accounts": "Konton",
+    "rules": "Kategorier & regler",
+    "export": "Full säkerhetskopia",
+    "onboarding": "Konfigurera yta",
+    "assistant": "AI-assistent & MCP",
+    "suggestions": "AI-förslag",
+    "aiSettings": "AI & samtycke",
+    "security": "Säkerhet & åtkomst",
+    "workspacesSwitch": "Arbetsytor & lämna",
+    "activeModulesTitle": "Aktiva moduler",
+    "groups": {
+      "daily": "Dagligt",
+      "planning": "Planering",
+      "wealth": "Förmögenhet",
+      "system": "System"
+    },
+    "start": "Start",
+    "transactionsShort": "Transaktioner",
+    "wealthHub": "Förmögenhet",
+    "moreGroup": "Mer",
+    "modeSimple": "Enkelt läge",
+    "modeFull": "Fullt läge",
+    "modeSwitchLabel": "Växla navigeringsläge",
+    "businessIncome": "Intäkter",
+    "businessCosts": "Kostnader",
+    "businessDocuments": "Dokument",
+    "businessAccountant": "För redovisning",
+    "connections": "Kopplingar & data",
+    "valuations": "Värderingar"
+  },
+  "viewSwitcher": {
+    "label": "Omfångsvy",
+    "mine": "Mitt",
+    "ours": "Vårt",
+    "all": "Alla",
+    "hintMine": "Endast dina egna privata konton, transaktioner, budgetar och rapporter",
+    "hintOurs": "Endast gemensamma hushållskonton, transaktioner, budgetar och rapporter",
+    "hintAll": "All data som är synlig för dig: delade hushållsposter plus dina egna privata poster"
+  },
+  "appearance": {
+    "button": "Utseende",
+    "title": "Tema & utseende",
+    "description": "Förhandsgranska och spara visuellt tema, färgläge och navigeringslayout.",
+    "themeLabel": "Visuellt tema",
+    "modeLabel": "Färgläge",
+    "layoutLabel": "Navigeringslayout",
+    "save": "Spara utseende",
+    "saving": "Sparar…",
+    "saveError": "Det gick inte att spara utseendeinställningarna.",
+    "themes": {
+      "emerald": "Smaragd Neo",
+      "cobalt": "Koboltglas",
+      "swiss": "Schweizisk privatbank",
+      "nordic": "Nordisk ro",
+      "terminal": "Fintech Pro",
+      "organic": "Organiskt hantverk"
+    },
+    "modes": {
+      "light": "Ljust",
+      "dark": "Mörkt",
+      "system": "System"
+    },
+    "layouts": {
+      "sidebar": "Sidomeny",
+      "top-nav": "Toppmeny"
+    },
+    "motionLabel": "Animationer",
+    "motion": {
+      "full": "Fulla",
+      "reduced": "Reducerade",
+      "off": "Av"
+    }
+  },
+  "countries": {
+    "PL": "Polen (PL)",
+    "DE": "Tyskland (DE)",
+    "GB": "Storbritannien (GB)",
+    "US": "USA (US)",
+    "FR": "Frankrike (FR)",
+    "CZ": "Tjeckien (CZ)",
+    "CH": "Schweiz (CH)",
+    "NL": "Nederländerna (NL)",
+    "SE": "Sverige (SE)",
+    "CA": "Kanada (CA)"
+  },
+  "modules": {
+    "budgets": {
+      "title": "Budgetar",
+      "description": "Månatliga kategorikuvert, utgiftstak och tröskelvarningar."
+    },
+    "goals": {
+      "title": "Sparmål",
+      "description": "Buffertsparande och öronmärkta sparmål."
+    },
+    "subscriptions_cards": {
+      "title": "Prenumerationer & kort",
+      "description": "Återkommande räkningar, bevakning av kortutgång och kassaflödesprognos."
+    },
+    "receipts_invoices": {
+      "title": "Kvitton & fakturor",
+      "description": "Krypterat kvittovalv, garantier och momsfakturor."
+    },
+    "investments_net_worth": {
+      "title": "Investeringar & nettoförmögenhet",
+      "description": "Portföljer, obligationer, ädelmetaller och konsoliderad nettoförmögenhet."
+    },
+    "household": {
+      "title": "Hushåll & uppdelningar",
+      "description": "Gemensamma budgetar och rättvisa partneravräkningar."
+    },
+    "country_packs": {
+      "title": "Landspaket",
+      "description": "Lokala banktolkar, officiella FX-kurser och skatteskal."
+    },
+    "ai_assistant": {
+      "title": "AI-assistent",
+      "description": "Frivillig lokal eller BYOK-ekonomiassistent (avstängd som standard)."
+    },
+    "data_health": {
+      "title": "Datahälsa",
+      "description": "Diagnostik för saknade kategorier, FX-luckor och huvudbokshygien."
+    },
+    "inbox": {
+      "title": "Ekonomisk inkorg",
+      "description": "Inkommande utkast och väntande poster som granskas före bokföring."
+    },
+    "projects": {
+      "title": "Projekt & händelser",
+      "description": "Flerperiodsbudgetar för renoveringar, resor och särskilda projekt."
+    },
+    "personal_loans": {
+      "title": "Privatlån",
+      "description": "Privata lån och skuldebrev med familj eller vänner."
+    },
+    "contracts": {
+      "title": "Avtal & förnyelser",
+      "description": "Avtalsdatum, uppsägningstider och påminnelser om förnyelse."
+    },
+    "asset_costs": {
+      "title": "Ägandekostnader för tillgångar",
+      "description": "Total ägandekostnad (TCO) för fastigheter och fordon (kräver Investeringar & nettoförmögenhet)."
+    },
+    "personal_inflation": {
+      "title": "Personlig inflation",
+      "description": "Hushållets utgiftsinflation jämfört med officiellt KPI."
+    },
+    "portfolio_planning": {
+      "title": "Portföljplanering",
+      "description": "Målallokering, avvikelsekontroller och ombalansering via insättningar (kräver Investeringar & nettoförmögenhet)."
+    },
+    "broker_sync": {
+      "title": "Mäklarsynk",
+      "description": "Frivillig skrivskyddad mäklarsynkronisering (kräver Investeringar & nettoförmögenhet)."
+    },
+    "emergency_vault": {
+      "title": "Nödvalv",
+      "description": "Kontinuitetschecklista skyddad med ny inloggning och återkommande granskningspåminnelser."
+    },
+    "family_allowances": {
+      "title": "Vecko- & månadspeng",
+      "description": "Fickpengar och utbetalningsscheman för barn (kräver Hushåll & uppdelningar)."
+    },
+    "business": {
+      "title": "Företag",
+      "description": "Kassaflödes- och skatteförberedelseverktyg som endast är tillgängliga i en företagsarbetsyta."
+    }
+  },
+  "offline": {
+    "badge": "Offlineläge",
+    "title": "Du är offline",
+    "description": "Ekonomisk data förblir dold i offlineläge och sparas aldrig lokalt på enheten. Återanslut till nätverket för att verifiera din session och fortsätta.",
+    "privacyNote": "Endast online-arbetsyta · Noll lokal lagring av ekonomidata",
+    "retry": "Försök ansluta igen",
+    "retrying": "Kontrollerar anslutning…"
+  },
+  "security": {
+    "patScopes": {
+      "legend": "Behörighetsomfång",
+      "readFinance": "Skrivskyddad ekonomi (Assistent & MCP)",
+      "readTransactions": "Läsa transaktioner",
+      "writeTransactions": "Skriva transaktioner",
+      "readAccounts": "Läsa konton",
+      "writeAccounts": "Skriva konton",
+      "readBudgets": "Läsa budgetar",
+      "readReports": "Läsa rapporter",
+      "readDocuments": "Läsa dokument",
+      "readReceipts": "Läsa kvitton",
+      "writeReceipts": "Skriva kvitton"
+    },
+    "never": "Aldrig",
+    "copy": "Kopiera",
+    "copyAll": "Kopiera alla",
+    "copied": "Kopierad",
+    "header": {
+      "subtitle": "Identitet och säkerhet",
+      "protectedBadge": "Skyddad inloggning"
+    },
+    "auth": {
+      "heroTitle": "Privat och trygg säkerhet för din ekonomi.",
+      "heroDescription": "Logga in med lösenord, passkey eller tvåstegsverifiering.",
+      "bulletPasskey": "Snabb, nätfiskesäker inloggning med passkeys",
+      "bulletTwoFactor": "Valfri autentiseringsapp (2FA) och engångskoder",
+      "bulletPrivacy": "Strikt arbetsytesisolering och krypterade uppgifter",
+      "techArchitecture": "Skyddad med Argon2id, WebAuthn, krypterad TOTP och PostgreSQL RLS.",
+      "backToSignIn": "Tillbaka till inloggning",
+      "twoFactorTitle": "Tvåstegsverifiering",
+      "twoFactorDescription": "Ange din autentiseringskod eller en återställningskod.",
+      "totpModeTab": "Autentiseringskod",
+      "recoveryModeTab": "Återställningskod",
+      "totpCodeLabel": "6-siffrig kod",
+      "verifyTotpAction": "Verifiera kod",
+      "recoveryCodeLabel": "Engångskod för återställning",
+      "verifyRecoveryAction": "Verifiera kod",
+      "signInTab": "Logga in",
+      "signUpTab": "Skapa konto",
+      "emailLabel": "E-postadress",
+      "emailPlaceholder": "du@exempel.se",
+      "passwordLabel": "Lösenord",
+      "passwordPlaceholder": "Ange lösenord",
+      "signInPasswordAction": "Logga in med lösenord",
+      "orSeparator": "eller",
+      "signInPasskeyAction": "Logga in med passkey",
+      "fullNameLabel": "Fullständigt namn",
+      "fullNamePlaceholder": "Erik Andersson",
+      "newPasswordLabel": "Lösenord (minst 8 tecken)",
+      "newPasswordPlaceholder": "Stark lösenfras",
+      "createAccountAction": "Skapa konto",
+      "signInHeading": "Logga in på Tresorium",
+      "signUpHeading": "Skapa ditt Tresorium-konto",
+      "heroTitleSignUp": "Starta ditt privata ekonomivalv på 30 sekunder.",
+      "heroDescriptionSignUp": "Skapa ett konto med ett starkt lösenord. Du kan lägga till passkey eller 2FA när som helst under Säkerhet.",
+      "authTabsLabel": "Logga in eller skapa konto",
+      "twoFactorTabsLabel": "Metod för tvåstegsverifiering",
+      "showPassword": "Visa lösenord",
+      "hidePassword": "Dölj lösenord",
+      "signingIn": "Loggar in…",
+      "signingInPasskey": "Väntar på passkey…",
+      "creatingAccount": "Skapar konto…",
+      "verifyingCode": "Verifierar…",
+      "validation": {
+        "emailRequired": "Ange en giltig e-postadress.",
+        "passwordRequired": "Ange ditt lösenord.",
+        "nameRequired": "Ange ditt namn.",
+        "passwordTooShort": "Använd minst 8 tecken för lösenordet.",
+        "codeRequired": "Ange verifieringskoden.",
+        "termsRequired": "Godkänn Användarvillkoren för att skapa ett konto.",
+        "turnstileRequired": "Slutför kontrollen innan du fortsätter.",
+        "passwordMismatch": "Lösenorden matchar inte."
+      },
+      "forgotPasswordLink": "Glömt lösenord?",
+      "termsAcceptPrefix": "Jag godkänner",
+      "termsLinkLabel": "Användarvillkoren",
+      "termsAndSeparator": "och",
+      "privacyLinkLabel": "Integritetspolicyn",
+      "updatesOptInLabel": "Skicka tillfälliga produktuppdateringar via e-post (valfritt)",
+      "verification": {
+        "title": "Kontrollera din inkorg",
+        "description": "Vi har skickat en verifieringslänk till {{email}}. Öppna länken inom 24 timmar för att aktivera ditt konto.",
+        "resendAction": "Skicka verifieringsmejl igen",
+        "resending": "Skickar…",
+        "resentStatus": "Verifieringsmejl skickat igen. Kontrollera din inkorg."
+      },
+      "forgot": {
+        "title": "Återställ lösenord",
+        "description": "Ange kontots e-postadress så skickar vi en länk för att återställa lösenordet.",
+        "submitAction": "Skicka återställningslänk",
+        "submitting": "Skickar…",
+        "sentStatus": "Om ett konto finns för den e-postadressen har en återställningslänk skickats."
+      },
+      "reset": {
+        "title": "Välj ett nytt lösenord",
+        "description": "Välj ett starkt nytt lösenord. Alla aktiva sessioner loggas ut.",
+        "newPasswordLabel": "Nytt lösenord (minst 8 tecken)",
+        "confirmPasswordLabel": "Bekräfta nytt lösenord",
+        "submitAction": "Uppdatera lösenord",
+        "submitting": "Uppdaterar…",
+        "successStatus": "Lösenordet har uppdaterats. Logga in med ditt nya lösenord."
+      }
+    },
+    "session": {
+      "checking": "Kontrollerar session…",
+      "authenticated": "Inloggad",
+      "totpEnabled": "2FA på",
+      "totpOff": "2FA av",
+      "title": "Säkerhet och inloggning",
+      "signedInAs": "Inloggad som {{email}}",
+      "accountIdDetails": "Konto-ID"
+    },
+    "reauth": {
+      "title": "Bekräfta ditt lösenord för säkerhetsändringar",
+      "description": "Känsliga ändringar kräver en ny verifiering.",
+      "passwordPlaceholder": "Nuvarande lösenord",
+      "passwordAria": "Nuvarande lösenord för verifiering",
+      "confirmAction": "Bekräfta identitet"
+    },
+    "passkeys": {
+      "title": "Passkeys",
+      "description": "Logga in snabbt med Face ID, Touch ID, Windows Hello eller säkerhetsnyckel.",
+      "label": "Passkey-namn",
+      "defaultDeviceName": "Huvudenhet",
+      "defaultName": "Tresorium-passkey",
+      "placeholder": "Enhetsnamn (t.ex. Laptop Touch ID)",
+      "registerAction": "Lägg till passkey",
+      "registeredCount": "Registrerade passkeys ({{count}})",
+      "empty": "Inga passkeys registrerade ännu.",
+      "synced": "Synkad passkey",
+      "deviceBound": "Endast den här enheten",
+      "removeAction": "Ta bort"
+    },
+    "totp": {
+      "title": "Autentiseringsapp & återställningskoder",
+      "description": "Lägg till en 6-siffrig kod och spara reservkoder säkert.",
+      "enablePasswordLabel": "Bekräfta lösenord för att slå på 2FA",
+      "enableAction": "Slå på 2FA",
+      "setupKeyTitle": "Konfigurationsnyckel",
+      "recoveryCodesSaveTitle": "Engångskoder för återställning (spara säkert)",
+      "confirmCodeLabel": "Ange den 6-siffriga koden från appen",
+      "confirmAction": "Bekräfta 2FA",
+      "activeRecoveryCodes": "Aktiva återställningskoder",
+      "managePasswordLabel": "Bekräfta lösenord för 2FA-ändringar",
+      "regenerateAction": "Skapa nya koder",
+      "disableAction": "Stäng av 2FA"
+    },
+    "sessions": {
+      "title": "Aktiva enheter och sessioner",
+      "description": "Granska inloggade webbläsare och logga ut enheter på distans.",
+      "refreshAria": "Uppdatera aktiva sessioner",
+      "refresh": "Uppdatera",
+      "activeCount": "Aktiva sessioner ({{count}})",
+      "empty": "Inga aktiva sessioner hittades.",
+      "browserFallback": "Webbläsarsession",
+      "currentDevice": "Denna enhet",
+      "ipAndActive": "IP: {{ip}} · Aktiv {{activeAt}}",
+      "unknownIp": "okänd",
+      "expiresAt": "Går ut {{expiresAt}}",
+      "revokeAction": "Logga ut enhet",
+      "technicalDetails": "Technical details"
+    },
+    "pat": {
+      "title": "Personliga åtkomsttoken",
+      "description": "Begränsade token för skript, säkerhetskopior och integrationer.",
+      "createdTitle": "Kopiera token nu — visas bara en gång",
+      "createdMeta": "{{name}} · går ut {{expiresAt}}",
+      "dismissAria": "Stäng skapat token",
+      "nameLabel": "Tokennamn",
+      "namePlaceholder": "Säkerhetskopia / Skrivskyddad synk",
+      "expirationLabel": "Giltighetstid",
+      "daysOption": "{{count}} dagar",
+      "createAction": "Skapa token",
+      "activeCount": "Aktiva token ({{count}})",
+      "empty": "Inga aktiva token ännu.",
+      "expiresAndUsed": "Går ut {{expiresAt}} · Senast använd {{lastUsedAt}}",
+      "revokeAction": "Återkalla"
+    },
+    "status": {
+      "accountCreated": "Kontot skapades och arbetsytan är redo.",
+      "twoFactorRequired": "Lösenord godkänt. Slutför tvåstegsverifieringen.",
+      "signedIn": "Inloggad.",
+      "signedInPasskey": "Inloggad med passkey.",
+      "twoFactorVerified": "Tvåstegsverifiering klar.",
+      "signedInRecovery": "Inloggad med engångskod för återställning.",
+      "signedOut": "Utloggad.",
+      "reauthSuccess": "Identitet bekräftad.",
+      "passkeyRegistered": "Passkey tillagd.",
+      "passkeyRemoved": "Passkey borttagen.",
+      "totpPendingConfirm": "Spara återställningskoderna och ange en 6-siffrig kod.",
+      "totpEnabled": "2FA är nu aktiv.",
+      "recoveryRegenerated": "Nya återställningskoder skapade.",
+      "totpDisabled": "2FA avstängd.",
+      "currentSessionRevoked": "Aktuell session utloggad.",
+      "sessionRevoked": "Enhetssession utloggad.",
+      "patCreated": "Token skapat. Kopiera det nu.",
+      "patRevoked": "Token återkallat."
+    },
+    "errors": {
+      "signUpFailed": "Kunde inte skapa konto.",
+      "invalidCredentials": "Ogiltig e-post eller lösenord.",
+      "signInFailed": "Inloggningen misslyckades.",
+      "passkeyFailed": "Passkey-inloggning misslyckades.",
+      "invalidTotp": "Ogiltig autentiseringskod.",
+      "invalidRecovery": "Ogiltig eller redan använd återställningskod.",
+      "signOutFailed": "Utloggningen misslyckades.",
+      "csrfUnavailable": "Säkerhetstoken saknas. Ladda om sidan.",
+      "reauthFailed": "Lösenordsverifiering misslyckades.",
+      "passkeyRegisterFailed": "Kunde inte lägga till passkey.",
+      "passkeyDeleteFailed": "Kunde inte ta bort passkey.",
+      "totpInitFailed": "Kunde inte starta 2FA.",
+      "totpMissingUri": "Kunde inte skapa 2FA-nyckel.",
+      "recoveryRegenFailed": "Kunde inte skapa nya koder.",
+      "totpDisableFailed": "Kunde inte stänga av 2FA.",
+      "sessionRevokeFailed": "Kunde inte logga ut enheten.",
+      "patScopeRequired": "Välj minst en behörighet.",
+      "patCreateFailed": "Kunde inte skapa token.",
+      "patRevokeFailed": "Kunde inte återkalla token.",
+      "emailNotVerified": "Verifiera din e-postadress först för att logga in.",
+      "registrationCapReached": "Registreringskapaciteten är för närvarande full.",
+      "registrationClosed": "Registrering av nya konton är stängd.",
+      "turnstileFailed": "Kontrollen misslyckades. Försök igen.",
+      "resendVerificationFailed": "Kunde inte skicka verifieringsmejlet igen.",
+      "passwordResetRequestFailed": "Kunde inte skicka mejl för lösenordsåterställning.",
+      "passwordResetFailed": "Kunde inte återställa lösenordet. Länken kan ha gått ut.",
+      "invalidResetToken": "Återställningslänken är ogiltig eller har gått ut."
+    },
+    "accountStatus": {
+      "title": "Konto- och lagringsstatus",
+      "statusActive": "Aktivt",
+      "statusExpiringSoon": "Löper snart ut",
+      "statusExpired": "Skrivskyddat",
+      "statusSuspended": "Pausat",
+      "activeUntil": "Aktivt till {{date}}",
+      "expiredOn": "Löpte ut {{date}}",
+      "graceUntil": "Skrivskyddad åtkomst till {{date}}",
+      "exportAlwaysAvailable": "Fullständig ZIP-export finns alltid tillgänglig.",
+      "exportZipAction": "Ladda ned ZIP-export",
+      "storageLabel": "Dokumentlagring",
+      "storageUsage": "{{used}} MB / {{limit}} MB",
+      "bannerExpiringSoon": "Din kontoåtkomst löper ut {{date}}. Fullständig ZIP-export finns alltid tillgänglig.",
+      "bannerGrace": "Skrivskyddat läge aktivt. Dina data kan läsas och exporteras som ZIP till {{date}}.",
+      "bannerGraceNoDate": "Skrivskyddat läge aktivt. Dina data kan läsas och exporteras som ZIP.",
+      "bannerSuspended": "Ändringar är pausade. Du kan fortfarande se dina uppgifter och ladda ned en fullständig ZIP-export.",
+      "bannerManageLink": "Kontostatus"
+    },
+    "deleteAccount": {
+      "title": "Radera konto",
+      "description": "Ta permanent bort ditt konto, egna arbetsytor, privata data och krypterade dokument.",
+      "openAction": "Radera konto",
+      "dialogTitle": "Radera ditt konto permanent?",
+      "dialogDescription": "Detta tar omedelbart bort dina egna arbetsytor, privata poster och lagrade dokument. Säkerhetsloggar förblir pseudonymiserade.",
+      "exportReminder": "Ladda ned en bärbar ZIP-säkerhetskopia innan du raderar kontot.",
+      "exportAction": "Ladda ned ZIP-kopia",
+      "activeWorkspaceExportNote": "Den här ZIP-filen exporterar endast den för närvarande aktiva arbetsytan ({{workspace}}).",
+      "otherWorkspacesNote": "Byt till och exportera dina andra arbetsytor separat innan du raderar kontot: {{workspaces}}.",
+      "personalWorkspaceFallback": "Personlig arbetsyta",
+      "householdWorkspaceFallback": "Hushållsarbetsyta",
+      "businessWorkspaceFallback": "Företagsarbetsyta",
+      "passwordLabel": "Bekräfta ditt nuvarande lösenord för att fortsätta",
+      "passwordPlaceholder": "Nuvarande lösenord",
+      "confirmAction": "Radera konto",
+      "deleting": "Raderar…",
+      "errors": {
+        "ownershipTransferRequired": "Överför ägarskap för delade hushållsytor med andra aktiva medlemmar innan du raderar kontot.",
+        "reauthRequired": "Ange ditt nuvarande lösenord för att bekräfta kontoradering.",
+        "deleteFailed": "Kunde inte radera kontot."
+      }
+    },
+    "blikPreferences": {
+      "title": "BLIK-telefonnummer för betalningspåminnelser",
+      "description": "Valfritt telefonnummer som läggs in när du skapar manuella påminnelser i Privata lån.",
+      "label": "Ditt BLIK-telefonnummer (valfritt)",
+      "placeholder": "+48 501 234 567",
+      "saveAction": "Spara BLIK-nummer",
+      "clearAction": "Rensa",
+      "privacyNote": "Sparas endast i dina privata användarinställningar — delas aldrig med andra medlemmar, lagras aldrig på motparter och undantas från finansiella exporter.",
+      "savedNotice": "BLIK-telefonnummer sparat.",
+      "clearedNotice": "BLIK-telefonnummer borttaget.",
+      "cardSecretError": "Kortnummer, CVV och PIN-koder är strängt förbjudna.",
+      "invalidError": "Ange 9 till 15 siffror med ett valfritt inledande '+' (t.ex. +48501234567).",
+      "saveError": "Kunde inte spara ditt BLIK-telefonnummer. Försök igen."
+    }
+  },
+  "onboarding": {
+    "badge": "30 sekunders start",
+    "title": "Konfigurera din Tresorium-arbetsyta",
+    "subtitle": "Välj språk, region, moduler och utseende. Du kan ändra allt senare utan att förlora data.",
+    "languageLabel": "Gränssnittsspråk",
+    "languageEn": "English",
+    "languagePl": "Polski",
+    "regionSection": "Region & valuta",
+    "countryLabel": "Land",
+    "countryPlaceholder": "Välj land",
+    "countryPackAvailable": "Inkluderar landspaketet {{pack}}",
+    "timezoneLabel": "Tidszon",
+    "timezonePlaceholder": "Välj tidszon",
+    "currencyLabel": "Basvaluta",
+    "currencyPlaceholder": "Välj valuta",
+    "presetSection": "Arbetsytans omfattning",
+    "presets": {
+      "simple": {
+        "title": "Enkel",
+        "description": "Budgetar samt ditt lokala landspaket när det finns tillgängligt."
+      },
+      "standard": {
+        "title": "Standard",
+        "description": "Budgetar, sparmål, prenumerationer, kort, kvitton och landspaket."
+      },
+      "full": {
+        "title": "Komplett",
+        "description": "Alla centrala ekonomi-, förmögenhets- och hushållsmoduler (AI förblir frivilligt)."
+      },
+      "custom": {
+        "title": "Anpassat urval",
+        "description": "Välj exakt vilka moduler du vill aktivera just nu."
+      }
+    },
+    "customModulesTitle": "Välj aktiva moduler",
+    "customModulesHint": "Att inaktivera en modul döljer bara dess verktyg i arbetsytan och raderar aldrig data.",
+    "workspaceKinds": {
+      "personal": "Privat",
+      "household": "Hushåll",
+      "business": "Företag"
+    },
+    "moduleDependencies": {
+      "requires": "Kräver: {{modules}}",
+      "usedBy": "Krävs av: {{modules}}",
+      "workspaceKindOnly": "Endast för arbetsytan {{kind}}",
+      "disableConfirmTitle": "Inaktivera {{module}} och beroende moduler?",
+      "disableConfirmDescription": "Om du stänger av {{module}} stängs även följande beroende moduler av: {{dependents}}. Befintlig data bevaras.",
+      "disableConfirmAction": "Inaktivera alla listade"
+    },
+    "appearanceSection": "Visuellt tema & layout",
+    "submit": "Slutför & öppna översikt",
+    "submitting": "Sparar arbetsyta…",
+    "errorTitle": "Det gick inte att spara inställningarna",
+    "errorFallback": "Kontrollera dina val och försök igen.",
+    "stepIndicator": "Step {{current}} of {{total}}",
+    "nextStep": "Next",
+    "prevStep": "Back",
+    "finishQuick": "Slutför med standardval",
+    "steps": {
+      "language": "Language",
+      "region": "Country & currency",
+      "goals": "Your goals",
+      "appearance": "Appearance"
+    },
+    "tresoStep1": "Hi! I'm Treso. Pick the language that feels most natural to you.",
+    "tresoStep2": "Välj land och basvaluta och bekräfta din tidszon.",
+    "tresoStep3": "What do you want to organize first? I'll enable only the tools you need.",
+    "tresoStep4": "Pick the mood of your financial studio — tap any theme to preview it live.",
+    "timezoneAutoSummary": "Auto-detected time zone: {{tz}}",
+    "timezoneChangeToggle": "Change time zone",
+    "goalsSectionTitle": "What would you like to track?",
+    "goalsSectionHint": "Pick any combination of goals or choose a preset below.",
+    "advancedPresetsToggle": "Presets & manual module switches",
+    "lifeGoals": {
+      "everyday": {
+        "title": "Everyday spending & budget",
+        "desc": "Monthly category limits and cashflow pulse."
+      },
+      "savings": {
+        "title": "Cushion & savings goals",
+        "desc": "Build an emergency fund or save for a milestone."
+      },
+      "bills": {
+        "title": "Bills, contracts & receipts",
+        "desc": "Reminders for subscriptions, warranties, and renewals."
+      },
+      "wealth": {
+        "title": "Wealth, investing & retirement",
+        "desc": "Portfolios, bonds, metals, property, and retirement limits."
+      },
+      "household": {
+        "title": "Shared household finances",
+        "desc": "Shared budgets and calm household settlements."
+      },
+      "local": {
+        "title": "Local country pack",
+        "desc": "Official FX rates, local bank parsers, and tax limits."
+      }
+    },
+    "revisitBadge": "Arbetsyteinställningar",
+    "revisitTitle": "Redigera arbetsytans inställningar",
+    "saveSettings": "Spara inställningar",
+    "allLanguagesLabel": "Alla 22 språk",
+    "showAllLanguages": "Visa alla {{count}} språk",
+    "showPopularLanguages": "Visa populära språk",
+    "timezoneDeviceSummary": "Identifierad på denna enhet: {{tz}}",
+    "timezoneCountrySummary": "Föreslagen för valt land: {{tz}}",
+    "timezoneSavedSummary": "Sparad tidszon: {{tz}}",
+    "timezoneManualSummary": "Vald tidszon: {{tz}}",
+    "countryPackNames": {
+      "PL": "Polen (NBP-kurser, PIT-38, IKE/IKZE)"
+    },
+    "previewSampleLabel": "Exempelsaldo för valvet",
+    "previewLiquidBadge": "Kontanter & konton",
+    "previewGoalBadge": "Buffert",
+    "layoutDesktopHint": "Sidopanel och toppmeny gäller på bredare surfplattor och datorer."
+  },
+  "accounts": {
+    "title": "Konton",
+    "subtitle": "Följ transaktionskonton, sparkonton, kontanter, krediter, betalkonton och nästlade underkonton med exakta saldon i minsta valutaenhet.",
+    "addAccount": "Nytt konto",
+    "showArchived": "Visa arkiverade",
+    "asOfDate": "Per {{day}}",
+    "activeCount": "{{count}} aktiva",
+    "summaryTitle": "Totalt saldo per valuta",
+    "loadingTitle": "Läser in konton…",
+    "loadingDescription": "Hämtar synliga konton i arbetsytan och exakta saldon.",
+    "errorTitle": "Det gick inte att läsa in konton",
+    "errorDescription": "Servern returnerade inte din kontolista. Försök igen.",
+    "emptyTitle": "Inga konton ännu",
+    "emptyDescription": "Skapa ditt första transaktionskonto, sparkonto, kontantkonto eller betalkonto med ett ingående saldo för att börja föra huvudbok.",
+    "createFirst": "Skapa första kontot",
+    "kinds": {
+      "checking": "Transaktionskonto",
+      "savings": "Sparkonto",
+      "cash": "Kontanter",
+      "credit": "Kredit",
+      "payment": "Betalkonto",
+      "subaccount": "Underkonto"
+    },
+    "scopes": {
+      "shared": "Delat",
+      "private": "Privat"
+    },
+    "archivedBadge": "Arkiverat",
+    "openingInfo": "Ingående {{amount}} den {{day}}",
+    "parentInfo": "Underkonto till {{parent}}",
+    "edit": "Redigera",
+    "archive": "Arkivera",
+    "unarchive": "Återställ",
+    "archiveHistoryHint": "Arkivering döljer kontot från aktiva vyer samtidigt som hela huvudbokshistoriken bevaras.",
+    "dialog": {
+      "createTitle": "Skapa konto",
+      "createDescription": "Ange kontotyp, valuta, omfång och ingående saldo för ett visst datum.",
+      "editTitle": "Redigera konto",
+      "editDescription": "Uppdatera kontouppgifter eller ingående saldo. Omfånget förblir låst efter skapandet.",
+      "nameLabel": "Kontonamn",
+      "namePlaceholder": "t.ex. Huvudkonto lönekonto",
+      "kindLabel": "Kontotyp",
+      "currencyLabel": "Valuta",
+      "scopeLabel": "Omfång",
+      "scopeImmutableHint": "Omfånget kan inte ändras efter skapandet.",
+      "parentLabel": "Huvudkonto (valfritt)",
+      "parentNone": "Inget (konto på toppnivå)",
+      "openingBalanceLabel": "Ingående saldo",
+      "openingBalanceHint": "Använd punkt som decimaltecken (precision: {{scale}} decimaler för {{currency}}).",
+      "openingDateLabel": "Datum för ingående saldo",
+      "submitCreate": "Skapa konto",
+      "submitEdit": "Spara ändringar",
+      "submitting": "Sparar…",
+      "errors": {
+        "nameRequired": "Ange ett kontonamn (1–120 tecken).",
+        "invalidAmount": "Ange ett giltigt decimalbelopp för {{currency}} (högst {{scale}} decimaler).",
+        "overflow": "Beloppet överskrider det maximala heltal som stöds i huvudboken.",
+        "dateRequired": "Välj ett giltigt datum för ingående saldo.",
+        "revisionConflict": "Kontot ändrades på annan plats. Ladda om och försök igen.",
+        "currencyConflict": "Valutan kan inte ändras när det redan finns bokförda transaktioner på kontot.",
+        "forbidden": "Din roll i arbetsytan tillåter inte ändring av konton.",
+        "generic": "Det gick inte att spara kontot. Kontrollera fälten och försök igen."
+      }
+    }
+  },
+  "quickEntry": {
+    "title": "Snabbregistrering & huvudbok",
+    "subtitle": "Bokför en utgift eller inkomst på några sekunder i exakt minsta valutaenhet, dela upp på kategorier eller makulera utan att förlora historik.",
+    "expense": "Utgift",
+    "income": "Inkomst",
+    "amountLabel": "Belopp",
+    "amountPlaceholder": "0.00",
+    "accountLabel": "Konto",
+    "dateLabel": "Datum",
+    "categoryLabel": "Kategori",
+    "uncategorized": "Okategoriserad",
+    "addCategory": "Ny kategori",
+    "newCategoryPlaceholder": "Kategorinamn",
+    "createCategory": "Lägg till",
+    "payeeLabel": "Mottagare (valfritt)",
+    "payeePlaceholder": "t.ex. Bageri, Matbutik",
+    "noteLabel": "Anteckning (valfritt)",
+    "notePlaceholder": "Kort beskrivning",
+    "taxDeductibleLabel": "Avdragsgill (%)",
+    "costCenterLabel": "Kostnadsställe",
+    "submit": "Spara post",
+    "submitting": "Sparar…",
+    "savedToast": "Transaktionen registrerades.",
+    "noAccountsTitle": "Skapa ett konto först",
+    "noAccountsDescription": "Lägg till minst ett aktivt konto för att börja bokföra transaktioner.",
+    "goToAccounts": "Öppna konton",
+    "loadingTitle": "Läser in huvudbok…",
+    "loadingDescription": "Hämtar dina aktiva konton, kategorier och senaste poster.",
+    "errorTitle": "Det gick inte att läsa in huvudboken",
+    "errorDescription": "Servern returnerade inte din huvudboksdata. Försök igen.",
+    "listTitle": "Senaste transaktioner",
+    "filteredTitle": "Filtrerade transaktioner",
+    "activeFiltersLabel": "Aktiva analysfilter",
+    "filterRangeBadge": "Period: [{{from}}, {{to}})",
+    "filterViewBadge": "Vy: {{view}}",
+    "filterCategoryBadge": "Kategori: {{category}}",
+    "filterUncategorizedBadge": "Endast okategoriserade",
+    "filterDirectionInflow": "Endast inflöden (+)",
+    "filterDirectionOutflow": "Endast utflöden (−)",
+    "clearFilters": "Rensa filter",
+    "showVoided": "Visa makulerade",
+    "emptyTitle": "Inga transaktioner ännu",
+    "emptyDescription": "Använd snabbformuläret ovan för att registrera din första transaktion.",
+    "loadMore": "Läs in fler",
+    "loadingMore": "Läser in…",
+    "splitButton": "Dela upp",
+    "tagsButton": "Taggar",
+    "voidButton": "Makulera",
+    "voidedBadge": "Makulerad",
+    "splitBadge": "Uppdelad ({{count}})",
+    "baseConverted": "Basvaluta: {{amount}}",
+    "changeCategoryLabel": "Byt kategori",
+    "learnBanner": {
+      "titleCreate": "Skapa automatisk regel för \"{{match}}\"?",
+      "titleUpdate": "Uppdatera regel för \"{{match}}\"?",
+      "categoryArrow": "Tilldela till {{category}}",
+      "hitsSummary": "Matchar {{total}} transaktioner ({{uncategorized}} okategoriserade). Befintliga transaktioner skrivs inte över.",
+      "saveButton": "Spara regel",
+      "updateButton": "Uppdatera regel",
+      "saving": "Sparar regel…",
+      "savedToast": "Regel sparad för framtida transaktioner.",
+      "updatedToast": "Befintlig regel uppdaterad för framtida transaktioner.",
+      "unchangedToast": "Regeln är redan aktiv.",
+      "dismiss": "Avfärda"
+    },
+    "tagsDialog": {
+      "title": "Transaktionstaggar",
+      "description": "Lägg till eller ta bort taggar inom den här transaktionens omfång.",
+      "empty": "Det finns inga taggar i det här omfånget ännu. Skapa taggar under Kategorier & regler.",
+      "submit": "Spara taggar",
+      "submitting": "Sparar…"
+    },
+    "splitDialog": {
+      "title": "Dela upp transaktion",
+      "description": "Fördela exakt totalbelopp över kategorier. Eventuella öresrester fördelas enligt största restmetoden.",
+      "totalLabel": "Målbelopp",
+      "allocatedLabel": "Fördelat",
+      "remainingLabel": "Återstår",
+      "balanced": "Balanserad",
+      "categoryLabel": "Kategori",
+      "toggleSign": "Byt tecken på delpost",
+      "amountLabel": "Belopp",
+      "noteLabel": "Anteckning",
+      "notePlaceholder": "Valfri anteckning",
+      "addRow": "Lägg till delrad",
+      "removeRow": "Ta bort rad",
+      "submit": "Spara uppdelning",
+      "submitting": "Sparar…",
+      "privacyHiddenNotice": "Sekretessläget är aktivt — delbeloppen är dolda så att transaktionsvärdet inte avslöjas.",
+      "revealToEdit": "Visa belopp för att redigera fördelningen"
+    },
+    "errors": {
+      "accountRequired": "Välj ett aktivt konto.",
+      "amountRequired": "Ange ett giltigt belopp skilt från noll för {{currency}} (högst {{scale}} decimaler).",
+      "dateRequired": "Välj ett giltigt bokföringsdatum.",
+      "categoryNameRequired": "Ange ett kategorinamn (1–80 tecken).",
+      "splitPartsInvalid": "Varje delrad måste ha en kategori och ett giltigt decimalbelopp.",
+      "splitSumMismatch": "Delraderna måste summera exakt till transaktionens totalbelopp.",
+      "revisionConflict": "Transaktionen ändrades på annan plats. Ladda om och försök igen.",
+      "voidedConflict": "Makulerade transaktioner kan inte ändras.",
+      "missingFx": "Det finns ännu ingen officiell FX-kurs för detta datum.",
+      "overflow": "Beloppet överskrider det maximala heltal som stöds i huvudboken.",
+      "forbidden": "Din roll i arbetsytan tillåter inte att bokföra eller ändra transaktioner.",
+      "generic": "Det gick inte att spara transaktionen. Försök igen.",
+      "transferTargetRequired": "Välj ett annat mottagarkonto inom samma omfång."
+    },
+    "transfer": "Överföring",
+    "transferFromAccount": "Från konto",
+    "transferToAccount": "Till konto",
+    "transferNoTargetAccount": "Lägg till ett andra aktivt konto i detta omfång för att registrera en intern överföring.",
+    "transferTargetAmountLabel": "Mottaget belopp ({{currency}})",
+    "transferDefaultTitle": "Intern överföring",
+    "saveExpense": "Spara utgift",
+    "saveIncome": "Spara inkomst",
+    "saveTransfer": "Spara överföring",
+    "addAccountAndReturn": "Lägg till konto och bokför",
+    "filterQueryBadge": "Sök: ”{{query}}”",
+    "filterAccountBadge": "Konto: {{account}}"
+  },
+  "dashboard": {
+    "greeting": "Arbetsytans översikt",
+    "loadingTitle": "Läser in arbetsyta…",
+    "loadingDescription": "Hämtar dina inställningar, tema och aktiva moduler.",
+    "errorTitle": "Det gick inte att läsa in arbetsytans inställningar",
+    "errorDescription": "Servern returnerade inte dina inställningar. Försök ladda om sidan."
+  },
+  "cashflow": {
+    "loadingTitle": "Läser in kassaflödesanalys…",
+    "loadingDescription": "Beräknar exakta flöden i minsta valutaenhet, kategorihierarki och saldon."
+  },
+  "import": {
+    "loadingTitle": "Läser in importguide…",
+    "loadingDescription": "Hämtar dina aktiva konton, sparade mappningsmallar och banktolkar."
+  },
+  "banks": {
+    "loadingTitle": "Läser in bankkopplingar…",
+    "loadingDescription": "Läser synliga bankkopplingar och konfigurationsstatus för Enable Banking."
+  },
+  "rules": {
+    "loadingTitle": "Läser in kategorier & regler…",
+    "loadingDescription": "Hämtar arbetsytans kategorier, taggar och kategoriseringsregler."
+  },
+  "export": {
+    "loadingTitle": "Läser in exportverktyg…",
+    "loadingDescription": "Förbereder kontroller för arkivexport och metadata för OpenAPI 3.0.3."
+  },
+  "budgets": {
+    "loadingTitle": "Läser in budgetar…",
+    "loadingDescription": "Beräknar kategoriutgifter, överförda överskott och aktiva tröskelvarningar.",
+    "disabledTitle": "Budgetmodulen är inaktiverad",
+    "disabledDescription": "Aktivera modulen Budgetar under Konfigurera arbetsyta för att visa och hantera utgiftskuvert. Historisk budgetdata raderas aldrig vid inaktivering.",
+    "enableModuleAction": "Öppna arbetsytans inställningar"
+  },
+  "goals": {
+    "loadingTitle": "Läser in sparmål…",
+    "loadingDescription": "Beräknar framsteg i basvaluta, nödvändigt månadssparande och prognos utifrån 3-månaderstakt."
+  },
+  "subscriptions": {
+    "loadingTitle": "Läser in prenumerationer…",
+    "loadingDescription": "Hämtar prenumerationer, förslag och aviseringar i ditt aktiva omfång."
+  },
+  "methods": {
+    "loadingTitle": "Läser in betalningsmetoder…",
+    "loadingDescription": "Hämtar kort och betalningsmetoder som är synliga i ditt aktiva omfång."
+  },
+  "forecast": {
+    "loadingTitle": "Läser in prognos…",
+    "loadingDescription": "Beräknar saldoutveckling och baslinje för rörliga utgifter."
+  },
+  "capture": {
+    "loadingTitle": "Läser in kvittoskanning…",
+    "loadingDescription": "Förbereder kameraskanning och tillfälliga maskeringsverktyg före uppladdning."
+  },
+  "receipt": {
+    "loadingTitle": "Läser in dokumentdetaljer…",
+    "loadingDescription": "Hämtar metadata, rankade transaktionsförslag, kopplingar och kvittorader."
+  },
+  "archive": {
+    "loadingTitle": "Läser in dokumentarkiv…",
+    "loadingDescription": "Söker bland synliga dokument, fulltextträffar och garantipåminnelser."
+  },
+  "household": {
+    "loadingTitle": "Läser in arbetsytor & medlemmar…",
+    "loadingDescription": "Hämtar dina aktiva arbetsytor, hushållsmedlemmar och väntande inbjudningar."
+  },
+  "settlements": {
+    "loadingTitle": "Läser in delade avräkningar…",
+    "loadingDescription": "Öppnar krypterade ögonblicksbilder för hushållsavräkningar i den här arbetsytan."
+  },
+  "aiSettings": {
+    "loadingTitle": "Läser in AI-inställningar…",
+    "loadingDescription": "Hämtar din privata samtyckesstatus och leverantörsstatus."
+  },
+  "suggestions": {
+    "loadingTitle": "Läser in AI-utkast…",
+    "loadingDescription": "Hämtar väntande förslag, samtyckesstatus och synliga kategorier."
+  },
+  "assistant": {
+    "loadingTitle": "Läser in AI-assistent…",
+    "loadingDescription": "Förbereder transparenta Agent Skills, väntande förslag och skrivskyddade MCP-uppgifter."
+  },
+  "portfolio": {
+    "loadingTitle": "Läser in portföljer",
+    "loadingDescription": "Läser mäklarkonton, öppna positioner och affärslogg..."
+  },
+  "crypto": {
+    "loadingTitle": "Läser in kryptoinnehav…",
+    "loadingDescription": "Hämtar bevakningsadresser, manuella positioner och spotvärderingar."
+  },
+  "metals": {
+    "loadingTitle": "Läser in ädelmetaller",
+    "loadingDescription": "Förbereder exakt viktvärdering och marknadsdiagram."
+  },
+  "property": {
+    "loadingTitle": "Läser in tillgångar & lån…",
+    "loadingDescription": "Beräknar exakta lånesaldon och återbetalningssimuleringar."
+  },
+  "netWorth": {
+    "loadingTitle": "Läser in historik för nettoförmögenhet",
+    "loadingDescription": "Hämtar publicerade dagliga värderingsrader."
+  },
+  "retirement": {
+    "loadingTitle": "Läser in pensionsgränser",
+    "loadingDescription": "Utvärderar tak och insättningar för pensionsskal."
+  },
+  "bonds": {
+    "loadingTitle": "Läser in obligationer",
+    "loadingDescription": "Värderar innehavda serier och makroindex."
+  },
+  "taxReport": {
+    "loadingTitle": "Beräknar PIT-38",
+    "loadingDesc": "Sammanställer ordinarie FIFO-matchningar, utländska utdelningar och undantag."
+  },
+  "techNote": {
+    "legalSource": "Rättslig grund & detaljer",
+    "securityDetails": "Tekniska säkerhetsdetaljer",
+    "details": "Tekniska detaljer"
+  },
+  "pickers": {
+    "transactionSearchPlaceholder": "Sök transaktion…",
+    "transactionUntitled": "Transaktion",
+    "transactionSelected": "Vald transaktion",
+    "clearSelection": "Rensa val",
+    "noTransactionsFound": "Inga matchande transaktioner",
+    "splitSelectLabel": "Välj delning (valfritt)",
+    "splitSelectTransactionFirst": "Välj en transaktion först",
+    "splitNoneAvailable": "Hela transaktionen (inga delningar)",
+    "splitWholeTransaction": "Hela transaktionen (valfri delning)",
+    "splitCategoryFallback": "Delning",
+    "memberSearchPlaceholder": "Välj hushållsmedlem…",
+    "householdMember": "Hushållsmedlem",
+    "noMembersFound": "Inga matchande medlemmar",
+    "selectedCategory": "Vald kategori",
+    "unknownAccount": "Konto",
+    "untitledDocument": "Dokument",
+    "untitledAsset": "Tillgång",
+    "untitledSubscription": "Prenumeration",
+    "unknownParty": "Lån"
+  },
+  "issues": {
+    "actions": {
+      "addSalary": "Lägg till lön",
+      "openSetup": "Öppna inställningar",
+      "signIn": "Logga in"
+    },
+    "missingPayroll": {
+      "title": "Bruttolön krävs för PPK-beräkning",
+      "explanation": "Ange din månatliga bruttolön om du använder PPK, eller dölj PPK."
+    },
+    "missingLimit": {
+      "title": "Årsgräns inte publicerad ännu",
+      "explanation": "Officiella gränser för detta år har inte meddelats ännu."
+    },
+    "limitExceeded": {
+      "title": "Årsgränsen överskriden",
+      "explanation": "Registrerade insättningar överstiger den lagstadgade årsgränsen."
+    },
+    "moduleDisabled": {
+      "title": "Denna del är avstängd",
+      "explanation": "Du kan slå på den när som helst utan att förlora data."
+    },
+    "conflict": {
+      "title": "Data ändrades i en annan vy",
+      "explanation": "Uppdatera vyn och granska de senaste värdena innan du sparar."
+    },
+    "inconsistent": {
+      "title": "Poster behöver kontrolleras",
+      "explanation": "Två kopplade poster stämmer inte överens ännu."
+    },
+    "forbidden": {
+      "title": "Åtgärden är inte tillåten för din roll",
+      "explanation": "Din nuvarande roll har endast läsbehörighet."
+    },
+    "unauthorized": {
+      "title": "Sessionen har gått ut",
+      "explanation": "Logga in igen för att fortsätta."
+    },
+    "notFound": {
+      "title": "Objektet hittades inte",
+      "explanation": "Posten kan ha tagits bort eller tillhöra ett annat omfång."
+    },
+    "networkError": {
+      "title": "Anslutningsproblem",
+      "explanation": "Kunde inte nå servern. Kontrollera din anslutning."
+    },
+    "validationError": {
+      "title": "Kontrollera inmatningen",
+      "explanation": "Ett eller flera fält är ofullständiga eller ogiltiga."
+    },
+    "rateLimited": {
+      "title": "För många förfrågningar",
+      "explanation": "Vänta en stund innan du försöker igen."
+    },
+    "aiConsentRequired": {
+      "title": "AI-åtkomst är avstängd",
+      "explanation": "Aktivera den här funktionen i AI-inställningarna först."
+    },
+    "aiKeyRotationRequired": {
+      "title": "Ny API-nyckel krävs",
+      "explanation": "Ange en ny API-nyckel när du byter AI-leverantör."
+    },
+    "aiCapabilityUnsupported": {
+      "title": "Stöds inte av denna AI-profil",
+      "explanation": "Denna leverantör stöder inte direkt PDF-extraktion. Använd CSV/XLSX."
+    },
+    "generic": {
+      "title": "Kräver din uppmärksamhet",
+      "explanation": "Uppgifterna kunde inte laddas just nu. Försök igen om en stund."
+    }
+  },
+  "wealthHub": {
+    "heroLabel": "Översikt av din förmögenhet",
+    "heroDescription": "Konton, investeringar, obligationer, pension och tillgångar samlade i en lugn vy.",
+    "noBalancesYet": "Lägg till ditt första konto för att se din totala förmögenhet.",
+    "manageAccounts": "Hantera konton",
+    "enableInvestmentsTitle": "Följ investeringar och förmögenhet",
+    "enableInvestmentsDescription": "Aktivera modulen Investeringar & nettoförmögenhet för portföljer, obligationer, krypto, ädelmetaller och fastigheter.",
+    "enableInvestmentsAction": "Aktivera modulen Investeringar",
+    "tiles": {
+      "accountsDesc": "{{count}} aktiva konton.",
+      "netWorthDesc": "Daglig konsoliderad historik och fördelning.",
+      "investmentsDesc": "Portföljer, innehav och utdelningar.",
+      "bondsDesc": "Statsobligationer och ränta.",
+      "retirementDesc": "Årliga gränser och insättningar.",
+      "cryptoDesc": "Bevakade plånböcker och manuella positioner.",
+      "metalsDesc": "Fysiskt guld och silver.",
+      "propertyDesc": "Fastigheter, fordon och lån.",
+      "taxDesc": "Årlig skatteöversikt.",
+      "valuationsDesc": "Massuppdatera priser för aktier, ETF:er, krypto och metaller."
+    },
+    "updateValuations": "Uppdatera värderingar",
+    "dataConnections": "Kopplingar & data",
+    "heroCashOnlyLabel": "Endast kontosaldon ({{currency}})",
+    "statusComplete": "Fullständig värdering per {{day}}",
+    "statusPartial": "Delvis värdering ({{day}}) — {{count}} kurser eller priser saknas",
+    "statusCashOnlyNoSnapshot": "Endast kontanter i {{currency}} — ingen nettoförmögenhetsbild ännu",
+    "statusCashOnlyModuleOff": "Endast kontanter i {{currency}} — aktivera Investeringar och nettoförmögenhet",
+    "statusNetWorthError": "Värdering otillgänglig — visar endast kontanter i {{currency}}",
+    "statusForeignExcluded": "{{count}} konton i utländsk valuta ingår inte i denna summa",
+    "tileNoValuation": "Ingen värdering",
+    "tilePartialBadge": "Delvis värdering",
+    "day0Title": "Var vill du börja?",
+    "day0Subtitle": "Lägg till ditt första konto, innehav eller boende — resten fylls i automatiskt.",
+    "showAllTools": "Visa alla förmögenhetsverktyg ({{count}})",
+    "hideAllTools": "Dölj extra förmögenhetsverktyg",
+    "toolsHeading": "Förmögenhets- och tillgångsmoduler"
+  },
+  "cmdk": {
+    "button": "Sök",
+    "title": "Kommandopalett",
+    "description": "Hoppa till valfri vy, kör en åtgärd eller fråga Treso.",
+    "placeholder": "Sök vyer, åtgärder, konton eller transaktioner…",
+    "empty": "Inga träffar.",
+    "footerHints": "↑↓ välj · ↵ öppna · Esc stäng",
+    "askTreso": "Fråga Treso",
+    "askTresoWithQuery": "Fråga Treso: {{query}}",
+    "groups": {
+      "actions": "Snabbåtgärder",
+      "destinations": "Gå till",
+      "transactions": "Transaktioner"
+    },
+    "actions": {
+      "addExpense": "Lägg till utgift",
+      "addIncome": "Lägg till inkomst",
+      "importStatement": "Importera kontoutdrag",
+      "scanReceipt": "Skanna kvitto",
+      "toggleThemeMode": "Växla ljust / mörkt läge",
+      "toggleNavMode": "Växla enkelt / fullt läge",
+      "togglePrivacy": "Dölj belopp",
+      "showAmounts": "Visa belopp"
+    },
+    "txSearching": "Söker transaktioner…",
+    "txSearchError": "Det gick inte att söka transaktioner just nu. Kontrollera anslutningen.",
+    "txSearchEmpty": "Inga transaktioner matchade ”{{query}}”."
+  },
+  "mobileDock": {
+    "quickAdd": "Lägg till",
+    "sheetTitle": "Lägg till i valvet",
+    "sheetDescription": "Registrera en transaktion, skanna ett kvitto eller importera utdrag.",
+    "expense": "Utgift",
+    "income": "Inkomst",
+    "receipt": "Kvitto",
+    "import": "Import",
+    "transfer": "Egen överföring"
+  },
+  "treso": {
+    "drawerTitle": "Treso",
+    "modeABadge": "Lokalt läge (utan AI)",
+    "modeASubtitle": "Local contextual guide — zero external data sent",
+    "privacyActiveSubtitle": "Privacy Mode — amounts hidden",
+    "openLabel": "Open Treso guide",
+    "openHint": "Guide · ⌘J",
+    "mutedRestore": "Show Treso",
+    "searchPlaceholder": "Search tips (e.g. PPK, CSV, shortcuts)…",
+    "privacyHide": "Dölj belopp",
+    "privacyShow": "Visa belopp",
+    "privacyToggle": "Toggle amount privacy mask",
+    "dismissTip": "Dismiss tip",
+    "restoreTips": "Restore tips",
+    "noTipsTitle": "No matching tips",
+    "noTipsDescription": "Try another keyword or restore dismissed tips.",
+    "upgradeTitle": "Want to chat with Treso about your numbers?",
+    "upgradeDescription": "Right now I run 100% locally. You can optionally connect your own key (Claude, ChatGPT, Gemini, OpenRouter) or local Ollama with explicit per-purpose consent.",
+    "upgradeCta": "Configure optional AI",
+    "zeroAiFooter": "Lokalt läge (utan AI)",
+    "muteCta": "Tysta Treso",
+    "unmuteCta": "Unmute Treso",
+    "snapHalf": "Half height",
+    "snapFull": "Full height",
+    "privacyAmountHidden": "Belopp dolt",
+    "openHintShortcut": "Guide · {{shortcut}}",
+    "footerHint": "Varje ändring sparas först efter din bekräftelse",
+    "pendingReviewBadge": "Att godkänna ({{count}})",
+    "pendingReviewTitle": "Poster som väntar på godkännande",
+    "pendingProposalsLabel": "Åtgärder & regler (Treso)",
+    "pendingProposalsHint": "Transaktioner, budgetar, mål och regler",
+    "pendingDraftsLabel": "Dokument & AI-förslag",
+    "pendingDraftsHint": "Kvitto-OCR, kategorier och PDF-utdrag",
+    "searchPlaceholderGlobal": "Sök tips (t.ex. CSV, budget, kortkommandon)…",
+    "footerHintMobile": "Sparas först efter bekräftelse",
+    "pendingReviewSplitBoth": "Åtgärder ({{ops}}) · Dokument & förslag ({{drafts}})",
+    "pendingReviewSplitOps": "Åtgärder ({{count}})",
+    "pendingReviewSplitDrafts": "Dokument & förslag ({{count}})"
+  },
+  "confirm": {
+    "deleting": "Tar bort…",
+    "archiving": "Arkiverar…",
+    "revoking": "Återkallar…",
+    "processing": "Bearbetar…",
+    "budgetDeleteTitle": "Ta bort budgeten ”{{name}}”?",
+    "budgetDeleteDesc": "Tar permanent bort budgeten och dess varningar. Dina transaktioner sparas.",
+    "budgetArchiveInstead": "Arkivera i stället",
+    "ruleDeleteTitle": "Ta bort kategoriseringsregel?",
+    "ruleDeleteDesc": "Framtida transaktioner kategoriseras inte längre av ”{{name}}”.",
+    "ruleDisableInstead": "Inaktivera i stället",
+    "tagDeleteTitle": "Ta bort taggen ”{{name}}”?",
+    "tagDeleteDesc": "Tar bort taggen och kopplar bort den från transaktioner utan att radera dem.",
+    "txVoidTitle": "Makulera denna transaktion?",
+    "txVoidDesc": "{{label}} ({{amount}}) undantas från saldon och rapporter men finns kvar i revisionsloggen.",
+    "txVoidAction": "Makulera transaktion",
+    "accountArchiveTitle": "Arkivera kontot ”{{name}}”?",
+    "accountArchiveDesc": "Arkiverade konton döljs i aktiva summor. All historik sparas och kan återställas.",
+    "accountArchiveAction": "Arkivera konto",
+    "inboxRejectTitle": "Avvisa inkommande post?",
+    "inboxRejectDesc": "”{{label}}” markeras som avvisad och bokförs inte.",
+    "inboxRejectAction": "Avvisa post",
+    "projectPartDetachTitle": "Koppla bort transaktion från projekt?",
+    "projectPartDetachDesc": "”{{label}}” tas bort från projektet men ligger kvar i huvudboken.",
+    "projectPartDeleteTitle": "Ta bort planerad projektpost?",
+    "projectPartDeleteDesc": "”{{label}}” tas bort permanent från projektets planerade kostnader.",
+    "projectPartDetachAction": "Koppla bort från projekt",
+    "retirementDeleteTitle": "Ta bort pensionsinsättning?",
+    "retirementDeleteDesc": "Ta bort insättningen på {{amount}} från {{day}}? Årsgränsen räknas om direkt.",
+    "retirementDeleteAria": "Ta bort insättning från {{day}}",
+    "energyDeleteTitle": "Ta bort tankning / laddning?",
+    "energyDeleteDesc": "Ta bort posten från {{day}} ({{amount}})? Förbrukningsstatistiken räknas om.",
+    "energyDeleteAria": "Ta bort energipost från {{day}}",
+    "securitySessionRevokeTitle": "Logga ut denna enhet?",
+    "securitySessionRevokeDesc": "Sessionen ({{device}}) loggas ut direkt.",
+    "securityCurrentSessionRevokeTitle": "Logga ut från den här enheten?",
+    "securityCurrentSessionRevokeDesc": "Du avslutar din aktiva webbläsarsession och återgår till inloggningen.",
+    "securityPatRevokeTitle": "Återkalla åtkomsttoken ”{{name}}”?",
+    "securityPatRevokeDesc": "Skript och MCP-integrationer som använder token förlorar åtkomst direkt.",
+    "securityInboxPatRevokeTitle": "Återkalla inkorgstoken ”{{name}}”?",
+    "securityInboxPatRevokeDesc": "Vidarebefordringar med detta token slutar leverera poster.",
+    "securityPasskeyRemoveTitle": "Ta bort passkey ”{{name}}”?",
+    "securityPasskeyRemoveDesc": "Du kan inte längre logga in med denna passkey utan att registrera den igen.",
+    "securityTotpDisableTitle": "Stänga av tvåfaktorsautentisering (2FA)?",
+    "securityTotpDisableDesc": "Ditt konto skyddas bara av lösenord eller passkeys utan 6-siffriga koder.",
+    "methodArchiveTitle": "Arkivera betalningsmetod ”{{name}}”?",
+    "methodArchiveDesc": "Påminnelser om utgångsdatum stoppas. Historiken bevaras.",
+    "methodArchiveLinkedWarning": "{{count}} aktiva prenumerationer använder denna metod — uppdatera dem där.",
+    "methodArchiveViewSubs": "Visa prenumerationer",
+    "methodArchiveAction": "Arkivera metod",
+    "contractNoticeTitle": "Markera uppsägning som skickad?",
+    "contractNoticeDesc": "Bekräfta datumet då du skickade uppsägningen för ”{{name}}”.",
+    "contractNoticeDateLabel": "Datum då uppsägning skickades",
+    "contractNoticeAction": "Spara skickat datum",
+    "contractCancelConfirmTitle": "Bekräfta avtalsuppsägning?",
+    "contractCancelConfirmDesc": "Kontrollera bekräftelsedatumet för ”{{name}}”.",
+    "contractCancelConfirmDateLabel": "Datum för bekräftad uppsägning",
+    "contractCancelConfirmAction": "Bekräfta uppsägning"
+  }
+}

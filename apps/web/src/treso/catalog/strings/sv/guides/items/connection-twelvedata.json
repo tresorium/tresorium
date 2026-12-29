@@ -1,0 +1,39 @@
+{
+  "title": "Twelve Data (aktier & ETF:er)",
+  "badge": "Gratis Basic-plan främst för USA-börser",
+  "summary": "Valfri nyckel för att uppdatera aktie- och ETF-kurser. För värdepapper utanför din plan gissar Tresorium aldrig priser — uppdatera dem på sekunder i Massvärderingar.",
+  "steps": {
+    "create_account": {
+      "title": "Skapa ett Twelve Data-konto",
+      "body": "Registrera dig på Twelve Data — gratisplanen Basic ger en daglig kvot som främst täcker amerikanska börser."
+    },
+    "copy_key": {
+      "title": "Kopiera din huvudnyckel från API Keys",
+      "body": "Öppna kontrollpanelen i Twelve Data, gå till API Keys och kopiera din personliga nyckel."
+    },
+    "test_or_manual": {
+      "title": "Välj plan, testa eller använd Massvärderingar",
+      "body": "Klistra in nyckeln i Twelve Data-kortet, välj plan och testa. Instrument utanför din API-plan kan alltid uppdateras manuellt eller via CSV."
+    }
+  },
+  "copyBoxes": {
+    "twelvedata_checklist": {
+      "label": "Tips för aktier & ETF:er",
+      "content": "• Ange börsens MIC-kod på varje instrument under Investeringar\n• Gratis Basic täcker främst amerikanska marknader\n• Europeiska börser (GPW / XETRA) uppdateras enkelt via Massvärderingar"
+    }
+  },
+  "externalLinks": {
+    "signup": "Öppna registrering hos Twelve Data"
+  },
+  "caveat": "Gratisplanen Basic täcker främst USA-börser med dagliga anropsgränser. Europeiska ETF:er och noteringar i Warszawa (XETR/XWAR) kräver betald plan eller manuell massvärdering.",
+  "primaryCtaLabel": "Gå till Twelve Data-formuläret",
+  "keywords": [
+    "twelvedata",
+    "twelve data",
+    "aktier",
+    "etf",
+    "börs",
+    "mic",
+    "kurser"
+  ]
+}

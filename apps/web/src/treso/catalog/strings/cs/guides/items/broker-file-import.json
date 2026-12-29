@@ -1,0 +1,54 @@
+{
+  "title": "Import historie od brokera (zásada pouze souborů)",
+  "badge": "Pouze soubory CSV/XLSX · Žádné API klíče brokerů",
+  "summary": "Importujte obchody s akciemi a ETF, dividendy a peněžní pohyby z výpisů brokera, aniž byste kdy sdíleli přihlašovací hesla nebo brokerské API klíče.",
+  "steps": {
+    "choose_portfolio": {
+      "title": "Vyberte cílové portfolio a rozsah",
+      "body": "Před nahráním zvolte přesné investiční portfolio, aby se zdanitelné brokerské účty nikdy nemíchaly se zvýhodněnými důchodovými obálkami."
+    },
+    "upload_file": {
+      "title": "Exportujte výpis od brokera a nahrajte jej",
+      "body": "Stáhněte historii obchodů jako CSV nebo XLSX přímo z portálu svého brokera (např. IBKR, XTB, Trading 212) a přetáhněte ji do Tresorium."
+    },
+    "resolve_instruments": {
+      "title": "Ověřte spárované instrumenty (ISIN, ticker, MIC)",
+      "body": "Potvrďte u každého cenného papíru správný burzovní kód MIC a měnu kotace, aby ocenění i daňové dávky vycházely přesně."
+    },
+    "check_cash_fees": {
+      "title": "Zkontrolujte poplatky, dividendy a srážkovou daň",
+      "body": "Před uložením ověřte, že provize, směny měn a srážková daň z dividend (WHT) odpovídají výpisu."
+    },
+    "verify_lots": {
+      "title": "Uložte import a ověřte otevřené pozice",
+      "body": "Porovnejte výsledné počty kusů na kartě Pozice s výpisem brokera — překrývající se importy duplicity bezpečně přeskočí."
+    }
+  },
+  "copyBoxes": {
+    "broker_checklist": {
+      "label": "Kontrolní seznam importu od brokera",
+      "content": "1. Vybráno správné portfolio (zdanitelné vs. důchodové)\n2. Výpis exportován jako CSV/XLSX přímo od brokera\n3. Ověřen kód ISIN, MIC a měna kotace\n4. Konečný počet držených kusů sedí s výpisem brokera"
+    }
+  },
+  "conditionalWarnings": {
+    "file_only_policy": {
+      "title": "Záměrná zásada pouze souborů (bez brokerských API klíčů)",
+      "body": "Tresorium záměrně NIKDY nežádá API klíče brokerů, tajné klíče Flex ani obchodní přihlašovací údaje. Import ze souborů zcela odstraňuje riziko úniku přístupových údajů."
+    }
+  },
+  "caveat": "Importy ze souborů lze bezpečně opakovat — nikdy nikomu nesvěřujte hesla k brokerskému účtu ani obchodní API tokeny.",
+  "primaryCtaLabel": "Přejít na import souboru od brokera",
+  "keywords": [
+    "broker",
+    "import",
+    "soubor",
+    "csv",
+    "xlsx",
+    "ibkr",
+    "xtb",
+    "trading 212",
+    "isin",
+    "mic",
+    "portfolio"
+  ]
+}

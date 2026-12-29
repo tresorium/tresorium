@@ -1,0 +1,54 @@
+{
+  "title": "Importazione storico broker (solo file)",
+  "badge": "Solo file CSV/XLSX · Zero chiavi API broker",
+  "summary": "Importa compravendite azionarie, dividendi e movimenti di cassa dagli estratti del tuo broker senza mai condividere password o chiavi API di intermediazione.",
+  "steps": {
+    "choose_portfolio": {
+      "title": "Seleziona portafoglio di destinazione e ambito",
+      "body": "Scegli l'esatto portafoglio di investimento prima di caricare il file così i conti ordinari imponibili non si mescolano mai con i conti previdenziali."
+    },
+    "upload_file": {
+      "title": "Esporta l'estratto dal broker e caricalo",
+      "body": "Scarica lo storico ordini in formato CSV o XLSX direttamente dal portale del tuo broker (es. IBKR, XTB, Trading 212) e trascinalo in Tresorium."
+    },
+    "resolve_instruments": {
+      "title": "Verifica gli strumenti associati (ISIN, ticker, MIC)",
+      "body": "Conferma il codice MIC di borsa e la valuta di quotazione di ogni titolo così valutazioni e lotti fiscali risultano precisi."
+    },
+    "check_cash_fees": {
+      "title": "Controlla commissioni, dividendi e ritenute",
+      "body": "Verifica commissioni, cambi valuta e ritenute alla fonte (WHT) sui dividendi prima di confermare."
+    },
+    "verify_lots": {
+      "title": "Conferma e verifica le posizioni aperte",
+      "body": "Confronta le quantità risultanti nella scheda Posizioni con il rendiconto del broker — le importazioni sovrapposte saltano automaticamente i duplicati."
+    }
+  },
+  "copyBoxes": {
+    "broker_checklist": {
+      "label": "Checklist importazione file broker",
+      "content": "1. Portafoglio corretto selezionato (ordinario vs previdenziale)\n2. Estratto esportato in CSV/XLSX direttamente dal broker\n3. ISIN, MIC e valuta di quotazione verificati\n4. Quantità finali coerenti con il rendiconto del broker"
+    }
+  },
+  "conditionalWarnings": {
+    "file_only_policy": {
+      "title": "Politica intenzionale solo da file (nessuna chiave API broker)",
+      "body": "Tresorium deliberatamente NON chiede mai chiavi API broker, segreti Flex o credenziali di trading. L'importazione da file elimina alla radice il rischio di esporre credenziali."
+    }
+  },
+  "caveat": "Le importazioni da file sono ripetibili e sicure — non condividere mai password del broker o token API di negoziazione.",
+  "primaryCtaLabel": "Vai all'importazione file broker",
+  "keywords": [
+    "broker",
+    "importa",
+    "file",
+    "csv",
+    "xlsx",
+    "ibkr",
+    "xtb",
+    "trading212",
+    "isin",
+    "mic",
+    "portafoglio"
+  ]
+}

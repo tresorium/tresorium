@@ -1,0 +1,152 @@
+{
+  "projects": {
+    "title": "Progetti ed eventi",
+    "description": "Monitora ristrutturazioni plurimensili, viaggi e iniziative una tantum su tre valute senza distorcere il flusso di cassa reale del registro.",
+    "emptyTitle": "Nessun progetto presente",
+    "emptyDescription": "Crea un budget di progetto o viaggio per tracciare spese, tappe pianificate e rimborsi nella sua valuta di regolamento.",
+    "activeCount": "{{count}} progetto/i attivo/i",
+    "loadingTitle": "Caricamento progetti",
+    "loadingDescription": "Lettura dei budget di progetto e delle allocazioni trivaluta.",
+    "errorTitle": "Impossibile caricare i progetti",
+    "errorDescription": "Si è verificato un errore durante il caricamento dei progetti. Riprova.",
+    "createButton": "Nuovo progetto",
+    "editButton": "Modifica progetto",
+    "addPlannedButton": "Aggiungi voce pianificata",
+    "assignTxButton": "Assegna a progetto",
+    "openProjectsButton": "Apri progetti",
+    "showArchived": "Mostra archiviati",
+    "statuses": {
+      "planned": "Pianificato",
+      "active": "Attivo",
+      "completed": "Completato",
+      "archived": "Archiviato"
+    },
+    "partKinds": {
+      "expense": "Spesa",
+      "refund": "Rimborso",
+      "planned_expense": "Spesa pianificata",
+      "expected_refund": "Rimborso atteso"
+    },
+    "kpi": {
+      "budget": "Budget",
+      "spent": "Speso",
+      "baseSpent": "Speso in valuta di base",
+      "received": "Rimborsi ricevuti",
+      "planned": "Costi pianificati",
+      "expected": "Rimborsi attesi",
+      "remaining": "Budget residuo",
+      "estimate": "Costo finale stimato",
+      "incompleteValue": "Incompleto (FX mancante)"
+    },
+    "flags": {
+      "excludedFromTypical": "Escluso dalla spesa mensile tipica",
+      "includedInTypical": "Incluso nella spesa mensile tipica",
+      "linkedAsset": "Collegato a un bene"
+    },
+    "provenance": {
+      "trigger": "Da dove arriva questo numero?",
+      "period": "Periodo di analisi: {{from}} – {{to}}",
+      "asOf": "Valutato al: {{day}}",
+      "currency": "Valuta del progetto: {{currency}}",
+      "version": "Versione formula: {{version}}",
+      "sourcesTitle": "Fonti dati e FX",
+      "assumptionsTitle": "Ipotesi",
+      "incompleteTitle": "Dati FX incompleti — nessuno zero silenzioso",
+      "incompleteDescription": "Una o più voci pianificate in valuta estera non hanno un tasso FX di scenario o fixing: {{missing}}"
+    },
+    "overruns": {
+      "title": "Limiti di categoria e sforamenti",
+      "empty": "Nessun limite per categoria configurato per questo progetto.",
+      "colCategory": "Categoria",
+      "colLimit": "Limite",
+      "colSpent": "Speso netto",
+      "colStatus": "Stato",
+      "overrunBadge": "Oltre di {{amount}}",
+      "withinLimitBadge": "Entro il limite"
+    },
+    "topExpenses": {
+      "title": "Voci di spesa maggiori",
+      "empty": "Nessuna spesa effettiva ancora assegnata a questo progetto.",
+      "colItem": "Voce",
+      "colDate": "Data",
+      "colOriginal": "Originale",
+      "colProject": "Valore progetto",
+      "colBase": "Valore base",
+      "colFx": "Fonte FX"
+    },
+    "parts": {
+      "title": "Voci di progetto e tappe pianificate",
+      "empty": "Nessuna voce ancora collegata o pianificata.",
+      "colKind": "Tipo",
+      "colLabel": "Descrizione",
+      "colDate": "Data",
+      "colOriginal": "Originale",
+      "colProject": "Valore progetto",
+      "colFx": "FX / Scenario",
+      "colActions": "Azioni",
+      "removeButton": "Rimuovi",
+      "scenarioTag": "Scenario: {{source}}",
+      "frozenTag": "Congelato: {{source}}",
+      "cachedTag": "Fixing in cache: {{source}}",
+      "filterLabel": "Filter project items",
+      "filterAll": "All",
+      "filterLargest": "Largest expenses",
+      "filterPlanned": "Planned"
+    },
+    "documents": {
+      "title": "Documenti del progetto",
+      "empty": "Nessun documento ancora allegato a questo progetto."
+    },
+    "typical": {
+      "title": "Confronto spesa mensile tipica",
+      "description": "I progetti esclusi non entrano nel consumo tipico, nella base previsionale né nel FIRE predefinito — mentre flussi storici, saldi e totali annuali restano invariati.",
+      "withoutExcluded": "Spesa tipica (senza progetti esclusi)",
+      "withProjects": "Spesa totale (con tutti i progetti)",
+      "delta": "Spesa progetti esclusi nel periodo"
+    },
+    "form": {
+      "createTitle": "Crea budget di progetto",
+      "editTitle": "Modifica budget di progetto",
+      "nameLabel": "Nome progetto",
+      "namePlaceholder": "es. Viaggio a Praga o Ristrutturazione bagno",
+      "currencyLabel": "Valuta progetto",
+      "budgetLabel": "Budget totale ({{currency}})",
+      "statusLabel": "Stato",
+      "startsOnLabel": "Data inizio (opzionale)",
+      "endsOnLabel": "Data fine (opzionale)",
+      "visibilityLabel": "Ambito",
+      "visibilityPrivate": "Privato",
+      "visibilityShared": "Condiviso",
+      "excludeTypicalLabel": "Escludi dalla spesa mensile tipica",
+      "excludeTypicalHint": "Esclude questo progetto dalle medie di spesa tipiche e dalla base previsionale senza alterare flussi storici o saldi dei conti.",
+      "saveButton": "Salva progetto",
+      "saving": "Salvataggio…",
+      "cancelButton": "Annulla",
+      "plannedTitle": "Aggiungi voce pianificata o rimborso atteso",
+      "plannedKindLabel": "Tipo voce",
+      "plannedLabel": "Descrizione",
+      "plannedLabelPlaceholder": "es. Saldo hotel o rimborso caparra volo",
+      "plannedDateLabel": "Data prevista",
+      "plannedCurrencyLabel": "Valuta",
+      "plannedAmountLabel": "Importo",
+      "scenarioFxLabel": "Tasso FX di scenario verso {{currency}} (opzionale, es. 0.04)",
+      "scenarioFxHint": "Si applica solo alle voci pianificate future; non modifica mai le spese storiche.",
+      "addPlannedSubmit": "Aggiungi voce pianificata",
+      "quickAssignLabel": "Progetto (opzionale)",
+      "quickAssignNone": "Nessun progetto"
+    },
+    "errors": {
+      "overAllocation": "L'allocazione supera l'importo residuo non allocato del movimento di origine.",
+      "notFound": "Progetto o voce di origine non trovato nel tuo ambito visibile.",
+      "revisionConflict": "Questo progetto è stato modificato in un'altra scheda. Aggiorna e riprova.",
+      "invalidAmount": "Inserisci un importo valido per {{currency}}.",
+      "nameRequired": "Inserisci un nome per il progetto.",
+      "quickAssignFailed": "Il movimento è stato salvato, ma l'assegnazione al progetto non è riuscita. Assegnalo da Progetti.",
+      "generic": "Operazione non riuscita. Riprova."
+    },
+    "fxSources": {
+      "identity": "No FX conversion",
+      "scenarioUser": "Custom rate"
+    }
+  }
+}

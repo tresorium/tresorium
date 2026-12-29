@@ -1,0 +1,51 @@
+{
+  "title": "會計匯出包：標準 ZIP vs 加密 .zip.age",
+  "badge": "重新驗證身分 · 安全交付",
+  "summary": "匯出完整的月度發票與 CSV/PDF 摘要封存包，並依傳送管道選擇一般 ZIP 或端對端加密 .zip.age。",
+  "steps": {
+    "select_period": {
+      "title": "選擇帳期月份或季度",
+      "body": "挑選要交付的精確會計期間 — Tresorium 會自動彙整相符的發票與摘要帳本。"
+    },
+    "verify_invoices": {
+      "title": "確認發票完整性與總計",
+      "body": "檢查所選期間的每張銷售與採購發票是否均已附上，且日期與金額皆正確無誤。"
+    },
+    "choose_encryption": {
+      "title": "選擇一般 ZIP 或加密 .zip.age",
+      "body": "透過電子郵件或通訊軟體傳送時，請選擇以會計師 age 公鑰加密的 .zip.age；一般 ZIP 僅用於直接上傳至加密會計入口網站。"
+    },
+    "reauthenticate": {
+      "title": "下載前重新驗證身分",
+      "body": "為保護已解鎖工作階段中的商業文件，產生匯出包前須重新以密碼或 Passkeys 驗證。"
+    },
+    "deliver_safely": {
+      "title": "透過安全管道交付",
+      "body": "將下載完成的封存檔傳送給會計師，切勿在同一則訊息中同時附帶金鑰或密碼。"
+    }
+  },
+  "copyBoxes": {
+    "accountant_checklist": {
+      "label": "ZIP 與 .zip.age 比較",
+      "content": "• ZIP — 僅限直接上傳至會計師的 HTTPS 入口網站\n• .zip.age — 以收件人 age 公鑰端對端加密（即使透過一般電子郵件寄送依然安全）"
+    }
+  },
+  "conditionalWarnings": {
+    "zip_vs_age": {
+      "title": "何時選擇 ZIP，何時選擇加密 .zip.age",
+      "body": "標準 ZIP 未加密，僅限上傳至受信任的 HTTPS 會計入口網站。寄送電子郵件附件時，請選擇以會計師 age 公鑰加密的 .zip.age。"
+    }
+  },
+  "caveat": "匯出包係依目前商業工作區紀錄即時產生 — 寄出前請先確認摘要總額。",
+  "primaryCtaLabel": "前往期間選擇器",
+  "keywords": [
+    "會計",
+    "匯出包",
+    "zip",
+    "age",
+    "加密",
+    "發票",
+    "重新驗證",
+    "匯出"
+  ]
+}

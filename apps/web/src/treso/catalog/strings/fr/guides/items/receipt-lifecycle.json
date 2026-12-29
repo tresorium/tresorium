@@ -1,0 +1,55 @@
+{
+  "title": "Cycle de vie des reçus et factures : capture, lien, garantie",
+  "badge": "Local sans IA · Archives chiffrées",
+  "summary": "Suivez un document de la capture photo ou PDF au masquage sécurisé et à la vérification des champs, jusqu'à la liaison avec une opération bancaire et le suivi de garantie.",
+  "steps": {
+    "choose_file": {
+      "title": "Importez une photo de reçu ou une facture PDF",
+      "body": "Joignez une image JPEG, PNG, WebP nette ou un document PDF jusqu'à 20 Mo. Les fichiers sont chiffrés dans le coffre de votre espace."
+    },
+    "redact_scope": {
+      "title": "Choisissez le périmètre Moi/Nous et masquez les zones sensibles",
+      "body": "Sur les images, masquez les derniers chiffres de carte ou les adresses personnelles avant l'enregistrement, puis vérifiez le périmètre de visibilité."
+    },
+    "verify_fields": {
+      "title": "Vérifiez marchand, date, total et lignes d'articles",
+      "body": "Contrôlez le montant total et les articles optionnels. Si la somme des lignes diffère du total du document, Tresorium met immédiatement l'écart en évidence."
+    },
+    "link_transactions": {
+      "title": "Liez à une opération existante ou créez une dépense",
+      "body": "Si l'opération bancaire existe déjà, reliez-y le reçu au lieu de créer un doublon — ou conservez-le simplement dans Archives uniquement."
+    },
+    "warranty": {
+      "title": "Ajoutez la durée de garantie et des étiquettes",
+      "body": "Pour l'électronique, l'électroménager ou les prestations durables, notez la garantie en mois pour retrouver la preuve d'achat en une recherche."
+    }
+  },
+  "copyBoxes": {
+    "receipt_checklist": {
+      "label": "Liste de contrôle d'archivage",
+      "content": "1. Bon périmètre de visibilité (Moi / Nous)\n2. Zones sensibles masquées sur les photos\n3. Date et montant total vérifiés\n4. Lié à l'opération bancaire (sans doublon)\n5. Durée de garantie saisie pour les biens durables"
+    }
+  },
+  "conditionalWarnings": {
+    "pdf_no_redaction": {
+      "title": "Les fichiers PDF ne prennent pas en charge le masquage d'image",
+      "body": "Contrairement aux photos, les PDF sont conservés intacts. Vérifiez que le document ne contient aucune information sensible inutile avant l'import."
+    },
+    "items_mismatch": {
+      "title": "La somme des articles diffère du total du document",
+      "body": "Vérifiez remises, consignes ou erreurs de saisie sur les lignes afin que les ventilations par catégorie restent exactes."
+    }
+  },
+  "caveat": "La mise en attente des reçus fonctionne par défaut à 100 % en local sans envoyer vos fichiers à une IA externe tant que vous n'activez pas explicitement le consentement OCR.",
+  "primaryCtaLabel": "Aller aux liens du document",
+  "keywords": [
+    "reçu",
+    "facture",
+    "archives",
+    "capture",
+    "masquage",
+    "garantie",
+    "pdf",
+    "lien"
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "emergencyVault": {
+    "title": "Brankas darurat",
+    "description": "Daftar periksa kesinambungan terlindungi autentikasi ulang dan instruksi penting bagi kontak keluarga tepercaya.",
+    "emptyTitle": "Brankas darurat masih kosong",
+    "emptyDescription": "Simpan referensi lembaga penting dan pengingat tinjauan berkala di balik autentikasi ulang terbaru.",
+    "reviewInterval": "Tinjauan berkala setiap {{days}} hari",
+    "reviewNeeded": "Tinjauan disarankan",
+    "upToDate": "Mutakhir",
+    "reviewReasonsTitle": "Pemicu tinjauan",
+    "reviewReasons": {
+      "empty_vault": "Belum ada item kesinambungan tersimpan",
+      "review_date_due": "Tanggal tinjauan terjadwal telah tiba",
+      "wealth_changed": "Rekening atau aset berubah sejak pembaruan brankas terakhir"
+    },
+    "forbiddenTitle": "Kata sandi, PIN, nomor kartu lengkap, CVV, rahasia 2FA, kode pemulihan, token API, kunci privat, dan frasa seed dilarang keras.",
+    "limitationNotice": "Validasi pola memblokir format kredensial umum, nomor kartu, kunci privat, seed, dan token, tetapi tidak dapat menjamin pendeteksian kata sandi acak yang ditulis sebagai kata biasa. Jangan pernah memasukkan kata sandi atau rahasia; catatan mentah dan teks lampiran tidak pernah diimpor otomatis.",
+    "addItemTitle": "Tambah entri kesinambungan terkendali",
+    "editItemTitle": "Perbarui entri kesinambungan",
+    "formHint": "Deskripsi singkat hingga 240 karakter. Hanya 4 digit terakhir dan alamat kripto publik tervalidasi jaringan yang diterima.",
+    "itemsTitle": "Item kesinambungan tersimpan",
+    "itemsDescription": "Dienkripsi dengan DEK cakupan Anda; tidak pernah disertakan dalam cadangan ZIP standar.",
+    "inventoryTitle": "Referensi aset & kontrak terdeteksi",
+    "inventoryDescription": "Referensi tingkat tinggi dari cakupan terlihat Anda (tanpa catatan mentah atau teks lampiran).",
+    "inventoryCount": "{{count}} item terlihat",
+    "actions": "Aksi",
+    "saveBtn": "Simpan entri",
+    "updateBtn": "Perbarui entri",
+    "saving": "Menyimpan...",
+    "editBtn": "Ubah",
+    "cancelEdit": "Batal",
+    "savedNotice": "Entri kesinambungan dienkripsi dan disimpan.",
+    "updatedNotice": "Entri kesinambungan diperbarui.",
+    "loadError": "Tidak dapat memuat entri Brankas Darurat.",
+    "saveError": "Tidak dapat menyimpan entri Brankas Darurat.",
+    "visibility": {
+      "private": "Pribadi (hanya saya)",
+      "shared": "Bersama (rumah tangga)"
+    },
+    "fields": {
+      "section": "Bagian",
+      "visibility": "Cakupan",
+      "label": "Label lembaga atau item",
+      "contact": "Saluran kontak",
+      "instruction": "Instruksi kesinambungan",
+      "last4": "4 digit terakhir (opsional)",
+      "location": "Lokasi dokumen atau perangkat keras (opsional)",
+      "publicAddress": "Alamat kripto publik (opsional)",
+      "reviewOn": "Tanggal tinjauan berikutnya (opsional)"
+    },
+    "placeholders": {
+      "label": "mis. Rekening giro bank utama",
+      "contact": "mis. Saluran bantuan ahli waris atau telepon penasihat",
+      "instruction": "mis. Tunjukkan dokumen di cabang; tanpa kata sandi atau PIN",
+      "location": "mis. Map rumah rak 2",
+      "publicAddress": "mis. bc1... atau 0x... atau solana:..."
+    },
+    "sections": {
+      "banks": "Bank",
+      "brokers": "Broker",
+      "bonds": "Obligasi negara",
+      "crypto": "Kripto",
+      "metals": "Logam mulia",
+      "real_estate": "Properti",
+      "vehicles": "Kendaraan",
+      "loans": "Pinjaman & liabilitas",
+      "policies": "Asuransi & polis",
+      "business": "Bisnis & akuntansi",
+      "instructions": "Instruksi & kontak"
+    },
+    "export": {
+      "title": "Ekspor HTML/PDF siap cetak dengan autentikasi ulang",
+      "description": "Menghasilkan dokumen HTML luring mandiri untuk dicetak lokal ke PDF tanpa aset eksternal, tanpa tembolok PWA, dan dengan isolasi cakupan ketat.",
+      "scopeLabel": "Cakupan kekayaan yang disertakan",
+      "views": {
+        "mine": "Kekayaan saya (Khusus pribadi)",
+        "ours": "Bersama (Khusus rumah tangga)",
+        "all": "Milik saya + Bersama (Tanpa pribadi pasangan)"
+      },
+      "amountsLabel": "Pengungkapan jumlah",
+      "amounts": {
+        "none": "Tanpa jumlah (bawaan)",
+        "approximate": "Perkiraan (dibulatkan ke ribuan)",
+        "full": "Jumlah penuh yang tepat"
+      },
+      "includeLocations": "Sertakan lokasi fisik barang berharga & perangkat keras",
+      "includeAddresses": "Sertakan alamat kripto publik",
+      "selectCol": "Sertakan",
+      "selectionModeLabel": "Mode pemilihan ekspor",
+      "selectionModes": {
+        "explicit": "Hanya entri yang dicentang secara eksplisit ({{items}} item brankas, {{inventory}} referensi aset)",
+        "allInView": "Semua yang terlihat pada cakupan terpilih (konfirmasi eksplisit)"
+      },
+      "selectionRequired": "Pilih setidaknya satu item brankas atau referensi aset di atas, atau ubah mode pemilihan secara eksplisit untuk mengekspor semua dalam cakupan.",
+      "reauthPasswordLabel": "Konfirmasi kata sandi Anda untuk mengotorisasi ekspor sekali pakai ini",
+      "noAutoDeliveryNotice": "Tresorium tidak pernah mengirim berkas Brankas Darurat secara otomatis dan tidak menerapkan mekanisme dead-man's switch. Setiap pasangan mengonfirmasi dan mengekspor bagian pribadinya sendiri.",
+      "downloadHtmlBtn": "Konfirmasi & unduh HTML siap cetak",
+      "exporting": "Mengotorisasi dan mengekspor...",
+      "downloadedNotice": "HTML Brankas Darurat siap cetak berhasil diunduh secara lokal. Buka secara luring dan cetak ke PDF jika diperlukan.",
+      "passwordRequired": "Masukkan kata sandi Anda saat ini untuk mengonfirmasi ekspor ini.",
+      "reauthFailed": "Autentikasi ulang gagal. Periksa kata sandi Anda dan coba lagi.",
+      "failed": "Ekspor Brankas Darurat gagal atau diblokir.",
+      "outOfScopeBadge": "Di luar cakupan ekspor",
+      "summaryTitle": "Ringkasan ekspor",
+      "summaryIncluded": "Akan mengekspor {{total}} entri ({{items}} item brankas, {{inventory}} catatan inventaris) dalam cakupan: {{scope}}.",
+      "scopeMismatchWarning": "{{excluded}} entri terpilih berada di luar cakupan saat ini ({{scope}}) dan akan dilewati. Perluas cakupan ke Semua atau hapus pilihan tersebut sebelum mengekspor.",
+      "expandScopeAction": "Sertakan semua cakupan",
+      "pruneExcludedAction": "Hapus centang entri di luar cakupan",
+      "scopeSyncing": "Menyinkronkan ringkasan untuk cakupan yang dipilih…",
+      "scopeSyncError": "Tidak dapat memuat item untuk cakupan ekspor yang dipilih. Coba lagi."
+    },
+    "bundle": {
+      "recipientLabel": "Penerima publik age luring (opsional, untuk bundel .zip.age)",
+      "recipientPlaceholder": "age1pq1... atau age1...",
+      "separateChannelHint": "Tempel HANYA penerima publik age (jangan pernah AGE-SECRET-KEY-...). Kirimkan kunci dekripsi privat melalui saluran fisik atau terpisah dan uji dekripsi luring sekali.",
+      "downloadAgeBtn": "Konfirmasi & unduh bundel .zip.age terenkripsi",
+      "recipientRequired": "Masukkan penerima publik age yang valid (age1pq1... atau age1...) untuk membuat bundel terenkripsi.",
+      "downloadedNotice": "Bundel Brankas Darurat .zip.age terenkripsi berhasil diunduh. Uji dekripsi luring dengan age v1.4.0 resmi dan verifikasi hash SHA-256 manifest.json.",
+      "failed": "Ekspor bundel Brankas Darurat terenkripsi gagal atau diblokir."
+    },
+    "statusChecking": "Memeriksa...",
+    "statusError": "Status tidak tersedia",
+    "statusEmpty": "Belum dikonfigurasi",
+    "closeFormBtn": "Sembunyikan formulir"
+  }
+}

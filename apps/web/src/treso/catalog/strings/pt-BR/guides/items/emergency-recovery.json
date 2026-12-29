@@ -1,0 +1,58 @@
+{
+  "title": "Cofre de emergência e recuperação offline com age",
+  "badge": "Criptografia .zip.age offline · Zero senhas",
+  "summary": "Prepare um mapa criptografado de instruções essenciais para familiares usando criptografia de chave pública age, que pode ser descriptografado totalmente offline sem servidores do Tresorium.",
+  "steps": {
+    "add_instructions": {
+      "title": "Documente contas, contatos e locais (sem senhas!)",
+      "body": "Liste em quais bancos, seguradoras e consultores seus bens estão e onde ficam os documentos físicos — sem escrever senhas ou PINs."
+    },
+    "recipient_keygen": {
+      "title": "Pessoa de confiança gera um par de chaves age",
+      "body": "Execute age-keygen offline para gerar o par de chaves. Guarde o arquivo da chave privada estritamente fora do Tresorium (por exemplo, em um cofre físico)."
+    },
+    "verify_public_key": {
+      "title": "Cole apenas a chave pública (age1…) no Tresorium",
+      "body": "Adicione apenas a chave pública que começa com age1… nos destinatários do Cofre de emergência — nunca cole a chave privada."
+    },
+    "export_bundle": {
+      "title": "Exporte o pacote .zip.age criptografado",
+      "body": "Confirme a reautenticação, baixe o arquivo .zip.age criptografado e entregue ao seu contato de confiança ou guarde offline."
+    },
+    "offline_drill": {
+      "title": "Faça um teste de descriptografia offline",
+      "body": "A cada 6 a 12 meses, teste descriptografar o pacote com o comando abaixo para ter certeza de que a recuperação funciona sem problemas em uma emergência."
+    }
+  },
+  "copyBoxes": {
+    "age_keygen_cmd": {
+      "label": "Gerar um par de chaves age (executar localmente)",
+      "hint": "Guarde emergency-recipient.key offline em segurança. Cole no Tresorium apenas a chave pública exibida (age1…)."
+    },
+    "age_decrypt_cmd": {
+      "label": "Descriptografar o pacote de recuperação offline",
+      "hint": "Funciona totalmente offline sem depender dos servidores do Tresorium."
+    }
+  },
+  "conditionalWarnings": {
+    "never_store_secrets": {
+      "title": "NUNCA guarde chaves privadas, PINs ou frases-semente cripto aqui",
+      "body": "O Cofre de emergência é um mapa de instruções (o que existe e quem contatar), não um gerenciador de senhas. Nunca coloque aqui chaves privadas age, senhas bancárias, códigos CVV ou frases de 12/24 palavras."
+    }
+  },
+  "externalLinks": {
+    "age_docs": "Documentação oficial de criptografia age"
+  },
+  "caveat": "Revisar as instruções a cada 6 a 12 meses e testar a descriptografia uma vez garante que seu kit de recuperação funcione quando for necessário.",
+  "primaryCtaLabel": "Ir para exportação do pacote de emergência",
+  "keywords": [
+    "emergência",
+    "cofre",
+    "age",
+    "age-keygen",
+    "descriptografar",
+    "recuperação",
+    "offline",
+    "backup"
+  ]
+}

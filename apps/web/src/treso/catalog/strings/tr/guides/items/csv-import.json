@@ -1,0 +1,56 @@
+{
+  "title": "Güvenli CSV Ekstre İçe Aktarma",
+  "badge": "Yapay zekasız yerel · Kaydetmeden önce önizleme",
+  "summary": "Yinelenen kayıt riski olmadan banka işlemlerini içe aktarın. Tresorium önce tam bir önizleme oluşturur, tarih ve tutarları kontrol eder ve defterinize hiçbir şey işlenmeden önce çakışmaları gösterir.",
+  "steps": {
+    "select_file": {
+      "title": "Hedef hesabı ve CSV dosyasını seçin",
+      "body": "Seçilen kapsamda (Benim veya Bizim) tek bir hesap belirleyin ve bankanızdan dışa aktardığınız CSV ekstresini yükleyin (UTF-8 veya Windows-1250)."
+    },
+    "mapping": {
+      "title": "Sütun eşleştirmesini ve ayırıcıyı doğrulayın",
+      "body": "Tarih, tutar, para birimi ve alıcı sütunlarının ekstre düzeninizle eşleştiğini onaylayın. Aşağıdaki asgari örnek düzene göz atabilirsiniz."
+    },
+    "preview": {
+      "title": "İçe aktarma önizlemesini çalıştırın",
+      "body": "Önizle düğmesine tıklayın — deftere henüz hiçbir şey yazılmaz. Yeni satırları, olası yinelenen kayıtları ve biçim hatası içeren satırları inceleyin."
+    },
+    "conflicts": {
+      "title": "Çakışmaları ve geçersiz satırları çözün",
+      "body": "İşaretlenen her yinelenen kayıt için Atla veya Yine de içe aktar seçeneğini belirleyin. Hatalı tarih veya tutarları dosyanızda düzeltin ya da geçersiz satırları hariç bırakın."
+    },
+    "verify": {
+      "title": "Toplu işlemi kaydedin ve bakiyeyi doğrulayın",
+      "body": "Kaydettikten sonra oluşan bakiyeyi banka ekstrenizle karşılaştırın. Daha eski geçmiş eksikse Hesaplar ekranında bir açılış bakiyesi belirleyin."
+    }
+  },
+  "copyBoxes": {
+    "csv_sample": {
+      "label": "Asgari örnek CSV düzeni",
+      "hint": "Yüklemeden önce özel bir tablo hazırlıyorsanız bu başlık düzenini kullanın.",
+      "content": "date,amount,currency,payee,title\n2026-12-10,-42.50,PLN,Fırın,Ekmek\n2026-12-11,4500.00,PLN,İşveren,Maaş"
+    }
+  },
+  "conditionalWarnings": {
+    "conflicts": {
+      "title": "Önizlemede olası yinelenen kayıtlar tespit edildi",
+      "body": "Bazı satırlar defterinizde zaten bulunan işlemlerle eşleşiyor. Giderlerin çift sayılmaması için kaydetmeden önce çakışmaları inceleyin."
+    },
+    "invalid_rows": {
+      "title": "Bazı satırlar biçim hatası içeriyor",
+      "body": "Vurgulanan satırlardaki ondalık ayırıcıları, YYYY-MM-DD tarihlerini ve para birimlerini kontrol edin — geçersiz kayıtlar asla sessizce içe aktarılmaz."
+    }
+  },
+  "caveat": "CSV içe aktarımı onayınız olmadan mevcut işlemleri asla değiştirmez ve her zaman yalnızca seçilen hesabın kapsamına yazar.",
+  "primaryCtaLabel": "İçe aktarma önizlemesine git",
+  "keywords": [
+    "csv",
+    "içe aktar",
+    "ekstre",
+    "banka",
+    "yinelenenler",
+    "çakışmalar",
+    "eşleştirme",
+    "sütunlar"
+  ]
+}

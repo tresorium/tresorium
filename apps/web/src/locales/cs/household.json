@@ -1,0 +1,232 @@
+{
+  "household": {
+    "title": "Domácnost a pracovní prostory",
+    "subtitle": "Přepínejte pracovní prostory, vytvořte sdílený trezor domácnosti, zvěte ověřené členy jednorázovými 48hodinovými odkazy a spravujte role s okamžitým zneplatněním epochy.",
+    "errorTitle": "Pracovní prostory domácnosti se nepodařilo načíst",
+    "errorDescription": "Server nevrátil vaše členství v pracovních prostorech. Zkuste to prosím znovu.",
+    "kinds": {
+      "personal": "Osobní",
+      "household": "Domácnost",
+      "business": "Podnikání"
+    },
+    "roles": {
+      "owner": "Vlastník",
+      "member": "Člen",
+      "viewer": "Pozorovatel"
+    },
+    "disabledNotice": {
+      "title": "Modul Domácnost je vypnutý",
+      "description": "Pro zvaní členů a správu rolí zapněte modul Domácnost v Nastavení prostoru. Přepínání prostorů, přijímání pozvánek, export dat a dobrovolný odchod zůstávají vždy dostupné.",
+      "openSetup": "Otevřít nastavení prostoru"
+    },
+    "workspaces": {
+      "title": "Vaše pracovní prostory",
+      "description": "Přepnutí okamžitě vymaže finanční pohledy v paměti a načte data striktně v rámci cílového prostoru.",
+      "createButton": "Nová domácnost",
+      "current": "Aktuální",
+      "switch": "Přepnout",
+      "switching": "Přepínání…",
+      "isolationHint": "Každý pracovní prostor vynucuje nezávislou izolaci PostgreSQL na úrovni řádků (RLS). Soukromé záznamy zůstávají přísně vázány na svého vlastníka."
+    },
+    "createDialog": {
+      "title": "Vytvořit pracovní prostor domácnosti",
+      "description": "Osobní prostory zůstávají soukromé pro jednoho vlastníka. Vytvořte vyhrazený prostor domácnosti pro spolupráci se sdíleným i soukromým rozsahem.",
+      "nameLabel": "Název domácnosti",
+      "namePlaceholder": "např. Rodinný trezor",
+      "currencyLabel": "Základní měna",
+      "countryLabel": "Země",
+      "timezoneLabel": "Časové pásmo",
+      "nameRequired": "Zadejte název domácnosti (1–120 znaků).",
+      "submit": "Vytvořit a přepnout",
+      "submitting": "Vytváření…",
+      "createdToast": "Byl vytvořen a aktivován pracovní prostor domácnosti „{{name}}“."
+    },
+    "accept": {
+      "title": "Přijmout pozvánku",
+      "description": "Vložte odkaz nebo token pozvánky do domácnosti vydaný pro vaši ověřenou e-mailovou adresu.",
+      "tokenLabel": "Odkaz nebo token pozvánky",
+      "tokenPlaceholder": "Vložte odkaz nebo trs_inv_…",
+      "submit": "Přijmout pozvánku",
+      "submitting": "Přijímání…",
+      "securityNote": "Pozvánky vyprší po 48 hodinách, fungují striktně jednou a vyžadují ověřený e-mail odpovídající pozvanému příjemci.",
+      "joinedToast": "Připojili jste se k prostoru {{workspace}} v roli {{role}}."
+    },
+    "members": {
+      "title": "Členové pracovního prostoru",
+      "description": "Změny rolí a odebrání nabývají účinnosti okamžitě napříč relacemi, tokeny PAT i úlohami na pozadí.",
+      "count": "{{count}} aktivních",
+      "youBadge": "Vy",
+      "joinedOn": "Členem od {{date}}",
+      "roleSelectAria": "Změnit roli člena {{member}}",
+      "remove": "Odebrat",
+      "roleUpdatedToast": "Role člena byla aktualizována a epocha navýšena.",
+      "memberRemovedToast": "Člen byl odebrán a přístup k prostoru odvolán.",
+      "privateDataGuarantee": "Odebrání nebo snížení role člena nikdy nesmaže ani nepřevede jeho soukromé záznamy či soukromé šifrovací klíče na žádného vlastníka."
+    },
+    "invites": {
+      "title": "Pozvánky",
+      "description": "Pozvánky mohou vydávat pouze vlastníci prostoru. V databázi je uložen pouze hash SHA-256; zkopírovaný odkaz předejte ručně.",
+      "personalOnlyTitle": "Osobní prostory nemohou zvát členy",
+      "personalOnlyDescription": "Vytvořte prostor domácnosti nebo se do něj přepněte, abyste mohli pozvat partnery či rodinu se sdíleným i soukromým rozsahem.",
+      "emailLabel": "E-mail příjemce",
+      "emailPlaceholder": "partner@example.com",
+      "roleLabel": "Role",
+      "createButton": "Vytvořit zvací odkaz",
+      "creating": "Vytváření…",
+      "generatedTitle": "Jednorázový zvací odkaz připraven pro {{email}}",
+      "shownOnceHint": "Zkopírujte a pošlete tento odkaz ručně. Z bezpečnostních důvodů se celý odkaz zobrazí pouze jednou a vyprší za 48 hodin.",
+      "linkInputAria": "Vygenerovaný zvací odkaz",
+      "copyLink": "Kopírovat odkaz",
+      "copied": "Zkopírováno",
+      "expiresAt": "Vyprší {{time}}",
+      "listTitle": "Historie pozvánek",
+      "empty": "Pro tento pracovní prostor zatím nebyly vydány žádné pozvánky.",
+      "revoke": "Odvolat",
+      "statuses": {
+        "pending": "Čeká",
+        "accepted": "Přijato",
+        "revoked": "Odvoláno",
+        "expired": "Vypršelo"
+      },
+      "headerInviteCta": "Invite household member"
+    },
+    "removeDialog": {
+      "title": "Odebrat člena pracovního prostoru",
+      "description": "Okamžitě odvolat přístup člena {{member}} k tomuto prostoru? Jeho aktivní epocha, tokeny prostoru, čekající pozvánky i fronty úloh se ihned zastaví.",
+      "privacyNote": "Jeho soukromé účty, soukromé transakce a soukromý klíč DEK zůstanou nedotčené a nepřístupné ostatním členům.",
+      "confirm": "Odebrat člena"
+    },
+    "leave": {
+      "button": "Opustit prostor"
+    },
+    "leaveDialog": {
+      "title": "Opustit tento pracovní prostor",
+      "description": "Před opuštěním prostoru {{workspace}} si můžete stáhnout kompletní přenositelný ZIP export všech sdílených záznamů i vlastních soukromých záznamů.",
+      "exportTitle": "Nejprve exportujte svá data (doporučeno)",
+      "exportDescription": "Stáhněte archiv s UTF-8 CSV, bezztrátovým JSON a manifestem SHA-256 dříve, než bude vaše členství ukončeno.",
+      "exportButton": "Stáhnout export (.zip)",
+      "exporting": "Příprava archivu…",
+      "openExportPage": "Otevřít úplný export",
+      "exportSuccess": "Staženo {{filename}} ({{size}}).",
+      "exportError": "Archiv se nepodařilo stáhnout. Můžete to zkusit znovu nebo otevřít stránku Úplný export.",
+      "soleOwnerWarning": "Jste posledním aktivním vlastníkem tohoto prostoru. Před odchodem povyšte jiného člena na roli Vlastník.",
+      "confirm": "Opustit prostor",
+      "leaving": "Odcházení…",
+      "leftToast": "Opustili jste pracovní prostor a přepnuli se zpět do výchozího prostoru."
+    },
+    "errors": {
+      "personalWorkspaceForbidden": "Osobní prostory nemohou zvát další členy. Vytvořte místo toho prostor domácnosti.",
+      "moduleDisabled": "Před zvaním členů nebo změnou rolí zapněte modul Domácnost v Nastavení prostoru.",
+      "forbidden": "Nemáte oprávnění provést tuto akci.",
+      "lastOwnerRequired": "Každý prostor musí mít alespoň jednoho aktivního vlastníka. Nejprve povyšte jiného vlastníka.",
+      "alreadyMember": "Již jste aktivním členem tohoto prostoru. Změny rolí musí provést vlastník v seznamu členů.",
+      "emailNotVerified": "Před přijetím pozvánky ověřte svou e-mailovou adresu.",
+      "emailMismatch": "Tato pozvánka byla vydána pro jinou e-mailovou adresu.",
+      "inviteExpired": "Platnost této pozvánky vypršela (48hodinový limit TTL).",
+      "inviteRevoked": "Tato pozvánka byla odvolána.",
+      "inviteAlreadyUsed": "Tato pozvánka již byla přijata.",
+      "invalidInvite": "Neplatný token nebo odkaz pozvánky.",
+      "invalidEmail": "Zadejte platnou e-mailovou adresu příjemce.",
+      "memberLimitReached": "Byl dosažen maximální počet členů pracovního prostoru.",
+      "generic": "Akce selhala. Zkontrolujte prosím údaje a zkuste to znovu."
+    },
+    "privacy": {
+      "title": "How family privacy works",
+      "technicalDetails": "Technical security details",
+      "technicalBody": "Each workspace enforces independent PostgreSQL row-level security (RLS) with per-user private encryption keys (DEK) and immediate epoch invalidation on role changes."
+    },
+    "roleConfirmDialog": {
+      "title": "Confirm role change",
+      "description": "Change {{member}}'s role to {{role}}? Owners can manage invitations, shared settings, and member roles.",
+      "confirm": "Update role"
+    }
+  },
+  "settlements": {
+    "title": "Vyúčtování jednotlivých položek",
+    "subtitle": "Sdílejte se členy domácnosti minimální snímek jednoho soukromého nákupu (název, datum, částka, izolované ID) bez odhalení ostatních transakcí, zůstatků soukromých účtů nebo soukromých ID. Nikdy se nezapočítává dvakrát do zůstatků ani peněžního toku.",
+    "isolationBadge": "Samostatný pohled · Nulový vliv na zůstatek",
+    "refresh": "Obnovit",
+    "errorTitle": "Vyúčtování se nepodařilo načíst",
+    "errorDescription": "Server nevrátil sdílené snímky vyúčtování. Zkuste to prosím znovu.",
+    "disabledNotice": {
+      "title": "Modul Domácnost je vypnutý",
+      "description": "Pro sdílení nových položek nebo opětovné zveřejnění změn zapněte modul Domácnost v Nastavení prostoru. Prohlížení a odvolání dříve sdílených snímků zůstává vždy dostupné.",
+      "openSetup": "Otevřít nastavení prostoru"
+    },
+    "shareForm": {
+      "title": "Sdílet jeden soukromý nákup",
+      "description": "Vyberte jednu soukromou transakci a před zveřejněním si zobrazte přesný 4polový náhled sdílené projekce.",
+      "transactionLabel": "Soukromá transakce",
+      "transactionPlaceholder": "Vyberte soukromý nákup…",
+      "noPrivateTransactions": "Nejsou k dispozici žádné nesdílené soukromé transakce",
+      "labelOverride": "Sdílený název (volitelné)",
+      "labelPlaceholder": "Výchozí je příjemce a popis",
+      "receiptLabel": "Přiložit kopii účtenky",
+      "receiptOffBadge": "Ve výchozím nastavení vypnuto",
+      "receiptUnavailableHint": "Sdílení příloh účtenek je ve výchozím nastavení vypnuto a odemkne se s šifrovaným úložištěm dokumentů (M2-12).",
+      "privacyGuarantee": "Mapování na zdroj zůstává striktně ve vašem soukromém rozsahu; ostatní členové nikdy neuvidí sousední položky ani zůstatky účtů.",
+      "personalLoanShareHint": "Potvrzené části osobních půjček nebo sdílených nároků lze rovněž selektivně zveřejnit z Osobních půjček bez odhalení lokálních pseudonymů či soukromé historie splátek.",
+      "previewButton": "Náhled snímku",
+      "previewing": "Příprava náhledu…",
+      "selectRequired": "Nejprve vyberte soukromou transakci pro náhled.",
+      "publishedToast": "Sdílený snímek vyúčtování byl zveřejněn s izolovaným ID."
+    },
+    "previewDialog": {
+      "title": "Náhled minimálního sdíleného snímku",
+      "description": "Členové domácnosti uvidí POUZE 4 níže uvedená pole — nic dalšího z vašeho soukromého účtu.",
+      "fieldLabel": "Název",
+      "fieldDay": "Datum",
+      "fieldAmount": "Částka",
+      "fieldId": "ID snímku",
+      "newIdAssigned": "Při zveřejnění bude přiděleno zcela nové izolované UUID",
+      "receiptOffNote": "Příloha účtenky je vypnuta (ve výchozím nastavení vypnuto do M2-12).",
+      "noAutoSyncNote": "Úprava původní soukromé transakce tento snímek automaticky neaktualizuje; musíte jej výslovně znovu zveřejnit.",
+      "downloadedCopyCaveat": "Tento snímek můžete kdykoli odvolat, ale kopie již stažené či uložené jinde nelze stáhnout zpět.",
+      "confirmPublish": "Zveřejnit snímek",
+      "publishing": "Zveřejňování…"
+    },
+    "republishDialog": {
+      "title": "Náhled aktualizovaného sdíleného snímku",
+      "description": "Před zveřejněním aktualizace zkontrolujte přesná 4 pole, která uvidí členové domácnosti. Vlastní anonymizované názvy zůstanou zachovány, pokud je zde nezměníte.",
+      "labelInputLabel": "Sdílený název",
+      "keepCurrentLabel": "Ponechat aktuální sdílený název",
+      "labelRequired": "Před opětovným zveřejněním zadejte sdílený název (1–240 znaků).",
+      "customLabelPreservedNote": "Výslovně zadané vlastní názvy zůstávají anonymizované a nikdy se nepřepíší vaším soukromým příjemcem či popisem, pokud se je nerozhodnete změnit.",
+      "confirmRepublish": "Potvrdit a znovu zveřejnit"
+    },
+    "list": {
+      "title": "Sdílené snímky vyúčtování",
+      "description": "Minimální položky vyúčtování domácnosti uložené odděleně od účtů, rozpočtů a přehledů peněžního toku.",
+      "count": "{{count}} sdílených",
+      "emptyTitle": "Zatím žádná sdílená vyúčtování",
+      "emptyDescription": "Sdílejte jeden soukromý nákup výše pro vypořádání společného výdaje bez odhalení zbytku vaší soukromé účetní knihy.",
+      "sharedByYou": "Sdíleno vámi",
+      "outdatedBadge": "Originál upraven",
+      "sourceVoidedBadge": "Originál stornován",
+      "snapshotId": "ID {{id}}…",
+      "republish": "Znovu zveřejnit",
+      "republishing": "Zveřejňování…",
+      "republishedToast": "Sdílený snímek byl aktualizován z vaší soukromé transakce.",
+      "revoke": "Odvolat"
+    },
+    "revokeDialog": {
+      "title": "Odvolat sdílené vyúčtování",
+      "description": "Smazat sdílený snímek „{{label}}“, okamžitě zneplatnit jeho odkaz ke sdílení a zařadit vyčištění sdílené kopie?",
+      "downloadedCopyCaveat": "Po odvolání vrátí sdílená kopie i odkaz okamžitě chybu 404. Kopie, které si příjemci již stáhli nebo uložili, nelze odvolat.",
+      "confirm": "Odvolat snímek",
+      "revoking": "Odvolávání…",
+      "revokedToast": "Sdílený snímek byl odvolán a odkazy zneplatněny."
+    },
+    "errors": {
+      "moduleDisabled": "Před sdílením nebo opětovným zveřejněním vyúčtování zapněte modul Domácnost v Nastavení prostoru.",
+      "receiptNotAvailable": "Sdílení příloh účtenek není dostupné, dokud není zapnuto šifrované úložiště dokumentů (M2-12).",
+      "alreadyShared": "Tato soukromá transakce je již sdílena. Místo toho znovu zveřejněte nebo odvolejte stávající snímek.",
+      "privateRequired": "Jako snímek vyúčtování lze sdílet pouze soukromé transakce.",
+      "transactionVoided": "Stornované transakce nelze sdílet ani znovu zveřejňovat.",
+      "forbidden": "Upravit nebo odvolat tento snímek může pouze člen, který jej nasdílel.",
+      "notFound": "Tento sdílený snímek vyúčtování již neexistuje nebo byl odvolán.",
+      "generic": "Akce vyúčtování selhala. Zkuste to prosím znovu.",
+      "previewStale": "Zdrojová transakce se od vygenerování náhledu změnila. Náhled byl obnoven — před publikováním zkontrolujte novou částku, datum a popisek."
+    }
+  }
+}

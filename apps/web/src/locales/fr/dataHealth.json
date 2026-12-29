@@ -1,0 +1,187 @@
+{
+  "dataHealth": {
+    "title": "Santé des données",
+    "description": "Continuité de couverture des relevés, rapprochement des soldes, conflits d'import, documents incomplets, paires de virements, lots et fraîcheur des valorisations.",
+    "emptyTitle": "Aucun problème de santé des données",
+    "emptyDescription": "Tous les comptes, relevés, documents et données de marché vérifiés semblent cohérents pour la période sélectionnée.",
+    "issueCount": "{{count}} point(s) à vérifier",
+    "loadingTitle": "Analyse de la santé des données",
+    "loadingDescription": "Évaluation de la couverture des relevés, des soldes, imports, documents et données de marché.",
+    "errorTitle": "Impossible de charger la santé des données",
+    "errorDescription": "Vérifiez votre connexion et réessayez d'actualiser les diagnostics.",
+    "disabledTitle": "Module Santé des données désactivé",
+    "disabledDescription": "Activez le module Santé des données dans Configuration pour suivre la couverture des relevés, le rapprochement des soldes et les lacunes de valorisation.",
+    "enableModuleAction": "Ouvrir la configuration",
+    "refresh": "Actualiser",
+    "openFullView": "Ouvrir santé des données",
+    "noScoreNote": "Diagnostics actionnables uniquement — aucun score numérique opaque.",
+    "period": {
+      "from": "Du",
+      "to": "Au (exclu)",
+      "range": "Du {{from}} au {{to}}"
+    },
+    "summary": {
+      "coverageStatus": "Couverture des relevés",
+      "continuityDate": "Données continues depuis",
+      "statementContinuity": "Relevés continus depuis le {{day}}",
+      "continuityUnknown": "Non encore établie",
+      "affectedReports": "Rapports concernés",
+      "noAffectedReports": "Aucun",
+      "openIssues": "Anomalies ouvertes",
+      "asOf": "Vérifié au {{day}}"
+    },
+    "coverageStatus": {
+      "complete": "Complète",
+      "gapped": "Lacunes détectées",
+      "unknown": "Inconnue"
+    },
+    "openingState": {
+      "known": "Solde d'ouverture connu",
+      "unknown": "Solde d'ouverture inconnu"
+    },
+    "categories": {
+      "all": "Tout",
+      "statements": "Relevés",
+      "balances": "Soldes",
+      "imports": "Imports",
+      "documents": "Documents",
+      "transfers": "Virements",
+      "lots": "Lots et prix de revient",
+      "market": "Marchés et cours",
+      "modules": "Modules"
+    },
+    "severity": {
+      "error": "Action requise",
+      "warning": "Avertissement",
+      "info": "Information"
+    },
+    "reports": {
+      "accounts": "Comptes",
+      "cashflow": "Trésorerie",
+      "budgets": "Budgets",
+      "documents": "Documents",
+      "net_worth": "Patrimoine net",
+      "tax_pit38": "PIT-38"
+    },
+    "table": {
+      "coverageTitle": "Couverture des relevés par compte",
+      "coverageDescription": "Les plages de relevés confirmées et validées sont fusionnées automatiquement. Les lots annulés sont exclus.",
+      "noAccounts": "Aucun compte actif dans cette vue.",
+      "account": "Compte",
+      "status": "Couverture",
+      "opening": "Solde d'ouverture",
+      "ranges": "Plages confirmées",
+      "gaps": "Lacunes",
+      "completeSince": "Continu depuis",
+      "actions": "Action",
+      "noRanges": "Non déclarée",
+      "noGaps": "Aucune",
+      "importAction": "Importer un relevé",
+      "accountAction": "Ouvrir le compte",
+      "issuesTitle": "Anomalies actionnables",
+      "issuesDescription": "Chaque anomalie renvoie directement vers l'écran approprié pour la résoudre.",
+      "finding": "Anomalie",
+      "periodCol": "Période",
+      "reportsCol": "Rapports concernés",
+      "fixAction": "Vérifier et corriger",
+      "openSettings": "Ouvrir les modules",
+      "marketGapsGroupTitle": "{{count}} lacunes de valorisation",
+      "marketGapsGroupDesc": "Cours manquants regroupés afin de garder les erreurs critiques visibles en premier.",
+      "expandGroup": "Déplier",
+      "collapseGroup": "Replier",
+      "fixValuations": "Mettre à jour les cours"
+    },
+    "issues": {
+      "STATEMENT_GAP": {
+        "title": "Période de relevé manquante",
+        "detail": "Lacune entre relevés confirmés (du {{from}} au {{to}}) pour le compte en {{currency}}."
+      },
+      "STATEMENT_COVERAGE_UNKNOWN": {
+        "title": "Période de relevé non confirmée",
+        "detail": "Ce compte présente des opérations sans aucune plage de relevé confirmée. Les lacunes ne sont jamais déduites d'une absence de dépenses."
+      },
+      "BALANCE_UNRECONCILED": {
+        "title": "Le solde de clôture ne correspond pas au relevé",
+        "detail": "Au {{asOfDay}}, le solde du journal diffère du solde de clôture confirmé du relevé (écart de {{delta}} {{currency}})."
+      },
+      "OPENING_BALANCE_UNKNOWN": {
+        "title": "Solde d'ouverture inconnu",
+        "detail": "Définissez un solde d'ouverture connu (depuis le {{day}}) pour vérifier les soldes cumulés et le patrimoine net."
+      },
+      "IMPORT_PARTIAL_ROLLBACK": {
+        "title": "Lot d'import partiellement annulé",
+        "detail": "Le lot comporte {{reversedCount}} écriture(s) annulée(s) et {{blockedCount}} verrouillée(s) ; sa couverture de relevé est invalidée."
+      },
+      "IMPORT_CONFLICT": {
+        "title": "Conflit d'import non résolu",
+        "detail": "{{count}} ligne(s) en conflit détectée(s) lors du rapprochement d'import."
+      },
+      "IMPORT_CONFIRMATION_CONFLICT": {
+        "title": "Confirmations comptables contradictoires",
+        "detail": "La transaction comporte {{count}} confirmation(s) contradictoire(s) provenant de {{sources}} source(s)."
+      },
+      "DOCUMENT_INCOMPLETE": {
+        "title": "Document incomplet ou non lié",
+        "detail": "Le document ({{docType}}) manque de métadonnées requises ou d'une transaction liée."
+      },
+      "TRANSFER_PROPOSAL_PENDING": {
+        "title": "Proposition de paire de virement en attente",
+        "detail": "Vérifiez et confirmez ou rejetez la paire de virement interne proposée."
+      },
+      "TRANSFER_PAIR_INCONSISTENT": {
+        "title": "Paire de virement incohérente",
+        "detail": "Les deux jambes du virement lié présentent une incohérence ({{reason}})."
+      },
+      "LOT_FX_PENDING": {
+        "title": "Taux de change en attente sur lot fiscal",
+        "detail": "L'absence de conversion officielle pour {{symbol}} ({{currency}}) bloque le calcul fiscal et le prix de revient complets."
+      },
+      "COST_BASIS_GAP": {
+        "title": "Prix de revient d'acquisition manquant",
+        "detail": "L'historique d'acquisition ou le prix de revient est incomplet pour {{symbol}} ({{reason}})."
+      },
+      "MARKET_GAP": {
+        "title": "Cours de marché ou de change manquant",
+        "detail": "Lacune de cotation signalée par {{source}} ({{status}}) pour {{instrument}}."
+      },
+      "BYOK_MARKET_GAP": {
+        "title": "Cours de marché BYOK manquant",
+        "detail": "Le fournisseur BYOK {{source}} a signalé {{status}} pour {{instrument}}."
+      },
+      "VALUATION_STALE": {
+        "title": "Valorisation obsolète par rapport à la séance",
+        "detail": "La dernière valorisation ({{lastDay}}) est antérieure à la séance boursière attendue ({{expectedDay}})."
+      },
+      "VALUATION_GAP": {
+        "title": "Lacune de valorisation dans le calcul du patrimoine",
+        "detail": "Tarification {{gapKind}} manquante pour {{instrument}} ({{daysAffected}} jour(s))."
+      },
+      "SOURCE_MODULE_DISABLED": {
+        "title": "Diagnostics supplémentaires dans un module désactivé",
+        "detail": "Activez le module dans les paramètres de l'espace pour inspecter et résoudre les anomalies de cette source."
+      }
+    },
+    "inline": {
+      "cleanTitle": "Santé des données complète",
+      "cleanContinuity": "Continu depuis le {{day}}",
+      "issuesTitle": "{{count}} anomalie(s) de santé des données",
+      "unknownCoverage": "Couverture des relevés non encore confirmée",
+      "firstAction": "Corriger la priorité"
+    },
+    "statementPeriod": {
+      "toggleLabel": "Confirmer la période couverte par le relevé",
+      "toggleHint": "Seules les périodes confirmées servent à détecter les lacunes et rapprocher les soldes de clôture. Les fichiers CSV ne confirment jamais automatiquement les dates.",
+      "suggestedBadge": "Suggéré depuis l'en-tête du relevé",
+      "fromDayLabel": "Date de début du relevé",
+      "toDayLabel": "Date de fin du relevé",
+      "closingBalanceLabel": "Solde de clôture du relevé (optionnel)",
+      "closingBalancePlaceholder": "ex. 1250.00",
+      "confirmedSummary": "Couverture confirmée : {{fromDay}} – {{toDay}}"
+    },
+    "topAction": {
+      "badge": "Correction prioritaire"
+    },
+    "emptyFilteredTitle": "No issues in this category",
+    "emptyFilteredDescription": "Switch back to all categories to review the remaining items."
+  }
+}

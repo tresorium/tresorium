@@ -1,0 +1,39 @@
+{
+  "title": "Twelve Data (Hisse senetleri ve ETF'ler)",
+  "badge": "Ücretsiz Basic planı ağırlıklı olarak ABD borsaları için",
+  "summary": "Hisse ve ETF fiyatlarını yenilemek için isteğe bağlı anahtar. Plan seviyenizin dışındaki semboller için Tresorium asla fiyat uydurmaz — bunları Toplu değerlemeler üzerinden saniyeler içinde güncelleyin.",
+  "steps": {
+    "create_account": {
+      "title": "Bir Twelve Data hesabı oluşturun",
+      "body": "Twelve Data'ya kaydolun — ücretsiz Basic planı ağırlıklı olarak ABD borsalarını kapsayan günlük bir kota sunar."
+    },
+    "copy_key": {
+      "title": "Birincil anahtarınızı API Keys bölümünden kopyalayın",
+      "body": "Twelve Data panelinizi açın, API Keys bölümüne gidin ve kişisel anahtarınızı kopyalayın."
+    },
+    "test_or_manual": {
+      "title": "Seviyeyi seçin, test edin veya Toplu değerlemeleri kullanın",
+      "body": "Anahtarınızı Twelve Data kartına yapıştırın, plan seviyenizi seçin ve test edin. API planınızın dışındaki enstrümanlar her zaman elle veya CSV ile güncellenebilir."
+    }
+  },
+  "copyBoxes": {
+    "twelvedata_checklist": {
+      "label": "Hisse ve ETF'ler için ipucu",
+      "content": "• Yatırımlar ekranında her enstrümana borsa MIC kodunu atayın\n• Ücretsiz Basic planı ağırlıklı olarak ABD piyasalarını kapsar\n• Avrupa borsaları (GPW / XETRA) Toplu değerlemeler üzerinden kolayca güncellenir"
+    }
+  },
+  "externalLinks": {
+    "signup": "Twelve Data kaydını aç"
+  },
+  "caveat": "Ücretsiz Basic seviyesi günlük istek limitleriyle ağırlıklı olarak ABD borsalarını kapsar. Avrupa ETF'leri ve Varşova işlemleri (XETR/XWAR) için ücretli plan veya toplu manuel değerleme gerekir.",
+  "primaryCtaLabel": "Twelve Data formuna git",
+  "keywords": [
+    "twelvedata",
+    "twelve data",
+    "hisseler",
+    "etf",
+    "borsa",
+    "mic",
+    "fiyatlar"
+  ]
+}

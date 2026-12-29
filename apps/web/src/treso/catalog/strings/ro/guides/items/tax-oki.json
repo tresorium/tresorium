@@ -1,0 +1,67 @@
+{
+  "title": "Rezumat anual OKI (Polonia)",
+  "badge": "Polonia (PL) · Doar domeniul privat",
+  "summary": "Înțelege cele cinci stări ale calculului OKI, de ce contează evaluările zilnice și cum să reconciliezi estimarea din Tresorium cu situația anuală oficială a instituției tale.",
+  "steps": {
+    "account_classification": {
+      "title": "Verifică clasificarea contului OKI",
+      "body": "Marchează doar conturile eligibile din domeniul tău privat — datele partajate ale gospodăriei nu sunt amestecate niciodată în calculele OKI."
+    },
+    "daily_valuations": {
+      "title": "Închide golurile din evaluările zilnice",
+      "body": "Baza impozabilă depinde de valoarea medie zilnică a activelor. Prețurile lipsă pe o parte din an declanșează un avertisment de gol în evaluare."
+    },
+    "denominator_compare": {
+      "title": "Verifică numitorii provizorii",
+      "body": "În cursul anului sau înainte ca parametrii legali să fie definitivați, numitorul rămâne provizoriu, iar suma finală se mai poate schimba."
+    },
+    "statements": {
+      "title": "Reconciliază cu situația anuală a furnizorului",
+      "body": "Introdu cifra anuală oficială a instituției pentru ca Tresorium să evidențieze imediat orice diferență de reconciliere."
+    },
+    "forecast_payment": {
+      "title": "Planifică rezerva de numerar pentru impozit",
+      "body": "Folosește indicatorul de stare pentru a planifica rezervele de lichiditate, ținând cont că stările de simulare și estimare nu înlocuiesc documentele fiscale oficiale."
+    }
+  },
+  "copyBoxes": {
+    "oki_checklist": {
+      "label": "Listă anuală de verificare OKI",
+      "content": "1. Doar conturi din domeniul privat incluse\n2. Fără goluri de evaluare în pozițiile cotate\n3. Stare verificată: simulare / incomplet / provizoriu / estimat / final\n4. Reconciliat cu extrasul anual oficial al instituției"
+    }
+  },
+  "conditionalWarnings": {
+    "simulation": {
+      "title": "Stare: Simulare",
+      "body": "Calcul ilustrativ rulat pentru un scenariu orientativ sau înainte ca parametrii legali finali să intre în vigoare."
+    },
+    "incomplete": {
+      "title": "Stare: Incomplet (lipsesc date)",
+      "body": "Lipsa evaluărilor zilnice, a cursurilor FX sau a unor operațiuni împiedică o estimare completă — actualizează mai întâi Evaluări în bloc."
+    },
+    "provisional": {
+      "title": "Stare: Provizoriu (an deschis)",
+      "body": "Numitorul calendaristic sau cota legală nu sunt încă definitivate pentru întregul an fiscal."
+    },
+    "estimated": {
+      "title": "Stare: Estimat",
+      "body": "Datele locale sunt complete, dar valoarea nu a fost încă reconciliată cu situația anuală oficială a instituției."
+    },
+    "final": {
+      "title": "Stare: Final (reconciliat)",
+      "body": "Acoperirea evaluărilor este completă și cifra este reconciliată cu extrasul anual oficial."
+    }
+  },
+  "caveat": "Calculele OKI rămân strict în domeniul tău privat și te ajută la urmărire și reconciliere, fără a înlocui declarațiile fiscale oficiale.",
+  "primaryCtaLabel": "Mergi la rezumatul anual OKI",
+  "keywords": [
+    "oki",
+    "taxe",
+    "anual",
+    "simulare",
+    "provizoriu",
+    "estimat",
+    "final",
+    "evaluări"
+  ]
+}

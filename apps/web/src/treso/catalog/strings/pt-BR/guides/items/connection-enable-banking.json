@@ -1,0 +1,39 @@
+{
+  "title": "Enable Banking (Open Banking europeu PSD2)",
+  "badge": "Modo pessoal gratuito · Somente leitura",
+  "summary": "Conecte suas contas bancárias europeias no Restricted Mode pessoal — o Tresorium lê apenas saldos e histórico, sem nenhuma permissão de pagamento.",
+  "steps": {
+    "open_panel": {
+      "title": "Acesse o Enable Banking Control Panel",
+      "body": "Crie um aplicativo gratuito no Restricted Mode pessoal, pensado para conectar suas próprias contas bancárias."
+    },
+    "register_callback": {
+      "title": "Autorize a Redirect URL acima e baixe a chave RSA",
+      "body": "Copie a URL de callback fixa exibida acima neste guia, adicione-a às URLs de redirecionamento permitidas no Enable Banking e gere e baixe o arquivo da chave privada RSA (PEM)."
+    },
+    "save_credentials": {
+      "title": "Sele o Application ID e a chave PEM no cofre",
+      "body": "Cole ambos os valores no cartão do Enable Banking no Tresorium, salve no cofre criptografado e conecte seus bancos na tela Conexões bancárias."
+    }
+  },
+  "copyBoxes": {
+    "enable_banking_callback": {
+      "label": "Redirect URL fixa"
+    }
+  },
+  "externalLinks": {
+    "signup": "Abrir Enable Banking Control Panel"
+  },
+  "caveat": "O acesso PSD2 é estritamente somente leitura e exige renovação periódica do consentimento bancário (normalmente a cada 90 a 180 dias). Em produção, cadastre o domínio HTTPS público da sua instância Tresorium.",
+  "primaryCtaLabel": "Ir para o formulário Enable Banking",
+  "keywords": [
+    "enable banking",
+    "psd2",
+    "open banking",
+    "banco",
+    "callback",
+    "redirect",
+    "rsa",
+    "pem"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "title": "CoinGecko",
+  "badge": "Demo- oder Pro-Tarif",
+  "summary": "Automatische Kryptokurse für Beobachtungs-Wallets und manuelle Kryptobestände.",
+  "steps": {
+    "open_dashboard": {
+      "title": "CoinGecko Developer Dashboard öffnen",
+      "body": "Melde dich bei CoinGecko an und wähle entweder den kostenlosen Demo-API-Tarif oder den bezahlten Pro-Tarif."
+    },
+    "generate_key": {
+      "title": "Neuen API-Schlüssel erzeugen",
+      "body": "Erstelle im Tab „API Keys“ einen neuen Schlüssel und kopiere das erzeugte Token."
+    },
+    "select_tier_test": {
+      "title": "Demo- oder Pro-Stufe wählen und testen",
+      "body": "Füge den Schlüssel in Tresorium ein, wähle die passende Demo- oder Pro-Stufe, teste die Verbindung und versiegle ihn im Tresor."
+    }
+  },
+  "copyBoxes": {
+    "coingecko_checklist": {
+      "label": "Kurzer Vorab-Check vor dem Test",
+      "content": "• Passenden Tarif wählen: Demo API vs. Pro API\n• Beim Einfügen keine führenden oder nachfolgenden Leerzeichen lassen\n• Manuelle Sammelbewertungen und CSV funktionieren jederzeit ohne Schlüssel"
+    }
+  },
+  "externalLinks": {
+    "signup": "CoinGecko Developer Dashboard öffnen"
+  },
+  "caveat": "Wähle die passende Stufe für deinen Schlüssel: Demo (api.coingecko.com) oder kostenpflichtiges Pro (pro-api.coingecko.com). On-Chain-Salden aktualisieren sich auch ohne Schlüssel.",
+  "primaryCtaLabel": "Zum Schlüsselformular",
+  "keywords": [
+    "coingecko",
+    "krypto",
+    "bitcoin",
+    "eth",
+    "api",
+    "schlüssel",
+    "demo",
+    "pro"
+  ]
+}

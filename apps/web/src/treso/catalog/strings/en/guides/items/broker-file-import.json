@@ -1,0 +1,54 @@
+{
+  "title": "Broker History Import (File-Only Policy)",
+  "badge": "CSV/XLSX files only · Zero broker API keys",
+  "summary": "Import equity trades, dividends, and cash movements from broker statements without ever sharing brokerage passwords or API keys.",
+  "steps": {
+    "choose_portfolio": {
+      "title": "Select target portfolio and scope",
+      "body": "Choose the exact investment portfolio before uploading so taxable brokerage accounts never mix with retirement wrappers."
+    },
+    "upload_file": {
+      "title": "Export statement from your broker and upload",
+      "body": "Download your trade history as CSV or XLSX directly from your broker portal (e.g. IBKR, XTB, Trading 212) and drop it into Tresorium."
+    },
+    "resolve_instruments": {
+      "title": "Verify matched instruments (ISIN, ticker, MIC)",
+      "body": "Confirm each security's exchange MIC and listing currency so valuations and tax lots calculate cleanly."
+    },
+    "check_cash_fees": {
+      "title": "Verify fees, dividends, and withheld tax",
+      "body": "Confirm commissions, FX conversions, and dividend WHT look accurate before committing."
+    },
+    "verify_lots": {
+      "title": "Commit and check open holdings",
+      "body": "Compare resulting share counts in the Holdings tab against your broker statement — overlapping imports skip duplicates safely."
+    }
+  },
+  "copyBoxes": {
+    "broker_checklist": {
+      "label": "Broker file import checklist",
+      "content": "1. Right portfolio selected (taxable vs retirement)\n2. Statement exported as CSV/XLSX directly from broker\n3. ISIN, MIC, and listing currency verified\n4. Final holdings count matches broker report"
+    }
+  },
+  "conditionalWarnings": {
+    "file_only_policy": {
+      "title": "Intentional file-only policy (no broker API keys)",
+      "body": "Tresorium deliberately NEVER asks for brokerage API keys, Flex secrets, or trading logins. File-only imports eliminate credential exposure risk."
+    }
+  },
+  "caveat": "File imports are repeatable and safe — never hand out brokerage passwords or trading API tokens.",
+  "primaryCtaLabel": "Jump to broker file import",
+  "keywords": [
+    "broker",
+    "import",
+    "file",
+    "csv",
+    "xlsx",
+    "ibkr",
+    "xtb",
+    "trading212",
+    "isin",
+    "mic",
+    "portfolio"
+  ]
+}

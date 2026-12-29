@@ -1,0 +1,152 @@
+{
+  "projects": {
+    "title": "Projets et événements",
+    "description": "Suivez rénovations, voyages et initiatives ponctuelles sur plusieurs mois et trois devises sans fausser vos flux réels du journal.",
+    "emptyTitle": "Aucun projet pour le moment",
+    "emptyDescription": "Créez un budget de projet ou de voyage pour suivre dépenses, jalons prévus et remboursements dans sa devise de règlement.",
+    "activeCount": "{{count}} projet(s) actif(s)",
+    "loadingTitle": "Chargement des projets",
+    "loadingDescription": "Lecture de vos budgets de projets et affectations en trois devises.",
+    "errorTitle": "Impossible de charger les projets",
+    "errorDescription": "Une erreur s'est produite lors du chargement des projets. Réessayez.",
+    "createButton": "Nouveau projet",
+    "editButton": "Modifier le projet",
+    "addPlannedButton": "Ajouter un poste prévu",
+    "assignTxButton": "Affecter au projet",
+    "openProjectsButton": "Ouvrir les projets",
+    "showArchived": "Afficher archivés",
+    "statuses": {
+      "planned": "Planifié",
+      "active": "Actif",
+      "completed": "Terminé",
+      "archived": "Archivé"
+    },
+    "partKinds": {
+      "expense": "Dépense",
+      "refund": "Remboursement",
+      "planned_expense": "Dépense prévue",
+      "expected_refund": "Remboursement attendu"
+    },
+    "kpi": {
+      "budget": "Budget",
+      "spent": "Dépensé",
+      "baseSpent": "Dépensé devise de base",
+      "received": "Remboursements reçus",
+      "planned": "Coûts prévus",
+      "expected": "Remboursements attendus",
+      "remaining": "Budget restant",
+      "estimate": "Coût final projeté",
+      "incompleteValue": "Incomplet (change manquant)"
+    },
+    "flags": {
+      "excludedFromTypical": "Exclu des dépenses mensuelles courantes",
+      "includedInTypical": "Inclus dans les dépenses mensuelles courantes",
+      "linkedAsset": "Lié à un actif"
+    },
+    "provenance": {
+      "trigger": "D'où vient ce chiffre ?",
+      "period": "Période d'analyse : {{from}} – {{to}}",
+      "asOf": "Valorisé au : {{day}}",
+      "currency": "Devise du projet : {{currency}}",
+      "version": "Version de formule : {{version}}",
+      "sourcesTitle": "Sources de données et change",
+      "assumptionsTitle": "Hypothèses",
+      "incompleteTitle": "Données de change incomplètes — aucun zéro silencieux",
+      "incompleteDescription": "Un ou plusieurs postes prévus en devise étrangère manquent d'un taux de scénario ou de fixing : {{missing}}"
+    },
+    "overruns": {
+      "title": "Plafonds par catégorie et dépassements",
+      "empty": "Aucun plafond par catégorie configuré pour ce projet.",
+      "colCategory": "Catégorie",
+      "colLimit": "Plafond",
+      "colSpent": "Dépensé net",
+      "colStatus": "Statut",
+      "overrunBadge": "Dépassé de {{amount}}",
+      "withinLimitBadge": "Dans le plafond"
+    },
+    "topExpenses": {
+      "title": "Principaux postes de dépense",
+      "empty": "Aucune dépense réelle affectée à ce projet pour le moment.",
+      "colItem": "Poste",
+      "colDate": "Date",
+      "colOriginal": "Origine",
+      "colProject": "Valeur projet",
+      "colBase": "Valeur base",
+      "colFx": "Source change"
+    },
+    "parts": {
+      "title": "Écritures du projet et jalons prévus",
+      "empty": "Aucune écriture liée ou prévue pour le moment.",
+      "colKind": "Type",
+      "colLabel": "Description",
+      "colDate": "Date",
+      "colOriginal": "Origine",
+      "colProject": "Valeur projet",
+      "colFx": "Change / Scénario",
+      "colActions": "Actions",
+      "removeButton": "Retirer",
+      "scenarioTag": "Scénario : {{source}}",
+      "frozenTag": "Figé : {{source}}",
+      "cachedTag": "Fixing en cache : {{source}}",
+      "filterLabel": "Filter project items",
+      "filterAll": "All",
+      "filterLargest": "Largest expenses",
+      "filterPlanned": "Planned"
+    },
+    "documents": {
+      "title": "Documents du projet",
+      "empty": "Aucun document joint à ce projet pour le moment."
+    },
+    "typical": {
+      "title": "Comparaison des dépenses mensuelles courantes",
+      "description": "Les projets marqués exclus sont écartés de la consommation courante, de la base de prévision et du FIRE par défaut — tout en gardant intacts l'historique des flux, les soldes et les totaux annuels.",
+      "withoutExcluded": "Dépenses courantes (hors projets exclus)",
+      "withProjects": "Dépenses totales (tous projets inclus)",
+      "delta": "Dépenses de projets exclus sur la période"
+    },
+    "form": {
+      "createTitle": "Créer un budget projet",
+      "editTitle": "Modifier le budget projet",
+      "nameLabel": "Nom du projet",
+      "namePlaceholder": "ex. Voyage à Prague ou Rénovation salle de bain",
+      "currencyLabel": "Devise du projet",
+      "budgetLabel": "Budget total ({{currency}})",
+      "statusLabel": "Statut",
+      "startsOnLabel": "Date de début (optionnel)",
+      "endsOnLabel": "Date de fin (optionnel)",
+      "visibilityLabel": "Périmètre",
+      "visibilityPrivate": "Privé",
+      "visibilityShared": "Partagé",
+      "excludeTypicalLabel": "Exclure des dépenses mensuelles courantes",
+      "excludeTypicalHint": "Exclut ce projet des moyennes de dépenses courantes et de la base de prévision sans modifier l'historique des flux ni les soldes.",
+      "saveButton": "Enregistrer le projet",
+      "saving": "Enregistrement…",
+      "cancelButton": "Annuler",
+      "plannedTitle": "Ajouter un poste prévu ou un remboursement attendu",
+      "plannedKindLabel": "Type d'entrée",
+      "plannedLabel": "Description",
+      "plannedLabelPlaceholder": "ex. Solde hôtel ou remboursement acompte vol",
+      "plannedDateLabel": "Date prévue",
+      "plannedCurrencyLabel": "Devise",
+      "plannedAmountLabel": "Montant",
+      "scenarioFxLabel": "Taux de change scénario vers {{currency}} (optionnel, ex. 0.04)",
+      "scenarioFxHint": "S'applique uniquement aux postes futurs prévus ; ne modifie jamais les dépenses historiques.",
+      "addPlannedSubmit": "Ajouter l'entrée prévue",
+      "quickAssignLabel": "Projet (optionnel)",
+      "quickAssignNone": "Aucun projet"
+    },
+    "errors": {
+      "overAllocation": "L'affectation dépasse le montant libre restant de la transaction source.",
+      "notFound": "Projet ou élément source introuvable dans votre périmètre visible.",
+      "revisionConflict": "Ce projet a changé dans un autre onglet. Actualisez et réessayez.",
+      "invalidAmount": "Saisissez un montant valide pour {{currency}}.",
+      "nameRequired": "Saisissez un nom de projet.",
+      "quickAssignFailed": "La transaction a été enregistrée, mais l'affectation au projet a échoué. Affectez-la depuis Projets.",
+      "generic": "L'action a échoué. Veuillez réessayer."
+    },
+    "fxSources": {
+      "identity": "No FX conversion",
+      "scenarioUser": "Custom rate"
+    }
+  }
+}

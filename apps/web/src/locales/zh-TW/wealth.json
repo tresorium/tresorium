@@ -1,0 +1,901 @@
+{
+  "crypto": {
+    "title": "加密貨幣餘額",
+    "watchOnlyBadge": "僅觀察",
+    "subtitle": "公開地址觀察、手動持倉、交易所 CSV 匯入與餘額對帳。",
+    "includeArchived": "顯示已封存",
+    "disabledTitle": "投資模組已停用",
+    "disabledDescription": "請於「工作區設定」啟用「投資與淨資產」以追蹤加密貨幣餘額。",
+    "enableModuleAction": "開啟工作區設定",
+    "errorTitle": "無法載入加密貨幣資料",
+    "errorDescription": "請檢查連線並嘗試重新整理。",
+    "securityNoticeTitle": "僅限公開地址 — 切勿貼上私鑰或助記詞",
+    "securityNoticeBody": "新增公開地址時，查詢餘額會將該地址揭露給所設定的區塊鏈 RPC/Esplora 供應商。系統嚴格拒絕私鑰（WIF、hex、xprv、Solana keypair）、Keystore 與 12–24 字助記詞。",
+    "actions": {
+      "addAddress": "新增公開地址",
+      "addManual": "新增手動部位",
+      "importCsv": "匯入交易所 CSV",
+      "refreshBalance": "更新餘額",
+      "archive": "封存",
+      "retry": "重試",
+      "cancel": "取消",
+      "save": "儲存",
+      "updateValuations": "更新估值",
+      "openConnections": "資料源"
+    },
+    "toasts": {
+      "addressAdded": "僅觀察公開地址已儲存。",
+      "balanceRefreshed": "已記錄鏈上觀察餘額快照。",
+      "addressArchived": "地址已封存，觀察歷史已保留。",
+      "manualAdded": "手動加密貨幣部位已儲存。",
+      "csvImported": "已匯入 {{imported}} 列（略過 {{duplicates}} 筆重複）。",
+      "reconciled": "對帳決定已記錄。"
+    },
+    "addresses": {
+      "title": "觀察中的公開地址",
+      "description": "直接從公開鏈節點查詢的唯讀原生現貨餘額。",
+      "emptyTitle": "尚無僅觀察地址",
+      "emptyDescription": "確認供應商揭露聲明後，即可新增 Bitcoin、EVM 或 Solana 公開地址。",
+      "archived": "已封存",
+      "neverObserved": "尚未查詢",
+      "observedAt": "觀察時間 {{time}}",
+      "historyCount": "歷史紀錄 ({{count}})",
+      "showEmpty": "新增觀察地址",
+      "hideEmpty": "隱藏"
+    },
+    "manual": {
+      "title": "手動部位與交易所 CSV",
+      "description": "自行記錄的持倉，與鏈上節點觀察快照分開管理。",
+      "emptyTitle": "尚無手動部位",
+      "emptyDescription": "新增一筆手動加密貨幣批次，或匯入交易所 CSV 對帳單。",
+      "costBasis": "取得成本",
+      "source": {
+        "manual": "手動",
+        "exchange_csv": "交易所 CSV"
+      }
+    },
+    "reconciliation": {
+      "title": "餘額對帳",
+      "description": "當發生新轉帳或手續費時，手動帳本持倉與鏈上觀察餘額可能會出現差異。",
+      "conflictCount": "{{count}} 筆差異",
+      "manualVsObserved": "手動：{{manual}} {{symbol}} · 觀察：{{observed}} {{symbol}} · 差額：{{delta}} {{symbol}}",
+      "preferObserved": "以鏈上觀察為準",
+      "preferManual": "以手動紀錄為準",
+      "status": {
+        "aligned": "已對齊",
+        "conflict": "有差異",
+        "resolved": "已解決",
+        "pending_observation": "等待觀察",
+        "manual_only": "僅手動記錄"
+      },
+      "manualOnlyDetail": "未監控鏈上地址 — 手動餘額：{{manual}} {{symbol}}"
+    },
+    "prices": {
+      "title": "CoinGecko 現貨與歷史報價",
+      "description": "您追蹤資產的快取估值。",
+      "points": "{{count}} 筆價格點",
+      "spotAt": "報價時間 {{time}} · {{source}}",
+      "dayCol": "日期",
+      "timestampCol": "報價時間",
+      "priceCol": "價格",
+      "noHistory": "尚無歷史價格點。",
+      "stale": "快取過期",
+      "entitlementMissing": "重新整理報價需要授權額度",
+      "sources": {
+        "manual_entry": "Manual entry"
+      }
+    },
+    "addressDialog": {
+      "title": "新增僅觀察公開地址",
+      "description": "僅輸入公開收款地址，切勿貼上私鑰或復原助記詞。",
+      "secretWarning": "安全檢查：在發送任何 RPC 請求前，系統將自動攔截 WIF 私鑰、64 碼 hex 私鑰、xprv、Keystore 與 12–24 字助記詞。",
+      "labelPlaceholder": "例如：硬體冷錢包 BTC",
+      "addressPlaceholder": "bc1q...、0x... 或 Solana 地址",
+      "disclosureCheckbox": "我瞭解查詢此餘額會將公開地址揭露給外部 RPC/Esplora 供應商。",
+      "fetchInitial": "立即擷取目前鏈上餘額"
+    },
+    "manualDialog": {
+      "title": "新增手動加密貨幣部位",
+      "description": "記錄一筆持倉，不會更動已觀察的 RPC 快照。"
+    },
+    "csvDialog": {
+      "title": "匯入交易所 CSV",
+      "description": "決定性解析現貨買入、賣出、充值、提領與手續費。",
+      "useTemplate": "填入範例 CSV"
+    },
+    "fields": {
+      "chain": "區塊鏈網路",
+      "visibility": "可見範圍",
+      "label": "名稱",
+      "address": "公開地址",
+      "symbol": "資產代號",
+      "tradeKind": "方向",
+      "quantity": "數量",
+      "acquiredAt": "時間戳記",
+      "costBasis": "取得成本",
+      "currency": "幣別",
+      "externalId": "外部編號（選填）",
+      "notes": "備註（選填）",
+      "csvText": "CSV 內容"
+    },
+    "errors": {
+      "secretForbidden": "嚴禁輸入私鑰、助記詞與 Keystore。",
+      "cardSecretForbidden": "嚴禁輸入卡片機密資訊。",
+      "disclosureRequired": "請先確認對 RPC/Esplora 供應商的公開地址揭露聲明。",
+      "invalidAddress": "請輸入符合所選網路格式的有效公開地址。",
+      "unsupportedChain": "不支援的區塊鏈網路。",
+      "duplicateAddress": "此公開地址已在此範圍註冊過。",
+      "chainMismatch": "RPC 節點回報的鏈 ID 與預期不符。",
+      "duplicateExternalId": "已存在相同外部編號的部位。",
+      "coingeckoMismatch": "CoinGecko 資產 ID 必須與該網路原生幣一致。",
+      "invalidCsv": "無法解析交易所 CSV 資料列。",
+      "invalidQuantity": "請檢查數量、價格與日期格式。",
+      "moduleDisabled": "請先於「工作區設定」啟用「投資與淨資產」。",
+      "forbidden": "您的工作區角色無權執行此操作。",
+      "generic": "無法完成加密貨幣請求，請再試一次。"
+    },
+    "summary": {
+      "holdingsValue": "加密資產價值",
+      "observedValue": "觀察錢包價值",
+      "manualValue": "手動持倉價值",
+      "observedAlso": "觀察錢包：{{amount}}",
+      "noValuationYet": "尚無市場估值",
+      "valuedCount": "已估值部位：{{valued}}",
+      "positionsCount": "追蹤項目",
+      "positionsSub": "{{manual}} 手動 · {{addresses}} 觀察",
+      "observedAlsoLabel": "觀察錢包：",
+      "closedManualPositions": "所有手動持倉已平倉",
+      "partialValuation": "部分估值：{{open}} 項持倉中已估值 {{valued}} 項"
+    },
+    "chains": {
+      "other": "Other network"
+    },
+    "tradeKinds": {
+      "buy": "Buy",
+      "sell": "Sell",
+      "deposit": "Deposit",
+      "withdrawal": "Withdrawal",
+      "fee": "Fee"
+    }
+  },
+  "metals": {
+    "title": "實體貴金屬",
+    "subtitle": "金銀幣、條塊、精確純重、回收價差估值與官方 NBP 定盤價。",
+    "refresh": "更新報價",
+    "refreshing": "更新中…",
+    "addLot": "新增貴金屬批次",
+    "disabled": {
+      "title": "投資與淨資產已關閉",
+      "description": "請於「工作區設定」啟用「投資與淨資產」以追蹤實體黃金、白銀、鉑金與鈀金。",
+      "action": "開啟工作區設定"
+    },
+    "controls": {
+      "unitLabel": "顯示單位",
+      "unitGrams": "公克 (g)",
+      "unitOunces": "金衡盎司 (t oz)",
+      "currencyLabel": "幣別",
+      "metalLabel": "圖表金屬",
+      "includeArchived": "顯示已封存"
+    },
+    "metalNames": {
+      "XAU": "黃金 (XAU)",
+      "XAG": "白銀 (XAG)",
+      "XPT": "鉑金 (XPT)",
+      "XPD": "鈀金 (XPD)"
+    },
+    "forms": {
+      "coin": "鑄幣",
+      "bar": "條塊",
+      "other": "其他"
+    },
+    "visibility": {
+      "shared": "共同",
+      "private": "私人"
+    },
+    "summary": {
+      "costLabel": "購入成本",
+      "spotLabel": "現貨估值",
+      "buybackLabel": "回收估值（扣除價差）",
+      "spreadCostLabel": "銀樓回收價差",
+      "spotGainLabel": "對現貨損益",
+      "buybackGainLabel": "對回收價損益",
+      "lotsCount": "已估值 {{valued}} / {{total}} 批",
+      "pureMassLabel": "純重",
+      "fxOrQuoteMissing": "等待報價或匯率",
+      "byMetalTitle": "依金屬分類持倉"
+    },
+    "chart": {
+      "title": "國際現貨與歷史走勢",
+      "description": "切換顯示單位 ({{unit}}) 與幣別 ({{currency}}) 僅換算價格，儲存的精確純重絕不改變。",
+      "spotNow": "現貨：{{price}}",
+      "delayedNotice": "報價延遲：約 {{seconds}} 秒（{{tier}} · {{source}}）",
+      "delayLive": "報價來源：{{tier}} · {{source}}",
+      "stale": "快取過期",
+      "entitlementMissing": "即時更新需要報價授權，目前顯示快取或手動資料。",
+      "pollHint": "分頁啟用時每 {{seconds}} 秒自動更新。",
+      "tradingViewNotice": "互動式圖表採用 TradingView Lightweight Charts™ (Apache-2.0, Copyright TradingView, Inc.)。",
+      "tradingViewLinkLabel": "TradingView",
+      "noHistory": "所選金屬尚無快取的歷史價格點。",
+      "tableCaption": "對應圖表數列的無障礙歷史價格表",
+      "colDay": "日期",
+      "colQuotedAt": "報價時間",
+      "colPricePerUnit": "價格 ({{currency}} / {{unit}})",
+      "colSource": "來源",
+      "scopeLabel": "價格序列範圍"
+    },
+    "nbp": {
+      "title": "官方 NBP 黃金參考價 (PLN/g)",
+      "badge": "goldPL:XAU · 定盤",
+      "description": "獨立列示波蘭國家銀行 (Narodowy Bank Polski) 每公克純金 (1000‰) 官方定盤價，絕不與國際 XAU 現貨行情混用。",
+      "noQuote": "尚未快取官方 NBP 黃金報價。",
+      "rateLabel": "官方定盤價",
+      "effectiveDayLabel": "生效日：{{day}}",
+      "separationNote": "僅供參考 — 上方國際現貨持倉仍採用 {{instrument}}。",
+      "colDay": "生效日",
+      "colRate": "NBP 報價 (PLN/g)"
+    },
+    "lots": {
+      "title": "實體貴金屬批次",
+      "description": "跨單位與幣別切換時，精確有理數毛重、純度 (‰) 與純重皆不可變地完整保存。",
+      "emptyTitle": "尚未記錄貴金屬批次",
+      "emptyDescription": "新增鑄幣、條塊或其他實體貴金屬批次，即可追蹤純重與回收估值。",
+      "viewerNotice": "檢視者權限為唯讀，請洽工作區擁有者或編輯者新增或更新批次。",
+      "pureLabel": "純重",
+      "grossLabel": "毛重 × 純度",
+      "spreadLabel": "回收價差",
+      "acquiredLabel": "購入日",
+      "costLabel": "成本",
+      "spotLabel": "現貨",
+      "buybackLabel": "回收價",
+      "archivedBadge": "已封存",
+      "edit": "編輯",
+      "archive": "封存",
+      "archiveConfirmTitle": "封存貴金屬批次？",
+      "archiveConfirmDescription": "封存後將把 {{name}} 自啟用總計中移除，但會保留其歷史紀錄。",
+      "archiveConfirmAction": "封存批次"
+    },
+    "dialog": {
+      "createTitle": "新增實體貴金屬批次",
+      "createDescription": "記錄鑄幣或條塊重量、千分比純度 (‰)、購入成本與業者回收價差。",
+      "editTitle": "編輯貴金屬批次",
+      "editDescription": "更新已記錄的重量、純度、購入成本或業者價差。",
+      "unitMassNote": "純重依據毛重與純度一次性以精確有理數計算。"
+    },
+    "fields": {
+      "visibility": "可見範圍",
+      "metalCode": "金屬",
+      "form": "型態",
+      "name": "批次名稱",
+      "namePlaceholder": "例如：不列顛女神 1 盎司金幣",
+      "units": "數量",
+      "grossWeight": "單件毛重",
+      "grossUnit": "輸入重量單位",
+      "purityPerMille": "純度 (‰)",
+      "acquiredOn": "購入日期",
+      "costAmount": "總購入成本",
+      "costCurrency": "成本幣別",
+      "spreadPercent": "回收價差 (%)",
+      "notes": "備註（選填）"
+    },
+    "errors": {
+      "moduleDisabled": "請先於「工作區設定」啟用「投資與淨資產」。",
+      "forbidden": "您的工作區角色無權修改貴金屬批次。",
+      "notFound": "目前範圍中找不到此貴金屬批次。",
+      "cardSecretForbidden": "嚴禁輸入卡片機密資訊。",
+      "invalidLot": "請檢查重量、純度 (0 < ‰ ≤ 1000)、成本與價差 (0–100%)。",
+      "generic": "無法載入或更新貴金屬資料，請再試一次。"
+    },
+    "actions": {
+      "updateValuations": "更新估值",
+      "openConnections": "資料源"
+    }
+  },
+  "property": {
+    "title": "不動產、車輛與負債",
+    "subtitle": "不動產與車輛估值、精確貸款攤還表與債務清償規劃。",
+    "errorTitle": "無法載入不動產與負債資料",
+    "moduleDisabledTitle": "投資與淨資產已停用",
+    "moduleDisabledDescription": "請於「工作區設定」啟用此模組以追蹤不動產、貸款與債務清償計畫。",
+    "openSetup": "開啟工作區設定",
+    "refresh": "重新整理",
+    "addProperty": "新增資產",
+    "editProperty": "編輯資產",
+    "propertyDialogDesc": "追蹤取得成本、選填處分所得與資產明細。",
+    "addAppraisal": "新增估價",
+    "addLoan": "新增貸款",
+    "editLoan": "編輯貸款",
+    "loanDialogDesc": "精確有理數本息攤還；更新利率或提前還款模式後會重算後續期數。",
+    "recordPayment": "記錄還款",
+    "kpiAssets": "資產估值",
+    "kpiAssetsSub": "{{active}} 項持有中 · {{disposed}} 項已處分",
+    "kpiDebt": "未償債務",
+    "kpiDebtSub": "{{active}} 筆有效 · {{closed}} 筆已結清",
+    "kpiEquity": "不動產淨值",
+    "fxMissingNote": "{{count}} 個項目缺少換算至基準幣別的匯率",
+    "assetsTitle": "不動產與車輛",
+    "assetsDescription": "取得／處分日期與定期估價時間軸。",
+    "assetsEmptyTitle": "尚無不動產或車輛",
+    "assetsEmptyDescription": "新增不動產或車輛以記錄估價與關聯貸款。",
+    "disposedBadge": "已處分 {{day}}",
+    "acquiredMeta": "取得於 {{day}} · 成本 {{cost}}",
+    "proceedsMeta": "處分所得 {{amount}}",
+    "gainLossLabel": "損益 {{amount}}",
+    "equityLabel": "淨值 {{amount}}",
+    "appraisalTimelineTitle": "估價歷史",
+    "loansTitle": "貸款與房貸",
+    "loansDescription": "實際已入帳還款與未來預測攤還表嚴格分離。",
+    "loansEmptyTitle": "尚無貸款紀錄",
+    "loansEmptyDescription": "新增房貸、車貸或信用貸款，追蹤每期還款與提前清償。",
+    "closedBadge": "已清償",
+    "loanMeta": "年利率 {{rate}} · 月付 {{payment}} · 剩餘 {{remaining}}/{{term}} 期",
+    "principalMeta": "原始本金 {{amount}}",
+    "actualTab": "實際還款 ({{count}})",
+    "forecastTab": "未來排程 ({{months}} 期)",
+    "actualSummary": "累計已還 {{total}}（利息 {{interest}}）",
+    "forecastSummary": "預估剩餘利息 {{interest}}",
+    "actualEmpty": "尚未記錄任何實際還款。",
+    "forecastEmpty": "無剩餘排程期數。",
+    "plannerTitle": "債務清償規劃器",
+    "plannerDescription": "比較雪崩法與雪球法，並自動滾存清償後釋放的月付金。",
+    "extraMonthlyLabel": "每月額外還款預算 ({{currency}})",
+    "simulate": "開始模擬",
+    "simulating": "模擬中…",
+    "plannerEmpty": "請新增至少一筆餘額為正的有效貸款以模擬清償策略。",
+    "baselineCard": "僅繳最低月付",
+    "monthsCount": "{{months}} 個月",
+    "totalInterestLabel": "總利息 {{amount}}",
+    "debtFreeDateLabel": "無債日 {{date}}",
+    "recommendedBadge": "利息最低",
+    "savedSummary": "省息 {{interest}} · 提早 {{months}} 個月",
+    "visPrivate": "私人",
+    "visShared": "共同",
+    "noneProperty": "無",
+    "colDate": "日期",
+    "colMethod": "方式",
+    "colValue": "價值",
+    "colNotes": "備註",
+    "colOpening": "期初",
+    "colPrincipal": "本金",
+    "colInterest": "利息",
+    "colExtra": "額外還款",
+    "colTotal": "合計",
+    "colOutstanding": "剩餘本金",
+    "colLoan": "貸款",
+    "colBalance": "餘額",
+    "colRate": "利率",
+    "colPayoffMonth": "期數",
+    "colDebtFreeDate": "清償日",
+    "assetKinds": {
+      "real_estate": "不動產",
+      "vehicle": "車輛"
+    },
+    "methods": {
+      "manual": "手動",
+      "appraisal": "鑑價",
+      "market_index": "市場指數",
+      "purchase": "購入價",
+      "disposal": "處分價"
+    },
+    "loanKinds": {
+      "mortgage": "房貸",
+      "auto": "車貸",
+      "personal": "信貸",
+      "credit_card": "信用卡循環",
+      "student": "學貸",
+      "other": "其他"
+    },
+    "modes": {
+      "shorten": "縮短年期",
+      "reduce": "降低月付金"
+    },
+    "strategies": {
+      "avalanche": "雪崩法（高利率優先）",
+      "snowball": "雪球法（低餘額優先）"
+    },
+    "fields": {
+      "visibility": "可見範圍",
+      "currency": "幣別",
+      "kind": "類型",
+      "name": "名稱",
+      "lender": "貸方機構（選填）",
+      "acquiredOn": "取得日期",
+      "acquisitionCost": "取得成本",
+      "disposedOn": "處分日期",
+      "disposalProceeds": "處分所得",
+      "notes": "備註",
+      "prepaymentMode": "提前還款效果",
+      "principal": "本金",
+      "ratePct": "年利率 (%)",
+      "termMonths": "總期數（月）",
+      "remainingMonths": "剩餘期數（月）",
+      "linkedProperty": "關聯資產",
+      "startedOn": "起貸日期",
+      "extraPrepayment": "額外提前還款",
+      "extraOnly": "純提前還款（非每月應繳日）",
+      "paymentOverride": "自訂本期月付（選填）"
+    },
+    "errors": {
+      "moduleDisabled": "請先於「工作區設定」啟用「投資與淨資產」。",
+      "forbidden": "您的角色無權修改資產或貸款。",
+      "notFound": "目前範圍中找不到該資產或貸款。",
+      "cardSecretForbidden": "嚴禁輸入卡片機密資訊。",
+      "conflict": "此操作與目前資產或貸款狀態衝突。",
+      "invalidInput": "請檢查日期、金額、利率與期數欄位。",
+      "generic": "無法載入或更新不動產與貸款資料。"
+    },
+    "plannerToggle": "開啟模擬器",
+    "acquiredDayPrefix": "購入 {{day}} · 成本",
+    "proceedsPrefix": "出售所得",
+    "gainLossPrefix": "損益",
+    "equityPrefix": "淨值權益"
+  },
+  "netWorth": {
+    "title": "淨資產歷史",
+    "subtitle": "無未來窺探且不回溯錢包餘額的每日多資產財富重建。",
+    "recompute": "重新計算歷史",
+    "recomputing": "重新計算中…",
+    "openSetup": "開啟工作區設定",
+    "disabledTitle": "投資與淨資產已停用",
+    "disabledDescription": "請於「工作區設定」啟用此模組以檢視每日淨資產歷史。",
+    "errorTitle": "無法載入淨資產歷史",
+    "emptyTitle": "尚無淨資產歷史",
+    "emptyDescription": "執行重新計算以重建每日資產、負債與淨資產走勢。",
+    "kpi": {
+      "total": "淨資產",
+      "assets": "總資產",
+      "liabilities": "總負債",
+      "status": "完整度",
+      "change": "區間變動：{{delta}}",
+      "generation": "第 {{gen}} 版",
+      "twr": "時間加權報酬率 (TWR)",
+      "xirr": "金額加權報酬率 (XIRR)",
+      "twrSub": "{{count}} 個子區間",
+      "xirrSub": "{{flows}} 筆外部金流，已排除 {{transfers}} 筆轉帳",
+      "unavailable": "無法計算",
+      "changeIncludesContributions": "期間變動（含投入）：{{delta}}"
+    },
+    "perfWarn": {
+      "EMPTY_PERIODS": "至少需要 2 天資料",
+      "MISSING_BOUNDARY_VALUATION": "缺少邊界日估值",
+      "NON_POSITIVE_START": "期初餘額非正數",
+      "INSUFFICIENT_FLOWS": "需要正反雙向金流",
+      "NO_SIGN_CHANGE": "金流無正負變號",
+      "MULTIPLE_SIGN_CHANGES": "多重解 — 請人工分析",
+      "UNRESOLVED_BRACKET": "超出求解邊界",
+      "UNRESOLVED_CONVERGENCE": "未收斂"
+    },
+    "status": {
+      "complete": "完整",
+      "gaps": "缺少 {{count}} 筆報價"
+    },
+    "chart": {
+      "title": "淨資產走勢",
+      "attribution": "圖表由 TradingView 提供",
+      "partialNotice": "圖表採用部分估值：{{instruments}} 項標的缺少完整報價（{{gaps}} 處缺口）。",
+      "insufficientHistory": "至少需要 2 天快照才能繪製趨勢線。",
+      "includesContributionsNote": "淨資產變動同時反映市場波動與您的资金投入及提取。"
+    },
+    "breakdown": {
+      "title": "資產與負債結構",
+      "cash": "現金與存款",
+      "broker": "券商有價證券",
+      "wallet": "觀察中錢包",
+      "walletUnobserved": "尚未觀察",
+      "manualCrypto": "手動加密貨幣",
+      "metals": "貴金屬",
+      "property": "不動產與車輛",
+      "bonds": "公債",
+      "receivables": "私人應收借款",
+      "loans": "貸款",
+      "payables": "私人應付借款",
+      "unvalued": "暫無估值",
+      "partial": "部分估值"
+    },
+    "gaps": {
+      "title": "估值缺口",
+      "description": "偵測到 {{count}} 筆遺漏的市場報價（系統絕不以零填補）。",
+      "noneDescription": "所選區間內所有估值資產皆具最新報價。",
+      "groupedDescription": "{{instruments}} 項標的有 {{count}} 筆每日報價缺失。",
+      "fixInValuations": "更新估值",
+      "lastKnown": "最近已知：{{day}}",
+      "daysMissing": "缺 {{count}} 天"
+    },
+    "table": {
+      "title": "每日快照",
+      "day": "日期"
+    },
+    "errors": {
+      "moduleDisabled": "請先於「工作區設定」啟用「投資與淨資產」。",
+      "forbidden": "您的角色無權重新計算淨資產。",
+      "staleEpoch": "重新計算期間工作區成員資格已變更，請重試。",
+      "staleRevision": "重新計算期間底層資料已變更，請重試。",
+      "generic": "無法載入或重新計算淨資產歷史。"
+    },
+    "tabs": {
+      "overview": "總覽與趨勢",
+      "daily": "每日明細",
+      "fire": "FIRE 模擬器",
+      "diagnostics": "診斷"
+    },
+    "ranges": {
+      "1M": "1月",
+      "6M": "6月",
+      "1Y": "1年",
+      "3Y": "3年",
+      "ALL": "全部"
+    }
+  },
+  "connections": {
+    "title": "連線與資料來源",
+    "subtitle": "一鍵重新整理免費官方匯價，或連線您自己的 BYOK API 金鑰 — 密封儲存於工作區保險庫中。",
+    "byokBadge": "自有金鑰 (BYOK)",
+    "refreshPage": "重新整理狀態",
+    "loadingTitle": "正在載入資料來源",
+    "loadingDescription": "正在檢查官方行情與工作區供應商狀態…",
+    "errorTitle": "無法載入資料來源",
+    "errorDescription": "請檢查與 Tresorium 的連線後再試。",
+    "readOnlyBannerTitle": "唯讀連線狀態",
+    "readOnlyBannerMember": "僅工作區擁有者可儲存、測試或移除 API 金鑰。您仍可重新整理免費官方資料源。",
+    "readOnlyBannerViewer": "您目前為檢視者權限 — 可檢視供應商狀態，無法存取金鑰或執行重新整理。",
+    "free": {
+      "title": "免費官方資料源（無需 API 金鑰）",
+      "description": "在每個工作區開箱即用 — 無需註冊外部帳號。",
+      "badge": "免 API 金鑰",
+      "refreshButton": "立即更新免費行情",
+      "refreshing": "更新中…",
+      "viewerDisabledHint": "重新整理行情需要成員或擁有者權限。",
+      "fxTitle": "NBP / 歐洲央行匯率",
+      "fxLatest": "最新匯率日期：{{date}}",
+      "fxCurrencies": "幣別：{{currencies}}",
+      "fxNone": "活躍帳戶中沒有外幣",
+      "goldTitle": "NBP 黃金基準價 (PLN/g)",
+      "goldLatest": "{{price}} PLN/g（{{date}}）",
+      "goldPending": "已就緒，可從 NBP 更新",
+      "walletsTitle": "鏈上加密錢包",
+      "walletsCount": "活躍唯讀地址數：{{count}}",
+      "bondsTitle": "波蘭國債",
+      "bondsCount": "本地計算（EDO/COI/TOS/ROR/DOR）：{{count}}",
+      "refreshedOk": "已更新免費資料源（匯率：{{fxCount}}，錢包：{{walletsCount}}）。",
+      "refreshedPartial": "已部分更新免費資料源（匯率：{{fxCount}}，錢包：{{walletsCount}}）。已保留快取數值。",
+      "cooldownError": "免費資料源更新冷卻中，請於 {{seconds}} 秒後再試。"
+    },
+    "byok": {
+      "sectionTitle": "可選個人 API 金鑰 (BYOK)",
+      "sectionDescription": "僅連線您需要的來源。每把金鑰皆以工作區 DEK 加密封裝，絕不以明文傳回。"
+    },
+    "status": {
+      "connected": "已連線",
+      "envConnected": "伺服器環境變數",
+      "notConfigured": "尚未設定",
+      "keyHint": "金鑰：{{hint}}",
+      "tierLabel": "方案：{{tier}}",
+      "lastTestedOk": "上次測試：正常（{{date}}）",
+      "lastTestedError": "上次測試：失敗（{{date}}）"
+    },
+    "tiers": {
+      "demo": "Demo (api.coingecko.com)",
+      "coingeckoPro": "Pro (pro-api.coingecko.com)",
+      "free": "Basic / 免費",
+      "paid": "付費",
+      "pro": "Pro"
+    },
+    "actions": {
+      "connectWithTreso": "設定指南（{{minutes}} 分鐘）",
+      "rotateKey": "更換金鑰",
+      "saveKey": "加密並儲存",
+      "testKey": "測試連線",
+      "testing": "測試中…",
+      "deleteKey": "移除金鑰",
+      "deleting": "移除中…",
+      "openBanks": "開啟銀行連線",
+      "openAiSettings": "開啟 AI 設定",
+      "openValuations": "批次估值",
+      "copyCallbackUrl": "複製回呼 URL",
+      "copied": "已複製",
+      "configure": "設定",
+      "copiedNotice": "已複製到剪貼簿。",
+      "copyFailedNotice": "無法複製 — 請手動複製。"
+    },
+    "form": {
+      "apiKeyLabel": "您的 API 金鑰",
+      "apiKeyPlaceholder": "貼上 API 金鑰…",
+      "tierSelectLabel": "API 方案等級",
+      "missingApiKey": "儲存前請先貼上 API 金鑰。",
+      "envManagedNote": "此供應商目前使用伺服器環境變數。儲存工作區金鑰將在加密保險庫中覆寫它。",
+      "enableAppIdLabel": "Enable Banking Application ID",
+      "enableAppIdPlaceholder": "貼上應用程式 ID…",
+      "enablePrivateKeyLabel": "RSA 私鑰 (PEM)",
+      "enablePrivateKeyPlaceholder": "-----BEGIN PRIVATE KEY-----",
+      "enableRedirectLabel": "固定回呼網址 (Redirect URL)",
+      "enableMissingFields": "請同時輸入 Application ID 與 RSA 私鑰 (PEM)。"
+    },
+    "notices": {
+      "keySaved": "{{provider}} 金鑰已加密儲存於工作區保險庫。",
+      "keyDeleted": "已移除 {{provider}} 金鑰。先前快取的歷史報價已保留。",
+      "bankConfigSaved": "Enable Banking 憑證已加密儲存於保險庫。",
+      "bankConfigDeleted": "已從保險庫移除 Enable Banking 設定。",
+      "testOk": "{{provider}} 連線成功（{{latencyMs}} ms · {{instrument}}：{{price}} {{currency}}）。",
+      "testOkUnsaved": "{{provider}} 金鑰驗證成功（{{latencyMs}} ms · {{instrument}}：{{price}} {{currency}}）。請按「加密並儲存」保留。",
+      "testRateLimited": "{{provider}} 測試頻率已達上限，請等待 {{seconds}} 秒後再試。"
+    },
+    "deleteDialog": {
+      "title": "移除 {{provider}} 憑證？",
+      "marketDescription": "金鑰將從工作區保險庫永久刪除。已快取的歷史報價會被保留。",
+      "bankDescription": "僅當工作區無活躍銀行連線或待處理授權時，才可移除 Enable Banking 設定。",
+      "confirm": "從保險庫移除"
+    },
+    "techNote": {
+      "summary": "Tresorium 如何保護您的 API 金鑰與報價快取",
+      "encryptionBody": "每把金鑰存入啟用強制 RLS 的 PostgreSQL 前，皆以工作區共用 DEK 進行信封加密 (AES-256-GCM)。明文金鑰絕不傳回瀏覽器或寫入日誌，切換工作區或登出時未儲存草稿會自動清除。",
+      "isolationBody": "以您的 BYOK 金鑰擷取的報價嚴格存放於目前工作區與範圍（私密 vs 共用）的隔離快取中，絕不跨帳號共享，也不會包含於可再散佈的 ZIP 匯出中。"
+    },
+    "errors": {
+      "notConfigured": "此供應商尚未設定 API 金鑰，請先貼上金鑰再測試。",
+      "rateLimited": "已達供應商速率上限或安全冷卻中，請稍候再試。",
+      "invalidApiKey": "供應商拒絕此 API 金鑰 (HTTP 401)。請檢查金鑰與所選方案等級。",
+      "entitlementDenied": "此金鑰未包含所選方案或市場權限（例如 Basic 方案查詢非美股交易所，或以 Demo 金鑰測試 Pro）。",
+      "timeout": "供應商回應逾時，請稍後再試。",
+      "providerError": "測試期間上游供應商傳回技術錯誤，請稍後再試。",
+      "invalidTier": "所選方案等級不適用於此供應商。",
+      "credentialIntegrity": "保險庫憑證完整性驗證失敗，請重新儲存金鑰。",
+      "bankConfigInUse": "仍有活躍銀行連線、待處理授權或撤銷工作時，無法變更或刪除 Enable Banking 設定。",
+      "bankConfigChanged": "作業期間 Enable Banking 設定已變更，請重新整理頁面後再試。",
+      "invalidRsaKey": "請提供有效的 PEM 格式 RSA 私鑰（PKCS#1 或 PKCS#8）。",
+      "invalidRedirectUrl": "Redirect URL 必須是有效的 HTTPS 網址。",
+      "forbidden": "此操作需要工作區擁有者權限。",
+      "generic": "操作失敗，請再試一次。"
+    },
+    "providers": {
+      "enable_banking": {
+        "name": "Enable Banking (PSD2)",
+        "shortDescription": "透過開放銀行直接唯讀讀取歐洲銀行餘額與交易（僅限 AIS）。",
+        "planLabel": "個人模式 (Restricted Mode)",
+        "caveat": "PSD2 授權期限依銀行而異，需定期續約。Restricted Mode 僅以唯讀方式連結您的個人帳戶。",
+        "signupLabel": "開啟 Enable Banking 面板"
+      },
+      "coingecko": {
+        "name": "CoinGecko",
+        "shortDescription": "為鏈上觀察錢包與手動加密部位自動取得報價。",
+        "planLabel": "Demo 或 Pro 方案",
+        "caveat": "請選擇符合金鑰的等級：Demo (api.coingecko.com) 或付費 Pro (pro-api.coingecko.com)。鏈上餘額無金鑰也能更新。",
+        "signupLabel": "開啟 CoinGecko 開發者後台"
+      },
+      "twelvedata": {
+        "name": "Twelve Data",
+        "shortDescription": "為券商投資組合自動取得股票與 ETF 報價。",
+        "planLabel": "Basic (美股) 或付費方案",
+        "caveat": "免費 Basic 方案含每日限額且主要涵蓋美國交易所。歐洲 ETF 與華沙交易所 (XETR/XWAR) 需付費方案或批次手動估值。",
+        "signupLabel": "註冊 Twelve Data"
+      },
+      "metalpriceapi": {
+        "name": "MetalpriceAPI",
+        "shortDescription": "白銀 (XAG)、鉑金 (XPT)、鈀金 (XPD) 與金衡盎司黃金的全球現貨報價。",
+        "planLabel": "免費額度或付費方案",
+        "caveat": "官方 NBP 黃金 (PLN/g) 已完全免金鑰可用。MetalpriceAPI 僅於需要白銀、鉑金、鈀金或 USD/EUR 金衡盎司報價時選用。",
+        "signupLabel": "註冊 MetalpriceAPI"
+      },
+      "ai_byok": {
+        "name": "AI 助理與 Treso（模式 B）",
+        "shortDescription": "使用自有金鑰（Claude、OpenAI、Gemini、OpenRouter）或本地 Ollama 啟用可選 Treso 對話、收據 OCR 與分類建議。",
+        "planLabel": "自有 API 金鑰或本地 Ollama",
+        "caveat": "AI 預設關閉。每項能力均需個別同意，Treso 對話僅存於瀏覽器記憶體中。",
+        "signupLabel": "開啟 AI 供應商主控台",
+        "activeStatus": "已啟用 (BYOK)",
+        "localStatus": "本地 (Ollama)",
+        "disabledStatus": "已關閉",
+        "unknownStatus": "無法取得 AI 狀態"
+      }
+    },
+    "guide": {
+      "subtitle": "逐步指引 · 無 AI（零資料傳送至 AI）",
+      "backToTreso": "返回 Treso",
+      "estimatedTime": "約 {{minutes}} 分鐘",
+      "stepsHeading": "3 個設定步驟",
+      "copyCallbackHeading": "固定 Redirect URL",
+      "copyCallbackHint": "複製此網址並加入 Enable Banking Control Panel 的允許重新導向清單中。",
+      "caveatHeading": "貼心提醒",
+      "focusFormButton": "前往金鑰表單",
+      "openAiSettingsButton": "開啟 AI 設定",
+      "statusTesting": "正在測試供應商連線…",
+      "statusOk": "太好了！供應商金鑰回應正常。",
+      "statusError": "測試回報錯誤 — 請檢查卡片訊息或所選方案等級。",
+      "zeroAiNotice": "此指南 100% 於本地執行，絕不向 AI 聊天傳送任何金鑰或財務資料。",
+      "enable_banking": {
+        "step1": {
+          "title": "登入 Enable Banking Control Panel",
+          "body": "建立個人 Restricted Mode 應用程式 — 專用於連結您自己的銀行帳戶。"
+        },
+        "step2": {
+          "title": "設定 Redirect URL 並下載 RSA 金鑰",
+          "body": "將上方複製的回呼網址貼到應用設定，並產生下載 RSA 私鑰 (PEM) 檔案。"
+        },
+        "step3": {
+          "title": "於保險庫密封儲存 Application ID 與 PEM 金鑰",
+          "body": "將兩欄貼入 Tresorium 並儲存 — 密封後即可在「銀行連線」畫面連結銀行。"
+        }
+      },
+      "coingecko": {
+        "step1": {
+          "title": "開啟 CoinGecko Developer Dashboard",
+          "body": "登入 CoinGecko 並選擇 Demo API（免費註冊）或付費 Pro 方案。"
+        },
+        "step2": {
+          "title": "產生新的 API 金鑰",
+          "body": "在 API Keys 分頁建立新金鑰並複製產生的權杖。"
+        },
+        "step3": {
+          "title": "選擇 Demo 或 Pro 並測試",
+          "body": "將金鑰貼入 Tresorium，選擇相符的 Demo 或 Pro 等級，測試並加密儲存。"
+        }
+      },
+      "twelvedata": {
+        "step1": {
+          "title": "建立 Twelve Data 帳號",
+          "body": "在 Twelve Data 註冊 — Basic 方案提供免費每日額度，主要涵蓋美國交易所。"
+        },
+        "step2": {
+          "title": "從 API Keys 複製金鑰",
+          "body": "開啟帳號儀表板，進入 API Keys 並複製主金鑰。"
+        },
+        "step3": {
+          "title": "測試連線並存至保險庫",
+          "body": "將金鑰貼入 Twelve Data 卡片，選擇方案（Basic / 付費 / Pro），測試並密封儲存。"
+        }
+      },
+      "metalpriceapi": {
+        "step1": {
+          "title": "建立 MetalpriceAPI 帳號",
+          "body": "如需白銀、鉑金、鈀金或 USD/EUR 金衡盎司黃金自動報價，請註冊帳號。"
+        },
+        "step2": {
+          "title": "從儀表板複製 API 金鑰",
+          "body": "登入後在 MetalpriceAPI 主儀表板找到您的 API 金鑰並複製。"
+        },
+        "step3": {
+          "title": "於 Tresorium 貼上、測試並密封",
+          "body": "將金鑰貼入 MetalpriceAPI 卡片，測試連線並儲存至工作區保險庫。"
+        }
+      },
+      "ai_byok": {
+        "step1": {
+          "title": "選擇 AI 供應商或本地 Ollama",
+          "body": "從偏好的供應商（Anthropic Claude、OpenAI、Google AI Studio、OpenRouter）產生 API 金鑰，或設定本地 Ollama。"
+        },
+        "step2": {
+          "title": "在「AI 與同意」中儲存金鑰",
+          "body": "開啟 AI 設定，選擇供應商並將金鑰私密加密存入保險庫。"
+        },
+        "step3": {
+          "title": "僅啟用您需要的同意項目",
+          "body": "分別選擇 Treso 對話、收據 OCR 與分類建議 — 隨時可一鍵切回 無 AI。"
+        }
+      }
+    }
+  },
+  "valuations": {
+    "title": "批次估值",
+    "subtitle": "一次更新股票、ETF、加密資產與貴金屬價格 — 完全無需 API 金鑰。私密與共用部位嚴格隔離。",
+    "readOnlyBadge": "唯讀",
+    "readOnlyTitle": "檢視者模式 — 估值唯讀",
+    "readOnlyDescription": "您可以檢視活躍部位與最新快取價格，但儲存估值或更新資料源需要成員或擁有者權限。",
+    "loadingTitle": "正在載入估值",
+    "loadingDescription": "正在整理活躍部位、各範圍最新價格與官方行情狀態…",
+    "errorTitle": "無法載入估值",
+    "errorDescription": "請檢查與 Tresorium 的連線後再試。",
+    "valuationDayLabel": "估值日期",
+    "currencyVsBase": "掛牌幣別 {{listing}}（本幣：{{base}}）",
+    "missingMicHint": "缺少交易所 MIC — 請先於「投資」頁面為該標的設定 MIC 再輸入報價。",
+    "fixMicAction": "在投資中編輯",
+    "staleDays": "{{days}} 天前",
+    "staleNever": "尚無價格",
+    "inputLabel": "{{name}} 的新價格（{{currency}}，{{unit}}）",
+    "outlierConfirmLabel": "與上次報價相差 {{percent}} — 確認此數值正確",
+    "autoAvailableBadge": "支援自動更新",
+    "manualOnlyBadge": "手動輸入",
+    "actions": {
+      "refreshFree": "更新免費來源",
+      "refreshByok": "以我的 API 金鑰更新",
+      "refreshingByok": "更新 BYOK 中…",
+      "importCsv": "匯入 CSV 報價",
+      "openConnections": "連線與金鑰",
+      "clearDrafts": "清除草稿",
+      "saveBatch": "儲存全部估值"
+    },
+    "summary": {
+      "holdingsCount": "{{count}} 筆部位",
+      "staleCount": "{{count}} 筆待更新",
+      "skippedCount": "略過 {{count}} 筆未對應",
+      "pendingEdits": "已編輯 {{count}} 筆"
+    },
+    "filters": {
+      "label": "依資產類別篩選",
+      "all": "全部",
+      "equity": "股票與 ETF",
+      "crypto": "加密資產",
+      "metal": "貴金屬",
+      "emptyFiltered": "沒有符合目前篩選條件的持倉。",
+      "clearFilter": "清除篩選"
+    },
+    "list": {
+      "title": "活躍可估值部位",
+      "description": "未變動的列保留空白即可。手動價格在選定日期優先於自動行情，並立即重算淨資產歷史。"
+    },
+    "columns": {
+      "asset": "資產與範圍",
+      "holding": "持有數量",
+      "lastPrice": "最新價格",
+      "newPrice": "新價格",
+      "status": "來源模式"
+    },
+    "units": {
+      "perUnit": "每單位 / 每股",
+      "troyOz": "每金衡盎司 (t oz)",
+      "nbpGram": "PLN / g（NBP 定盤價）"
+    },
+    "saveBar": {
+      "idleHint": "請於上方輸入至少一個新價格以啟用批次儲存。",
+      "readySummary": "準備儲存 {{day}} 的 {{count}} 筆估值。"
+    },
+    "empty": {
+      "title": "尚無可估值部位",
+      "description": "新增股票、ETF、加密部位或實體貴金屬後，無需任何 API 金鑰即可在此數秒內更新全部價格。",
+      "openInvestments": "開啟投資頁面"
+    },
+    "sources": {
+      "none": "無報價",
+      "manualEntry": "手動輸入",
+      "manualCsv": "CSV 報價",
+      "nbpGold": "NBP 黃金",
+      "twelvedata": "Twelve Data",
+      "coingecko": "CoinGecko",
+      "metalpriceapi": "MetalpriceAPI",
+      "marketFeed": "市場行情"
+    },
+    "byokStatus": {
+      "refreshed": "已更新",
+      "skippedNoKey": "無金鑰",
+      "entitlementLimited": "超出 API 方案 — 請手動輸入",
+      "rateLimited": "達到限額",
+      "missingMic": "缺少 MIC",
+      "deadlineExceeded": "已逾時",
+      "failed": "更新失敗"
+    },
+    "notices": {
+      "batchSaved": "已儲存 {{day}} 的 {{saved}} 筆估值（未變動：{{unchanged}}）。淨資產歷史已重新計算。",
+      "byokRefreshedOk": "已使用您的 BYOK 金鑰更新 {{refreshed}} 筆部位。",
+      "byokRefreshedPartial": "已更新 {{refreshed}} 筆部位（方案外：{{limited}}，失敗或限流：{{failed}}）。其餘列可手動填寫。",
+      "byokCooldownError": "BYOK 更新暫時受限，請於 {{seconds}} 秒後再試。",
+      "csvImported": "已匯入 {{imported}} 筆 CSV 報價（未變動：{{unchanged}}）。"
+    },
+    "csvDialog": {
+      "title": "匯入 CSV 報價",
+      "description": "將收盤價資料列（day, instrument, currency, price, basis）貼入目前工作區的隔離報價儲存庫。",
+      "visibilityLabel": "目標範圍",
+      "csvLabel": "CSV 內容",
+      "fillSample": "填入範例",
+      "placeholder": "day,instrument,currency,price,basis",
+      "emptyError": "匯入前請至少貼上一列 CSV 報價。",
+      "submit": "匯入報價"
+    },
+    "errors": {
+      "invalidDate": "請選擇有效的估值日期。",
+      "futureDate": "估值日期不可為未來日期。",
+      "invalidDecimal": "請輸入有效小數（例如 412.50 或 412,50）。",
+      "nonPositive": "價格必須大於零。",
+      "invalidRows": "儲存前請修正無效的價格欄位。",
+      "duplicateEntries": "偵測到相同範圍、標的、MIC 與幣別的重複項目。",
+      "confirmOutliersFirst": "儲存前請勾選確認所有變動超過 50% 的價格。",
+      "noEntries": "儲存前請至少輸入一個價格。",
+      "invalidBatchSize": "每次批次最多可儲存 200 筆估值。",
+      "instrumentNotHeld": "請求的標的中有一項或多項並非您可見範圍內的活躍部位。",
+      "missingMic": "儲存或更新此股票/ETF 前請先指定有效的交易所 MIC。",
+      "invalidCurrency": "幣別與標的掛牌幣別不符。",
+      "moduleDisabled": "請先於工作區設定啟用「投資與淨資產」模組再匯入 CSV 報價。",
+      "forbidden": "您的工作區角色無權儲存或更新估值。",
+      "rateLimited": "更新請求過於頻繁，請稍候再試。",
+      "writerUnavailable": "公開市場報價寫入服務暫時無法使用。",
+      "generic": "無法完成估值請求，請再試一次。"
+    },
+    "inputLabelWithScope": "Price for {{name}} ({{scope}}, {{currency}} / {{unit}})"
+  }
+}

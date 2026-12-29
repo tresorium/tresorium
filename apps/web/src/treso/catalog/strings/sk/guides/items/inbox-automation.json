@@ -1,0 +1,78 @@
+{
+  "title": "Automatizácia Finančnej schránky z telefónu",
+  "badge": "Lokálne bez AI · Len alias + token",
+  "summary": "Preposielajte platobné upozornenia z Androidu alebo iOS priamo do frontu na kontrolu vo Finančnej schránke Tresorium. Prichádzajúce udalosti čakajú na vaše potvrdenie pred zaúčtovaním.",
+  "steps": {
+    "enable_module": {
+      "title": "Overte, že je zapnutý modul Finančná schránka",
+      "body": "V Nastavení priestoru skontrolujte, že je pre cieľový pracovný priestor zapnutý modul Finančná schránka."
+    },
+    "create_alias": {
+      "title": "Vytvorte alias účtu v Zabezpečení",
+      "body": "Na obrazovke Zabezpečenie pridajte krátky zrozumiteľný alias (napr. osobna-karta) prepojený s účtom — váš telefón tak nikdy neposiela surový IBAN ani interné identifikátory."
+    },
+    "create_token": {
+      "title": "Vygenerujte token zariadenia s minimálnymi oprávneniami",
+      "body": "Vytvorte samostatný osobný prístupový token (PAT) obmedzený prísne na zápis do Schránky a skopírujte ho raz priamo do automatizačnej aplikácie v telefóne."
+    },
+    "configure_device": {
+      "title": "Nastavte v telefóne HTTP POST požiadavku",
+      "body": "Použite šablóny hlavičiek a tela JSON nižšie (s jedinečným kľúčom idempotencie pre každú udalosť) a vyberte variant svojej automatizačnej aplikácie."
+    },
+    "test_event": {
+      "title": "Odošlite testovaciu udalosť a schváľte ju v Schránke",
+      "body": "Pošlite malú testovaciu notifikáciu, otvorte Finančnú schránku v Tresorium a schváľte ju alebo odmietnite — opakované pokusy s rovnakým kľúčom idempotencie sa bezpečne deduplikujú."
+    }
+  },
+  "copyBoxes": {
+    "inbox_json_template": {
+      "label": "Šablóna JSON tela (bez tajných údajov)",
+      "hint": "Záporné najmenšie jednotky predstavujú výdavok (napr. -4299 = -42,99). Nahraďte accountAlias aliasom vytvoreným v Zabezpečení."
+    },
+    "inbox_headers_template": {
+      "label": "Šablóna HTTP hlavičiek",
+      "hint": "Nahraďte <device-inbox-token> vaším PAT tokenom výhradne v aplikácii telefónu — nikdy nevkladajte živé tokeny do poznámok ani četu."
+    }
+  },
+  "variants": {
+    "macrodroid": {
+      "label": "MacroDroid (Android)",
+      "body": "Spúšťač: Prijatá notifikácia z bankovej aplikácie. Akcia: HTTP Request (POST) s typom application/json, hlavičkou Authorization Bearer a hlavičkou Idempotency-Key zloženou z časovej pečiatky + sumy."
+    },
+    "tasker": {
+      "label": "Tasker (Android)",
+      "body": "Profil: Event → UI → Notification (banková aplikácia). Úloha: HTTP Request POST s telom JSON vyššie a lokálnymi premennými pre sumu a obchodníka."
+    },
+    "apple_shortcuts": {
+      "label": "Apple Shortcuts (iOS)",
+      "body": "Automatizácia: Transakcia Apple Pay (Wallet). Akcia: Získať obsah URL metódou POST, nastaviť hlavičky Authorization a Idempotency-Key a odovzdať sumu transakcie a obchodníka."
+    },
+    "custom": {
+      "label": "Vlastný skript / webhook",
+      "body": "Odošlite HTTPS POST na /api/v1/inbox na vašej inštancii Tresorium s jedinečnou hlavičkou Idempotency-Key, aby sieťové opakovania nikdy nevytvorili duplicity."
+    }
+  },
+  "conditionalWarnings": {
+    "no_sensitive_payload": {
+      "title": "Nikdy neposielajte celé čísla kariet ani SMS kódy",
+      "body": "V tele JSON posielajte iba sumu, menu, časovú pečiatku, obchodníka a alias. Čísla kariet (PAN), CVV/CVC a jednorazové bezpečnostné kódy sú prísne zakázané."
+    },
+    "no_aliases": {
+      "title": "Zatiaľ nie sú nastavené žiadne aliasy účtov",
+      "body": "V Zabezpečení ste ešte nevytvorili žiadny alias pre Schránku. Pred odosielaním udalostí z telefónu pridajte aspoň jeden alias."
+    }
+  },
+  "caveat": "Každá udalosť v Schránke najprv dorazí do frontu na kontrolu — Tresorium nikdy nezaúčtuje externé notifikácie bez vášho schválenia alebo výslovného pravidla.",
+  "primaryCtaLabel": "Prejsť na aliasy v Zabezpečení",
+  "keywords": [
+    "schránka",
+    "macrodroid",
+    "tasker",
+    "apple shortcuts",
+    "skratky",
+    "alias",
+    "telefón",
+    "automatizácia",
+    "token"
+  ]
+}

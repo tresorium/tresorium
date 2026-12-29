@@ -1,0 +1,39 @@
+{
+  "title": "MetalpriceAPI（贵金属）",
+  "badge": "NBP 黄金免费 · 密钥可选",
+  "summary": "以 PLN/克 计价的 NBP 黄金定盘价完全免费且免 API 密钥。如需自动获取白银、铂金、钯金或美元/欧元金衡盎司黄金报价，可按需添加 MetalpriceAPI。",
+  "steps": {
+    "check_free_nbp": {
+      "title": "先确认免费的 NBP 黄金定盘价是否够用",
+      "body": "如果您只追踪以 PLN 计价的实物黄金，官方 NBP 数据源已开箱即用，无需注册外部账号。"
+    },
+    "copy_key": {
+      "title": "创建 MetalpriceAPI 账号并复制密钥",
+      "body": "登录 MetalpriceAPI，在主账号面板中复制您的 API 密钥。"
+    },
+    "test_units": {
+      "title": "测试连通性并核对重量单位",
+      "body": "将密钥粘贴到 Tresorium 中测试连接，并仔细核对金衡盎司 (t oz) 与克 (PLN/g) 单位。"
+    }
+  },
+  "copyBoxes": {
+    "metalpriceapi_checklist": {
+      "label": "贵金属计价单位",
+      "content": "• NBP 黄金（免费）：PLN / 每克\n• MetalpriceAPI：USD / EUR / 每金衡盎司 (31.1035 g)\n• 无需密钥也随时可使用手动价格与 CSV 更新"
+    }
+  },
+  "externalLinks": {
+    "signup": "注册 MetalpriceAPI"
+  },
+  "caveat": "MetalpriceAPI 免费套餐设有月度调用配额 — 仅在需要更新估值时执行刷新即可。",
+  "primaryCtaLabel": "跳转到 MetalpriceAPI 表单",
+  "keywords": [
+    "metalpriceapi",
+    "贵金属",
+    "黄金",
+    "白银",
+    "铂金",
+    "盎司",
+    "nbp"
+  ]
+}

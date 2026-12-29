@@ -1,0 +1,51 @@
+{
+  "title": "Paquete contable: ZIP estándar frente a .zip.age cifrado",
+  "badge": "Reautenticación · Entrega segura",
+  "summary": "Exporta un paquete mensual completo de facturas y resúmenes CSV/PDF, eligiendo entre ZIP normal y .zip.age cifrado de extremo a extremo.",
+  "steps": {
+    "select_period": {
+      "title": "Selecciona el mes o trimestre contable",
+      "body": "Elige el periodo exacto que vas a entregar — Tresorium reúne automáticamente las facturas y libros resumen correspondientes."
+    },
+    "verify_invoices": {
+      "title": "Verifica la integridad y los totales de las facturas",
+      "body": "Comprueba que todas las facturas emitidas y recibidas del periodo elegido están adjuntas con fechas e importes correctos."
+    },
+    "choose_encryption": {
+      "title": "Elige ZIP normal o .zip.age cifrado",
+      "body": "Usa .zip.age siempre que envíes el archivo por correo o mensajería con la clave pública age de tu contable. Usa ZIP normal solo para subida directa a un portal contable cifrado."
+    },
+    "reauthenticate": {
+      "title": "Vuelve a autenticarte antes de descargar",
+      "body": "Generar el paquete exige una confirmación reciente con contraseña o Passkey para proteger los documentos empresariales en sesiones desbloqueadas."
+    },
+    "deliver_safely": {
+      "title": "Entrega el archivo por un canal seguro",
+      "body": "Envía el archivo descargado a tu contable y nunca transmitas claves ni contraseñas en el mismo mensaje que el paquete."
+    }
+  },
+  "copyBoxes": {
+    "accountant_checklist": {
+      "label": "Comparativa ZIP frente a .zip.age",
+      "content": "• ZIP — solo para subida directa al portal HTTPS de tu contable\n• .zip.age — cifrado de extremo a extremo con la clave pública age del destinatario (seguro incluso por correo habitual)"
+    }
+  },
+  "conditionalWarnings": {
+    "zip_vs_age": {
+      "title": "Cuándo elegir ZIP o .zip.age cifrado",
+      "body": "El ZIP estándar no está cifrado — súbelo únicamente a un portal contable HTTPS de confianza. Para adjuntos de correo, elige .zip.age cifrado con la clave pública age de tu contable."
+    }
+  },
+  "caveat": "Los paquetes se generan bajo demanda a partir de los registros actuales del espacio de Negocio — revisa los totales antes de enviarlos.",
+  "primaryCtaLabel": "Ir al selector de periodo",
+  "keywords": [
+    "contable",
+    "paquete",
+    "zip",
+    "age",
+    "cifrado",
+    "facturas",
+    "reautenticación",
+    "exportar"
+  ]
+}

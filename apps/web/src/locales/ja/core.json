@@ -1,0 +1,1191 @@
+{
+  "brand": {
+    "name": "Tresorium",
+    "subtitle": "パーソナルファイナンス＆資産管理OS"
+  },
+  "common": {
+    "cancel": "キャンセル",
+    "close": "閉じる",
+    "save": "保存",
+    "saving": "保存中…",
+    "retry": "再試行",
+    "signOut": "ログアウト",
+    "skipToContent": "メインコンテンツへスキップ",
+    "navigation": "メインナビゲーション",
+    "toggleMenu": "ナビゲーションメニューを開閉",
+    "switchLanguage": "表示言語を切り替え",
+    "optIn": "任意有効化",
+    "active": "有効",
+    "enabledCount": "{{count}}件が有効",
+    "delete": "削除",
+    "loading": "読み込み中…"
+  },
+  "nav": {
+    "dashboard": "ダッシュボード",
+    "cashflow": "キャッシュフロー・サンキー",
+    "budgets": "予算",
+    "goals": "貯蓄目標",
+    "investments": "投資",
+    "netWorth": "純資産",
+    "crypto": "暗号資産残高",
+    "metals": "貴金属",
+    "property": "不動産・負債",
+    "retirement": "年金・老後枠",
+    "bonds": "国債",
+    "taxReport": "確定申告レポート (PIT-38)",
+    "capture": "レシート・領収書撮影",
+    "archive": "アーカイブ・保証書",
+    "subscriptions": "サブスクリプション",
+    "methods": "カード・決済手段",
+    "forecast": "キャッシュ予測",
+    "household": "世帯",
+    "settlements": "精算",
+    "transactions": "クイック入力",
+    "import": "明細インポート",
+    "banks": "銀行連携",
+    "accounts": "口座",
+    "rules": "カテゴリ・ルール",
+    "export": "全データバックアップ",
+    "onboarding": "ワークスペース設定",
+    "assistant": "AIアシスタント・MCP",
+    "suggestions": "AI提案",
+    "aiSettings": "AI・同意設定",
+    "security": "セキュリティ・アクセス",
+    "workspacesSwitch": "ワークスペース切替・退出",
+    "activeModulesTitle": "有効なモジュール",
+    "groups": {
+      "daily": "日常",
+      "planning": "計画",
+      "wealth": "資産",
+      "system": "システム"
+    },
+    "start": "ホーム",
+    "transactionsShort": "取引",
+    "wealthHub": "資産",
+    "moreGroup": "その他",
+    "modeSimple": "シンプル表示",
+    "modeFull": "フル表示",
+    "modeSwitchLabel": "ナビゲーション表示を切替",
+    "businessIncome": "売上",
+    "businessCosts": "経費と税金",
+    "businessDocuments": "書類",
+    "businessAccountant": "税理士向け",
+    "connections": "連携・データソース",
+    "valuations": "評価額一括更新"
+  },
+  "viewSwitcher": {
+    "label": "表示範囲",
+    "mine": "個人",
+    "ours": "共有",
+    "all": "すべて",
+    "hintMine": "ご自身の個人口座、取引、予算、レポートのみを表示します",
+    "hintOurs": "世帯の共有口座、取引、予算、レポートのみを表示します",
+    "hintAll": "閲覧可能なすべてのデータ（世帯の共有記録とご自身の個人記録）を表示します"
+  },
+  "appearance": {
+    "button": "外観",
+    "title": "テーマと外観",
+    "description": "ビジュアルテーマ、カラーモード、ナビゲーションレイアウトをプレビューして保存できます。",
+    "themeLabel": "ビジュアルテーマ",
+    "modeLabel": "カラーモード",
+    "layoutLabel": "ナビゲーションレイアウト",
+    "save": "外観を保存",
+    "saving": "保存中…",
+    "saveError": "外観設定を保存できませんでした。",
+    "themes": {
+      "emerald": "Emerald Neo",
+      "cobalt": "Cobalt Glass",
+      "swiss": "Swiss Private Bank",
+      "nordic": "Nordic Quiet",
+      "terminal": "Fintech Pro",
+      "organic": "Organic Craft"
+    },
+    "modes": {
+      "light": "ライト",
+      "dark": "ダーク",
+      "system": "システム設定"
+    },
+    "layouts": {
+      "sidebar": "サイドバー",
+      "top-nav": "上部ナビ"
+    },
+    "motionLabel": "アニメーション",
+    "motion": {
+      "full": "フル",
+      "reduced": "軽減",
+      "off": "オフ"
+    }
+  },
+  "countries": {
+    "PL": "ポーランド (PL)",
+    "DE": "ドイツ (DE)",
+    "GB": "イギリス (GB)",
+    "US": "アメリカ合衆国 (US)",
+    "FR": "フランス (FR)",
+    "CZ": "チェコ (CZ)",
+    "CH": "スイス (CH)",
+    "NL": "オランダ (NL)",
+    "SE": "スウェーデン (SE)",
+    "CA": "カナダ (CA)"
+  },
+  "modules": {
+    "budgets": {
+      "title": "予算",
+      "description": "月次のカテゴリ別予算枠、上限設定、しきい値アラートを管理します。"
+    },
+    "goals": {
+      "title": "貯蓄目標",
+      "description": "生活防衛資金や目的別の貯蓄目標を管理します。"
+    },
+    "subscriptions_cards": {
+      "title": "サブスクリプション・カード",
+      "description": "定期支払い、カードの有効期限管理、キャッシュフロー予測を行います。"
+    },
+    "receipts_invoices": {
+      "title": "レシート・請求書",
+      "description": "暗号化されたレシート保管庫、保証書、VAT請求書を管理します。"
+    },
+    "investments_net_worth": {
+      "title": "投資・純資産",
+      "description": "ポートフォリオ、国債、貴金属、および統合純資産を管理します。"
+    },
+    "household": {
+      "title": "世帯・割り勘精算",
+      "description": "共有予算とパートナー間の公平な精算を管理します。"
+    },
+    "country_packs": {
+      "title": "国別パック",
+      "description": "各国の銀行明細パーサー、公式為替レート、税制優遇枠を利用できます。"
+    },
+    "ai_assistant": {
+      "title": "AIアシスタント",
+      "description": "任意有効化のローカルまたはBYOK金融アシスタント（初期設定はオフ）です。"
+    },
+    "data_health": {
+      "title": "データ健全性",
+      "description": "未分類カテゴリ、為替レート欠損、台帳の整合性を診断します。"
+    },
+    "inbox": {
+      "title": "ファイナンス受信トレイ",
+      "description": "記帳前に確認が必要な下書きや保留中の項目をまとめて処理します。"
+    },
+    "projects": {
+      "title": "プロジェクト・イベント",
+      "description": "リフォーム、旅行、特別イベント向けの複数期間予算を管理します。"
+    },
+    "personal_loans": {
+      "title": "個人間ローン",
+      "description": "家族や友人との個人的な貸し借りを記録・管理します。"
+    },
+    "contracts": {
+      "title": "契約・更新",
+      "description": "契約期限、解約通知期間、更新リマインダーを管理します。"
+    },
+    "asset_costs": {
+      "title": "資産保有コスト",
+      "description": "不動産や車両の総保有コスト（TCO）を管理します（「投資・純資産」が必要です）。"
+    },
+    "personal_inflation": {
+      "title": "個人インフレ",
+      "description": "世帯の支出インフレ率を公式CPIと比較分析します。"
+    },
+    "portfolio_planning": {
+      "title": "ポートフォリオ計画",
+      "description": "目標配分、乖離チェック、積立リバランスを計画します（「投資・純資産」が必要です）。"
+    },
+    "broker_sync": {
+      "title": "証券会社同期",
+      "description": "任意有効化の読み取り専用証券会社同期です（「投資・純資産」が必要です）。"
+    },
+    "emergency_vault": {
+      "title": "緊急アーカイブ",
+      "description": "再認証で保護された引き継ぎチェックリストと定期見直しリマインダーです。"
+    },
+    "family_allowances": {
+      "title": "お小遣い管理",
+      "description": "子どものお小遣いと支給スケジュールを管理します（「世帯・割り勘精算」が必要です）。"
+    },
+    "business": {
+      "title": "ビジネス",
+      "description": "ビジネスワークスペースでのみ利用できるキャッシュフローおよび税務準備ツールです。"
+    }
+  },
+  "offline": {
+    "badge": "オフラインモード",
+    "title": "オフラインです",
+    "description": "オフライン中は金融データが非表示になり、この端末に保存されることはありません。ネットワークに再接続してセッションを確認してください。",
+    "privacyNote": "オンライン専用ワークスペース · 端末への金融データ保存ゼロ",
+    "retry": "接続を再試行",
+    "retrying": "接続を確認中…"
+  },
+  "security": {
+    "patScopes": {
+      "legend": "権限スコープ",
+      "readFinance": "金融データ読み取り専用（アシスタント・MCP）",
+      "readTransactions": "取引の読み取り",
+      "writeTransactions": "取引の書き込み",
+      "readAccounts": "口座の読み取り",
+      "writeAccounts": "口座の書き込み",
+      "readBudgets": "予算の読み取り",
+      "readReports": "レポートの読み取り",
+      "readDocuments": "ドキュメントの読み取り",
+      "readReceipts": "レシート・領収書の読み取り",
+      "writeReceipts": "レシート・領収書の書き込み"
+    },
+    "never": "なし",
+    "copy": "コピー",
+    "copyAll": "すべてコピー",
+    "copied": "コピー済み",
+    "header": {
+      "subtitle": "ID とセキュリティ管理",
+      "protectedBadge": "保護されたサインイン"
+    },
+    "auth": {
+      "heroTitle": "家計のための、静かで安心なセキュリティ。",
+      "heroDescription": "パスワード、パスキー、または2段階認証でサインインできます。",
+      "bulletPasskey": "フィッシングに強いパスキーで素早くサインイン",
+      "bulletTwoFactor": "認証アプリ（2FA）と使い捨てリカバリーコード",
+      "bulletPrivacy": "厳格なワークスペース分離と暗号化保存",
+      "techArchitecture": "Argon2id、WebAuthn、暗号化 TOTP、PostgreSQL RLS で保護されています。",
+      "backToSignIn": "サインインに戻る",
+      "twoFactorTitle": "2段階認証",
+      "twoFactorDescription": "認証アプリのコードまたはリカバリーコードを入力してください。",
+      "totpModeTab": "認証コード",
+      "recoveryModeTab": "リカバリーコード",
+      "totpCodeLabel": "6桁のコード",
+      "verifyTotpAction": "コードを確認",
+      "recoveryCodeLabel": "使い捨てリカバリーコード",
+      "verifyRecoveryAction": "リカバリーコードを確認",
+      "signInTab": "サインイン",
+      "signUpTab": "アカウント作成",
+      "emailLabel": "メールアドレス",
+      "emailPlaceholder": "you@example.jp",
+      "passwordLabel": "パスワード",
+      "passwordPlaceholder": "パスワードを入力",
+      "signInPasswordAction": "パスワードでサインイン",
+      "orSeparator": "または",
+      "signInPasskeyAction": "パスキーでサインイン",
+      "fullNameLabel": "氏名",
+      "fullNamePlaceholder": "山田 太郎",
+      "newPasswordLabel": "パスワード（8文字以上）",
+      "newPasswordPlaceholder": "強力なパスフレーズ",
+      "createAccountAction": "アカウント作成",
+      "signInHeading": "Tresorium にサインイン",
+      "signUpHeading": "Tresorium アカウントを作成",
+      "heroTitleSignUp": "30 秒でプライベートな家計金庫を始めましょう。",
+      "heroDescriptionSignUp": "強力なパスワードでアカウントを作成します。パスキーや 2FA はセキュリティ設定からいつでも追加できます。",
+      "authTabsLabel": "サインインまたはアカウント作成",
+      "twoFactorTabsLabel": "2 段階認証の方法",
+      "showPassword": "パスワードを表示",
+      "hidePassword": "パスワードを隠す",
+      "signingIn": "サインイン中…",
+      "signingInPasskey": "パスキーを待機中…",
+      "creatingAccount": "アカウント作成中…",
+      "verifyingCode": "確認中…",
+      "validation": {
+        "emailRequired": "有効なメールアドレスを入力してください。",
+        "passwordRequired": "パスワードを入力してください。",
+        "nameRequired": "お名前を入力してください。",
+        "passwordTooShort": "パスワードは 8 文字以上にしてください。",
+        "codeRequired": "確認コードを入力してください。",
+        "termsRequired": "アカウントを作成するには利用規約への同意が必要です。",
+        "turnstileRequired": "続行する前に確認チェックを完了してください。",
+        "passwordMismatch": "パスワードが一致しません。"
+      },
+      "forgotPasswordLink": "パスワードをお忘れですか？",
+      "termsAcceptPrefix": "次に同意します：",
+      "termsLinkLabel": "利用規約",
+      "termsAndSeparator": "・",
+      "privacyLinkLabel": "プライバシーポリシー",
+      "updatesOptInLabel": "製品アップデートのお知らせをメールで受け取る（任意）",
+      "verification": {
+        "title": "受信トレイを確認してください",
+        "description": "{{email}} に確認リンクを送信しました。24時間以内にリンクを開いてアカウントを有効化してください。",
+        "resendAction": "確認メールを再送信",
+        "resending": "送信中…",
+        "resentStatus": "確認メールを再送信しました。受信トレイを確認してください。"
+      },
+      "forgot": {
+        "title": "パスワードをリセット",
+        "description": "アカウントのメールアドレスを入力すると、パスワード再設定用のリンクを送信します。",
+        "submitAction": "リセットリンクを送信",
+        "submitting": "送信中…",
+        "sentStatus": "該当するアカウントが存在する場合、パスワード再設定リンクを送信しました。"
+      },
+      "reset": {
+        "title": "新しいパスワードを設定",
+        "description": "強力な新しいパスワードを設定してください。有効なセッションはすべてサインアウトされます。",
+        "newPasswordLabel": "新しいパスワード（8文字以上）",
+        "confirmPasswordLabel": "新しいパスワード（確認）",
+        "submitAction": "パスワードを更新",
+        "submitting": "更新中…",
+        "successStatus": "パスワードを更新しました。新しいパスワードでサインインしてください。"
+      }
+    },
+    "session": {
+      "checking": "セッションを確認中…",
+      "authenticated": "認証済み",
+      "totpEnabled": "2FA 有効",
+      "totpOff": "2FA オフ",
+      "title": "セキュリティとサインイン",
+      "signedInAs": "{{email}} としてサインイン中",
+      "accountIdDetails": "アカウント識別子"
+    },
+    "reauth": {
+      "title": "セキュリティ変更のためパスワードを確認",
+      "description": "重要な変更には直近の本人確認が必要です。",
+      "passwordPlaceholder": "現在のパスワード",
+      "passwordAria": "確認用の現在のパスワード",
+      "confirmAction": "本人確認"
+    },
+    "passkeys": {
+      "title": "パスキー",
+      "description": "Face ID、Touch ID、Windows Hello、セキュリティキーで素早くサインイン。",
+      "label": "パスキー名",
+      "defaultDeviceName": "メインデバイス",
+      "defaultName": "Tresorium パスキー",
+      "placeholder": "デバイス名（例: Laptop Touch ID）",
+      "registerAction": "パスキーを追加",
+      "registeredCount": "登録済みパスキー（{{count}}）",
+      "empty": "パスキーはまだ登録されていません。",
+      "synced": "同期パスキー",
+      "deviceBound": "このデバイスのみ",
+      "removeAction": "削除"
+    },
+    "totp": {
+      "title": "認証アプリとリカバリーコード",
+      "description": "6桁の確認コードと安全なバックアップコードを設定します。",
+      "enablePasswordLabel": "2FA を有効にするためパスワードを確認",
+      "enableAction": "2FA を有効化",
+      "setupKeyTitle": "セットアップキー",
+      "recoveryCodesSaveTitle": "使い捨てリカバリーコード（安全に保管）",
+      "confirmCodeLabel": "認証アプリの6桁コードを入力",
+      "confirmAction": "2FA 設定を確定",
+      "activeRecoveryCodes": "有効なリカバリーコード",
+      "managePasswordLabel": "2FA 変更のためパスワードを確認",
+      "regenerateAction": "新しいコードを再生成",
+      "disableAction": "2FA を無効化"
+    },
+    "sessions": {
+      "title": "アクティブなデバイスとセッション",
+      "description": "サインイン中のブラウザを確認し、遠隔でサインアウトできます。",
+      "refreshAria": "アクティブセッションを更新",
+      "refresh": "更新",
+      "activeCount": "アクティブセッション（{{count}}）",
+      "empty": "アクティブなセッションはありません。",
+      "browserFallback": "ブラウザセッション",
+      "currentDevice": "このデバイス",
+      "ipAndActive": "IP: {{ip}} · 最終操作 {{activeAt}}",
+      "unknownIp": "不明",
+      "expiresAt": "有効期限 {{expiresAt}}",
+      "revokeAction": "サインアウト",
+      "technicalDetails": "Technical details"
+    },
+    "pat": {
+      "title": "個人アクセストークン",
+      "description": "スクリプトやバックアップ向けの権限限定トークン。",
+      "createdTitle": "今すぐコピーしてください — 表示は1回のみです",
+      "createdMeta": "{{name}} · 期限 {{expiresAt}}",
+      "dismissAria": "トークン表示を閉じる",
+      "nameLabel": "トークン名",
+      "namePlaceholder": "バックアップ / 読み取り専用同期",
+      "expirationLabel": "有効期限",
+      "daysOption": "{{count}} 日",
+      "createAction": "トークンを作成",
+      "activeCount": "有効なトークン（{{count}}）",
+      "empty": "有効なトークンはまだありません。",
+      "expiresAndUsed": "期限 {{expiresAt}} · 最終利用 {{lastUsedAt}}",
+      "revokeAction": "失効"
+    },
+    "status": {
+      "accountCreated": "アカウントを作成し、個人ワークスペースを準備しました。",
+      "twoFactorRequired": "パスワード確認済み。2段階認証を完了してください。",
+      "signedIn": "サインインしました。",
+      "signedInPasskey": "パスキーでサインインしました。",
+      "twoFactorVerified": "2段階認証が完了しました。",
+      "signedInRecovery": "使い捨てリカバリーコードでサインインしました。",
+      "signedOut": "サインアウトしました。",
+      "reauthSuccess": "本人確認が完了しました。",
+      "passkeyRegistered": "パスキーを追加しました。",
+      "passkeyRemoved": "パスキーを削除しました。",
+      "totpPendingConfirm": "リカバリーコードを保存し、6桁のコードを入力してください。",
+      "totpEnabled": "2段階認証が有効になりました。",
+      "recoveryRegenerated": "新しいリカバリーコードを生成しました。",
+      "totpDisabled": "2段階認証を無効にしました。",
+      "currentSessionRevoked": "現在のセッションを終了しました。",
+      "sessionRevoked": "デバイスセッションを終了しました。",
+      "patCreated": "アクセストークンを作成しました。今すぐコピーしてください。",
+      "patRevoked": "アクセストークンを失効させました。"
+    },
+    "errors": {
+      "signUpFailed": "アカウントを作成できませんでした。",
+      "invalidCredentials": "メールアドレスまたはパスワードが正しくありません。",
+      "signInFailed": "サインインに失敗しました。",
+      "passkeyFailed": "パスキーでのサインインに失敗しました。",
+      "invalidTotp": "認証コードが無効です。",
+      "invalidRecovery": "リカバリーコードが無効または使用済みです。",
+      "signOutFailed": "サインアウトに失敗しました。",
+      "csrfUnavailable": "セキュリティトークンを取得できません。ページを再読み込みしてください。",
+      "reauthFailed": "パスワード確認に失敗しました。",
+      "passkeyRegisterFailed": "パスキーを追加できませんでした。",
+      "passkeyDeleteFailed": "パスキーを削除できませんでした。",
+      "totpInitFailed": "2FA 設定を開始できませんでした。",
+      "totpMissingUri": "2FA セットアップキーを生成できませんでした。",
+      "recoveryRegenFailed": "リカバリーコードを再生成できませんでした。",
+      "totpDisableFailed": "2FA を無効にできませんでした。",
+      "sessionRevokeFailed": "セッションを終了できませんでした。",
+      "patScopeRequired": "少なくとも1つの権限を選択してください。",
+      "patCreateFailed": "トークンを作成できませんでした。",
+      "patRevokeFailed": "トークンを失効できませんでした。",
+      "emailNotVerified": "サインインする前にメールアドレスを確認してください。",
+      "registrationCapReached": "現在、新規登録の上限に達しています。",
+      "registrationClosed": "現在、新規アカウント登録を停止しています。",
+      "turnstileFailed": "確認チェックに失敗しました。もう一度お試しください。",
+      "resendVerificationFailed": "確認メールを再送信できませんでした。",
+      "passwordResetRequestFailed": "パスワード再設定メールを送信できませんでした。",
+      "passwordResetFailed": "パスワードをリセットできませんでした。リンクの有効期限が切れている可能性があります。",
+      "invalidResetToken": "この再設定リンクは無効か有効期限が切れています。"
+    },
+    "accountStatus": {
+      "title": "アカウントとストレージの状態",
+      "statusActive": "有効",
+      "statusExpiringSoon": "まもなく期限切れ",
+      "statusExpired": "読み取り専用",
+      "statusSuspended": "一時停止中",
+      "activeUntil": "有効期限：{{date}}",
+      "expiredOn": "期限切れ：{{date}}",
+      "graceUntil": "読み取り専用アクセス期限：{{date}}",
+      "exportAlwaysAvailable": "完全な ZIP エクスポートはいつでも利用できます。",
+      "exportZipAction": "ZIP エクスポートをダウンロード",
+      "storageLabel": "ドキュメント容量",
+      "storageUsage": "{{used}} MB / {{limit}} MB",
+      "bannerExpiringSoon": "アカウントの利用期限は {{date}} です。完全な ZIP エクスポートはいつでも利用できます。",
+      "bannerGrace": "読み取り専用モードです。{{date}} までデータの閲覧と ZIP エクスポートが可能です。",
+      "bannerGraceNoDate": "読み取り専用モードです。データの閲覧と ZIP エクスポートが可能です。",
+      "bannerSuspended": "ワークスペースへの書き込みは一時停止中です。データの閲覧と完全な ZIP エクスポートは利用できます。",
+      "bannerManageLink": "アカウント状態"
+    },
+    "deleteAccount": {
+      "title": "アカウントを削除",
+      "description": "アカウント、所有するワークスペース、プライベートデータ、暗号化ドキュメントを完全に削除します。",
+      "openAction": "アカウントを削除",
+      "dialogTitle": "アカウントを完全に削除しますか？",
+      "dialogDescription": "所有するワークスペース、プライベート記録、保存済みドキュメントが直ちに削除されます。セキュリティ監査ログは仮名化された状態で保持されます。",
+      "exportReminder": "アカウントを削除する前に ZIP バックアップをダウンロードしてください。",
+      "exportAction": "ZIP バックアップをダウンロード",
+      "activeWorkspaceExportNote": "このZIPは現在アクティブなワークスペース（{{workspace}}）のみをエクスポートします。",
+      "otherWorkspacesNote": "削除前に他のワークスペースへ切り替えて個別にエクスポートしてください：{{workspaces}}。",
+      "personalWorkspaceFallback": "個人ワークスペース",
+      "householdWorkspaceFallback": "家計ワークスペース",
+      "businessWorkspaceFallback": "ビジネスワークスペース",
+      "passwordLabel": "続行するには現在のパスワードを入力してください",
+      "passwordPlaceholder": "現在のパスワード",
+      "confirmAction": "アカウントを削除",
+      "deleting": "削除中…",
+      "errors": {
+        "ownershipTransferRequired": "他のメンバーがいる共有世帯ワークスペースの所有権を移譲してからアカウントを削除してください。",
+        "reauthRequired": "アカウント削除を確認するため現在のパスワードを入力してください。",
+        "deleteFailed": "アカウントを削除できませんでした。"
+      }
+    },
+    "blikPreferences": {
+      "title": "精算リマインダー用の BLIK 電話番号",
+      "description": "個人貸借で手動のリマインダーを作成する際に任意で記載できる電話番号です。",
+      "label": "ご自身の BLIK 電話番号（任意）",
+      "placeholder": "+48 501 234 567",
+      "saveAction": "BLIK 番号を保存",
+      "clearAction": "クリア",
+      "privacyNote": "ご自身のプライベート設定にのみ保存され、他のメンバーと共有されず、相手先にも保存されず、財務エクスポートにも含まれません。",
+      "savedNotice": "BLIK 電話番号を保存しました。",
+      "clearedNotice": "BLIK 電話番号を削除しました。",
+      "cardSecretError": "カード番号・CVV・PIN の入力は固く禁止されています。",
+      "invalidError": "先頭に任意で「+」を付けた9〜15桁の数字を入力してください（例: +48501234567）。",
+      "saveError": "BLIK 電話番号を保存できませんでした。もう一度お試しください。"
+    }
+  },
+  "onboarding": {
+    "badge": "30秒セットアップ",
+    "title": "Tresoriumワークスペースを設定",
+    "subtitle": "言語、地域、モジュール、外観を選択してください。後からデータを失うことなくいつでも変更できます。",
+    "languageLabel": "表示言語",
+    "languageEn": "English",
+    "languagePl": "Polski",
+    "regionSection": "地域・通貨",
+    "countryLabel": "国",
+    "countryPlaceholder": "国を選択",
+    "countryPackAvailable": "{{pack}}国別パックを含む",
+    "timezoneLabel": "タイムゾーン",
+    "timezonePlaceholder": "タイムゾーンを選択",
+    "currencyLabel": "基準通貨",
+    "currencyPlaceholder": "通貨を選択",
+    "presetSection": "ワークスペース構成",
+    "presets": {
+      "simple": {
+        "title": "シンプル",
+        "description": "予算機能と利用可能な国別パックの基本構成です。"
+      },
+      "standard": {
+        "title": "スタンダード",
+        "description": "予算、貯蓄目標、サブスクリプション、カード、レシート、国別パックを含みます。"
+      },
+      "full": {
+        "title": "フル",
+        "description": "家計・資産・世帯の主要モジュールをすべて有効化します（AIは任意有効化のままです）。"
+      },
+      "custom": {
+        "title": "カスタム選択",
+        "description": "今すぐ使いたいモジュールだけを個別に選択できます。"
+      }
+    },
+    "customModulesTitle": "有効にするモジュールを選択",
+    "customModulesHint": "モジュールを無効化してもツールが非表示になるだけで、データが削除されることはありません。",
+    "workspaceKinds": {
+      "personal": "個人",
+      "household": "世帯",
+      "business": "ビジネス"
+    },
+    "moduleDependencies": {
+      "requires": "前提モジュール: {{modules}}",
+      "usedBy": "依存元: {{modules}}",
+      "workspaceKindOnly": "{{kind}}ワークスペース限定",
+      "disableConfirmTitle": "{{module}}と依存モジュールを無効化しますか？",
+      "disableConfirmDescription": "{{module}}をオフにすると、次の依存モジュールもオフになります: {{dependents}}。既存のデータは保持されます。",
+      "disableConfirmAction": "すべて無効化"
+    },
+    "appearanceSection": "ビジュアルテーマ・レイアウト",
+    "submit": "設定を完了してダッシュボードを開く",
+    "submitting": "ワークスペースを保存中…",
+    "errorTitle": "設定を保存できませんでした",
+    "errorFallback": "選択内容を確認してもう一度お試しください。",
+    "stepIndicator": "Step {{current}} of {{total}}",
+    "nextStep": "Next",
+    "prevStep": "Back",
+    "finishQuick": "初期設定で完了",
+    "steps": {
+      "language": "Language",
+      "region": "Country & currency",
+      "goals": "Your goals",
+      "appearance": "Appearance"
+    },
+    "tresoStep1": "Hi! I'm Treso. Pick the language that feels most natural to you.",
+    "tresoStep2": "国と基準通貨を選び、タイムゾーンを確認してください。",
+    "tresoStep3": "What do you want to organize first? I'll enable only the tools you need.",
+    "tresoStep4": "Pick the mood of your financial studio — tap any theme to preview it live.",
+    "timezoneAutoSummary": "Auto-detected time zone: {{tz}}",
+    "timezoneChangeToggle": "Change time zone",
+    "goalsSectionTitle": "What would you like to track?",
+    "goalsSectionHint": "Pick any combination of goals or choose a preset below.",
+    "advancedPresetsToggle": "Presets & manual module switches",
+    "lifeGoals": {
+      "everyday": {
+        "title": "Everyday spending & budget",
+        "desc": "Monthly category limits and cashflow pulse."
+      },
+      "savings": {
+        "title": "Cushion & savings goals",
+        "desc": "Build an emergency fund or save for a milestone."
+      },
+      "bills": {
+        "title": "Bills, contracts & receipts",
+        "desc": "Reminders for subscriptions, warranties, and renewals."
+      },
+      "wealth": {
+        "title": "Wealth, investing & retirement",
+        "desc": "Portfolios, bonds, metals, property, and retirement limits."
+      },
+      "household": {
+        "title": "Shared household finances",
+        "desc": "Shared budgets and calm household settlements."
+      },
+      "local": {
+        "title": "Local country pack",
+        "desc": "Official FX rates, local bank parsers, and tax limits."
+      }
+    },
+    "revisitBadge": "ワークスペース設定",
+    "revisitTitle": "ワークスペース設定を編集",
+    "saveSettings": "設定を保存",
+    "allLanguagesLabel": "全 22 言語",
+    "showAllLanguages": "全 {{count}} 言語を表示",
+    "showPopularLanguages": "主な言語を表示",
+    "timezoneDeviceSummary": "この端末から検出: {{tz}}",
+    "timezoneCountrySummary": "選択した国の候補: {{tz}}",
+    "timezoneSavedSummary": "保存済みのタイムゾーン: {{tz}}",
+    "timezoneManualSummary": "選択したタイムゾーン: {{tz}}",
+    "countryPackNames": {
+      "PL": "ポーランド（NBP レート・PIT-38・IKE/IKZE）"
+    },
+    "previewSampleLabel": "サンプル残高プレビュー",
+    "previewLiquidBadge": "現金・口座",
+    "previewGoalBadge": "生活防衛資金",
+    "layoutDesktopHint": "サイドバーと上部ナビゲーションはタブレット・デスクトップ幅で適用されます。"
+  },
+  "accounts": {
+    "title": "口座",
+    "subtitle": "普通口座、貯蓄口座、現金、クレジット、決済口座、サブ口座を最小通貨単位の正確な残高で管理します。",
+    "addAccount": "新規口座",
+    "showArchived": "アーカイブ済みを表示",
+    "asOfDate": "{{day}}時点",
+    "activeCount": "{{count}}件が有効",
+    "summaryTitle": "通貨別合計残高",
+    "loadingTitle": "口座を読み込み中…",
+    "loadingDescription": "表示可能なワークスペース口座と正確な残高を取得しています。",
+    "errorTitle": "口座を読み込めませんでした",
+    "errorDescription": "サーバーから口座一覧を取得できませんでした。もう一度お試しください。",
+    "emptyTitle": "口座がまだありません",
+    "emptyDescription": "最初の普通口座、貯蓄口座、現金、または決済口座を初期残高付きで作成して、記帳を始めましょう。",
+    "createFirst": "最初の口座を作成",
+    "kinds": {
+      "checking": "普通口座",
+      "savings": "貯蓄口座",
+      "cash": "現金",
+      "credit": "クレジット",
+      "payment": "決済口座",
+      "subaccount": "サブ口座"
+    },
+    "scopes": {
+      "shared": "共有",
+      "private": "個人"
+    },
+    "archivedBadge": "アーカイブ済み",
+    "openingInfo": "開始残高 {{amount}}（{{day}}）",
+    "parentInfo": "{{parent}}のサブ口座",
+    "edit": "編集",
+    "archive": "アーカイブ",
+    "unarchive": "復元",
+    "archiveHistoryHint": "アーカイブすると通常の表示から隠れますが、すべての取引履歴は保持されます。",
+    "dialog": {
+      "createTitle": "口座を作成",
+      "createDescription": "口座種別、通貨、公開範囲、および特定日の開始残高を設定します。",
+      "editTitle": "口座を編集",
+      "editDescription": "口座情報や開始残高を更新します。公開範囲は作成後に変更できません。",
+      "nameLabel": "口座名",
+      "namePlaceholder": "例：メイン普通口座",
+      "kindLabel": "口座種別",
+      "currencyLabel": "通貨",
+      "scopeLabel": "公開範囲",
+      "scopeImmutableHint": "公開範囲は作成後に変更できません。",
+      "parentLabel": "親口座（任意）",
+      "parentNone": "なし（最上位口座）",
+      "openingBalanceLabel": "開始残高",
+      "openingBalanceHint": "小数点にはドットを使用してください（{{currency}}の小数桁数: {{scale}}桁）。",
+      "openingDateLabel": "開始残高の基準日",
+      "submitCreate": "口座を作成",
+      "submitEdit": "変更を保存",
+      "submitting": "保存中…",
+      "errors": {
+        "nameRequired": "口座名を入力してください（1〜120文字）。",
+        "invalidAmount": "{{currency}}の有効な金額を入力してください（小数点以下最大{{scale}}桁）。",
+        "overflow": "金額が台帳で対応している最大整数範囲を超えています。",
+        "dateRequired": "有効な開始残高の基準日を選択してください。",
+        "revisionConflict": "この口座は別の場所で更新されました。再読み込みしてから再度お試しください。",
+        "currencyConflict": "記帳済みの取引がある口座では通貨を変更できません。",
+        "forbidden": "現在のワークスペース権限では口座を編集できません。",
+        "generic": "口座を保存できませんでした。入力内容を確認してもう一度お試しください。"
+      }
+    }
+  },
+  "quickEntry": {
+    "title": "クイック入力・台帳",
+    "subtitle": "最小通貨単位の正確な金額で支出・収入を数秒で記帳し、カテゴリ分割や履歴を保った無効化ができます。",
+    "expense": "支出",
+    "income": "収入",
+    "amountLabel": "金額",
+    "amountPlaceholder": "0.00",
+    "accountLabel": "口座",
+    "dateLabel": "日付",
+    "categoryLabel": "カテゴリ",
+    "uncategorized": "未分類",
+    "addCategory": "新規カテゴリ",
+    "newCategoryPlaceholder": "カテゴリ名",
+    "createCategory": "追加",
+    "payeeLabel": "支払先（任意）",
+    "payeePlaceholder": "例：ベーカリー、スーパーマーケット",
+    "noteLabel": "メモ（任意）",
+    "notePlaceholder": "簡単な説明",
+    "taxDeductibleLabel": "経費計上割合 (%)",
+    "costCenterLabel": "コストセンター",
+    "submit": "記帳する",
+    "submitting": "保存中…",
+    "savedToast": "取引を記録しました。",
+    "noAccountsTitle": "まず口座を作成してください",
+    "noAccountsDescription": "取引を記帳するには、有効な口座を1つ以上追加する必要があります。",
+    "goToAccounts": "口座を開く",
+    "loadingTitle": "台帳を読み込み中…",
+    "loadingDescription": "有効な口座、カテゴリ、最近の取引を取得しています。",
+    "errorTitle": "台帳を読み込めませんでした",
+    "errorDescription": "サーバーから台帳データを取得できませんでした。もう一度お試しください。",
+    "listTitle": "最近の取引",
+    "filteredTitle": "絞り込み済みの取引",
+    "activeFiltersLabel": "適用中の分析フィルター",
+    "filterRangeBadge": "期間: [{{from}}, {{to}})",
+    "filterViewBadge": "表示範囲: {{view}}",
+    "filterCategoryBadge": "カテゴリ: {{category}}",
+    "filterUncategorizedBadge": "未分類のみ",
+    "filterDirectionInflow": "入金のみ (+)",
+    "filterDirectionOutflow": "出金のみ (−)",
+    "clearFilters": "フィルターを解除",
+    "showVoided": "無効化済みを表示",
+    "emptyTitle": "取引がまだありません",
+    "emptyDescription": "上のクイックフォームから最初の取引を記録してください。",
+    "loadMore": "さらに読み込む",
+    "loadingMore": "読み込み中…",
+    "splitButton": "分割",
+    "tagsButton": "タグ",
+    "voidButton": "無効化",
+    "voidedBadge": "無効化済み",
+    "splitBadge": "分割 ({{count}})",
+    "baseConverted": "基準通貨換算: {{amount}}",
+    "changeCategoryLabel": "カテゴリを変更",
+    "learnBanner": {
+      "titleCreate": "「{{match}}」の自動ルールを作成しますか？",
+      "titleUpdate": "「{{match}}」のルールを更新しますか？",
+      "categoryArrow": "{{category}}に割り当て",
+      "hitsSummary": "{{total}}件の取引に一致（うち未分類{{uncategorized}}件）。既存の取引は上書きされません。",
+      "saveButton": "ルールを保存",
+      "updateButton": "ルールを更新",
+      "saving": "ルールを保存中…",
+      "savedToast": "今後の取引向けにルールを保存しました。",
+      "updatedToast": "今後の取引向けに既存ルールを更新しました。",
+      "unchangedToast": "このルールはすでに有効です。",
+      "dismiss": "閉じる"
+    },
+    "tagsDialog": {
+      "title": "取引タグ",
+      "description": "この取引の公開範囲内でタグを付与・解除します。",
+      "empty": "この公開範囲にはタグがまだありません。「カテゴリ・ルール」から作成してください。",
+      "submit": "タグを保存",
+      "submitting": "保存中…"
+    },
+    "splitDialog": {
+      "title": "取引を分割",
+      "description": "合計金額を各カテゴリに正確に配分します。端数は最大剰余方式で配分されます。",
+      "totalLabel": "対象合計",
+      "allocatedLabel": "配分済み",
+      "remainingLabel": "残り",
+      "balanced": "一致",
+      "categoryLabel": "カテゴリ",
+      "toggleSign": "符号を切り替え",
+      "amountLabel": "金額",
+      "noteLabel": "メモ",
+      "notePlaceholder": "任意のメモ",
+      "addRow": "分割行を追加",
+      "removeRow": "行を削除",
+      "submit": "分割を保存",
+      "submitting": "保存中…",
+      "privacyHiddenNotice": "プライバシーモード有効中 — 取引額が見えないよう分割金額を非表示にしています。",
+      "revealToEdit": "金額を表示して分割を編集"
+    },
+    "errors": {
+      "accountRequired": "有効な口座を選択してください。",
+      "amountRequired": "{{currency}}の0以外の有効な金額を入力してください（小数点以下最大{{scale}}桁）。",
+      "dateRequired": "有効な計上日を選択してください。",
+      "categoryNameRequired": "カテゴリ名を入力してください（1〜80文字）。",
+      "splitPartsInvalid": "すべての分割行にカテゴリと有効な金額が必要です。",
+      "splitSumMismatch": "分割行の合計は取引金額と完全に一致する必要があります。",
+      "revisionConflict": "この取引は別の場所で更新されました。再読み込みしてから再度お試しください。",
+      "voidedConflict": "無効化済みの取引は編集できません。",
+      "missingFx": "この日付の公式為替レートがまだ利用できません。",
+      "overflow": "金額が台帳で対応している最大整数範囲を超えています。",
+      "forbidden": "現在のワークスペース権限では取引の記帳・編集ができません。",
+      "generic": "取引を保存できませんでした。もう一度お試しください。",
+      "transferTargetRequired": "同じ範囲内で別の入金先口座を選択してください。"
+    },
+    "transfer": "振替",
+    "transferFromAccount": "出金元口座",
+    "transferToAccount": "入金先口座",
+    "transferNoTargetAccount": "内部振替を記録するには、この範囲に2つ目の有効な口座を追加してください。",
+    "transferTargetAmountLabel": "受取金額 ({{currency}})",
+    "transferDefaultTitle": "口座間振替",
+    "saveExpense": "支出を保存",
+    "saveIncome": "収入を保存",
+    "saveTransfer": "振替を保存",
+    "addAccountAndReturn": "口座を追加して記帳へ戻る",
+    "filterQueryBadge": "検索:「{{query}}」",
+    "filterAccountBadge": "口座：{{account}}"
+  },
+  "dashboard": {
+    "greeting": "ワークスペース概要",
+    "loadingTitle": "ワークスペースを読み込み中…",
+    "loadingDescription": "設定、テーマ、有効なモジュールを取得しています。",
+    "errorTitle": "ワークスペース設定を読み込めませんでした",
+    "errorDescription": "サーバーからワークスペース設定を取得できませんでした。再読み込みをお試しください。"
+  },
+  "cashflow": {
+    "loadingTitle": "キャッシュフロー分析を読み込み中…",
+    "loadingDescription": "最小通貨単位の正確な収支、カテゴリ階層、残高を計算しています。"
+  },
+  "import": {
+    "loadingTitle": "インポートウィザードを読み込み中…",
+    "loadingDescription": "有効な口座、保存済みマッピングテンプレート、銀行パーサーを取得しています。"
+  },
+  "banks": {
+    "loadingTitle": "銀行連携を読み込み中…",
+    "loadingDescription": "表示可能な銀行連携とEnable Bankingの設定状況を確認しています。"
+  },
+  "rules": {
+    "loadingTitle": "カテゴリ・ルールを読み込み中…",
+    "loadingDescription": "ワークスペースのカテゴリ、タグ、自動分類ルールを取得しています。"
+  },
+  "export": {
+    "loadingTitle": "エクスポートツールを読み込み中…",
+    "loadingDescription": "アーカイブ出力コントロールとOpenAPI 3.0.3メタデータを準備しています。"
+  },
+  "budgets": {
+    "loadingTitle": "予算を読み込み中…",
+    "loadingDescription": "カテゴリ別支出、繰越額、有効なしきい値アラートを計算しています。",
+    "disabledTitle": "予算モジュールが無効です",
+    "disabledDescription": "支出予算枠を表示・管理するには、ワークスペース設定で予算モジュールを有効にしてください。無効化しても過去の予算データは削除されません。",
+    "enableModuleAction": "ワークスペース設定を開く"
+  },
+  "goals": {
+    "loadingTitle": "貯蓄目標を読み込み中…",
+    "loadingDescription": "基準通貨ベースの進捗、毎月の必要積立額、直近3か月ペースによる達成予測を計算しています。"
+  },
+  "subscriptions": {
+    "loadingTitle": "サブスクリプションを読み込み中…",
+    "loadingDescription": "現在の表示範囲に含まれるサブスクリプション、候補提案、アラートを取得しています。"
+  },
+  "methods": {
+    "loadingTitle": "決済手段を読み込み中…",
+    "loadingDescription": "現在の表示範囲で閲覧可能なカードおよび決済手段を取得しています。"
+  },
+  "forecast": {
+    "loadingTitle": "キャッシュ予測を読み込み中…",
+    "loadingDescription": "残高推移と変動費ベースラインを計算しています。"
+  },
+  "capture": {
+    "loadingTitle": "レシート撮影を読み込み中…",
+    "loadingDescription": "カメラ撮影機能とアップロード前の一時マスクツールを準備しています。"
+  },
+  "receipt": {
+    "loadingTitle": "ドキュメント詳細を読み込み中…",
+    "loadingDescription": "メタデータ、取引候補ランキング、紐付け情報、明細行を取得しています。"
+  },
+  "archive": {
+    "loadingTitle": "ドキュメントアーカイブを読み込み中…",
+    "loadingDescription": "閲覧可能なドキュメント、全文検索結果、保証リマインダーを検索しています。"
+  },
+  "household": {
+    "loadingTitle": "ワークスペース・メンバーを読み込み中…",
+    "loadingDescription": "有効なワークスペース、世帯メンバー、保留中の招待を取得しています。"
+  },
+  "settlements": {
+    "loadingTitle": "共有精算を読み込み中…",
+    "loadingDescription": "このワークスペースの暗号化された世帯精算スナップショットを開いています。"
+  },
+  "aiSettings": {
+    "loadingTitle": "AI設定を読み込み中…",
+    "loadingDescription": "個人の任意同意ステータスとプロバイダー状態を取得しています。"
+  },
+  "suggestions": {
+    "loadingTitle": "AI下書きを読み込み中…",
+    "loadingDescription": "保留中の提案、同意状態、表示可能なカテゴリを取得しています。"
+  },
+  "assistant": {
+    "loadingTitle": "AIアシスタントを読み込み中…",
+    "loadingDescription": "透明性の高いAgent Skills、保留中の提案、読み取り専用MCP詳細を準備しています。"
+  },
+  "portfolio": {
+    "loadingTitle": "ポートフォリオを読み込み中",
+    "loadingDescription": "証券口座、保有ポジション、売買台帳を読み込んでいます..."
+  },
+  "crypto": {
+    "loadingTitle": "暗号資産残高を読み込み中…",
+    "loadingDescription": "閲覧専用アドレス、手動ポジション、現物評価額を取得しています。"
+  },
+  "metals": {
+    "loadingTitle": "貴金属を読み込み中",
+    "loadingDescription": "正確な重量評価と市場チャートを準備しています。"
+  },
+  "property": {
+    "loadingTitle": "不動産・ローンを読み込み中…",
+    "loadingDescription": "正確なローン残高と返済シミュレーションを計算しています。"
+  },
+  "netWorth": {
+    "loadingTitle": "純資産推移を読み込み中",
+    "loadingDescription": "確定済みの日次評価レコードを取得しています。"
+  },
+  "retirement": {
+    "loadingTitle": "年金・老後枠を読み込み中",
+    "loadingDescription": "税制優遇枠の上限と拠出額を評価しています。"
+  },
+  "bonds": {
+    "loadingTitle": "国債を読み込み中",
+    "loadingDescription": "保有シリーズとマクロ金利指標を評価しています。"
+  },
+  "taxReport": {
+    "loadingTitle": "PIT-38を計算中",
+    "loadingDesc": "通常のFIFO照合、外国配当、除外対象を集計しています。"
+  },
+  "techNote": {
+    "legalSource": "法的根拠と詳細",
+    "securityDetails": "セキュリティの技術詳細",
+    "details": "技術詳細"
+  },
+  "pickers": {
+    "transactionSearchPlaceholder": "取引を検索…",
+    "transactionUntitled": "取引",
+    "transactionSelected": "選択中の取引",
+    "clearSelection": "選択を解除",
+    "noTransactionsFound": "一致する取引がありません",
+    "splitSelectLabel": "分割を選択（任意）",
+    "splitSelectTransactionFirst": "先に取引を選択してください",
+    "splitNoneAvailable": "取引全体（分割なし）",
+    "splitWholeTransaction": "取引全体（任意の分割）",
+    "splitCategoryFallback": "分割",
+    "memberSearchPlaceholder": "世帯メンバーを選択…",
+    "householdMember": "世帯メンバー",
+    "noMembersFound": "一致するメンバーがいません",
+    "selectedCategory": "選択中のカテゴリ",
+    "unknownAccount": "口座",
+    "untitledDocument": "書類",
+    "untitledAsset": "資産",
+    "untitledSubscription": "サブスクリプション",
+    "unknownParty": "ローン"
+  },
+  "issues": {
+    "actions": {
+      "addSalary": "給与を追加",
+      "openSetup": "設定を開く",
+      "signIn": "サインイン"
+    },
+    "missingPayroll": {
+      "title": "PPK の試算には総支給額が必要です",
+      "explanation": "PPK を利用している場合は月次の総支給額を入力するか、PPK を非表示にしてください。"
+    },
+    "missingLimit": {
+      "title": "年間上限がまだ発表されていません",
+      "explanation": "この年の公式な法定上限はまだ公開されていません。"
+    },
+    "limitExceeded": {
+      "title": "年間拠出上限を超過しています",
+      "explanation": "記録された拠出額が法定の年間上限を超えています。"
+    },
+    "moduleDisabled": {
+      "title": "このセクションはオフです",
+      "explanation": "データを失うことなくいつでも設定からオンにできます。"
+    },
+    "conflict": {
+      "title": "別の画面でデータが変更されました",
+      "explanation": "再読み込みして最新の値を確認してから保存してください。"
+    },
+    "inconsistent": {
+      "title": "記録の確認が必要です",
+      "explanation": "関連する2つの項目がまだ一致していません。"
+    },
+    "forbidden": {
+      "title": "現在の権限では操作できません",
+      "explanation": "現在のロールは閲覧のみ可能です。"
+    },
+    "unauthorized": {
+      "title": "セッションの有効期限が切れました",
+      "explanation": "続行するには再度サインインしてください。"
+    },
+    "notFound": {
+      "title": "項目が見つかりません",
+      "explanation": "削除されたか、別の表示範囲に属している可能性があります。"
+    },
+    "networkError": {
+      "title": "接続エラー",
+      "explanation": "サーバーに接続できませんでした。接続を確認してください。"
+    },
+    "validationError": {
+      "title": "入力内容を確認してください",
+      "explanation": "未入力または許容範囲外の項目があります。"
+    },
+    "rateLimited": {
+      "title": "リクエストが多すぎます",
+      "explanation": "少し待ってからもう一度お試しください。"
+    },
+    "aiConsentRequired": {
+      "title": "AI アクセスがオフです",
+      "explanation": "使用するにはまず AI 設定でこの機能を有効にしてください。"
+    },
+    "aiKeyRotationRequired": {
+      "title": "新しいプロバイダーには新しい API キーが必要です",
+      "explanation": "AI プロバイダー変更時は新しい API キーを入力してください。"
+    },
+    "aiCapabilityUnsupported": {
+      "title": "この AI プロファイルでは未対応です",
+      "explanation": "このプロバイダーは PDF 直接抽出に未対応です。CSV/XLSX をご利用ください。"
+    },
+    "generic": {
+      "title": "確認が必要です",
+      "explanation": "現在このデータを処理できませんでした。少し待ってから再読み込みしてください。"
+    }
+  },
+  "wealthHub": {
+    "heroLabel": "資産の全体像",
+    "heroDescription": "口座、投資、国債、年金枠、実物資産をひとつの静かな画面で確認できます。",
+    "noBalancesYet": "最初の口座を追加すると総資産が表示されます。",
+    "manageAccounts": "口座を管理",
+    "enableInvestmentsTitle": "投資・国債・年金を管理する",
+    "enableInvestmentsDescription": "ポートフォリオ、国債、暗号資産、貴金属、不動産を使うときは投資・純資産モジュールを有効にしてください。",
+    "enableInvestmentsAction": "投資モジュールを有効にする",
+    "tiles": {
+      "accountsDesc": "有効な口座 {{count}} 件。",
+      "netWorthDesc": "日次の純資産推移と内訳。",
+      "investmentsDesc": "証券ポートフォリオ、ロット、配当。",
+      "bondsDesc": "個人向け国債と利息。",
+      "retirementDesc": "年間の法定上限と拠出。",
+      "cryptoDesc": "ウォッチウォレットと手動ポジション。",
+      "metalsDesc": "現物の金・銀。",
+      "propertyDesc": "不動産、車両、負債。",
+      "taxDesc": "年間の税務サマリー。",
+      "valuationsDesc": "株式・ETF・暗号資産・貴金属の価格を一括更新します。"
+    },
+    "updateValuations": "評価額を更新",
+    "dataConnections": "連携・データソース",
+    "heroCashOnlyLabel": "現金残高のみ ({{currency}})",
+    "statusComplete": "{{day}} 時点の完全な評価額",
+    "statusPartial": "一部評価 ({{day}}) — 価格または為替レートが {{count}} 件不足",
+    "statusCashOnlyNoSnapshot": "{{currency}} 現金のみ — 純資産スナップショット未作成",
+    "statusCashOnlyModuleOff": "{{currency}} 現金のみ — 完全評価には投資・純資産モジュールを有効化してください",
+    "statusNetWorthError": "純資産評価を取得できません — {{currency}} 現金のみ表示中",
+    "statusForeignExcluded": "外貨口座 {{count}} 件はこの現金合計に含まれていません",
+    "tileNoValuation": "評価なし",
+    "tilePartialBadge": "一部評価",
+    "day0Title": "どこから始めますか？",
+    "day0Subtitle": "最初の口座・投資・不動産を追加すると、資産ハブが自動で充実します。",
+    "showAllTools": "すべての資産ツールを表示（{{count}}）",
+    "hideAllTools": "追加ツールを隠す",
+    "toolsHeading": "資産・ポートフォリオモジュール"
+  },
+  "cmdk": {
+    "button": "検索",
+    "title": "コマンドパレット",
+    "description": "画面移動、クイック操作、取引検索、Treso への質問。",
+    "placeholder": "画面・操作・口座・取引を検索…",
+    "empty": "一致する項目がありません。",
+    "footerHints": "↑↓ 選択 · ↵ 開く · Esc 閉じる",
+    "askTreso": "Treso に聞く",
+    "askTresoWithQuery": "Treso に質問: {{query}}",
+    "groups": {
+      "actions": "クイック操作",
+      "destinations": "移動",
+      "transactions": "取引"
+    },
+    "actions": {
+      "addExpense": "支出を追加",
+      "addIncome": "収入を追加",
+      "importStatement": "明細をインポート",
+      "scanReceipt": "レシートを撮影",
+      "toggleThemeMode": "ライト / ダーク切替",
+      "toggleNavMode": "シンプル / フル切替",
+      "togglePrivacy": "金額を隠す",
+      "showAmounts": "金額を表示"
+    },
+    "txSearching": "取引を検索中…",
+    "txSearchError": "現在取引を検索できません。接続を確認して再試行してください。",
+    "txSearchEmpty": "「{{query}}」に一致する取引はありません。"
+  },
+  "mobileDock": {
+    "quickAdd": "追加",
+    "sheetTitle": "保管庫に追加",
+    "sheetDescription": "取引の記録、レシート撮影、明細インポートを行えます。",
+    "expense": "支出",
+    "income": "収入",
+    "receipt": "レシート",
+    "import": "インポート",
+    "transfer": "口座振替"
+  },
+  "treso": {
+    "drawerTitle": "Treso",
+    "modeABadge": "ローカルモード（AIなし）",
+    "modeASubtitle": "Local contextual guide — zero external data sent",
+    "privacyActiveSubtitle": "Privacy Mode — amounts hidden",
+    "openLabel": "Open Treso guide",
+    "openHint": "Guide · ⌘J",
+    "mutedRestore": "Show Treso",
+    "searchPlaceholder": "Search tips (e.g. PPK, CSV, shortcuts)…",
+    "privacyHide": "金額を隠す",
+    "privacyShow": "金額を表示",
+    "privacyToggle": "Toggle amount privacy mask",
+    "dismissTip": "Dismiss tip",
+    "restoreTips": "Restore tips",
+    "noTipsTitle": "No matching tips",
+    "noTipsDescription": "Try another keyword or restore dismissed tips.",
+    "upgradeTitle": "Want to chat with Treso about your numbers?",
+    "upgradeDescription": "Right now I run 100% locally. You can optionally connect your own key (Claude, ChatGPT, Gemini, OpenRouter) or local Ollama with explicit per-purpose consent.",
+    "upgradeCta": "Configure optional AI",
+    "zeroAiFooter": "ローカルモード（AIなし）",
+    "muteCta": "Treso をミュート",
+    "unmuteCta": "Unmute Treso",
+    "snapHalf": "Half height",
+    "snapFull": "Full height",
+    "privacyAmountHidden": "金額非表示",
+    "openHintShortcut": "ガイド · {{shortcut}}",
+    "footerHint": "すべての変更は確認後にのみ保存されます",
+    "pendingReviewBadge": "承認待ち ({{count}})",
+    "pendingReviewTitle": "承認待ちの項目",
+    "pendingProposalsLabel": "操作とルール (Treso)",
+    "pendingProposalsHint": "取引・予算・目標・ルール",
+    "pendingDraftsLabel": "書類と AI 提案",
+    "pendingDraftsHint": "レシート OCR・カテゴリ・PDF プレビュー",
+    "searchPlaceholderGlobal": "ヒントを検索（例: CSV、予算、ショートカット）…",
+    "footerHintMobile": "確認後にのみ保存されます",
+    "pendingReviewSplitBoth": "操作 ({{ops}}) · 書類と提案 ({{drafts}})",
+    "pendingReviewSplitOps": "操作 ({{count}})",
+    "pendingReviewSplitDrafts": "書類と提案 ({{count}})"
+  },
+  "confirm": {
+    "deleting": "削除中…",
+    "archiving": "アーカイブ中…",
+    "revoking": "取り消し中…",
+    "processing": "処理中…",
+    "budgetDeleteTitle": "予算「{{name}}」を削除しますか？",
+    "budgetDeleteDesc": "予算としきい値アラートを完全に削除します。取引履歴は削除されません。",
+    "budgetArchiveInstead": "代わりにアーカイブ",
+    "ruleDeleteTitle": "分類ルールを削除しますか？",
+    "ruleDeleteDesc": "今後の取引は「{{name}}」で自動分類されなくなります。",
+    "ruleDisableInstead": "代わりに無効化",
+    "tagDeleteTitle": "タグ「{{name}}」を削除しますか？",
+    "tagDeleteDesc": "タグを削除して取引から外します。取引自体は保持されます。",
+    "txVoidTitle": "この取引を無効化しますか？",
+    "txVoidDesc": "{{label}}（{{amount}}）は残高やレポートから除外されますが、監査履歴には残ります。",
+    "txVoidAction": "取引を無効化",
+    "accountArchiveTitle": "口座「{{name}}」をアーカイブしますか？",
+    "accountArchiveDesc": "アクティブ集計から非表示になりますが、履歴は保持されいつでも復元できます。",
+    "accountArchiveAction": "口座をアーカイブ",
+    "inboxRejectTitle": "受信項目を却下しますか？",
+    "inboxRejectDesc": "「{{label}}」は却下済みとなり、帳簿には記録されません。",
+    "inboxRejectAction": "却下する",
+    "projectPartDetachTitle": "プロジェクトから取引を解除しますか？",
+    "projectPartDetachDesc": "「{{label}}」をこのプロジェクトから外します。元の取引は残ります。",
+    "projectPartDeleteTitle": "予定項目を削除しますか？",
+    "projectPartDeleteDesc": "「{{label}}」を予定コストから完全に削除します。",
+    "projectPartDetachAction": "プロジェクトから解除",
+    "retirementDeleteTitle": "積立記録を削除しますか？",
+    "retirementDeleteDesc": "{{day}} の {{amount}} を削除しますか？年間上限はすぐ再計算されます。",
+    "retirementDeleteAria": "{{day}} の積立を削除",
+    "energyDeleteTitle": "給油・充電記録を削除しますか？",
+    "energyDeleteDesc": "{{day}} の記録（{{amount}}）を削除しますか？燃費・費用統計を再計算します。",
+    "energyDeleteAria": "{{day}} のエネルギー記録を削除",
+    "securitySessionRevokeTitle": "この端末をサインアウトしますか？",
+    "securitySessionRevokeDesc": "リモートセッション（{{device}}）を直ちに終了します。",
+    "securityCurrentSessionRevokeTitle": "現在の端末からサインアウトしますか？",
+    "securityCurrentSessionRevokeDesc": "このブラウザのセッションを終了し、サインイン画面へ戻ります。",
+    "securityPatRevokeTitle": "アクセストークン「{{name}}」を失効しますか？",
+    "securityPatRevokeDesc": "このトークンを使うスクリプトや MCP 連携は直ちにアクセスできなくなります。",
+    "securityInboxPatRevokeTitle": "受信箱トークン「{{name}}」を失効しますか？",
+    "securityInboxPatRevokeDesc": "このトークンを使う転送は停止します。",
+    "securityPasskeyRemoveTitle": "パスキー「{{name}}」を削除しますか？",
+    "securityPasskeyRemoveDesc": "再登録するまでこのパスキーではサインインできません。",
+    "securityTotpDisableTitle": "2 段階認証（2FA）をオフにしますか？",
+    "securityTotpDisableDesc": "6 桁コードなしでパスワードまたはパスキーのみでの保護になります。",
+    "methodArchiveTitle": "支払い方法「{{name}}」をアーカイブしますか？",
+    "methodArchiveDesc": "有効期限リマインダーが停止します。過去の取引履歴は保持されます。",
+    "methodArchiveLinkedWarning": "{{count}} 件の有効なサブスクリプションがこの方法を参照しています。支払い設定を更新してください。",
+    "methodArchiveViewSubs": "サブスクリプションを見る",
+    "methodArchiveAction": "支払い方法をアーカイブ",
+    "contractNoticeTitle": "解約通知を送信済みにしますか？",
+    "contractNoticeDesc": "「{{name}}」の解約通知を実際に送った日付を確認してください。",
+    "contractNoticeDateLabel": "通知送信日",
+    "contractNoticeAction": "送信日を記録",
+    "contractCancelConfirmTitle": "契約解約を確定しますか？",
+    "contractCancelConfirmDesc": "「{{name}}」の解約確認日を確認してください。",
+    "contractCancelConfirmDateLabel": "解約確認日",
+    "contractCancelConfirmAction": "解約を確定"
+  }
+}

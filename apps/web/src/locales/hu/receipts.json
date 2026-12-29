@@ -1,0 +1,320 @@
+{
+  "capture": {
+    "title": "Kamerás rögzítés és biztonságos dokumentumfeltöltés",
+    "subtitle": "Fotózz le egy blokkot, vagy tölts fel JPEG, PNG, WebP vagy PDF fájlt (max. 20 MiB). A képek automatikusan elfordulnak és WebP-be kódolódnak EXIF, GPS és kamera-metaadatok eltávolításával.",
+    "badgeExifStrip": "EXIF és GPS eltávolítva",
+    "badgeMaxSize": "Max. 20 MiB · 30 MP",
+    "disabledTitle": "A Blokkok és számlák modul ki van kapcsolva",
+    "disabledDescription": "Kapcsold be a Blokkok és számlák modult a Munkaterület beállításaiban blokkok és számlák rögzítéséhez vagy feltöltéséhez.",
+    "enableModuleAction": "Munkaterület beállításai",
+    "privacyWarning": {
+      "title": "Ellenőrizd az érzékeny adatokat feltöltés előtt (nincs automatikus OCR vagy AI)",
+      "body": "OCR nélkül a Tresorium nem tudja garantálni a kártyaszámok (PAN), CVV/CVC vagy más érzékeny adatok felismerését képpixelekben vagy szkennelt PDF-ekben. Takard ki az érzékeny részeket alább, vagy vesd el a fájlt feltöltés előtt.",
+      "noAutoAi": "Az AI soha nem aktiválódik automatikusan dokumentumok beolvasására vagy vizsgálatára kifejezett hozzájárulásod nélkül."
+    },
+    "stage": {
+      "title": "Fotózás vagy fájlválasztás",
+      "description": "Egykockás JPEG, PNG, WebP vagy nem megbízható PDF csatolmány. SVG, animált WebP/APNG és hamisított kiterjesztés tiltott.",
+      "emptyTitle": "Nincs kiválasztott fájl",
+      "emptyHint": "Használd a hátlapi kamerát, vagy válassz JPEG, PNG, WebP vagy PDF fájlt 20 MiB-ig. Feltöltés előtt fekete kitakaró mezőkkel fedheted el a képek érzékeny részeit.",
+      "ephemeralMemoryNote": "Az előnézetek kizárólag átmeneti RAM memóriában léteznek, és azonnal törlődnek elvetéskor, feltöltéskor, bezáráskor, munkaterület-váltáskor, kijelentkezéskor vagy offline állapotban."
+    },
+    "actions": {
+      "takePhoto": "Fotózás",
+      "chooseFile": "Fájl választása",
+      "discard": "Fájl elvetése",
+      "verifyAndUpload": "Tisztítás és ellenőrzés",
+      "verifying": "Tisztítás…",
+      "verifyAndUploadPrivate": "Feltöltés privátként",
+      "verifyAndUploadShared": "Feltöltés megosztottként"
+    },
+    "redaction": {
+      "hint": "Húzz fekete téglalapokat a lenti képre kártyaszámok, lakcímek vagy személyes adatok végleges kitakarásához feltöltés előtt.",
+      "canvasAria": "Feltöltés előtti képi kitakaró felület",
+      "countBadge": "{{count}} kitakarás",
+      "undo": "Visszavonás",
+      "clear": "Törlés"
+    },
+    "pdf": {
+      "untrustedNotice": "Nem megbízható, csak letölthető csatolmány: a Tresorium soha nem jelenít meg PDF-et beágyazva, nem futtat PDF szkripteket és nem értelmez PDF-et bankkivonatként. Vesd el a fájlt, ha érzékeny kártyaszámot tartalmaz."
+    },
+    "metadata": {
+      "title": "Dokumentum adatai",
+      "description": "Válassz dokumentumtípust és opcionális számla/bizonylat adatokat. A kártyatitkok szigorúan tiltottak.",
+      "docTypeLabel": "Dokumentumtípus",
+      "scopeLabel": "Hatókör",
+      "notesLabel": "Megjegyzés (opcionális)",
+      "notesPlaceholder": "Rövid leírás (soha ne írj be teljes kártyaszámot vagy CVV-t)"
+    },
+    "docTypes": {
+      "receipt": "Blokk (háztartási)",
+      "invoice": "Számla (B2B / VAT)",
+      "bill": "Közüzemi / Egyéb számla"
+    },
+    "scopes": {
+      "shared": "Közös (háztartás)",
+      "private": "Privát (saját)",
+      "privateHint": "Csak neked látható",
+      "sharedHint": "A háztartás tagjainak látható"
+    },
+    "b2b": {
+      "heading": "Opcionális B2B / VAT mezők",
+      "hint": "Opcionális mezőkben tárolva; háztartási blokkoknál üresen marad.",
+      "taxIdLabel": "Partner adószáma (NIP / VAT)",
+      "taxIdPlaceholder": "pl. PL5261040828",
+      "netLabel": "Nettó összeg ({{currency}})",
+      "vatLabel": "VAT összeg ({{currency}})",
+      "vatRateLabel": "VAT kulcs (%)"
+    },
+    "result": {
+      "title": "Dokumentum megtisztítva és ellenőrizve",
+      "mime": "Kimeneti MIME",
+      "size": "Tisztított méret",
+      "dimensions": "Elforgatott méret",
+      "exif": "Metaadatok",
+      "exifStrippedYes": "EXIF / GPS / ICC eltávolítva",
+      "pdfUntrusted": "Nem megbízható PDF (csak letöltés)",
+      "sha256": "SHA-256",
+      "memoryCleared": "Az eredeti előnézet és fájlpuffer törlődött a böngésző memóriájából.",
+      "openDetails": "Bizonylat megnyitása"
+    },
+    "errors": {
+      "noFile": "Előbb válassz ki vagy fotózz le egy fájlt.",
+      "empty": "A kiválasztott fájl üres.",
+      "tooLarge": "A fájl meghaladja a 20 MiB-os méretkorlátot.",
+      "unsupportedType": "Nem támogatott fájltípus. Csak egykockás JPEG, PNG, WebP és PDF engedélyezett (SVG és GIF tiltott).",
+      "spoofedType": "A fájlkiterjesztés vagy MIME típus nem egyezik a tényleges bináris fájl-aláírással.",
+      "animatedNotAllowed": "Animált PNG (APNG) és animált WebP nem engedélyezett. Tölts fel egykockás képet.",
+      "pixelLimitExceeded": "A kép meghaladja a 30 megapixeles (30 MP) biztonsági korlátot.",
+      "decodeTimeout": "A kép dekódolása túllépte a biztonsági időkorlátot.",
+      "decodeFailed": "A képet nem sikerült biztonságosan dekódolni, lehetséges, hogy sérült.",
+      "invalidPdf": "A PDF fájl sérültnek vagy csonkoltnak tűnik.",
+      "cardSecretForbidden": "Teljes kártyaszám (PAN), CVV/CVC és PIN szigorúan tilos fájlnévben, adószámban és megjegyzésben.",
+      "invalidB2bAmount": "Adj meg érvényes pénzösszeget a pénznem pontosságával.",
+      "invalidVatRate": "Adj meg érvényes VAT kulcsot 0 és 100% között (legfeljebb 2 tizedesjegy).",
+      "moduleDisabled": "Előbb kapcsold be a Blokkok és számlák modult a Munkaterület beállításaiban.",
+      "forbidden": "A szerepköröd vagy tokened nem jogosult blokkok feltöltésére (write:receipts szükséges).",
+      "generic": "A dokumentum ellenőrzése sikertelen. Próbáld újra."
+    },
+    "privacyShortNote": "Helyben feldolgozva a szervereden; az EXIF/GPS adatok törlődnek."
+  },
+  "receipt": {
+    "untitled": "Névtelen dokumentum",
+    "subtitle": "Párosítsd ezt a blokkot vagy számlát könyvelt tranzakciókhoz, szerkeszd az N:M allokációkat, és bontsd tételekre a számlaegyenlegek újbóli terhelése nélkül.",
+    "backToCapture": "Vissza a rögzítéshez",
+    "readOnlyBadge": "Csak olvasható",
+    "moduleDisabledReadonly": "A Blokkok és számlák modul jelenleg ki van kapcsolva. A meglévő dokumentumokat megtekintheted és letöltheted, de a szerkesztés zárolva van.",
+    "errorTitle": "Nem sikerült betölteni a dokumentumot",
+    "errorDescription": "A dokumentumot törölték, vagy olyan hatókörbe tartozik, amelyhez nincs hozzáférésed.",
+    "actions": {
+      "download": "Ellenőrzött fájl letöltése",
+      "downloading": "Ellenőrzés és letöltés…",
+      "saveMetadata": "Metaadatok mentése",
+      "runAiOcr": "AI OCR vázlat futtatása",
+      "runningAiOcr": "AI vázlat készítése…",
+      "viewSuggestions": "AI javaslatok",
+      "openAiSettings": "AI és hozzájárulás"
+    },
+    "metadata": {
+      "title": "Metaadatok és garanciák",
+      "description": "Szerkeszd a kereskedőt, dátumot, végösszeget, garanciákat és megjegyzéseket. A teljes szöveges keresőindex mentéskor azonnal frissül.",
+      "vendorLabel": "Kereskedő / Eladó",
+      "vendorPlaceholder": "pl. Élelmiszerbolt, Műszaki áruház",
+      "dateLabel": "Dokumentum dátuma",
+      "totalLabel": "Dokumentum végösszege",
+      "currencyLabel": "Pénznem",
+      "warrantyHeading": "Garancia és kellékszavatosság dátumai",
+      "warrantyUntilLabel": "Gyártói garancia eddig",
+      "statutoryWarrantyLabel": "Kellékszavatosság eddig"
+    },
+    "matching": {
+      "title": "Tranzakciópárosítás és kapcsolatok",
+      "description": "A jelöltek pontos összegre és pénznemre egyeznek, dátumtávolság szerint rangsorolva. Semmi sem kapcsolódik össze jóváhagyásod nélkül.",
+      "suggestionsHeading": "Rangsorolt jelöltek",
+      "noAutoLinkBadge": "Nulla automatikus kapcsolás",
+      "noCandidates": "Nem található egyező könyvelt tranzakció ±7 napon belül erre az összegre és pénznemre.",
+      "unnamedTx": "Névtelen tranzakció",
+      "sameDay": "Azonos nap",
+      "dayDistance": "±{{days}}n",
+      "remainingHint": "Felosztatlan: {{amount}}",
+      "confirmLink": "Kapcsolás jóváhagyása",
+      "linkedBadge": "Kapcsolva",
+      "createNewTx": "Új tranzakció"
+    },
+    "createTx": {
+      "title": "Új kiadási tranzakció létrehozása és kapcsolása",
+      "expenseAmountLabel": "Kiadás összege",
+      "submit": "Könyvelés és kapcsolás"
+    },
+    "links": {
+      "heading": "Kapcsolt tranzakciók (N:M allokáció)",
+      "allocatedTotal": "Allokálva: {{amount}}",
+      "empty": "Még nincs kapcsolt tranzakció. Hagyd jóvá egy rangsorolt javaslatot, válassz meglévő tranzakciót, vagy hozz létre újat.",
+      "allocatedLabel": "Allokált összeg",
+      "remove": "Kapcsolat törlése",
+      "addExistingLabel": "Azonos hatókörű tranzakció választása",
+      "addExistingPlaceholder": "Válassz kapcsolandó tranzakciót…",
+      "addButton": "Kapcsolás",
+      "saveAtomic": "Kapcsolatok atomi mentése",
+      "noRedebitNote": "A kapcsolatok szerkesztése vagy cseréje egyetlen atomi adatbázis-tranzakcióban fut, és soha nem módosítja a számlaegyenlegeket."
+    },
+    "items": {
+      "title": "Kézi blokktételek és megosztás",
+      "description": "Add meg kézzel a tételeket, kedvezményeket és kategóriákat. A teljes nettó összeg szigorúan ellenőrzött a kapcsolt tranzakcióra való alkalmazás előtt.",
+      "netSumBadge": "Tételek nettó: {{amount}}",
+      "balancedBadge": "Pontos egyezés",
+      "mismatchBadge": "Eltérés: {{delta}}",
+      "empty": "Még nincs tételsor. Adj hozzá tételeket alább a részletes vásárlások, kedvezmények és kategóriabontások követéséhez.",
+      "colLabel": "Tétel neve",
+      "labelPlaceholder": "pl. Kovászos kenyér",
+      "colQty": "Menny.",
+      "colGross": "Bruttó",
+      "colDiscount": "Kedvezmény",
+      "notesPlaceholder": "Opcionális megjegyzés",
+      "removeRow": "Sor eltávolítása",
+      "addRow": "Tétel hozzáadása",
+      "saveItems": "Tételek mentése",
+      "applySplits": "Tételek alkalmazása bontásként",
+      "splitInvariantNote": "A blokktételek alkalmazása az M1-11 split() révén frissíti a tranzakció kategóriabontását a számlaegyenlegek újbóli terhelése nélkül.",
+      "moreFields": "Kedvezmény / eszköz / jegyzetek",
+      "hideMoreFields": "Extra mezők elrejtése"
+    },
+    "toasts": {
+      "metadataSaved": "Dokumentum metaadatai és keresőindexe mentve.",
+      "linksSaved": "Tranzakciókapcsolatok atomi módon frissítve.",
+      "transactionCreated": "Új tranzakció könyvelve és összekapcsolva.",
+      "itemsSaved": "Blokktételek elmentve.",
+      "splitsApplied": "{{count}} bontási sor alkalmazva a kapcsolt tranzakcióra.",
+      "aiDraftCreated": "AI OCR vázlat létrehozva — vizsgáld át és hagyd jóvá az AI javaslatoknál, mielőtt bármi elmentődne."
+    },
+    "errors": {
+      "itemsSumMismatch": "A blokktételek összege nem egyezik a dokumentum vagy a kapcsolt tranzakció végösszegével (422).",
+      "itemsEmpty": "Adj hozzá legalább egy tételsort a bontás alkalmazása előtt.",
+      "notLinked": "Kapcsold a dokumentumot egy könyvelt tranzakcióhoz a bontás alkalmazása előtt.",
+      "multipleLinks": "A dokumentum több tranzakcióhoz kapcsolódik; a tételbontás alkalmazásához 1:1 teljes kapcsolat szükséges.",
+      "categoryRequired": "Rendelj kategóriát minden blokktételhez a bontás alkalmazása előtt.",
+      "exceedsTransaction": "Az allokált kapcsolatok meghaladnák a tranzakció végösszegét.",
+      "exceedsDocument": "Az allokált kapcsolatok meghaladnák a dokumentum végösszegét.",
+      "scopeMismatch": "A dokumentumnak, számlának, kategóriának és tranzakciónak pontosan azonos hatókörbe kell tartoznia.",
+      "currencyMismatch": "A dokumentum pénznemének egyeznie kell a kapcsolt tranzakció vagy számla pénznemével.",
+      "transferForbidden": "Belső átvezetési tranzakciók nem kapcsolhatók blokkokhoz vagy számlákhoz.",
+      "cardSecretForbidden": "Teljes kártyaszám (PAN), CVV/CVC és PIN megadása szigorúan tilos.",
+      "moduleDisabled": "Kapcsold be a Blokkok és számlák modult a Munkaterület beállításaiban a módosításhoz.",
+      "accountRequired": "Válassz aktív számlát a dokumentum hatókörében.",
+      "itemLabelRequired": "Minden blokktételnek nem üres megnevezéssel kell rendelkeznie.",
+      "invalidAmount": "Adj meg érvényes tizedes összeget a pénznem pontosságával.",
+      "downloadFailed": "Nem sikerült ellenőrizni és letölteni a titkosított dokumentumot.",
+      "forbidden": "A munkaterületi szerepköröd nem engedi a blokkok módosítását.",
+      "aiConsentRequired": "Az AI blokk-OCR ki van kapcsolva. Engedélyezd előbb az AI és hozzájárulás beállításainál a blokk-OCR hozzájárulást és a szolgáltatót.",
+      "aiLocalUnavailable": "A helyi üzemeltetői AI motor nem elérhető, vagy nem kompatibilis a szigorú Responses OCR-rel.",
+      "aiExtractionInvalid": "Az AI válasz elbukott a szigorú séma- vagy biztonsági ellenőrzésen. Nulla módosítás történt.",
+      "itemInBasketError": "Ez a blokktétel szerepel a személyes inflációs kosaradban. Törlés előtt távolítsd el a kosárból.",
+      "resourceInUse": "Ez a blokktétel jelenleg használatban van és nem távolítható el.",
+      "generic": "A művelet sikertelen. Ellenőrizd az adatokat és próbáld újra."
+    },
+    "unsavedBadge": "Nem mentett módosítások",
+    "backToArchive": "Vissza az Archívumba",
+    "tabs": {
+      "summary": "Összefoglaló és kapcsolatok",
+      "items": "Tételek ({{count}})",
+      "metadata": "Metaadatok és garancia"
+    },
+    "summaryKpi": {
+      "total": "Bizonylat összege",
+      "date": "Kiállítás dátuma",
+      "links": "Kapcsolt tranzakciók",
+      "items": "Tételek",
+      "unset": "Nincs megadva",
+      "itemsSum": "Tételek összege:"
+    },
+    "dirtyNavDialog": {
+      "title": "Elveti a nem mentett módosításokat?",
+      "description": "Nem mentett módosításai vannak ebben a dokumentumban. Ha most elhagyja az oldalt, a nem mentett adatok elvesznek.",
+      "stay": "Maradás az oldalon",
+      "discard": "Elvetés és továbblépés"
+    }
+  },
+  "archive": {
+    "title": "Dokumentumarchívum és garanciák",
+    "subtitle": "Teljes szöveges keresés a látható kereskedők, blokktételek, megjegyzések és adószámok között. Privát dokumentumok és darabszámok soha nem szivárognak tagok között.",
+    "readOnlyBadge": "Csak olvasható",
+    "moduleDisabledReadonly": "A Blokkok és számlák modul jelenleg ki van kapcsolva. A meglévő dokumentumokat keresheted, megtekintheted és letöltheted, a riasztási műveletek viszont zároltak.",
+    "enableModuleAction": "Munkaterület beállításai",
+    "errorTitle": "Nem sikerült betölteni a dokumentumarchívumot",
+    "errorDescription": "A szerver nem adta vissza az archívum találatait. Próbáld újra.",
+    "actions": {
+      "captureNew": "Rögzítés vagy feltöltés",
+      "openDocument": "Részletek",
+      "download": "Letöltés"
+    },
+    "alerts": {
+      "title": "Garancia és kellékszavatossági emlékeztetők",
+      "description": "Automatikus 30 és 7 napos emlékeztetők a gyártói garancia és kellékszavatosság dátumaihoz. Minden hivatkozás a jogosult dokumentumnézetet nyitja meg.",
+      "checkNow": "Garanciariasztások ellenőrzése",
+      "showAcknowledged": "Nyugtázottak",
+      "hideAcknowledged": "Nyugtázottak elrejtése",
+      "loading": "Garanciariasztások betöltése…",
+      "empty": "Nincs aktív 30 vagy 7 napos garancia-emlékeztető ebben a nézetben.",
+      "windowBadge": "{{days}} napos ablak",
+      "acknowledgedBadge": "Nyugtázva",
+      "acknowledge": "Nyugtázás",
+      "acknowledgedToast": "Garancia-emlékeztető nyugtázva.",
+      "evaluatedToast": "Garancia-emlékeztetők frissítve ({{count}} új).",
+      "compactEmptyTitle": "Nincs közelgő garancia-emlékeztető",
+      "expandToggle": "Részletek",
+      "collapseToggle": "Elrejtés"
+    },
+    "warranty": {
+      "kind": {
+        "warranty": "Garancia",
+        "statutory": "Kellékszavatosság"
+      },
+      "today": "Ma jár le",
+      "inDays": "{{count}} nap múlva",
+      "expiredDaysAgo": "{{count}} napja lejárt",
+      "warrantyDateBadge": "Garancia: {{date}} ({{remaining}})",
+      "statutoryDateBadge": "Szavatosság: {{date}} ({{remaining}})"
+    },
+    "search": {
+      "title": "Keresés az archívumban",
+      "description": "Keress kereskedőnevekre, kézi blokktételekre, megjegyzésekre, fájlnevekre és adószámokra szigorúan az aktív hatókör nézetben.",
+      "label": "Dokumentumok keresése",
+      "placeholder": "Kereskedő, tétel, megjegyzés vagy adószám…",
+      "submit": "Keresés",
+      "clear": "Törlés"
+    },
+    "filters": {
+      "docTypeLabel": "Dokumentumtípus",
+      "docTypeAll": "Minden típus",
+      "warrantyLabel": "Garancia állapota",
+      "warrantyAll": "Minden garanciaállapot",
+      "warrantyActive": "Aktív ({{count}})",
+      "warrantyExpiring30": "30 napon belül lejár ({{count}})",
+      "warrantyExpiring7": "7 napon belül lejár ({{count}})",
+      "warrantyExpired": "Lejárt ({{count}})",
+      "fromLabel": "Dátumtól",
+      "toLabel": "Dátumig",
+      "reset": "Szűrők alaphelyzetbe"
+    },
+    "results": {
+      "heading": "Dokumentumok ({{count}})",
+      "queryActive": "Keresés: „{{query}}”",
+      "emptyTitle": "Még nincs dokumentum ebben a nézetben",
+      "emptyDescription": "Fotózz le vagy tölts fel egy blokkot vagy számlát a kereshető titkosított archívum felépítéséhez.",
+      "noMatchTitle": "Nincs egyező dokumentum",
+      "noMatchDescription": "Módosítsd a keresőkifejezést, dokumentumtípust, garanciaszűrőt vagy dátumtartományt.",
+      "dateLabel": "Dátum: {{date}}",
+      "taxIdLabel": "Adószám: {{taxId}}",
+      "itemsCount": "{{count}} tétel",
+      "activeAlertsBadge": "{{count}} riasztás",
+      "limitNotice": "Az első {{shown}} dokumentum látható a(z) {{total}} közül. Szűkítsd a keresést vagy a dátumot."
+    },
+    "errors": {
+      "invalidDateRange": "A záró dátum nem lehet korábbi a kezdő dátumnál.",
+      "moduleDisabled": "Kapcsold be a Blokkok és számlák modult a Munkaterület beállításaiban a garanciariasztások frissítéséhez.",
+      "forbidden": "A munkaterületi szerepköröd nem engedi a garanciariasztások módosítását.",
+      "downloadFailed": "Nem sikerült ellenőrizni és letölteni a titkosított dokumentumot.",
+      "generic": "Az archívumművelet sikertelen. Próbáld újra."
+    }
+  }
+}

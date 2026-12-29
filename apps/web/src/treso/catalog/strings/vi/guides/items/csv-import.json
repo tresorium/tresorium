@@ -1,0 +1,56 @@
+{
+  "title": "Nhập sao kê CSV an toàn",
+  "badge": "Nội bộ không dùng AI · Xem trước khi lưu",
+  "summary": "Nhập giao dịch ngân hàng không lo trùng lặp. Tresorium luôn dựng bản xem trước đầy đủ, kiểm tra ngày và số tiền, đồng thời báo rõ xung đột trước khi dữ liệu chạm vào sổ cái.",
+  "steps": {
+    "select_file": {
+      "title": "Chọn tài khoản đích và tệp CSV",
+      "body": "Chọn chính xác một tài khoản trong phạm vi mong muốn (Của tôi hoặc Chung) rồi tải lên tệp sao kê CSV xuất từ ngân hàng (hỗ trợ UTF-8 hoặc Windows-1250)."
+    },
+    "mapping": {
+      "title": "Kiểm tra ánh xạ cột và dấu phân cách",
+      "body": "Xác nhận các cột ngày, số tiền, loại tiền tệ và đối tác khớp với bố cục sao kê của bạn. Xem mẫu bố cục tối giản ngay bên dưới."
+    },
+    "preview": {
+      "title": "Chạy bản xem trước trước khi nhập",
+      "body": "Nhấn Xem trước — chưa có gì được ghi vào sổ cái ở bước này. Hãy rà soát các dòng mới, dòng nghi trùng lặp và những dòng bị lỗi định dạng."
+    },
+    "conflicts": {
+      "title": "Xử lý xung đột và các dòng không hợp lệ",
+      "body": "Với từng dòng nghi trùng được đánh dấu, chọn Bỏ qua hoặc Vẫn nhập. Sửa các dòng sai ngày hay số tiền trong tệp gốc hoặc để nguyên trạng thái loại trừ."
+    },
+    "verify": {
+      "title": "Xác nhận nhập lô và đối chiếu số dư",
+      "body": "Sau khi lưu, so sánh số dư tính được với sao kê ngân hàng. Nếu chưa nhập lịch sử trước đó, hãy đặt số dư đầu kỳ trên màn hình Tài khoản."
+    }
+  },
+  "copyBoxes": {
+    "csv_sample": {
+      "label": "Mẫu bố cục CSV tối giản",
+      "hint": "Dùng hàng tiêu đề này nếu bạn tự chuẩn bị bảng tính trước khi tải lên.",
+      "content": "date,amount,currency,payee,title\n2026-12-10,-42.50,PLN,Tiệm bánh,Bánh mì\n2026-12-11,4500.00,PLN,Công ty,Lương"
+    }
+  },
+  "conditionalWarnings": {
+    "conflicts": {
+      "title": "Phát hiện bản ghi có khả năng trùng lặp trong bản xem trước",
+      "body": "Một số dòng khớp với giao dịch đã tồn tại trong sổ cái. Hãy rà soát các xung đột trước khi lưu để chi tiêu không bị tính hai lần."
+    },
+    "invalid_rows": {
+      "title": "Một số dòng chứa lỗi định dạng",
+      "body": "Kiểm tra dấu thập phân, định dạng ngày YYYY-MM-DD và mã tiền tệ ở các dòng được tô sáng — bản ghi không hợp lệ sẽ không bao giờ bị nhập âm thầm."
+    }
+  },
+  "caveat": "Nhập CSV không bao giờ sửa các giao dịch đã có nếu thiếu phê duyệt của bạn và luôn ghi đúng trong phạm vi của tài khoản đã chọn.",
+  "primaryCtaLabel": "Đi tới xem trước nhập sao kê",
+  "keywords": [
+    "csv",
+    "nhập sao kê",
+    "sao kê",
+    "ngân hàng",
+    "trùng lặp",
+    "xung đột",
+    "ánh xạ cột",
+    "cột dữ liệu"
+  ]
+}

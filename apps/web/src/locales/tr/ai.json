@@ -1,0 +1,978 @@
+{
+  "aiSettings": {
+    "title": "AI aktarımı ve isteğe bağlı onay",
+    "subtitle": "Yapay zekâ varsayılan olarak kapalıdır. Kendi anahtarınızı veya yerel Ollama'yı 3 basit adımda bağlayın, görevleri seçin ya da tek tıkla her şeyi kapatın.",
+    "errorTitle": "AI ayarları yüklenemedi",
+    "errorDescription": "Sunucu özel AI onay yapılandırmanızı döndürmedi. Lütfen tekrar deneyin.",
+    "viewerReadOnlyBadge": "Salt okunur görüntüleyici",
+    "viewerReadOnlyNotice": "Çalışma alanı rolünüz salt okunurdur. Görüntüleyiciler AI gizlilik bildirimlerini inceleyebilir ancak AI aktarımını etkinleştiremez veya API anahtarı saklayamaz.",
+    "status": {
+      "disabled": "Kapalı · Sıfır dış trafik",
+      "cloudByok": "Bulut BYOK etkin",
+      "localOperator": "Yerel operatör motoru etkin"
+    },
+    "disclosure": {
+      "recipientTitle": "Veri alıcısı / sunucu",
+      "recipientNone": "Yok (AI kapalı)",
+      "recipientRemoteHint": "Yalnızca bu sağlayıcıya şifreli doğrudan HTTPS bağlantısı.",
+      "recipientLocalHint": "Yalnızca sunucu operatörü tarafından yapılandırılır. Bulut BYOK anahtarınız yerel motora asla iletilmez.",
+      "recipientDisabledHint": "Kapalıyken hiçbir DNS sorgusu veya dış AI isteği yapılmaz.",
+      "transmissionTitle": "Aktarım kapsamı",
+      "activePurposesCount": "4 amaçtan {{count}} tanesi onaylı",
+      "transmissionZeroByDefault": "Aşağıda hem aktarım modu hem de ilgili görev onayı açıkça etkinleştirilmedikçe Tresorium'dan hiçbir veri çıkmaz.",
+      "costTitle": "Sağlayıcı maliyet politikası",
+      "costCloudByok": "Bulut BYOK kendi API anahtarınızı kullanır ve seçtiğiniz AI sağlayıcısı tarafından belirteç fiyatlandırmasına göre doğrudan faturalandırılır.",
+      "costLocalOperator": "Yerel operatör motoru, bulut sağlayıcı API ücreti olmadan sunucu operatörünüzün yapılandırdığı altyapıda çalışır.",
+      "previewDraftLabel": "Taslak önizlemesi (kaydedilmedi)",
+      "savedActiveLabel": "Kayıtlı etkin yapılandırma",
+      "currentlySavedSummary": "Şu an kayıtlı: {{status}} · sunucu: {{host}} · onaylar: {{count}}"
+    },
+    "consents": {
+      "heading": "Amaç bazlı isteğe bağlı onay",
+      "description": "Her amaç varsayılan olarak kapalıdır ve yalnızca özel kullanıcı hesabınıza bağlıdır. Yalnızca açıkça istediğiniz görevleri etkinleştirin.",
+      "lastUpdated": "Onay tercihleri son güncelleme: {{date}}",
+      "receiptOcr": {
+        "title": "Fiş ve fatura OCR taslakları",
+        "scope": "İncelemeniz için taslak işyeri, tarih, toplam ve satır kalemleri çıkarmak üzere yalnızca seçilen temizlenmiş fiş veya fatura dosyasını iletir."
+      },
+      "categorySuggestions": {
+        "title": "Kategori önerileri",
+        "scope": "Taslak kategori önermek için yalnızca temizlenmiş alıcı, başlık, tutar ve kategori listenizi iletir. Kart numaraları ve kimlik bilgileri asla gönderilmez."
+      },
+      "bankPdfPreview": {
+        "title": "Banka PDF ekstresi önizlemesi",
+        "scope": "Manuel içe aktarmadan önce düzenlenebilir taslak önizleme üretmek için seçilen PDF ekstre dosyasının tamamını iletir."
+      },
+      "assistant": {
+        "title": "Finansal AI asistan",
+        "scope": "Soruları yanıtlamak veya süreli taslak teklifler oluşturmak için yalnızca açık isteminizi ve kapsam içindeki minimal ölçütleri iletir."
+      }
+    },
+    "provider": {
+      "heading": "Sağlayıcı ve BYOK anahtar kasası",
+      "description": "Sıfır dış AI trafiği, kendi HTTPS BYOK sağlayıcınız veya operatör tarafından yapılandırılmış yerel motor arasında seçim yapın.",
+      "modeLabel": "Aktarım modu",
+      "modes": {
+        "disabled": "Kapalı — sıfır dış AI trafiği",
+        "cloudByok": "Bulut BYOK — kendi HTTPS sağlayıcınız ve API anahtarınız",
+        "localOperatorAvailable": "Yerel operatör motoru ({{host}})",
+        "localOperatorUnavailable": "Yerel operatör motoru (sunucu operatörü tarafından yapılandırılmamış)"
+      },
+      "localOperatorNotice": "Yerel AI motoru adresleri yalnızca sunucu operatörü (TRESORIUM_LOCAL_AI_ORIGIN) tarafından yapılandırılır ve son kullanıcılar tarafından girilemez.",
+      "cloudProviderLabel": "Bulut sağlayıcı biçimi",
+      "cloudProviders": {
+        "openai": "OpenAI (https://api.openai.com/v1)",
+        "openaiCompatible": "OpenAI uyumlu HTTPS sunucusu"
+      },
+      "modelLabel": "Uzak model adı",
+      "modelPlaceholder": "örn. gpt-4.1-mini",
+      "baseUrlLabel": "Uzak HTTPS temel URL",
+      "baseUrlHint": "Yalnızca HTTPS, 443 numaralı bağlantı noktasında herkese açık DNS ana bilgisayar adı; ham IP adresi, URL içinde kimlik bilgisi ve yönlendirme kabul edilmez.",
+      "apiKeyLabel": "API anahtarınız",
+      "apiKeyStored": "Anahtar mühürlü ({{hint}})",
+      "apiKeyNotSet": "Kayıtlı anahtar yok",
+      "apiKeyPlaceholder": "Sağlayıcı API anahtarınızı yapıştırın…",
+      "apiKeyReplacePlaceholder": "Mühürlü anahtarı yenilemek için yeni bir anahtar girin…",
+      "removeKey": "Anahtarı kaldır",
+      "removingKey": "Kaldırılıyor…",
+      "apiKeySecurityHint": "Anahtarınız özel kapsam DEK anahtarınız altında AES-256-GCM ile şifrelenir, API yanıtlarında veya dışa aktarımlarda asla döndürülmez ve kaydedildikten hemen sonra tarayıcı belleğinden silinir.",
+      "localConfiguredTitle": "Operatör yerel motoru hazır: {{host}}",
+      "localUnconfiguredTitle": "Yerel operatör motoru yapılandırılmamış",
+      "localNoCloudKeyHint": "Tresorium yerel operatör motorunu çağırırken tüm bulut Authorization başlıklarını temizler.",
+      "localModelLabel": "Yerel model adı",
+      "localModelPlaceholder": "örn. llama3.2-vision"
+    },
+    "actions": {
+      "save": "AI ayarlarını kaydet",
+      "discardDraft": "Taslağı sil"
+    },
+    "revoke": {
+      "heading": "Tüm AI onaylarını geri çek",
+      "description": "Tek tıkla dört AI amacının tamamını anında kapatın ve AI aktarımını devre dışı bırakın.",
+      "wipeKeyLabel": "Kayıtlı BYOK API anahtarımı da kalıcı olarak sil",
+      "guarantee": "Anında geçerli olur — geri çekme sonrasında hiçbir dış AI isteğine izin verilmez.",
+      "button": "Tüm AI onaylarını geri çek",
+      "revoking": "Geri çekiliyor…"
+    },
+    "notices": {
+      "saved": "AI ayarları ve özel onay tercihleri kaydedildi.",
+      "keyRemoved": "Mühürlü BYOK API anahtarı kalıcı olarak silindi.",
+      "consentRevoked": "Tüm AI onayları geri çekildi ve AI aktarımı kapatıldı."
+    },
+    "errors": {
+      "urlForbidden": "Uzak temel URL, 443 bağlantı noktasında kimlik bilgisi, IP adresi veya yerel adres içermeyen geçerli bir herkese açık HTTPS ana bilgisayar adı olmalıdır.",
+      "localUnconfigured": "Sunucu operatörü bu örnekte yerel bir AI motoru yapılandırmamış.",
+      "cardSecretForbidden": "Ayar alanlarında kart numaraları (PAN), CVV/CVC veya PIN değerleri kesinlikle yasaktır.",
+      "revisionConflict": "Ayarlarınız başka bir sekmede değişti. Yenileyip tekrar deneyin.",
+      "forbidden": "Çalışma alanı rolünüz AI ayarlarını değiştirmeye izin vermiyor.",
+      "keyTooShort": "BYOK API anahtarı en az 8 karakter uzunluğunda olmalıdır.",
+      "generic": "AI ayarları güncellenemedi. Lütfen tekrar deneyin.",
+      "keyRotationRequired": "Başka bir sağlayıcıya veya sunucuya geçiş aynı kayıtta yeni bir API anahtarı girilmesini gerektirir.",
+      "capabilityUnsupported": "Etkin sağlayıcı veya bağlantı biçimi bu belge türünü (ör. tam PDF banka ekstreleri) desteklemiyor."
+    },
+    "steps": {
+      "step1Title": "Adım 1 · Yapay zekâ sağlayıcınızı seçin",
+      "step1Desc": "Tresorium yapay zekâ olmadan da tamamen çalışır. Kendi anahtarınızla bulut sağlayıcı, yerel Ollama seçin veya kapalı bırakın.",
+      "step2Title": "Adım 2 · Anahtar, model ve bağlantı",
+      "step2Desc": "API anahtarınızı girin ve bir model seçin. Anahtarınız güvenle saklanır ve bir daha gösterilmez.",
+      "step3Title": "Adım 3 · Yapay zekânın nelere yardım edebileceğini seçin",
+      "step3Desc": "Her görevin ayrı izni vardır. Yapay zekâ her zaman önce onayınız için taslak oluşturur.",
+      "step2LocalTitle": "2. Yerel motor durumu (bulut anahtarı gerekmez)",
+      "step2LocalDesc": "Bu mod yönetici tarafından kurulan yerel operatörü kullanır — harici API anahtarı gerekmez."
+    },
+    "cards": {
+      "disabledTitle": "AI kapalı",
+      "disabledDesc": "Dışa aktarım yok. Tresorium tamamen yapay zekâsız kalır.",
+      "anthropicTitle": "Anthropic Claude",
+      "anthropicDesc": "Güçlü finansal analiz, fiş OCR ve tam PDF ekstre önizlemesi.",
+      "openaiTitle": "OpenAI ChatGPT",
+      "openaiDesc": "Hızlı asistan, fiş okuma ve PDF banka ekstresi önizlemesi.",
+      "geminiTitle": "Google Gemini",
+      "geminiDesc": "Fiş OCR ve yerleşik PDF desteğiyle hızlı, ekonomik model.",
+      "openaiCompatibleTitle": "OpenRouter / özel sunucu",
+      "openaiCompatibleDesc": "OpenRouter, Groq veya Mistral gibi uyumlu herhangi bir HTTPS sunucusu.",
+      "localOperatorTitle": "Yerel Ollama",
+      "localOperatorDesc": "Yöneticinizin kurduğu özel motor, token ücreti yok.",
+      "selectedBadge": "Seçili",
+      "pinnedHostBadge": "Resmi adres: {{host}}",
+      "unavailableBadge": "Yapılandırılmamış",
+      "pdfSupportedTag": "Fiş + PDF",
+      "imageOnlyTag": "Fiş (görsel)"
+    },
+    "protocol": {
+      "label": "Bağlantı biçimi",
+      "chatCompletions": "Standart sohbet (OpenRouter / Groq / Mistral)",
+      "responses": "OpenAI Responses (PDF ekstrelerini de destekler)",
+      "hint": "OpenRouter gibi çoğu sağlayıcı standart sohbet biçimini kullanır.",
+      "suggestedModels": "Önerilen modeller:"
+    },
+    "recipientChange": {
+      "title": "Yapay zekâ veri alıcısını değiştiriyorsunuz",
+      "description": "{{from}} sağlayıcısından {{to}} sağlayıcısına geçiyorsunuz. Güvenlik için yeni sağlayıcıya ait yeni bir API anahtarı yapıştırın ve onaylayın.",
+      "confirmLabel": "Seçili görevlerin bu yeni anahtarla {{host}} adresine gönderilmesini onaylıyorum",
+      "freshKeyRequiredHint": "Değişikliği kaydetmek için yukarıya {{host}} için yeni bir API anahtarı yapıştırın."
+    },
+    "capabilities": {
+      "bankPdfUnsupportedBadge": "Bu biçimde desteklenmiyor",
+      "bankPdfUnsupportedNote": "Bu bağlantı biçimi asistanı, kategori önerilerini ve fiş görsellerini destekler ancak tam PDF ekstreleri okumaz. PDF için Anthropic Claude, OpenAI veya Google Gemini seçin."
+    },
+    "disabledCardHint": "Yapay zekâ şu anda kapalı. Etkinleştirmek için Adım 1'de sağlayıcı seçin veya kapalı kalmak için kaydedin.",
+    "techNote": {
+      "summary": "Güvenlik ve gizlilik teknik ayrıntıları",
+      "encryption": "API anahtarınız özel kasa anahtarınızla AES-256-GCM ile şifrelenir, yedeklere ve günlüklere dahil edilmez ve kaydettikten hemen sonra tarayıcı belleğinden silinir.",
+      "network": "Bulut istekleri yalnızca 443 numaralı bağlantı noktasında sabitlenmiş DNS, TLS/SNI doğrulaması, özel IP ve yönlendirme engeli ile proxy olmadan HTTPS kullanır."
+    },
+    "unsavedBannerTitle": "Kaydedilmemiş taslak değişiklikler var",
+    "unsavedBannerDesc": "Kaydet’e tıklayana kadar etkin yapılandırma değişmez."
+  },
+  "suggestions": {
+    "title": "AI önerileri ve inceleme kuyruğu",
+    "subtitle": "Her AI çıkarımı siz inceleyip düzenleyerek açıkça onaylayana kadar bekleyen taslak olarak kalır. Deterministik M1 kuralları her zaman sıfır AI çağrısıyla önce çalışır.",
+    "humanInLoopBadge": "AI taslağı · insan onayı gerekir",
+    "readOnlyBadge": "Salt okunur",
+    "errorTitle": "AI önerileri yüklenemedi",
+    "errorDescription": "Lütfen çalışma alanınızın AI öneri kuyruğunu yeniden yüklemeyi deneyin.",
+    "emptyTitle": "Bu filtrelere uyan AI taslağı yok",
+    "emptyDescription": "Özel AI onayınız açıkken bir fişten isteğe bağlı AI OCR taslağı çalıştırın veya kategori önerisi isteyin.",
+    "modulePartialNotice": "Bir veya daha fazla isteğe bağlı modül (Fiş ve faturalar veya AI asistan) kapalı. Taslakları inceleyebilirsiniz ancak kapalı modüller için onaylama kilitlidir.",
+    "untitledReceipt": "Fiş OCR taslağı",
+    "bankPdfTitle": "Banka PDF ekstresi önizlemesi ({{count}} satır)",
+    "expiresAt": "Bitiş: {{date}}",
+    "optInBanner": {
+      "offTitle": "AI önerileri varsayılan olarak kapalıdır (sıfır dış trafik)",
+      "offDescription": "Tresorium AI olmadan %100 çalışır. Taslak üretmek için amaç bazlı isteğe bağlı onayı etkinleştirin ve BYOK sağlayıcınızı ya da yerel operatör motorunu yapılandırın.",
+      "configureCta": "AI ve izinleri yapılandır",
+      "activeLabel": "Özel AI onayı:",
+      "on": "AÇIK",
+      "off": "KAPALI",
+      "partialOffTitle": "Otomatik belge ve kategori önerileri kapalı",
+      "partialOffDescription": "AI Sohbet etkin kalır; fiş OCR, kategori önerileri ve PDF ekstre önizlemeleri için izinler kapalıdır. Bu kuyrukta taslak oluşturmak için AI ayarlarından istediğiniz izinleri etkinleştirin."
+    },
+    "badges": {
+      "aiDraftRequiresApproval": "AI önerisi (taslak — onay gerekir)"
+    },
+    "kinds": {
+      "receipt_ocr": "Fiş OCR",
+      "category_suggestion": "Kategori önerisi",
+      "bank_pdf_preview": "Banka PDF önizlemesi"
+    },
+    "kindDescriptions": {
+      "receipt_ocr": "Belgeye kaydetmeden önce işyerini, tarihi, toplamı ve kalemleri düzenleyin. Hiçbir şey otomatik bağlanmaz veya işlenmez.",
+      "category_suggestion": "Yalnızca deterministik bir kural eşleşmediğinde önerilir. Onaylamadan önce aynı kapsamdaki bir kategoriyi seçin veya onaylayın.",
+      "bank_pdf_preview": "PDF banka ekstresinden çıkarılan düzenlenebilir önizleme satırları. Onaylama yalnızca önizleme satırlarını doğrular; işlemleri asla otomatik kaydetmez."
+    },
+    "statuses": {
+      "pending": "İnceleme bekliyor",
+      "approved": "Onaylandı",
+      "rejected": "Reddedildi",
+      "expired": "Süresi doldu"
+    },
+    "providers": {
+      "cloud_byok": "Bulut BYOK",
+      "local_operator": "Yerel operatör"
+    },
+    "filters": {
+      "statusLabel": "Taslak durumu",
+      "allStatuses": "Tüm durumlar",
+      "kindLabel": "Öneri türü",
+      "allKinds": "Tüm türler",
+      "documentScoped": "Belgeye göre filtrelendi",
+      "clearDocument": "Tüm belgeleri göster"
+    },
+    "receipt": {
+      "vendorLabel": "İşyeri / Satıcı",
+      "vendorPlaceholder": "örn. Eczane, Market",
+      "dayLabel": "Fiş tarihi",
+      "totalLabel": "Toplam tutar",
+      "currencyLabel": "Para birimi",
+      "itemsHeading": "Çıkarılan satır kalemleri ({{count}})",
+      "addItem": "Kalem ekle",
+      "noItems": "Satır kalemi çıkarılmadı. Yalnızca üst verileri onaylayabilir veya kalemleri manuel ekleyebilirsiniz.",
+      "itemLabel": "Kalem adı",
+      "itemAmount": "Tutar",
+      "itemCategory": "Kategori",
+      "noCategory": "Kategori yok",
+      "removeItem": "Kalemi kaldır",
+      "sumMismatchHint": "Kaydetmeden önce satır kalemleri toplamı ({{itemsSum}}) fiş toplamıyla eşleşmelidir.",
+      "suggestedHints": "{{count}} eşleşen işlenmiş işlem adayı bulundu (salt okunur ipucu).",
+      "suggestedHintsNote": "Adaylar asla otomatik bağlanmaz — fiş ayrıntı sayfasında inceleyip açıkça bağlayın.",
+      "applySplitsLabel": "Satır kalemlerini bağlı işlemde bölme olarak da uygula (hesap bakiyesini değiştirmeden)"
+    },
+    "category": {
+      "rationaleLabel": "Model gerekçesi",
+      "selectLabel": "Onaylandığında atanacak kategori"
+    },
+    "bankPdf": {
+      "noAutoPostNote": "Onaylama bu düzenlenebilir önizleme satırlarını manuel içe aktarma için doğrular — deftere hiçbir işlem otomatik kaydedilmez.",
+      "emptyRows": "Çıkarılan ekstre satırı yok.",
+      "bookedOn": "İşlem tarihi",
+      "amount": "Tutar",
+      "payee": "Alıcı",
+      "memo": "Açıklama / başlık",
+      "removeRow": "Satırı kaldır",
+      "openImport": "Ekstre içe aktarmayı aç"
+    },
+    "actions": {
+      "refresh": "Yenile",
+      "openAiSettings": "AI ve izinler",
+      "openSetup": "Alan kurulumu",
+      "openDocument": "Belgeyi aç",
+      "reject": "Taslağı reddet",
+      "approveAndSave": "Onayla ve kaydet",
+      "saving": "Kaydediliyor…",
+      "openAssistantQueue": "Treso işlemleri",
+      "showAllDrafts": "Tüm durumları göster",
+      "addReceiptCta": "Fiş ekle",
+      "openTransactionsCta": "İşlemleri aç"
+    },
+    "notices": {
+      "approved": "AI taslağı onaylandı ve değişiklikler kaydedildi.",
+      "bankPdfApproved": "Banka PDF önizleme satırları manuel içe aktarma için onaylandı (otomatik işlem kaydedilmedi).",
+      "rejected": "AI taslağı verilerinizde hiçbir değişiklik yapılmadan reddedildi."
+    },
+    "errors": {
+      "cardSecretForbidden": "Kart numaraları (PAN), CVV/CVC ve PIN kesinlikle yasaktır.",
+      "draftExpired": "Bu AI taslağının süresi doldu. Hâlâ gerekiyorsa yeni bir taslak oluşturun.",
+      "alreadyDecided": "Bu AI taslağı zaten onaylandı veya reddedildi.",
+      "settlementManaged": "Hesaplaşma yönetimli belgeler AI OCR taslaklarıyla değiştirilemez.",
+      "splitCategoryConflict": "Bu işlem zaten bölünmüş olduğundan tek bir kategori atanamaz.",
+      "transferCategoryForbidden": "Onaylı iç transferlere kategori atanamaz.",
+      "moduleDisabled": "Bu taslağı onaylamadan önce Alan kurulumundan gerekli modülü etkinleştirin.",
+      "invalidDraft": "Taslak değerleri sıkı doğrulamadan geçemedi (toplamları, tarihleri ve kategorileri kontrol edin).",
+      "invalidCategory": "Tam olarak aynı kapsama ait etkin bir kategori seçin.",
+      "itemLabelRequired": "Her fiş kaleminin boş olmayan bir adı olmalıdır.",
+      "invalidAmount": "Para birimi hassasiyetine uygun geçerli bir ondalık tutar girin.",
+      "sumMismatch": "Onaylamadan önce satır kalemleri toplamı fiş toplamına eşit olmalıdır.",
+      "forbidden": "Çalışma alanı rolünüz AI taslaklarını onaylamaya veya reddetmeye izin vermiyor.",
+      "generic": "Bu AI taslağı işlenemedi. Girdilerinizi kontrol edip tekrar deneyin."
+    },
+    "emptyQueueTitle": "Öneri kuyruğunuz boş"
+  },
+  "assistant": {
+    "loadErrorTitle": "Asistan çalışma alanı yüklenemedi",
+    "loadErrorDescription": "Lütfen bağlantınızı kontrol edip tekrar deneyin.",
+    "retry": "Tekrar dene",
+    "eyebrow": "Salt okunur araçlar · Tek tık teklifler · Yerleşik MCP",
+    "title": "AI asistan ve açık beceriler",
+    "subtitle": "Etkin görünümünüzdeki deterministik alt birim hesaplamalarına dayalı sorular sorun. Asistan hesapları, işlemleri, bütçeleri, kuralları veya hedefleri doğrudan değiştiremez.",
+    "viewBadge": "Etkin görünüm: {{view}}",
+    "moduleDisabledTitle": "AI asistan modülü kapalı",
+    "moduleDisabledDescription": "Sorgu çalıştırmak, teklifleri incelemek veya harici MCP istemcileri bağlamak için Alan kurulumundan AI asistan ve MCP modülünü etkinleştirin. Kapalıyken sıfır AI isteği yapılır.",
+    "openSetup": "Alan kurulumunu aç",
+    "optInRequiredTitle": "AI asistan açık onayınızı gerektirir",
+    "optInRequiredDescription": "AI ve izinler ayarlarında bir sağlayıcı (bulut BYOK veya yerel operatör Ollama) seçip AI asistan onayını verene kadar AI çağrıları tamamen kapalı kalır. Hiçbir istek gönderilmedi.",
+    "localUnavailableTitle": "Bu sunucuda yerel AI motoru yapılandırılmamış",
+    "localUnavailableDescription": "Profiliniz şu anda kullanılamayan Yerel operatör motoruna ayarlı. Tresorium asla sessizce bulut API'lerine geçmez — sağlayıcıyı değiştirin veya sunucu operatörünüze başvurun.",
+    "openAiSettings": "AI ve izin ayarlarını aç",
+    "providerBadgeLocal": "Yerel operatör · {{model}}",
+    "providerBadgeCloud": "Bulut BYOK · {{model}}",
+    "providerBadgeOff": "AI kapalı",
+    "skillsTitle": "Açık Agent Skills (SKILL.md)",
+    "skillsDescription": "Tresorium ile birlikte sunulan incelenebilir analiz kılavuzları. Her beceri sıfır dış çağrıyla yalnızca izin verilen deterministik araçları kullanır.",
+    "skillGeneral": "Genel soru",
+    "skillGeneralDescription": "Bu çalışma alanı için etkinleştirilmiş {{count}} adede kadar deterministik salt okunur finans aracını kullanarak serbestçe soru sorun.",
+    "skillToolsLabel": "İzin verilen araçlar",
+    "skillSelectedBadge": "Seçili",
+    "skillCatalog": {
+      "subscription-audit": {
+        "title": "Abonelik denetimi",
+        "description": "Ödeme yöntemine göre gruplanmış etkin abonelikleri denetleyin, yıllık maliyeti ölçün ve isteğe bağlı bütçe veya kural teklifleri taslaklayın."
+      },
+      "monthly-review": {
+        "title": "Aylık değerlendirme",
+        "description": "Aylık geliri, giderleri, kategori dağılımını, bütçe ilerlemesini ve eşleşen fişleri isteğe bağlı kural veya bütçe teklifleriyle özetleyin."
+      },
+      "lifestyle-creep": {
+        "title": "Harcama artışı kontrolü",
+        "description": "Son dönem harcamalarını önceki tabanla karşılaştırın, abonelik kaymasını ve bütçe baskısını inceleyin, üst sınır veya tasarruf teklifleri taslaklayın."
+      },
+      "big-purchase": {
+        "title": "Büyük harcama simülatörü",
+        "description": "Planlanan büyük bir harcamayı deterministik nakit akışı tahmininde simüle edin ve isteğe bağlı tasarruf hedefi zarfı önerin."
+      },
+      "debt-payoff": {
+        "title": "Borç kapatma planlayıcı",
+        "description": "Görünür krediler genelinde serbest kalan taksitlerin otomatik devriyle deterministik çığ ve kartopu ödeme planlarını karşılaştırın."
+      },
+      "pl-ike-ikze-year-end": {
+        "title": "PL IKE / IKZE yıl sonu limit kontrolü",
+        "description": "Salt okunur araçlarla kalan Polonya IKE, IKZE, OIPE, PPE ve PPK yıllık katkı payını değerlendirin ve taslak PIT-38 vergi yükünü inceleyin."
+      },
+      "pl-mortgage-vs-edo": {
+        "title": "PL erken konut kredisi ödemesi vs EDO tahvili",
+        "description": "Deterministik erken kredi ödemesi faiz tasarrufunu simüle edilen 10 yıllık enflasyona endeksli Polonya EDO Devlet tahvilleri ve %19 Belka vergisiyle karşılaştırın."
+      },
+      "vehicle-tco": {
+        "title": "Araç toplam sahip olma maliyeti",
+        "description": "Nakit çıkışını, işletme maliyetlerini, finansman faizini, değer değişimini, ekonomik TCO'yu ve kilometre başına maliyeti ayırarak gerçek araç maliyetini analiz edin."
+      },
+      "rental-performance": {
+        "title": "Kira gayrimenkulü performans incelemesi",
+        "description": "Kiralık gayrimenkul net işletme gelirini, finansman sonrası nakit akışını, ROI, Cash-on-Cash getirisini, XIRR, anapara ödemesini ve değer değişimini değerlendirin."
+      },
+      "contribution-rebalance": {
+        "title": "Katkıyla yeniden dengeleme planlayıcı",
+        "description": "Satış tetiklemeden hedef ağırlıklar, lot boyutları ve aracı kurum ücretleri genelinde yeni bir portföy katkısı için kesin yalnızca-alım dağılımı hesaplayın."
+      },
+      "financial-independence": {
+        "title": "Finansal bağımsızlık simülatörü",
+        "description": "Finansal bağımsızlık hedef sermayesini, karşılama oranını, öngörülen hedef yılını, gereken ek aylık birikimi, likidite köprüsünü ve reel servet seyrini modelleyin."
+      },
+      "pl-oki-year-end": {
+        "title": "PL OKI yıl sonu incelemesi",
+        "description": "Polonya OKI yıllık tasarruf ve yatırım eşiklerini, varlık değeri vergisi projeksiyonunu, yabancı stopaj vergilerini, mutabakat farklarını ve PIT-38 ayrımını inceleyin."
+      },
+      "contract-deadlines": {
+        "title": "Sözleşme ihbar ve yenileme incelemesi",
+        "description": "Yaklaşan sözleşme ihbar pencerelerini, son iptal tarihlerini, yenileme maliyetlerini ve hane nakit akışına etkilerini gözden geçirin."
+      },
+      "accountant-checklist": {
+        "title": "Mali müşavir fatura tamlık kontrolü",
+        "description": "Manuel mali müşavir devri hazırlamadan önce işletme çalışma alanı likiditesini, ödenmemiş ZUS/PIT/VAT karşılıklarını ve bekleyen onaysız fatura sayısını kontrol edin."
+      },
+      "receipt-intake": {
+        "title": "Receipt intake & companion actions",
+        "description": "Inspect a staged receipt or invoice, match accounts, categories, and assets, and draft optional split, loan, or cost proposals."
+      },
+      "quick-ledger-entry": {
+        "title": "Quick ledger entry & edit",
+        "description": "Look up visible accounts, categories, and recent transactions, then prepare a draft proposal to add or update an entry."
+      },
+      "inbox-triage": {
+        "title": "Inbox notification triage",
+        "description": "Review pending private inbox events, match them with visible accounts and categories, and draft booking proposals for approval."
+      },
+      "wealth-valuation-checkup": {
+        "title": "Wealth valuation checkup",
+        "description": "Inspect FX, gold, portfolio, and asset valuations for staleness and draft free quote refreshes or manual valuation updates."
+      },
+      "household-split-helper": {
+        "title": "Household & shared split helper",
+        "description": "Inspect visible accounts, shared transactions, personal loans, and subscriptions to draft settlements, IOUs, or split subscriptions."
+      },
+      "workspace-setup-coach": {
+        "title": "Workspace setup coach",
+        "description": "Review enabled workspace modules and help workspace owners draft safe proposals to enable or disable optional domain modules."
+      }
+    },
+    "skillStarterPrompts": {
+      "subscription-audit": "Tüm düzenli abonelikleri karta göre denetle ve çakışan ya da yüksek maliyetli planları öne çıkar.",
+      "monthly-review": "İçinde bulunduğumuz ay için deterministik aylık harcama ve bütçe değerlendirmesi yap.",
+      "lifestyle-creep": "Harcama artışını yakalamak için son dönem harcama kategorilerimi ve düzenli taahhütlerimi karşılaştır.",
+      "big-purchase": "6 aylık nakit akışı tahmininde yaklaşan büyük bir harcamayı modelle ve bakiyenin pozitif kalıp kalmadığını kontrol et.",
+      "debt-payoff": "Ek aylık erken ödemeyle etkin kredilerim genelinde çığ ve kartopu borç kapatma sürelerini karşılaştır.",
+      "pl-ike-ikze-year-end": "Bu yıl için kalan Polonya IKE, IKZE, OIPE, PPE ve PPK limitlerimi kontrol et ve taslak PIT-38 yükünü özetle.",
+      "pl-mortgage-vs-edo": "Erken konut kredisi ödemesi tasarrufunu %19 Belka vergisi sonrası 10 yıllık enflasyona endeksli Polonya EDO Devlet tahvilleriyle karşılaştır.",
+      "vehicle-tco": "Bu dönemde aracım bana nakit çıkışı, ekonomik TCO ve kilometre başına gerçekte ne kadara mal oluyor?",
+      "rental-performance": "İşletme giderleri, finansman, CAPEX, vergiler ve değer değişimi ayrıştırıldığında kiralık gayrimenkulüm hâlâ verimli mi?",
+      "contribution-rebalance": "Satış yapmadan ayrık lotlar ve komisyonlarla sonraki portföy katkımı hedeflerime nasıl paylaştırmalıyım?",
+      "financial-independence": "Mevcut varsayımlarımla finansal bağımsızlığa ne zaman ulaşabilirim ve nasıl bir likidite köprüsüne ihtiyacım var?",
+      "pl-oki-year-end": "Eşikleri, varlık değeri vergisini, yabancı stopajı ve mutabakat farklarını kapsayan yıl sonu Polonya OKI incelemesi yap.",
+      "contract-deadlines": "Hangi sözleşme ihbar pencereleri ve iptal son tarihleri yaklaşıyor, yenilemeler nakit akışını nasıl etkiliyor?",
+      "accountant-checklist": "Mali müşavirim için tüm işletme faturaları onaylandı mı ve bu dönem için ZUS, PIT ve VAT karşılıkları karşılanıyor mu?",
+      "receipt-intake": "Review my latest staged receipt and prepare a matching expense, asset cost, or shared split proposal.",
+      "quick-ledger-entry": "Help me draft a new transaction or update an existing uncategorized entry in my ledger.",
+      "inbox-triage": "Review my pending inbox notifications and draft booking proposals with matching accounts and categories.",
+      "wealth-valuation-checkup": "Check which asset valuations or market quotes are stale and draft a free refresh or manual valuation update.",
+      "household-split-helper": "Review recent shared expenses and subscriptions, and draft a household settlement or personal loan split proposal.",
+      "workspace-setup-coach": "Review which workspace modules are enabled and suggest safe optional modules I might enable or turn off."
+    },
+    "composerTitle": "Asistana sor",
+    "composerDescription": "Tüm toplamlar Tresorium tarafından alt birimlerle deterministik olarak hesaplanır. İşlem metinleri güvenilmeyen veri olarak çerçevelenir; böylece istem enjeksiyonu yazma işlemi tetikleyemez.",
+    "promptLabel": "Finansal sorunuz",
+    "promptPlaceholder": "örn. Yayın aboneliklerine kart başına aylık ne kadar harcıyorum ve gelecek ay 2.000 PLN harcarsam 6 aylık bakiyeme ne olur?",
+    "submitButton": "Asistana sor",
+    "submittingButton": "Deterministik analiz yapılıyor…",
+    "clearSkill": "Beceriyi temizle",
+    "safetyNote": "Doğrudan veritabanı yazımı yok · store=false · Asla kart PAN, CVV veya PIN yapıştırmayın.",
+    "answerTitle": "Asistan yanıtı",
+    "answerMeta": "{{provider}} · {{model}} · Görünüm: {{view}}",
+    "answerUntrustedReminder": "Önerilen herhangi bir değişikliği onaylamadan önce tavsiyeleri doğrulayın.",
+    "toolCitationsTitle": "Çalıştırılan deterministik araçlar ({{count}})",
+    "toolCitationReadonly": "Salt okunur",
+    "toolCitationProposal": "Taslak teklif",
+    "toolCitationError": "Engellendi / hata",
+    "proposalsCreatedBanner": "Aşağıda {{count}} bekleyen teklif taslaklandı — inceleyip tek tıkla açıkça onaylayın.",
+    "proposalsTitle": "Bekleyen teklifler (tek tık onay)",
+    "proposalsDescription": "Asistan yalnızca geçici taslak teklifler (TTL <= 7 gün) oluşturabilir. Siz açıkça onaylamadıkça defterinizde, kurallarınızda, bütçelerinizde veya hedeflerinizde hiçbir şey değişmez.",
+    "proposalsEmptyTitle": "Henüz teklif yok",
+    "proposalsEmptyDescription": "Asistan yeni bir kategorileme kuralı, bütçe sınırı veya tasarruf hedefi önerdiğinde taslak tek tık incelemeniz için burada görünür.",
+    "viewerReadOnlyNote": "Çalışma alanı rolünüz Görüntüleyici (salt okunur). Yalnızca Sahipler ve Üyeler teklifleri onaylayabilir veya reddedebilir.",
+    "proposalKinds": {
+      "propose_rule": "Kural teklifi",
+      "propose_budget": "Bütçe teklifi",
+      "propose_goal": "Tasarruf hedefi teklifi",
+      "propose_transaction": "Transaction proposal",
+      "propose_transaction_update": "Transaction update",
+      "propose_receipt_commit": "Receipt commit",
+      "propose_refresh_free_quotes": "Free quote refresh",
+      "propose_account": "Account proposal",
+      "propose_account_archive": "Archive / restore account",
+      "propose_category": "Category proposal",
+      "propose_tag": "Tag proposal",
+      "propose_subscription": "Subscription proposal",
+      "propose_subscription_update": "Subscription update",
+      "propose_contract": "Contract proposal",
+      "propose_contract_update": "Contract update",
+      "propose_project": "Project proposal",
+      "propose_personal_loan": "Personal loan / split proposal",
+      "propose_household_settlement": "Household settlement share",
+      "propose_inbox_book": "Inbox item booking",
+      "propose_manual_valuation": "Manual valuation",
+      "propose_crypto_holding": "Crypto holding proposal",
+      "propose_metal_holding": "Precious metal holding",
+      "propose_bond_lot": "Treasury bond lot",
+      "propose_portfolio_trade": "Portfolio trade",
+      "propose_property_asset": "Property / vehicle asset",
+      "propose_asset_cost": "Asset cost allocation",
+      "propose_business_cost": "Business cost allocation",
+      "propose_budget_update": "Budget update",
+      "propose_goal_update": "Goal update",
+      "propose_rule_update": "Rule update",
+      "propose_workspace_modules": "Workspace module change"
+    },
+    "proposalStatus": {
+      "pending": "İnceleme bekliyor",
+      "approved": "Onaylandı",
+      "rejected": "Reddedildi",
+      "expired": "Süresi doldu",
+      "applying": "Applying…"
+    },
+    "proposalFields": {
+      "rationale": "Gerekçe",
+      "scope": "Kapsam",
+      "scopePrivate": "Özel",
+      "scopeShared": "Ortak",
+      "pattern": "Desen",
+      "matchField": "Eşleşme alanı",
+      "priority": "Öncelik",
+      "categoryId": "Kategori kimliği",
+      "limit": "Aylık limit",
+      "month": "Başlangıç ayı",
+      "goalName": "Hedef adı",
+      "target": "Hedef tutar",
+      "targetDate": "Hedef tarih",
+      "notes": "Notlar",
+      "expiresAt": "Bitiş: {{time}}",
+      "appliedResource": "Uygulanan kaynak kimliği: {{id}}",
+      "matchFieldValues": {
+        "payee": "Alıcı",
+        "title": "Başlık",
+        "both": "Alıcı ve başlık"
+      }
+    },
+    "approveButton": "Onayla ve uygula",
+    "approvingButton": "Uygulanıyor…",
+    "rejectButton": "Reddet",
+    "rejectingButton": "Reddediliyor…",
+    "refreshProposals": "Yenile",
+    "mcpTitle": "Yerleşik salt okunur MCP sunucusu",
+    "mcpDescription": "Kapsamlı bir Kişisel Erişim Belirteci (PAT) kullanarak harici AI ajanlarını (Claude Desktop, Cursor, OpenAI Agents) Streamable HTTP üzerinden bağlayın. Tamamen salt okunurdur — değiştirici veya teklif aracı açılmaz.",
+    "mcpEndpointLabel": "Streamable HTTP uç noktası",
+    "mcpCopyEndpoint": "URL kopyala",
+    "mcpCopiedEndpoint": "Kopyalandı",
+    "mcpAuthRequirement": "Gerekli başlık: read:finance kapsamlı Authorization: Bearer <PAT> (çerez oturumları reddedilir; her çağrı denetim günlüğüne işlenir).",
+    "mcpToolsHeading": "Salt okunur araç kataloğu (etkin modüller ve ülkeye göre filtrelenir, en fazla {{count}})",
+    "mcpCreatePatButton": "Güvenlikte read:finance belirteçlerini yönet",
+    "feedback": {
+      "approved": "Teklif onaylandı ve çalışma alanınıza uygulandı.",
+      "rejected": "Teklif verilerinizde değişiklik yapılmadan reddedildi."
+    },
+    "errors": {
+      "cardSecretForbidden": "Kart numaraları (PAN), CVV/CVC ve PIN kesinlikle yasaktır.",
+      "moduleDisabled": "Önce Alan kurulumundan AI asistan modülünü etkinleştirin.",
+      "consentRequired": "Önce AI ve izinler ayarlarından AI asistan isteğe bağlı onayını etkinleştirin.",
+      "localUnavailable": "Bu sunucuda yerel AI operatör motoru yapılandırılmamış.",
+      "proposalExpired": "Bu teklifin süresi doldu ve artık uygulanamaz.",
+      "alreadyDecided": "Bu teklif zaten onaylandı veya reddedildi.",
+      "forbidden": "Çalışma alanı rolünüz bu işleme izin vermiyor.",
+      "queryFailed": "Asistan sorgusu tamamlanamadı. AI sağlayıcı ayarlarınızı kontrol edip tekrar deneyin.",
+      "decisionFailed": "Bu teklif güncellenemedi. Yenileyip tekrar deneyin."
+    },
+    "openLocalTreso": "Yerel Treso’yu aç (AI olmadan)",
+    "disabledSkillsHint": "AI etkinleştirildiğinde kullanılabilir ({{count}} beceri)",
+    "mcpAdvancedTitle": "İleri düzey kullanıcılar için (MCP)",
+    "mcpExpandToggle": "MCP ayrıntılarını göster",
+    "mcpCollapseToggle": "MCP ayrıntılarını gizle",
+    "reviewInQueueBelow": "Aşağıda incele",
+    "openSuggestionsQueue": "Belge ve kategori taslakları",
+    "proposalsHistoryTitle": "Teklif geçmişi ({{count}})",
+    "proposalsHistoryShow": "Geçmişi göster",
+    "proposalsHistoryHide": "Geçmişi gizle",
+    "skillOperationalBadge": "Action"
+  },
+  "tresoChat": {
+    "modeBBadge": "YZ Sohbet",
+    "modeBSubtitle": "Finans analisti · bellekte geçici oturum",
+    "tabChat": "YZ Sohbet",
+    "tabGuide": "Rehber",
+    "expandFullView": "Tam asistan görünümünü aç",
+    "clearConversation": "Sohbeti temizle",
+    "privacyShieldButton": "Ne gönderiliyor?",
+    "privacyShieldTitle": "Şu anda Tresorium dışına ne çıkıyor?",
+    "privacyShieldRecipient": "Etkin alıcı: {{host}}",
+    "privacyShieldScope": "Yalnızca sorunuz, bellekteki son en fazla 6 tur ve yanıt için gereken asgari kesin veriler gönderilir. Kart numaraları ve parolalar engellenir.",
+    "privacyShieldEphemeralNote": "Bu sohbet yalnızca bellekte tutulur — veritabanına veya tarayıcıya kaydedilmez; çıkışta, alan/görünüm veya sağlayıcı değişiminde ya da çevrimdışıyken anında silinir.",
+    "privacyShieldDisableAi": "YZ’yi kapat",
+    "privacyShieldDisablingAi": "Kapatılıyor…",
+    "privacyShieldTechSummary": "Teknik güvenlik ayrıntıları",
+    "privacyShieldTechBody": "İstekler Tresorium’un sabitlenmiş HTTPS aktarımı üzerinden geçer (DNS/TLS doğrulaması, yönlendirme yok, store=false). Araçlar salt okunurdur.",
+    "contextScreenLabel": "Ekran: {{screen}}",
+    "topicsHeading": "Önerilen konular",
+    "topicsShowAll": "Tüm konular ({{count}})",
+    "topicsShowLess": "Daha az göster",
+    "emptyGreetingTitle": "Rakamların hakkında Treso’ya sor",
+    "emptyGreetingBody": "Yukarıdan bir konu seç veya günlük dille sor. Tüm tutarlar etkin görünümdeki kesin hesaplamalardan gelir.",
+    "composerPlaceholder": "Harcamalar, abonelikler, limitler veya tahminler hakkında sor…",
+    "sendButton": "Gönder",
+    "citationsSummary": "Kontrol edilen kesin araçlar ({{count}})",
+    "inFlightError": "Treso önceki mesajınız üzerinde hâlâ çalışıyor. Lütfen biraz bekleyin.",
+    "offlineClearedNotice": "Bağlantı kesildi — gizliliğiniz için sohbet bellekten temizlendi.",
+    "providerPills": {
+      "anthropic": "Claude · bulut",
+      "openai": "GPT · bulut",
+      "gemini": "Gemini · bulut",
+      "openai_compatible": "Özel sunucu · bulut",
+      "local_operator": "Ollama · yerel"
+    },
+    "thinkingStages": {
+      "stage1": "İşlemleriniz kontrol ediliyor…",
+      "stage2": "Bütçeler ve kategoriler karşılaştırılıyor…",
+      "stage3": "Özet hazırlanıyor…"
+    },
+    "receiptAttachedUserMessage": "Attached receipt: {{filename}}",
+    "receiptStagedAssistantMessage": "Receipt staged safely. Review the fields below and confirm how to save it.",
+    "receiptWithPromptPlaceholder": "Optional note for Treso about this receipt (or press Send to review)…",
+    "multiProposalHeading": "Önerilen değişiklikler ({{count}})",
+    "multiProposalReview": "İncele",
+    "multiProposalCollapse": "Daralt",
+    "multiProposalMaskedItem": "Öneri #{{index}} (tutar gizli)",
+    "multiProposalStatusPending": "Bekliyor",
+    "multiProposalStatusApproved": "Onaylandı",
+    "multiProposalStatusRejected": "Reddedildi",
+    "multiProposalStatusExpired": "Süresi doldu",
+    "privacyShieldAttachmentsNote": "Eklenen fişler yerel olarak şifrelenir; görüntü yalnızca OCR izni açık ve yalnızca-yerel modu kapalıyken AI sağlayıcısına gönderilir.",
+    "privacyShieldRevokeDetail": "Tüm AI özelliklerini kapatmak tüm AI izinlerini (sohbet, OCR, kategori, PDF) anında iptal eder. API anahtarınızı AI ayarlarından silebilirsiniz.",
+    "privacyShieldMaskNote": "Tutarları gizlemek ekranınızı korur. AI veri işleme izinlerinizi değiştirmez.",
+    "partialProposalFailure": "{{saved}} öneri kaydedildi · {{failed}} öneri hazırlanamadı. Eksik bilgileri kontrol edin veya tekrar deneyin.",
+    "allProposalsFailed": "{{failed}} öneri hazırlanamadı — hiçbir değişiklik kaydedilmedi."
+  },
+  "tresoProposal": {
+    "affectedCount": "Bu kapsamdaki {{count}} görünür işlemle eşleşiyor",
+    "approveAction": "Onayla",
+    "editAction": "Düzenle",
+    "rejectAction": "Reddet",
+    "approvedTitle": "Onaylandı ve uygulandı — görünüm güncellendi",
+    "rejectedTitle": "Hiçbir değişiklik yapılmadan reddedildi",
+    "editingHintBanner": "Treso önerisinden önceden dolduruldu. Kaydetme bekleyen önerinin yerini alır.",
+    "categoryLabel": "Kategori"
+  },
+  "tresoAction": {
+    "deterministicImpactLabel": "Exact change preview",
+    "cautionBanner": "High-impact action — verify amounts, accounts, and scope carefully before confirming.",
+    "confirmAction": "Confirm",
+    "reviewInApp": "Open view",
+    "conflictBanner": "This record was modified elsewhere while you were reviewing it. Refresh to load the latest version before trying again.",
+    "cooldownBanner": "Free quotes were refreshed recently. Wait {{seconds}} seconds and try again.",
+    "diffField": "Field",
+    "diffBefore": "Before",
+    "diffAfter": "After",
+    "pickAccount": "Select account",
+    "transactionKindLabel": "Entry type",
+    "fromAccountLabel": "From account",
+    "toAccountLabel": "To account",
+    "counterAmountLabel": "Destination amount",
+    "refreshHint": "Refreshes free NBP/ECB exchange rates, NBP gold price, and local Polish retail bond valuations.",
+    "refreshSummary": "Updated {{fx}} FX rates and {{bonds}} bond series.",
+    "txKinds": {
+      "expense": "Expense",
+      "income": "Income",
+      "transfer": "Transfer"
+    },
+    "receipt": {
+      "thumbnailAlt": "Staged receipt preview",
+      "ocrBadgeActive": "OCR extracted",
+      "ocrBadgeLocal": "Local staging",
+      "ocrFallbackNotice": "Automatic reading was unavailable — enter the amount manually or link this file to an existing bank transaction.",
+      "commitModeLabel": "How to save this receipt",
+      "modes": {
+        "create_transaction": "Expense + Archive",
+        "link_existing": "Link to transaction",
+        "archive_only": "Archive only"
+      },
+      "linkTransactionLabel": "Matching transaction",
+      "linkTransactionPlaceholder": "Choose a transaction to link",
+      "noCandidatesHint": "No recent unlinked transactions found in this scope — create a new expense or archive only.",
+      "docTypeLabel": "Document type",
+      "docTypes": {
+        "receipt": "Receipt",
+        "invoice": "Invoice",
+        "bill": "Bill"
+      },
+      "warrantyMonthsLabel": "Warranty (months)",
+      "warrantyPlaceholder": "e.g. 24"
+    },
+    "validation": {
+      "accountRequired": "Select an account matching the chosen scope.",
+      "counterAccountRequired": "Select a different destination account in the same scope.",
+      "amountRequired": "Enter a valid positive amount.",
+      "counterAmountRequired": "Enter a valid positive destination amount.",
+      "dateRequired": "Select a valid date.",
+      "categoryRequired": "Select a category matching the chosen scope.",
+      "patternRequired": "Enter a matching pattern.",
+      "nameRequired": "Enter a name.",
+      "linkTransactionRequired": "Choose a transaction to link this receipt to.",
+      "warrantyInvalid": "Enter a warranty duration between 0 and 240 months.",
+      "moduleRequired": "Keep at least one module to enable or disable.",
+      "splitAmountInvalid": "Abonelik tutarı yapılandırılan maliyet paylaşımıyla uyumsuz."
+    },
+    "errors": {
+      "scopeMismatch": "Selected account or category does not match the chosen scope. Pick a matching item and confirm again."
+    },
+    "modifiedBadge": "Onay öncesi düzenlendi",
+    "fieldModifiedTag": "düzenlendi",
+    "invalidDraftSummary": "Kesin etkiyi yeniden hesaplamak ve onaylamak için vurgulanan alanları düzeltin.",
+    "applyingBanner": "Bu işlem uygulanıyor. Bağlantı kesildiyse birazdan durumu yenileyin.",
+    "applyingRefreshAction": "Durumu yenile",
+    "fields": {
+      "name": "Name",
+      "kind": "Type",
+      "currency": "Currency",
+      "openingBalance": "Opening balance",
+      "color": "Color",
+      "cadence": "Cadence",
+      "nextDueOn": "Next due date",
+      "status": "Status",
+      "paymentMethod": "Payment method",
+      "noneSelected": "None",
+      "provider": "Provider",
+      "decision": "Decision",
+      "endsOn": "End date",
+      "renewalAmount": "Renewal amount",
+      "noticePeriod": "Notice period",
+      "noticeUnit": "Unit",
+      "autoRenew": "Auto-renew",
+      "budget": "Budget",
+      "party": "Person / counterparty",
+      "dueOn": "Due date",
+      "label": "Label",
+      "includeReceipt": "Include attached receipt",
+      "price": "Unit price",
+      "valuationDay": "Valuation date",
+      "quantityAtoms": "Quantity (base units)",
+      "costBasis": "Acquisition cost",
+      "form": "Form",
+      "units": "Units",
+      "weight": "Gross weight",
+      "weightUnit": "Weight unit",
+      "series": "Bond series",
+      "portfolio": "Portfolio",
+      "postCashMovement": "Post settlement cash movement",
+      "asset": "Asset",
+      "netAmount": "Net amount",
+      "vatAmount": "VAT amount",
+      "costCenter": "Cost center",
+      "period": "Period",
+      "rollover": "Carry over unused balance",
+      "fundingMode": "Funding mode",
+      "ruleEnabled": "Rule active",
+      "enableModules": "Modules to enable",
+      "disableModules": "Modules to disable",
+      "autoAddedParents": "Also enables required: {{modules}}",
+      "subscriptionSplitTitle": "Yinelenen maliyet paylaşımı",
+      "dueOffsetBadge": "Vade +{{days}} g",
+      "autoAccrueOn": "Otomatik tahakkuk",
+      "autoAccrueOff": "Manuel tahakkuk",
+      "splitDisabled": "Paylaşım devre dışı",
+      "ownShareBadge": "Payınız: {{amount}}",
+      "shareToHousehold": "Ortak hane hesaplaşmalarında da yayınla",
+      "shareToHouseholdWarning": "Uyarı: onaylamak bu özel işlemi tüm üyelerin görebileceği ortak hane defterinde yayınlar.",
+      "shareLabelPlaceholder": "İsteğe bağlı ortak hesaplaşma etiketi",
+      "forcePostNew": "Yeni işlem olarak kaydetmeye zorla (eşleştirmeyi atla)",
+      "matchTransactionDisclosure": "Yeni işlem oluşturmak yerine mevcut eşleşen işleme bağlanacak.",
+      "unlinkTransaction": "Eşleşmeyi temizle"
+    },
+    "archiveActions": {
+      "archive": "Archive account",
+      "restore": "Restore account"
+    },
+    "accountKinds": {
+      "checking": "Checking",
+      "savings": "Savings",
+      "cash": "Cash",
+      "credit": "Credit card",
+      "payment": "Payment wallet",
+      "subaccount": "Sub-account"
+    },
+    "cadences": {
+      "weekly": "Weekly",
+      "monthly": "Monthly",
+      "quarterly": "Quarterly",
+      "yearly": "Yearly",
+      "custom": "Custom"
+    },
+    "subscriptionStatuses": {
+      "active": "Active",
+      "paused": "Paused",
+      "cancelled": "Cancelled"
+    },
+    "contractKinds": {
+      "life_insurance": "Life insurance",
+      "home_insurance": "Home insurance",
+      "auto_insurance": "Auto insurance",
+      "telecom": "Internet & telecom",
+      "utilities": "Utilities",
+      "lease": "Lease / rental",
+      "loyalty": "Membership",
+      "other": "Other"
+    },
+    "contractDecisions": {
+      "undecided": "Undecided",
+      "keep": "Keep",
+      "cancel": "Cancel",
+      "renewed": "Renewed"
+    },
+    "noticeUnits": {
+      "days": "Days",
+      "months": "Months",
+      "manual": "Manual date"
+    },
+    "projectStatuses": {
+      "planned": "Planned",
+      "active": "Active",
+      "completed": "Completed"
+    },
+    "loanKinds": {
+      "expense": "Shared expense",
+      "lent": "Lent",
+      "borrowed": "Borrowed"
+    },
+    "inboxActions": {
+      "book": "Book to ledger",
+      "dismiss": "Dismiss without booking"
+    },
+    "inboxDismissNote": "Marks the inbox notification dismissed with zero ledger entries.",
+    "metalForms": {
+      "coin": "Coin",
+      "bar": "Bar",
+      "other": "Other"
+    },
+    "propertyKinds": {
+      "real_estate": "Real estate",
+      "vehicle": "Vehicle"
+    },
+    "assetCostKinds": {
+      "fuel": "Fuel",
+      "charging": "EV charging",
+      "insurance": "Insurance",
+      "service": "Service",
+      "tires": "Tires",
+      "parking_tolls": "Parking & tolls",
+      "inspection": "Inspection",
+      "wash_other": "Wash & other",
+      "financing_fee": "Financing fee",
+      "utilities": "Utilities",
+      "admin_hoa": "HOA / admin",
+      "property_tax": "Property tax",
+      "maintenance": "Maintenance",
+      "renovation": "Renovation",
+      "capex": "Capital expenditure",
+      "other": "Other"
+    },
+    "goalFundingModes": {
+      "envelope": "Virtual envelope",
+      "dedicated_account": "Dedicated account"
+    },
+    "visibility": {
+      "private": "Özel",
+      "shared": "Ortak"
+    }
+  },
+  "tresoWorkbench": {
+    "tabWorkbench": "Actions",
+    "commandPlaceholder": "48.20 Coffee · +5000 salary · spending…",
+    "commandSubmit": "Run local command",
+    "attachReceipt": "Attach receipt or PDF",
+    "scopeToggleLabel": "Switch scope between Mine and Ours",
+    "noAiToggle": "Yalnızca yerel (AI yok)",
+    "stagingReceiptStatus": "Encrypting and preparing receipt…",
+    "receiptsDisabledNotice": "The Receipts & invoices module is turned off for this workspace. Enable it in Workspace setup to attach and archive receipts.",
+    "quickActionsHeading": "Quick actions & instant reports",
+    "zeroLlmBadge": "Yerel mod (AI olmadan)",
+    "localDraftRationale": "Prepared locally in Mode A — review fields and confirm to save.",
+    "transferTemplate": "transfer 100 ",
+    "defaultGoalName": "Savings goal",
+    "quickActions": {
+      "new_expense": "+ Expense",
+      "new_income": "+ Income",
+      "new_transfer": "+ Transfer",
+      "attach_receipt": "Receipt / PDF",
+      "new_budget": "+ Budget",
+      "new_goal": "+ Goal",
+      "refresh_free_quotes": "Refresh free quotes",
+      "report_spending": "Spending",
+      "report_budgets": "Budgets",
+      "report_forecast": "Forecast"
+    },
+    "reports": {
+      "get_spending_breakdown": "Spending summary",
+      "get_budget_status": "Budget progress",
+      "run_cashflow_forecast": "Cashflow forecast",
+      "get_subscriptions_by_card": "Recurring subscriptions",
+      "get_data_health": "Data health",
+      "generic": "Instant report"
+    },
+    "reportLabels": {
+      "expenses": "Expenses",
+      "income": "Income",
+      "net": "Net",
+      "noBudgets": "No active budgets in this view yet.",
+      "closingBalance": "Projected closing",
+      "lowestBalance": "Lowest point",
+      "forecastNegativeWarning": "Projected balance dips below zero during this horizon.",
+      "readySummary": "Report calculated locally from your ledger.",
+      "uncategorizedCategory": "Kategorisiz"
+    },
+    "ambiguous": {
+      "defaultHint": "I could not match that phrase locally. Pick one of the quick actions below or connect optional AI for natural language.",
+      "accountNotFound": "No matching active account found in this currency and scope. Create an account or pick a quick action below.",
+      "transferAccountsNotFound": "Could not match two accounts in the same scope for this transfer. Try the transfer quick action below.",
+      "crossCurrencyTransfer": "Cross-currency transfers need the destination amount — open the transfer card below to fill both currencies.",
+      "categoryNotFound": "Could not match that category in this scope. Pick a quick action below.",
+      "ambiguousAccount": "Bu kapsamda birden fazla hesap eşleşiyor. Daha net bir hesap adı yazın veya elle seçin.",
+      "ambiguousTransferAccounts": "Bu transfer için birden fazla hesap çifti eşleşiyor. Daha net hesap adları belirtin.",
+      "ambiguousCategory": "Bu kapsamda birden fazla kategori eşleşiyor. Daha net bir kategori adı yazın."
+    },
+    "errors": {
+      "fileTooLarge": "File exceeds the 20 MB limit. Choose a smaller image or PDF.",
+      "unsupportedFile": "Unsupported file format. Attach a JPEG, PNG, WebP image, or PDF document.",
+      "generic": "Could not complete this local action. Please check your input and try again."
+    },
+    "targetVisibilityToggle": "Yeni kayıtlar şu şekilde kaydedilir: {{scope}} (değiştirmek için tıkla)",
+    "targetVisibilityReadonly": "Yeni kayıtlar şu şekilde kaydedilir: {{scope}}",
+    "localOnlyReceiptBadge": "Yalnızca yerel (0 Yapay Zeka OCR)",
+    "scopeMissing": {
+      "noAccountInScope": "Seçilen kapsamda ({{scope}}) etkin hesap yok. Kapsam otomatik olarak değiştirilmez.",
+      "noTransferAccountsInScope": "{{scope}} kapsamında transfer taslağı oluşturmak için en az 2 etkin hesap gerekir.",
+      "noCategoryInScope": "Seçilen kapsamda ({{scope}}) etkin gider kategorisi yok. Kapsam otomatik olarak değiştirilmez.",
+      "switchScopeCta": "Kapsama geç: {{scope}}",
+      "openAccountsCta": "Hesap ekle",
+      "openRulesCta": "Kategori ekle"
+    },
+    "quickForm": {
+      "title_new_expense": "Yeni gider",
+      "title_new_income": "Yeni gelir",
+      "title_new_transfer": "Yeni transfer",
+      "title_new_budget": "Yeni bütçe",
+      "title_new_goal": "Yeni birikim hedefi",
+      "hint": "Gerçek tutarı girin — öneri yalnızca \"Öneriyi hazırla\" düğmesine tıkladıktan sonra oluşturulur.",
+      "amountLabel": "Tutar ({{currency}})",
+      "amountPlaceholder": "örn. 45,50",
+      "counterAmountLabel": "Hedef tutar ({{currency}})",
+      "limitLabel": "Aylık limit ({{currency}})",
+      "targetLabel": "Hedef tutar ({{currency}})",
+      "accountLabel": "Hesap",
+      "fromAccountLabel": "Kaynak hesap",
+      "toAccountLabel": "Hedef hesap",
+      "categoryLabel": "Kategori",
+      "payeeLabel": "Alıcı veya not (isteğe bağlı)",
+      "payeePlaceholder": "örn. Market, kahve, kira",
+      "goalNameLabel": "Hedef adı",
+      "goalNamePlaceholder": "örn. Acil durum fonu",
+      "dateLabel": "Tarih",
+      "submitAction": "Öneriyi hazırla",
+      "cancelAction": "İptal",
+      "privacyBlockedHint": "Gizlilik Modu açıkken tutar girmek için formu gösterin."
+    },
+    "securityScreenHelpHint": "Güvenlik ekranındasınız — burada yerel rehber önceliklidir.",
+    "commandPlaceholderMasked": "Bir komut yazın (örn. gider, bütçe, rapor)…",
+    "showQuickActions": "İşlemleri göster",
+    "hideQuickActions": "İşlemleri gizle",
+    "receiptsDisabledMemberNotice": "The Receipts & invoices module is turned off for this workspace. Ask a workspace owner to enable it in Workspace setup.",
+    "enableReceiptsQuickProposal": "Prepare proposal to enable Receipts",
+    "enableReceiptsProposalTitle": "Enable Receipts & invoices module",
+    "enableReceiptsProposalRationale": "Owner requested enabling the Receipts & invoices module to attach and archive receipts in Treso.",
+    "enableReceiptsProposalChatMessage": "I prepared a workspace module proposal below. Confirm it to enable Receipts & invoices."
+  },
+  "tresoPrivacy": {
+    "maskedNotice": "Gizlilik Modu bu ekrandaki tutarları gizler.",
+    "revealAction": "Tutarları göster",
+    "hideAction": "Tekrar gizle",
+    "confirmBlockedHint": "İşlemi inceleyip onaylamak için önce bu karttaki tutarları gösterin.",
+    "receiptThumbnailHidden": "Belge önizlemesi Gizlilik Modunda gizlendi",
+    "chatMaskedPlaceholder": "Mesaj Gizlilik Modunda gizlendi",
+    "chatRevealAction": "Sohbeti göster",
+    "chatHideAction": "Sohbeti gizle",
+    "attachmentHidden": "Ek gizlendi",
+    "amountPlaceholderNeutral": "Tutar girin"
+  },
+  "tresoGuide": {
+    "stripHeading": "Bu ekran için rehber",
+    "openTopic": "Rehberi aç",
+    "collapseStrip": "Rehber çubuğunu daralt",
+    "expandStrip": "Bu ekran için rehberi göster",
+    "focusedTopicBadge": "Seçilen konu",
+    "howItWorksButton": "Nasıl çalışır?",
+    "interactiveBadge": "Adım adım rehber",
+    "loopbackCallbackWarning": "Bu URL yerel geliştirme ortamını (localhost/127.0.0.1) gösterir. Üretimde Tresorium örneğinizin herkese açık HTTPS adresini kullanın.",
+    "copyFailedManualHint": "Otomatik kopyalama engellendi — yukarıdaki metni seçip elle kopyalayın (Ctrl/Cmd+C).",
+    "copyTemplateLabel": "Kopyalanacak şablon",
+    "copyButton": "Kopyala",
+    "stepsHeadingCount": "{{count}} kurulum adımı",
+    "variantsHeading": "Seçenek belirle",
+    "statusMeaningsHeading": "Durum anlamları",
+    "sectionActiveSignals": "Şu an etkin ipuçları",
+    "sectionForScreen": "Bu ekran için",
+    "sectionInteractiveGuides": "Adım adım rehberler",
+    "sectionRelated": "İlgili",
+    "sectionGeneral": "Genel",
+    "openInteractiveGuide": "Rehberi aç",
+    "hiddenTipsHeading": "Gizli ipuçları ({{count}})",
+    "restoreSingleTip": "Geri yükle",
+    "restoreScreenTips": "Bu ekran için geri yükle",
+    "dragHandleLabel": "Treso panelini genişlet veya daralt",
+    "moduleDisabledTitle": "Bu modül şu anda kapalı",
+    "moduleDisabledBody": "İsteğe bağlı bir modülü kapatmak verileri silmeden ekranı gizler. İstediğiniz zaman yeniden açabilirsiniz.",
+    "readOnlyFallbackNote": "Rolünüz İzleyici (salt okunur). Rehber yazma işlemi içermeyen güvenli ipuçları gösterir."
+  }
+}

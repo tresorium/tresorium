@@ -1,0 +1,55 @@
+{
+  "title": "Backup und sichere Wiederherstellung",
+  "badge": "Lokal ohne KI · Vorschau vor dem Schreiben",
+  "summary": "Lade ein vollständiges portables Archiv (CSV, JSON, Anhänge und SHA-256-Manifest) herunter oder starte zuerst eine unverbindliche Wiederherstellungsvorschau, um jede Tabelle vor dem Schreiben zu prüfen.",
+  "steps": {
+    "choose_archive_type": {
+      "title": "Das richtige Archiv für deinen Zweck wählen",
+      "body": "Das Anwendungs-Backup hier exportiert und stellt deinen gesamten Tresorium-Arbeitsbereich wieder her. Das Buchhaltungspaket (/business/accountant) exportiert monatliche Geschäftsrechnungen für die Buchhaltung, während der Notfalltresor (/emergency-vault) ein age-verschlüsseltes Notfallpaket für Angehörige erstellt."
+    },
+    "download_zip_verify": {
+      "title": "Vollständiges ZIP-Archiv laden und Manifest prüfen",
+      "body": "Klicke auf Datensicherung herunterladen — standardmäßig umfasst das Archiv alle für dich zugänglichen Daten im Arbeitsbereich (Bereich Alle), unabhängig von deiner aktiven Ansicht Privat / Gemeinsam, samt SHA-256-Manifest."
+    },
+    "store_offline": {
+      "title": "Archiv sicher aufbewahren (entschlüsselte Belege enthalten)",
+      "body": "Das Backup-ZIP enthält entschlüsselte Belege und Dokumente — bewahre es deshalb auf verschlüsseltem Speicher auf. Zugangsdaten, BYOK-API-Schlüssel und nicht weiterverteilbare kommerzielle Marktdaten sind vom Export ausgenommen."
+    },
+    "preview_restore": {
+      "title": "Zuerst eine unverbindliche Wiederherstellungsvorschau ausführen",
+      "body": "Wähle unten im Bereich Wiederherstellung deine ZIP-Datei und die Zielbereiche (Privat / Gemeinsam) und klicke auf Wiederherstellungsplan prüfen, um die SHA-256-Prüfsumme, Datensatzzahlen und ausgelassene Marktdaten vor dem Übernehmen zu kontrollieren."
+    },
+    "reauth_commit": {
+      "title": "Erneut authentifizieren und Wiederherstellung ausführen",
+      "body": "Die Wiederherstellung erfordert die Rolle Eigentümer sowie eine frische Passwortbestätigung. Bestätige erst nach sorgfältiger Prüfung der Vorschauzahlen."
+    }
+  },
+  "copyBoxes": {
+    "backup_restore_checklist": {
+      "label": "Checkliste Backup & Wiederherstellung",
+      "content": "• Anwendungs-Backup (/export): portables Vollarchiv mit CSV + JSON + Anhängen + SHA-256-Manifest\n• Buchhaltungspaket (/business/accountant): monatliche Geschäftsrechnungen & Übersicht für die Buchhaltung\n• Notfalltresor (/emergency-vault): age-verschlüsseltes Wiederherstellungspaket für Vertrauenspersonen\n• Immer zuerst Wiederherstellungsplan prüfen und Eigentümer-Passwort bereithalten"
+    }
+  },
+  "conditionalWarnings": {
+    "archive_vs_packs": {
+      "title": "App-Backup ≠ Buchhaltungspaket ≠ Notfalltresor",
+      "body": "Nutze diese Ansicht für vollständige portable Backups und Wiederherstellungen. Verwende das Buchhaltungspaket für die Kanzlei und den Notfalltresor für die verschlüsselte Familienvorsorge. Anbieter-API-Schlüssel und kommerzielle Marktdaten sind bewusst ausgeschlossen."
+    },
+    "scope_all_default": {
+      "title": "Backup umfasst alle zugänglichen Daten des Arbeitsbereichs",
+      "body": "Auch wenn dein Ansichtsumschalter auf Privat oder Gemeinsam steht, exportiert das vollständige Backup-ZIP alle dir zugänglichen Bereiche. Private Daten anderer Haushaltsmitglieder bleiben strikt isoliert."
+    }
+  },
+  "caveat": "Eine Wiederherstellung schreibt niemals Daten, bevor du nach Prüfung der Vorschau und erneuter Eigentümer-Passwortbestätigung ausdrücklich zustimmst.",
+  "primaryCtaLabel": "Zum Bereich Wiederherstellung",
+  "keywords": [
+    "backup",
+    "export",
+    "wiederherstellung",
+    "zip",
+    "archiv",
+    "sha256",
+    "manifest",
+    "sicherung"
+  ]
+}

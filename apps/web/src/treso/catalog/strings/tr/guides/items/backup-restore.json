@@ -1,0 +1,55 @@
+{
+  "title": "Çalışma alanı yedekleme ve güvenli geri yükleme",
+  "badge": "Yapay zekasız yerel · Önce provayı önizle",
+  "summary": "Eksiksiz ve taşınabilir bir arşiv (CSV, JSON, ekler ve SHA-256 özeti) indirin ya da herhangi bir kayıt yazmadan önce her tablo sayısını doğrulamak için prova amaçlı geri yükleme önizlemesi çalıştırın.",
+  "steps": {
+    "choose_archive_type": {
+      "title": "İşiniz için doğru arşivi seçin",
+      "body": "Buradaki Uygulama Yedeği tüm Tresorium çalışma alanınızı dışa aktarır ve geri yükler. Muhasebeci Paketi (/business/accountant) muhasebeciniz için aylık işletme faturalarını ve özetlerini dışa aktarırken, Acil durum kasası (/emergency-vault) sevdikleriniz için age ile şifrelenmiş kurtarma paketi oluşturur."
+    },
+    "download_zip_verify": {
+      "title": "Tam ZIP arşivini indirin ve manifestini doğrulayın",
+      "body": "Veri yedeğini indir düğmesine tıklayın — etkin Benim / Bizim görünüm sekmenizden bağımsız olarak arşiv varsayılan şekilde çalışma alanında erişebildiğiniz tüm verileri (Tümü kapsamı) ve bir SHA-256 manifestini içerir."
+    },
+    "store_offline": {
+      "title": "Arşivi güvenle saklayın (içinde şifresiz belgeler bulunur)",
+      "body": "Yedek ZIP dosyası şifresi çözülmüş fiş ve belgeleri içerdiğinden onu şifreli bir depolama alanında saklayın. Giriş sırları, BYOK sağlayıcı API anahtarları ve yeniden dağıtılamayan ticari piyasa verileri dışa aktarımların dışında tutulur."
+    },
+    "preview_restore": {
+      "title": "Önce prova amaçlı geri yükleme önizlemesi çalıştırın",
+      "body": "Aşağıdaki Geri yükle bölümünde ZIP dosyanızı ve hedef kapsamları (özel / ortak) seçin, ardından uygulamadan önce SHA-256 özetini, kayıt sayılarını ve hariç tutulan ticari piyasa akışlarını doğrulamak için Geri yükleme planını önizle düğmesine tıklayın."
+    },
+    "reauth_commit": {
+      "title": "Yeniden kimlik doğrulayın ve geri yüklemeyi onaylayın",
+      "body": "Veri geri yüklemek için çalışma alanı Sahibi rolü ve yeni parola doğrulaması gerekir. Geri yüklemeyi yalnızca önizleme sayılarını kontrol ettikten sonra onaylayın."
+    }
+  },
+  "copyBoxes": {
+    "backup_restore_checklist": {
+      "label": "Yedekleme ve geri yükleme kontrol listesi",
+      "content": "• Uygulama yedeği (/export): tam taşınabilir CSV + JSON + ekler + SHA-256 manifesti\n• Muhasebeci paketi (/business/accountant): muhasebeciniz için aylık işletme faturaları ve özeti\n• Acil durum kasası (/emergency-vault): güvenilir aile bireyleri için age ile şifrelenmiş kurtarma paketi\n• Her zaman Geri yükleme planını önizle adımını çalıştırın ve yeniden kimlik doğrulama için Sahip parolanızı hazır tutun"
+    }
+  },
+  "conditionalWarnings": {
+    "archive_vs_packs": {
+      "title": "Uygulama Yedeği ≠ Muhasebeci Paketi ≠ Acil Durum Kasası",
+      "body": "Tam taşınabilir yedekler ve çalışma alanı geri yüklemesi için bu ekranı kullanın. Muhasebeci teslimleri için Muhasebeci Paketini, şifreli aile kurtarması için Acil durum kasasını kullanın. Sağlayıcı API anahtarları ve ticari piyasa akışları tasarım gereği hariç tutulur."
+    },
+    "scope_all_default": {
+      "title": "Yedek erişebildiğiniz tüm çalışma alanı verilerini içerir",
+      "body": "Görünüm seçiciniz Benim veya Bizim olarak ayarlı olsa bile tam yedek ZIP'i erişebildiğiniz tüm kapsamları dışa aktarır. Diğer hane üyelerinin özel verileri kesinlikle yalıtılmış kalır."
+    }
+  },
+  "caveat": "Geri yükleme, planı önizleyip Sahip parolasıyla yeniden kimlik doğrulamayı tamamlayarak açıkça onaylamadığınız sürece asla kayıt yazmaz.",
+  "primaryCtaLabel": "Geri yükleme bölümüne git",
+  "keywords": [
+    "yedek",
+    "dışa aktar",
+    "geri yükle",
+    "zip",
+    "arşiv",
+    "sha256",
+    "manifest",
+    "kurtarma"
+  ]
+}

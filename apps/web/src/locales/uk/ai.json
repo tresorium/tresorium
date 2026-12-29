@@ -1,0 +1,978 @@
+{
+  "aiSettings": {
+    "title": "Транспорт ШІ та добровільні згоди",
+    "subtitle": "ШІ вимкнено за замовчуванням. Підключіть власний ключ провайдера або локальну Ollama за 3 кроки, оберіть дозволені завдання або вимкніть усе одним кліком.",
+    "errorTitle": "Не вдалося завантажити налаштування ШІ",
+    "errorDescription": "Сервер не повернув вашу особисту конфігурацію згод ШІ. Спробуйте ще раз.",
+    "viewerReadOnlyBadge": "Спостерігач (лише читання)",
+    "viewerReadOnlyNotice": "Ваша роль у просторі — лише читання. Спостерігачі можуть переглядати інформацію про приватність ШІ, але не можуть вмикати транспорт ШІ чи зберігати API-ключі.",
+    "status": {
+      "disabled": "Вимкнено · Нульовий вихідний трафік",
+      "cloudByok": "Хмарний BYOK активний",
+      "localOperator": "Локальний рушій оператора активний"
+    },
+    "disclosure": {
+      "recipientTitle": "Отримувач даних / хост",
+      "recipientNone": "Немає (ШІ вимкнено)",
+      "recipientRemoteHint": "Зашифроване пряме HTTPS-з'єднання виключно з цим провайдером.",
+      "recipientLocalHint": "Налаштовується виключно оператором сервера. Ваш хмарний ключ BYOK ніколи не передається локальному рушію.",
+      "recipientDisabledHint": "Поки ШІ вимкнено, жодні DNS-запити або вихідні запити ШІ не виконуються.",
+      "transmissionTitle": "Обсяг передачі даних",
+      "activePurposesCount": "Увімкнено {{count}} із 4 цілей",
+      "transmissionZeroByDefault": "Жодні дані не залишають Tresorium, доки явно не увімкнено і режим транспорту, і згоду для конкретного завдання нижче.",
+      "costTitle": "Політика вартості провайдера",
+      "costCloudByok": "Хмарний BYOK використовує ваш власний API-ключ і тарифікується безпосередньо обраним вами провайдером ШІ за його цінами на токени.",
+      "costLocalOperator": "Локальний рушій оператора працює на інфраструктурі вашого оператора сервера без оплати хмарного API.",
+      "previewDraftLabel": "Перегляд чернетки (не збережено)",
+      "savedActiveLabel": "Збережена активна конфігурація",
+      "currentlySavedSummary": "Зараз збережено: {{status}} · хост: {{host}} · згоди: {{count}}"
+    },
+    "consents": {
+      "heading": "Згода для кожної цілі окремо",
+      "description": "Кожна ціль вимкнена за замовчуванням і прив'язана суворо до вашого особистого облікового запису. Вмикайте лише потрібні завдання.",
+      "lastUpdated": "Востаннє оновлено налаштування згод: {{date}}",
+      "receiptOcr": {
+        "title": "Чернетки OCR чеків і рахунків",
+        "scope": "Передає лише обраний очищений файл чека чи рахунку для формування чернетки продавця, дати, сум і позицій на вашу перевірку."
+      },
+      "categorySuggestions": {
+        "title": "Пропозиції категорій",
+        "scope": "Передає лише очищеного контрагента, опис, суму та список ваших категорій для підбору чернетки категорії. Номери карток і облікові дані ніколи не надсилаються."
+      },
+      "bankPdfPreview": {
+        "title": "Попередній перегляд банківської PDF-виписки",
+        "scope": "Передає весь обраний файл PDF-виписки, щоб сформувати редагований перегляд перед ручним імпортом."
+      },
+      "assistant": {
+        "title": "Фінансовий ШІ-помічник",
+        "scope": "Передає лише ваш явний запит і мінімальні метрики у межах області доступу, потрібні для відповіді або створення чернеток пропозицій з обмеженим TTL."
+      }
+    },
+    "provider": {
+      "heading": "Провайдер і сховище ключа BYOK",
+      "description": "Оберіть нульовий вихідний ШІ, власного HTTPS-провайдера BYOK або локальний рушій, налаштований оператором.",
+      "modeLabel": "Режим транспорту",
+      "modes": {
+        "disabled": "Вимкнено — нульовий вихідний ШІ-трафік",
+        "cloudByok": "Хмарний BYOK — власний HTTPS-провайдер та API-ключ",
+        "localOperatorAvailable": "Локальний рушій оператора ({{host}})",
+        "localOperatorUnavailable": "Локальний рушій оператора (не налаштовано оператором сервера)"
+      },
+      "localOperatorNotice": "Джерела локального рушія ШІ задаються виключно оператором сервера (TRESORIUM_LOCAL_AI_ORIGIN) і не можуть вказуватися кінцевими користувачами.",
+      "cloudProviderLabel": "Формат хмарного провайдера",
+      "cloudProviders": {
+        "openai": "OpenAI — https://api.openai.com/v1",
+        "openaiCompatible": "Сумісний з OpenAI HTTPS-хост"
+      },
+      "modelLabel": "Назва віддаленої моделі",
+      "modelPlaceholder": "напр. gpt-4.1-mini",
+      "baseUrlLabel": "Віддалений базовий HTTPS URL",
+      "baseUrlHint": "Лише HTTPS, публічне доменне ім'я DNS на порту 443, без IP-адрес, без облікових даних в URL і без перенаправлень.",
+      "apiKeyLabel": "Ваш API-ключ",
+      "apiKeyStored": "Ключ запечатано ({{hint}})",
+      "apiKeyNotSet": "Ключ не збережено",
+      "apiKeyPlaceholder": "Вставте API-ключ провайдера…",
+      "apiKeyReplacePlaceholder": "Введіть новий ключ для ротації запечатаного ключа…",
+      "removeKey": "Видалити ключ",
+      "removingKey": "Видалення…",
+      "apiKeySecurityHint": "Ваш ключ шифрується за допомогою AES-256-GCM під особистим DEK, ніколи не повертається у відповідях API чи експортах і миттєво очищається з пам'яті браузера після збереження.",
+      "localConfiguredTitle": "Локальний рушій оператора готовий: {{host}}",
+      "localUnconfiguredTitle": "Локальний рушій оператора не налаштовано",
+      "localNoCloudKeyHint": "Tresorium видаляє всі хмарні заголовки Authorization під час звернення до локального рушія оператора.",
+      "localModelLabel": "Назва локальної моделі",
+      "localModelPlaceholder": "напр. llama3.2-vision"
+    },
+    "actions": {
+      "save": "Зберегти налаштування ШІ",
+      "discardDraft": "Скасувати чернетку"
+    },
+    "revoke": {
+      "heading": "Відкликати всі згоди ШІ",
+      "description": "Миттєво вимкнути всі чотири цілі ШІ та зупинити транспорт ШІ в один клік.",
+      "wipeKeyLabel": "Також назавжди видалити збережений API-ключ BYOK",
+      "guarantee": "Набуває чинності миттєво — після відкликання жоден вихідний запит ШІ не дозволяється.",
+      "button": "Відкликати всі згоди ШІ",
+      "revoking": "Відкликання…"
+    },
+    "notices": {
+      "saved": "Налаштування ШІ та особисті згоди збережено.",
+      "keyRemoved": "Запечатаний API-ключ BYOK назавжди видалено.",
+      "consentRevoked": "Усі згоди ШІ відкликано, транспорт ШІ вимкнено."
+    },
+    "errors": {
+      "urlForbidden": "Віддалений базовий URL має бути коректним публічним HTTPS-хостом на порту 443 без облікових даних, IP-літералів чи локальних адрес.",
+      "localUnconfigured": "Оператор сервера не налаштував локальний рушій ШІ на цьому екземплярі.",
+      "cardSecretForbidden": "Номери карток (PAN), коди CVV/CVC і PIN суворо заборонені в полях налаштувань.",
+      "revisionConflict": "Ваші налаштування змінилися в іншій вкладці. Оновіть сторінку та спробуйте ще раз.",
+      "forbidden": "Ваша роль у просторі не дозволяє змінювати налаштування ШІ.",
+      "keyTooShort": "API-ключ BYOK має містити щонайменше 8 символів.",
+      "generic": "Не вдалося оновити налаштування ШІ. Спробуйте ще раз.",
+      "keyRotationRequired": "Перехід на іншого провайдера або сервер вимагає введення нового API-ключа в тому самому збереженні.",
+      "capabilityUnsupported": "Обраний провайдер або формат з'єднання не підтримує цей тип документа (наприклад, повні PDF-виписки)."
+    },
+    "steps": {
+      "step1Title": "Крок 1 · Оберіть провайдера ШІ",
+      "step1Desc": "Tresorium повністю працює без ШІ. Оберіть хмарного провайдера зі своїм ключем, локальну Ollama або залиште ШІ вимкненим.",
+      "step2Title": "Крок 2 · Ключ, модель і з'єднання",
+      "step2Desc": "Вставте ваш API-ключ та оберіть модель. Ключ зберігається надійно й більше не відображається.",
+      "step3Title": "Крок 3 · Оберіть, у чому ШІ може допомагати",
+      "step3Desc": "Кожне завдання має окрему згоду. ШІ завжди спочатку створює чернетку для вашого підтвердження.",
+      "step2LocalTitle": "2. Стан локального рушія (хмарний ключ не потрібен)",
+      "step2LocalDesc": "Цей режим використовує локальний оператор адміністратора — зовнішній API-ключ не потрібен."
+    },
+    "cards": {
+      "disabledTitle": "ШІ вимкнено",
+      "disabledDesc": "Жодних вихідних запитів. Tresorium працює повністю без ШІ.",
+      "anthropicTitle": "Anthropic Claude",
+      "anthropicDesc": "Сильний фінансовий аналіз, OCR чеків і повних PDF-виписок.",
+      "openaiTitle": "OpenAI ChatGPT",
+      "openaiDesc": "Швидкий асистент, зчитування чеків та перегляд PDF-виписок.",
+      "geminiTitle": "Google Gemini",
+      "geminiDesc": "Швидка й економна модель із OCR чеків та нативною підтримкою PDF.",
+      "openaiCompatibleTitle": "OpenRouter / власний сервер",
+      "openaiCompatibleDesc": "Будь-який сумісний HTTPS-сервер, напр. OpenRouter, Groq або Mistral.",
+      "localOperatorTitle": "Локальна Ollama",
+      "localOperatorDesc": "Приватний рушій від адміністратора сервера без плати за токени.",
+      "selectedBadge": "Обрано",
+      "pinnedHostBadge": "Офіційна адреса: {{host}}",
+      "unavailableBadge": "Не налаштовано",
+      "pdfSupportedTag": "Чеки + PDF",
+      "imageOnlyTag": "Чеки (зображення)"
+    },
+    "protocol": {
+      "label": "Формат з'єднання",
+      "chatCompletions": "Стандартний чат (OpenRouter / Groq / Mistral)",
+      "responses": "OpenAI Responses (підтримує також PDF-виписки)",
+      "hint": "Більшість провайдерів, як-от OpenRouter, використовують стандартний формат чату.",
+      "suggestedModels": "Рекомендовані моделі:"
+    },
+    "recipientChange": {
+      "title": "Ви змінюєте отримувача даних ШІ",
+      "description": "Ви переходите з {{from}} на {{to}}. Для безпеки вставте новий API-ключ для нового провайдера та підтвердьте перенесення згод.",
+      "confirmLabel": "Підтверджую надсилання обраних завдань на {{host}} із цим новим ключем",
+      "freshKeyRequiredHint": "Вставте вище новий API-ключ для {{host}}, щоб зберегти зміну."
+    },
+    "capabilities": {
+      "bankPdfUnsupportedBadge": "Недоступно в цьому форматі",
+      "bankPdfUnsupportedNote": "Цей формат підтримує асистента, підказки категорій і фото чеків, але не читає повні PDF-виписки. Для PDF оберіть Anthropic Claude, OpenAI або Google Gemini."
+    },
+    "disabledCardHint": "ШІ наразі вимкнено. Оберіть провайдера на Кроці 1 або збережіть, щоб залишатися без ШІ.",
+    "techNote": {
+      "summary": "Технічні деталі безпеки та приватності",
+      "encryption": "Ваш API-ключ шифрується AES-256-GCM під вашим приватним ключем сховища, не потрапляє до експортів і журналів та миттєво очищується з пам'яті браузера після збереження.",
+      "network": "Хмарні запити використовують лише HTTPS на порту 443 із закріпленим DNS, перевіркою TLS/SNI, блокуванням приватних IP і перенаправлень без проксі."
+    },
+    "unsavedBannerTitle": "Є незбережені зміни в чернетці",
+    "unsavedBannerDesc": "Активна конфігурація не зміниться, доки ви не натиснете Зберегти."
+  },
+  "suggestions": {
+    "title": "Пропозиції ШІ та черга перевірки",
+    "subtitle": "Кожне розпізнавання ШІ залишається чернеткою на розгляді, доки ви не перевірите, не відредагуєте й явно не схвалите його. Детерміновані правила M1 завжди спрацьовують першими без викликів ШІ.",
+    "humanInLoopBadge": "Чернетка ШІ · потрібне схвалення",
+    "readOnlyBadge": "Лише читання",
+    "errorTitle": "Не вдалося завантажити пропозиції ШІ",
+    "errorDescription": "Спробуйте ще раз завантажити чергу пропозицій ШІ вашого простору.",
+    "emptyTitle": "За цими фільтрами немає чернеток ШІ",
+    "emptyDescription": "Запустіть добровільну чернетку ШІ-OCR з картки чека або запросіть підбір категорії, коли активовано вашу особисту згоду ШІ.",
+    "modulePartialNotice": "Один або кілька додаткових модулів («Чеки та рахунки» чи «ШІ-помічник») вимкнено. Ви можете переглядати чернетки, але схвалення для вимкнених модулів заблоковано.",
+    "untitledReceipt": "Чернетка OCR чека",
+    "bankPdfTitle": "Перегляд PDF-виписки банку (рядків: {{count}})",
+    "expiresAt": "Дійсна до: {{date}}",
+    "optInBanner": {
+      "offTitle": "Пропозиції ШІ вимкнено за замовчуванням (нульовий вихідний трафік)",
+      "offDescription": "Tresorium працює на 100% без ШІ. Увімкніть згоду для конкретних цілей і налаштуйте провайдера BYOK або локальний рушій оператора, щоб створювати чернетки.",
+      "configureCta": "Налаштувати ШІ та згоди",
+      "activeLabel": "Особиста згода ШІ:",
+      "on": "УВІМК.",
+      "off": "ВИМК.",
+      "partialOffTitle": "Автоматичні пропозиції документів і категорій вимкнено",
+      "partialOffDescription": "ШІ-чат залишається активним, але згоди на OCR чеків, пропозиції категорій і попередній перегляд PDF-виписок вимкнено. Увімкніть потрібні згоди в налаштуваннях ШІ, щоб створювати чернетки в цій черзі."
+    },
+    "badges": {
+      "aiDraftRequiresApproval": "Пропозиція ШІ (чернетка — потрібне схвалення)"
+    },
+    "kinds": {
+      "receipt_ocr": "OCR чека",
+      "category_suggestion": "Пропозиція категорії",
+      "bank_pdf_preview": "Перегляд PDF банку"
+    },
+    "kindDescriptions": {
+      "receipt_ocr": "Відредагуйте продавця, дату, суму та позиції перед збереженням у документ. Нічого не прив'язується й не проводиться автоматично.",
+      "category_suggestion": "Запропоновано лише тоді, коли жодне детерміноване правило не спрацювало. Оберіть або підтвердьте категорію в тій самій області перед схваленням.",
+      "bank_pdf_preview": "Редаговані рядки перегляду, витягнуті з PDF-виписки банку. Схвалення підтверджує лише рядки перегляду й ніколи не проводить транзакції автоматично."
+    },
+    "statuses": {
+      "pending": "На розгляді",
+      "approved": "Схвалено",
+      "rejected": "Відхилено",
+      "expired": "Термін минув"
+    },
+    "providers": {
+      "cloud_byok": "Хмарний BYOK",
+      "local_operator": "Локальний оператор"
+    },
+    "filters": {
+      "statusLabel": "Статус чернетки",
+      "allStatuses": "Усі статуси",
+      "kindLabel": "Тип пропозиції",
+      "allKinds": "Усі типи",
+      "documentScoped": "Фільтр за документом",
+      "clearDocument": "Показати всі документи"
+    },
+    "receipt": {
+      "vendorLabel": "Продавець / Постачальник",
+      "vendorPlaceholder": "напр. Аптека, Продуктовий магазин",
+      "dayLabel": "Дата чека",
+      "totalLabel": "Загальна сума",
+      "currencyLabel": "Валюта",
+      "itemsHeading": "Розпізнані позиції ({{count}})",
+      "addItem": "Додати позицію",
+      "noItems": "Позиції не розпізнано. Ви можете схвалити лише метадані або додати позиції вручну.",
+      "itemLabel": "Назва позиції",
+      "itemAmount": "Сума",
+      "itemCategory": "Категорія",
+      "noCategory": "Без категорії",
+      "removeItem": "Видалити позицію",
+      "sumMismatchHint": "Сума позицій ({{itemsSum}}) має точно відповідати загальній сумі чека перед збереженням.",
+      "suggestedHints": "Знайдено відповідних проведених транзакцій-кандидатів: {{count}} (підказка лише для перегляду).",
+      "suggestedHintsNote": "Кандидати ніколи не прив'язуються автоматично — перевірте та прив'яжіть їх явно на сторінці деталей чека.",
+      "applySplitsLabel": "Також застосувати позиції як розподіл до пов'язаної транзакції (без зміни балансу рахунку)"
+    },
+    "category": {
+      "rationaleLabel": "Обґрунтування моделі",
+      "selectLabel": "Категорія для призначення при схваленні"
+    },
+    "bankPdf": {
+      "noAutoPostNote": "Схвалення підтверджує ці редаговані рядки перегляду для ручного імпорту — жодна транзакція не проводиться автоматично.",
+      "emptyRows": "Рядки виписки не витягнуто.",
+      "bookedOn": "Дата проведення",
+      "amount": "Сума",
+      "payee": "Контрагент",
+      "memo": "Опис / призначення",
+      "removeRow": "Видалити рядок",
+      "openImport": "Відкрити імпорт виписок"
+    },
+    "actions": {
+      "refresh": "Оновити",
+      "openAiSettings": "ШІ та згоди",
+      "openSetup": "Налаштування простору",
+      "openDocument": "Відкрити документ",
+      "reject": "Відхилити чернетку",
+      "approveAndSave": "Схвалити й зберегти",
+      "saving": "Збереження…",
+      "openAssistantQueue": "Операції в Treso",
+      "showAllDrafts": "Показати всі статуси",
+      "addReceiptCta": "Додати чек",
+      "openTransactionsCta": "Відкрити транзакції"
+    },
+    "notices": {
+      "approved": "Чернетку ШІ схвалено, зміни збережено.",
+      "bankPdfApproved": "Рядки перегляду PDF-виписки схвалено для ручного імпорту (жодної транзакції не проведено автоматично).",
+      "rejected": "Чернетку ШІ відхилено без жодних змін у ваших даних."
+    },
+    "errors": {
+      "cardSecretForbidden": "Номери карток (PAN), коди CVV/CVC і PIN суворо заборонені.",
+      "draftExpired": "Термін дії цієї чернетки ШІ минув. Створіть нову чернетку, якщо вона ще потрібна.",
+      "alreadyDecided": "Цю чернетку ШІ вже було схвалено або відхилено.",
+      "settlementManaged": "Документи, пов'язані із взаєморозрахунками, не можна змінювати через чернетки ШІ-OCR.",
+      "splitCategoryConflict": "Ця транзакція вже має розподіл за категоріями і не може отримати єдину категорію.",
+      "transferCategoryForbidden": "Підтвердженим внутрішнім переказам не можна призначати категорію.",
+      "moduleDisabled": "Спершу увімкніть потрібний модуль у налаштуваннях простору перед схваленням цієї чернетки.",
+      "invalidDraft": "Значення чернетки не пройшли сувору перевірку (перевірте суми, дати й категорії).",
+      "invalidCategory": "Оберіть активну категорію, що належить до тієї самої області доступу.",
+      "itemLabelRequired": "Кожна позиція чека має містити непорожню назву.",
+      "invalidAmount": "Введіть коректну десяткову суму відповідно до точності валюти.",
+      "sumMismatch": "Сума позицій має дорівнювати загальній сумі чека перед схваленням.",
+      "forbidden": "Ваша роль у просторі не дозволяє схвалювати чи відхиляти чернетки ШІ.",
+      "generic": "Не вдалося обробити цю чернетку ШІ. Перевірте дані та спробуйте ще раз."
+    },
+    "emptyQueueTitle": "Черга пропозицій порожня"
+  },
+  "assistant": {
+    "loadErrorTitle": "Не вдалося завантажити простір помічника",
+    "loadErrorDescription": "Перевірте з'єднання та спробуйте ще раз.",
+    "retry": "Повторити",
+    "eyebrow": "Інструменти лише для читання · Пропозиції в 1 клік · Вбудований MCP",
+    "title": "ШІ-помічник і відкриті навички",
+    "subtitle": "Ставте запитання на базі детермінованих обчислень у найменших одиницях для вашого активного перегляду. Помічник не може напряму змінювати рахунки, транзакції, бюджети, правила чи цілі.",
+    "viewBadge": "Активний перегляд: {{view}}",
+    "moduleDisabledTitle": "Модуль «ШІ-помічник» вимкнено",
+    "moduleDisabledDescription": "Увімкніть модуль «ШІ-помічник і MCP» в налаштуваннях простору, щоб ставити запитання, переглядати пропозиції чи підключати зовнішні MCP-клієнти. Поки модуль вимкнено, запити до ШІ не надсилаються.",
+    "openSetup": "Відкрити налаштування простору",
+    "optInRequiredTitle": "ШІ-помічник потребує вашої явної згоди",
+    "optInRequiredDescription": "Виклики ШІ суворо вимкнені, доки ви не оберете провайдера (хмарний BYOK або локальний Ollama оператора) та не увімкнете згоду на ШІ-помічника в налаштуваннях «ШІ та згоди». Жодного запиту не надіслано.",
+    "localUnavailableTitle": "Локальний рушій ШІ не налаштовано на цьому сервері",
+    "localUnavailableDescription": "У вашому профілі обрано локальний рушій оператора, який наразі недоступний. Tresorium ніколи не перемикається непомітно на хмарні API — змініть провайдера або зверніться до оператора сервера.",
+    "openAiSettings": "Відкрити «ШІ та згоди»",
+    "providerBadgeLocal": "Локальний оператор · {{model}}",
+    "providerBadgeCloud": "Хмарний BYOK · {{model}}",
+    "providerBadgeOff": "ШІ вимкнено",
+    "skillsTitle": "Відкриті навички агента (SKILL.md)",
+    "skillsDescription": "Прозорі аналітичні сценарії, вбудовані в Tresorium. Кожна навичка використовує лише дозволені детерміновані інструменти без зовнішніх викликів.",
+    "skillGeneral": "Довільне запитання",
+    "skillGeneralDescription": "Запитуйте вільно, використовуючи до {{count}} детермінованих фінансових інструментів лише для читання, увімкнених для цього простору.",
+    "skillToolsLabel": "Дозволені інструменти",
+    "skillSelectedBadge": "Обрано",
+    "skillCatalog": {
+      "subscription-audit": {
+        "title": "Аудит підписок",
+        "description": "Перевірка активних регулярних підписок за способами оплати, оцінка річної вартості та підготовка чернеток пропозицій бюджетів або правил."
+      },
+      "monthly-review": {
+        "title": "Місячний огляд",
+        "description": "Підсумок місячних доходів, витрат, структури категорій, виконання бюджетів і відповідних чеків із чернетками правил чи бюджетів."
+      },
+      "lifestyle-creep": {
+        "title": "Перевірка інфляції стилю життя",
+        "description": "Порівняння останніх витрат із попереднім базовим періодом, виявлення зростання підписок і тиску на бюджети з пропозиціями лімітів чи заощаджень."
+      },
+      "big-purchase": {
+        "title": "Симулятор великої покупки",
+        "description": "Моделювання запланованої великої покупки у детермінованому прогнозі грошового потоку та пропозиція конверта цілі заощаджень."
+      },
+      "debt-payoff": {
+        "title": "План погашення боргів",
+        "description": "Порівняння детермінованих графіків погашення «Лавина» та «Снігова куля» з автоматичним перенаправленням звільнених платежів."
+      },
+      "pl-ike-ikze-year-end": {
+        "title": "Річна перевірка лімітів PL IKE / IKZE",
+        "description": "Оцінка залишку річних лімітів внесків IKE, IKZE, OIPE, PPE та PPK у Польщі й перегляд чернетки податкових зобов'язань PIT-38 інструментами лише для читання."
+      },
+      "pl-mortgage-vs-edo": {
+        "title": "Дострокове погашення іпотеки PL vs облігації EDO",
+        "description": "Порівняння економії відсотків при достроковому погашенні іпотеки з моделюванням 10-річних індексованих до інфляції польських облігацій EDO після 19% податку Бельки."
+      },
+      "vehicle-tco": {
+        "title": "Повна вартість володіння авто (TCO)",
+        "description": "Аналіз реальної вартості володіння авто з розділенням грошового відтоку, експлуатаційних витрат, відсотків фінансування, зміни вартості, економічного TCO та ціни за кілометр."
+      },
+      "rental-performance": {
+        "title": "Ефективність орендної нерухомості",
+        "description": "Оцінка чистого операційного доходу від оренди, грошового потоку після фінансування, ROI, дохідності cash-on-cash, XIRR, погашення тіла кредиту та зміни вартості."
+      },
+      "contribution-rebalance": {
+        "title": "План ребалансування внеском",
+        "description": "Розрахунок точного розподілу нового внеску лише через купівлю відповідно до цільових часток, лотів і комісій брокера без продажу активів."
+      },
+      "financial-independence": {
+        "title": "Симулятор фінансової незалежності",
+        "description": "Моделювання цільового капіталу FIRE, коефіцієнта покриття, прогнозного року досягнення цілі, додаткових щомісячних заощаджень, містка ліквідності й реальної траєкторії капіталу."
+      },
+      "pl-oki-year-end": {
+        "title": "Річний огляд польського OKI",
+        "description": "Перегляд річних ощадних та інвестиційних лімітів OKI у Польщі, прогнозу податку на вартість активів, іноземних податків біля джерела, розбіжностей звірки та відокремлення від PIT-38."
+      },
+      "contract-deadlines": {
+        "title": "Строки попередження та поновлення договорів",
+        "description": "Перевірка найближчих вікон попередження за договорами, крайніх дат скасування, вартості поновлення та їх впливу на грошовий потік домогосподарства."
+      },
+      "accountant-checklist": {
+        "title": "Перевірка повноти рахунків для бухгалтера",
+        "description": "Перевірка ліквідності бізнес-простору, несплачених резервів ZUS/PIT/VAT і кількості непідтверджених рахунків перед ручною передачею бухгалтеру."
+      },
+      "receipt-intake": {
+        "title": "Receipt intake & companion actions",
+        "description": "Inspect a staged receipt or invoice, match accounts, categories, and assets, and draft optional split, loan, or cost proposals."
+      },
+      "quick-ledger-entry": {
+        "title": "Quick ledger entry & edit",
+        "description": "Look up visible accounts, categories, and recent transactions, then prepare a draft proposal to add or update an entry."
+      },
+      "inbox-triage": {
+        "title": "Inbox notification triage",
+        "description": "Review pending private inbox events, match them with visible accounts and categories, and draft booking proposals for approval."
+      },
+      "wealth-valuation-checkup": {
+        "title": "Wealth valuation checkup",
+        "description": "Inspect FX, gold, portfolio, and asset valuations for staleness and draft free quote refreshes or manual valuation updates."
+      },
+      "household-split-helper": {
+        "title": "Household & shared split helper",
+        "description": "Inspect visible accounts, shared transactions, personal loans, and subscriptions to draft settlements, IOUs, or split subscriptions."
+      },
+      "workspace-setup-coach": {
+        "title": "Workspace setup coach",
+        "description": "Review enabled workspace modules and help workspace owners draft safe proposals to enable or disable optional domain modules."
+      }
+    },
+    "skillStarterPrompts": {
+      "subscription-audit": "Проведи аудит усіх регулярних підписок за картками та виділи дубльовані або найдорожчі плани.",
+      "monthly-review": "Зроби детермінований огляд місячних витрат і виконання бюджетів за поточний місяць.",
+      "lifestyle-creep": "Порівняй мої останні категорії витрат і регулярні зобов'язання, щоб виявити інфляцію стилю життя.",
+      "big-purchase": "Змоделюй велику заплановану покупку в 6-місячному прогнозі грошового потоку та перевір, чи залишиться баланс додатним.",
+      "debt-payoff": "Порівняй терміни погашення за стратегіями «Лавина» і «Снігова куля» для моїх активних кредитів із додатковою щомісячною переплатою.",
+      "pl-ike-ikze-year-end": "Перевір залишок моїх річних лімітів IKE, IKZE, OIPE, PPE та PPK у Польщі й підсумуй чернетку зобов'язань PIT-38.",
+      "pl-mortgage-vs-edo": "Порівняй економію від дострокового погашення іпотеки з 10-річними інфляційними польськими казначейськими облігаціями EDO після 19% податку Бельки.",
+      "vehicle-tco": "Скільки реально коштує мій автомобіль за грошовим відтоком, економічним TCO та в розрахунку на кілометр за цей період?",
+      "rental-performance": "Чи залишається вигідною моя орендна нерухомість, якщо відокремити операційні витрати, фінансування, CAPEX, податки та зміну вартості?",
+      "contribution-rebalance": "Як найкраще розподілити мій наступний внесок у портфель за цільовими частками з урахуванням дискретних лотів і комісій без продажу?",
+      "financial-independence": "Коли я зможу досягти фінансової незалежності за поточних припущень і який місток ліквідності мені потрібен?",
+      "pl-oki-year-end": "Підготуй річний огляд польського OKI: ліміти, податок на вартість активів, іноземний податок біля джерела та розбіжності звірки.",
+      "contract-deadlines": "Які вікна попередження та крайні дати скасування договорів наближаються і як поновлення вплинуть на грошовий потік?",
+      "accountant-checklist": "Чи всі бізнес-рахунки підтверджено для бухгалтера та чи покриті резерви ZUS, PIT і VAT за цей період?",
+      "receipt-intake": "Review my latest staged receipt and prepare a matching expense, asset cost, or shared split proposal.",
+      "quick-ledger-entry": "Help me draft a new transaction or update an existing uncategorized entry in my ledger.",
+      "inbox-triage": "Review my pending inbox notifications and draft booking proposals with matching accounts and categories.",
+      "wealth-valuation-checkup": "Check which asset valuations or market quotes are stale and draft a free refresh or manual valuation update.",
+      "household-split-helper": "Review recent shared expenses and subscriptions, and draft a household settlement or personal loan split proposal.",
+      "workspace-setup-coach": "Review which workspace modules are enabled and suggest safe optional modules I might enable or turn off."
+    },
+    "composerTitle": "Запитайте помічника",
+    "composerDescription": "Усі підсумки обчислюються Tresorium детерміновано в найменших одиницях. Текст транзакцій ізольований як недовірені дані, щоб ін'єкція підказок не могла викликати запис.",
+    "promptLabel": "Ваше фінансове запитання",
+    "promptPlaceholder": "напр. Скільки я витрачаю щомісяця на стримінгові підписки за кожною карткою і що станеться з моїм 6-місячним балансом, якщо наступного місяця я витрачу 2 000 PLN?",
+    "submitButton": "Запитати помічника",
+    "submittingButton": "Детермінований аналіз…",
+    "clearSkill": "Скинути навичку",
+    "safetyNote": "Без прямого запису в БД · store=false · Ніколи не вставляйте PAN картки, CVV чи PIN.",
+    "answerTitle": "Відповідь помічника",
+    "answerMeta": "{{provider}} · {{model}} · Перегляд: {{view}}",
+    "answerUntrustedReminder": "Перевіряйте рекомендації перед схваленням будь-яких запропонованих змін.",
+    "toolCitationsTitle": "Виконані детерміновані інструменти ({{count}})",
+    "toolCitationReadonly": "Лише читання",
+    "toolCitationProposal": "Чернетка пропозиції",
+    "toolCitationError": "Заблоковано / помилка",
+    "proposalsCreatedBanner": "Сформовано чернеток пропозицій нижче: {{count}} — перегляньте та схваліть явно в 1 клік.",
+    "proposalsTitle": "Пропозиції на розгляді (схвалення в 1 клік)",
+    "proposalsDescription": "Помічник може створювати лише тимчасові чернетки пропозицій (TTL <= 7 днів). У вашому журналі, правилах, бюджетах і цілях нічого не змінюється без вашого явного схвалення.",
+    "proposalsEmptyTitle": "Пропозицій ще немає",
+    "proposalsEmptyDescription": "Коли помічник порекомендує нове правило категоризації, ліміт бюджету чи ціль заощаджень, чернетка з'явиться тут для перевірки в 1 клік.",
+    "viewerReadOnlyNote": "Ваша роль у просторі — Спостерігач (лише читання). Схвалювати чи відхиляти пропозиції можуть лише Власники та Учасники.",
+    "proposalKinds": {
+      "propose_rule": "Пропозиція правила",
+      "propose_budget": "Пропозиція бюджету",
+      "propose_goal": "Пропозиція цілі заощаджень",
+      "propose_transaction": "Transaction proposal",
+      "propose_transaction_update": "Transaction update",
+      "propose_receipt_commit": "Receipt commit",
+      "propose_refresh_free_quotes": "Free quote refresh",
+      "propose_account": "Account proposal",
+      "propose_account_archive": "Archive / restore account",
+      "propose_category": "Category proposal",
+      "propose_tag": "Tag proposal",
+      "propose_subscription": "Subscription proposal",
+      "propose_subscription_update": "Subscription update",
+      "propose_contract": "Contract proposal",
+      "propose_contract_update": "Contract update",
+      "propose_project": "Project proposal",
+      "propose_personal_loan": "Personal loan / split proposal",
+      "propose_household_settlement": "Household settlement share",
+      "propose_inbox_book": "Inbox item booking",
+      "propose_manual_valuation": "Manual valuation",
+      "propose_crypto_holding": "Crypto holding proposal",
+      "propose_metal_holding": "Precious metal holding",
+      "propose_bond_lot": "Treasury bond lot",
+      "propose_portfolio_trade": "Portfolio trade",
+      "propose_property_asset": "Property / vehicle asset",
+      "propose_asset_cost": "Asset cost allocation",
+      "propose_business_cost": "Business cost allocation",
+      "propose_budget_update": "Budget update",
+      "propose_goal_update": "Goal update",
+      "propose_rule_update": "Rule update",
+      "propose_workspace_modules": "Workspace module change"
+    },
+    "proposalStatus": {
+      "pending": "На розгляді",
+      "approved": "Схвалено",
+      "rejected": "Відхилено",
+      "expired": "Термін минув",
+      "applying": "Applying…"
+    },
+    "proposalFields": {
+      "rationale": "Обґрунтування",
+      "scope": "Область доступу",
+      "scopePrivate": "Особиста",
+      "scopeShared": "Спільна",
+      "pattern": "Шаблон",
+      "matchField": "Поле збігу",
+      "priority": "Пріоритет",
+      "categoryId": "ID категорії",
+      "limit": "Місячний ліміт",
+      "month": "Місяць початку",
+      "goalName": "Назва цілі",
+      "target": "Цільова сума",
+      "targetDate": "Цільова дата",
+      "notes": "Примітки",
+      "expiresAt": "Дійсна до: {{time}}",
+      "appliedResource": "ID застосованого ресурсу: {{id}}",
+      "matchFieldValues": {
+        "payee": "Отримувач",
+        "title": "Назва",
+        "both": "Отримувач і назва"
+      }
+    },
+    "approveButton": "Схвалити й застосувати",
+    "approvingButton": "Застосування…",
+    "rejectButton": "Відхилити",
+    "rejectingButton": "Відхилення…",
+    "refreshProposals": "Оновити",
+    "mcpTitle": "Вбудований MCP-сервер лише для читання",
+    "mcpDescription": "Підключайте зовнішніх ШІ-агентів (Claude Desktop, Cursor, OpenAI Agents) через Streamable HTTP за допомогою Personal Access Token з обмеженими правами. Суворо лише для читання — жодних інструментів запису чи пропозицій не відкрито.",
+    "mcpEndpointLabel": "Кінцева точка Streamable HTTP",
+    "mcpCopyEndpoint": "Копіювати URL",
+    "mcpCopiedEndpoint": "Скопійовано",
+    "mcpAuthRequirement": "Обов'язковий заголовок: Authorization: Bearer <PAT> із правом read:finance (cookie-сесії відхиляються; кожен виклик журналюється).",
+    "mcpToolsHeading": "Каталог інструментів лише для читання (відфільтровано за модулями й країною простору, до {{count}})",
+    "mcpCreatePatButton": "Керувати токенами read:finance у «Безпеці»",
+    "feedback": {
+      "approved": "Пропозицію схвалено й застосовано до вашого простору.",
+      "rejected": "Пропозицію відхилено без жодних змін у ваших даних."
+    },
+    "errors": {
+      "cardSecretForbidden": "Номери карток (PAN), коди CVV/CVC і PIN суворо заборонені.",
+      "moduleDisabled": "Спершу увімкніть модуль «ШІ-помічник» у налаштуваннях простору.",
+      "consentRequired": "Спершу увімкніть добровільну згоду ШІ-помічника в налаштуваннях «ШІ та згоди».",
+      "localUnavailable": "Локальний рушій ШІ оператора не налаштовано на цьому сервері.",
+      "proposalExpired": "Термін дії цієї пропозиції минув, її більше не можна застосувати.",
+      "alreadyDecided": "Цю пропозицію вже було схвалено або відхилено.",
+      "forbidden": "Ваша роль у просторі не дозволяє виконати цю дію.",
+      "queryFailed": "Не вдалося виконати запит до помічника. Перевірте налаштування провайдера ШІ та спробуйте ще раз.",
+      "decisionFailed": "Не вдалося оновити цю пропозицію. Оновіть сторінку та спробуйте ще раз."
+    },
+    "openLocalTreso": "Відкрити локальний Treso (без ШІ)",
+    "disabledSkillsHint": "Доступно після ввімкнення ШІ ({{count}} навичок)",
+    "mcpAdvancedTitle": "Для досвідчених (MCP)",
+    "mcpExpandToggle": "Показати деталі MCP",
+    "mcpCollapseToggle": "Сховати деталі MCP",
+    "reviewInQueueBelow": "Переглянути нижче",
+    "openSuggestionsQueue": "Чернетки документів і категорій",
+    "proposalsHistoryTitle": "Історія пропозицій ({{count}})",
+    "proposalsHistoryShow": "Показати історію",
+    "proposalsHistoryHide": "Сховати історію",
+    "skillOperationalBadge": "Action"
+  },
+  "tresoChat": {
+    "modeBBadge": "ШІ-чат",
+    "modeBSubtitle": "Фінансовий аналітик · тимчасова розмова в пам’яті",
+    "tabChat": "ШІ-чат",
+    "tabGuide": "Гід",
+    "expandFullView": "Відкрити повний вигляд асистента",
+    "clearConversation": "Очистити чат",
+    "privacyShieldButton": "Що надсилається?",
+    "privacyShieldTitle": "Що зараз залишає Tresorium?",
+    "privacyShieldRecipient": "Активний отримувач: {{host}}",
+    "privacyShieldScope": "Надсилається лише ваш запит, до 6 останніх реплік цієї розмови в пам’яті та мінімальні точні показники. Номери карток і паролі заблоковано.",
+    "privacyShieldEphemeralNote": "Розмова існує лише в оперативній пам’яті — не зберігається в базі чи браузері та очищається при виході, зміні простору/вигляду, провайдера або офлайн.",
+    "privacyShieldDisableAi": "Вимкнути ШІ",
+    "privacyShieldDisablingAi": "Вимикання…",
+    "privacyShieldTechSummary": "Технічні деталі безпеки",
+    "privacyShieldTechBody": "Запити проходять через захищений HTTPS-транспорт Tresorium (перевірка DNS/TLS, без перенаправлень, store=false). Інструменти працюють лише на читання.",
+    "contextScreenLabel": "Екран: {{screen}}",
+    "topicsHeading": "Теми для перевірки",
+    "topicsShowAll": "Усі теми ({{count}})",
+    "topicsShowLess": "Показати менше",
+    "emptyGreetingTitle": "Запитайте Treso про ваші цифри",
+    "emptyGreetingBody": "Оберіть тему вище або поставте запитання своїми словами. Усі суми отримані з точних розрахунків активного вигляду.",
+    "composerPlaceholder": "Запитайте про витрати, підписки, ліміти або прогноз…",
+    "sendButton": "Надіслати",
+    "citationsSummary": "Перевірено точні інструменти ({{count}})",
+    "inFlightError": "Treso ще обробляє попереднє повідомлення. Зачекайте трохи й спробуйте ще раз.",
+    "offlineClearedNotice": "З’єднання втрачено — розмову очищено з пам’яті для вашої приватності.",
+    "providerPills": {
+      "anthropic": "Claude · хмара",
+      "openai": "GPT · хмара",
+      "gemini": "Gemini · хмара",
+      "openai_compatible": "Власний сервер · хмара",
+      "local_operator": "Ollama · локально"
+    },
+    "thinkingStages": {
+      "stage1": "Перевіряю ваші транзакції…",
+      "stage2": "Порівнюю бюджети й категорії…",
+      "stage3": "Готую підсумок…"
+    },
+    "receiptAttachedUserMessage": "Attached receipt: {{filename}}",
+    "receiptStagedAssistantMessage": "Receipt staged safely. Review the fields below and confirm how to save it.",
+    "receiptWithPromptPlaceholder": "Optional note for Treso about this receipt (or press Send to review)…",
+    "multiProposalHeading": "Запропоновані зміни ({{count}})",
+    "multiProposalReview": "Переглянути",
+    "multiProposalCollapse": "Згорнути",
+    "multiProposalMaskedItem": "Пропозиція #{{index}} (суму приховано)",
+    "multiProposalStatusPending": "Очікує рішення",
+    "multiProposalStatusApproved": "Підтверджено",
+    "multiProposalStatusRejected": "Відхилено",
+    "multiProposalStatusExpired": "Прострочено",
+    "privacyShieldAttachmentsNote": "Прикріплені чеки шифруються й зберігаються локально; зображення надсилається до AI лише за активної згоди OCR і вимкненого локального режиму.",
+    "privacyShieldRevokeDetail": "Вимкнення AI негайно відкликає всі згоди AI (чат, OCR чеків, категорії та PDF). Збережений API-ключ можна видалити в Налаштуваннях AI.",
+    "privacyShieldMaskNote": "Приховування сум захищає екран і не змінює згоди на обробку даних AI.",
+    "partialProposalFailure": "Збережено пропозицій: {{saved}} · не вдалося підготувати: {{failed}}. Перевірте відсутні дані або спробуйте ще раз.",
+    "allProposalsFailed": "Не вдалося підготувати пропозицій: {{failed}} — жодних змін не збережено."
+  },
+  "tresoProposal": {
+    "affectedCount": "Стосується {{count}} видимих транзакцій у цьому діапазоні",
+    "approveAction": "Схвалити",
+    "editAction": "Редагувати",
+    "rejectAction": "Відхилити",
+    "approvedTitle": "Схвалено та застосовано — дані оновлено",
+    "rejectedTitle": "Відхилено без жодних змін",
+    "editingHintBanner": "Попередньо заповнено з пропозиції Treso. Збереження замінить очікувану пропозицію.",
+    "categoryLabel": "Категорія"
+  },
+  "tresoAction": {
+    "deterministicImpactLabel": "Точний вплив зміни",
+    "cautionBanner": "High-impact action — verify amounts, accounts, and scope carefully before confirming.",
+    "confirmAction": "Підтвердити",
+    "reviewInApp": "Open view",
+    "conflictBanner": "This record was modified elsewhere while you were reviewing it. Refresh to load the latest version before trying again.",
+    "cooldownBanner": "Free quotes were refreshed recently. Wait {{seconds}} seconds and try again.",
+    "diffField": "Field",
+    "diffBefore": "Before",
+    "diffAfter": "After",
+    "pickAccount": "Select account",
+    "transactionKindLabel": "Entry type",
+    "fromAccountLabel": "From account",
+    "toAccountLabel": "To account",
+    "counterAmountLabel": "Destination amount",
+    "refreshHint": "Refreshes free NBP/ECB exchange rates, NBP gold price, and local Polish retail bond valuations.",
+    "refreshSummary": "Updated {{fx}} FX rates and {{bonds}} bond series.",
+    "txKinds": {
+      "expense": "Expense",
+      "income": "Income",
+      "transfer": "Transfer"
+    },
+    "receipt": {
+      "thumbnailAlt": "Staged receipt preview",
+      "ocrBadgeActive": "OCR extracted",
+      "ocrBadgeLocal": "Local staging",
+      "ocrFallbackNotice": "Automatic reading was unavailable — enter the amount manually or link this file to an existing bank transaction.",
+      "commitModeLabel": "How to save this receipt",
+      "modes": {
+        "create_transaction": "Expense + Archive",
+        "link_existing": "Link to transaction",
+        "archive_only": "Archive only"
+      },
+      "linkTransactionLabel": "Matching transaction",
+      "linkTransactionPlaceholder": "Choose a transaction to link",
+      "noCandidatesHint": "No recent unlinked transactions found in this scope — create a new expense or archive only.",
+      "docTypeLabel": "Document type",
+      "docTypes": {
+        "receipt": "Receipt",
+        "invoice": "Invoice",
+        "bill": "Bill"
+      },
+      "warrantyMonthsLabel": "Warranty (months)",
+      "warrantyPlaceholder": "e.g. 24"
+    },
+    "validation": {
+      "accountRequired": "Select an account matching the chosen scope.",
+      "counterAccountRequired": "Select a different destination account in the same scope.",
+      "amountRequired": "Enter a valid positive amount.",
+      "counterAmountRequired": "Enter a valid positive destination amount.",
+      "dateRequired": "Select a valid date.",
+      "categoryRequired": "Select a category matching the chosen scope.",
+      "patternRequired": "Enter a matching pattern.",
+      "nameRequired": "Enter a name.",
+      "linkTransactionRequired": "Choose a transaction to link this receipt to.",
+      "warrantyInvalid": "Enter a warranty duration between 0 and 240 months.",
+      "moduleRequired": "Keep at least one module to enable or disable.",
+      "splitAmountInvalid": "Сума підписки несумісна з налаштованим поділом витрат."
+    },
+    "errors": {
+      "scopeMismatch": "Selected account or category does not match the chosen scope. Pick a matching item and confirm again."
+    },
+    "modifiedBadge": "Змінено перед підтвердженням",
+    "fieldModifiedTag": "змінено",
+    "invalidDraftSummary": "Виправте виділені поля, щоб перерахувати точний вплив і підтвердити.",
+    "applyingBanner": "Операція застосовується. Якщо з’єднання перервалося, оновіть статус за мить.",
+    "applyingRefreshAction": "Оновити статус",
+    "fields": {
+      "name": "Name",
+      "kind": "Type",
+      "currency": "Currency",
+      "openingBalance": "Opening balance",
+      "color": "Color",
+      "cadence": "Cadence",
+      "nextDueOn": "Next due date",
+      "status": "Status",
+      "paymentMethod": "Payment method",
+      "noneSelected": "None",
+      "provider": "Provider",
+      "decision": "Decision",
+      "endsOn": "End date",
+      "renewalAmount": "Renewal amount",
+      "noticePeriod": "Notice period",
+      "noticeUnit": "Unit",
+      "autoRenew": "Auto-renew",
+      "budget": "Budget",
+      "party": "Person / counterparty",
+      "dueOn": "Due date",
+      "label": "Label",
+      "includeReceipt": "Include attached receipt",
+      "price": "Unit price",
+      "valuationDay": "Valuation date",
+      "quantityAtoms": "Quantity (base units)",
+      "costBasis": "Acquisition cost",
+      "form": "Form",
+      "units": "Units",
+      "weight": "Gross weight",
+      "weightUnit": "Weight unit",
+      "series": "Bond series",
+      "portfolio": "Portfolio",
+      "postCashMovement": "Post settlement cash movement",
+      "asset": "Asset",
+      "netAmount": "Net amount",
+      "vatAmount": "VAT amount",
+      "costCenter": "Cost center",
+      "period": "Period",
+      "rollover": "Carry over unused balance",
+      "fundingMode": "Funding mode",
+      "ruleEnabled": "Rule active",
+      "enableModules": "Modules to enable",
+      "disableModules": "Modules to disable",
+      "autoAddedParents": "Also enables required: {{modules}}",
+      "subscriptionSplitTitle": "Періодичний поділ витрат",
+      "dueOffsetBadge": "Термін +{{days}} дн.",
+      "autoAccrueOn": "Автонарахування",
+      "autoAccrueOff": "Ручне нарахування",
+      "splitDisabled": "Поділ вимкнено",
+      "ownShareBadge": "Ваша частка: {{amount}}",
+      "shareToHousehold": "Також опублікувати у спільних розрахунках домогосподарства",
+      "shareToHouseholdWarning": "Увага: підтвердження опублікує цю приватну транзакцію у спільному обліку домогосподарства, видимому всім учасникам.",
+      "shareLabelPlaceholder": "Необов’язкова мітка спільного розрахунку",
+      "forcePostNew": "Примусово провести як нову транзакцію (пропустити зіставлення)",
+      "matchTransactionDisclosure": "Буде прив’язано до наявної відповідної транзакції замість створення нової.",
+      "unlinkTransaction": "Очистити прив’язку"
+    },
+    "archiveActions": {
+      "archive": "Archive account",
+      "restore": "Restore account"
+    },
+    "accountKinds": {
+      "checking": "Checking",
+      "savings": "Savings",
+      "cash": "Cash",
+      "credit": "Credit card",
+      "payment": "Payment wallet",
+      "subaccount": "Sub-account"
+    },
+    "cadences": {
+      "weekly": "Weekly",
+      "monthly": "Monthly",
+      "quarterly": "Quarterly",
+      "yearly": "Yearly",
+      "custom": "Custom"
+    },
+    "subscriptionStatuses": {
+      "active": "Active",
+      "paused": "Paused",
+      "cancelled": "Cancelled"
+    },
+    "contractKinds": {
+      "life_insurance": "Life insurance",
+      "home_insurance": "Home insurance",
+      "auto_insurance": "Auto insurance",
+      "telecom": "Internet & telecom",
+      "utilities": "Utilities",
+      "lease": "Lease / rental",
+      "loyalty": "Membership",
+      "other": "Other"
+    },
+    "contractDecisions": {
+      "undecided": "Undecided",
+      "keep": "Keep",
+      "cancel": "Cancel",
+      "renewed": "Renewed"
+    },
+    "noticeUnits": {
+      "days": "Days",
+      "months": "Months",
+      "manual": "Manual date"
+    },
+    "projectStatuses": {
+      "planned": "Planned",
+      "active": "Active",
+      "completed": "Completed"
+    },
+    "loanKinds": {
+      "expense": "Shared expense",
+      "lent": "Lent",
+      "borrowed": "Borrowed"
+    },
+    "inboxActions": {
+      "book": "Book to ledger",
+      "dismiss": "Dismiss without booking"
+    },
+    "inboxDismissNote": "Marks the inbox notification dismissed with zero ledger entries.",
+    "metalForms": {
+      "coin": "Coin",
+      "bar": "Bar",
+      "other": "Other"
+    },
+    "propertyKinds": {
+      "real_estate": "Real estate",
+      "vehicle": "Vehicle"
+    },
+    "assetCostKinds": {
+      "fuel": "Fuel",
+      "charging": "EV charging",
+      "insurance": "Insurance",
+      "service": "Service",
+      "tires": "Tires",
+      "parking_tolls": "Parking & tolls",
+      "inspection": "Inspection",
+      "wash_other": "Wash & other",
+      "financing_fee": "Financing fee",
+      "utilities": "Utilities",
+      "admin_hoa": "HOA / admin",
+      "property_tax": "Property tax",
+      "maintenance": "Maintenance",
+      "renovation": "Renovation",
+      "capex": "Capital expenditure",
+      "other": "Other"
+    },
+    "goalFundingModes": {
+      "envelope": "Virtual envelope",
+      "dedicated_account": "Dedicated account"
+    },
+    "visibility": {
+      "private": "Приватне",
+      "shared": "Спільне"
+    }
+  },
+  "tresoWorkbench": {
+    "tabWorkbench": "Дії",
+    "commandPlaceholder": "48.20 Coffee · +5000 salary · spending…",
+    "commandSubmit": "Run local command",
+    "attachReceipt": "Attach receipt or PDF",
+    "scopeToggleLabel": "Switch scope between Mine and Ours",
+    "noAiToggle": "Лише локально (без ШІ)",
+    "stagingReceiptStatus": "Encrypting and preparing receipt…",
+    "receiptsDisabledNotice": "The Receipts & invoices module is turned off for this workspace. Enable it in Workspace setup to attach and archive receipts.",
+    "quickActionsHeading": "Quick actions & instant reports",
+    "zeroLlmBadge": "Локальний режим (без ШІ)",
+    "localDraftRationale": "Prepared locally in Mode A — review fields and confirm to save.",
+    "transferTemplate": "transfer 100 ",
+    "defaultGoalName": "Savings goal",
+    "quickActions": {
+      "new_expense": "+ Expense",
+      "new_income": "+ Income",
+      "new_transfer": "+ Transfer",
+      "attach_receipt": "Receipt / PDF",
+      "new_budget": "+ Budget",
+      "new_goal": "+ Goal",
+      "refresh_free_quotes": "Refresh free quotes",
+      "report_spending": "Spending",
+      "report_budgets": "Budgets",
+      "report_forecast": "Forecast"
+    },
+    "reports": {
+      "get_spending_breakdown": "Spending summary",
+      "get_budget_status": "Budget progress",
+      "run_cashflow_forecast": "Cashflow forecast",
+      "get_subscriptions_by_card": "Recurring subscriptions",
+      "get_data_health": "Data health",
+      "generic": "Instant report"
+    },
+    "reportLabels": {
+      "expenses": "Expenses",
+      "income": "Income",
+      "net": "Net",
+      "noBudgets": "No active budgets in this view yet.",
+      "closingBalance": "Projected closing",
+      "lowestBalance": "Lowest point",
+      "forecastNegativeWarning": "Projected balance dips below zero during this horizon.",
+      "readySummary": "Report calculated locally from your ledger.",
+      "uncategorizedCategory": "Без категорії"
+    },
+    "ambiguous": {
+      "defaultHint": "I could not match that phrase locally. Pick one of the quick actions below or connect optional AI for natural language.",
+      "accountNotFound": "No matching active account found in this currency and scope. Create an account or pick a quick action below.",
+      "transferAccountsNotFound": "Could not match two accounts in the same scope for this transfer. Try the transfer quick action below.",
+      "crossCurrencyTransfer": "Cross-currency transfers need the destination amount — open the transfer card below to fill both currencies.",
+      "categoryNotFound": "Could not match that category in this scope. Pick a quick action below.",
+      "ambiguousAccount": "У цій області підходить більше одного рахунку. Уточніть назву рахунку або виберіть вручну.",
+      "ambiguousTransferAccounts": "Для цього переказу підходить більше однієї пари рахунків. Вкажіть точніші назви.",
+      "ambiguousCategory": "У цій області підходить більше однієї категорії. Вкажіть точнішу назву категорії."
+    },
+    "errors": {
+      "fileTooLarge": "File exceeds the 20 MB limit. Choose a smaller image or PDF.",
+      "unsupportedFile": "Unsupported file format. Attach a JPEG, PNG, WebP image, or PDF document.",
+      "generic": "Could not complete this local action. Please check your input and try again."
+    },
+    "targetVisibilityToggle": "Нові записи збережуться як: {{scope}} (натисніть для зміни)",
+    "targetVisibilityReadonly": "Нові записи збережуться як: {{scope}}",
+    "localOnlyReceiptBadge": "Лише локально (0 AI OCR)",
+    "scopeMissing": {
+      "noAccountInScope": "Немає активного рахунку в обраній області ({{scope}}). Область не перемикається автоматично.",
+      "noTransferAccountsInScope": "Для переказу потрібні щонайменше 2 активні рахунки в області {{scope}}.",
+      "noCategoryInScope": "Немає активної категорії витрат в обраній області ({{scope}}). Область не перемикається автоматично.",
+      "switchScopeCta": "Перемкнути на область: {{scope}}",
+      "openAccountsCta": "Додати рахунок",
+      "openRulesCta": "Додати категорію"
+    },
+    "quickForm": {
+      "title_new_expense": "Нова витрата",
+      "title_new_income": "Новий дохід",
+      "title_new_transfer": "Новий переказ",
+      "title_new_budget": "Новий бюджет",
+      "title_new_goal": "Нова ціль заощаджень",
+      "hint": "Введіть реальну суму — пропозиція створиться лише після натискання «Підготувати пропозицію».",
+      "amountLabel": "Сума ({{currency}})",
+      "amountPlaceholder": "напр. 45,50",
+      "counterAmountLabel": "Сума отримання ({{currency}})",
+      "limitLabel": "Місячний ліміт ({{currency}})",
+      "targetLabel": "Цільова сума ({{currency}})",
+      "accountLabel": "Рахунок",
+      "fromAccountLabel": "З рахунку",
+      "toAccountLabel": "На рахунок",
+      "categoryLabel": "Категорія",
+      "payeeLabel": "Отримувач або нотатка (необов'язково)",
+      "payeePlaceholder": "напр. Продукти, кава, оренда",
+      "goalNameLabel": "Назва цілі",
+      "goalNamePlaceholder": "напр. Фінансова подушка",
+      "dateLabel": "Дата",
+      "submitAction": "Підготувати пропозицію",
+      "cancelAction": "Скасувати",
+      "privacyBlockedHint": "Відкрийте форму, щоб ввести суму в режимі приватності."
+    },
+    "securityScreenHelpHint": "Ви на екрані безпеки — тут пріоритет має локальний посібник.",
+    "commandPlaceholderMasked": "Введіть команду (напр. витрата, бюджет, звіт)…",
+    "showQuickActions": "Показати дії",
+    "hideQuickActions": "Сховати дії",
+    "receiptsDisabledMemberNotice": "The Receipts & invoices module is turned off for this workspace. Ask a workspace owner to enable it in Workspace setup.",
+    "enableReceiptsQuickProposal": "Prepare proposal to enable Receipts",
+    "enableReceiptsProposalTitle": "Enable Receipts & invoices module",
+    "enableReceiptsProposalRationale": "Owner requested enabling the Receipts & invoices module to attach and archive receipts in Treso.",
+    "enableReceiptsProposalChatMessage": "I prepared a workspace module proposal below. Confirm it to enable Receipts & invoices."
+  },
+  "tresoPrivacy": {
+    "maskedNotice": "Режим приватності приховує суми на цьому екрані.",
+    "revealAction": "Показати суми",
+    "hideAction": "Знову приховати",
+    "confirmBlockedHint": "Покажіть суми на цій картці, щоб перевірити та підтвердити операцію.",
+    "receiptThumbnailHidden": "Попередній перегляд документа приховано в режимі приватності",
+    "chatMaskedPlaceholder": "Повідомлення приховано в режимі приватності",
+    "chatRevealAction": "Показати чат",
+    "chatHideAction": "Приховати чат",
+    "attachmentHidden": "Вкладення приховано",
+    "amountPlaceholderNeutral": "Введіть суму"
+  },
+  "tresoGuide": {
+    "stripHeading": "Посібник для цього екрана",
+    "openTopic": "Відкрити посібник",
+    "collapseStrip": "Згорнути панель посібника",
+    "expandStrip": "Показати посібник для цього екрана",
+    "focusedTopicBadge": "Обрана тема",
+    "howItWorksButton": "Як це працює?",
+    "interactiveBadge": "Покроковий посібник",
+    "loopbackCallbackWarning": "Ця адреса вказує на локальне середовище (localhost/127.0.0.1). У продакшені використовуйте публічну HTTPS-адресу свого Tresorium.",
+    "copyFailedManualHint": "Автоматичне копіювання заблоковано — виділіть текст вище та скопіюйте вручну (Ctrl/Cmd+C).",
+    "copyTemplateLabel": "Шаблон для копіювання",
+    "copyButton": "Копіювати",
+    "stepsHeadingCount": "{{count}} кроків налаштування",
+    "variantsHeading": "Оберіть варіант",
+    "statusMeaningsHeading": "Значення статусів",
+    "sectionActiveSignals": "Актуальні підказки зараз",
+    "sectionForScreen": "Для цього екрана",
+    "sectionInteractiveGuides": "Покрокові посібники",
+    "sectionRelated": "Пов'язані",
+    "sectionGeneral": "Загальні",
+    "openInteractiveGuide": "Відкрити посібник",
+    "hiddenTipsHeading": "Приховані поради ({{count}})",
+    "restoreSingleTip": "Відновити",
+    "restoreScreenTips": "Відновити для цього екрана",
+    "dragHandleLabel": "Розгорнути або згорнути панель Treso",
+    "moduleDisabledTitle": "Цей модуль вимкнено",
+    "moduleDisabledBody": "Вимкнення додаткового модуля приховує екран без видалення даних. Його можна знову увімкнути в Налаштуваннях.",
+    "readOnlyFallbackNote": "Ваша роль — Спостерігач (лише читання). Посібник показує безпечні підказки без дій запису."
+  }
+}

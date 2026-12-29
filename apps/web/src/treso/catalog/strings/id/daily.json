@@ -1,0 +1,267 @@
+{
+  "dash-day0-start": {
+    "title": "Cara memulai dalam 2 menit",
+    "body": "Tambahkan rekening bank utama Anda atau unggah mutasi CSV — brankas Anda langsung menghitung saldo pasti, kategori, dan denyut bulanan.",
+    "actionLabel": "Impor mutasi CSV",
+    "keywords": [
+      "mulai",
+      "rekening",
+      "csv",
+      "impor",
+      "awal"
+    ]
+  },
+  "dash-vault-overview": {
+    "title": "Brankas Anda dalam satu pandangan tenang",
+    "body": "Kartu brankas teratas menampilkan saldo bersih pasti dan tren 12 bulan Anda. Item tertunda tersimpan rapi di dalam satu tombol tinjauan.",
+    "actionLabel": "Buka Pusat Kekayaan",
+    "keywords": [
+      "dasbor",
+      "brankas",
+      "kekayaan bersih",
+      "tren"
+    ]
+  },
+  "tx-quick-entry": {
+    "title": "Entri cepat & aturan otomatis",
+    "body": "Setiap kali Anda menetapkan kategori untuk penerima pembayaran, Tresorium dapat menyimpan aturan agar transaksi mendatang dikategorikan otomatis.",
+    "actionLabel": "Kategori & aturan",
+    "keywords": [
+      "transaksi",
+      "pengeluaran",
+      "pemasukan",
+      "aturan",
+      "kategori"
+    ]
+  },
+  "import-banks-guide": {
+    "title": "Pratinjau aman sebelum mengimpor",
+    "body": "Setiap impor CSV menampilkan pratinjau lengkap dan menandai potensi duplikat sebelum apa pun masuk ke buku besar Anda.",
+    "actionLabel": "Panduan impor CSV",
+    "keywords": [
+      "impor",
+      "csv",
+      "bank",
+      "duplikat",
+      "mutasi"
+    ]
+  },
+  "dash-day0-first-tx": {
+    "title": "Rekening siap — tambah transaksi pertama atau CSV",
+    "body": "Rekening Anda sudah siap, tetapi buku besar masih kosong. Unggah mutasi CSV terbaru atau ketik pengeluaran di Treso (mis. '45.50 Toko Roti') agar grafik mulai terisi.",
+    "actionLabel": "Panduan langkah impor CSV",
+    "keywords": [
+      "mulai",
+      "pertama",
+      "transaksi",
+      "csv",
+      "impor"
+    ]
+  },
+  "accounts-opening-balance": {
+    "title": "Saldo awal & batas cakupan Milik saya / Bersama",
+    "body": "Tetapkan saldo awal yang akurat pada hari Anda mulai mencatat agar Tresorium cocok dengan bank Anda hingga satuan terkecil. Milik saya vs Bersama mengatur visibilitas rumah tangga.",
+    "actionLabel": "Cara kerja privasi rumah tangga",
+    "keywords": [
+      "rekening",
+      "saldo awal",
+      "saldo",
+      "milik saya",
+      "bersama"
+    ]
+  },
+  "accounts-opening-unknown": {
+    "title": "Lengkapi saldo awal yang masih kosong",
+    "body": "Satu atau lebih rekening belum memiliki saldo awal. Tanpa saldo awal, saldo terhitung hanya mencerminkan entri impor, bukan saldo bank Anda yang sebenarnya.",
+    "actionLabel": "Buka Rekening",
+    "keywords": [
+      "saldo awal",
+      "saldo",
+      "kosong",
+      "rekening"
+    ]
+  },
+  "tx-transfer-vs-expense": {
+    "title": "Transfer sendiri bukan pengeluaran",
+    "body": "Saat memindahkan uang antarrekening sendiri (tabungan atau bayar kartu kredit), pilih Transfer alih-alih Pengeluaran agar pengeluaran bulanan tetap akurat.",
+    "actionLabel": "Fokus ke kolom kategori",
+    "keywords": [
+      "transfer",
+      "pengeluaran",
+      "transaksi",
+      "hitung ganda",
+      "kategori"
+    ]
+  },
+  "import-conflicts-help": {
+    "title": "Selesaikan konflik tertanda sebelum menerapkan",
+    "body": "Pratinjau mendeteksi baris yang cocok dengan entri buku besar yang sudah ada. Tinjau setiap konflik lalu pilih Lewati atau Tetap impor sebelum menyimpan batch.",
+    "actionLabel": "Buka panduan CSV",
+    "keywords": [
+      "impor",
+      "konflik",
+      "duplikat",
+      "csv",
+      "pratinjau"
+    ]
+  },
+  "import-invalid-rows-help": {
+    "title": "Perbaiki baris bermasalah di berkas CSV Anda",
+    "body": "Beberapa baris memiliki tanggal, nominal, atau mata uang yang tidak valid. Periksa pemetaan kolom di pratinjau — baris tidak valid tidak pernah diimpor diam-diam.",
+    "actionLabel": "Lihat contoh format CSV",
+    "keywords": [
+      "impor",
+      "tidak valid",
+      "baris",
+      "csv",
+      "format",
+      "pemisah"
+    ]
+  },
+  "inbox-automation-overview": {
+    "title": "Kotak masuk: antrean aman notifikasi pembayaran ponsel",
+    "body": "Notifikasi pembayaran dari MacroDroid, Tasker, atau Apple Shortcuts masuk ke sini untuk ditinjau terlebih dahulu. Tidak ada yang masuk ke buku besar sebelum Anda menyetujuinya.",
+    "actionLabel": "Panduan pengaturan ponsel",
+    "keywords": [
+      "kotak masuk",
+      "ponsel",
+      "macrodroid",
+      "tasker",
+      "shortcuts",
+      "otomatisasi",
+      "notifikasi"
+    ]
+  },
+  "inbox-review-queue-help": {
+    "title": "Kejadian Kotak masuk tertunda menunggu keputusan Anda",
+    "body": "Setujui notifikasi pembayaran yang valid, tetapkan kategori, atau tolak duplikat. Kejadian yang ditolak dengan kunci idempotensi yang sama tidak akan muncul kembali.",
+    "actionLabel": "Cara kerja Kotak masuk",
+    "keywords": [
+      "kotak masuk",
+      "antrean",
+      "tertunda",
+      "tinjauan"
+    ]
+  },
+  "cashflow-sankey-overview": {
+    "title": "Membaca diagram arus kas Sankey",
+    "body": "Aliran memisahkan pemasukan di sisi kiri dari pengeluaran dan tabungan di sisi kanan. Transfer internal terkonfirmasi antarrekening sendiri dikecualikan otomatis agar tidak menggelembungkan total.",
+    "actionLabel": "Periksa transaksi",
+    "keywords": [
+      "arus kas",
+      "sankey",
+      "pemasukan",
+      "pengeluaran",
+      "tabungan",
+      "transfer"
+    ]
+  },
+  "cashflow-bars-mobile": {
+    "title": "Batang kategori dan penelusuran cepat",
+    "body": "Ketuk batang kategori mana pun untuk langsung melihat daftar transaksi di baliknya untuk periode terpilih. Anda dapat beralih antara tampilan batang ringkas dan diagram Sankey penuh kapan saja.",
+    "keywords": [
+      "arus kas",
+      "batang",
+      "seluler",
+      "kategori",
+      "rincian"
+    ]
+  },
+  "cashflow-compare-yearly": {
+    "title": "Membandingkan bulan dan tren tahunan",
+    "body": "Gunakan Bandingkan untuk melihat perubahan pasti antarbulan per kategori, atau beralih ke Tahunan guna meninjau 12 bulan berdampingan dalam satuan terkecil yang tepat.",
+    "keywords": [
+      "arus kas",
+      "bandingkan",
+      "tahunan",
+      "tren",
+      "bulan"
+    ]
+  },
+  "cashflow-uncategorized-signal": {
+    "title": "Ada item tanpa kategori pada periode ini",
+    "body": "Beberapa transaksi pada rentang ini belum memiliki kategori. Tetapkan kategorinya atau tambahkan aturan deterministik agar laporan mendatang tetap rapi secara otomatis.",
+    "actionLabel": "Buka Kategori & aturan",
+    "keywords": [
+      "tanpa kategori",
+      "aturan",
+      "kategori",
+      "arus kas"
+    ]
+  },
+  "banks-ais-readonly": {
+    "title": "Open banking baca-saja (AIS) & izin 90 hari",
+    "body": "Koneksi bank menggunakan akses Account Information Service baca-saja — Tresorium tidak pernah dapat memulai pembayaran. Izin bank biasanya berlaku 90 hari dan dapat diperpanjang atau dicabut kapan saja.",
+    "actionLabel": "Panduan Enable Banking",
+    "keywords": [
+      "bank",
+      "enable banking",
+      "ais",
+      "psd2",
+      "izin",
+      "baca-saja"
+    ]
+  },
+  "banks-consent-expiring-signal": {
+    "title": "Izin bank berakhir dalam 14 hari",
+    "body": "Perpanjang otorisasi bank Anda sebelum berakhir agar impor transaksi otomatis terus berjalan tanpa jeda.",
+    "keywords": [
+      "bank",
+      "izin",
+      "berakhir",
+      "perpanjang",
+      "90 hari"
+    ]
+  },
+  "banks-connection-expired-signal": {
+    "title": "Satu koneksi bank telah kedaluwarsa",
+    "body": "Hubungkan kembali bank untuk melanjutkan pengambilan mutasi baru. Transaksi yang sudah tersinkron tetap tersimpan aman di buku besar Anda.",
+    "keywords": [
+      "bank",
+      "kedaluwarsa",
+      "hubungkan kembali",
+      "sinkron"
+    ]
+  },
+  "rules-priority-order": {
+    "title": "Cara kerja urutan prioritas aturan deterministik",
+    "body": "Aturan selalu berjalan sebelum saran AI opsional apa pun, diurutkan menurut prioritas (angka lebih kecil menang lebih dulu). Anda dapat menguji pola regex atau memasang paket aturan awal kapan saja.",
+    "keywords": [
+      "aturan",
+      "prioritas",
+      "regex",
+      "kategorisasi",
+      "paket aturan"
+    ]
+  },
+  "rules-categories-hierarchy": {
+    "title": "Kategori dua tingkat dan pengarsipan aman",
+    "body": "Jaga kategori tingkat atas tetap jelas (mis. Tempat Tinggal, Makanan, Transportasi) dengan subkategori opsional di bawahnya. Mengarsipkan kategori menyembunyikannya dari pemilih tanpa menghapus laporan historis.",
+    "keywords": [
+      "kategori",
+      "hierarki",
+      "arsip",
+      "subkategori"
+    ]
+  },
+  "rules-tags-crosscut": {
+    "title": "Tag lintas kategori tanpa menggandakan kategori",
+    "body": "Gunakan tag untuk tema yang melintasi banyak kategori — seperti perjalanan, potongan pajak, atau pengeluaran yang diganti — tanpa perlu memperbanyak pohon kategori.",
+    "keywords": [
+      "tag",
+      "label",
+      "filter",
+      "kategori"
+    ]
+  },
+  "rules-empty-signal": {
+    "title": "Belum ada aturan kategorisasi aktif",
+    "body": "Buat aturan pertama untuk penerima rutin atau terapkan paket aturan awal agar transaksi hasil impor terkategori otomatis.",
+    "keywords": [
+      "aturan",
+      "awal",
+      "kosong",
+      "otomatisasi"
+    ]
+  }
+}

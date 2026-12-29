@@ -1,0 +1,112 @@
+{
+  "description": "M3v2-15 Polish OKI Ministry of Finance golden examples (2027 statutory rules), taxpayer pooling, NBP rate formula, and 2030+ GUS Q1-Q3 CPI indexation fixtures",
+  "actUrl": "https://eli.gov.pl/api/acts/DU/2026/1098/text/O/D20261098.pdf",
+  "mfExamplesUrl": "https://www.gov.pl/web/finanse/praktyczne-przyklady-wykorzystania-oki",
+  "year": 2027,
+  "taxpayerAId": "aaaaaaaa-1111-4111-8111-111111111111",
+  "taxpayerBId": "bbbbbbbb-2222-4222-8222-222222222222",
+  "taxpayerCId": "cccccccc-3333-4333-8333-333333333333",
+  "portfolioId": "dddddddd-4444-4444-8444-444444444444",
+  "rules2027": {
+    "year": 2027,
+    "savingsMinor": "2500000",
+    "totalMinor": "10000000",
+    "rateBps": "85"
+  },
+  "mfExamplesPln": [
+    {
+      "id": "mf-1-full-exemption",
+      "label": "25,000 PLN savings + 75,000 PLN investment = full 100,000 PLN exemption, 0 PLN tax",
+      "savingsPln": "25000",
+      "investmentPln": "75000",
+      "nonExemptPln": "0",
+      "usedSavingsPln": "25000",
+      "usedInvestmentPln": "75000",
+      "basePln": "0",
+      "taxPln": "0"
+    },
+    {
+      "id": "mf-2-savings-sublimit-excess-half-up",
+      "label": "26,000 PLN savings alone exceeds 25,000 PLN sublimit even below 100k; 1,000 * 0.85% = 8.50 -> 9 PLN",
+      "savingsPln": "26000",
+      "investmentPln": "0",
+      "nonExemptPln": "0",
+      "usedSavingsPln": "25000",
+      "usedInvestmentPln": "0",
+      "basePln": "1000",
+      "taxPln": "9"
+    },
+    {
+      "id": "mf-3-investment-excess",
+      "label": "25,000 PLN savings + 77,000 PLN investment -> 2,000 PLN base * 0.85% = 17 PLN",
+      "savingsPln": "25000",
+      "investmentPln": "77000",
+      "nonExemptPln": "0",
+      "usedSavingsPln": "25000",
+      "usedInvestmentPln": "75000",
+      "basePln": "2000",
+      "taxPln": "17"
+    },
+    {
+      "id": "mf-4-both-exempt-buckets-exceeded",
+      "label": "25,750 PLN savings + 80,250 PLN investment -> (750 + 5,250) = 6,000 PLN base * 0.85% = 51 PLN",
+      "savingsPln": "25750",
+      "investmentPln": "80250",
+      "nonExemptPln": "0",
+      "usedSavingsPln": "25000",
+      "usedInvestmentPln": "75000",
+      "basePln": "6000",
+      "taxPln": "51"
+    },
+    {
+      "id": "mf-5-all-three-buckets-with-non-exempt",
+      "label": "30,000 PLN savings + 80,000 PLN investment + 20,000 PLN non-exempt -> 30,000 PLN base * 0.85% = 255 PLN",
+      "savingsPln": "30000",
+      "investmentPln": "80000",
+      "nonExemptPln": "20000",
+      "usedSavingsPln": "25000",
+      "usedInvestmentPln": "75000",
+      "basePln": "30000",
+      "taxPln": "255"
+    },
+    {
+      "id": "mf-6-investment-only-and-economic-loss",
+      "label": "0 PLN savings + 110,000 PLN investment -> 10,000 PLN base * 0.85% = 85 PLN even on economic loss",
+      "savingsPln": "0",
+      "investmentPln": "110000",
+      "nonExemptPln": "0",
+      "usedSavingsPln": "0",
+      "usedInvestmentPln": "100000",
+      "basePln": "10000",
+      "taxPln": "85",
+      "economicLossPurchaseCostPln": "150000"
+    }
+  ],
+  "rateFormulaCases": [
+    {
+      "label": "4.50% NBP ref rate -> floor(450 * 19 / 100) = 85 bp (0.85%)",
+      "refBps": "450",
+      "expectedRateBps": "85"
+    },
+    {
+      "label": "0.25% NBP ref rate -> max(10, floor(25 * 19 / 100)) = 10 bp (0.10% minimum floor)",
+      "refBps": "25",
+      "expectedRateBps": "10"
+    },
+    {
+      "label": "5.25% NBP ref rate -> floor(525 * 19 / 100) = floor(99.75) = 99 bp (0.99%, never rounded up to 1.00%)",
+      "refBps": "525",
+      "expectedRateBps": "99"
+    },
+    {
+      "label": "5.00% NBP ref rate -> floor(500 * 19 / 100) = 95 bp (0.95%)",
+      "refBps": "500",
+      "expectedRateBps": "95"
+    },
+    {
+      "label": "0.00% NBP ref rate -> minimum floor 10 bp (0.10%)",
+      "refBps": "0",
+      "expectedRateBps": "10"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "projects": {
+    "title": "프로젝트 및 이벤트",
+    "description": "실제 장부 현금흐름을 왜곡하지 않고 여러 달에 걸친 인테리어, 여행 및 일회성 이벤트를 최대 3개 통화로 추적합니다.",
+    "emptyTitle": "아직 프로젝트가 없습니다",
+    "emptyDescription": "정산 통화 기준으로 지출, 예정 마일스톤 및 환불을 추적하려면 프로젝트나 여행 예산을 만드세요.",
+    "activeCount": "활성 프로젝트 {{count}}개",
+    "loadingTitle": "프로젝트 불러오는 중",
+    "loadingDescription": "프로젝트 예산과 3개 통화 배정 내역을 읽고 있습니다.",
+    "errorTitle": "프로젝트를 불러오지 못했습니다",
+    "errorDescription": "프로젝트를 불러오는 중 문제가 발생했습니다. 다시 시도해 주세요.",
+    "createButton": "새 프로젝트",
+    "editButton": "프로젝트 편집",
+    "addPlannedButton": "예정 항목 추가",
+    "assignTxButton": "프로젝트에 배정",
+    "openProjectsButton": "프로젝트 열기",
+    "showArchived": "보관된 항목 표시",
+    "statuses": {
+      "planned": "계획됨",
+      "active": "진행 중",
+      "completed": "완료됨",
+      "archived": "보관됨"
+    },
+    "partKinds": {
+      "expense": "지출",
+      "refund": "환불",
+      "planned_expense": "예정 지출",
+      "expected_refund": "예정 환불"
+    },
+    "kpi": {
+      "budget": "예산",
+      "spent": "지출액",
+      "baseSpent": "기준 통화 지출액",
+      "received": "수령한 환불",
+      "planned": "예정 비용",
+      "expected": "예정 환불",
+      "remaining": "잔여 예산",
+      "estimate": "예상 최종 비용",
+      "incompleteValue": "불완전 (환율 누락)"
+    },
+    "flags": {
+      "excludedFromTypical": "평소 월 지출에서 제외",
+      "includedInTypical": "평소 월 지출에 포함",
+      "linkedAsset": "자산에 연결됨"
+    },
+    "provenance": {
+      "trigger": "이 숫자는 어떻게 계산되었나요?",
+      "period": "분석 기간: {{from}} – {{to}}",
+      "asOf": "평가 기준일: {{day}}",
+      "currency": "프로젝트 통화: {{currency}}",
+      "version": "계산식 버전: {{version}}",
+      "sourcesTitle": "데이터 및 환율 출처",
+      "assumptionsTitle": "가정 사항",
+      "incompleteTitle": "환율 데이터 불완전 — 임의의 0 미적용",
+      "incompleteDescription": "하나 이상의 예정 외화 항목에 시나리오 또는 고시 환율이 누락되었습니다: {{missing}}"
+    },
+    "overruns": {
+      "title": "카테고리 한도 및 초과 내역",
+      "empty": "이 프로젝트에 설정된 카테고리별 한도가 없습니다.",
+      "colCategory": "카테고리",
+      "colLimit": "한도",
+      "colSpent": "순지출",
+      "colStatus": "상태",
+      "overrunBadge": "{{amount}} 초과",
+      "withinLimitBadge": "한도 내"
+    },
+    "topExpenses": {
+      "title": "주요 지출 항목",
+      "empty": "이 프로젝트에 배정된 실제 지출이 아직 없습니다.",
+      "colItem": "항목",
+      "colDate": "날짜",
+      "colOriginal": "원래 금액",
+      "colProject": "프로젝트 금액",
+      "colBase": "기준 통화",
+      "colFx": "환율 출처"
+    },
+    "parts": {
+      "title": "프로젝트 항목 및 예정 마일스톤",
+      "empty": "아직 연결되거나 예정된 항목이 없습니다.",
+      "colKind": "유형",
+      "colLabel": "설명",
+      "colDate": "날짜",
+      "colOriginal": "원래 금액",
+      "colProject": "프로젝트 금액",
+      "colFx": "환율 / 시나리오",
+      "colActions": "작업",
+      "removeButton": "제거",
+      "scenarioTag": "시나리오: {{source}}",
+      "frozenTag": "고정: {{source}}",
+      "cachedTag": "캐시 고시: {{source}}",
+      "filterLabel": "Filter project items",
+      "filterAll": "All",
+      "filterLargest": "Largest expenses",
+      "filterPlanned": "Planned"
+    },
+    "documents": {
+      "title": "프로젝트 문서",
+      "empty": "이 프로젝트에 첨부된 문서가 아직 없습니다."
+    },
+    "typical": {
+      "title": "평소 월 지출 비교",
+      "description": "제외로 표시된 프로젝트는 평소 소비, 예측 기준선 및 기본 FIRE에서 빠지지만, 과거 현금흐름, 잔액 및 연간 총액은 그대로 유지됩니다.",
+      "withoutExcluded": "평소 지출 (제외 프로젝트 미포함)",
+      "withProjects": "총 지출 (모든 프로젝트 포함)",
+      "delta": "기간 내 제외된 프로젝트 지출"
+    },
+    "form": {
+      "createTitle": "프로젝트 예산 만들기",
+      "editTitle": "프로젝트 예산 편집",
+      "nameLabel": "프로젝트 이름",
+      "namePlaceholder": "예: 프라하 여행 또는 욕실 리모델링",
+      "currencyLabel": "프로젝트 통화",
+      "budgetLabel": "총 예산 ({{currency}})",
+      "statusLabel": "상태",
+      "startsOnLabel": "시작일 (선택)",
+      "endsOnLabel": "종료일 (선택)",
+      "visibilityLabel": "범위",
+      "visibilityPrivate": "개인",
+      "visibilityShared": "공동",
+      "excludeTypicalLabel": "평소 월 지출에서 제외",
+      "excludeTypicalHint": "과거 현금흐름이나 계좌 잔액을 변경하지 않고 평소 지출 평균과 예측 기준선에서 이 프로젝트를 제외합니다.",
+      "saveButton": "프로젝트 저장",
+      "saving": "저장 중…",
+      "cancelButton": "취소",
+      "plannedTitle": "예정 항목 또는 예정 환불 추가",
+      "plannedKindLabel": "항목 유형",
+      "plannedLabel": "설명",
+      "plannedLabelPlaceholder": "예: 호텔 잔금 또는 항공권 보증금 환불",
+      "plannedDateLabel": "예정일",
+      "plannedCurrencyLabel": "통화",
+      "plannedAmountLabel": "금액",
+      "scenarioFxLabel": "{{currency}} 기준 시나리오 환율 (선택, 예: 0.04)",
+      "scenarioFxHint": "향후 예정 항목에만 적용되며 과거 지출은 절대 변경하지 않습니다.",
+      "addPlannedSubmit": "예정 항목 추가",
+      "quickAssignLabel": "프로젝트 (선택)",
+      "quickAssignNone": "프로젝트 없음"
+    },
+    "errors": {
+      "overAllocation": "배정 금액이 원본 거래의 남은 미배정 금액을 초과합니다.",
+      "notFound": "조회 가능한 범위에서 프로젝트 또는 원본 항목을 찾을 수 없습니다.",
+      "revisionConflict": "다른 탭에서 이 프로젝트가 변경되었습니다. 새로고침 후 다시 시도해 주세요.",
+      "invalidAmount": "{{currency}}에 맞는 올바른 금액을 입력하세요.",
+      "nameRequired": "프로젝트 이름을 입력하세요.",
+      "quickAssignFailed": "거래는 저장되었지만 프로젝트 배정에 실패했습니다. 프로젝트 화면에서 배정해 주세요.",
+      "generic": "작업에 실패했습니다. 다시 시도해 주세요."
+    },
+    "fxSources": {
+      "identity": "No FX conversion",
+      "scenarioUser": "Custom rate"
+    }
+  }
+}

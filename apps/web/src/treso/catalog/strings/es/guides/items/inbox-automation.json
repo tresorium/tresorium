@@ -1,0 +1,78 @@
+{
+  "title": "Automatización móvil hacia la Bandeja",
+  "badge": "Local sin IA · Solo alias + token",
+  "summary": "Reenvía avisos de pago desde Android o iOS directamente a la cola de revisión de la Bandeja de Tresorium. Los eventos entrantes esperan tu confirmación antes de entrar en el libro.",
+  "steps": {
+    "enable_module": {
+      "title": "Confirma que el módulo Bandeja está activado",
+      "body": "Comprueba en Configuración que el módulo Bandeja esté habilitado para el espacio de trabajo de destino."
+    },
+    "create_alias": {
+      "title": "Crea un alias de cuenta en Seguridad",
+      "body": "En la pantalla Seguridad añade un alias corto y legible (ej. personal-card) vinculado a una cuenta — tu móvil nunca envía números IBAN ni IDs internos."
+    },
+    "create_token": {
+      "title": "Genera un token de dispositivo con permisos mínimos",
+      "body": "Crea un Personal Access Token dedicado y limitado estrictamente a escrituras en la Bandeja y cópialo una sola vez directamente en tu app de automatización móvil."
+    },
+    "configure_device": {
+      "title": "Configura la solicitud HTTP POST en tu teléfono",
+      "body": "Usa las plantillas de cabeceras y cuerpo JSON de abajo (con un Idempotency-Key único por evento) y elige la variante de tu aplicación."
+    },
+    "test_event": {
+      "title": "Envía un evento de prueba y apruébalo en la Bandeja",
+      "body": "Envía una pequeña notificación de prueba, abre la Bandeja en Tresorium y apruébala o descártala — los reintentos con el mismo Idempotency-Key se deduplican de forma segura."
+    }
+  },
+  "copyBoxes": {
+    "inbox_json_template": {
+      "label": "Plantilla de carga JSON (sin secretos)",
+      "hint": "Las unidades menores negativas representan un gasto (ej. -4299 = -42,99). Sustituye accountAlias por el alias creado en Seguridad."
+    },
+    "inbox_headers_template": {
+      "label": "Plantilla de cabeceras HTTP",
+      "hint": "Sustituye <device-inbox-token> por tu PAT solo dentro de tu app del móvil — nunca pegues tokens activos en notas o chats."
+    }
+  },
+  "variants": {
+    "macrodroid": {
+      "label": "MacroDroid (Android)",
+      "body": "Disparador: notificación recibida de tu app bancaria. Acción: petición HTTP (POST) con application/json, cabecera Authorization Bearer y un Idempotency-Key compuesto por marca temporal + importe."
+    },
+    "tasker": {
+      "label": "Tasker (Android)",
+      "body": "Perfil: Event → UI → Notification (app bancaria). Tarea: petición HTTP POST con el cuerpo JSON anterior usando variables locales para importe y comercio."
+    },
+    "apple_shortcuts": {
+      "label": "Apple Shortcuts (iOS)",
+      "body": "Automatización: transacción de Apple Pay (Cartera). Acción: Obtener contenido de URL usando POST, definir las cabeceras Authorization e Idempotency-Key y pasar importe y comercio."
+    },
+    "custom": {
+      "label": "Script personalizado / webhook",
+      "body": "Envía un HTTPS POST a /api/v1/inbox en tu instancia de Tresorium con una cabecera Idempotency-Key única para que los reintentos de red nunca generen duplicados."
+    }
+  },
+  "conditionalWarnings": {
+    "no_sensitive_payload": {
+      "title": "Nunca envíes números completos de tarjeta ni códigos SMS",
+      "body": "Incluye en el JSON solo importe, divisa, marca temporal, comercio y alias. Los números de tarjeta (PAN), CVV/CVC y códigos de un solo uso están estrictamente prohibidos."
+    },
+    "no_aliases": {
+      "title": "Aún no hay alias de cuenta configurados",
+      "body": "Todavía no has creado ningún alias de bandeja en Seguridad. Añade al menos un alias antes de enviar eventos desde tu móvil."
+    }
+  },
+  "caveat": "Todo evento de la Bandeja pasa primero por revisión — Tresorium nunca contabiliza notificaciones externas sin tu aprobación o una regla explícita.",
+  "primaryCtaLabel": "Ir a alias en Seguridad",
+  "keywords": [
+    "bandeja",
+    "macrodroid",
+    "tasker",
+    "apple shortcuts",
+    "shortcuts",
+    "alias",
+    "teléfono",
+    "automatización",
+    "token"
+  ]
+}

@@ -1,0 +1,901 @@
+{
+  "crypto": {
+    "title": "Crypto balances",
+    "watchOnlyBadge": "Watch-only",
+    "subtitle": "Public address observation, manual holdings, exchange CSV imports, and balance reconciliation.",
+    "includeArchived": "Show archived",
+    "disabledTitle": "Investments module disabled",
+    "disabledDescription": "Enable Investments & net worth in Workspace setup to track crypto balances.",
+    "enableModuleAction": "Open Workspace setup",
+    "errorTitle": "Could not load crypto data",
+    "errorDescription": "Check your connection and try refreshing.",
+    "securityNoticeTitle": "Public addresses only — never paste private keys or seed phrases",
+    "securityNoticeBody": "Adding a public address discloses that address to the configured blockchain RPC/Esplora provider when checking balances. Private keys (WIF, hex, xprv, Solana keypairs), keystores, and 12–24-word seed phrases are strictly rejected.",
+    "actions": {
+      "addAddress": "Add public address",
+      "addManual": "Add manual position",
+      "importCsv": "Import exchange CSV",
+      "refreshBalance": "Refresh balance",
+      "archive": "Archive",
+      "retry": "Retry",
+      "cancel": "Cancel",
+      "save": "Save",
+      "updateValuations": "Update valuations",
+      "openConnections": "Data sources"
+    },
+    "toasts": {
+      "addressAdded": "Watch-only public address saved.",
+      "balanceRefreshed": "Observed balance snapshot recorded.",
+      "addressArchived": "Address archived; observation history kept.",
+      "manualAdded": "Manual crypto position saved.",
+      "csvImported": "Imported {{imported}} rows ({{duplicates}} duplicates skipped).",
+      "reconciled": "Reconciliation decision recorded."
+    },
+    "addresses": {
+      "title": "Observed public addresses",
+      "description": "Read-only native spot balances queried directly from public chain nodes.",
+      "emptyTitle": "No watch-only addresses yet",
+      "emptyDescription": "Add a Bitcoin, EVM, or Solana public address after acknowledging provider disclosure.",
+      "archived": "Archived",
+      "neverObserved": "Not yet queried",
+      "observedAt": "Observed {{time}}",
+      "historyCount": "History ({{count}})",
+      "showEmpty": "Add watch-only address",
+      "hideEmpty": "Hide"
+    },
+    "manual": {
+      "title": "Manual positions & exchange CSV",
+      "description": "Self-recorded holdings kept separate from observed node snapshots.",
+      "emptyTitle": "No manual positions yet",
+      "emptyDescription": "Add a manual crypto lot or import an exchange CSV statement.",
+      "costBasis": "Cost basis",
+      "source": {
+        "manual": "Manual",
+        "exchange_csv": "Exchange CSV"
+      }
+    },
+    "reconciliation": {
+      "title": "Balance reconciliation",
+      "description": "Manual ledger holdings and observed chain balances diverge when new transfers or fees happen.",
+      "conflictCount": "{{count}} conflict(s)",
+      "manualVsObserved": "Manual: {{manual}} {{symbol}} · Observed: {{observed}} {{symbol}} · Delta: {{delta}} {{symbol}}",
+      "preferObserved": "Prefer observed",
+      "preferManual": "Prefer manual",
+      "status": {
+        "aligned": "Aligned",
+        "conflict": "Conflict",
+        "resolved": "Resolved",
+        "pending_observation": "Pending observation",
+        "manual_only": "Manual entry only"
+      },
+      "manualOnlyDetail": "No on-chain address watched — manual balance: {{manual}} {{symbol}}"
+    },
+    "prices": {
+      "title": "CoinGecko spot & history",
+      "description": "Cached valuations for your tracked assets.",
+      "points": "{{count}} price point(s)",
+      "spotAt": "Quoted {{time}} · {{source}}",
+      "dayCol": "Day",
+      "timestampCol": "Quoted at",
+      "priceCol": "Price",
+      "noHistory": "No historical price points yet.",
+      "stale": "Stale cache",
+      "entitlementMissing": "Quote refresh requires entitlement",
+      "sources": {
+        "manual_entry": "Manual entry"
+      }
+    },
+    "addressDialog": {
+      "title": "Add watch-only public address",
+      "description": "Enter only a public receiving address. Never paste keys or recovery seeds.",
+      "secretWarning": "Security check: WIF keys, 64-hex private keys, xprv, keystores, and 12–24-word seed phrases are blocked before any RPC request.",
+      "labelPlaceholder": "e.g. Hardware wallet cold BTC",
+      "addressPlaceholder": "bc1q..., 0x..., or Solana address",
+      "disclosureCheckbox": "I understand that querying this balance discloses the public address to the external RPC/Esplora provider.",
+      "fetchInitial": "Fetch current on-chain balance immediately"
+    },
+    "manualDialog": {
+      "title": "Add manual crypto position",
+      "description": "Record a holding without modifying observed RPC snapshots."
+    },
+    "csvDialog": {
+      "title": "Import exchange CSV",
+      "description": "Parse spot buys, sells, deposits, withdrawals, and fees deterministically.",
+      "useTemplate": "Fill sample CSV"
+    },
+    "fields": {
+      "chain": "Network",
+      "visibility": "Visibility",
+      "label": "Label",
+      "address": "Public address",
+      "symbol": "Asset symbol",
+      "tradeKind": "Side",
+      "quantity": "Quantity",
+      "acquiredAt": "Timestamp",
+      "costBasis": "Cost basis",
+      "currency": "Currency",
+      "externalId": "External ID (optional)",
+      "notes": "Notes (optional)",
+      "csvText": "CSV contents"
+    },
+    "errors": {
+      "secretForbidden": "Private keys, seed phrases, and keystores are strictly forbidden.",
+      "cardSecretForbidden": "Card secrets are forbidden.",
+      "disclosureRequired": "Acknowledge public-address disclosure to the RPC/Esplora provider first.",
+      "invalidAddress": "Enter a valid public address for the selected network.",
+      "unsupportedChain": "Unsupported blockchain network.",
+      "duplicateAddress": "This public address is already registered in this scope.",
+      "chainMismatch": "The RPC node reported a different chain ID than expected.",
+      "duplicateExternalId": "A position with this external ID already exists.",
+      "coingeckoMismatch": "CoinGecko asset ID must match the network native coin.",
+      "invalidCsv": "Could not parse exchange CSV rows.",
+      "invalidQuantity": "Check quantity, price, and date formatting.",
+      "moduleDisabled": "Enable Investments & net worth in Workspace setup first.",
+      "forbidden": "Your workspace role does not allow this action.",
+      "generic": "Could not complete crypto request. Please try again."
+    },
+    "summary": {
+      "holdingsValue": "Crypto holdings value",
+      "observedValue": "Watched wallets value",
+      "manualValue": "Manual holdings value",
+      "observedAlso": "Watched wallets: {{amount}}",
+      "noValuationYet": "No market valuation yet",
+      "valuedCount": "{{valued}} valued position(s)",
+      "positionsCount": "Tracked entries",
+      "positionsSub": "{{manual}} manual · {{addresses}} watched",
+      "observedAlsoLabel": "Observed wallets:",
+      "closedManualPositions": "All manual positions closed",
+      "partialValuation": "Partial valuation: {{valued}} of {{open}} open assets"
+    },
+    "chains": {
+      "other": "Other network"
+    },
+    "tradeKinds": {
+      "buy": "Buy",
+      "sell": "Sell",
+      "deposit": "Deposit",
+      "withdrawal": "Withdrawal",
+      "fee": "Fee"
+    }
+  },
+  "metals": {
+    "title": "Physical precious metals",
+    "subtitle": "Coins, bars, exact pure mass, buyback spread valuation, and official NBP fixing.",
+    "refresh": "Refresh quotes",
+    "refreshing": "Refreshing…",
+    "addLot": "Add metal lot",
+    "disabled": {
+      "title": "Investments & net worth is turned off",
+      "description": "Enable Investments & net worth in Workspace setup to track physical gold, silver, platinum, and palladium.",
+      "action": "Open workspace setup"
+    },
+    "controls": {
+      "unitLabel": "Display unit",
+      "unitGrams": "Grams (g)",
+      "unitOunces": "Troy ounces (t oz)",
+      "currencyLabel": "Currency",
+      "metalLabel": "Chart metal",
+      "includeArchived": "Show archived"
+    },
+    "metalNames": {
+      "XAU": "Gold (XAU)",
+      "XAG": "Silver (XAG)",
+      "XPT": "Platinum (XPT)",
+      "XPD": "Palladium (XPD)"
+    },
+    "forms": {
+      "coin": "Coin",
+      "bar": "Bar",
+      "other": "Other"
+    },
+    "visibility": {
+      "shared": "Shared",
+      "private": "Private"
+    },
+    "summary": {
+      "costLabel": "Acquisition cost",
+      "spotLabel": "Spot value",
+      "buybackLabel": "Buyback value (after spread)",
+      "spreadCostLabel": "Dealer spread cost",
+      "spotGainLabel": "vs spot",
+      "buybackGainLabel": "vs buyback",
+      "lotsCount": "{{valued}} of {{total}} lot(s) valued",
+      "pureMassLabel": "Pure mass",
+      "fxOrQuoteMissing": "Awaiting quote or FX rate",
+      "byMetalTitle": "Holdings by metal"
+    },
+    "chart": {
+      "title": "International spot & history",
+      "description": "Display unit ({{unit}}) and currency ({{currency}}) convert prices only; stored pure mass never changes.",
+      "spotNow": "Spot: {{price}}",
+      "delayedNotice": "Feed delay: ~{{seconds}} s ({{tier}} · {{source}})",
+      "delayLive": "Feed source: {{tier}} · {{source}}",
+      "stale": "Stale cache",
+      "entitlementMissing": "Live refresh requires quote entitlement; displaying cached or manual data.",
+      "pollHint": "Auto-refresh every {{seconds}} s while tab is active.",
+      "tradingViewNotice": "Interactive chart powered by TradingView Lightweight Charts™ (Apache-2.0, Copyright TradingView, Inc.).",
+      "tradingViewLinkLabel": "TradingView",
+      "noHistory": "No historical price points cached yet for the selected metal.",
+      "tableCaption": "Accessible price history table matching chart series",
+      "colDay": "Day",
+      "colQuotedAt": "Quoted at",
+      "colPricePerUnit": "Price ({{currency}} / {{unit}})",
+      "colSource": "Source",
+      "scopeLabel": "Price series scope"
+    },
+    "nbp": {
+      "title": "Official NBP Gold Reference (PLN/g)",
+      "badge": "goldPL:XAU · Fixing",
+      "description": "Separate official Narodowy Bank Polski pure gold fixing per gram (1000‰), never mixed with international XAU spot feeds.",
+      "noQuote": "No official NBP gold rate cached yet.",
+      "rateLabel": "Official fixing rate",
+      "effectiveDayLabel": "Effective day: {{day}}",
+      "separationNote": "Reference only — international spot holdings above remain on {{instrument}}.",
+      "colDay": "Effective day",
+      "colRate": "NBP rate (PLN/g)"
+    },
+    "lots": {
+      "title": "Physical metal lots",
+      "description": "Exact rational gross mass, purity (‰), and pure mass preserved immutably across unit and currency switches.",
+      "emptyTitle": "No metal lots recorded yet",
+      "emptyDescription": "Add a coin, bar, or other physical precious-metal lot to track pure mass and buyback value.",
+      "viewerNotice": "Viewer access is read-only. Ask a workspace owner or editor to add or update lots.",
+      "pureLabel": "Pure mass",
+      "grossLabel": "Gross × purity",
+      "spreadLabel": "Buyback spread",
+      "acquiredLabel": "Acquired",
+      "costLabel": "Cost",
+      "spotLabel": "Spot",
+      "buybackLabel": "Buyback",
+      "archivedBadge": "Archived",
+      "edit": "Edit",
+      "archive": "Archive",
+      "archiveConfirmTitle": "Archive metal lot?",
+      "archiveConfirmDescription": "Archiving removes {{name}} from active totals while preserving its historical record.",
+      "archiveConfirmAction": "Archive lot"
+    },
+    "dialog": {
+      "createTitle": "Add physical metal lot",
+      "createDescription": "Record coin or bar weight, purity in per-mille (‰), purchase cost, and dealer buyback spread.",
+      "editTitle": "Edit metal lot",
+      "editDescription": "Update recorded weight, purity, acquisition cost, or dealer spread.",
+      "unitMassNote": "Pure mass is computed once as an exact rational from gross mass and purity."
+    },
+    "fields": {
+      "visibility": "Visibility",
+      "metalCode": "Metal",
+      "form": "Form",
+      "name": "Lot name",
+      "namePlaceholder": "e.g. Britannia 1 oz gold coin",
+      "units": "Units",
+      "grossWeight": "Gross weight per unit",
+      "grossUnit": "Input weight unit",
+      "purityPerMille": "Purity (‰)",
+      "acquiredOn": "Acquired date",
+      "costAmount": "Total acquisition cost",
+      "costCurrency": "Cost currency",
+      "spreadPercent": "Buyback spread (%)",
+      "notes": "Notes (optional)"
+    },
+    "errors": {
+      "moduleDisabled": "Enable Investments & net worth in Workspace setup first.",
+      "forbidden": "Your workspace role does not allow modifying metal lots.",
+      "notFound": "This metal lot was not found in the active scope.",
+      "cardSecretForbidden": "Card secrets are strictly forbidden.",
+      "invalidLot": "Check weight, purity (0 < ‰ ≤ 1000), cost, and spread (0–100%).",
+      "generic": "Could not load or update precious metals data. Please try again."
+    },
+    "actions": {
+      "updateValuations": "Update valuations",
+      "openConnections": "Data sources"
+    }
+  },
+  "property": {
+    "title": "Property, vehicles & debts",
+    "subtitle": "Real estate & vehicle valuations, exact loan schedules, and debt payoff planning.",
+    "errorTitle": "Could not load property & debt data",
+    "moduleDisabledTitle": "Investments & net worth is disabled",
+    "moduleDisabledDescription": "Enable the module in Workspace setup to track properties, loans, and debt payoff plans.",
+    "openSetup": "Open Workspace setup",
+    "refresh": "Refresh",
+    "addProperty": "Add asset",
+    "editProperty": "Edit asset",
+    "propertyDialogDesc": "Track acquisition, optional disposal proceeds, and asset details.",
+    "addAppraisal": "Appraisal",
+    "addLoan": "Add loan",
+    "editLoan": "Edit loan",
+    "loanDialogDesc": "Exact rational amortization; rate or mode updates recalculate forward installments.",
+    "recordPayment": "Record payment",
+    "kpiAssets": "Assets value",
+    "kpiAssetsSub": "{{active}} active · {{disposed}} disposed",
+    "kpiDebt": "Outstanding debt",
+    "kpiDebtSub": "{{active}} active · {{closed}} closed",
+    "kpiEquity": "Net property equity",
+    "fxMissingNote": "{{count}} item(s) missing FX rate to base currency",
+    "assetsTitle": "Real estate & vehicles",
+    "assetsDescription": "Acquisition/disposal dates and periodic appraisal timeline.",
+    "assetsEmptyTitle": "No properties or vehicles yet",
+    "assetsEmptyDescription": "Add real estate or a vehicle to record appraisals and linked debt.",
+    "disposedBadge": "Disposed {{day}}",
+    "acquiredMeta": "Acquired {{day}} · Cost {{cost}}",
+    "proceedsMeta": "Proceeds {{amount}}",
+    "gainLossLabel": "P&L {{amount}}",
+    "equityLabel": "Equity {{amount}}",
+    "appraisalTimelineTitle": "Appraisal history",
+    "loansTitle": "Loans & mortgages",
+    "loansDescription": "Actual posted repayments stay strictly separated from forward forecast schedules.",
+    "loansEmptyTitle": "No loans recorded yet",
+    "loansEmptyDescription": "Add a mortgage, auto, or personal loan to track repayments and prepayments.",
+    "closedBadge": "Paid off",
+    "loanMeta": "{{rate}} p.a. · Installment {{payment}} · {{remaining}}/{{term}} mo left",
+    "principalMeta": "Original {{amount}}",
+    "actualTab": "Actual ({{count}})",
+    "forecastTab": "Forecast ({{months}} mo)",
+    "actualSummary": "Paid {{total}} (interest {{interest}})",
+    "forecastSummary": "Forecast remaining interest {{interest}}",
+    "actualEmpty": "No actual installments recorded yet.",
+    "forecastEmpty": "No remaining installments scheduled.",
+    "plannerTitle": "Debt payoff planner",
+    "plannerDescription": "Compare avalanche vs snowball with automatic rollover of freed installments.",
+    "extraMonthlyLabel": "Extra monthly budget ({{currency}})",
+    "simulate": "Simulate",
+    "simulating": "Simulating…",
+    "plannerEmpty": "Add an active loan with a positive balance to simulate payoff strategies.",
+    "baselineCard": "Minimums only",
+    "monthsCount": "{{months}} months",
+    "totalInterestLabel": "Interest {{amount}}",
+    "debtFreeDateLabel": "Debt-free {{date}}",
+    "recommendedBadge": "Lowest interest",
+    "savedSummary": "Save {{interest}} · {{months}} mo faster",
+    "visPrivate": "Private",
+    "visShared": "Shared",
+    "noneProperty": "None",
+    "colDate": "Date",
+    "colMethod": "Method",
+    "colValue": "Value",
+    "colNotes": "Notes",
+    "colOpening": "Opening",
+    "colPrincipal": "Principal",
+    "colInterest": "Interest",
+    "colExtra": "Extra",
+    "colTotal": "Total",
+    "colOutstanding": "Balance",
+    "colLoan": "Loan",
+    "colBalance": "Balance",
+    "colRate": "Rate",
+    "colPayoffMonth": "Month",
+    "colDebtFreeDate": "Debt-free",
+    "assetKinds": {
+      "real_estate": "Real estate",
+      "vehicle": "Vehicle"
+    },
+    "methods": {
+      "manual": "Manual",
+      "appraisal": "Appraisal",
+      "market_index": "Market index",
+      "purchase": "Purchase",
+      "disposal": "Disposal"
+    },
+    "loanKinds": {
+      "mortgage": "Mortgage",
+      "auto": "Auto",
+      "personal": "Personal",
+      "credit_card": "Credit card",
+      "student": "Student",
+      "other": "Other"
+    },
+    "modes": {
+      "shorten": "Shorten term",
+      "reduce": "Reduce installment"
+    },
+    "strategies": {
+      "avalanche": "Avalanche (highest rate)",
+      "snowball": "Snowball (lowest balance)"
+    },
+    "fields": {
+      "visibility": "Visibility",
+      "currency": "Currency",
+      "kind": "Type",
+      "name": "Name",
+      "lender": "Lender (optional)",
+      "acquiredOn": "Acquired date",
+      "acquisitionCost": "Acquisition cost",
+      "disposedOn": "Disposal date",
+      "disposalProceeds": "Disposal proceeds",
+      "notes": "Notes",
+      "prepaymentMode": "Overpayment effect",
+      "principal": "Principal",
+      "ratePct": "Annual rate (%)",
+      "termMonths": "Term (months)",
+      "remainingMonths": "Remaining (months)",
+      "linkedProperty": "Linked asset",
+      "startedOn": "Start date",
+      "extraPrepayment": "Extra prepayment",
+      "extraOnly": "Prepayment only (outside monthly due date)",
+      "paymentOverride": "Payment override (optional)"
+    },
+    "errors": {
+      "moduleDisabled": "Enable Investments & net worth in Workspace setup first.",
+      "forbidden": "Your role does not permit modifying assets or loans.",
+      "notFound": "Asset or loan not found in active scope.",
+      "cardSecretForbidden": "Card secrets are strictly forbidden.",
+      "conflict": "This operation conflicts with current asset or loan state.",
+      "invalidInput": "Check dates, amounts, rates, and term fields.",
+      "generic": "Could not load or update property and loan data."
+    },
+    "plannerToggle": "Open simulator",
+    "acquiredDayPrefix": "Acquired {{day}} · Cost",
+    "proceedsPrefix": "Proceeds",
+    "gainLossPrefix": "Gain/loss",
+    "equityPrefix": "Equity"
+  },
+  "netWorth": {
+    "title": "Net worth history",
+    "subtitle": "Daily multi-asset wealth reconstruction without lookahead or wallet backdating.",
+    "recompute": "Recompute history",
+    "recomputing": "Recomputing…",
+    "openSetup": "Open workspace setup",
+    "disabledTitle": "Investments & net worth is disabled",
+    "disabledDescription": "Enable the module in Workspace setup to view daily net worth history.",
+    "errorTitle": "Could not load net worth history",
+    "emptyTitle": "No net worth history yet",
+    "emptyDescription": "Run a recomputation to reconstruct daily assets, liabilities, and net worth.",
+    "kpi": {
+      "total": "Net worth",
+      "assets": "Total assets",
+      "liabilities": "Liabilities",
+      "status": "Completeness",
+      "change": "Change in range: {{delta}}",
+      "generation": "Generation #{{gen}}",
+      "twr": "Time-weighted return (TWR)",
+      "xirr": "Money-weighted return (XIRR)",
+      "twrSub": "{{count}} sub-period(s)",
+      "xirrSub": "{{flows}} external flow(s), {{transfers}} transfer(s) excluded",
+      "unavailable": "Unavailable",
+      "changeIncludesContributions": "Period change (incl. contributions): {{delta}}"
+    },
+    "perfWarn": {
+      "EMPTY_PERIODS": "Need at least 2 days",
+      "MISSING_BOUNDARY_VALUATION": "Missing boundary valuation",
+      "NON_POSITIVE_START": "Non-positive start balance",
+      "INSUFFICIENT_FLOWS": "Need opposing flows",
+      "NO_SIGN_CHANGE": "No flow sign change",
+      "MULTIPLE_SIGN_CHANGES": "Multiple roots — analyze manually",
+      "UNRESOLVED_BRACKET": "Outside solver bounds",
+      "UNRESOLVED_CONVERGENCE": "Did not converge"
+    },
+    "status": {
+      "complete": "Complete",
+      "gaps": "{{count}} missing quote(s)"
+    },
+    "chart": {
+      "title": "Net worth over time",
+      "attribution": "Charting by TradingView",
+      "partialNotice": "Chart uses partial valuations: {{instruments}} instrument(s) missing quotes ({{gaps}} gap records).",
+      "insufficientHistory": "At least 2 daily snapshots are needed to draw a trend line. Recompute history or wait for the next day.",
+      "includesContributionsNote": "Net worth change reflects both market moves and new deposits/withdrawals."
+    },
+    "breakdown": {
+      "title": "Asset & liability breakdown",
+      "cash": "Cash & deposits",
+      "broker": "Broker securities",
+      "wallet": "Observed wallets",
+      "walletUnobserved": "Not yet observed",
+      "manualCrypto": "Manual crypto",
+      "metals": "Precious metals",
+      "property": "Property & vehicles",
+      "bonds": "Bonds",
+      "receivables": "Personal receivables",
+      "loans": "Loans",
+      "payables": "Personal payables",
+      "unvalued": "Not valued",
+      "partial": "Partial valuation"
+    },
+    "gaps": {
+      "title": "Valuation gaps",
+      "description": "{{count}} missing market quote(s) detected without substituting zero.",
+      "noneDescription": "All valued assets have current quotes for the selected range.",
+      "groupedDescription": "{{instruments}} instrument(s) have {{count}} missing daily quote record(s).",
+      "fixInValuations": "Update valuations",
+      "lastKnown": "Last known: {{day}}",
+      "daysMissing": "{{count}} d missing"
+    },
+    "table": {
+      "title": "Daily snapshots",
+      "day": "Day"
+    },
+    "errors": {
+      "moduleDisabled": "Enable Investments & net worth in Workspace setup first.",
+      "forbidden": "Your role does not permit recomputing net worth.",
+      "staleEpoch": "Workspace membership changed during recomputation. Retry.",
+      "staleRevision": "Underlying records changed during recomputation. Retry.",
+      "generic": "Could not load or recompute net worth history."
+    },
+    "tabs": {
+      "overview": "Overview & chart",
+      "daily": "Daily breakdown",
+      "fire": "FIRE simulator",
+      "diagnostics": "Diagnostics"
+    },
+    "ranges": {
+      "1M": "1M",
+      "6M": "6M",
+      "1Y": "1Y",
+      "3Y": "3Y",
+      "ALL": "All"
+    }
+  },
+  "connections": {
+    "title": "Connections & data sources",
+    "subtitle": "Refresh free official feeds in one click or connect your own BYOK API keys — sealed inside your workspace vault.",
+    "byokBadge": "Bring Your Own Key (BYOK)",
+    "refreshPage": "Refresh status",
+    "loadingTitle": "Loading data sources",
+    "loadingDescription": "Checking official feeds and workspace provider status…",
+    "errorTitle": "Could not load data sources",
+    "errorDescription": "Check your connection to Tresorium and try again.",
+    "readOnlyBannerTitle": "Read-only connection status",
+    "readOnlyBannerMember": "Only a workspace owner can save, test, or remove API keys. You can still refresh free official data sources.",
+    "readOnlyBannerViewer": "You have viewer access — you can see provider status without access to keys or data refreshes.",
+    "free": {
+      "title": "Free official sources (zero API key)",
+      "description": "Work out of the box in every workspace — no external signup required.",
+      "badge": "Zero API key",
+      "refreshButton": "Refresh free feeds now",
+      "refreshing": "Refreshing…",
+      "viewerDisabledHint": "Refreshing feeds requires member or owner permissions.",
+      "fxTitle": "NBP / ECB FX rates",
+      "fxLatest": "Latest rate: {{date}}",
+      "fxCurrencies": "Currencies: {{currencies}}",
+      "fxNone": "No foreign currencies in active accounts",
+      "goldTitle": "NBP Gold price (PLN/g)",
+      "goldLatest": "{{price}} PLN/g ({{date}})",
+      "goldPending": "Ready to refresh from NBP",
+      "walletsTitle": "On-chain crypto wallets",
+      "walletsCount": "Active watch-only addresses: {{count}}",
+      "bondsTitle": "Polish treasury bonds",
+      "bondsCount": "Computed locally (EDO/COI/TOS/ROR/DOR): {{count}}",
+      "refreshedOk": "Refreshed free feeds (FX quotes: {{fxCount}}, wallets: {{walletsCount}}).",
+      "refreshedPartial": "Partially refreshed free feeds (FX quotes: {{fxCount}}, wallets: {{walletsCount}}). Cached values were preserved.",
+      "cooldownError": "Free feed refresh is on cooldown. Try again in {{seconds}}s."
+    },
+    "byok": {
+      "sectionTitle": "Optional personal API keys (BYOK)",
+      "sectionDescription": "Connect only the sources you need. Each key is sealed under your workspace DEK and is never returned in plaintext."
+    },
+    "status": {
+      "connected": "Connected",
+      "envConnected": "Server env",
+      "notConfigured": "Not configured",
+      "keyHint": "Key: {{hint}}",
+      "tierLabel": "Tier: {{tier}}",
+      "lastTestedOk": "Last test: OK ({{date}})",
+      "lastTestedError": "Last test: failed ({{date}})"
+    },
+    "tiers": {
+      "demo": "Demo (api.coingecko.com)",
+      "coingeckoPro": "Pro (pro-api.coingecko.com)",
+      "free": "Basic / Free",
+      "paid": "Paid",
+      "pro": "Pro"
+    },
+    "actions": {
+      "connectWithTreso": "Setup guide ({{minutes}} min)",
+      "rotateKey": "Update key",
+      "saveKey": "Seal & save",
+      "testKey": "Test connection",
+      "testing": "Testing…",
+      "deleteKey": "Remove key",
+      "deleting": "Removing…",
+      "openBanks": "Open bank connections",
+      "openAiSettings": "Open AI settings",
+      "openValuations": "Batch valuations",
+      "copyCallbackUrl": "Copy redirect URL",
+      "copied": "Copied",
+      "configure": "Configure",
+      "copiedNotice": "Copied to clipboard.",
+      "copyFailedNotice": "Could not copy — please copy manually."
+    },
+    "form": {
+      "apiKeyLabel": "Your API key",
+      "apiKeyPlaceholder": "Paste API key…",
+      "tierSelectLabel": "API plan tier",
+      "missingApiKey": "Paste an API key before saving.",
+      "envManagedNote": "This provider uses a server environment variable. Saving a workspace key overrides it in the encrypted vault.",
+      "enableAppIdLabel": "Enable Banking Application ID",
+      "enableAppIdPlaceholder": "Paste application ID…",
+      "enablePrivateKeyLabel": "RSA Private Key (PEM)",
+      "enablePrivateKeyPlaceholder": "-----BEGIN PRIVATE KEY-----",
+      "enableRedirectLabel": "Fixed callback URL (Redirect URL)",
+      "enableMissingFields": "Enter both Application ID and RSA private key (PEM)."
+    },
+    "notices": {
+      "keySaved": "{{provider}} key sealed and saved in workspace vault.",
+      "keyDeleted": "Removed {{provider}} key. Previously cached quotes were preserved.",
+      "bankConfigSaved": "Enable Banking credentials sealed in workspace vault.",
+      "bankConfigDeleted": "Removed Enable Banking configuration from workspace vault.",
+      "testOk": "{{provider}} connected ({{latencyMs}} ms · {{instrument}}: {{price}} {{currency}}).",
+      "testOkUnsaved": "{{provider}} key verified ({{latencyMs}} ms · {{instrument}}: {{price}} {{currency}}). Click Seal & save to store it.",
+      "testRateLimited": "Test rate limit reached for {{provider}}. Wait {{seconds}}s and try again."
+    },
+    "deleteDialog": {
+      "title": "Remove {{provider}} credentials?",
+      "marketDescription": "The key will be permanently removed from the workspace vault. Historical quotes already cached for this workspace are preserved.",
+      "bankDescription": "Removing Enable Banking configuration is only allowed when no active bank connections or pending authorizations exist in this workspace.",
+      "confirm": "Remove from vault"
+    },
+    "techNote": {
+      "summary": "How Tresorium protects your API keys and quote cache",
+      "encryptionBody": "Every key is envelope-encrypted (AES-256-GCM) under your workspace shared DEK before being stored in PostgreSQL with FORCE RLS. Plaintext keys are never returned to the browser or written to logs, and unsaved form drafts clear automatically on workspace switch or sign-out.",
+      "isolationBody": "Quotes fetched with your BYOK key are stored strictly in your workspace's scope-isolated cache (private vs shared) — never shared across tenants and never included in redistributable ZIP exports."
+    },
+    "errors": {
+      "notConfigured": "No API key is configured for this provider. Paste a key before running a test.",
+      "rateLimited": "Rate limit reached by the provider or safety cooldown. Please wait briefly and try again.",
+      "invalidApiKey": "The provider rejected this API key (HTTP 401). Check the key and selected plan tier.",
+      "entitlementDenied": "This key does not include access to the requested tier or market (e.g. non-US exchanges on Basic, or a Demo key tested as Pro).",
+      "timeout": "The provider did not respond within the timeout window. Please try again shortly.",
+      "providerError": "The upstream provider returned a technical error during the probe. Please try again later.",
+      "invalidTier": "The selected plan tier is not valid for this provider.",
+      "credentialIntegrity": "Stored vault credentials failed integrity verification. Please save the key again.",
+      "bankConfigInUse": "Cannot replace or delete Enable Banking configuration while active bank connections, pending authorizations, or session revocation jobs exist in this workspace.",
+      "bankConfigChanged": "Enable Banking configuration changed mid-flight. Refresh the page and try again.",
+      "invalidRsaKey": "Provide a valid PEM-encoded RSA private key (PKCS#1 or PKCS#8).",
+      "invalidRedirectUrl": "The redirect URL must be a valid HTTPS address.",
+      "forbidden": "This operation requires workspace owner permissions.",
+      "generic": "Operation failed. Please try again."
+    },
+    "providers": {
+      "enable_banking": {
+        "name": "Enable Banking (PSD2)",
+        "shortDescription": "Direct read-only balances and transactions from European banks via open banking (AIS only).",
+        "planLabel": "Personal (Restricted Mode)",
+        "caveat": "PSD2 consent duration depends on your bank and requires periodic renewal. Restricted Mode connects your own personal accounts strictly read-only.",
+        "signupLabel": "Open Enable Banking panel"
+      },
+      "coingecko": {
+        "name": "CoinGecko",
+        "shortDescription": "Automated cryptocurrency pricing for watch-only wallets and manual crypto holdings.",
+        "planLabel": "Demo or Pro plan",
+        "caveat": "Choose the tier matching your key: Demo (api.coingecko.com) or paid Pro (pro-api.coingecko.com). On-chain wallet balances still refresh without a key.",
+        "signupLabel": "Open CoinGecko Developer Dashboard"
+      },
+      "twelvedata": {
+        "name": "Twelve Data",
+        "shortDescription": "Automated equity and ETF quotes for broker portfolios.",
+        "planLabel": "Basic (US) or paid plan",
+        "caveat": "The free Basic tier covers primarily US exchanges with daily request limits. European ETFs and Warsaw listings (XETR/XWAR) require a paid plan or batch manual valuation.",
+        "signupLabel": "Sign up at Twelve Data"
+      },
+      "metalpriceapi": {
+        "name": "MetalpriceAPI",
+        "shortDescription": "Global spot quotes for silver (XAG), platinum (XPT), palladium (XPD), and troy-ounce gold.",
+        "planLabel": "Free quota or paid plan",
+        "caveat": "Official NBP gold (PLN/g) already works with zero API key. MetalpriceAPI is optional for silver, platinum, palladium, or USD/EUR troy-ounce quotes.",
+        "signupLabel": "Sign up at MetalpriceAPI"
+      },
+      "ai_byok": {
+        "name": "AI Assistant & Treso (Mode B)",
+        "shortDescription": "Optional Treso chat, receipt OCR, and category suggestions using your own key (Claude, OpenAI, Gemini, OpenRouter) or local Ollama.",
+        "planLabel": "Own API key or local Ollama",
+        "caveat": "AI is off by default. Every capability requires separate consent, and Treso conversations stay strictly in browser memory.",
+        "signupLabel": "Open AI provider console",
+        "activeStatus": "Active (BYOK)",
+        "localStatus": "Local (Ollama)",
+        "disabledStatus": "Off (local only)",
+        "unknownStatus": "AI status unavailable"
+      }
+    },
+    "guide": {
+      "subtitle": "Step-by-step · Local guide (zero data sent to AI)",
+      "backToTreso": "Back to Treso",
+      "estimatedTime": "~{{minutes}} min",
+      "stepsHeading": "3 setup steps",
+      "copyCallbackHeading": "Fixed Redirect URL",
+      "copyCallbackHint": "Copy this URL and add it to the allowed redirect URLs in Enable Banking Control Panel.",
+      "caveatHeading": "Good to know",
+      "focusFormButton": "Jump to key form",
+      "openAiSettingsButton": "Open AI settings",
+      "statusTesting": "Testing provider connection…",
+      "statusOk": "Great! The provider key responded cleanly.",
+      "statusError": "The test reported an error — check the card message or verify your selected plan tier.",
+      "zeroAiNotice": "This guide runs 100% locally without AI. No keys or financial data are sent to AI chat.",
+      "enable_banking": {
+        "step1": {
+          "title": "Sign in to Enable Banking Control Panel",
+          "body": "Create a personal Restricted Mode application — designed for connecting your own bank accounts."
+        },
+        "step2": {
+          "title": "Whitelist the Redirect URL and download RSA key",
+          "body": "Paste the callback URL copied above into your app settings, then generate and download the RSA private key (PEM) file."
+        },
+        "step3": {
+          "title": "Seal Application ID and PEM key in vault",
+          "body": "Paste both values into Tresorium and save — once sealed, connect your banks on the Bank connections screen."
+        }
+      },
+      "coingecko": {
+        "step1": {
+          "title": "Open CoinGecko Developer Dashboard",
+          "body": "Sign in to CoinGecko and choose either the Demo API plan (free signup) or a paid Pro plan."
+        },
+        "step2": {
+          "title": "Generate a new API key",
+          "body": "In the API Keys tab, create a new key and copy the generated token."
+        },
+        "step3": {
+          "title": "Select Demo or Pro tier and test",
+          "body": "Paste the key in Tresorium, match the Demo or Pro tier to your plan, run a test, and seal it in the vault."
+        }
+      },
+      "twelvedata": {
+        "step1": {
+          "title": "Create a Twelve Data account",
+          "body": "Register on Twelve Data — the Basic plan provides a free daily quota primarily for US exchanges."
+        },
+        "step2": {
+          "title": "Copy your key from API Keys",
+          "body": "Open your account dashboard, open API Keys, and copy your primary key."
+        },
+        "step3": {
+          "title": "Test connectivity and save to vault",
+          "body": "Paste the key into the Twelve Data card, pick your tier (Basic / Paid / Pro), test, and seal it in your workspace."
+        }
+      },
+      "metalpriceapi": {
+        "step1": {
+          "title": "Create a MetalpriceAPI account",
+          "body": "Sign up if you want automated quotes for silver, platinum, palladium, or USD/EUR troy-ounce gold."
+        },
+        "step2": {
+          "title": "Copy your API key from the dashboard",
+          "body": "After signing in, locate your API key on the MetalpriceAPI dashboard and copy it."
+        },
+        "step3": {
+          "title": "Paste, test, and seal in Tresorium",
+          "body": "Paste the key into the MetalpriceAPI card, test connectivity, and save it to your workspace vault."
+        }
+      },
+      "ai_byok": {
+        "step1": {
+          "title": "Choose your AI provider or local Ollama",
+          "body": "Generate an API key from your preferred provider (Anthropic Claude, OpenAI, Google AI Studio, OpenRouter) or configure local Ollama."
+        },
+        "step2": {
+          "title": "Save the key in AI & consent settings",
+          "body": "Open AI settings, select your provider, and seal the key privately in the vault."
+        },
+        "step3": {
+          "title": "Enable only the consents you want",
+          "body": "Opt in individually for Treso chat, receipt OCR, and category suggestions — you can switch back to local-only mode anytime in one click."
+        }
+      }
+    }
+  },
+  "valuations": {
+    "title": "Batch valuations",
+    "subtitle": "Update prices for your stocks, ETFs, crypto, and metals in one pass — no API key required. Private and shared holdings stay strictly isolated.",
+    "readOnlyBadge": "Read-only",
+    "readOnlyTitle": "Viewer mode — read-only valuations",
+    "readOnlyDescription": "You can inspect active holdings and latest cached prices, but saving valuations or refreshing feeds requires member or owner permissions.",
+    "loadingTitle": "Loading valuations",
+    "loadingDescription": "Gathering active holdings, latest scope-isolated prices, and official feed status…",
+    "errorTitle": "Could not load valuations",
+    "errorDescription": "Check your connection to Tresorium and try again.",
+    "valuationDayLabel": "Valuation date",
+    "currencyVsBase": "Listed in {{listing}} (base: {{base}})",
+    "missingMicHint": "Missing exchange MIC — assign MIC on the portfolio instrument before entering quotes.",
+    "fixMicAction": "Edit in Investments",
+    "staleDays": "{{days}}d old",
+    "staleNever": "No price yet",
+    "inputLabel": "New price for {{name}} ({{currency}}, {{unit}})",
+    "outlierConfirmLabel": "Price differs by {{percent}} vs last quote — confirm this value is intentional",
+    "autoAvailableBadge": "Auto refresh available",
+    "manualOnlyBadge": "Manual entry",
+    "actions": {
+      "refreshFree": "Refresh free sources",
+      "refreshByok": "Refresh with my API key",
+      "refreshingByok": "Refreshing BYOK…",
+      "importCsv": "Import CSV quotes",
+      "openConnections": "Connections & keys",
+      "clearDrafts": "Clear drafts",
+      "saveBatch": "Save all valuations"
+    },
+    "summary": {
+      "holdingsCount": "{{count}} holdings",
+      "staleCount": "{{count}} need update",
+      "skippedCount": "{{count}} unmapped skipped",
+      "pendingEdits": "{{count}} edited"
+    },
+    "filters": {
+      "label": "Filter by asset class",
+      "all": "All",
+      "equity": "Stocks & ETFs",
+      "crypto": "Crypto",
+      "metal": "Metals",
+      "emptyFiltered": "No holdings match the active filter.",
+      "clearFilter": "Clear filter"
+    },
+    "list": {
+      "title": "Active priced holdings",
+      "description": "Leave unchanged rows blank. Manual prices supersede automated quotes for the chosen valuation day and recompute net worth automatically."
+    },
+    "columns": {
+      "asset": "Asset & scope",
+      "holding": "Open holding",
+      "lastPrice": "Last price",
+      "newPrice": "New price",
+      "status": "Source mode"
+    },
+    "units": {
+      "perUnit": "per unit / share",
+      "troyOz": "per troy ounce (t oz)",
+      "nbpGram": "PLN / g (NBP fixing)"
+    },
+    "saveBar": {
+      "idleHint": "Enter one or more new prices above to enable batch saving.",
+      "readySummary": "Ready to save {{count}} valuation(s) for {{day}}."
+    },
+    "empty": {
+      "title": "No priced holdings yet",
+      "description": "Once you add stocks, ETFs, crypto positions, or physical metals, you can update all their prices here in seconds without needing any API key.",
+      "openInvestments": "Open Investments"
+    },
+    "sources": {
+      "none": "No quote",
+      "manualEntry": "Manual entry",
+      "manualCsv": "CSV quotes",
+      "nbpGold": "NBP Gold",
+      "twelvedata": "Twelve Data",
+      "coingecko": "CoinGecko",
+      "metalpriceapi": "MetalpriceAPI",
+      "marketFeed": "Market feed"
+    },
+    "byokStatus": {
+      "refreshed": "Refreshed",
+      "skippedNoKey": "No key",
+      "entitlementLimited": "Not in API plan — enter manually",
+      "rateLimited": "Rate limited",
+      "missingMic": "Missing MIC",
+      "deadlineExceeded": "Timed out",
+      "failed": "Refresh failed"
+    },
+    "notices": {
+      "batchSaved": "Saved {{saved}} valuation(s) for {{day}} (unchanged: {{unchanged}}). Net worth history has been recomputed.",
+      "byokRefreshedOk": "Refreshed {{refreshed}} holding(s) using your BYOK keys.",
+      "byokRefreshedPartial": "Refreshed {{refreshed}} holding(s) (outside plan: {{limited}}, failed or rate-limited: {{failed}}). You can fill the remaining rows manually.",
+      "byokCooldownError": "BYOK refresh is temporarily limited. Try again in {{seconds}}s.",
+      "csvImported": "Imported {{imported}} CSV quote(s) (unchanged: {{unchanged}})."
+    },
+    "csvDialog": {
+      "title": "Import CSV quotes",
+      "description": "Paste end-of-day price rows (day, instrument, currency, price, basis) into your workspace's scope-isolated quote storage.",
+      "visibilityLabel": "Target scope",
+      "csvLabel": "CSV contents",
+      "fillSample": "Fill sample",
+      "placeholder": "day,instrument,currency,price,basis",
+      "emptyError": "Paste at least one CSV quote row before importing.",
+      "submit": "Import quotes"
+    },
+    "errors": {
+      "invalidDate": "Select a valid calendar valuation date.",
+      "futureDate": "Valuation date cannot be in the future.",
+      "invalidDecimal": "Enter a valid decimal number (e.g. 412.50 or 412,50).",
+      "nonPositive": "Price must be greater than zero.",
+      "invalidRows": "Fix invalid price entries before saving.",
+      "duplicateEntries": "Duplicate entries detected for the same scope, instrument, MIC, and currency.",
+      "confirmOutliersFirst": "Confirm every >50% price jump checkbox before saving.",
+      "noEntries": "Enter at least one price before saving.",
+      "invalidBatchSize": "You can save up to 200 valuations per batch.",
+      "instrumentNotHeld": "One or more requested instruments are not active holdings in your visible scopes.",
+      "missingMic": "Assign a valid exchange MIC before saving or refreshing this equity/ETF.",
+      "invalidCurrency": "Currency does not match the instrument's listing currency.",
+      "moduleDisabled": "Enable Investments & net worth in Workspace setup to import CSV quotes.",
+      "forbidden": "Your workspace role does not allow saving or refreshing valuations.",
+      "rateLimited": "Too many refresh requests. Please wait briefly and try again.",
+      "writerUnavailable": "Public market quote writer is temporarily unavailable.",
+      "generic": "Could not complete the valuation request. Please try again."
+    },
+    "inputLabelWithScope": "Price for {{name}} ({{scope}}, {{currency}} / {{unit}})"
+  }
+}

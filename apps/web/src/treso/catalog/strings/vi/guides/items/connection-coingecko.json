@@ -1,0 +1,40 @@
+{
+  "title": "CoinGecko (Báo giá thị trường tiền mã hóa)",
+  "badge": "Gói Demo miễn phí khi đăng ký hoặc Pro",
+  "summary": "Tự động làm mới giá tiền mã hóa bằng khóa BYOK của riêng bạn — không cần khóa bạn vẫn có thể cập nhật giá thủ công hoặc qua CSV trong Định giá hàng loạt.",
+  "steps": {
+    "open_dashboard": {
+      "title": "Mở bảng điều khiển CoinGecko Developer",
+      "body": "Đăng nhập CoinGecko và chọn gói Demo API miễn phí hoặc gói Pro trả phí."
+    },
+    "generate_key": {
+      "title": "Tạo khóa API mới",
+      "body": "Mở thẻ API Keys, tạo một khóa mới và sao chép trực tiếp vào Tresorium."
+    },
+    "select_tier_test": {
+      "title": "Chọn đúng gói Demo hoặc Pro rồi kiểm tra",
+      "body": "Chọn hạng gói khớp với tài khoản CoinGecko của bạn, chạy kiểm tra kết nối và niêm phong khóa vào két không gian làm việc."
+    }
+  },
+  "copyBoxes": {
+    "coingecko_checklist": {
+      "label": "Kiểm tra nhanh trước khi thử kết nối",
+      "content": "• Chọn đúng hạng gói: Demo API hay Pro API\n• Đảm bảo không dính khoảng trắng đầu/cuối khi dán khóa\n• Định giá hàng loạt thủ công và CSV luôn hoạt động không cần khóa"
+    }
+  },
+  "externalLinks": {
+    "signup": "Mở bảng điều khiển CoinGecko Developer"
+  },
+  "caveat": "Khóa API của bạn được niêm phong trong két không gian làm việc và chỉ dùng để lấy báo giá công khai — tuyệt đối không truy cập sàn hay ví.",
+  "primaryCtaLabel": "Đi tới biểu mẫu CoinGecko",
+  "keywords": [
+    "coingecko",
+    "tiền mã hóa",
+    "bitcoin",
+    "eth",
+    "api",
+    "khóa",
+    "demo",
+    "pro"
+  ]
+}

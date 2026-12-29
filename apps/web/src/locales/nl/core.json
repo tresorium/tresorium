@@ -1,0 +1,1191 @@
+{
+  "brand": {
+    "name": "Tresorium",
+    "subtitle": "Persoonlijk financieel & vermogensbeheer"
+  },
+  "common": {
+    "cancel": "Annuleren",
+    "close": "Sluiten",
+    "save": "Opslaan",
+    "saving": "Opslaan…",
+    "retry": "Opnieuw proberen",
+    "signOut": "Uitloggen",
+    "skipToContent": "Ga naar hoofdinhoud",
+    "navigation": "Hoofdnavigatie",
+    "toggleMenu": "Navigatiemenu in-/uitklappen",
+    "switchLanguage": "Interfacetaal wijzigen",
+    "optIn": "Opt-in",
+    "active": "Actief",
+    "enabledCount": "{{count}} actief",
+    "delete": "Verwijderen",
+    "loading": "Laden…"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "cashflow": "Kasstroom & Sankey",
+    "budgets": "Budgetten",
+    "goals": "Doelen",
+    "investments": "Beleggingen",
+    "netWorth": "Nettovermogen",
+    "crypto": "Cryptosaldi",
+    "metals": "Edelmetalen",
+    "property": "Vastgoed & schulden",
+    "retirement": "Pensioenlimieten",
+    "bonds": "Staatsobligaties",
+    "taxReport": "Belastingrapport (PIT-38)",
+    "capture": "Bonnen & vastleggen",
+    "archive": "Archief & garanties",
+    "subscriptions": "Abonnementen",
+    "methods": "Kaarten & methoden",
+    "forecast": "Prognose",
+    "household": "Huishouden",
+    "settlements": "Verrekeningen",
+    "transactions": "Snel boeken",
+    "import": "Afschriften importeren",
+    "banks": "Bankkoppelingen",
+    "accounts": "Rekeningen",
+    "rules": "Categorieën & regels",
+    "export": "Volledige back-up",
+    "onboarding": "Werkruimte instellen",
+    "assistant": "AI-assistent & MCP",
+    "suggestions": "AI-suggesties",
+    "aiSettings": "AI & toestemming",
+    "security": "Beveiliging & toegang",
+    "workspacesSwitch": "Werkruimten & verlaten",
+    "activeModulesTitle": "Actieve modules",
+    "groups": {
+      "daily": "Dagelijks",
+      "planning": "Planning",
+      "wealth": "Vermogen",
+      "system": "Systeem"
+    },
+    "start": "Start",
+    "transactionsShort": "Transacties",
+    "wealthHub": "Vermogen",
+    "moreGroup": "Meer",
+    "modeSimple": "Eenvoudige modus",
+    "modeFull": "Volledige modus",
+    "modeSwitchLabel": "Navigatiemodus wijzigen",
+    "businessIncome": "Inkomsten",
+    "businessCosts": "Kosten & belasting",
+    "businessDocuments": "Documenten",
+    "businessAccountant": "Voor boekhouder",
+    "connections": "Koppelingen & data",
+    "valuations": "Waarderingen"
+  },
+  "viewSwitcher": {
+    "label": "Weergavebereik",
+    "mine": "Privé",
+    "ours": "Samen",
+    "all": "Alles",
+    "hintMine": "Alleen jouw eigen privérekeningen, transacties, budgetten en rapporten",
+    "hintOurs": "Alleen gedeelde huishoudrekeningen, transacties, budgetten en rapporten",
+    "hintAll": "Alle voor jou zichtbare gegevens: gedeelde huishoudgegevens plus jouw eigen privégegevens"
+  },
+  "appearance": {
+    "button": "Weergave",
+    "title": "Thema & weergave",
+    "description": "Bekijk en bewaar je visuele thema, kleurmodus en navigatie-indeling.",
+    "themeLabel": "Visueel thema",
+    "modeLabel": "Kleurmodus",
+    "layoutLabel": "Navigatie-indeling",
+    "save": "Weergave opslaan",
+    "saving": "Opslaan…",
+    "saveError": "Kan weergavevoorkeuren niet opslaan.",
+    "themes": {
+      "emerald": "Emerald Neo",
+      "cobalt": "Cobalt Glass",
+      "swiss": "Swiss Private Bank",
+      "nordic": "Nordic Quiet",
+      "terminal": "Fintech Pro",
+      "organic": "Organic Craft"
+    },
+    "modes": {
+      "light": "Licht",
+      "dark": "Donker",
+      "system": "Systeem"
+    },
+    "layouts": {
+      "sidebar": "Zijbalk",
+      "top-nav": "Bovenbalk"
+    },
+    "motionLabel": "Animaties",
+    "motion": {
+      "full": "Volledig",
+      "reduced": "Beperkt",
+      "off": "Uit"
+    }
+  },
+  "countries": {
+    "PL": "Polen (PL)",
+    "DE": "Duitsland (DE)",
+    "GB": "Verenigd Koninkrijk (GB)",
+    "US": "Verenigde Staten (US)",
+    "FR": "Frankrijk (FR)",
+    "CZ": "Tsjechië (CZ)",
+    "CH": "Zwitserland (CH)",
+    "NL": "Nederland (NL)",
+    "SE": "Zweden (SE)",
+    "CA": "Canada (CA)"
+  },
+  "modules": {
+    "budgets": {
+      "title": "Budgetten",
+      "description": "Maandelijkse categoriebudgetten, limieten en drempelmeldingen."
+    },
+    "goals": {
+      "title": "Spaardoelen",
+      "description": "Noodfonds en specifieke spaardoelen."
+    },
+    "subscriptions_cards": {
+      "title": "Abonnementen & kaarten",
+      "description": "Terugkerende rekeningen, kaartvervaldatums en kasstroomprognose."
+    },
+    "receipts_invoices": {
+      "title": "Bonnen & facturen",
+      "description": "Versleutelde bonnenkluis, garanties en VAT-facturen."
+    },
+    "investments_net_worth": {
+      "title": "Beleggingen & vermogen",
+      "description": "Portefeuilles, obligaties, edelmetalen en geconsolideerd nettovermogen."
+    },
+    "household": {
+      "title": "Huishouden & verdeling",
+      "description": "Gedeelde budgetten en eerlijke partnerverrekeningen."
+    },
+    "country_packs": {
+      "title": "Landenpakketten",
+      "description": "Lokale bankparsers, officiële valutakoersen en fiscale regelingen."
+    },
+    "ai_assistant": {
+      "title": "AI-assistent",
+      "description": "Lokale of BYOK financiële copiloot op basis van opt-in (standaard uit)."
+    },
+    "data_health": {
+      "title": "Datakwaliteit",
+      "description": "Diagnostiek voor ontbrekende categorieën, ontbrekende koersen en grootboekhygiëne."
+    },
+    "inbox": {
+      "title": "Financiële inbox",
+      "description": "Inkomende concepten en openstaande posten ter controle vóór boeking."
+    },
+    "projects": {
+      "title": "Projecten & evenementen",
+      "description": "Meerperiodieke budgetten voor verbouwingen, reizen en bijzondere projecten."
+    },
+    "personal_loans": {
+      "title": "Persoonlijke leningen",
+      "description": "Onderhandse leningen en schuldbekentenissen met familie of vrienden."
+    },
+    "contracts": {
+      "title": "Contracten & verlengingen",
+      "description": "Contractdeadlines, opzegtermijnen en verlengingsherinneringen."
+    },
+    "asset_costs": {
+      "title": "Bezitskosten activa",
+      "description": "Totale eigendomskosten voor vastgoed en voertuigen (vereist Beleggingen & vermogen)."
+    },
+    "personal_inflation": {
+      "title": "Persoonlijke inflatie",
+      "description": "Uitgaveninflatie van het huishouden vergeleken met de officiële CPI."
+    },
+    "portfolio_planning": {
+      "title": "Portefeuilleplanning",
+      "description": "Doelallocaties, afwijkingscontroles en herbalancering via inleg (vereist Beleggingen & vermogen)."
+    },
+    "broker_sync": {
+      "title": "Broker-sync",
+      "description": "Alleen-lezen brokersynchronisatie op basis van opt-in (vereist Beleggingen & vermogen)."
+    },
+    "emergency_vault": {
+      "title": "Noodkluis",
+      "description": "Continuïteitschecklist achter herauthenticatie met periodieke herinneringen."
+    },
+    "family_allowances": {
+      "title": "Gezinszakgeld",
+      "description": "Zakgeld voor kinderen en toelageschema's (vereist Huishouden & verdeling)."
+    },
+    "business": {
+      "title": "Zakelijk",
+      "description": "Kasstroom- en belastingvoorbereiding alleen beschikbaar in een zakelijke werkruimte."
+    }
+  },
+  "offline": {
+    "badge": "Offlinemodus",
+    "title": "Je bent offline",
+    "description": "Financiële gegevens blijven offline verborgen en worden nooit op dit apparaat opgeslagen. Maak opnieuw verbinding met het netwerk om je sessie te verifiëren en verder te gaan.",
+    "privacyNote": "Alleen-online werkruimte · Geen lokale financiële opslag",
+    "retry": "Opnieuw verbinden",
+    "retrying": "Verbinding controleren…"
+  },
+  "security": {
+    "patScopes": {
+      "legend": "Machtigingen",
+      "readFinance": "Alleen-lezen financiën (Assistent & MCP)",
+      "readTransactions": "Transacties lezen",
+      "writeTransactions": "Transacties schrijven",
+      "readAccounts": "Rekeningen lezen",
+      "writeAccounts": "Rekeningen schrijven",
+      "readBudgets": "Budgetten lezen",
+      "readReports": "Rapporten lezen",
+      "readDocuments": "Documenten lezen",
+      "readReceipts": "Bonnen lezen",
+      "writeReceipts": "Bonnen schrijven"
+    },
+    "never": "Nooit",
+    "copy": "Kopiëren",
+    "copyAll": "Alles kopiëren",
+    "copied": "Gekopieerd",
+    "header": {
+      "subtitle": "Identiteit & beveiliging",
+      "protectedBadge": "Beveiligd inloggen"
+    },
+    "auth": {
+      "heroTitle": "Privé, rustige beveiliging voor je financiën.",
+      "heroDescription": "Log in met wachtwoord, passkey of tweestapsverificatie.",
+      "bulletPasskey": "Snel en veilig inloggen met apparaat-passkeys",
+      "bulletTwoFactor": "Optionele authenticator-app (2FA) en eenmalige herstelcodes",
+      "bulletPrivacy": "Strikte werkruimte-isolatie en versleutelde opslag",
+      "techArchitecture": "Beveiligd met Argon2id, WebAuthn, versleutelde TOTP en PostgreSQL RLS.",
+      "backToSignIn": "Terug naar inloggen",
+      "twoFactorTitle": "Tweestapsverificatie",
+      "twoFactorDescription": "Voer je authenticatorcode of een herstelcode in.",
+      "totpModeTab": "Authenticatorcode",
+      "recoveryModeTab": "Herstelcode",
+      "totpCodeLabel": "6-cijferige code",
+      "verifyTotpAction": "Code verifiëren",
+      "recoveryCodeLabel": "Eenmalige herstelcode",
+      "verifyRecoveryAction": "Herstelcode verifiëren",
+      "signInTab": "Inloggen",
+      "signUpTab": "Account maken",
+      "emailLabel": "E-mailadres",
+      "emailPlaceholder": "jij@voorbeeld.nl",
+      "passwordLabel": "Wachtwoord",
+      "passwordPlaceholder": "Wachtwoord invoeren",
+      "signInPasswordAction": "Inloggen met wachtwoord",
+      "orSeparator": "of",
+      "signInPasskeyAction": "Inloggen met passkey",
+      "fullNameLabel": "Volledige naam",
+      "fullNamePlaceholder": "Sanne de Vries",
+      "newPasswordLabel": "Wachtwoord (minimaal 8 tekens)",
+      "newPasswordPlaceholder": "Sterke wachtwoordzin",
+      "createAccountAction": "Account maken",
+      "signInHeading": "Inloggen bij Tresorium",
+      "signUpHeading": "Tresorium-account aanmaken",
+      "heroTitleSignUp": "Start je privé-financiënkluis in 30 seconden.",
+      "heroDescriptionSignUp": "Maak een account met een sterk wachtwoord. Passkey of 2FA kun je later altijd toevoegen bij Beveiliging.",
+      "authTabsLabel": "Inloggen of account aanmaken",
+      "twoFactorTabsLabel": "Methode voor tweestapsverificatie",
+      "showPassword": "Wachtwoord tonen",
+      "hidePassword": "Wachtwoord verbergen",
+      "signingIn": "Inloggen…",
+      "signingInPasskey": "Wachten op passkey…",
+      "creatingAccount": "Account aanmaken…",
+      "verifyingCode": "Verifiëren…",
+      "validation": {
+        "emailRequired": "Vul een geldig e-mailadres in.",
+        "passwordRequired": "Vul je wachtwoord in.",
+        "nameRequired": "Vul je naam in.",
+        "passwordTooShort": "Gebruik minstens 8 tekens voor je wachtwoord.",
+        "codeRequired": "Vul de verificatiecode in.",
+        "termsRequired": "Accepteer de Gebruiksvoorwaarden om een account aan te maken.",
+        "turnstileRequired": "Voltooi de controle voordat je doorgaat.",
+        "passwordMismatch": "Wachtwoorden komen niet overeen."
+      },
+      "forgotPasswordLink": "Wachtwoord vergeten?",
+      "termsAcceptPrefix": "Ik accepteer de",
+      "termsLinkLabel": "Gebruiksvoorwaarden",
+      "termsAndSeparator": "en het",
+      "privacyLinkLabel": "Privacybeleid",
+      "updatesOptInLabel": "Af en toe productupdates per e-mail ontvangen (optioneel)",
+      "verification": {
+        "title": "Controleer je inbox",
+        "description": "We hebben een verificatielink gestuurd naar {{email}}. Open de link binnen 24 uur om je account te activeren.",
+        "resendAction": "Verificatie-e-mail opnieuw verzenden",
+        "resending": "Verzenden…",
+        "resentStatus": "Verificatie-e-mail opnieuw verzonden. Controleer je inbox."
+      },
+      "forgot": {
+        "title": "Wachtwoord opnieuw instellen",
+        "description": "Vul het e-mailadres van je account in en we sturen een link om je wachtwoord opnieuw in te stellen.",
+        "submitAction": "Herstellink verzenden",
+        "submitting": "Verzenden…",
+        "sentStatus": "Als er een account met dit e-mailadres bestaat, is er een herstellink verzonden."
+      },
+      "reset": {
+        "title": "Nieuw wachtwoord instellen",
+        "description": "Kies een sterk nieuw wachtwoord. Alle actieve sessies worden afgemeld.",
+        "newPasswordLabel": "Nieuw wachtwoord (minimaal 8 tekens)",
+        "confirmPasswordLabel": "Bevestig nieuw wachtwoord",
+        "submitAction": "Wachtwoord bijwerken",
+        "submitting": "Bijwerken…",
+        "successStatus": "Wachtwoord bijgewerkt. Log in met je nieuwe wachtwoord."
+      }
+    },
+    "session": {
+      "checking": "Sessie controleren…",
+      "authenticated": "Ingelogd",
+      "totpEnabled": "2FA aan",
+      "totpOff": "2FA uit",
+      "title": "Beveiliging & inloggen",
+      "signedInAs": "Ingelogd als {{email}}",
+      "accountIdDetails": "Account-ID"
+    },
+    "reauth": {
+      "title": "Bevestig je wachtwoord voor beveiligingswijzigingen",
+      "description": "Gevoelige wijzigingen vereisen een recente bevestiging.",
+      "passwordPlaceholder": "Huidig wachtwoord",
+      "passwordAria": "Huidig wachtwoord ter bevestiging",
+      "confirmAction": "Identiteit bevestigen"
+    },
+    "passkeys": {
+      "title": "Passkeys",
+      "description": "Log snel in met Face ID, Touch ID, Windows Hello of beveiligingssleutel.",
+      "label": "Passkey-naam",
+      "defaultDeviceName": "Hoofdapparaat",
+      "defaultName": "Tresorium-passkey",
+      "placeholder": "Apparaatnaam (bijv. Laptop Touch ID)",
+      "registerAction": "Passkey toevoegen",
+      "registeredCount": "Geregistreerde passkeys ({{count}})",
+      "empty": "Nog geen passkeys geregistreerd.",
+      "synced": "Gesynchroniseerde passkey",
+      "deviceBound": "Alleen dit apparaat",
+      "removeAction": "Verwijderen"
+    },
+    "totp": {
+      "title": "Authenticator-app & herstelcodes",
+      "description": "Voeg een 6-cijferige stap toe en bewaar herstelcodes veilig.",
+      "enablePasswordLabel": "Bevestig huidig wachtwoord om 2FA aan te zetten",
+      "enableAction": "2FA inschakelen",
+      "setupKeyTitle": "Instelsleutel",
+      "recoveryCodesSaveTitle": "Eenmalige herstelcodes (veilig bewaren)",
+      "confirmCodeLabel": "Voer de 6-cijferige code uit je app in",
+      "confirmAction": "2FA bevestigen",
+      "activeRecoveryCodes": "Actieve herstelcodes",
+      "managePasswordLabel": "Bevestig wachtwoord voor 2FA-wijzigingen",
+      "regenerateAction": "Nieuwe codes genereren",
+      "disableAction": "2FA uitschakelen"
+    },
+    "sessions": {
+      "title": "Actieve apparaten & sessies",
+      "description": "Bekijk ingelogde browsers en log apparaten op afstand uit.",
+      "refreshAria": "Actieve sessies vernieuwen",
+      "refresh": "Vernieuwen",
+      "activeCount": "Actieve sessies ({{count}})",
+      "empty": "Geen actieve sessies gevonden.",
+      "browserFallback": "Browsersessie",
+      "currentDevice": "Dit apparaat",
+      "ipAndActive": "IP: {{ip}} · Actief {{activeAt}}",
+      "unknownIp": "onbekend",
+      "expiresAt": "Verloopt {{expiresAt}}",
+      "revokeAction": "Uitloggen",
+      "technicalDetails": "Technical details"
+    },
+    "pat": {
+      "title": "Persoonlijke toegangstokens",
+      "description": "Beperkte tokens voor scripts, back-ups en integraties.",
+      "createdTitle": "Kopieer het token nu — wordt eenmalig getoond",
+      "createdMeta": "{{name}} · verloopt {{expiresAt}}",
+      "dismissAria": "Tokenmelding sluiten",
+      "nameLabel": "Tokennaam",
+      "namePlaceholder": "Back-upscript / Alleen-lezen sync",
+      "expirationLabel": "Geldigheid",
+      "daysOption": "{{count}} dagen",
+      "createAction": "Token maken",
+      "activeCount": "Actieve tokens ({{count}})",
+      "empty": "Nog geen actieve tokens.",
+      "expiresAndUsed": "Verloopt {{expiresAt}} · Laatst gebruikt {{lastUsedAt}}",
+      "revokeAction": "Intrekken"
+    },
+    "status": {
+      "accountCreated": "Account aangemaakt en werkruimte gereed.",
+      "twoFactorRequired": "Wachtwoord geaccepteerd. Voltooi tweestapsverificatie.",
+      "signedIn": "Succesvol ingelogd.",
+      "signedInPasskey": "Ingelogd met passkey.",
+      "twoFactorVerified": "Tweestapsverificatie voltooid.",
+      "signedInRecovery": "Ingelogd met eenmalige herstelcode.",
+      "signedOut": "Uitgelogd.",
+      "reauthSuccess": "Identiteit bevestigd.",
+      "passkeyRegistered": "Passkey toegevoegd.",
+      "passkeyRemoved": "Passkey verwijderd.",
+      "totpPendingConfirm": "Bewaar de herstelcodes en voer een 6-cijferige code in.",
+      "totpEnabled": "2FA is nu actief.",
+      "recoveryRegenerated": "Nieuwe herstelcodes gegenereerd.",
+      "totpDisabled": "2FA uitgeschakeld.",
+      "currentSessionRevoked": "Huidige sessie uitgelogd.",
+      "sessionRevoked": "Apparaatsessie uitgelogd.",
+      "patCreated": "Token aangemaakt. Kopieer het nu.",
+      "patRevoked": "Token ingetrokken."
+    },
+    "errors": {
+      "signUpFailed": "Kan account niet aanmaken.",
+      "invalidCredentials": "Ongeldig e-mailadres of wachtwoord.",
+      "signInFailed": "Inloggen mislukt.",
+      "passkeyFailed": "Inloggen met passkey mislukt.",
+      "invalidTotp": "Ongeldige authenticatorcode.",
+      "invalidRecovery": "Herstelcode ongeldig of al gebruikt.",
+      "signOutFailed": "Uitloggen mislukt.",
+      "csrfUnavailable": "Beveiligingstoken niet beschikbaar. Vernieuw de pagina.",
+      "reauthFailed": "Wachtwoordcontrole mislukt.",
+      "passkeyRegisterFailed": "Kan passkey niet toevoegen.",
+      "passkeyDeleteFailed": "Kan passkey niet verwijderen.",
+      "totpInitFailed": "Kan 2FA niet starten.",
+      "totpMissingUri": "Instelsleutel kon niet worden gemaakt.",
+      "recoveryRegenFailed": "Kan nieuwe codes niet genereren.",
+      "totpDisableFailed": "Kan 2FA niet uitschakelen.",
+      "sessionRevokeFailed": "Kan sessie niet beëindigen.",
+      "patScopeRequired": "Selecteer minstens één machtiging.",
+      "patCreateFailed": "Kan token niet aanmaken.",
+      "patRevokeFailed": "Kan token niet intrekken.",
+      "emailNotVerified": "Verifieer eerst je e-mailadres om in te loggen.",
+      "registrationCapReached": "De registratiecapaciteit is momenteel vol.",
+      "registrationClosed": "Registratie van nieuwe accounts is momenteel gesloten.",
+      "turnstileFailed": "Controle mislukt. Probeer het opnieuw.",
+      "resendVerificationFailed": "Kan de verificatie-e-mail niet opnieuw verzenden.",
+      "passwordResetRequestFailed": "Kan de e-mail voor wachtwoordherstel niet verzenden.",
+      "passwordResetFailed": "Kan wachtwoord niet opnieuw instellen. De link is mogelijk verlopen.",
+      "invalidResetToken": "Deze herstellink is ongeldig of verlopen."
+    },
+    "accountStatus": {
+      "title": "Account- en opslagstatus",
+      "statusActive": "Actief",
+      "statusExpiringSoon": "Verloopt binnenkort",
+      "statusExpired": "Alleen-lezen",
+      "statusSuspended": "Gepauzeerd",
+      "activeUntil": "Actief tot {{date}}",
+      "expiredOn": "Verlopen op {{date}}",
+      "graceUntil": "Alleen-lezen toegang tot {{date}}",
+      "exportAlwaysAvailable": "Volledige ZIP-export blijft op elk moment beschikbaar.",
+      "exportZipAction": "ZIP-export downloaden",
+      "storageLabel": "Documentopslag",
+      "storageUsage": "{{used}} MB / {{limit}} MB",
+      "bannerExpiringSoon": "Je accounttoegang verloopt op {{date}}. Volledige ZIP-export is altijd beschikbaar.",
+      "bannerGrace": "Alleen-lezen modus actief. Je gegevens blijven leesbaar en als ZIP exporteerbaar tot {{date}}.",
+      "bannerGraceNoDate": "Alleen-lezen modus actief. Je gegevens blijven leesbaar en als ZIP exporteerbaar.",
+      "bannerSuspended": "Wijzigingen zijn gepauzeerd. Je kunt je gegevens nog steeds bekijken en een volledige ZIP-export downloaden.",
+      "bannerManageLink": "Accountstatus"
+    },
+    "deleteAccount": {
+      "title": "Account verwijderen",
+      "description": "Verwijder je account, eigen werkruimten, privégegevens en versleutelde documenten definitief.",
+      "openAction": "Account verwijderen",
+      "dialogTitle": "Account definitief verwijderen?",
+      "dialogDescription": "Dit verwijdert direct je eigen werkruimten, privérecords en opgeslagen documenten. Beveiligingsauditregels blijven gepseudonimiseerd.",
+      "exportReminder": "Download een draagbare ZIP-back-up voordat je je account verwijdert.",
+      "exportAction": "ZIP-back-up downloaden",
+      "activeWorkspaceExportNote": "Dit ZIP-bestand exporteert alleen de momenteel actieve werkruimte ({{workspace}}).",
+      "otherWorkspacesNote": "Schakel over naar je andere werkruimten en exporteer ze afzonderlijk vóór verwijdering: {{workspaces}}.",
+      "personalWorkspaceFallback": "Persoonlijke werkruimte",
+      "householdWorkspaceFallback": "Huishoudwerkruimte",
+      "businessWorkspaceFallback": "Zakelijke werkruimte",
+      "passwordLabel": "Bevestig je huidige wachtwoord om door te gaan",
+      "passwordPlaceholder": "Huidig wachtwoord",
+      "confirmAction": "Account verwijderen",
+      "deleting": "Verwijderen…",
+      "errors": {
+        "ownershipTransferRequired": "Draag eerst het eigendom van gedeelde huishoudruimten met andere actieve leden over voordat je je account verwijdert.",
+        "reauthRequired": "Voer je huidige wachtwoord in om verwijdering te bevestigen.",
+        "deleteFailed": "Kon je account niet verwijderen."
+      }
+    },
+    "blikPreferences": {
+      "title": "BLIK-telefoonnummer voor betaalherinneringen",
+      "description": "Optioneel nummer dat wordt ingevuld wanneer je handmatig herinneringen opstelt in Persoonlijke leningen.",
+      "label": "Jouw BLIK-telefoonnummer (optioneel)",
+      "placeholder": "+48 501 234 567",
+      "saveAction": "BLIK-nummer opslaan",
+      "clearAction": "Wissen",
+      "privacyNote": "Strikt opgeslagen in je privévoorkeuren — nooit gedeeld met andere leden, nooit gekoppeld aan tegenpartijen en uitgesloten van financiële exports.",
+      "savedNotice": "BLIK-telefoonnummer opgeslagen.",
+      "clearedNotice": "BLIK-telefoonnummer verwijderd.",
+      "cardSecretError": "Kaartnummers, CVV en pincodes zijn strikt verboden.",
+      "invalidError": "Voer 9 tot 15 cijfers in met een optionele '+' aan het begin (bijv. +48501234567).",
+      "saveError": "Kon je BLIK-telefoonnummer niet opslaan. Probeer het opnieuw."
+    }
+  },
+  "onboarding": {
+    "badge": "In 30 sec. klaar",
+    "title": "Stel je Tresorium-werkruimte in",
+    "subtitle": "Kies je taal, regio, modules en stijl. Je kunt alles later aanpassen zonder gegevensverlies.",
+    "languageLabel": "Interfacetaal",
+    "languageEn": "English",
+    "languagePl": "Polski",
+    "regionSection": "Regio & valuta",
+    "countryLabel": "Land",
+    "countryPlaceholder": "Selecteer land",
+    "countryPackAvailable": "Inclusief {{pack}}-landenpakket",
+    "timezoneLabel": "Tijdzone",
+    "timezonePlaceholder": "Selecteer tijdzone",
+    "currencyLabel": "Basisvaluta",
+    "currencyPlaceholder": "Selecteer valuta",
+    "presetSection": "Complexiteit werkruimte",
+    "presets": {
+      "simple": {
+        "title": "Eenvoudig",
+        "description": "Budgetten plus je lokale landenpakket indien beschikbaar."
+      },
+      "standard": {
+        "title": "Standaard",
+        "description": "Budgetten, doelen, abonnementen, kaarten, bonnen en landenpakket."
+      },
+      "full": {
+        "title": "Volledig",
+        "description": "Alle kernmodules voor financiën, vermogen en huishouden (AI blijft opt-in)."
+      },
+      "custom": {
+        "title": "Aangepaste selectie",
+        "description": "Kies precies welke modules je nu wilt activeren."
+      }
+    },
+    "customModulesTitle": "Actieve modules selecteren",
+    "customModulesHint": "Een module uitschakelen verbergt alleen de tools en verwijdert nooit gegevens.",
+    "workspaceKinds": {
+      "personal": "Persoonlijk",
+      "household": "Huishouden",
+      "business": "Zakelijk"
+    },
+    "moduleDependencies": {
+      "requires": "Vereist: {{modules}}",
+      "usedBy": "Nodig voor: {{modules}}",
+      "workspaceKindOnly": "Alleen werkruimte {{kind}}",
+      "disableConfirmTitle": "{{module}} en afhankelijke modules uitschakelen?",
+      "disableConfirmDescription": "Als je {{module}} uitschakelt, worden ook de volgende afhankelijke module(s) uitgeschakeld: {{dependents}}. Bestaande gegevens blijven behouden.",
+      "disableConfirmAction": "Alle genoemde uitschakelen"
+    },
+    "appearanceSection": "Visueel thema & indeling",
+    "submit": "Instelling voltooien & dashboard openen",
+    "submitting": "Werkruimte opslaan…",
+    "errorTitle": "Kan voorkeuren niet opslaan",
+    "errorFallback": "Controleer je keuzes en probeer het opnieuw.",
+    "stepIndicator": "Step {{current}} of {{total}}",
+    "nextStep": "Next",
+    "prevStep": "Back",
+    "finishQuick": "Afronden met standaarden",
+    "steps": {
+      "language": "Language",
+      "region": "Country & currency",
+      "goals": "Your goals",
+      "appearance": "Appearance"
+    },
+    "tresoStep1": "Hi! I'm Treso. Pick the language that feels most natural to you.",
+    "tresoStep2": "Kies je land en basisvaluta en controleer je tijdzone.",
+    "tresoStep3": "What do you want to organize first? I'll enable only the tools you need.",
+    "tresoStep4": "Pick the mood of your financial studio — tap any theme to preview it live.",
+    "timezoneAutoSummary": "Auto-detected time zone: {{tz}}",
+    "timezoneChangeToggle": "Change time zone",
+    "goalsSectionTitle": "What would you like to track?",
+    "goalsSectionHint": "Pick any combination of goals or choose a preset below.",
+    "advancedPresetsToggle": "Presets & manual module switches",
+    "lifeGoals": {
+      "everyday": {
+        "title": "Everyday spending & budget",
+        "desc": "Monthly category limits and cashflow pulse."
+      },
+      "savings": {
+        "title": "Cushion & savings goals",
+        "desc": "Build an emergency fund or save for a milestone."
+      },
+      "bills": {
+        "title": "Bills, contracts & receipts",
+        "desc": "Reminders for subscriptions, warranties, and renewals."
+      },
+      "wealth": {
+        "title": "Wealth, investing & retirement",
+        "desc": "Portfolios, bonds, metals, property, and retirement limits."
+      },
+      "household": {
+        "title": "Shared household finances",
+        "desc": "Shared budgets and calm household settlements."
+      },
+      "local": {
+        "title": "Local country pack",
+        "desc": "Official FX rates, local bank parsers, and tax limits."
+      }
+    },
+    "revisitBadge": "Werkruimte-instellingen",
+    "revisitTitle": "Werkruimte bewerken",
+    "saveSettings": "Instellingen opslaan",
+    "allLanguagesLabel": "Alle 22 talen",
+    "showAllLanguages": "Alle {{count}} talen tonen",
+    "showPopularLanguages": "Populaire talen tonen",
+    "timezoneDeviceSummary": "Gedetecteerd op dit apparaat: {{tz}}",
+    "timezoneCountrySummary": "Voorgesteld voor gekozen land: {{tz}}",
+    "timezoneSavedSummary": "Opgeslagen tijdzone: {{tz}}",
+    "timezoneManualSummary": "Gekozen tijdzone: {{tz}}",
+    "countryPackNames": {
+      "PL": "Polen (NBP-koersen, PIT-38, IKE/IKZE)"
+    },
+    "previewSampleLabel": "Voorbeeld kluissaldo",
+    "previewLiquidBadge": "Contant & rekeningen",
+    "previewGoalBadge": "Noodbuffer",
+    "layoutDesktopHint": "Zijbalk en bovenbalk gelden op bredere tablet- en desktopschermen."
+  },
+  "accounts": {
+    "title": "Rekeningen",
+    "subtitle": "Beheer betaal-, spaar-, kas-, krediet-, betaalapp- en subrekeningen met exacte saldi in subeenheden.",
+    "addAccount": "Nieuwe rekening",
+    "showArchived": "Gearchiveerde tonen",
+    "asOfDate": "Per {{day}}",
+    "activeCount": "{{count}} actief",
+    "summaryTitle": "Totaalsaldo per valuta",
+    "loadingTitle": "Rekeningen laden…",
+    "loadingDescription": "Zichtbare werkruimterekeningen en exacte saldi ophalen.",
+    "errorTitle": "Kan rekeningen niet laden",
+    "errorDescription": "De server heeft je rekeninglijst niet geretourneerd. Probeer het opnieuw.",
+    "emptyTitle": "Nog geen rekeningen",
+    "emptyDescription": "Maak je eerste betaal-, spaar-, kas- of betaalrekening aan met een beginsaldo om je grootboek bij te houden.",
+    "createFirst": "Eerste rekening aanmaken",
+    "kinds": {
+      "checking": "Betaalrekening",
+      "savings": "Spaarrekening",
+      "cash": "Contant",
+      "credit": "Krediet",
+      "payment": "Betaaldienst",
+      "subaccount": "Subrekening"
+    },
+    "scopes": {
+      "shared": "Gedeeld",
+      "private": "Privé"
+    },
+    "archivedBadge": "Gearchiveerd",
+    "openingInfo": "Beginsaldo {{amount}} op {{day}}",
+    "parentInfo": "Subrekening van {{parent}}",
+    "edit": "Bewerken",
+    "archive": "Archiveren",
+    "unarchive": "Herstellen",
+    "archiveHistoryHint": "Archiveren verbergt een rekening uit actieve weergaven met behoud van de volledige grootboekhistorie.",
+    "dialog": {
+      "createTitle": "Rekening aanmaken",
+      "createDescription": "Stel het rekeningtype, de valuta, het bereik en het beginsaldo op een specifieke datum in.",
+      "editTitle": "Rekening bewerken",
+      "editDescription": "Werk rekeninggegevens of beginsaldo bij. Het bereik ligt vast na aanmaken.",
+      "nameLabel": "Rekeningnaam",
+      "namePlaceholder": "bijv. Hoofdbetaalrekening",
+      "kindLabel": "Rekeningtype",
+      "currencyLabel": "Valuta",
+      "scopeLabel": "Bereik",
+      "scopeImmutableHint": "Het bereik kan na aanmaken niet worden gewijzigd.",
+      "parentLabel": "Hoofdrekening (optioneel)",
+      "parentNone": "Geen (hoofdrekening)",
+      "openingBalanceLabel": "Beginsaldo",
+      "openingBalanceHint": "Gebruik een punt als decimaalteken (schaal: {{scale}} decimalen voor {{currency}}).",
+      "openingDateLabel": "Datum beginsaldo",
+      "submitCreate": "Rekening aanmaken",
+      "submitEdit": "Wijzigingen opslaan",
+      "submitting": "Opslaan…",
+      "errors": {
+        "nameRequired": "Voer een rekeningnaam in (1–120 tekens).",
+        "invalidAmount": "Voer een geldig decimaal bedrag in voor {{currency}} (max. {{scale}} decimalen).",
+        "overflow": "Bedrag overschrijdt het maximaal ondersteunde gehele getalbereik van het grootboek.",
+        "dateRequired": "Selecteer een geldige datum voor het beginsaldo.",
+        "revisionConflict": "Deze rekening is elders gewijzigd. Vernieuw en probeer het opnieuw.",
+        "currencyConflict": "Valuta kan niet worden gewijzigd zodra er geboekte transacties op deze rekening staan.",
+        "forbidden": "Je werkruimterol staat het wijzigen van rekeningen niet toe.",
+        "generic": "Kan rekening niet opslaan. Controleer de velden en probeer het opnieuw."
+      }
+    }
+  },
+  "quickEntry": {
+    "title": "Snel boeken & grootboek",
+    "subtitle": "Boek in enkele seconden een uitgave of inkomst in exacte subeenheden, splits over categorieën of maak ongeldig met behoud van historie.",
+    "expense": "Uitgave",
+    "income": "Inkomst",
+    "amountLabel": "Bedrag",
+    "amountPlaceholder": "0.00",
+    "accountLabel": "Rekening",
+    "dateLabel": "Datum",
+    "categoryLabel": "Categorie",
+    "uncategorized": "Ongecategoriseerd",
+    "addCategory": "Nieuwe categorie",
+    "newCategoryPlaceholder": "Categorienaam",
+    "createCategory": "Toevoegen",
+    "payeeLabel": "Tegenpartij (optioneel)",
+    "payeePlaceholder": "bijv. Bakkerij, Supermarkt",
+    "noteLabel": "Notitie (optioneel)",
+    "notePlaceholder": "Korte omschrijving",
+    "taxDeductibleLabel": "Fiscaal aftrekbaar (%)",
+    "costCenterLabel": "Kostenplaats",
+    "submit": "Boeking opslaan",
+    "submitting": "Opslaan…",
+    "savedToast": "Transactie geboekt.",
+    "noAccountsTitle": "Maak eerst een rekening aan",
+    "noAccountsDescription": "Voeg minimaal één actieve rekening toe om transacties te kunnen boeken.",
+    "goToAccounts": "Rekeningen openen",
+    "loadingTitle": "Grootboek laden…",
+    "loadingDescription": "Je actieve rekeningen, categorieën en recente boekingen ophalen.",
+    "errorTitle": "Kan grootboek niet laden",
+    "errorDescription": "De server heeft je grootboekgegevens niet geretourneerd. Probeer het opnieuw.",
+    "listTitle": "Recente transacties",
+    "filteredTitle": "Gefilterde transacties",
+    "activeFiltersLabel": "Actieve analysefilters",
+    "filterRangeBadge": "Periode: [{{from}}, {{to}})",
+    "filterViewBadge": "Weergave: {{view}}",
+    "filterCategoryBadge": "Categorie: {{category}}",
+    "filterUncategorizedBadge": "Alleen ongecategoriseerd",
+    "filterDirectionInflow": "Alleen instroom (+)",
+    "filterDirectionOutflow": "Alleen uitstroom (−)",
+    "clearFilters": "Filters wissen",
+    "showVoided": "Ongeldige tonen",
+    "emptyTitle": "Nog geen transacties",
+    "emptyDescription": "Gebruik het snelle formulier hierboven om je eerste transactie te boeken.",
+    "loadMore": "Meer laden",
+    "loadingMore": "Laden…",
+    "splitButton": "Splitsen",
+    "tagsButton": "Labels",
+    "voidButton": "Ongeldig",
+    "voidedBadge": "Ongeldig",
+    "splitBadge": "Gesplitst ({{count}})",
+    "baseConverted": "Basis: {{amount}}",
+    "changeCategoryLabel": "Categorie wijzigen",
+    "learnBanner": {
+      "titleCreate": "Automatische regel maken voor \"{{match}}\"?",
+      "titleUpdate": "Regel bijwerken voor \"{{match}}\"?",
+      "categoryArrow": "Toewijzen aan {{category}}",
+      "hitsSummary": "Komt overeen met {{total}} transacties ({{uncategorized}} ongecategoriseerd). Bestaande transacties worden niet overschreven.",
+      "saveButton": "Regel opslaan",
+      "updateButton": "Regel bijwerken",
+      "saving": "Regel opslaan…",
+      "savedToast": "Regel opgeslagen voor toekomstige transacties.",
+      "updatedToast": "Bestaande regel bijgewerkt voor toekomstige transacties.",
+      "unchangedToast": "Regel is al actief.",
+      "dismiss": "Sluiten"
+    },
+    "tagsDialog": {
+      "title": "Transactielabels",
+      "description": "Koppel of verwijder labels binnen het bereik van deze transactie.",
+      "empty": "Er bestaan nog geen labels in dit bereik. Maak labels aan via Categorieën & regels.",
+      "submit": "Labels opslaan",
+      "submitting": "Opslaan…"
+    },
+    "splitDialog": {
+      "title": "Transactie splitsen",
+      "description": "Verdeel het exacte totaal over categorieën. Restcenten worden toegewezen volgens de grootste restmethode.",
+      "totalLabel": "Doelbedrag",
+      "allocatedLabel": "Toegewezen",
+      "remainingLabel": "Resterend",
+      "balanced": "In balans",
+      "categoryLabel": "Categorie",
+      "toggleSign": "Teken omkeren",
+      "amountLabel": "Bedrag",
+      "noteLabel": "Notitie",
+      "notePlaceholder": "Optionele notitie",
+      "addRow": "Splitsregel toevoegen",
+      "removeRow": "Regel verwijderen",
+      "submit": "Splitsing opslaan",
+      "submitting": "Opslaan…",
+      "privacyHiddenNotice": "Privacymodus is actief — gesplitste bedragen zijn verborgen zodat de transactiewaarde niet zichtbaar wordt.",
+      "revealToEdit": "Bedragen tonen om splitsing te bewerken"
+    },
+    "errors": {
+      "accountRequired": "Selecteer een actieve rekening.",
+      "amountRequired": "Voer een geldig bedrag ongelijk aan nul in voor {{currency}} (max. {{scale}} decimalen).",
+      "dateRequired": "Selecteer een geldige boekingsdatum.",
+      "categoryNameRequired": "Voer een categorienaam in (1–80 tekens).",
+      "splitPartsInvalid": "Elke splitsregel vereist een categorie en een geldig decimaal bedrag.",
+      "splitSumMismatch": "Splitsregels moeten exact optellen tot het transactiebedrag.",
+      "revisionConflict": "Deze transactie is elders gewijzigd. Vernieuw en probeer het opnieuw.",
+      "voidedConflict": "Ongeldig gemaakte transacties kunnen niet worden gewijzigd.",
+      "missingFx": "Voor deze datum is nog geen officiële valutakoers beschikbaar.",
+      "overflow": "Bedrag overschrijdt het maximaal ondersteunde gehele getalbereik van het grootboek.",
+      "forbidden": "Je werkruimterol staat het boeken of wijzigen van transacties niet toe.",
+      "generic": "Kan transactie niet opslaan. Probeer het opnieuw.",
+      "transferTargetRequired": "Selecteer een andere doelrekening binnen hetzelfde bereik."
+    },
+    "transfer": "Overboeking",
+    "transferFromAccount": "Van rekening",
+    "transferToAccount": "Naar rekening",
+    "transferNoTargetAccount": "Voeg een tweede actieve rekening in dit bereik toe om een interne overboeking vast te leggen.",
+    "transferTargetAmountLabel": "Ontvangen bedrag ({{currency}})",
+    "transferDefaultTitle": "Interne overboeking",
+    "saveExpense": "Uitgave opslaan",
+    "saveIncome": "Inkomst opslaan",
+    "saveTransfer": "Overboeking opslaan",
+    "addAccountAndReturn": "Rekening toevoegen & boeken",
+    "filterQueryBadge": "Zoeken: \"{{query}}\"",
+    "filterAccountBadge": "Rekening: {{account}}"
+  },
+  "dashboard": {
+    "greeting": "Werkruimte-overzicht",
+    "loadingTitle": "Werkruimte laden…",
+    "loadingDescription": "Je voorkeuren, thema en actieve modules ophalen.",
+    "errorTitle": "Kan werkruimtevoorkeuren niet laden",
+    "errorDescription": "De server heeft je werkruimte-instellingen niet geretourneerd. Probeer te vernieuwen."
+  },
+  "cashflow": {
+    "loadingTitle": "Kasstroomanalyse laden…",
+    "loadingDescription": "Exacte stromen in subeenheden, categoriehiërarchie en saldi berekenen."
+  },
+  "import": {
+    "loadingTitle": "Importwizard laden…",
+    "loadingDescription": "Je actieve rekeningen, opgeslagen koppelingssjablonen en bankparsers ophalen."
+  },
+  "banks": {
+    "loadingTitle": "Bankkoppelingen laden…",
+    "loadingDescription": "Zichtbare bankkoppelingen en configuratiestatus van Enable Banking lezen."
+  },
+  "rules": {
+    "loadingTitle": "Categorieën & regels laden…",
+    "loadingDescription": "Je categorieën, labels en categorisatieregels ophalen."
+  },
+  "export": {
+    "loadingTitle": "Exporttools laden…",
+    "loadingDescription": "Archiefexport en OpenAPI 3.0.3-metadata voorbereiden."
+  },
+  "budgets": {
+    "loadingTitle": "Budgetten laden…",
+    "loadingDescription": "Categorie-uitgaven, doorschuiving en actieve drempelmeldingen berekenen.",
+    "disabledTitle": "Module Budgetten is uitgeschakeld",
+    "disabledDescription": "Schakel de module Budgetten in bij Werkruimte instellen om uitgavenbudgetten te bekijken en te beheren. Historische budgetgegevens worden nooit gewist bij uitschakeling.",
+    "enableModuleAction": "Werkruimte instellen openen"
+  },
+  "goals": {
+    "loadingTitle": "Doelen laden…",
+    "loadingDescription": "Voortgang in basisvaluta, vereiste maandelijkse inleg en verwachte einddatum op basis van 3-maands tempo berekenen."
+  },
+  "subscriptions": {
+    "loadingTitle": "Abonnementen laden…",
+    "loadingDescription": "Abonnementen, voorstellen en meldingen in je actieve bereik ophalen."
+  },
+  "methods": {
+    "loadingTitle": "Betaalmethoden laden…",
+    "loadingDescription": "Zichtbare kaarten en betaalmethoden in je actieve bereik ophalen."
+  },
+  "forecast": {
+    "loadingTitle": "Prognose laden…",
+    "loadingDescription": "Saldoverloop en basislijn voor variabele uitgaven berekenen."
+  },
+  "capture": {
+    "loadingTitle": "Bonnen vastleggen laden…",
+    "loadingDescription": "Camera-opname en tijdelijke tools voor zwartlakken vóór upload voorbereiden."
+  },
+  "receipt": {
+    "loadingTitle": "Documentdetails laden…",
+    "loadingDescription": "Metadata, gerangschikte transactiesuggesties, koppelingen en bonregels ophalen."
+  },
+  "archive": {
+    "loadingTitle": "Documentarchief laden…",
+    "loadingDescription": "Zichtbare documenten, volledige tekstresultaten en garantieherinneringen opvragen."
+  },
+  "household": {
+    "loadingTitle": "Werkruimten & leden laden…",
+    "loadingDescription": "Je actieve werkruimten, huishoudleden en openstaande uitnodigingen ophalen."
+  },
+  "settlements": {
+    "loadingTitle": "Gedeelde verrekeningen laden…",
+    "loadingDescription": "Versleutelde momentopnamen van huishoudverrekeningen openen voor deze werkruimte."
+  },
+  "aiSettings": {
+    "loadingTitle": "AI-instellingen laden…",
+    "loadingDescription": "Je privé opt-in-toestemmingsstatus en providerstatus ophalen."
+  },
+  "suggestions": {
+    "loadingTitle": "AI-concepten laden…",
+    "loadingDescription": "Openstaande suggesties, toestemmingsstatus en zichtbare categorieën ophalen."
+  },
+  "assistant": {
+    "loadingTitle": "AI-assistent laden…",
+    "loadingDescription": "Transparante Agent Skills, openstaande voorstellen en alleen-lezen MCP-gegevens voorbereiden."
+  },
+  "portfolio": {
+    "loadingTitle": "Portefeuilles laden",
+    "loadingDescription": "Effectenrekeningen, open posities en transactieoverzicht lezen…"
+  },
+  "crypto": {
+    "loadingTitle": "Cryptobezit laden…",
+    "loadingDescription": "Alleen-kijken adressen, handmatige posities en spotwaarderingen ophalen."
+  },
+  "metals": {
+    "loadingTitle": "Edelmetalen laden",
+    "loadingDescription": "Exacte gewichtswaardering en marktgrafiek voorbereiden."
+  },
+  "property": {
+    "loadingTitle": "Activa & leningen laden…",
+    "loadingDescription": "Exacte leensaldi en aflossingssimulaties berekenen."
+  },
+  "netWorth": {
+    "loadingTitle": "Vermogenshistorie laden",
+    "loadingDescription": "Gepubliceerde dagelijkse waarderingsregels ophalen."
+  },
+  "retirement": {
+    "loadingTitle": "Pensioenlimieten laden",
+    "loadingDescription": "Limieten en stortingen voor fiscale regelingen evalueren."
+  },
+  "bonds": {
+    "loadingTitle": "Obligaties laden",
+    "loadingDescription": "Aangehouden series en macro-indexeringen waarderen."
+  },
+  "taxReport": {
+    "loadingTitle": "PIT-38 berekenen",
+    "loadingDesc": "Reguliere FIFO-koppelingen, buitenlandse dividenden en uitsluitingen samenvoegen."
+  },
+  "techNote": {
+    "legalSource": "Juridische basis & details",
+    "securityDetails": "Technische beveiligingsdetails",
+    "details": "Technische details"
+  },
+  "pickers": {
+    "transactionSearchPlaceholder": "Transactie zoeken…",
+    "transactionUntitled": "Transactie",
+    "transactionSelected": "Geselecteerde transactie",
+    "clearSelection": "Selectie wissen",
+    "noTransactionsFound": "Geen overeenkomende transacties",
+    "splitSelectLabel": "Splitsing kiezen (optioneel)",
+    "splitSelectTransactionFirst": "Kies eerst een transactie",
+    "splitNoneAvailable": "Volledige transactie (geen splitsingen)",
+    "splitWholeTransaction": "Volledige transactie (optionele splitsing)",
+    "splitCategoryFallback": "Splitsing",
+    "memberSearchPlaceholder": "Huishoudlid kiezen…",
+    "householdMember": "Huishoudlid",
+    "noMembersFound": "Geen overeenkomende leden",
+    "selectedCategory": "Geselecteerde categorie",
+    "unknownAccount": "Rekening",
+    "untitledDocument": "Document",
+    "untitledAsset": "Bezitting",
+    "untitledSubscription": "Abonnement",
+    "unknownParty": "Lening"
+  },
+  "issues": {
+    "actions": {
+      "addSalary": "Salaris toevoegen",
+      "openSetup": "Instellingen openen",
+      "signIn": "Inloggen"
+    },
+    "missingPayroll": {
+      "title": "Brutosalaris nodig voor PPK-schatting",
+      "explanation": "Voeg je maandelijkse brutosalaris toe als je PPK gebruikt, of verberg PPK."
+    },
+    "missingLimit": {
+      "title": "Jaarlimiet nog niet bekend",
+      "explanation": "Officiële wettelijke limieten voor dit jaar zijn nog niet gepubliceerd."
+    },
+    "limitExceeded": {
+      "title": "Jaarlimiet overschreden",
+      "explanation": "De geregistreerde bijdragen overschrijden de wettelijke jaarlimiet."
+    },
+    "moduleDisabled": {
+      "title": "Dit onderdeel is uitgeschakeld",
+      "explanation": "Je kunt het op elk moment weer inschakelen zonder gegevens te verliezen."
+    },
+    "conflict": {
+      "title": "Gegevens gewijzigd in een ander venster",
+      "explanation": "Vernieuw de weergave en controleer de nieuwste waarden."
+    },
+    "inconsistent": {
+      "title": "Gegevens vereisen controle",
+      "explanation": "Twee gekoppelde boekingen komen nog niet overeen."
+    },
+    "forbidden": {
+      "title": "Actie niet toegestaan voor je rol",
+      "explanation": "Je huidige rol heeft alleen leesrechten."
+    },
+    "unauthorized": {
+      "title": "Sessie verlopen",
+      "explanation": "Log opnieuw in om door te gaan."
+    },
+    "notFound": {
+      "title": "Item niet gevonden",
+      "explanation": "Dit item is mogelijk verwijderd of hoort bij een ander bereik."
+    },
+    "networkError": {
+      "title": "Verbindingsprobleem",
+      "explanation": "Kan de server niet bereiken. Controleer je verbinding."
+    },
+    "validationError": {
+      "title": "Controleer de ingevoerde gegevens",
+      "explanation": "Een of meer velden zijn onvolledig of ongeldig."
+    },
+    "rateLimited": {
+      "title": "Te veel verzoeken",
+      "explanation": "Wacht even voordat je het opnieuw probeert."
+    },
+    "aiConsentRequired": {
+      "title": "AI-toegang staat uit",
+      "explanation": "Schakel deze optie eerst in bij de AI-instellingen."
+    },
+    "aiKeyRotationRequired": {
+      "title": "Nieuwe API-sleutel vereist",
+      "explanation": "Voer een nieuwe API-sleutel in bij het wisselen van provider."
+    },
+    "aiCapabilityUnsupported": {
+      "title": "Niet ondersteund door dit AI-profiel",
+      "explanation": "Deze provider ondersteunt geen directe PDF-extractie. Gebruik CSV/XLSX."
+    },
+    "generic": {
+      "title": "Aandacht vereist",
+      "explanation": "Deze gegevens konden nu niet worden geladen. Probeer het zo opnieuw."
+    }
+  },
+  "wealthHub": {
+    "heroLabel": "Overzicht van je vermogen",
+    "heroDescription": "Rekeningen, beleggingen, obligaties, pensioen en fysieke bezittingen in één rustig overzicht.",
+    "noBalancesYet": "Voeg je eerste rekening toe om je totale vermogen te zien.",
+    "manageAccounts": "Rekeningen beheren",
+    "enableInvestmentsTitle": "Volg beleggingen en vermogen",
+    "enableInvestmentsDescription": "Schakel de module Beleggingen & vermogen in voor portefeuilles, obligaties, crypto, edelmetalen en vastgoed.",
+    "enableInvestmentsAction": "Module Beleggingen inschakelen",
+    "tiles": {
+      "accountsDesc": "{{count}} actieve rekeningen.",
+      "netWorthDesc": "Dagelijkse geconsolideerde historie en verdeling.",
+      "investmentsDesc": "Portefeuilles, aankopen en dividenden.",
+      "bondsDesc": "Staatsobligaties en rente.",
+      "retirementDesc": "Jaarlijkse pensioenlimieten en stortingen.",
+      "cryptoDesc": "Gevolgde wallets en handmatige posities.",
+      "metalsDesc": "Fysiek goud en zilver.",
+      "propertyDesc": "Vastgoed, voertuigen en schulden.",
+      "taxDesc": "Jaarlijks belastingoverzicht.",
+      "valuationsDesc": "Werk koersen van aandelen, ETF's, crypto en metalen in één keer bij."
+    },
+    "updateValuations": "Waarderingen bijwerken",
+    "dataConnections": "Koppelingen & data",
+    "heroCashOnlyLabel": "Alleen kassaldi ({{currency}})",
+    "statusComplete": "Volledige waardering per {{day}}",
+    "statusPartial": "Gedeeltelijke waardering ({{day}}) — {{count}} koersen ontbreken",
+    "statusCashOnlyNoSnapshot": "Alleen contanten in {{currency}} — nog geen vermogensmomentopname",
+    "statusCashOnlyModuleOff": "Alleen contanten in {{currency}} — schakel Beleggingen & nettowaarde in",
+    "statusNetWorthError": "Waardering niet beschikbaar — alleen {{currency}}-contanten getoond",
+    "statusForeignExcluded": "{{count}} vreemde-valutarekeningen niet meegerekend in dit totaal",
+    "tileNoValuation": "Geen waardering",
+    "tilePartialBadge": "Gedeeltelijke waardering",
+    "day0Title": "Waar wil je mee beginnen?",
+    "day0Subtitle": "Voeg je eerste rekening, belegging of woning toe — de rest vult zich automatisch aan.",
+    "showAllTools": "Alle vermogenstools tonen ({{count}})",
+    "hideAllTools": "Extra vermogenstools verbergen",
+    "toolsHeading": "Vermogens- en activamodules"
+  },
+  "cmdk": {
+    "button": "Zoeken",
+    "title": "Opdrachtenpalet",
+    "description": "Ga naar elk scherm, start een actie of vraag Treso.",
+    "placeholder": "Zoek schermen, acties, rekeningen of transacties…",
+    "empty": "Geen overeenkomende resultaten.",
+    "footerHints": "↑↓ kies · ↵ open · Esc sluit",
+    "askTreso": "Vraag Treso om hulp",
+    "askTresoWithQuery": "Vraag Treso: {{query}}",
+    "groups": {
+      "actions": "Snelle acties",
+      "destinations": "Ga naar",
+      "transactions": "Transacties"
+    },
+    "actions": {
+      "addExpense": "Uitgave toevoegen",
+      "addIncome": "Inkomst toevoegen",
+      "importStatement": "Afschrift importeren",
+      "scanReceipt": "Bon scannen",
+      "toggleThemeMode": "Licht / donker wisselen",
+      "toggleNavMode": "Eenvoudig / volledig wisselen",
+      "togglePrivacy": "Bedragen verbergen",
+      "showAmounts": "Bedragen tonen"
+    },
+    "txSearching": "Transacties zoeken…",
+    "txSearchError": "Kan transacties nu niet doorzoeken. Controleer je verbinding.",
+    "txSearchEmpty": "Geen transacties gevonden voor \"{{query}}\"."
+  },
+  "mobileDock": {
+    "quickAdd": "Toevoegen",
+    "sheetTitle": "Toevoegen aan kluis",
+    "sheetDescription": "Leg een transactie vast, scan een bon of importeer een afschrift.",
+    "expense": "Uitgave",
+    "income": "Inkomst",
+    "receipt": "Bon",
+    "import": "Import",
+    "transfer": "Eigen overboeking"
+  },
+  "treso": {
+    "drawerTitle": "Treso",
+    "modeABadge": "Lokale modus (geen AI)",
+    "modeASubtitle": "Local contextual guide — zero external data sent",
+    "privacyActiveSubtitle": "Privacy Mode — amounts hidden",
+    "openLabel": "Open Treso guide",
+    "openHint": "Guide · ⌘J",
+    "mutedRestore": "Show Treso",
+    "searchPlaceholder": "Search tips (e.g. PPK, CSV, shortcuts)…",
+    "privacyHide": "Bedragen verbergen",
+    "privacyShow": "Bedragen tonen",
+    "privacyToggle": "Toggle amount privacy mask",
+    "dismissTip": "Dismiss tip",
+    "restoreTips": "Restore tips",
+    "noTipsTitle": "No matching tips",
+    "noTipsDescription": "Try another keyword or restore dismissed tips.",
+    "upgradeTitle": "Want to chat with Treso about your numbers?",
+    "upgradeDescription": "Right now I run 100% locally. You can optionally connect your own key (Claude, ChatGPT, Gemini, OpenRouter) or local Ollama with explicit per-purpose consent.",
+    "upgradeCta": "Configure optional AI",
+    "zeroAiFooter": "Lokale modus (geen AI)",
+    "muteCta": "Treso dempen",
+    "unmuteCta": "Unmute Treso",
+    "snapHalf": "Half height",
+    "snapFull": "Full height",
+    "privacyAmountHidden": "Bedrag verborgen",
+    "openHintShortcut": "Gids · {{shortcut}}",
+    "footerHint": "Elke wijziging wordt pas opgeslagen na uw bevestiging",
+    "pendingReviewBadge": "Te beoordelen ({{count}})",
+    "pendingReviewTitle": "Items wachten op uw goedkeuring",
+    "pendingProposalsLabel": "Acties & regels (Treso)",
+    "pendingProposalsHint": "Transacties, budgetten, doelen en regels",
+    "pendingDraftsLabel": "Documenten & AI-suggesties",
+    "pendingDraftsHint": "Bon-OCR, categorieën en PDF-voorbeelden",
+    "searchPlaceholderGlobal": "Zoek tips (bijv. CSV, budget, sneltoetsen)…",
+    "footerHintMobile": "Pas opgeslagen na bevestiging",
+    "pendingReviewSplitBoth": "Acties ({{ops}}) · Documenten & suggesties ({{drafts}})",
+    "pendingReviewSplitOps": "Acties ({{count}})",
+    "pendingReviewSplitDrafts": "Documenten & suggesties ({{count}})"
+  },
+  "confirm": {
+    "deleting": "Verwijderen…",
+    "archiving": "Archiveren…",
+    "revoking": "Intrekken…",
+    "processing": "Verwerken…",
+    "budgetDeleteTitle": "Budget \"{{name}}\" verwijderen?",
+    "budgetDeleteDesc": "Verwijdert het budget en de meldingen definitief. Je transacties blijven behouden.",
+    "budgetArchiveInstead": "Liever archiveren",
+    "ruleDeleteTitle": "Categorisatieregel verwijderen?",
+    "ruleDeleteDesc": "Toekomstige transacties worden niet meer automatisch ingedeeld door \"{{name}}\".",
+    "ruleDisableInstead": "Liever uitschakelen",
+    "tagDeleteTitle": "Tag \"{{name}}\" verwijderen?",
+    "tagDeleteDesc": "Verwijdert de tag en koppelt deze los zonder transacties te verwijderen.",
+    "txVoidTitle": "Deze transactie ongeldig maken?",
+    "txVoidDesc": "{{label}} ({{amount}}) wordt uit saldi en rapporten gelaten maar blijft in de auditgeschiedenis.",
+    "txVoidAction": "Transactie ongeldig maken",
+    "accountArchiveTitle": "Rekening \"{{name}}\" archiveren?",
+    "accountArchiveDesc": "Gearchiveerde rekeningen zijn verborgen uit actieve totalen. De historie blijft behouden en herstelbaar.",
+    "accountArchiveAction": "Rekening archiveren",
+    "inboxRejectTitle": "Inkomend item afwijzen?",
+    "inboxRejectDesc": "\"{{label}}\" wordt als afgewezen gemarkeerd en niet geboekt.",
+    "inboxRejectAction": "Afwijzen",
+    "projectPartDetachTitle": "Transactie loskoppelen van project?",
+    "projectPartDetachDesc": "\"{{label}}\" wordt uit het project verwijderd maar blijft in je grootboek.",
+    "projectPartDeleteTitle": "Gepland projectitem verwijderen?",
+    "projectPartDeleteDesc": "\"{{label}}\" wordt permanent verwijderd uit de geplande kosten.",
+    "projectPartDetachAction": "Loskoppelen van project",
+    "retirementDeleteTitle": "Pensioenbijdrage verwijderen?",
+    "retirementDeleteDesc": "Bijdrage {{amount}} van {{day}} verwijderen? De jaarlimiet wordt direct herberekend.",
+    "retirementDeleteAria": "Bijdrage van {{day}} verwijderen",
+    "energyDeleteTitle": "Tank-/laadbeurt verwijderen?",
+    "energyDeleteDesc": "Invoer van {{day}} ({{amount}}) verwijderen? Verbruiksstatistieken worden herberekend.",
+    "energyDeleteAria": "Energie-invoer van {{day}} verwijderen",
+    "securitySessionRevokeTitle": "Dit apparaat uitloggen?",
+    "securitySessionRevokeDesc": "De sessie ({{device}}) wordt direct uitgelogd.",
+    "securityCurrentSessionRevokeTitle": "Dit huidige apparaat uitloggen?",
+    "securityCurrentSessionRevokeDesc": "Je beëindigt je actieve sessie in deze browser en keert terug naar inloggen.",
+    "securityPatRevokeTitle": "Toegangstoken \"{{name}}\" intrekken?",
+    "securityPatRevokeDesc": "Scripts of MCP-integraties met dit token verliezen direct toegang.",
+    "securityInboxPatRevokeTitle": "Inbox-token \"{{name}}\" intrekken?",
+    "securityInboxPatRevokeDesc": "Doorstuurregels met dit token leveren geen items meer af.",
+    "securityPasskeyRemoveTitle": "Passkey \"{{name}}\" verwijderen?",
+    "securityPasskeyRemoveDesc": "Je kunt niet meer inloggen met deze passkey totdat je hem opnieuw registreert.",
+    "securityTotpDisableTitle": "Tweestapsverificatie (2FA) uitschakelen?",
+    "securityTotpDisableDesc": "Je account gebruikt alleen nog wachtwoord of passkeys zonder 6-cijferige codes.",
+    "methodArchiveTitle": "Betaalmethode \"{{name}}\" archiveren?",
+    "methodArchiveDesc": "Vervalherinneringen stoppen voor deze kaart. Historie blijft behouden.",
+    "methodArchiveLinkedWarning": "{{count}} actieve abonnement(en) gebruiken deze methode — werk ze daar bij.",
+    "methodArchiveViewSubs": "Abonnementen bekijken",
+    "methodArchiveAction": "Methode archiveren",
+    "contractNoticeTitle": "Opzegging als verzonden markeren?",
+    "contractNoticeDesc": "Controleer de werkelijke verzenddatum van de opzegging voor \"{{name}}\".",
+    "contractNoticeDateLabel": "Verzenddatum opzegging",
+    "contractNoticeAction": "Verzending opslaan",
+    "contractCancelConfirmTitle": "Contractbeëindiging bevestigen?",
+    "contractCancelConfirmDesc": "Controleer de bevestigingsdatum voor \"{{name}}\".",
+    "contractCancelConfirmDateLabel": "Bevestigingsdatum opzegging",
+    "contractCancelConfirmAction": "Beëindiging bevestigen"
+  }
+}

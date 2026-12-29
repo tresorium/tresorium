@@ -1,0 +1,126 @@
+{
+  "emergencyVault": {
+    "title": "Nouzový trezor",
+    "description": "Kontrolní seznam kontinuity chráněný opětovným ověřením a zásadní pokyny pro důvěryhodné rodinné kontakty.",
+    "emptyTitle": "Nouzový trezor je prázdný",
+    "emptyDescription": "Uložte si klíčové odkazy na instituce a pravidelné připomínky revize za čerstvé opětovné ověření.",
+    "reviewInterval": "Pravidelná revize každých {{days}} dní",
+    "reviewNeeded": "Doporučena revize",
+    "upToDate": "Aktuální",
+    "reviewReasonsTitle": "Důvody k revizi",
+    "reviewReasons": {
+      "empty_vault": "Zatím nejsou uloženy žádné položky kontinuity",
+      "review_date_due": "Nastal plánovaný termín revize",
+      "wealth_changed": "Účty nebo aktiva se od poslední aktualizace trezoru změnily"
+    },
+    "forbiddenTitle": "Hesla, PINy, celá čísla karet, CVV, tajemství 2FA, obnovovací kódy, API tokeny, soukromé klíče a seed fráze jsou přísně zakázány.",
+    "limitationNotice": "Kontrola vzorů blokuje známé formáty přihlašovacích údajů, čísla karet, soukromé klíče, seedy a tokeny, nemůže však zaručit detekci libovolných hesel zapsaných běžnými slovy. Nikdy nezadávejte hesla ani tajemství; surové poznámky a text příloh se nikdy neimportují automaticky.",
+    "addItemTitle": "Přidat řízený záznam kontinuity",
+    "editItemTitle": "Upravit záznam kontinuity",
+    "formHint": "Krátké popisy do 240 znaků. Přijímány jsou pouze poslední 4 číslice a sítí ověřené veřejné krypto adresy.",
+    "itemsTitle": "Uložené položky kontinuity",
+    "itemsDescription": "Zašifrováno vaším rozsahovým klíčem DEK; nikdy není součástí standardních ZIP záloh.",
+    "inventoryTitle": "Zjištěné odkazy na aktiva a smlouvy",
+    "inventoryDescription": "Souhrnné odkazy z vašich viditelných rozsahů (bez surových poznámek a textu příloh).",
+    "inventoryCount": "{{count}} viditelných položek",
+    "actions": "Akce",
+    "saveBtn": "Uložit záznam",
+    "updateBtn": "Aktualizovat záznam",
+    "saving": "Ukládání…",
+    "editBtn": "Upravit",
+    "cancelEdit": "Zrušit",
+    "savedNotice": "Záznam kontinuity byl zašifrován a uložen.",
+    "updatedNotice": "Záznam kontinuity byl aktualizován.",
+    "loadError": "Záznamy Nouzového trezoru se nepodařilo načíst.",
+    "saveError": "Záznam Nouzového trezoru se nepodařilo uložit.",
+    "visibility": {
+      "private": "Soukromé (pouze já)",
+      "shared": "Sdílené (domácnost)"
+    },
+    "fields": {
+      "section": "Sekce",
+      "visibility": "Rozsah",
+      "label": "Název instituce nebo položky",
+      "contact": "Kontaktní kanál",
+      "instruction": "Pokyn pro kontinuitu",
+      "last4": "Poslední 4 číslice (volitelné)",
+      "location": "Umístění dokumentu nebo hardwaru (volitelné)",
+      "publicAddress": "Veřejná krypto adresa (volitelné)",
+      "reviewOn": "Datum příští revize (volitelné)"
+    },
+    "placeholders": {
+      "label": "např. Hlavní běžný bankovní účet",
+      "contact": "např. Dědická linka nebo telefon poradce",
+      "instruction": "např. Předložit dokumenty na pobočce; bez hesel a PINů",
+      "location": "např. Domácí šanon police 2",
+      "publicAddress": "např. bc1... nebo 0x... nebo solana:..."
+    },
+    "sections": {
+      "banks": "Banky",
+      "brokers": "Brokeři",
+      "bonds": "Státní dluhopisy",
+      "crypto": "Kryptoměny",
+      "metals": "Drahé kovy",
+      "real_estate": "Nemovitosti",
+      "vehicles": "Vozidla",
+      "loans": "Úvěry a závazky",
+      "policies": "Pojištění a pojistky",
+      "business": "Podnikání a účetnictví",
+      "instructions": "Pokyny a kontakty"
+    },
+    "export": {
+      "title": "Tisknutelný export HTML/PDF s opětovným ověřením",
+      "description": "Vygeneruje samostatný offline HTML dokument pro lokální tisk do PDF bez externích zdrojů, bez mezipaměti PWA a s přísnou izolací rozsahů.",
+      "scopeLabel": "Zahrnutý rozsah majetku",
+      "views": {
+        "mine": "Můj majetek (pouze soukromé)",
+        "ours": "Sdílený (pouze domácnost)",
+        "all": "Můj + sdílený (nikdy soukromý partnera)"
+      },
+      "amountsLabel": "Zobrazení částek",
+      "amounts": {
+        "none": "Bez částek (výchozí)",
+        "approximate": "Přibližné (zaokrouhleno na tisíce)",
+        "full": "Úplné přesné částky"
+      },
+      "includeLocations": "Zahrnout fyzická umístění cenností a hardwaru",
+      "includeAddresses": "Zahrnout veřejné krypto adresy",
+      "selectCol": "Zahrnout",
+      "selectionModeLabel": "Režim výběru pro export",
+      "selectionModes": {
+        "explicit": "Pouze výslovně zaškrtnuté položky ({{items}} položek trezoru, {{inventory}} odkazů na aktiva)",
+        "allInView": "Vše viditelné ve zvoleném rozsahu (výslovné potvrzení)"
+      },
+      "selectionRequired": "Vyberte výše alespoň jednu položku trezoru nebo odkaz na aktivum, nebo výslovně přepněte režim výběru na export všeho v rozsahu.",
+      "reauthPasswordLabel": "Potvrďte své heslo pro autorizaci tohoto jednorázového exportu",
+      "noAutoDeliveryNotice": "Tresorium nikdy neposílá soubory Nouzového trezoru automaticky a neimplementuje mrtvé pojistky (dead-man's switch). Každý partner potvrzuje a exportuje svou vlastní soukromou část.",
+      "downloadHtmlBtn": "Potvrdit a stáhnout tisknutelné HTML",
+      "exporting": "Autorizace a export…",
+      "downloadedNotice": "Tisknutelné HTML Nouzového trezoru bylo staženo lokálně. Otevřete jej offline a případně vytiskněte do PDF.",
+      "passwordRequired": "Pro potvrzení tohoto exportu zadejte své současné heslo.",
+      "reauthFailed": "Opětovné ověření selhalo. Zkontrolujte heslo a zkuste to znovu.",
+      "failed": "Export Nouzového trezoru selhal nebo byl zablokován.",
+      "outOfScopeBadge": "Mimo rozsah exportu",
+      "summaryTitle": "Souhrn exportu",
+      "summaryIncluded": "Exportuje se {{total}} záznamů ({{items}} položek trezoru, {{inventory}} položek inventáře) v rozsahu: {{scope}}.",
+      "scopeMismatchWarning": "{{excluded}} vybraných položek leží mimo zvolený rozsah ({{scope}}) a bylo by vynecháno. Rozšiřte rozsah na Vše nebo je před exportem odeberte.",
+      "expandScopeAction": "Zahrnout všechny rozsahy",
+      "pruneExcludedAction": "Odznačit položky mimo rozsah",
+      "scopeSyncing": "Synchronizace souhrnu pro vybraný rozsah…",
+      "scopeSyncError": "Nepodařilo se načíst položky pro vybraný rozsah exportu. Zkuste to znovu."
+    },
+    "bundle": {
+      "recipientLabel": "Offline veřejný příjemce age (volitelné, pro balíček .zip.age)",
+      "recipientPlaceholder": "age1pq1... nebo age1...",
+      "separateChannelHint": "Vložte POUZE veřejného příjemce age (nikdy AGE-SECRET-KEY-...). Soukromý dešifrovací klíč předejte odděleným fyzickým či mimopásmovým kanálem a jednou otestujte offline dešifrování.",
+      "downloadAgeBtn": "Potvrdit a stáhnout šifrovaný balíček .zip.age",
+      "recipientRequired": "Pro vytvoření šifrovaného balíčku zadejte platného veřejného příjemce age (age1pq1... nebo age1...).",
+      "downloadedNotice": "Šifrovaný balíček .zip.age Nouzového trezoru byl stažen. Otestujte offline dešifrování oficiálním nástrojem age v1.4.0 a ověřte hashe SHA-256 v manifest.json.",
+      "failed": "Export šifrovaného balíčku Nouzového trezoru selhal nebo byl zablokován."
+    },
+    "statusChecking": "Kontroluji...",
+    "statusError": "Stav nedostupný",
+    "statusEmpty": "Zatím nenastaveno",
+    "closeFormBtn": "Skrýt formulář"
+  }
+}

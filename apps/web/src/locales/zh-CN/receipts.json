@@ -1,0 +1,320 @@
+{
+  "capture": {
+    "title": "拍照采集与安全文档入库",
+    "subtitle": "拍摄收据照片或上传 JPEG、PNG、WebP 或 PDF（最大 20 MiB）。图片将自动校正方向并重编码为 WebP，彻底剥离 EXIF、GPS 与相机元数据。",
+    "badgeExifStrip": "已剥离 EXIF 与 GPS",
+    "badgeMaxSize": "最大 20 MiB · 30 MP",
+    "disabledTitle": "收据与发票模块已禁用",
+    "disabledDescription": "请在工作区设置中启用“收据与发票”模块以拍摄或上传收据与发票。",
+    "enableModuleAction": "打开工作区设置",
+    "privacyWarning": {
+      "title": "上传前请检查敏感信息（不自动执行 OCR 或 AI）",
+      "body": "在未开启 OCR 的情况下，Tresorium 无法保证检测到图片像素或扫描 PDF 中的完整卡号 (PAN)、CVV/CVC 或其他敏感文字。请在下方涂黑敏感区域或直接丢弃文件后再上传。",
+      "noAutoAi": "未经您显式勾选授权，系统绝不会自动启用 AI 扫描或查阅文档。"
+    },
+    "stage": {
+      "title": "拍摄或选择文件",
+      "description": "仅接受单帧 JPEG、PNG、WebP 或不可信 PDF 附件。禁止上传 SVG、动态 WebP/APNG 及伪造扩展名文件。",
+      "emptyTitle": "未选择文件",
+      "emptyHint": "使用后置摄像头拍摄或选择最大 20 MiB 的 JPEG、PNG、WebP 或 PDF 文件。上传前可在图片上绘制黑色遮罩涂黑敏感信息。",
+      "ephemeralMemoryNote": "预览图严格保存在临时内存中，丢弃、上传、关闭、切换工作区、退出登录或离线时会立即清空。"
+    },
+    "actions": {
+      "takePhoto": "拍照",
+      "chooseFile": "选择文件",
+      "discard": "丢弃文件",
+      "verifyAndUpload": "净化并校验上传",
+      "verifying": "净化处理中…",
+      "verifyAndUploadPrivate": "保存为私密",
+      "verifyAndUploadShared": "保存为共享"
+    },
+    "redaction": {
+      "hint": "在下方图片上拖拽绘制黑色遮罩，上传前永久覆盖银行卡号、地址或个人敏感信息。",
+      "canvasAria": "上传前图片打码画布",
+      "countBadge": "{{count}} 处遮罩",
+      "undo": "撤销",
+      "clear": "清空"
+    },
+    "pdf": {
+      "untrustedNotice": "仅限下载的不可信附件：Tresorium 绝不在线内嵌渲染 PDF、绝不执行 PDF 脚本，也不将 PDF 作为银行对账单解析。若包含敏感银行卡号请直接丢弃。"
+    },
+    "metadata": {
+      "title": "文档详情",
+      "description": "选择文档类型并填写可选发票/账单元数据。严禁录入银行卡敏感信息。",
+      "docTypeLabel": "文档类型",
+      "scopeLabel": "可见范围",
+      "notesLabel": "备注（可选）",
+      "notesPlaceholder": "简短说明（切勿输入完整卡号或 CVV）"
+    },
+    "docTypes": {
+      "receipt": "收据（家庭消费）",
+      "invoice": "发票 (B2B / VAT)",
+      "bill": "账单 / 水电费"
+    },
+    "scopes": {
+      "shared": "共享（家庭）",
+      "private": "私有（个人）",
+      "privateHint": "仅自己可见",
+      "sharedHint": "家庭成员可见"
+    },
+    "b2b": {
+      "heading": "可选 B2B / VAT 字段",
+      "hint": "存于可空字段中；普通家庭收据留空即可。",
+      "taxIdLabel": "对方税号 (NIP / VAT)",
+      "taxIdPlaceholder": "例如：PL5261040828",
+      "netLabel": "不含税净额 ({{currency}})",
+      "vatLabel": "VAT 税额 ({{currency}})",
+      "vatRateLabel": "VAT 税率 (%)"
+    },
+    "result": {
+      "title": "文档已净化并校验通过",
+      "mime": "输出 MIME",
+      "size": "净化后大小",
+      "dimensions": "校正后尺寸",
+      "exif": "元数据",
+      "exifStrippedYes": "EXIF / GPS / ICC 已剥离",
+      "pdfUntrusted": "不可信 PDF（仅限下载）",
+      "sha256": "SHA-256",
+      "memoryCleared": "原始预览与文件缓冲区已从浏览器内存中彻底清除。",
+      "openDetails": "打开收据详情"
+    },
+    "errors": {
+      "noFile": "请先选择或拍摄文件。",
+      "empty": "所选文件为空。",
+      "tooLarge": "文件超过 20 MiB 大小上限。",
+      "unsupportedType": "不支持的文件类型。仅允许单帧 JPEG、PNG、WebP 与 PDF（禁止 SVG 与 GIF）。",
+      "spoofedType": "文件扩展名或 MIME 类型与实际二进制文件头不符。",
+      "animatedNotAllowed": "不支持动态 PNG (APNG) 与动态 WebP，请上传单帧图片。",
+      "pixelLimitExceeded": "图片像素超过 3000 万像素 (30 MP) 安全上限。",
+      "decodeTimeout": "图片解码超时，已触发安全中断。",
+      "decodeFailed": "无法安全解码该图片，文件可能已损坏。",
+      "invalidPdf": "PDF 文件格式损坏或不完整。",
+      "cardSecretForbidden": "文件名、税号和备注中严禁包含完整卡号 (PAN)、CVV/CVC 或 PIN 码。",
+      "invalidB2bAmount": "请输入符合币种精度的有效金额。",
+      "invalidVatRate": "请输入 0% 至 100% 之间的有效 VAT 税率（最多 2 位小数）。",
+      "moduleDisabled": "请先在工作区设置中启用“收据与发票”模块。",
+      "forbidden": "您的角色或令牌无权上传收据（需要 write:receipts 权限）。",
+      "generic": "文档校验失败，请重试。"
+    },
+    "privacyShortNote": "在您的服务器本地处理；保存前会移除 EXIF/GPS 元数据。"
+  },
+  "receipt": {
+    "untitled": "未命名文档",
+    "subtitle": "将此收据或发票匹配至已入账交易、编辑 N:M 分摊关联，并按分类拆分商品明细而不重复扣款。",
+    "backToCapture": "返回采集",
+    "readOnlyBadge": "只读",
+    "moduleDisabledReadonly": "“收据与发票”模块当前已禁用。您仍可查看和下载现有文档，但编辑功能已锁定。",
+    "errorTitle": "无法加载文档",
+    "errorDescription": "该文档可能已被删除，或属于您无权访问的范围。",
+    "actions": {
+      "download": "下载已校验原件",
+      "downloading": "校验并下载中…",
+      "saveMetadata": "保存元数据",
+      "runAiOcr": "生成 AI OCR 草稿",
+      "runningAiOcr": "正在生成 AI 草稿…",
+      "viewSuggestions": "AI 建议",
+      "openAiSettings": "打开 AI 与授权"
+    },
+    "metadata": {
+      "title": "元数据与保修",
+      "description": "编辑商户、日期、总额、保修期限与备注。保存后全文检索索引立即更新。",
+      "vendorLabel": "商户 / 供应商",
+      "vendorPlaceholder": "例如：超市、电子产品商店",
+      "dateLabel": "文档日期",
+      "totalLabel": "文档总额",
+      "currencyLabel": "币种",
+      "warrantyHeading": "厂商保修与法定质保日期",
+      "warrantyUntilLabel": "厂商保修截止日",
+      "statutoryWarrantyLabel": "法定质保截止日"
+    },
+    "matching": {
+      "title": "交易匹配与关联",
+      "description": "候选项按金额与币种精确匹配，并按日期接近度排序。未经您显式确认绝不会自动关联。",
+      "suggestionsHeading": "候选匹配交易",
+      "noAutoLinkBadge": "零自动关联",
+      "noCandidates": "在 ±7 天内未找到同金额、同币种的已入账交易。",
+      "unnamedTx": "未命名交易",
+      "sameDay": "当天",
+      "dayDistance": "±{{days}}天",
+      "remainingHint": "未分配：{{amount}}",
+      "confirmLink": "确认关联",
+      "linkedBadge": "已关联",
+      "createNewTx": "新建交易"
+    },
+    "createTx": {
+      "title": "创建并关联新支出交易",
+      "expenseAmountLabel": "支出金额",
+      "submit": "记账并关联"
+    },
+    "links": {
+      "heading": "已关联交易（N:M 分摊）",
+      "allocatedTotal": "已分摊：{{amount}}",
+      "empty": "尚未关联任何交易。请确认候选建议、选择已有交易或新建一笔交易。",
+      "allocatedLabel": "分摊金额",
+      "remove": "移除关联",
+      "addExistingLabel": "选择同范围交易",
+      "addExistingPlaceholder": "选择要关联的交易…",
+      "addButton": "添加关联",
+      "saveAtomic": "原子保存关联",
+      "noRedebitNote": "编辑或替换关联在单次原子数据库事务中完成，绝不会改动账户余额。"
+    },
+    "items": {
+      "title": "手动收据明细与拆分",
+      "description": "手动录入商品、折扣与分类。将拆分应用至关联交易前，系统会严格校验净额总和。",
+      "netSumBadge": "明细净额：{{amount}}",
+      "balancedBadge": "精确匹配",
+      "mismatchBadge": "差额：{{delta}}",
+      "empty": "暂无明细行。在下方添加商品以追踪逐项消费、折扣和分类拆分。",
+      "colLabel": "商品名称",
+      "labelPlaceholder": "例如：有机面包",
+      "colQty": "数量",
+      "colGross": "原价",
+      "colDiscount": "折扣",
+      "notesPlaceholder": "可选商品备注",
+      "removeRow": "删除此行",
+      "addRow": "添加明细行",
+      "saveItems": "保存明细",
+      "applySplits": "将明细应用至交易拆分",
+      "splitInvariantNote": "应用收据明细将通过 M1-11 split() 更新交易分类拆分，绝不重复扣款或改变账户余额。",
+      "moreFields": "折扣 / 资产 / 备注",
+      "hideMoreFields": "隐藏更多字段"
+    },
+    "toasts": {
+      "metadataSaved": "文档元数据与搜索索引已保存。",
+      "linksSaved": "交易关联已原子更新。",
+      "transactionCreated": "新交易已入账并完成关联。",
+      "itemsSaved": "收据明细已保存。",
+      "splitsApplied": "已向关联交易应用 {{count}} 条拆分行。",
+      "aiDraftCreated": "AI OCR 草稿已生成 — 请前往“AI 建议”审核并批准后再保存变更。"
+    },
+    "errors": {
+      "itemsSumMismatch": "收据明细合计与文档或关联交易总额不符 (422)。",
+      "itemsEmpty": "应用拆分前请至少添加一条商品明细。",
+      "notLinked": "应用拆分前请先将此文档关联至一笔已入账交易。",
+      "multipleLinks": "该文档已关联多笔交易；应用收据明细拆分需要 1:1 全额关联。",
+      "categoryRequired": "应用拆分前请为每条收据明细指定分类。",
+      "exceedsTransaction": "关联分摊额超出了该交易的总金额。",
+      "exceedsDocument": "关联分摊额超出了该文档的总金额。",
+      "scopeMismatch": "文档、账户、分类与交易必须属于完全相同的可见范围。",
+      "currencyMismatch": "文档币种必须与关联交易或账户币种一致。",
+      "transferForbidden": "内部转账交易不可关联收据或发票。",
+      "cardSecretForbidden": "严禁包含完整银行卡号 (PAN)、CVV/CVC 或 PIN 码。",
+      "moduleDisabled": "请在工作区设置中启用“收据与发票”模块后再进行修改。",
+      "accountRequired": "请选择该文档范围内的活跃账户。",
+      "itemLabelRequired": "每条收据明细都必须填写非空商品名称。",
+      "invalidAmount": "请输入符合币种精度的有效小数金额。",
+      "downloadFailed": "无法校验并下载加密文档。",
+      "forbidden": "您的工作区角色无权修改收据。",
+      "aiConsentRequired": "AI 收据 OCR 尚未启用。请先在“AI 与授权”中开启收据 OCR 授权及模型提供商。",
+      "aiLocalUnavailable": "本地运维 AI 引擎不可用，或不兼容严格 Responses OCR 模式。",
+      "aiExtractionInvalid": "AI 返回结果未通过严格结构或安全校验，未保存任何变更。",
+      "itemInBasketError": "此收据明细正用于您的个人通胀篮子，请先从篮子中移除再删除该行。",
+      "resourceInUse": "此收据明细正在被引用，无法删除。",
+      "generic": "操作失败，请核对输入后重试。"
+    },
+    "unsavedBadge": "未保存的更改",
+    "backToArchive": "返回文档归档",
+    "tabs": {
+      "summary": "摘要与关联",
+      "items": "明细（{{count}}）",
+      "metadata": "元数据与保修"
+    },
+    "summaryKpi": {
+      "total": "单据总额",
+      "date": "开具日期",
+      "links": "关联交易",
+      "items": "明细项",
+      "unset": "未设置",
+      "itemsSum": "明细合计："
+    },
+    "dirtyNavDialog": {
+      "title": "放弃未保存的更改？",
+      "description": "此文档有未保存的更改。如果现在离开，未保存的编辑将会丢失。",
+      "stay": "留在此页",
+      "discard": "放弃并离开"
+    }
+  },
+  "archive": {
+    "title": "文档档案与保修",
+    "subtitle": "在可见范围内全文检索商户、收据明细、备注与税号。私有文档及计数绝不会向其他成员暴露。",
+    "readOnlyBadge": "只读",
+    "moduleDisabledReadonly": "“收据与发票”模块当前已禁用。您仍可检索、查看和下载现有文档，但提醒操作已锁定。",
+    "enableModuleAction": "打开工作区设置",
+    "errorTitle": "无法加载文档档案",
+    "errorDescription": "服务器未返回档案检索结果，请重试。",
+    "actions": {
+      "captureNew": "拍摄或上传",
+      "openDocument": "查看详情",
+      "download": "下载"
+    },
+    "alerts": {
+      "title": "保修与法定质保提醒",
+      "description": "针对厂商保修与法定质保到期日自动发出 30 天及 7 天提醒，每条链接均直达对应授权文档。",
+      "checkNow": "检查保修提醒",
+      "showAcknowledged": "显示已确认",
+      "hideAcknowledged": "隐藏已确认",
+      "loading": "正在加载保修提醒…",
+      "empty": "当前视图下无活跃的 30 天或 7 天保修提醒。",
+      "windowBadge": "{{days}}天窗口",
+      "acknowledgedBadge": "已确认",
+      "acknowledge": "已知晓",
+      "acknowledgedToast": "保修提醒已确认。",
+      "evaluatedToast": "保修提醒已刷新（新增 {{count}} 条）。",
+      "compactEmptyTitle": "暂无即将到期的保修提醒",
+      "expandToggle": "显示详情",
+      "collapseToggle": "隐藏"
+    },
+    "warranty": {
+      "kind": {
+        "warranty": "厂商保修",
+        "statutory": "法定质保"
+      },
+      "today": "今日到期",
+      "inDays": "剩 {{count}} 天",
+      "expiredDaysAgo": "已过期 {{count}} 天",
+      "warrantyDateBadge": "保修 {{date}} ({{remaining}})",
+      "statutoryDateBadge": "质保 {{date}} ({{remaining}})"
+    },
+    "search": {
+      "title": "检索档案",
+      "description": "严格在当前范围视图内搜索商户名称、手动收据明细、备注、文件名与税号。",
+      "label": "搜索文档",
+      "placeholder": "搜索商户、商品、备注或税号…",
+      "submit": "搜索",
+      "clear": "清空"
+    },
+    "filters": {
+      "docTypeLabel": "文档类型",
+      "docTypeAll": "全部类型",
+      "warrantyLabel": "保修状态",
+      "warrantyAll": "全部保修状态",
+      "warrantyActive": "保修期内 ({{count}})",
+      "warrantyExpiring30": "30 天内到期 ({{count}})",
+      "warrantyExpiring7": "7 天内到期 ({{count}})",
+      "warrantyExpired": "已过期 ({{count}})",
+      "fromLabel": "文档起始日期",
+      "toLabel": "文档结束日期",
+      "reset": "重置筛选"
+    },
+    "results": {
+      "heading": "文档列表 ({{count}})",
+      "queryActive": "匹配“{{query}}”",
+      "emptyTitle": "当前视图下暂无文档",
+      "emptyDescription": "拍摄或上传收据、发票或账单，开始构建可检索的加密档案库。",
+      "noMatchTitle": "无匹配文档",
+      "noMatchDescription": "请尝试调整搜索词、文档类型、保修筛选或日期范围。",
+      "dateLabel": "日期：{{date}}",
+      "taxIdLabel": "税号：{{taxId}}",
+      "itemsCount": "{{count}} 条明细",
+      "activeAlertsBadge": "{{count}} 条提醒",
+      "limitNotice": "已显示前 {{shown}} 份（共 {{total}} 份文档）。请缩小搜索或日期范围。"
+    },
+    "errors": {
+      "invalidDateRange": "结束日期必须晚于或等于开始日期。",
+      "moduleDisabled": "请在工作区设置中启用“收据与发票”以更新保修提醒。",
+      "forbidden": "您的工作区角色无权更新保修提醒。",
+      "downloadFailed": "无法校验并下载加密文档。",
+      "generic": "档案操作失败，请重试。"
+    }
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "dataHealth": {
+    "title": "Kesehatan data",
+    "description": "Kesinambungan cakupan mutasi, saldo terekonsiliasi, konflik impor, dokumen tidak lengkap, pasangan transfer, lot, dan kesegaran valuasi.",
+    "emptyTitle": "Tidak ada masalah kesehatan data",
+    "emptyDescription": "Semua rekening, mutasi, dokumen, dan data pasar yang diperiksa tampak konsisten untuk periode terpilih.",
+    "issueCount": "{{count}} item perlu ditinjau",
+    "loadingTitle": "Memeriksa kesehatan data",
+    "loadingDescription": "Mengevaluasi cakupan mutasi, saldo, impor, dokumen, dan data pasar.",
+    "errorTitle": "Tidak dapat memuat kesehatan data",
+    "errorDescription": "Periksa koneksi Anda dan coba segarkan diagnostik.",
+    "disabledTitle": "Modul Kesehatan data nonaktif",
+    "disabledDescription": "Aktifkan modul Kesehatan data di Pengaturan ruang untuk melacak cakupan mutasi, rekonsiliasi saldo, dan celah valuasi.",
+    "enableModuleAction": "Buka pengaturan ruang",
+    "refresh": "Segarkan",
+    "openFullView": "Buka kesehatan data",
+    "noScoreNote": "Hanya diagnostik yang dapat ditindaklanjuti — tanpa skor numerik buram.",
+    "period": {
+      "from": "Dari",
+      "to": "Hingga (eksklusif)",
+      "range": "{{from}} hingga {{to}}"
+    },
+    "summary": {
+      "coverageStatus": "Cakupan mutasi",
+      "continuityDate": "Data berkelanjutan sejak",
+      "statementContinuity": "Mutasi berkelanjutan sejak {{day}}",
+      "continuityUnknown": "Belum ditetapkan",
+      "affectedReports": "Laporan terdampak",
+      "noAffectedReports": "Tidak ada",
+      "openIssues": "Temuan terbuka",
+      "asOf": "Diperiksa per {{day}}"
+    },
+    "coverageStatus": {
+      "complete": "Lengkap",
+      "gapped": "Celah terdeteksi",
+      "unknown": "Tidak diketahui"
+    },
+    "openingState": {
+      "known": "Saldo awal diketahui",
+      "unknown": "Saldo awal tidak diketahui"
+    },
+    "categories": {
+      "all": "Semua",
+      "statements": "Mutasi",
+      "balances": "Saldo",
+      "imports": "Impor",
+      "documents": "Dokumen",
+      "transfers": "Transfer",
+      "lots": "Lot & biaya perolehan",
+      "market": "Pasar & kuotasi",
+      "modules": "Modul"
+    },
+    "severity": {
+      "error": "Perlu tindakan",
+      "warning": "Peringatan",
+      "info": "Pemberitahuan"
+    },
+    "reports": {
+      "accounts": "Rekening",
+      "cashflow": "Arus kas",
+      "budgets": "Anggaran",
+      "documents": "Dokumen",
+      "net_worth": "Kekayaan bersih",
+      "tax_pit38": "PIT-38"
+    },
+    "table": {
+      "coverageTitle": "Cakupan mutasi rekening",
+      "coverageDescription": "Rentang mutasi terkonfirmasi yang diterapkan digabungkan otomatis. Kumpulan yang dibatalkan dikecualikan.",
+      "noAccounts": "Tidak ada rekening aktif di tampilan ini.",
+      "account": "Rekening",
+      "status": "Cakupan",
+      "opening": "Saldo awal",
+      "ranges": "Rentang terkonfirmasi",
+      "gaps": "Celah",
+      "completeSince": "Berkelanjutan sejak",
+      "actions": "Aksi",
+      "noRanges": "Belum dinyatakan",
+      "noGaps": "Tidak ada",
+      "importAction": "Impor mutasi",
+      "accountAction": "Buka rekening",
+      "issuesTitle": "Temuan yang dapat ditindaklanjuti",
+      "issuesDescription": "Setiap temuan tertaut langsung ke layar terkait tempat masalah dapat diselesaikan.",
+      "finding": "Temuan",
+      "periodCol": "Periode",
+      "reportsCol": "Laporan terdampak",
+      "fixAction": "Tinjau & perbaiki",
+      "openSettings": "Buka pengaturan modul",
+      "marketGapsGroupTitle": "{{count}} kekosongan valuasi pasar",
+      "marketGapsGroupDesc": "Harga yang hilang dikelompokkan agar masalah pembukuan kritis tetap di atas.",
+      "expandGroup": "Buka daftar",
+      "collapseGroup": "Tutup",
+      "fixValuations": "Perbarui valuasi"
+    },
+    "issues": {
+      "STATEMENT_GAP": {
+        "title": "Periode mutasi hilang",
+        "detail": "Celah antara mutasi terkonfirmasi ({{from}} hingga {{to}}) untuk rekening {{currency}}."
+      },
+      "STATEMENT_COVERAGE_UNKNOWN": {
+        "title": "Periode mutasi belum dikonfirmasi",
+        "detail": "Rekening memiliki aktivitas tanpa rentang mutasi terkonfirmasi. Celah tidak pernah ditebak dari ketiadaan pengeluaran."
+      },
+      "BALANCE_UNRECONCILED": {
+        "title": "Saldo penutupan tidak cocok dengan mutasi",
+        "detail": "Per {{asOfDay}}, saldo buku besar berbeda dari saldo EOD mutasi terkonfirmasi (selisih {{delta}} {{currency}})."
+      },
+      "OPENING_BALANCE_UNKNOWN": {
+        "title": "Saldo awal tidak diketahui",
+        "detail": "Tetapkan jangkar saldo awal yang diketahui (sejak {{day}}) agar saldo berjalan dan kekayaan bersih dapat diverifikasi."
+      },
+      "IMPORT_PARTIAL_ROLLBACK": {
+        "title": "Kumpulan impor dibatalkan sebagian",
+        "detail": "Kumpulan memiliki {{reversedCount}} item dibalik dan {{blockedCount}} item terkunci; cakupan mutasinya dibatalkan."
+      },
+      "IMPORT_CONFLICT": {
+        "title": "Konflik impor belum selesai",
+        "detail": "{{count}} baris berkonflik terdeteksi saat rekonsiliasi impor."
+      },
+      "IMPORT_CONFIRMATION_CONFLICT": {
+        "title": "Konfirmasi pembukuan saling bertentangan",
+        "detail": "Transaksi memiliki {{count}} catatan konfirmasi bertentangan dari {{sources}} sumber."
+      },
+      "DOCUMENT_INCOMPLETE": {
+        "title": "Dokumen tidak lengkap atau belum tertaut",
+        "detail": "Dokumen ({{docType}}) kekurangan metadata wajib atau transaksi tertaut."
+      },
+      "TRANSFER_PROPOSAL_PENDING": {
+        "title": "Usulan pasangan transfer tertunda",
+        "detail": "Tinjau dan konfirmasi atau tolak usulan pasangan transfer internal."
+      },
+      "TRANSFER_PAIR_INCONSISTENT": {
+        "title": "Pasangan transfer tidak konsisten",
+        "detail": "Sisi pasangan transfer tertaut mengalami ketidakkonsistenan ({{reason}})."
+      },
+      "LOT_FX_PENDING": {
+        "title": "Kurs valas tertunda pada lot pajak",
+        "detail": "Konversi kurs valas resmi yang hilang untuk {{symbol}} ({{currency}}) menghambat keluaran pajak dan biaya perolehan yang lengkap."
+      },
+      "COST_BASIS_GAP": {
+        "title": "Biaya perolehan akuisisi hilang",
+        "detail": "Riwayat akuisisi atau biaya perolehan tidak lengkap untuk {{symbol}} ({{reason}})."
+      },
+      "MARKET_GAP": {
+        "title": "Kuotasi pasar atau valas hilang",
+        "detail": "Celah kuotasi dilaporkan oleh {{source}} ({{status}}) untuk {{instrument}}."
+      },
+      "BYOK_MARKET_GAP": {
+        "title": "Kuotasi pasar BYOK hilang",
+        "detail": "Penyedia kuotasi BYOK {{source}} melaporkan {{status}} untuk {{instrument}}."
+      },
+      "VALUATION_STALE": {
+        "title": "Valuasi usang terhadap sesi perdagangan",
+        "detail": "Valuasi terbaru ({{lastDay}}) mendahului sesi perdagangan yang diharapkan ({{expectedDay}})."
+      },
+      "VALUATION_GAP": {
+        "title": "Celah valuasi pada proses kekayaan bersih",
+        "detail": "Harga {{gapKind}} hilang untuk {{instrument}} ({{daysAffected}} hari)."
+      },
+      "SOURCE_MODULE_DISABLED": {
+        "title": "Diagnostik tambahan pada modul nonaktif",
+        "detail": "Aktifkan modul di pengaturan ruang kerja untuk memeriksa dan menyelesaikan temuan dari sumber ini."
+      }
+    },
+    "inline": {
+      "cleanTitle": "Kesehatan data tampak lengkap",
+      "cleanContinuity": "Berkelanjutan sejak {{day}}",
+      "issuesTitle": "{{count}} temuan kesehatan data",
+      "unknownCoverage": "Cakupan mutasi belum dikonfirmasi",
+      "firstAction": "Perbaiki masalah utama"
+    },
+    "statementPeriod": {
+      "toggleLabel": "Konfirmasi periode cakupan mutasi",
+      "toggleHint": "Hanya periode terkonfirmasi yang digunakan untuk mendeteksi celah mutasi dan merekonsiliasi saldo penutupan. Berkas CSV tidak pernah mengonfirmasi tanggal otomatis.",
+      "suggestedBadge": "Disarankan dari tajuk mutasi",
+      "fromDayLabel": "Tanggal mulai mutasi",
+      "toDayLabel": "Tanggal akhir mutasi",
+      "closingBalanceLabel": "Saldo penutupan mutasi (opsional)",
+      "closingBalancePlaceholder": "mis. 1250.00",
+      "confirmedSummary": "Cakupan mutasi terkonfirmasi: {{fromDay}} – {{toDay}}"
+    },
+    "topAction": {
+      "badge": "Perbaikan prioritas"
+    },
+    "emptyFilteredTitle": "No issues in this category",
+    "emptyFilteredDescription": "Switch back to all categories to review the remaining items."
+  }
+}

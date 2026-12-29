@@ -1,0 +1,89 @@
+services:
+  postgres:
+    image: postgres:18.7-alpine@sha256:8b91ad9fee480dd9c050dd82285299bd6922db2a7cf19afb00fdb936ec561ce5
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-tresorium}
+      POSTGRES_DB: ${POSTGRES_DB:-tresorium}
+      POSTGRES_PASSWORD_FILE: /run/secrets/postgres_password
+    expose:
+      - "5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql
+    secrets:
+      - postgres_password
+    networks:
+      - internal
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "pg_isready -U \"$$POSTGRES_USER\" -d \"$$POSTGRES_DB\" -h 127.0.0.1",
+        ]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 5s
+
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      NODE_ENV: production
+      HOST: 0.0.0.0
+      PORT: "3000"
+      PGHOST: postgres
+      PGPORT: "5432"
+      PGUSER: ${POSTGRES_USER:-tresorium}
+      PGDATABASE: ${POSTGRES_DB:-tresorium}
+      POSTGRES_PASSWORD_FILE: /run/secrets/postgres_password
+      APP_SESSION_SECRET_FILE: /run/secrets/session_secret
+      MASTER_ENCRYPTION_KEY_FILE: /run/secrets/master_encryption_key
+      TRESORIUM_DOCUMENTS_DIR: /var/lib/tresorium/documents
+      TRESORIUM_BASE_URL: ${TRESORIUM_BASE_URL:-}
+      TRESORIUM_TRUSTED_ORIGINS: ${TRESORIUM_TRUSTED_ORIGINS:-}
+      TRESORIUM_RP_ID: ${TRESORIUM_RP_ID:-}
+      TRUSTED_PROXIES: ${TRUSTED_PROXIES:-false}
+    ports:
+      - "127.0.0.1:${APP_PORT:-3000}:3000"
+    volumes:
+      - documents_data:/var/lib/tresorium/documents
+    secrets:
+      - postgres_password
+      - session_secret
+      - master_encryption_key
+    networks:
+      - internal
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/health/ready').then((r) => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))",
+        ]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 5s
+
+networks:
+  internal:
+    driver: bridge
+
+volumes:
+  postgres_data:
+  documents_data:
+
+secrets:
+  postgres_password:
+    file: ${TRESORIUM_SECRETS_DIR:-./secrets}/postgres_password
+  session_secret:
+    file: ${TRESORIUM_SECRETS_DIR:-./secrets}/session_secret
+  master_encryption_key:
+    file: ${TRESORIUM_SECRETS_DIR:-./secrets}/master_encryption_key

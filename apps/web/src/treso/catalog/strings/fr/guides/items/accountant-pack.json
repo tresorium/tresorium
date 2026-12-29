@@ -1,0 +1,51 @@
+{
+  "title": "Dossier comptable : ZIP standard vs .zip.age chiffré",
+  "badge": "Réauthentification · Envoi sécurisé",
+  "summary": "Exportez un dossier mensuel complet de factures et de récapitulatifs CSV/PDF, en choisissant entre un ZIP standard et un fichier .zip.age chiffré de bout en bout.",
+  "steps": {
+    "select_period": {
+      "title": "Sélectionnez le mois ou le trimestre comptable",
+      "body": "Choisissez la période exacte à transmettre — Tresorium regroupe automatiquement les factures et journaux correspondants."
+    },
+    "verify_invoices": {
+      "title": "Vérifiez l'exhaustivité et les totaux des factures",
+      "body": "Contrôlez que chaque facture de vente et d'achat de la période sélectionnée est jointe avec des dates et montants exacts."
+    },
+    "choose_encryption": {
+      "title": "Choisissez ZIP simple ou .zip.age chiffré",
+      "body": "Optez pour .zip.age dès que vous envoyez le fichier par e-mail ou messagerie avec la clé publique age de votre comptable. Réservez le ZIP simple au dépôt direct sur un portail comptable chiffré."
+    },
+    "reauthenticate": {
+      "title": "Réauthentifiez-vous avant le téléchargement",
+      "body": "La génération du dossier exige une confirmation fraîche par mot de passe ou Passkey afin de protéger les pièces comptables sur une session déverrouillée."
+    },
+    "deliver_safely": {
+      "title": "Transmettez via un canal sécurisé",
+      "body": "Envoyez l'archive téléchargée à votre comptable et ne transmettez jamais de clés ou de mots de passe dans le même message que le fichier."
+    }
+  },
+  "copyBoxes": {
+    "accountant_checklist": {
+      "label": "Comparatif ZIP vs .zip.age",
+      "content": "• ZIP — uniquement pour un dépôt direct sur le portail HTTPS de votre comptable\n• .zip.age — chiffré de bout en bout avec la clé publique age du destinataire (sûr même par e-mail classique)"
+    }
+  },
+  "conditionalWarnings": {
+    "zip_vs_age": {
+      "title": "Quand choisir ZIP ou .zip.age chiffré",
+      "body": "Le ZIP standard n'est pas chiffré — déposez-le uniquement sur un portail comptable HTTPS de confiance. Pour toute pièce jointe par e-mail, choisissez .zip.age chiffré avec la clé publique age de votre comptable."
+    }
+  },
+  "caveat": "Les dossiers sont générés à la demande depuis l'état actuel de l'espace Professionnel — vérifiez les totaux récapitulatifs avant envoi.",
+  "primaryCtaLabel": "Aller au sélecteur de période",
+  "keywords": [
+    "comptable",
+    "dossier",
+    "zip",
+    "age",
+    "chiffrement",
+    "factures",
+    "réauthentification",
+    "export"
+  ]
+}

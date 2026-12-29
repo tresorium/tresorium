@@ -1,0 +1,232 @@
+{
+  "household": {
+    "title": "Rumah tangga & ruang kerja",
+    "subtitle": "Beralih ruang kerja, buat brankas rumah tangga bersama, undang anggota terverifikasi dengan tautan sekali pakai 48 jam, dan kelola peran dengan pencabutan epoch instan.",
+    "errorTitle": "Tidak dapat memuat ruang kerja rumah tangga",
+    "errorDescription": "Server tidak mengembalikan keanggotaan ruang kerja Anda. Silakan coba lagi.",
+    "kinds": {
+      "personal": "Pribadi",
+      "household": "Rumah tangga",
+      "business": "Bisnis"
+    },
+    "roles": {
+      "owner": "Pemilik",
+      "member": "Anggota",
+      "viewer": "Pengamat"
+    },
+    "disabledNotice": {
+      "title": "Modul Rumah tangga dinonaktifkan",
+      "description": "Aktifkan modul Rumah tangga di Pengaturan ruang untuk mengundang anggota atau mengelola peran. Beralih ruang kerja, menerima undangan, mengekspor data, dan keluar sukarela selalu tetap tersedia.",
+      "openSetup": "Buka pengaturan ruang"
+    },
+    "workspaces": {
+      "title": "Ruang kerja Anda",
+      "description": "Beralih ruang kerja langsung menghapus tampilan keuangan di memori dan memuat ulang ketat di dalam ruang kerja tujuan.",
+      "createButton": "Rumah tangga baru",
+      "current": "Saat ini",
+      "switch": "Beralih",
+      "switching": "Beralih…",
+      "isolationHint": "Setiap ruang kerja menerapkan isolasi tingkat baris PostgreSQL secara independen. Catatan pribadi tetap terikat ketat pada pemiliknya."
+    },
+    "createDialog": {
+      "title": "Buat ruang kerja rumah tangga",
+      "description": "Ruang kerja pribadi tetap tertutup untuk satu pemilik. Buat ruang kerja rumah tangga khusus untuk berkolaborasi dengan cakupan bersama dan pribadi.",
+      "nameLabel": "Nama rumah tangga",
+      "namePlaceholder": "mis. Brankas Keluarga",
+      "currencyLabel": "Mata uang dasar",
+      "countryLabel": "Negara",
+      "timezoneLabel": "Zona waktu",
+      "nameRequired": "Masukkan nama rumah tangga (1–120 karakter).",
+      "submit": "Buat & beralih",
+      "submitting": "Membuat…",
+      "createdToast": "Berhasil membuat dan beralih ke ruang kerja rumah tangga \"{{name}}\"."
+    },
+    "accept": {
+      "title": "Terima undangan",
+      "description": "Tempel tautan atau token undangan rumah tangga yang diterbitkan untuk alamat email terverifikasi Anda.",
+      "tokenLabel": "Tautan atau token undangan",
+      "tokenPlaceholder": "Tempel tautan atau trs_inv_…",
+      "submit": "Terima undangan",
+      "submitting": "Menerima…",
+      "securityNote": "Undangan kedaluwarsa setelah 48 jam, hanya berlaku satu kali, dan memerlukan email terverifikasi yang cocok dengan penerima undangan.",
+      "joinedToast": "Bergabung ke {{workspace}} sebagai {{role}}."
+    },
+    "members": {
+      "title": "Anggota ruang kerja",
+      "description": "Pembaruan peran dan penghapusan langsung berlaku di seluruh sesi, PAT, dan tugas latar belakang.",
+      "count": "{{count}} aktif",
+      "youBadge": "Anda",
+      "joinedOn": "Bergabung {{date}}",
+      "roleSelectAria": "Ubah peran untuk {{member}}",
+      "remove": "Hapus",
+      "roleUpdatedToast": "Peran anggota diperbarui dan epoch dinaikkan.",
+      "memberRemovedToast": "Anggota dihapus dan akses ruang kerja dicabut.",
+      "privateDataGuarantee": "Menghapus atau menurunkan peran anggota tidak pernah menghapus atau memindahkan catatan pribadi maupun kunci enkripsi pribadi mereka ke pemilik mana pun."
+    },
+    "invites": {
+      "title": "Undangan",
+      "description": "Hanya pemilik ruang kerja yang dapat menerbitkan undangan. Hanya hash SHA-256 yang disimpan di basis data; bagikan tautan yang disalin secara manual.",
+      "personalOnlyTitle": "Ruang kerja pribadi tidak dapat mengundang anggota",
+      "personalOnlyDescription": "Buat atau beralihlah ke ruang kerja rumah tangga untuk mengundang pasangan atau anggota keluarga dengan cakupan bersama dan pribadi.",
+      "emailLabel": "Email penerima",
+      "emailPlaceholder": "partner@example.com",
+      "roleLabel": "Peran",
+      "createButton": "Buat tautan undangan",
+      "creating": "Membuat…",
+      "generatedTitle": "Tautan undangan sekali pakai siap untuk {{email}}",
+      "shownOnceHint": "Salin dan kirim tautan ini secara manual. Demi keamanan, tautan lengkap hanya ditampilkan sekali dan kedaluwarsa dalam 48 jam.",
+      "linkInputAria": "Tautan undangan yang dibuat",
+      "copyLink": "Salin tautan",
+      "copied": "Disalin",
+      "expiresAt": "Kedaluwarsa {{time}}",
+      "listTitle": "Riwayat undangan",
+      "empty": "Belum ada undangan yang diterbitkan untuk ruang kerja ini.",
+      "revoke": "Cabut",
+      "statuses": {
+        "pending": "Tertunda",
+        "accepted": "Diterima",
+        "revoked": "Dicabut",
+        "expired": "Kedaluwarsa"
+      },
+      "headerInviteCta": "Invite household member"
+    },
+    "removeDialog": {
+      "title": "Hapus anggota ruang kerja",
+      "description": "Cabut akses {{member}} ke ruang kerja ini sekarang juga? Epoch aktif, token ruang kerja, undangan tertunda, dan tugas antrean mereka akan langsung berhenti.",
+      "privacyNote": "Rekening pribadi, transaksi pribadi, dan DEK cakupan pribadi mereka tetap utuh serta tidak dapat diakses oleh anggota lain.",
+      "confirm": "Hapus anggota"
+    },
+    "leave": {
+      "button": "Keluar dari ruang kerja"
+    },
+    "leaveDialog": {
+      "title": "Keluar dari ruang kerja ini",
+      "description": "Sebelum keluar dari {{workspace}}, Anda dapat mengunduh ekspor ZIP portabel lengkap berisi semua catatan bersama ditambah catatan pribadi Anda sendiri.",
+      "exportTitle": "Ekspor data Anda terlebih dahulu (disarankan)",
+      "exportDescription": "Unduh arsip CSV UTF-8, JSON tanpa kehilangan data, dan manifes SHA-256 sebelum keanggotaan Anda dicabut.",
+      "exportButton": "Unduh ekspor (.zip)",
+      "exporting": "Menyiapkan arsip…",
+      "openExportPage": "Buka ekspor lengkap",
+      "exportSuccess": "Mengunduh {{filename}} ({{size}}).",
+      "exportError": "Tidak dapat mengunduh arsip. Anda dapat mencoba lagi atau membuka halaman Ekspor lengkap.",
+      "soleOwnerWarning": "Anda adalah pemilik aktif terakhir ruang kerja ini. Promosikan anggota lain menjadi Pemilik sebelum keluar.",
+      "confirm": "Keluar dari ruang kerja",
+      "leaving": "Keluar…",
+      "leftToast": "Anda telah keluar dari ruang kerja dan kembali ke ruang kerja bawaan Anda."
+    },
+    "errors": {
+      "personalWorkspaceForbidden": "Ruang kerja pribadi tidak dapat mengundang anggota tambahan. Buat ruang kerja rumah tangga sebagai gantinya.",
+      "moduleDisabled": "Aktifkan modul Rumah tangga di Pengaturan ruang sebelum mengundang anggota atau mengubah peran.",
+      "forbidden": "Anda tidak memiliki izin untuk melakukan tindakan ini.",
+      "lastOwnerRequired": "Setiap ruang kerja harus mempertahankan setidaknya satu pemilik aktif. Promosikan pemilik lain terlebih dahulu.",
+      "alreadyMember": "Anda sudah menjadi anggota aktif ruang kerja ini. Perubahan peran harus dilakukan oleh pemilik di daftar anggota.",
+      "emailNotVerified": "Verifikasi alamat email Anda sebelum menerima undangan.",
+      "emailMismatch": "Undangan ini diterbitkan untuk alamat email yang berbeda.",
+      "inviteExpired": "Undangan ini telah kedaluwarsa (TTL 48 jam).",
+      "inviteRevoked": "Undangan ini telah dicabut.",
+      "inviteAlreadyUsed": "Undangan ini sudah diterima.",
+      "invalidInvite": "Token atau tautan undangan tidak valid.",
+      "invalidEmail": "Masukkan alamat email penerima yang valid.",
+      "memberLimitReached": "Batas jumlah anggota ruang kerja telah tercapai.",
+      "generic": "Tindakan gagal. Periksa detailnya dan coba lagi."
+    },
+    "privacy": {
+      "title": "How family privacy works",
+      "technicalDetails": "Technical security details",
+      "technicalBody": "Each workspace enforces independent PostgreSQL row-level security (RLS) with per-user private encryption keys (DEK) and immediate epoch invalidation on role changes."
+    },
+    "roleConfirmDialog": {
+      "title": "Confirm role change",
+      "description": "Change {{member}}'s role to {{role}}? Owners can manage invitations, shared settings, and member roles.",
+      "confirm": "Update role"
+    }
+  },
+  "settlements": {
+    "title": "Penyelesaian per item",
+    "subtitle": "Bagikan cuplikan minimal satu pembelian pribadi (label, tanggal, jumlah, ID terisolasi) dengan anggota rumah tangga tanpa mengekspos transaksi lain, saldo rekening pribadi, atau ID pribadi. Tidak pernah dihitung ganda dalam saldo atau arus kas.",
+    "isolationBadge": "Tampilan terpisah · Nol dampak saldo",
+    "refresh": "Segarkan",
+    "errorTitle": "Tidak dapat memuat penyelesaian",
+    "errorDescription": "Server tidak mengembalikan cuplikan penyelesaian bersama. Silakan coba lagi.",
+    "disabledNotice": {
+      "title": "Modul Rumah tangga dinonaktifkan",
+      "description": "Aktifkan modul Rumah tangga di Pengaturan ruang untuk membagikan item baru atau menerbitkan ulang perubahan. Melihat dan mencabut cuplikan yang pernah dibagikan tetap selalu tersedia.",
+      "openSetup": "Buka pengaturan ruang"
+    },
+    "shareForm": {
+      "title": "Bagikan satu pembelian pribadi",
+      "description": "Pilih satu transaksi pribadi untuk melihat pratinjau proyeksi bersama 4 kolom tepatnya sebelum dipublikasikan.",
+      "transactionLabel": "Transaksi pribadi",
+      "transactionPlaceholder": "Pilih pembelian pribadi…",
+      "noPrivateTransactions": "Tidak ada transaksi pribadi yang belum dibagikan",
+      "labelOverride": "Label bersama (opsional)",
+      "labelPlaceholder": "Bawaan dari penerima & judul",
+      "receiptLabel": "Lampirkan salinan struk",
+      "receiptOffBadge": "Nonaktif secara bawaan",
+      "receiptUnavailableHint": "Berbagi lampiran struk nonaktif secara bawaan dan akan terbuka dengan penyimpanan dokumen terenkripsi (M2-12).",
+      "privacyGuarantee": "Pemetaan sumber tetap ketat di cakupan pribadi Anda; anggota lain tidak pernah melihat item lain atau saldo rekening.",
+      "personalLoanShareHint": "Bagian terkonfirmasi dari pinjaman pribadi atau klaim pengeluaran bersama juga dapat dipublikasikan selektif dari Pinjaman pribadi tanpa mengekspos nama samaran lokal atau riwayat penyelesaian pribadi.",
+      "previewButton": "Pratinjau cuplikan",
+      "previewing": "Menyiapkan pratinjau…",
+      "selectRequired": "Pilih transaksi pribadi untuk dipratinjau terlebih dahulu.",
+      "publishedToast": "Cuplikan penyelesaian bersama dipublikasikan dengan ID terisolasi."
+    },
+    "previewDialog": {
+      "title": "Pratinjau cuplikan bersama minimal",
+      "description": "Anggota rumah tangga HANYA akan melihat 4 kolom di bawah ini — tidak ada data lain dari rekening pribadi Anda.",
+      "fieldLabel": "Label",
+      "fieldDay": "Tanggal",
+      "fieldAmount": "Jumlah",
+      "fieldId": "ID Cuplikan",
+      "newIdAssigned": "UUID terisolasi baru diberikan saat publikasi",
+      "receiptOffNote": "Lampiran struk dinonaktifkan (nonaktif secara bawaan hingga M2-12).",
+      "noAutoSyncNote": "Mengubah transaksi pribadi asli tidak akan otomatis memperbarui cuplikan ini; Anda harus menerbitkan ulang secara eksplisit.",
+      "downloadedCopyCaveat": "Anda dapat mencabut cuplikan ini kapan saja, tetapi salinan yang sudah diunduh atau disimpan di tempat lain tidak dapat ditarik kembali.",
+      "confirmPublish": "Publikasikan cuplikan",
+      "publishing": "Memublikasikan…"
+    },
+    "republishDialog": {
+      "title": "Pratinjau cuplikan bersama yang diperbarui",
+      "description": "Tinjau 4 kolom tepat yang akan dilihat anggota rumah tangga sebelum menerbitkan pembaruan. Label kustom yang disensor tetap dipertahankan kecuali Anda mengubahnya di sini.",
+      "labelInputLabel": "Label bersama",
+      "keepCurrentLabel": "Pertahankan label bersama saat ini",
+      "labelRequired": "Masukkan label bersama (1–240 karakter) sebelum menerbitkan ulang.",
+      "customLabelPreservedNote": "Label kustom eksplisit tetap disensor dan tidak pernah ditimpa dengan penerima atau judul pribadi Anda kecuali Anda memilih mengubahnya.",
+      "confirmRepublish": "Konfirmasi & terbitkan ulang"
+    },
+    "list": {
+      "title": "Cuplikan penyelesaian bersama",
+      "description": "Item penyelesaian rumah tangga minimal yang disimpan terpisah dari rekening, anggaran, dan laporan arus kas.",
+      "count": "{{count}} dibagikan",
+      "emptyTitle": "Belum ada penyelesaian bersama",
+      "emptyDescription": "Bagikan satu pembelian pribadi di atas untuk menyelesaikan pengeluaran bersama tanpa mengekspos sisa buku besar pribadi Anda.",
+      "sharedByYou": "Dibagikan oleh Anda",
+      "outdatedBadge": "Asli diubah",
+      "sourceVoidedBadge": "Asli dibatalkan",
+      "snapshotId": "ID {{id}}…",
+      "republish": "Terbitkan ulang",
+      "republishing": "Menerbitkan ulang…",
+      "republishedToast": "Cuplikan bersama diperbarui dari transaksi pribadi Anda.",
+      "revoke": "Cabut"
+    },
+    "revokeDialog": {
+      "title": "Cabut penyelesaian bersama",
+      "description": "Hapus cuplikan bersama \"{{label}}\", nonaktifkan tautan berbaginya seketika, dan antrekan pembersihan salinan bersama?",
+      "downloadedCopyCaveat": "Setelah pencabutan, salinan bersama dan tautannya langsung mengembalikan 404. Salinan yang sudah diunduh atau disimpan oleh penerima tidak dapat ditarik kembali.",
+      "confirm": "Cabut cuplikan",
+      "revoking": "Mencabut…",
+      "revokedToast": "Cuplikan bersama dicabut dan tautan dinonaktifkan."
+    },
+    "errors": {
+      "moduleDisabled": "Aktifkan modul Rumah tangga di Pengaturan ruang sebelum membagikan atau menerbitkan ulang penyelesaian.",
+      "receiptNotAvailable": "Berbagi lampiran struk tidak tersedia sampai penyimpanan dokumen terenkripsi (M2-12) diaktifkan.",
+      "alreadyShared": "Transaksi pribadi ini sudah dibagikan. Terbitkan ulang atau cabut cuplikan yang ada sebagai gantinya.",
+      "privateRequired": "Hanya transaksi pribadi yang dapat dibagikan sebagai cuplikan penyelesaian.",
+      "transactionVoided": "Transaksi yang dibatalkan tidak dapat dibagikan atau diterbitkan ulang.",
+      "forbidden": "Hanya anggota yang membagikan cuplikan ini yang dapat mengubah atau mencabutnya.",
+      "notFound": "Cuplikan penyelesaian bersama ini sudah tidak ada atau telah dicabut.",
+      "generic": "Aksi penyelesaian gagal. Silakan coba lagi.",
+      "previewStale": "Transaksi sumber berubah sejak pratinjau ini dibuat. Pratinjau telah diperbarui — tinjau nominal, tanggal, dan label terbaru sebelum menerbitkan."
+    }
+  }
+}

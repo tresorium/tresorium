@@ -1,0 +1,59 @@
+{
+  "title": "Kertas Kerja Pajak PIT-38 (Polandia)",
+  "badge": "Polandia (PL) · Hanya draf kerja",
+  "summary": "Pelajari cara Tresorium memasangkan lot tertutup dengan metode FIFO, mengonversi mata uang memakai kurs NBP D-1, dan menandai celah sebelum Anda melaporkan SPT resmi.",
+  "steps": {
+    "year_rules": {
+      "title": "Pilih tahun pajak dan cek kesesuaian aturan",
+      "body": "Pastikan tahun pajak terpilih cocok dengan paket aturan yang berlaku. Jika muncul peringatan ketidakcocokan aturan, perlakukan angka hanya sebagai indikasi awal."
+    },
+    "lots_fifo": {
+      "title": "Tinjau lot tertutup dan harga perolehan FIFO",
+      "body": "Tresorium mencocokkan penjualan dengan lot pembelian tertua (FIFO) serta mengonversi hasil penjualan dan biaya ke PLN menggunakan kurs resmi NBP pada hari kerja sebelumnya (D-1)."
+    },
+    "dividends_wht": {
+      "title": "Periksa dividen luar negeri dan WHT",
+      "body": "Pastikan setiap dividen luar negeri mencatat jumlah bruto dan pajak dipotong (WHT) dalam mata uang pembayaran agar selisih pajak Polandia yang tersisa terhitung tepat."
+    },
+    "exclusions": {
+      "title": "Pastikan pengecualian IKE, IKZE, PPK, dan OIPE",
+      "body": "Skema pensiun Polandia bebas pajak dikecualikan otomatis dari PIT-38. Periksa penetapan portofolio agar setiap rekening terklasifikasi benar."
+    },
+    "reconcile": {
+      "title": "Cocokkan dengan PIT-8C dan laporan broker",
+      "body": "Selalu cocokkan total draf dengan formulir PIT-8C resmi atau laporan tahunan broker sebelum menyerahkan laporan pajak resmi Anda."
+    }
+  },
+  "copyBoxes": {
+    "pit38_checklist": {
+      "label": "Daftar periksa sebelum melapor",
+      "content": "1. Tahun pajak cocok dengan aturan laporan yang diterapkan\n2. Seluruh transaksi beli dan jual tercatat tanpa celah\n3. Kurs valas NBP D-1 lengkap untuk mata uang asing\n4. Dividen luar negeri menyertakan pajak WHT yang dipotong\n5. Sudah dicocokkan dengan PIT-8C / laporan tahunan broker"
+    }
+  },
+  "conditionalWarnings": {
+    "draft_only": {
+      "title": "Hanya draf kerja — bukan pelaporan resmi",
+      "body": "Tresorium menyusun ringkasan bantu kerja, bukan pelaporan pajak resmi atau nasihat pajak. Selalu verifikasi angka terhadap PIT-8C atau konsultan pajak berkualifikasi sebelum melapor."
+    },
+    "rules_mismatch": {
+      "title": "Ketidakcocokan aturan tahun pajak",
+      "body": "Tahun pajak yang dipilih tidak cocok dengan paket aturan terverifikasi untuk tahun tersebut — periksa ulang tarif dan ambang resmi secara manual."
+    },
+    "incomplete": {
+      "title": "Data atau kurs valas NBP tidak lengkap",
+      "body": "Satu atau lebih transaksi belum memiliki cuplikan kurs valas atau lot pembelian. Lengkapi transaksi yang kurang di Investasi atau segarkan kurs NBP gratis."
+    }
+  },
+  "caveat": "PIT-38 berlaku khusus untuk residensi pajak Polandia (PL) dan bergantung pada kelengkapan catatan perdagangan serta dividen.",
+  "primaryCtaLabel": "Ke status laporan PIT-38",
+  "keywords": [
+    "pit-38",
+    "pit38",
+    "pajak",
+    "fifo",
+    "nbp",
+    "dividen",
+    "wht",
+    "pit-8c"
+  ]
+}

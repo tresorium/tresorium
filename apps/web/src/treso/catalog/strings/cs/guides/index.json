@@ -1,0 +1,260 @@
+{
+  "csv-import": {
+    "title": "Bezpečný import bankovního výpisu CSV",
+    "badge": "Lokálně bez AI · Náhled před uložením",
+    "summary": "Importujte bankovní transakce bez rizika duplicit. Tresorium nejprve sestaví úplný náhled, zkontroluje data a částky a zvýrazní konflikty dříve, než se cokoli dotkne účetní knihy.",
+    "keywords": [
+      "csv",
+      "import",
+      "výpis",
+      "banka",
+      "duplicity",
+      "konflikty",
+      "mapování",
+      "sloupce"
+    ]
+  },
+  "inbox-automation": {
+    "title": "Automatizace Finanční schránky z telefonu",
+    "badge": "Lokálně bez AI · Jen alias + token",
+    "summary": "Přeposílejte platební oznámení z Androidu nebo iOS přímo do kontrolní fronty Finanční schránky v Tresorium. Příchozí události před zápisem do účetní knihy čekají na vaše schválení.",
+    "keywords": [
+      "finanční schránka",
+      "macrodroid",
+      "tasker",
+      "apple shortcuts",
+      "zkratky",
+      "alias",
+      "telefon",
+      "automatizace",
+      "token"
+    ]
+  },
+  "tax-pit38": {
+    "title": "Pracovní daňový podklad PIT-38 (Polsko)",
+    "badge": "Polsko (PL) · Pouze pracovní návrh",
+    "summary": "Podívejte se, jak Tresorium páruje uzavřené dávky metodou FIFO, přepočítává měny kurzy NBP D-1 a upozorňuje na mezery před podáním oficiálního přiznání.",
+    "keywords": [
+      "pit-38",
+      "pit38",
+      "daně",
+      "fifo",
+      "nbp",
+      "dividendy",
+      "wht",
+      "pit-8c"
+    ]
+  },
+  "tax-oki": {
+    "title": "Roční souhrn OKI (Polsko)",
+    "badge": "Polsko (PL) · Pouze soukromý rozsah",
+    "summary": "Pochopte pět stavů výpočtu OKI, proč záleží na denních oceněních a jak odsouhlasit odhad Tresorium oproti oficiálnímu ročnímu výpisu vaší instituce.",
+    "keywords": [
+      "oki",
+      "daně",
+      "roční",
+      "simulace",
+      "předběžné",
+      "odhad",
+      "konečné",
+      "ocenění"
+    ]
+  },
+  "receipt-lifecycle": {
+    "title": "Životní cyklus účtenek a faktur: sken, propojení, záruka",
+    "badge": "Lokálně bez AI · Šifrovaný archiv",
+    "summary": "Sledujte cestu dokladu od pořízení fotografie či PDF přes bezpečné začernění a kontrolu polí až po propojení s bankovní transakcí a hlídání záruky.",
+    "keywords": [
+      "účtenka",
+      "faktura",
+      "archiv",
+      "sken",
+      "začernění",
+      "záruka",
+      "pdf",
+      "propojení"
+    ]
+  },
+  "family-allowances": {
+    "title": "Rodinné kapesné a dětské pokladničky",
+    "badge": "Spravují opatrovníci · Bez dětských účtů",
+    "summary": "Nastavte pravidelné kapesné, procentní rozdělení pokladniček (utrácení, spoření, darování) a přehlednou evidenci bez nutnosti zakládat dětem přihlašovací účty.",
+    "keywords": [
+      "kapesné",
+      "pokladničky",
+      "děti",
+      "rodina",
+      "opatrovníci",
+      "historie",
+      "rozdělení"
+    ]
+  },
+  "household-privacy": {
+    "title": "Soukromí v domácnosti: Moje, Naše a Vše",
+    "badge": "Přísná izolace členů",
+    "summary": "Zjistěte přesně, kdo co vidí ve sdíleném prostoru domácnosti a jak koordinovat společné účty bez odkrývání soukromých financí.",
+    "keywords": [
+      "domácnost",
+      "rodina",
+      "moje",
+      "naše",
+      "vše",
+      "soukromí",
+      "viditelnost",
+      "role"
+    ]
+  },
+  "business-jdg": {
+    "title": "Podnikání (JDG): ZUS, PIT, VAT a náklady",
+    "badge": "Vyhrazený Podnikatelský prostor",
+    "summary": "Udržujte jasnou hranici mezi celkovou firemní hotovostí a skutečně volnými prostředky po odložení měsíčních rezerv na ZUS, PIT a VAT.",
+    "keywords": [
+      "podnikání",
+      "jdg",
+      "zus",
+      "pit",
+      "vat",
+      "rezervy",
+      "náklady",
+      "faktury",
+      "peněžní tok"
+    ]
+  },
+  "accountant-pack": {
+    "title": "Balíček pro účetní: standardní ZIP vs. šifrovaný .zip.age",
+    "badge": "Opětovné ověření · Bezpečné doručení",
+    "summary": "Exportujte kompletní měsíční balíček faktur a přehledů CSV/PDF a zvolte mezi obyčejným souborem ZIP a end-to-end šifrovaným .zip.age.",
+    "keywords": [
+      "účetní",
+      "balíček",
+      "zip",
+      "age",
+      "šifrování",
+      "faktury",
+      "ověření",
+      "export"
+    ]
+  },
+  "broker-file-import": {
+    "title": "Import historie od brokera (zásada pouze souborů)",
+    "badge": "Pouze soubory CSV/XLSX · Žádné API klíče brokerů",
+    "summary": "Importujte obchody s akciemi a ETF, dividendy a peněžní pohyby z výpisů brokera, aniž byste kdy sdíleli přihlašovací hesla nebo brokerské API klíče.",
+    "keywords": [
+      "broker",
+      "import",
+      "soubor",
+      "csv",
+      "xlsx",
+      "ibkr",
+      "xtb",
+      "trading 212",
+      "isin",
+      "mic",
+      "portfolio"
+    ]
+  },
+  "emergency-recovery": {
+    "title": "Nouzový trezor a offline obnova pomocí age",
+    "badge": "Offline šifrování .zip.age · Žádná hesla",
+    "summary": "Připravte pro své blízké šifrovanou mapu klíčových instrukcí pomocí šifrování veřejným klíčem age, kterou lze dešifrovat zcela offline bez serverů Tresorium.",
+    "keywords": [
+      "nouzový trezor",
+      "trezor",
+      "age",
+      "age-keygen",
+      "dešifrování",
+      "obnova",
+      "offline",
+      "záloha"
+    ]
+  },
+  "connection-enable-banking": {
+    "title": "Enable Banking (Otevřené bankovnictví PSD2)",
+    "badge": "Bezplatný osobní režim · Pouze pro čtení",
+    "summary": "Připojte své evropské bankovní účty v osobním Restricted Mode — Tresorium čte pouze zůstatky a historii bez jakýchkoli oprávnění k platbám.",
+    "keywords": [
+      "enable banking",
+      "psd2",
+      "otevřené bankovnictví",
+      "banka",
+      "callback",
+      "přesměrování",
+      "rsa",
+      "pem"
+    ]
+  },
+  "connection-coingecko": {
+    "title": "CoinGecko (Tržní kurzy kryptoměn)",
+    "badge": "Bezplatný tarif Demo po registraci nebo Pro",
+    "summary": "Obnovujte ceny kryptoměn automaticky pomocí vlastního klíče BYOK — i bez klíče můžete ceny kdykoli aktualizovat ručně nebo přes CSV v sekci Ocenění.",
+    "keywords": [
+      "coingecko",
+      "krypto",
+      "kryptoměny",
+      "bitcoin",
+      "eth",
+      "api",
+      "klíč",
+      "demo",
+      "pro"
+    ]
+  },
+  "connection-twelvedata": {
+    "title": "Twelve Data (Akcie a ETF)",
+    "badge": "Bezplatný tarif Basic hlavně pro americké burzy",
+    "summary": "Volitelný klíč pro obnovování kurzů akcií a ETF. U symbolů mimo váš tarif Tresorium nikdy ceny nehádá — aktualizujete je za pár vteřin v sekci Ocenění.",
+    "keywords": [
+      "twelvedata",
+      "twelve data",
+      "akcie",
+      "etf",
+      "burza",
+      "mic",
+      "kurzy"
+    ]
+  },
+  "connection-metalpriceapi": {
+    "title": "MetalpriceAPI (Drahé kovy)",
+    "badge": "Zlato NBP zdarma · Klíč volitelný",
+    "summary": "Fixing zlata NBP v PLN/g funguje zcela zdarma bez jakéhokoli API klíče. MetalpriceAPI přidejte tehdy, pokud chcete automatické kurzy stříbra, platiny, palladia nebo zlata v USD/EUR za trojskou unci.",
+    "keywords": [
+      "metalpriceapi",
+      "kovy",
+      "zlato",
+      "stříbro",
+      "platina",
+      "unce",
+      "nbp"
+    ]
+  },
+  "connection-ai": {
+    "title": "Volitelná AI (Vlastní klíč BYOK nebo lokální Ollama)",
+    "badge": "Ve výchozím nastavení vypnuto · Volitelné souhlasy",
+    "summary": "Celé Tresorium, lokální příkazy Treso i průvodci fungují bez AI. Pokud chcete konverzační analýzy nebo OCR účtenek, připojte vlastní klíč cloudového poskytovatele nebo lokální Ollama.",
+    "keywords": [
+      "ai",
+      "byok",
+      "ollama",
+      "claude",
+      "openai",
+      "gemini",
+      "souhlasy",
+      "chat"
+    ]
+  },
+  "backup-restore": {
+    "title": "Záloha pracovního prostoru a bezpečné obnovení",
+    "badge": "Lokálně bez AI · Nejprve zkušební náhled",
+    "summary": "Stáhněte kompletní přenosný archiv (CSV, JSON, přílohy a manifest SHA-256) nebo spusťte zkušební náhled obnovení a ověřte počty záznamů v každé tabulce dříve, než se cokoli zapíše.",
+    "keywords": [
+      "záloha",
+      "export",
+      "obnovení",
+      "zip",
+      "archiv",
+      "sha-256",
+      "manifest",
+      "obnova"
+    ]
+  }
+}

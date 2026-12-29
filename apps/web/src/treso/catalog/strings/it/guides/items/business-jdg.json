@@ -1,0 +1,60 @@
+{
+  "title": "Ditta individuale in Polonia (JDG): ZUS, PIT, VAT e costi",
+  "badge": "Spazio aziendale dedicato",
+  "summary": "Mantieni un confine chiaro tra la cassa aziendale totale e i fondi realmente disponibili dopo aver accantonato le riserve mensili per ZUS, PIT e VAT.",
+  "steps": {
+    "workspace_month": {
+      "title": "Verifica di essere in uno spazio Aziendale",
+      "body": "Gli strumenti aziendali operano rigorosamente in uno spazio Aziendale dedicato così fatture e riserve fiscali restano separate dai budget familiari."
+    },
+    "profile_or_manual": {
+      "title": "Configura il profilo fiscale o le riserve manuali",
+      "body": "Imposta regime fiscale, stato VAT e contributi predefiniti in Profilo — oppure inserisci manualmente gli obiettivi di riserva mensili."
+    },
+    "invoices_costs": {
+      "title": "Registra le fatture di vendita e conferma i costi",
+      "body": "Allega le fatture di acquisto nella scheda Costi e contrassegnale come confermate — le bozze non confermate restano evidenziate a parte."
+    },
+    "check_reserves": {
+      "title": "Controlla la liquidità libera dopo le riserve fiscali",
+      "body": "La vista Riserve sottrae gli importi pendenti di ZUS, PIT e VAT dalla cassa aziendale per mostrare ciò che è davvero disponibile."
+    },
+    "record_payment": {
+      "title": "Segna i versamenti fiscali pagati ed esporta per il commercialista",
+      "body": "Una volta inviati i bonifici, segna le riserve come pagate e genera il pacchetto mensile nella scheda Per commercialista."
+    }
+  },
+  "copyBoxes": {
+    "jdg_checklist": {
+      "label": "Ritmo mensile dell'attività",
+      "content": "1. Registrare tutte le fatture di ricavi e acquisti del mese\n2. Confermare le fatture nella scheda Costi\n3. Verificare riserve ZUS / PIT / VAT e liquidità libera\n4. Segnare i versamenti di legge pagati\n5. Esportare il Pacchetto commercialista"
+    }
+  },
+  "conditionalWarnings": {
+    "workspace_required": {
+      "title": "È richiesto uno spazio Aziendale dedicato",
+      "body": "Al momento ti trovi in uno spazio personale o familiare. Passa a uno spazio Aziendale o creane uno per usare gli strumenti JDG."
+    },
+    "unpaid_reserves": {
+      "title": "Hai riserve ZUS / PIT / VAT non ancora pagate",
+      "body": "Tieni separati i fondi accantonati per le imposte prima di trasferire l'utile eccedente sul tuo conto personale."
+    },
+    "unconfirmed_invoices": {
+      "title": "Alcune fatture attendono conferma",
+      "body": "Conferma le fatture d'acquisto in sospeso nella scheda Costi prima di generare il pacchetto mensile per il commercialista."
+    }
+  },
+  "caveat": "Le stime delle riserve aiutano a proteggere la liquidità — le dichiarazioni ufficiali vanno sempre verificate dal tuo commercialista.",
+  "primaryCtaLabel": "Vai alle riserve aziendali",
+  "keywords": [
+    "azienda",
+    "jdg",
+    "zus",
+    "pit",
+    "vat",
+    "riserve",
+    "costi",
+    "fatture",
+    "liquidità"
+  ]
+}

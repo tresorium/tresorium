@@ -1,0 +1,256 @@
+{
+  "description": "M3v2-14 Polish OKI same-day deposit/withdrawal correction and dual-denominator fixtures (amounts as canonical minor-unit integer strings)",
+  "portfolioId": "11111111-1111-4111-8111-111111111111",
+  "otherPortfolioId": "22222222-2222-4222-8222-222222222222",
+  "taxpayerId": "33333333-3333-4333-8333-333333333333",
+  "scenarios": {
+    "sameDayWeight3To1": {
+      "year": 2027,
+      "account": {
+        "portfolioId": "11111111-1111-4111-8111-111111111111",
+        "taxpayerId": "33333333-3333-4333-8333-333333333333",
+        "opened": "2027-06-15",
+        "closed": "2027-06-15",
+        "fundException": false
+      },
+      "days": [
+        {
+          "portfolioId": "11111111-1111-4111-8111-111111111111",
+          "day": "2027-06-15",
+          "group": "savings",
+          "minor": "150000",
+          "sourceDay": "2027-06-15",
+          "missing": []
+        },
+        {
+          "portfolioId": "11111111-1111-4111-8111-111111111111",
+          "day": "2027-06-15",
+          "group": "investment",
+          "minor": "50000",
+          "sourceDay": "2027-06-15",
+          "missing": []
+        },
+        {
+          "portfolioId": "11111111-1111-4111-8111-111111111111",
+          "day": "2027-06-15",
+          "group": "non_exempt",
+          "minor": "0",
+          "sourceDay": "2027-06-15",
+          "missing": []
+        }
+      ],
+      "flows": [
+        {
+          "day": "2027-06-15",
+          "deposit": "400000",
+          "withdrawal": "300000"
+        },
+        {
+          "day": "2027-06-15",
+          "deposit": "600000",
+          "withdrawal": "500000"
+        }
+      ],
+      "expected": {
+        "correction": "800000",
+        "allocated": {
+          "savings": { "n": "600000", "d": "1" },
+          "investment": { "n": "200000", "d": "1" },
+          "non_exempt": { "n": "0", "d": "1" }
+        },
+        "held": {
+          "savings": { "n": "750000", "d": "1" },
+          "investment": { "n": "250000", "d": "1" },
+          "non_exempt": { "n": "0", "d": "1" }
+        },
+        "annual": {
+          "savings": { "n": "150000", "d": "73" },
+          "investment": { "n": "50000", "d": "73" },
+          "non_exempt": { "n": "0", "d": "1" }
+        },
+        "warning": true,
+        "complete": true
+      }
+    },
+    "sameDayFractionalWeight1To2": {
+      "year": 2027,
+      "account": {
+        "portfolioId": "11111111-1111-4111-8111-111111111111",
+        "taxpayerId": "33333333-3333-4333-8333-333333333333",
+        "opened": "2027-06-15",
+        "closed": "2027-06-15",
+        "fundException": false
+      },
+      "days": [
+        {
+          "portfolioId": "11111111-1111-4111-8111-111111111111",
+          "day": "2027-06-15",
+          "group": "savings",
+          "minor": "100000",
+          "sourceDay": "2027-06-15",
+          "missing": []
+        },
+        {
+          "portfolioId": "11111111-1111-4111-8111-111111111111",
+          "day": "2027-06-15",
+          "group": "investment",
+          "minor": "200000",
+          "sourceDay": "2027-06-15",
+          "missing": []
+        }
+      ],
+      "flows": [
+        {
+          "day": "2027-06-15",
+          "deposit": "100000",
+          "withdrawal": "100000"
+        }
+      ],
+      "expected": {
+        "correction": "100000",
+        "allocated": {
+          "savings": { "n": "100000", "d": "3" },
+          "investment": { "n": "200000", "d": "3" },
+          "non_exempt": { "n": "0", "d": "1" }
+        },
+        "held": {
+          "savings": { "n": "400000", "d": "3" },
+          "investment": { "n": "800000", "d": "3" },
+          "non_exempt": { "n": "0", "d": "1" }
+        },
+        "annual": {
+          "savings": { "n": "80000", "d": "219" },
+          "investment": { "n": "160000", "d": "219" },
+          "non_exempt": { "n": "0", "d": "1" }
+        }
+      }
+    },
+    "singleHeldDay2027": {
+      "year": 2027,
+      "account": {
+        "portfolioId": "11111111-1111-4111-8111-111111111111",
+        "taxpayerId": "33333333-3333-4333-8333-333333333333",
+        "opened": "2027-06-15",
+        "closed": "2027-06-15",
+        "fundException": false
+      },
+      "days": [
+        {
+          "portfolioId": "11111111-1111-4111-8111-111111111111",
+          "day": "2027-06-15",
+          "group": "savings",
+          "minor": "36500",
+          "sourceDay": "2027-06-15",
+          "missing": []
+        }
+      ],
+      "flows": [],
+      "expected": {
+        "annualSavings": { "n": "100", "d": "1" },
+        "heldSavings": { "n": "36500", "d": "1" },
+        "warning": true
+      }
+    },
+    "singleHeldDayLeap2028": {
+      "year": 2028,
+      "account": {
+        "portfolioId": "11111111-1111-4111-8111-111111111111",
+        "taxpayerId": "33333333-3333-4333-8333-333333333333",
+        "opened": "2028-02-29",
+        "closed": "2028-02-29",
+        "fundException": false
+      },
+      "days": [
+        {
+          "portfolioId": "11111111-1111-4111-8111-111111111111",
+          "day": "2028-02-29",
+          "group": "savings",
+          "minor": "36500",
+          "sourceDay": "2028-02-29",
+          "missing": []
+        }
+      ],
+      "flows": [],
+      "expected": {
+        "annualSavings": { "n": "18250", "d": "183" },
+        "heldSavings": { "n": "36500", "d": "1" },
+        "warning": true
+      }
+    },
+    "outageAndMissingDay": {
+      "year": 2027,
+      "account": {
+        "portfolioId": "11111111-1111-4111-8111-111111111111",
+        "taxpayerId": "33333333-3333-4333-8333-333333333333",
+        "opened": "2027-06-14",
+        "closed": "2027-06-17",
+        "fundException": false
+      },
+      "days": [
+        {
+          "portfolioId": "11111111-1111-4111-8111-111111111111",
+          "day": "2027-06-14",
+          "group": "investment",
+          "minor": "36500",
+          "sourceDay": "2027-06-14",
+          "missing": []
+        },
+        {
+          "portfolioId": "11111111-1111-4111-8111-111111111111",
+          "day": "2027-06-15",
+          "group": "investment",
+          "minor": null,
+          "sourceDay": null,
+          "missing": ["MISSING_MARKET_QUOTE:ETF"]
+        },
+        {
+          "portfolioId": "11111111-1111-4111-8111-111111111111",
+          "day": "2027-06-16",
+          "group": "investment",
+          "minor": "36500",
+          "sourceDay": "2027-06-16",
+          "missing": []
+        }
+      ],
+      "flows": [],
+      "expected": {
+        "annualInvestment": { "n": "200", "d": "1" },
+        "heldInvestment": { "n": "18250", "d": "1" },
+        "complete": false,
+        "warning": true
+      }
+    },
+    "reconcileZeroEod": {
+      "year": 2027,
+      "account": {
+        "portfolioId": "11111111-1111-4111-8111-111111111111",
+        "taxpayerId": "33333333-3333-4333-8333-333333333333",
+        "opened": "2027-06-15",
+        "closed": "2027-06-15",
+        "fundException": false
+      },
+      "days": [
+        {
+          "portfolioId": "11111111-1111-4111-8111-111111111111",
+          "day": "2027-06-15",
+          "group": "savings",
+          "minor": "0",
+          "sourceDay": "2027-06-15",
+          "missing": []
+        }
+      ],
+      "flows": [
+        {
+          "day": "2027-06-15",
+          "deposit": "500",
+          "withdrawal": "500"
+        }
+      ],
+      "expected": {
+        "value": null,
+        "complete": false,
+        "missingContains": "RECONCILE_INSTITUTION"
+      }
+    }
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "household": {
+    "title": "Gospodărie și spații de lucru",
+    "subtitle": "Comută între spații, creează un seif partajat de gospodărie, invită membri verificați cu linkuri unice valabile 48 de ore și gestionează rolurile cu invalidare instantanee a epocii.",
+    "errorTitle": "Nu s-au putut încărca spațiile gospodăriei",
+    "errorDescription": "Serverul nu a returnat apartenențele tale la spații. Încearcă din nou.",
+    "kinds": {
+      "personal": "Personal",
+      "household": "Gospodărie",
+      "business": "Afaceri"
+    },
+    "roles": {
+      "owner": "Proprietar",
+      "member": "Membru",
+      "viewer": "Vizualizator"
+    },
+    "disabledNotice": {
+      "title": "Modulul Gospodărie este dezactivat",
+      "description": "Activează modulul Gospodărie în Configurare spațiu pentru a invita membri sau a gestiona roluri. Comutarea spațiilor, acceptarea invitațiilor, exportul datelor și părăsirea voluntară rămân mereu disponibile.",
+      "openSetup": "Deschide configurarea spațiului"
+    },
+    "workspaces": {
+      "title": "Spațiile tale de lucru",
+      "description": "Comutarea șterge imediat vizualizările financiare din memorie și reîncarcă strict în spațiul țintă.",
+      "createButton": "Gospodărie nouă",
+      "current": "Curent",
+      "switch": "Comută",
+      "switching": "Se comută…",
+      "isolationHint": "Fiecare spațiu aplică izolare independentă la nivel de rând în PostgreSQL. Înregistrările private rămân strict legate de proprietarul lor."
+    },
+    "createDialog": {
+      "title": "Creează spațiu de gospodărie",
+      "description": "Spațiile personale rămân private pentru un singur proprietar. Creează un spațiu dedicat de gospodărie pentru a colabora cu domenii partajate și private.",
+      "nameLabel": "Numele gospodăriei",
+      "namePlaceholder": "ex. Seiful familiei",
+      "currencyLabel": "Monedă de bază",
+      "countryLabel": "Țară",
+      "timezoneLabel": "Fus orar",
+      "nameRequired": "Introdu un nume de gospodărie (1–120 caractere).",
+      "submit": "Creează și comută",
+      "submitting": "Se creează…",
+      "createdToast": "S-a creat și s-a comutat la spațiul de gospodărie „{{name}}”."
+    },
+    "accept": {
+      "title": "Acceptă o invitație",
+      "description": "Lipește un link sau un jeton de invitație emis pentru adresa ta de e-mail verificată.",
+      "tokenLabel": "Link sau jeton de invitație",
+      "tokenPlaceholder": "Lipește linkul sau trs_inv_…",
+      "submit": "Acceptă invitația",
+      "submitting": "Se acceptă…",
+      "securityNote": "Invitațiile expiră după 48 de ore, funcționează strict o singură dată și necesită un e-mail verificat care să corespundă destinatarului invitat.",
+      "joinedToast": "Te-ai alăturat spațiului {{workspace}} ca {{role}}."
+    },
+    "members": {
+      "title": "Membrii spațiului de lucru",
+      "description": "Actualizările de rol și eliminările intră în vigoare imediat în toate sesiunile, jetoanele PAT și sarcinile din fundal.",
+      "count": "{{count}} activi",
+      "youBadge": "Tu",
+      "joinedOn": "Alăturat la {{date}}",
+      "roleSelectAria": "Schimbă rolul pentru {{member}}",
+      "remove": "Elimină",
+      "roleUpdatedToast": "Rolul membrului a fost actualizat și epoca a fost incrementată.",
+      "memberRemovedToast": "Membrul a fost eliminat și accesul la spațiu a fost revocat.",
+      "privateDataGuarantee": "Eliminarea sau retrogradarea unui membru nu șterge și nu transferă niciodată înregistrările sale private sau cheile sale private de criptare către niciun proprietar."
+    },
+    "invites": {
+      "title": "Invitații",
+      "description": "Doar proprietarii spațiului pot emite invitații. În baza de date se stochează doar hash-ul SHA-256; distribuie manual linkul copiat.",
+      "personalOnlyTitle": "Spațiile personale nu pot invita membri",
+      "personalOnlyDescription": "Creează sau comută la un spațiu de gospodărie pentru a invita parteneri sau membri ai familiei cu domenii partajate și private.",
+      "emailLabel": "E-mail destinatar",
+      "emailPlaceholder": "partener@exemplu.ro",
+      "roleLabel": "Rol",
+      "createButton": "Creează link de invitație",
+      "creating": "Se creează…",
+      "generatedTitle": "Link de invitație de unică folosință pregătit pentru {{email}}",
+      "shownOnceHint": "Copiază și trimite acest link manual. Din motive de securitate, linkul complet este afișat o singură dată și expiră în 48 de ore.",
+      "linkInputAria": "Link de invitație generat",
+      "copyLink": "Copiază linkul",
+      "copied": "Copiat",
+      "expiresAt": "Expiră {{time}}",
+      "listTitle": "Istoric invitații",
+      "empty": "Încă nu au fost emise invitații pentru acest spațiu.",
+      "revoke": "Revocă",
+      "statuses": {
+        "pending": "În așteptare",
+        "accepted": "Acceptată",
+        "revoked": "Revocată",
+        "expired": "Expirată"
+      },
+      "headerInviteCta": "Invite household member"
+    },
+    "removeDialog": {
+      "title": "Elimină membrul spațiului",
+      "description": "Revoci imediat accesul lui {{member}} la acest spațiu? Epoca sa activă, jetoanele spațiului, invitațiile în așteptare și sarcinile în coadă se vor opri imediat.",
+      "privacyNote": "Conturile sale private, tranzacțiile private și cheia DEK a domeniului său privat rămân neatinse și inaccesibile celorlalți membri.",
+      "confirm": "Elimină membrul"
+    },
+    "leave": {
+      "button": "Părăsește spațiul"
+    },
+    "leaveDialog": {
+      "title": "Părăsește acest spațiu de lucru",
+      "description": "Înainte de a părăsi {{workspace}}, poți descărca un export ZIP portabil complet al tuturor înregistrărilor partajate plus propriile tale înregistrări private.",
+      "exportTitle": "Exportă mai întâi datele (recomandat)",
+      "exportDescription": "Descarcă arhiva ta cu CSV UTF-8, JSON fără pierderi și manifest SHA-256 înainte ca apartenența ta să fie revocată.",
+      "exportButton": "Descarcă export (.zip)",
+      "exporting": "Se pregătește arhiva…",
+      "openExportPage": "Deschide exportul complet",
+      "exportSuccess": "S-a descărcat {{filename}} ({{size}}).",
+      "exportError": "Nu s-a putut descărca arhiva. Poți reîncerca sau deschide pagina completă Export.",
+      "soleOwnerWarning": "Ești ultimul proprietar activ al acestui spațiu. Promovează alt membru ca Proprietar înainte de a pleca.",
+      "confirm": "Părăsește spațiul",
+      "leaving": "Se părăsește…",
+      "leftToast": "Ai părăsit spațiul și ai revenit la spațiul tău implicit."
+    },
+    "errors": {
+      "personalWorkspaceForbidden": "Spațiile personale nu pot invita membri suplimentari. Creează în schimb un spațiu de gospodărie.",
+      "moduleDisabled": "Activează modulul Gospodărie în Configurare spațiu înainte de a invita membri sau a schimba roluri.",
+      "forbidden": "Nu ai permisiunea de a efectua această acțiune.",
+      "lastOwnerRequired": "Fiecare spațiu trebuie să păstreze cel puțin un proprietar activ. Promovează mai întâi alt proprietar.",
+      "alreadyMember": "Ești deja membru activ al acestui spațiu. Schimbările de rol trebuie făcute de un proprietar din lista de membri.",
+      "emailNotVerified": "Verifică-ți adresa de e-mail înainte de a accepta o invitație.",
+      "emailMismatch": "Această invitație a fost emisă pentru o altă adresă de e-mail.",
+      "inviteExpired": "Această invitație a expirat (valabilitate 48 de ore).",
+      "inviteRevoked": "Această invitație a fost revocată.",
+      "inviteAlreadyUsed": "Această invitație a fost deja acceptată.",
+      "invalidInvite": "Jeton sau link de invitație invalid.",
+      "invalidEmail": "Introdu o adresă de e-mail validă pentru destinatar.",
+      "memberLimitReached": "S-a atins limita de membri a spațiului de lucru.",
+      "generic": "Acțiunea a eșuat. Verifică detaliile și încearcă din nou."
+    },
+    "privacy": {
+      "title": "How family privacy works",
+      "technicalDetails": "Technical security details",
+      "technicalBody": "Each workspace enforces independent PostgreSQL row-level security (RLS) with per-user private encryption keys (DEK) and immediate epoch invalidation on role changes."
+    },
+    "roleConfirmDialog": {
+      "title": "Confirm role change",
+      "description": "Change {{member}}'s role to {{role}}? Owners can manage invitations, shared settings, and member roles.",
+      "confirm": "Update role"
+    }
+  },
+  "settlements": {
+    "title": "Decontări pe element individual",
+    "subtitle": "Partajează cu membrii gospodăriei un instantaneu minimal al unei achiziții private (etichetă, dată, sumă, ID izolat) fără a expune tranzacții învecinate, solduri private sau ID-uri private. Nu este niciodată dublat în solduri sau flux de numerar.",
+    "isolationBadge": "Vizualizare separată · Zero impact pe sold",
+    "refresh": "Actualizează",
+    "errorTitle": "Nu s-au putut încărca decontările",
+    "errorDescription": "Serverul nu a returnat instantaneele partajate de decontare. Încearcă din nou.",
+    "disabledNotice": {
+      "title": "Modulul Gospodărie este dezactivat",
+      "description": "Activează modulul Gospodărie în Configurare spațiu pentru a partaja elemente noi sau a republica modificări. Vizualizarea și revocarea instantaneelor partajate anterior rămân mereu disponibile.",
+      "openSetup": "Deschide configurarea spațiului"
+    },
+    "shareForm": {
+      "title": "Partajează o achiziție privată",
+      "description": "Alege o singură tranzacție privată pentru a previzualiza proiecția sa exactă partajată cu 4 câmpuri înainte de publicare.",
+      "transactionLabel": "Tranzacție privată",
+      "transactionPlaceholder": "Selectează o achiziție privată…",
+      "noPrivateTransactions": "Nu există tranzacții private nepartajate disponibile",
+      "labelOverride": "Etichetă partajată (opțional)",
+      "labelPlaceholder": "Implicit: beneficiar și titlu",
+      "receiptLabel": "Atașează copie bon",
+      "receiptOffBadge": "Oprit implicit",
+      "receiptUnavailableHint": "Partajarea atașamentelor de bon este oprită implicit și se va debloca odată cu stocarea criptată a documentelor (M2-12).",
+      "privacyGuarantee": "Maparea sursei rămâne strict în domeniul tău privat; ceilalți membri nu văd niciodată elemente învecinate sau soldurile conturilor.",
+      "personalLoanShareHint": "Porțiunile confirmate ale împrumuturilor personale sau cererilor de cheltuieli partajate pot fi publicate selectiv și din Împrumuturi personale, fără a expune pseudonime locale sau istoricul privat de decontări.",
+      "previewButton": "Previzualizează instantaneul",
+      "previewing": "Se pregătește previzualizarea…",
+      "selectRequired": "Selectează mai întâi o tranzacție privată pentru previzualizare.",
+      "publishedToast": "Instantaneul partajat de decontare a fost publicat cu un ID izolat."
+    },
+    "previewDialog": {
+      "title": "Previzualizează instantaneul minimal partajat",
+      "description": "Membrii gospodăriei vor vedea DOAR cele 4 câmpuri de mai jos — nimic altceva din contul tău privat.",
+      "fieldLabel": "Etichetă",
+      "fieldDay": "Dată",
+      "fieldAmount": "Sumă",
+      "fieldId": "ID instantaneu",
+      "newIdAssigned": "UUID izolat complet nou atribuit la publicare",
+      "receiptOffNote": "Atașarea bonului este dezactivată (oprită implicit până la M2-12).",
+      "noAutoSyncNote": "Editarea tranzacției private originale nu va actualiza automat acest instantaneu; trebuie să îl republici explicit.",
+      "downloadedCopyCaveat": "Poți revoca acest instantaneu oricând, dar copiile deja descărcate sau salvate în altă parte nu pot fi retrase.",
+      "confirmPublish": "Publică instantaneul",
+      "publishing": "Se publică…"
+    },
+    "republishDialog": {
+      "title": "Previzualizează instantaneul partajat actualizat",
+      "description": "Verifică exact cele 4 câmpuri pe care le vor vedea membrii gospodăriei înainte de a publica actualizarea. Etichetele personalizate redactate sunt păstrate dacă nu le editezi aici.",
+      "labelInputLabel": "Etichetă partajată",
+      "keepCurrentLabel": "Păstrează eticheta partajată curentă",
+      "labelRequired": "Introdu o etichetă partajată (1–240 caractere) înainte de republicare.",
+      "customLabelPreservedNote": "Etichetele personalizate explicite rămân redactate și nu sunt suprascrise niciodată cu beneficiarul sau titlul tău privat, decât dacă alegi să le schimbi.",
+      "confirmRepublish": "Confirmă și republică"
+    },
+    "list": {
+      "title": "Instantanee partajate de decontare",
+      "description": "Elemente minimale de decontare ale gospodăriei stocate separat de conturi, bugete și rapoarte de flux de numerar.",
+      "count": "{{count}} partajate",
+      "emptyTitle": "Încă nu există decontări partajate",
+      "emptyDescription": "Partajează mai sus o achiziție privată pentru a deconta o cheltuială comună fără a expune restul registrului tău privat.",
+      "sharedByYou": "Partajat de tine",
+      "outdatedBadge": "Original editat",
+      "sourceVoidedBadge": "Original anulat",
+      "snapshotId": "ID {{id}}…",
+      "republish": "Republică",
+      "republishing": "Se republică…",
+      "republishedToast": "Instantaneul partajat a fost actualizat din tranzacția ta privată.",
+      "revoke": "Revocă"
+    },
+    "revokeDialog": {
+      "title": "Revocă decontarea partajată",
+      "description": "Ștergi instantaneul partajat „{{label}}”, invalidezi imediat linkul de partajare și pui în coadă curățarea oricărei copii partajate?",
+      "downloadedCopyCaveat": "După revocare, copia partajată și linkul returnează imediat 404. Copiile deja descărcate sau salvate de destinatari nu pot fi retrase.",
+      "confirm": "Revocă instantaneul",
+      "revoking": "Se revocă…",
+      "revokedToast": "Instantaneul partajat a fost revocat și linkurile au fost invalidate."
+    },
+    "errors": {
+      "moduleDisabled": "Activează modulul Gospodărie în Configurare spațiu înainte de a partaja sau republica decontări.",
+      "receiptNotAvailable": "Partajarea atașamentelor de bon nu este disponibilă până la activarea stocării criptate a documentelor (M2-12).",
+      "alreadyShared": "Această tranzacție privată este deja partajată. Republică sau revocă instantaneul existent.",
+      "privateRequired": "Doar tranzacțiile private pot fi partajate ca instantaneu de decontare.",
+      "transactionVoided": "Tranzacțiile anulate nu pot fi partajate sau republicate.",
+      "forbidden": "Doar membrul care a partajat acest instantaneu îl poate modifica sau revoca.",
+      "notFound": "Acest instantaneu partajat de decontare nu mai există sau a fost deja revocat.",
+      "generic": "Acțiunea de decontare a eșuat. Încearcă din nou.",
+      "previewStale": "Tranzacția sursă s-a modificat de la generarea previzualizării. Previzualizarea a fost reîmprospătată — verifică noua sumă, dată și etichetă înainte de publicare."
+    }
+  }
+}

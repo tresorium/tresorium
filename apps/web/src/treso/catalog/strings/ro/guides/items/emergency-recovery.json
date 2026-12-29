@@ -1,0 +1,58 @@
+{
+  "title": "Seif de urgență și recuperare offline cu age",
+  "badge": "Criptare offline .zip.age · Fără parole",
+  "summary": "Pregătește o hartă criptată cu instrucțiuni esențiale pentru cei dragi folosind criptarea cu cheie publică age, decriptabilă complet offline fără serverele Tresorium.",
+  "steps": {
+    "add_instructions": {
+      "title": "Documentează conturi, contacte și locații (fără parole!)",
+      "body": "Notează la ce bănci, asigurători și consilieri se află activele tale și unde sunt păstrate actele pe hârtie — fără să treci parole sau PIN-uri."
+    },
+    "recipient_keygen": {
+      "title": "Persoana de încredere generează o pereche de chei age",
+      "body": "Rulează age-keygen offline pentru a genera o pereche de chei. Păstrează fișierul cheii private strict în afara Tresorium (de exemplu, într-un seif fizic)."
+    },
+    "verify_public_key": {
+      "title": "Lipește doar cheia publică (age1…) în Tresorium",
+      "body": "Adaugă la destinatarii Seifului de urgență exclusiv cheia publică care începe cu age1… — nu lipi niciodată cheia privată."
+    },
+    "export_bundle": {
+      "title": "Exportă pachetul criptat .zip.age",
+      "body": "Confirmă re-autentificarea, descarcă arhiva criptată .zip.age și înmâneaz-o persoanei de încredere sau păstreaz-o offline."
+    },
+    "offline_drill": {
+      "title": "Fă un exercițiu de decriptare offline",
+      "body": "La fiecare 6–12 luni testează decriptarea arhivei cu comanda de mai jos, ca să știi sigur că recuperarea funcționează fără probleme într-o situație de urgență."
+    }
+  },
+  "copyBoxes": {
+    "age_keygen_cmd": {
+      "label": "Generează o pereche de chei age (rulează local)",
+      "hint": "Păstrează emergency-recipient.key în siguranță offline. Lipește în Tresorium doar cheia publică afișată (age1…)."
+    },
+    "age_decrypt_cmd": {
+      "label": "Decriptează pachetul de recuperare offline",
+      "hint": "Funcționează complet offline, fără nicio dependență de serverele Tresorium."
+    }
+  },
+  "conditionalWarnings": {
+    "never_store_secrets": {
+      "title": "NU stoca niciodată aici chei private, PIN-uri sau fraze seed cripto",
+      "body": "Seiful de urgență este o hartă de instrucțiuni (ce există și pe cine să contacteze), nu un manager de parole. Nu introduce niciodată chei private age, parole bancare, coduri CVV sau fraze seed de 12/24 de cuvinte."
+    }
+  },
+  "externalLinks": {
+    "age_docs": "Documentația oficială de criptare age"
+  },
+  "caveat": "Revizuirea instrucțiunilor la fiecare 6–12 luni și testarea o dată a decriptării îți garantează că kitul de recuperare funcționează atunci când contează.",
+  "primaryCtaLabel": "Mergi la exportul pachetului de urgență",
+  "keywords": [
+    "urgență",
+    "seif",
+    "age",
+    "age-keygen",
+    "decriptare",
+    "recuperare",
+    "offline",
+    "backup"
+  ]
+}

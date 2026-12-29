@@ -1,0 +1,51 @@
+{
+  "title": "Muhasebeci Paketi: Standart ZIP ve Şifreli .zip.age",
+  "badge": "Yeniden kimlik doğrulama · Güvenli teslimat",
+  "summary": "Düz ZIP ile uçtan uca şifreli .zip.age arasında seçim yaparak eksiksiz aylık fatura ve CSV/PDF özet paketini dışa aktarın.",
+  "steps": {
+    "select_period": {
+      "title": "Fatura ayını veya çeyreğini seçin",
+      "body": "Teslim edilecek tam muhasebe dönemini belirleyin — Tresorium eşleşen faturaları ve özet defterleri otomatik olarak toplar."
+    },
+    "verify_invoices": {
+      "title": "Fatura eksiksizliğini ve toplamları doğrulayın",
+      "body": "Seçilen döneme ait tüm satış ve alış faturalarının doğru tarih ve tutarlarla eklendiğini kontrol edin."
+    },
+    "choose_encryption": {
+      "title": "Düz ZIP veya şifreli .zip.age seçin",
+      "body": "Dosyayı e-posta veya mesajlaşma yoluyla gönderirken muhasebecinizin age açık anahtarıyla şifrelenmiş .zip.age biçimini seçin. Düz ZIP'i yalnızca şifreli bir muhasebe portalına doğrudan yüklerken kullanın."
+    },
+    "reauthenticate": {
+      "title": "İndirmeden önce yeniden kimlik doğrulayın",
+      "body": "Paketi oluşturmak, kilidi açık oturumlarda işletme belgelerini korumak için yeni parola veya Passkey onayı gerektirir."
+    },
+    "deliver_safely": {
+      "title": "Güvenli bir kanal üzerinden teslim edin",
+      "body": "İndirilen arşivi muhasebecinize iletin ve anahtarları veya parolaları asla dosyayla aynı mesajda göndermeyin."
+    }
+  },
+  "copyBoxes": {
+    "accountant_checklist": {
+      "label": "ZIP ve .zip.age karşılaştırması",
+      "content": "• ZIP — yalnızca muhasebecinizin HTTPS portalına doğrudan yükleme için\n• .zip.age — alıcının age açık anahtarına uçtan uca şifreli (normal e-posta üzerinden bile güvenli)"
+    }
+  },
+  "conditionalWarnings": {
+    "zip_vs_age": {
+      "title": "Ne zaman ZIP, ne zaman şifreli .zip.age seçmeli?",
+      "body": "Standart ZIP şifresizdir — yalnızca güvenilir bir HTTPS muhasebe portalına yükleyin. E-posta ekleri için muhasebecinizin age açık anahtarıyla şifrelenmiş .zip.age biçimini seçin."
+    }
+  },
+  "caveat": "Paketler mevcut İşletme çalışma alanı kayıtlarından isteğe bağlı olarak üretilir — göndermeden önce özet toplamlarını kontrol edin.",
+  "primaryCtaLabel": "Paket dönemi seçicisine git",
+  "keywords": [
+    "muhasebeci",
+    "paket",
+    "zip",
+    "age",
+    "şifreleme",
+    "faturalar",
+    "yeniden doğrulama",
+    "dışa aktar"
+  ]
+}

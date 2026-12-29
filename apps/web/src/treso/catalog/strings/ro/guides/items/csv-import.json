@@ -1,0 +1,56 @@
+{
+  "title": "Import sigur al extraselor CSV",
+  "badge": "Local fără AI · Previzualizare înainte de salvare",
+  "summary": "Importă tranzacțiile bancare fără riscul duplicatelor. Tresorium construiește mai întâi o previzualizare completă, verifică datele și sumele și semnalează conflictele înainte ca ceva să atingă registrul.",
+  "steps": {
+    "select_file": {
+      "title": "Alege contul țintă și fișierul CSV",
+      "body": "Selectează exact contul dorit din domeniul ales (Ale mele sau Ale noastre) și încarcă extrasul CSV exportat din banca ta (UTF-8 sau Windows-1250)."
+    },
+    "mapping": {
+      "title": "Verifică maparea coloanelor și separatorul",
+      "body": "Confirmă că coloanele de dată, sumă, monedă și beneficiar corespund structurii extrasului tău. Vezi mai jos structura minimă de exemplu."
+    },
+    "preview": {
+      "title": "Rulează previzualizarea importului",
+      "body": "Apasă Previzualizare — nimic nu este scris încă în registru. Verifică rândurile noi, eventualele duplicate și orice rând cu erori de format."
+    },
+    "conflicts": {
+      "title": "Rezolvă conflictele și rândurile invalide",
+      "body": "Pentru fiecare duplicat semnalat alege Omite sau Importă oricum. Corectează datele sau sumele formatate greșit în fișier ori lasă rândurile invalide excluse."
+    },
+    "verify": {
+      "title": "Salvează lotul și verifică soldul",
+      "body": "După salvare, compară soldul rezultat cu extrasul bancar. Dacă lipsește istoricul mai vechi, setează un sold inițial pe ecranul Conturi."
+    }
+  },
+  "copyBoxes": {
+    "csv_sample": {
+      "label": "Structură CSV minimă de exemplu",
+      "hint": "Folosește acest antet dacă pregătești un tabel propriu înainte de încărcare.",
+      "content": "date,amount,currency,payee,title\n2026-12-10,-42.50,PLN,Brutărie,Pâine\n2026-12-11,4500.00,PLN,Angajator,Salariu"
+    }
+  },
+  "conditionalWarnings": {
+    "conflicts": {
+      "title": "Posibile duplicate detectate în previzualizare",
+      "body": "Unele rânduri corespund unor tranzacții deja prezente în registru. Verifică conflictele înainte de salvare ca cheltuielile să nu fie numărate de două ori."
+    },
+    "invalid_rows": {
+      "title": "Unele rânduri conțin erori de formatare",
+      "body": "Verifică separatorii zecimali, datele în format YYYY-MM-DD și monedele din rândurile evidențiate — înregistrările invalide nu sunt importate niciodată tacit."
+    }
+  },
+  "caveat": "Importul CSV nu modifică niciodată tranzacțiile existente fără aprobarea ta și scrie întotdeauna strict în domeniul contului selectat.",
+  "primaryCtaLabel": "Mergi la previzualizarea importului",
+  "keywords": [
+    "csv",
+    "import",
+    "extras",
+    "bancă",
+    "duplicate",
+    "conflicte",
+    "mapare",
+    "coloane"
+  ]
+}

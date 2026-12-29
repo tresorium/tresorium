@@ -1,0 +1,320 @@
+{
+  "capture": {
+    "title": "Kamera yakalama ve güvenli belge yükleme",
+    "subtitle": "Fiş fotoğrafı çekin veya JPEG, PNG, WebP ya da PDF yükleyin (en fazla 20 MiB). Görseller otomatik yönlendirilir ve EXIF, GPS ile kamera üst verileri temizlenerek WebP'ye dönüştürülür.",
+    "badgeExifStrip": "EXIF ve GPS temizlendi",
+    "badgeMaxSize": "Maks. 20 MiB · 30 MP",
+    "disabledTitle": "Fiş ve faturalar modülü kapalı",
+    "disabledDescription": "Fiş ve fatura çekmek veya yüklemek için Alan kurulumundan Fiş ve faturalar modülünü etkinleştirin.",
+    "enableModuleAction": "Alan kurulumunu aç",
+    "privacyWarning": {
+      "title": "Yüklemeden önce hassas verileri kontrol edin (otomatik OCR veya AI yok)",
+      "body": "OCR olmadan Tresorium, görsel pikselleri veya taranmış PDF'ler içindeki kart numaralarını (PAN), CVV/CVC kodlarını veya diğer hassas metinleri algılamayı garanti edemez. Yüklemeden önce aşağıdaki hassas alanları karartın ya da dosyayı iptal edin.",
+      "noAutoAi": "Açık isteğe bağlı onayınız olmadan belgeleri taramak veya incelemek için AI asla otomatik etkinleştirilmez."
+    },
+    "stage": {
+      "title": "Fotoğraf çek veya dosya seç",
+      "description": "Tek kareli JPEG, PNG, WebP veya güvenilmeyen PDF eki. SVG, hareketli WebP/APNG ve sahte dosya uzantıları engellenir.",
+      "emptyTitle": "Dosya seçilmedi",
+      "emptyHint": "Arka kameranızı kullanın veya 20 MiB'a kadar JPEG, PNG, WebP ya da PDF seçin. Yüklemeden önce görsellerdeki hassas alanların üzerine siyah sansür kutuları çizin.",
+      "ephemeralMemoryNote": "Önizlemeler yalnızca geçici RAM'de tutulur; iptal, yükleme, kapatma, alan değişikliği, çıkış veya çevrimdışı durumunda anında silinir."
+    },
+    "actions": {
+      "takePhoto": "Fotoğraf çek",
+      "chooseFile": "Dosya seç",
+      "discard": "Dosyayı at",
+      "verifyAndUpload": "Temizle ve doğrula",
+      "verifying": "Temizleniyor…",
+      "verifyAndUploadPrivate": "Özel olarak yükle",
+      "verifyAndUploadShared": "Paylaşımlı olarak yükle"
+    },
+    "redaction": {
+      "hint": "Yüklemeden önce kart numaralarını, adresleri veya kişisel bilgileri kalıcı olarak kapatmak için aşağıdaki görsel üzerinde siyah kutular çizin.",
+      "canvasAria": "Yükleme öncesi görsel sansürleme alanı",
+      "countBadge": "{{count}} sansür",
+      "undo": "Geri al",
+      "clear": "Temizle"
+    },
+    "pdf": {
+      "untrustedNotice": "Yalnızca indirilebilir güvenilmeyen ek: Tresorium PDF'leri asla satır içi işlemez, PDF betiklerini çalıştırmaz ve PDF'leri banka ekstresi olarak ayrıştırmaz. Hassas kart numaraları içeriyorsa dosyayı atın."
+    },
+    "metadata": {
+      "title": "Belge ayrıntıları",
+      "description": "Belge türünü ve isteğe bağlı fatura üst verilerini seçin. Kart sırları kesinlikle engellenir.",
+      "docTypeLabel": "Belge türü",
+      "scopeLabel": "Kapsam",
+      "notesLabel": "Notlar (isteğe bağlı)",
+      "notesPlaceholder": "Kısa açıklama (asla tam kart numarası veya CVV girmeyin)"
+    },
+    "docTypes": {
+      "receipt": "Fiş (hane)",
+      "invoice": "Fatura (B2B / VAT)",
+      "bill": "Fatura / Abonelik"
+    },
+    "scopes": {
+      "shared": "Ortak (hane)",
+      "private": "Özel (benim)",
+      "privateHint": "Yalnızca size görünür",
+      "sharedHint": "Hane üyelerine görünür"
+    },
+    "b2b": {
+      "heading": "İsteğe bağlı B2B / VAT alanları",
+      "hint": "Boş bırakılabilir sütunlarda saklanır; hane fişleri için boş bırakılır.",
+      "taxIdLabel": "Karşı taraf vergi no (NIP / VAT)",
+      "taxIdPlaceholder": "örn. PL5261040828",
+      "netLabel": "Net tutar ({{currency}})",
+      "vatLabel": "VAT tutarı ({{currency}})",
+      "vatRateLabel": "VAT oranı (%)"
+    },
+    "result": {
+      "title": "Belge temizlendi ve doğrulandı",
+      "mime": "Çıktı MIME",
+      "size": "Temizlenmiş boyut",
+      "dimensions": "Yönlendirilmiş boyutlar",
+      "exif": "Üst veri",
+      "exifStrippedYes": "EXIF / GPS / ICC temizlendi",
+      "pdfUntrusted": "Güvenilmeyen PDF (yalnızca indirme)",
+      "sha256": "SHA-256",
+      "memoryCleared": "Orijinal önizleme ve dosya arabelleği tarayıcı belleğinden silindi.",
+      "openDetails": "Fiş ayrıntılarını aç"
+    },
+    "errors": {
+      "noFile": "Önce bir dosya seçin veya fotoğraf çekin.",
+      "empty": "Seçilen dosya boş.",
+      "tooLarge": "Dosya 20 MiB maksimum boyut sınırını aşıyor.",
+      "unsupportedType": "Desteklenmeyen dosya türü. Yalnızca tek kareli JPEG, PNG, WebP ve PDF izin verilir (SVG ve GIF engellenir).",
+      "spoofedType": "Dosya uzantısı veya MIME türü, gerçek ikili dosya imzasıyla eşleşmiyor.",
+      "animatedNotAllowed": "Hareketli PNG (APNG) ve hareketli WebP görsellerine izin verilmez. Tek kareli bir görsel yükleyin.",
+      "pixelLimitExceeded": "Görsel 30 megapiksel (30 MP) güvenlik sınırını aşıyor.",
+      "decodeTimeout": "Görsel çözme işlemi güvenlik süre sınırını aştı.",
+      "decodeFailed": "Görsel güvenli şekilde çözülemedi; bozuk olabilir.",
+      "invalidPdf": "PDF dosyası bozuk veya eksik görünüyor.",
+      "cardSecretForbidden": "Dosya adlarında, vergi numaralarında ve notlarda tam kart numaraları (PAN), CVV/CVC ve PIN kesinlikle yasaktır.",
+      "invalidB2bAmount": "Para birimi hassasiyetine uygun geçerli bir tutar girin.",
+      "invalidVatRate": "0 ile %100 arasında geçerli bir VAT oranı girin (en fazla 2 ondalık basamak).",
+      "moduleDisabled": "Önce Alan kurulumundan Fiş ve faturalar modülünü etkinleştirin.",
+      "forbidden": "Rolünüz veya belirteciniz fiş yükleme iznine sahip değil (write:receipts gerekir).",
+      "generic": "Belge doğrulaması başarısız oldu. Lütfen tekrar deneyin."
+    },
+    "privacyShortNote": "Sunucunuzda yerel olarak işlenir; EXIF/GPS verileri silinir."
+  },
+  "receipt": {
+    "untitled": "Adsız belge",
+    "subtitle": "Bu fişi veya faturayı işlenmiş işlemlerle eşleştirin, N:M bağlantı dağılımlarını düzenleyin ve hesap bakiyelerini yeniden düşmeden kategorilenmiş satır kalemlerine bölün.",
+    "backToCapture": "Taramaya dön",
+    "readOnlyBadge": "Salt okunur",
+    "moduleDisabledReadonly": "Fiş ve faturalar modülü şu anda kapalı. Mevcut belgeleri inceleyip indirebilirsiniz ancak düzenleme kilitlidir.",
+    "errorTitle": "Belge yüklenemedi",
+    "errorDescription": "Bu belge silinmiş veya erişiminiz olmayan bir kapsama ait olabilir.",
+    "actions": {
+      "download": "Doğrulanmış dosyayı indir",
+      "downloading": "Doğrulanıyor ve indiriliyor…",
+      "saveMetadata": "Üst verileri kaydet",
+      "runAiOcr": "AI OCR taslağı oluştur",
+      "runningAiOcr": "AI taslağı oluşturuluyor…",
+      "viewSuggestions": "AI önerileri",
+      "openAiSettings": "AI ve izinleri aç"
+    },
+    "metadata": {
+      "title": "Üst veriler ve garantiler",
+      "description": "İşyerini, tarihi, toplamı, garantileri ve notları düzenleyin. Tam metin arama dizini kaydetme anında güncellenir.",
+      "vendorLabel": "İşyeri / Satıcı",
+      "vendorPlaceholder": "örn. Market, Elektronik Mağazası",
+      "dateLabel": "Belge tarihi",
+      "totalLabel": "Belge toplamı",
+      "currencyLabel": "Para birimi",
+      "warrantyHeading": "Garanti ve yasal garanti tarihleri",
+      "warrantyUntilLabel": "Üretici garantisi bitişi",
+      "statutoryWarrantyLabel": "Yasal garanti bitişi"
+    },
+    "matching": {
+      "title": "İşlem eşleştirme ve bağlantılar",
+      "description": "Adaylar tarih yakınlığına göre sıralanan tam tutar ve para birimi eşleşmeleridir. Siz açıkça onaylamadıkça hiçbir şey bağlanmaz.",
+      "suggestionsHeading": "Sıralı eşleşme adayları",
+      "noAutoLinkBadge": "Otomatik bağlama yok",
+      "noCandidates": "Bu tutar ve para birimi için ±7 gün içinde eşleşen işlenmiş işlem bulunamadı.",
+      "unnamedTx": "Adsız işlem",
+      "sameDay": "Aynı gün",
+      "dayDistance": "±{{days}}g",
+      "remainingHint": "Tahsis edilmemiş: {{amount}}",
+      "confirmLink": "Bağlantıyı onayla",
+      "linkedBadge": "Bağlı",
+      "createNewTx": "Yeni işlem"
+    },
+    "createTx": {
+      "title": "Yeni gider işlemi oluştur ve bağla",
+      "expenseAmountLabel": "Gider tutarı",
+      "submit": "İşlemi kaydet ve bağla"
+    },
+    "links": {
+      "heading": "Bağlı işlemler (N:M tahsisli)",
+      "allocatedTotal": "Tahsis edilen: {{amount}}",
+      "empty": "Henüz bağlı işlem yok. Sıralı bir öneriyi onaylayın, mevcut bir işlem seçin veya yeni işlem oluşturun.",
+      "allocatedLabel": "Tahsis edilen tutar",
+      "remove": "Bağlantıyı kaldır",
+      "addExistingLabel": "Aynı kapsamdaki işlemi seç",
+      "addExistingPlaceholder": "Bağlanacak işlemi seçin…",
+      "addButton": "Bağlantı ekle",
+      "saveAtomic": "Bağlantıları atomik kaydet",
+      "noRedebitNote": "Bağlantıları düzenlemek veya değiştirmek tek bir atomik veritabanı işleminde çalışır ve hesap bakiyelerini asla değiştirmez."
+    },
+    "items": {
+      "title": "Manuel fiş kalemleri ve bölmeler",
+      "description": "Kalemleri, indirimleri ve kategorileri manuel girin. Bölme bağlı işleme uygulanmadan önce tam net toplam sıkı şekilde doğrulanır.",
+      "netSumBadge": "Kalemler net: {{amount}}",
+      "balancedBadge": "Tam eşleşme",
+      "mismatchBadge": "Fark: {{delta}}",
+      "empty": "Henüz satır kalemi yok. Kalem bazlı harcamaları, indirimleri ve kategori bölmelerini takip etmek için aşağıdan kalem ekleyin.",
+      "colLabel": "Kalem adı",
+      "labelPlaceholder": "örn. Organik ekmek",
+      "colQty": "Adet",
+      "colGross": "Brüt",
+      "colDiscount": "İndirim",
+      "notesPlaceholder": "İsteğe bağlı kalem notu",
+      "removeRow": "Kalemi kaldır",
+      "addRow": "Kalem ekle",
+      "saveItems": "Kalemleri kaydet",
+      "applySplits": "Kalemleri işlem bölmesine uygula",
+      "splitInvariantNote": "Fiş kalemlerini uygulamak, hesap bakiyelerini yeniden düşmeden veya değiştirmeden M1-11 split() ile işlem kategori bölmelerini günceller.",
+      "moreFields": "İndirim / varlık / notlar",
+      "hideMoreFields": "Ek alanları gizle"
+    },
+    "toasts": {
+      "metadataSaved": "Belge üst verileri ve arama dizini kaydedildi.",
+      "linksSaved": "İşlem bağlantıları atomik olarak güncellendi.",
+      "transactionCreated": "Yeni işlem kaydedildi ve bağlandı.",
+      "itemsSaved": "Fiş satır kalemleri kaydedildi.",
+      "splitsApplied": "Bağlı işleme {{count}} bölme satırı uygulandı.",
+      "aiDraftCreated": "AI OCR taslağı oluşturuldu — herhangi bir değişiklik kaydedilmeden önce AI önerileri bölümünde inceleyip onaylayın."
+    },
+    "errors": {
+      "itemsSumMismatch": "Fiş kalemleri toplamı belge veya bağlı işlem toplamıyla eşleşmiyor (422).",
+      "itemsEmpty": "Bölmeleri uygulamadan önce en az bir satır kalemi ekleyin.",
+      "notLinked": "Bölmeleri uygulamadan önce bu belgeyi işlenmiş bir işleme bağlayın.",
+      "multipleLinks": "Belge birden fazla işleme bağlı; fiş kalemi bölmelerini uygulamadan önce 1:1 tam bağlantı kullanın.",
+      "categoryRequired": "Bölmeleri uygulamadan önce her fiş satır kalemine bir kategori atayın.",
+      "exceedsTransaction": "Tahsis edilen bağlantılar işlemin toplam tutarını aşıyor.",
+      "exceedsDocument": "Tahsis edilen bağlantılar belgenin toplam tutarını aşıyor.",
+      "scopeMismatch": "Belge, hesap, kategori ve işlem tamamen aynı kapsama ait olmalıdır.",
+      "currencyMismatch": "Belge para birimi bağlı işlem veya hesap para birimiyle eşleşmelidir.",
+      "transferForbidden": "İç transfer işlemleri fiş veya faturalara bağlanamaz.",
+      "cardSecretForbidden": "Tam kart numaraları (PAN), CVV/CVC ve PIN kesinlikle yasaktır.",
+      "moduleDisabled": "Değişiklik yapmak için Alan kurulumundan Fiş ve faturalar modülünü etkinleştirin.",
+      "accountRequired": "Bu belgenin kapsamında etkin bir hesap seçin.",
+      "itemLabelRequired": "Her fiş satır kaleminin boş olmayan bir adı olmalıdır.",
+      "invalidAmount": "Para birimi hassasiyetine uygun geçerli bir ondalık tutar girin.",
+      "downloadFailed": "Şifreli belge doğrulanamadı ve indirilemedi.",
+      "forbidden": "Çalışma alanı rolünüz fişleri düzenlemeye izin vermiyor.",
+      "aiConsentRequired": "AI fiş OCR kapalı. Önce AI ve izinler ayarlarından fiş OCR onayını ve bir sağlayıcıyı etkinleştirin.",
+      "aiLocalUnavailable": "Yerel operatör AI motoru kullanılamıyor veya sıkı Responses OCR ile uyumlu değil.",
+      "aiExtractionInvalid": "AI yanıtı sıkı şema veya güvenlik doğrulamasından geçemedi. Hiçbir değişiklik kaydedilmedi.",
+      "itemInBasketError": "Bu fiş kalemi kişisel enflasyon sepetinizde kullanılıyor. Satırı silmeden önce sepetten çıkarın.",
+      "resourceInUse": "Bu fiş kalemi şu anda kullanımda olduğu için kaldırılamıyor.",
+      "generic": "İşlem başarısız oldu. Girdilerinizi kontrol edip tekrar deneyin."
+    },
+    "unsavedBadge": "Kaydedilmemiş değişiklikler",
+    "backToArchive": "Arşive dön",
+    "tabs": {
+      "summary": "Özet ve bağlantılar",
+      "items": "Kalemler ({{count}})",
+      "metadata": "Meta veriler ve garanti"
+    },
+    "summaryKpi": {
+      "total": "Belge toplamı",
+      "date": "Düzenleme tarihi",
+      "links": "Bağlı işlemler",
+      "items": "Kalem sayısı",
+      "unset": "Ayarlanmadı",
+      "itemsSum": "Kalem toplamı:"
+    },
+    "dirtyNavDialog": {
+      "title": "Kaydedilmemiş değişiklikler silinsin mi?",
+      "description": "Bu belgede kaydedilmemiş değişiklikler var. Şimdi ayrılırsanız kaydedilmemiş düzenlemeler kaybolur.",
+      "stay": "Sayfada kal",
+      "discard": "Sil ve ayrıl"
+    }
+  },
+  "archive": {
+    "title": "Belge arşivi ve garantiler",
+    "subtitle": "Görünür satıcılar, fiş kalemleri, notlar ve vergi numaraları genelinde tam metin arama. Özel belgeler ve sayıları diğer üyelere asla görünmez.",
+    "readOnlyBadge": "Salt okunur",
+    "moduleDisabledReadonly": "Fiş ve faturalar modülü şu anda kapalı. Mevcut belgeleri aramaya, incelemeye ve indirmeye devam edebilirsiniz ancak uyarı işlemleri kilitlidir.",
+    "enableModuleAction": "Alan kurulumunu aç",
+    "errorTitle": "Belge arşivi yüklenemedi",
+    "errorDescription": "Sunucu arşiv sonuçlarınızı döndürmedi. Tekrar deneyin.",
+    "actions": {
+      "captureNew": "Tara veya yükle",
+      "openDocument": "Ayrıntıları aç",
+      "download": "İndir"
+    },
+    "alerts": {
+      "title": "Garanti ve yasal garanti hatırlatmaları",
+      "description": "Üretici garantisi ve yasal garanti tarihleri için otomatik 30 günlük ve 7 günlük hatırlatmalar. Her bağlantı yetkili belge görünümünü açar.",
+      "checkNow": "Garanti uyarılarını kontrol et",
+      "showAcknowledged": "Onaylananları göster",
+      "hideAcknowledged": "Onaylananları gizle",
+      "loading": "Garanti uyarıları yükleniyor…",
+      "empty": "Bu görünümde etkin 30 günlük veya 7 günlük garanti hatırlatması yok.",
+      "windowBadge": "{{days}}g pencere",
+      "acknowledgedBadge": "Görüldü",
+      "acknowledge": "Onayla",
+      "acknowledgedToast": "Garanti hatırlatması onaylandı.",
+      "evaluatedToast": "Garanti hatırlatmaları yenilendi ({{count}} yeni).",
+      "compactEmptyTitle": "Yaklaşan garanti uyarısı yok",
+      "expandToggle": "Ayrıntıları göster",
+      "collapseToggle": "Gizle"
+    },
+    "warranty": {
+      "kind": {
+        "warranty": "Garanti",
+        "statutory": "Yasal garanti"
+      },
+      "today": "Bugün sona eriyor",
+      "inDays": "{{count}}g içinde",
+      "expiredDaysAgo": "{{count}}g önce doldu",
+      "warrantyDateBadge": "Garanti {{date}} ({{remaining}})",
+      "statutoryDateBadge": "Yasal {{date}} ({{remaining}})"
+    },
+    "search": {
+      "title": "Arşivde ara",
+      "description": "Yalnızca etkin kapsam görünümünüzde satıcı adları, manuel fiş kalemleri, notlar, dosya adları ve vergi numaralarında arayın.",
+      "label": "Belgelerde ara",
+      "placeholder": "Satıcı, kalem, not veya vergi no ara…",
+      "submit": "Ara",
+      "clear": "Temizle"
+    },
+    "filters": {
+      "docTypeLabel": "Belge türü",
+      "docTypeAll": "Tüm türler",
+      "warrantyLabel": "Garanti durumu",
+      "warrantyAll": "Tüm garanti durumları",
+      "warrantyActive": "Etkin ({{count}})",
+      "warrantyExpiring30": "30g içinde biten ({{count}})",
+      "warrantyExpiring7": "7g içinde biten ({{count}})",
+      "warrantyExpired": "Süresi dolan ({{count}})",
+      "fromLabel": "Belge başlangıç tarihi",
+      "toLabel": "Belge bitiş tarihi",
+      "reset": "Filtreleri sıfırla"
+    },
+    "results": {
+      "heading": "Belgeler ({{count}})",
+      "queryActive": "\"{{query}}\" ile eşleşen",
+      "emptyTitle": "Bu görünümde henüz belge yok",
+      "emptyDescription": "Aranabilir şifreli arşivinizi oluşturmaya başlamak için bir fiş veya fatura tarayın ya da yükleyin.",
+      "noMatchTitle": "Eşleşen belge yok",
+      "noMatchDescription": "Arama terimlerinizi, belge türünü, garanti filtresini veya tarih aralığını değiştirin.",
+      "dateLabel": "Tarih: {{date}}",
+      "taxIdLabel": "Vergi no: {{taxId}}",
+      "itemsCount": "{{count}} kalem",
+      "activeAlertsBadge": "{{count}} uyarı",
+      "limitNotice": "{{total}} belgeden ilk {{shown}} tanesi gösteriliyor. Arama veya tarih filtresini daraltın."
+    },
+    "errors": {
+      "invalidDateRange": "Bitiş tarihi başlangıç tarihine eşit veya ondan sonra olmalıdır.",
+      "moduleDisabled": "Garanti uyarılarını güncellemek için Alan kurulumundan Fiş ve faturalar modülünü etkinleştirin.",
+      "forbidden": "Çalışma alanı rolünüz garanti uyarılarını güncellemeye izin vermiyor.",
+      "downloadFailed": "Şifreli belge doğrulanamadı ve indirilemedi.",
+      "generic": "Arşiv işlemi başarısız oldu. Lütfen tekrar deneyin."
+    }
+  }
+}

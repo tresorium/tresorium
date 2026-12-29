@@ -1,0 +1,901 @@
+{
+  "crypto": {
+    "title": "Cryptosaldi",
+    "watchOnlyBadge": "Alleen-kijken",
+    "subtitle": "Publieke adresobservatie, handmatige posities, exchange-CSV-imports en saldoafstemming.",
+    "includeArchived": "Gearchiveerde tonen",
+    "disabledTitle": "Module Beleggingen uitgeschakeld",
+    "disabledDescription": "Schakel Beleggingen & vermogen in bij Werkruimte instellen om cryptosaldi te volgen.",
+    "enableModuleAction": "Werkruimte instellen openen",
+    "errorTitle": "Kan cryptogegevens niet laden",
+    "errorDescription": "Controleer je verbinding en probeer te vernieuwen.",
+    "securityNoticeTitle": "Alleen publieke adressen — plak nooit privésleutels of seed phrases",
+    "securityNoticeBody": "Het toevoegen van een publiek adres maakt dat adres bekend aan de ingestelde blockchain RPC-/Esplora-provider bij saldocontroles. Privésleutels (WIF, hex, xprv, Solana-keypairs), keystores en 12–24-woorden seed phrases worden strikt geweigerd.",
+    "actions": {
+      "addAddress": "Publiek adres toevoegen",
+      "addManual": "Handmatige positie toevoegen",
+      "importCsv": "Exchange-CSV importeren",
+      "refreshBalance": "Saldo vernieuwen",
+      "archive": "Archiveren",
+      "retry": "Opnieuw",
+      "cancel": "Annuleren",
+      "save": "Opslaan",
+      "updateValuations": "Waarderingen bijwerken",
+      "openConnections": "Databronnen"
+    },
+    "toasts": {
+      "addressAdded": "Alleen-kijken publiek adres opgeslagen.",
+      "balanceRefreshed": "Waargenomen saldomomentopname vastgelegd.",
+      "addressArchived": "Adres gearchiveerd; observatiehistorie behouden.",
+      "manualAdded": "Handmatige cryptopositie opgeslagen.",
+      "csvImported": "{{imported}} rijen geïmporteerd ({{duplicates}} duplicaten overgeslagen).",
+      "reconciled": "Afstemmingsbeslissing vastgelegd."
+    },
+    "addresses": {
+      "title": "Waargenomen publieke adressen",
+      "description": "Alleen-lezen native spotsaldi direct opgevraagd bij publieke blockchainnodes.",
+      "emptyTitle": "Nog geen alleen-kijken adressen",
+      "emptyDescription": "Voeg een publiek Bitcoin-, EVM- of Solana-adres toe na bevestiging van de providermelding.",
+      "archived": "Gearchiveerd",
+      "neverObserved": "Nog niet opgevraagd",
+      "observedAt": "Waargenomen {{time}}",
+      "historyCount": "Historie ({{count}})",
+      "showEmpty": "Watch-only adres toevoegen",
+      "hideEmpty": "Verbergen"
+    },
+    "manual": {
+      "title": "Handmatige posities & exchange-CSV",
+      "description": "Zelf geboekte posities apart gehouden van waargenomen node-opnamen.",
+      "emptyTitle": "Nog geen handmatige posities",
+      "emptyDescription": "Voeg een handmatig cryptokavel toe of importeer een exchange-CSV-afschrift.",
+      "costBasis": "Kostprijs",
+      "source": {
+        "manual": "Handmatig",
+        "exchange_csv": "Exchange-CSV"
+      }
+    },
+    "reconciliation": {
+      "title": "Saldoafstemming",
+      "description": "Handmatige grootboekposities en waargenomen chainsaldi wijken af zodra nieuwe overboekingen of netwerkkosten plaatsvinden.",
+      "conflictCount": "{{count}} conflict(en)",
+      "manualVsObserved": "Handmatig: {{manual}} {{symbol}} · Waargenomen: {{observed}} {{symbol}} · Verschil: {{delta}} {{symbol}}",
+      "preferObserved": "Waargenomen kiezen",
+      "preferManual": "Handmatig kiezen",
+      "status": {
+        "aligned": "Gelijk",
+        "conflict": "Conflict",
+        "resolved": "Opgelost",
+        "pending_observation": "Wacht op waarneming",
+        "manual_only": "Alleen handmatige invoer"
+      },
+      "manualOnlyDetail": "Geen on-chain adres gevolgd — handmatig saldo: {{manual}} {{symbol}}"
+    },
+    "prices": {
+      "title": "CoinGecko spot & historie",
+      "description": "Opgeslagen waarderingen voor je gevolgde activa.",
+      "points": "{{count}} koerspunt(en)",
+      "spotAt": "Genoteerd {{time}} · {{source}}",
+      "dayCol": "Dag",
+      "timestampCol": "Genoteerd op",
+      "priceCol": "Koers",
+      "noHistory": "Nog geen historische koerspunten.",
+      "stale": "Verouderde cache",
+      "entitlementMissing": "Koersvernieuwing vereist toegang",
+      "sources": {
+        "manual_entry": "Manual entry"
+      }
+    },
+    "addressDialog": {
+      "title": "Alleen-kijken publiek adres toevoegen",
+      "description": "Voer uitsluitend een publiek ontvangstadres in. Plak nooit sleutels of herstelzinnen.",
+      "secretWarning": "Beveiligingscontrole: WIF-sleutels, 64-hex privésleutels, xprv, keystores en 12–24-woorden seed phrases worden vóór elk RPC-verzoek geblokkeerd.",
+      "labelPlaceholder": "bijv. Hardware wallet cold BTC",
+      "addressPlaceholder": "bc1q…, 0x… of Solana-adres",
+      "disclosureCheckbox": "Ik begrijp dat het opvragen van dit saldo het publieke adres deelt met de externe RPC-/Esplora-provider.",
+      "fetchInitial": "Huidig on-chain saldo direct ophalen"
+    },
+    "manualDialog": {
+      "title": "Handmatige cryptopositie toevoegen",
+      "description": "Boek een positie zonder waargenomen RPC-opnamen te wijzigen."
+    },
+    "csvDialog": {
+      "title": "Exchange-CSV importeren",
+      "description": "Verwerk spotaankopen, verkopen, stortingen, opnamen en kosten deterministisch.",
+      "useTemplate": "Voorbeeld-CSV invullen"
+    },
+    "fields": {
+      "chain": "Netwerk",
+      "visibility": "Zichtbaarheid",
+      "label": "Label",
+      "address": "Publiek adres",
+      "symbol": "Activasymbool",
+      "tradeKind": "Richting",
+      "quantity": "Aantal",
+      "acquiredAt": "Tijdstempel",
+      "costBasis": "Kostprijs",
+      "currency": "Valuta",
+      "externalId": "Externe ID (optioneel)",
+      "notes": "Notities (optioneel)",
+      "csvText": "CSV-inhoud"
+    },
+    "errors": {
+      "secretForbidden": "Privésleutels, seed phrases en keystores zijn strikt verboden.",
+      "cardSecretForbidden": "Kaartgeheimen zijn verboden.",
+      "disclosureRequired": "Bevestig eerst de melding over het delen van het publieke adres met de RPC-/Esplora-provider.",
+      "invalidAddress": "Voer een geldig publiek adres in voor het gekozen netwerk.",
+      "unsupportedChain": "Niet-ondersteund blockchainnetwerk.",
+      "duplicateAddress": "Dit publieke adres is al geregistreerd in dit bereik.",
+      "chainMismatch": "De RPC-node meldde een andere chain-ID dan verwacht.",
+      "duplicateExternalId": "Er bestaat al een positie met deze externe ID.",
+      "coingeckoMismatch": "CoinGecko activa-ID moet overeenkomen met de native munt van het netwerk.",
+      "invalidCsv": "Kan exchange-CSV-rijen niet verwerken.",
+      "invalidQuantity": "Controleer aantal, prijs en datumformaat.",
+      "moduleDisabled": "Schakel eerst Beleggingen & vermogen in bij Werkruimte instellen.",
+      "forbidden": "Je werkruimterol staat deze actie niet toe.",
+      "generic": "Kan cryptoverzoek niet voltooien. Probeer het opnieuw."
+    },
+    "summary": {
+      "holdingsValue": "Waarde cryptobezit",
+      "observedValue": "Waarde gevolgde wallets",
+      "manualValue": "Waarde handmatige posities",
+      "observedAlso": "Gevolgde wallets: {{amount}}",
+      "noValuationYet": "Nog geen marktwaardering",
+      "valuedCount": "{{valued}} gewaardeerde positie(s)",
+      "positionsCount": "Gevolgde posities",
+      "positionsSub": "{{manual}} handmatig · {{addresses}} gevolgd",
+      "observedAlsoLabel": "Gevolgde wallets:",
+      "closedManualPositions": "Alle handmatige posities gesloten",
+      "partialValuation": "Gedeeltelijke waardering: {{valued}} van {{open}} open activa"
+    },
+    "chains": {
+      "other": "Other network"
+    },
+    "tradeKinds": {
+      "buy": "Buy",
+      "sell": "Sell",
+      "deposit": "Deposit",
+      "withdrawal": "Withdrawal",
+      "fee": "Fee"
+    }
+  },
+  "metals": {
+    "title": "Fysieke edelmetalen",
+    "subtitle": "Munten, baren, exact puur gewicht, terugkoopspread-waardering en officiële NBP-fixing.",
+    "refresh": "Koersen vernieuwen",
+    "refreshing": "Vernieuwen…",
+    "addLot": "Metaalkavel toevoegen",
+    "disabled": {
+      "title": "Beleggingen & vermogen staat uit",
+      "description": "Schakel Beleggingen & vermogen in bij Werkruimte instellen om fysiek goud, zilver, platina en palladium te volgen.",
+      "action": "Werkruimte instellen openen"
+    },
+    "controls": {
+      "unitLabel": "Weergave-eenheid",
+      "unitGrams": "Gram (g)",
+      "unitOunces": "Troy ounces (t oz)",
+      "currencyLabel": "Valuta",
+      "metalLabel": "Grafiekmetaal",
+      "includeArchived": "Gearchiveerde tonen"
+    },
+    "metalNames": {
+      "XAU": "Goud (XAU)",
+      "XAG": "Zilver (XAG)",
+      "XPT": "Platina (XPT)",
+      "XPD": "Palladium (XPD)"
+    },
+    "forms": {
+      "coin": "Munt",
+      "bar": "Baar",
+      "other": "Overig"
+    },
+    "visibility": {
+      "shared": "Gedeeld",
+      "private": "Privé"
+    },
+    "summary": {
+      "costLabel": "Aankoopkosten",
+      "spotLabel": "Spotwaarde",
+      "buybackLabel": "Terugkoopwaarde (na spread)",
+      "spreadCostLabel": "Handelaarsspreadkosten",
+      "spotGainLabel": "t.o.v. spot",
+      "buybackGainLabel": "t.o.v. terugkoop",
+      "lotsCount": "{{valued}} van {{total}} kavel(s) gewaardeerd",
+      "pureMassLabel": "Puur gewicht",
+      "fxOrQuoteMissing": "Wacht op koers of FX-koers",
+      "byMetalTitle": "Bezit per metaal"
+    },
+    "chart": {
+      "title": "Internationale spot & historie",
+      "description": "Weergave-eenheid ({{unit}}) en valuta ({{currency}}) rekenen alleen prijzen om; het opgeslagen pure gewicht verandert nooit.",
+      "spotNow": "Spot: {{price}}",
+      "delayedNotice": "Feedvertraging: ~{{seconds}} s ({{tier}} · {{source}})",
+      "delayLive": "Feedbron: {{tier}} · {{source}}",
+      "stale": "Verouderde cache",
+      "entitlementMissing": "Live vernieuwen vereist koerstoegang; toont gecachte of handmatige gegevens.",
+      "pollHint": "Automatische vernieuwing elke {{seconds}} s zolang tabblad actief is.",
+      "tradingViewNotice": "Interactieve grafiek aangedreven door TradingView Lightweight Charts™ (Apache-2.0, Copyright TradingView, Inc.).",
+      "tradingViewLinkLabel": "TradingView",
+      "noHistory": "Nog geen historische koerspunten gecacht voor het gekozen metaal.",
+      "tableCaption": "Toegankelijke prijshistorietabel passend bij de grafiekreeks",
+      "colDay": "Dag",
+      "colQuotedAt": "Genoteerd op",
+      "colPricePerUnit": "Prijs ({{currency}} / {{unit}})",
+      "colSource": "Bron",
+      "scopeLabel": "Bereik van koersreeks"
+    },
+    "nbp": {
+      "title": "Officiële NBP-goudreferentie (PLN/g)",
+      "badge": "goldPL:XAU · Fixing",
+      "description": "Aparte officiële Narodowy Bank Polski-fixing voor puur goud per gram (1000‰), nooit gemengd met internationale XAU-spotfeeds.",
+      "noQuote": "Nog geen officiële NBP-goudkoers gecacht.",
+      "rateLabel": "Officiële fixingkoers",
+      "effectiveDayLabel": "Ingangsdatum: {{day}}",
+      "separationNote": "Alleen ter referentie — internationale spotposities hierboven blijven op {{instrument}}.",
+      "colDay": "Ingangsdatum",
+      "colRate": "NBP-koers (PLN/g)"
+    },
+    "lots": {
+      "title": "Fysieke metaalkavels",
+      "description": "Exact rationeel brutogewicht, zuiverheid (‰) en puur gewicht onveranderlijk behouden bij wisseling van eenheid of valuta.",
+      "emptyTitle": "Nog geen metaalkavels geboekt",
+      "emptyDescription": "Voeg een munt, baar of ander fysiek edelmetaalkavel toe om puur gewicht en terugkoopwaarde te volgen.",
+      "viewerNotice": "Alleen-lezen toegang. Vraag een eigenaar of bewerker van de werkruimte om kavels toe te voegen of bij te werken.",
+      "pureLabel": "Puur gewicht",
+      "grossLabel": "Bruto × zuiverheid",
+      "spreadLabel": "Terugkoopspread",
+      "acquiredLabel": "Aangekocht",
+      "costLabel": "Kosten",
+      "spotLabel": "Spot",
+      "buybackLabel": "Terugkoop",
+      "archivedBadge": "Gearchiveerd",
+      "edit": "Bewerken",
+      "archive": "Archiveren",
+      "archiveConfirmTitle": "Metaalkavel archiveren?",
+      "archiveConfirmDescription": "Archiveren verwijdert {{name}} uit actieve totalen met behoud van het historische record.",
+      "archiveConfirmAction": "Kavel archiveren"
+    },
+    "dialog": {
+      "createTitle": "Fysiek metaalkavel toevoegen",
+      "createDescription": "Leg munt- of baargewicht, zuiverheid in promille (‰), aankoopkosten en terugkoopspread vast.",
+      "editTitle": "Metaalkavel bewerken",
+      "editDescription": "Werk geboekt gewicht, zuiverheid, aankoopkosten of handelaarsspread bij.",
+      "unitMassNote": "Puur gewicht wordt één keer als exact rationeel getal berekend uit brutogewicht en zuiverheid."
+    },
+    "fields": {
+      "visibility": "Zichtbaarheid",
+      "metalCode": "Metaal",
+      "form": "Vorm",
+      "name": "Kavelnaam",
+      "namePlaceholder": "bijv. Britannia 1 oz gouden munt",
+      "units": "Stuks",
+      "grossWeight": "Brutogewicht per stuk",
+      "grossUnit": "Invoereenheid gewicht",
+      "purityPerMille": "Zuiverheid (‰)",
+      "acquiredOn": "Aankoopdatum",
+      "costAmount": "Totale aankoopkosten",
+      "costCurrency": "Kostenvaluta",
+      "spreadPercent": "Terugkoopspread (%)",
+      "notes": "Notities (optioneel)"
+    },
+    "errors": {
+      "moduleDisabled": "Schakel eerst Beleggingen & vermogen in bij Werkruimte instellen.",
+      "forbidden": "Je werkruimterol staat het wijzigen van metaalkavels niet toe.",
+      "notFound": "Dit metaalkavel is niet gevonden in het actieve bereik.",
+      "cardSecretForbidden": "Kaartgeheimen zijn strikt verboden.",
+      "invalidLot": "Controleer gewicht, zuiverheid (0 < ‰ ≤ 1000), kosten en spread (0–100%).",
+      "generic": "Kan edelmetaalgegevens niet laden of bijwerken. Probeer het opnieuw."
+    },
+    "actions": {
+      "updateValuations": "Waarderingen bijwerken",
+      "openConnections": "Databronnen"
+    }
+  },
+  "property": {
+    "title": "Vastgoed, voertuigen & schulden",
+    "subtitle": "Waarderingen van vastgoed & voertuigen, exacte aflossingsschema's en schuldenplanning.",
+    "errorTitle": "Kan vastgoed- & schuldgegevens niet laden",
+    "moduleDisabledTitle": "Beleggingen & vermogen is uitgeschakeld",
+    "moduleDisabledDescription": "Schakel de module in bij Werkruimte instellen om vastgoed, leningen en aflossingsplannen te volgen.",
+    "openSetup": "Werkruimte instellen openen",
+    "refresh": "Vernieuwen",
+    "addProperty": "Activum toevoegen",
+    "editProperty": "Activum bewerken",
+    "propertyDialogDesc": "Volg aankoop, optionele verkoopopbrengst en activagegevens.",
+    "addAppraisal": "Taxatie",
+    "addLoan": "Lening toevoegen",
+    "editLoan": "Lening bewerken",
+    "loanDialogDesc": "Exacte rationale aflossing; wijzigingen in rente of modus herberekenen toekomstige termijnen.",
+    "recordPayment": "Betaling boeken",
+    "kpiAssets": "Waarde activa",
+    "kpiAssetsSub": "{{active}} actief · {{disposed}} afgestoten",
+    "kpiDebt": "Openstaande schuld",
+    "kpiDebtSub": "{{active}} actief · {{closed}} afgelost",
+    "kpiEquity": "Netto eigen waarde",
+    "fxMissingNote": "{{count}} post(en) missen valutakoers naar basisvaluta",
+    "assetsTitle": "Vastgoed & voertuigen",
+    "assetsDescription": "Aankoop-/verkoopdatums en periodieke taxatietijdlijn.",
+    "assetsEmptyTitle": "Nog geen panden of voertuigen",
+    "assetsEmptyDescription": "Voeg vastgoed of een voertuig toe om taxaties en gekoppelde schulden bij te houden.",
+    "disposedBadge": "Afgestoten {{day}}",
+    "acquiredMeta": "Aangekocht {{day}} · Kosten {{cost}}",
+    "proceedsMeta": "Opbrengst {{amount}}",
+    "gainLossLabel": "Resultaat {{amount}}",
+    "equityLabel": "Eigen waarde {{amount}}",
+    "appraisalTimelineTitle": "Taxatiehistorie",
+    "loansTitle": "Leningen & hypotheken",
+    "loansDescription": "Werkelijk geboekte aflossingen blijven strikt gescheiden van toekomstige prognoseschema's.",
+    "loansEmptyTitle": "Nog geen leningen geboekt",
+    "loansEmptyDescription": "Voeg een hypotheek, auto- of persoonlijke lening toe om termijnen en extra aflossingen te volgen.",
+    "closedBadge": "Afgelost",
+    "loanMeta": "{{rate}} p.j. · Termijn {{payment}} · {{remaining}}/{{term}} mnd resterend",
+    "principalMeta": "Oorspronkelijk {{amount}}",
+    "actualTab": "Werkelijk ({{count}})",
+    "forecastTab": "Prognose ({{months}} mnd)",
+    "actualSummary": "Betaald {{total}} (rente {{interest}})",
+    "forecastSummary": "Prognose resterende rente {{interest}}",
+    "actualEmpty": "Nog geen werkelijke termijnen geboekt.",
+    "forecastEmpty": "Geen resterende termijnen gepland.",
+    "plannerTitle": "Aflossingsplanner schulden",
+    "plannerDescription": "Vergelijk lawine vs. sneeuwbal met automatische doorrol van vrijgekomen termijnen.",
+    "extraMonthlyLabel": "Extra maandbudget ({{currency}})",
+    "simulate": "Simuleren",
+    "simulating": "Simuleren…",
+    "plannerEmpty": "Voeg een actieve lening met een positief saldo toe om aflossingsstrategieën te simuleren.",
+    "baselineCard": "Alleen minimaal",
+    "monthsCount": "{{months}} maanden",
+    "totalInterestLabel": "Rente {{amount}}",
+    "debtFreeDateLabel": "Schuldenvrij {{date}}",
+    "recommendedBadge": "Laagste rente",
+    "savedSummary": "Bespaar {{interest}} · {{months}} mnd sneller",
+    "visPrivate": "Privé",
+    "visShared": "Gedeeld",
+    "noneProperty": "Geen",
+    "colDate": "Datum",
+    "colMethod": "Methode",
+    "colValue": "Waarde",
+    "colNotes": "Notities",
+    "colOpening": "Begin",
+    "colPrincipal": "Aflossing",
+    "colInterest": "Rente",
+    "colExtra": "Extra",
+    "colTotal": "Totaal",
+    "colOutstanding": "Restschuld",
+    "colLoan": "Lening",
+    "colBalance": "Saldo",
+    "colRate": "Rente",
+    "colPayoffMonth": "Maand",
+    "colDebtFreeDate": "Schuldenvrij",
+    "assetKinds": {
+      "real_estate": "Vastgoed",
+      "vehicle": "Voertuig"
+    },
+    "methods": {
+      "manual": "Handmatig",
+      "appraisal": "Taxatie",
+      "market_index": "Marktindex",
+      "purchase": "Aankoop",
+      "disposal": "Verkoop"
+    },
+    "loanKinds": {
+      "mortgage": "Hypotheek",
+      "auto": "Auto",
+      "personal": "Persoonlijk",
+      "credit_card": "Creditcard",
+      "student": "Studielening",
+      "other": "Overig"
+    },
+    "modes": {
+      "shorten": "Looptijd verkorten",
+      "reduce": "Termijn verlagen"
+    },
+    "strategies": {
+      "avalanche": "Lawine (hoogste rente)",
+      "snowball": "Sneeuwbal (laagste saldo)"
+    },
+    "fields": {
+      "visibility": "Zichtbaarheid",
+      "currency": "Valuta",
+      "kind": "Type",
+      "name": "Naam",
+      "lender": "Kredietverstrekker (optioneel)",
+      "acquiredOn": "Aankoopdatum",
+      "acquisitionCost": "Aankoopkosten",
+      "disposedOn": "Verkoopdatum",
+      "disposalProceeds": "Verkoopopbrengst",
+      "notes": "Notities",
+      "prepaymentMode": "Effect extra aflossing",
+      "principal": "Hoofdsom",
+      "ratePct": "Jaarrente (%)",
+      "termMonths": "Looptijd (maanden)",
+      "remainingMonths": "Resterend (maanden)",
+      "linkedProperty": "Gekoppeld activum",
+      "startedOn": "Startdatum",
+      "extraPrepayment": "Extra aflossing",
+      "extraOnly": "Alleen extra aflossing (buiten maandtermijn)",
+      "paymentOverride": "Afwijkend termijnbedrag (optioneel)"
+    },
+    "errors": {
+      "moduleDisabled": "Schakel eerst Beleggingen & vermogen in bij Werkruimte instellen.",
+      "forbidden": "Je rol staat het wijzigen van activa of leningen niet toe.",
+      "notFound": "Activum of lening niet gevonden in het actieve bereik.",
+      "cardSecretForbidden": "Kaartgeheimen zijn strikt verboden.",
+      "conflict": "Deze bewerking conflicteert met de huidige status van het activum of de lening.",
+      "invalidInput": "Controleer datums, bedragen, rentepercentages en looptijdvelden.",
+      "generic": "Kan vastgoed- en leninggegevens niet laden of bijwerken."
+    },
+    "plannerToggle": "Simulator openen",
+    "acquiredDayPrefix": "Aangekocht {{day}} · Kosten",
+    "proceedsPrefix": "Opbrengst",
+    "gainLossPrefix": "Winst/verlies",
+    "equityPrefix": "Eigen vermogen"
+  },
+  "netWorth": {
+    "title": "Nettovermogenshistorie",
+    "subtitle": "Dagelijkse multi-asset vermogensreconstructie zonder vooruitkijken of terugdateren van wallets.",
+    "recompute": "Historie herberekenen",
+    "recomputing": "Herberekenen…",
+    "openSetup": "Werkruimte instellen openen",
+    "disabledTitle": "Beleggingen & vermogen is uitgeschakeld",
+    "disabledDescription": "Schakel de module in bij Werkruimte instellen om de dagelijkse nettovermogenshistorie te bekijken.",
+    "errorTitle": "Kan nettovermogenshistorie niet laden",
+    "emptyTitle": "Nog geen nettovermogenshistorie",
+    "emptyDescription": "Start een herberekening om dagelijkse activa, schulden en nettovermogen te reconstrueren.",
+    "kpi": {
+      "total": "Nettovermogen",
+      "assets": "Totale activa",
+      "liabilities": "Schulden",
+      "status": "Volledigheid",
+      "change": "Mutatie in bereik: {{delta}}",
+      "generation": "Generatie #{{gen}}",
+      "twr": "Tijdgewogen rendement (TWR)",
+      "xirr": "Geldgewogen rendement (XIRR)",
+      "twrSub": "{{count}} deelperiode(n)",
+      "xirrSub": "{{flows}} externe stroom/stromen, {{transfers}} overboeking(en) uitgesloten",
+      "unavailable": "Niet beschikbaar",
+      "changeIncludesContributions": "Periodeverandering (incl. stortingen): {{delta}}"
+    },
+    "perfWarn": {
+      "EMPTY_PERIODS": "Minimaal 2 dagen nodig",
+      "MISSING_BOUNDARY_VALUATION": "Grenswaardering ontbreekt",
+      "NON_POSITIVE_START": "Niet-positief beginsaldo",
+      "INSUFFICIENT_FLOWS": "Tegengestelde stromen nodig",
+      "NO_SIGN_CHANGE": "Geen tekenwisseling in stromen",
+      "MULTIPLE_SIGN_CHANGES": "Meerdere wortels — handmatig analyseren",
+      "UNRESOLVED_BRACKET": "Buiten oplosbereik",
+      "UNRESOLVED_CONVERGENCE": "Niet geconvergeerd"
+    },
+    "status": {
+      "complete": "Volledig",
+      "gaps": "{{count}} ontbrekende koers(en)"
+    },
+    "chart": {
+      "title": "Nettovermogen over tijd",
+      "attribution": "Grafieken door TradingView",
+      "partialNotice": "Grafiek gebruikt gedeeltelijke waarderingen: {{instruments}} instrument(en) missen koersen ({{gaps}} hiaten).",
+      "insufficientHistory": "Minstens 2 dagelijkse snapshots zijn nodig om een trendlijn te tekenen.",
+      "includesContributionsNote": "Vermogensverandering omvat zowel marktbewegingen als stortingen en opnames."
+    },
+    "breakdown": {
+      "title": "Verdeling activa & schulden",
+      "cash": "Cash & deposito's",
+      "broker": "Effecten bij broker",
+      "wallet": "Waargenomen wallets",
+      "walletUnobserved": "Nog niet waargenomen",
+      "manualCrypto": "Handmatige crypto",
+      "metals": "Edelmetalen",
+      "property": "Vastgoed & voertuigen",
+      "bonds": "Obligaties",
+      "receivables": "Persoonlijke vorderingen",
+      "loans": "Leningen",
+      "payables": "Persoonlijke schulden",
+      "unvalued": "Niet gewaardeerd",
+      "partial": "Gedeeltelijke waardering"
+    },
+    "gaps": {
+      "title": "Waarderingshiaten",
+      "description": "{{count}} ontbrekende marktkoers(en) gedetecteerd zonder nul in te vullen.",
+      "noneDescription": "Alle gewaardeerde bezittingen hebben actuele koersen in deze periode.",
+      "groupedDescription": "{{instruments}} instrument(en) hebben {{count}} ontbrekende dagkoersen.",
+      "fixInValuations": "Waarderingen bijwerken",
+      "lastKnown": "Laatst bekend: {{day}}",
+      "daysMissing": "{{count}} d ontbreken"
+    },
+    "table": {
+      "title": "Dagelijkse momentopnamen",
+      "day": "Dag"
+    },
+    "errors": {
+      "moduleDisabled": "Schakel eerst Beleggingen & vermogen in bij Werkruimte instellen.",
+      "forbidden": "Je rol staat het herberekenen van nettovermogen niet toe.",
+      "staleEpoch": "Werkruimtelidmaatschap gewijzigd tijdens herberekening. Probeer opnieuw.",
+      "staleRevision": "Onderliggende records gewijzigd tijdens herberekening. Probeer opnieuw.",
+      "generic": "Kan nettovermogenshistorie niet laden of herberekenen."
+    },
+    "tabs": {
+      "overview": "Overzicht & grafiek",
+      "daily": "Dagelijks overzicht",
+      "fire": "FIRE-simulator",
+      "diagnostics": "Diagnostiek"
+    },
+    "ranges": {
+      "1M": "1M",
+      "6M": "6M",
+      "1Y": "1J",
+      "3Y": "3J",
+      "ALL": "Alles"
+    }
+  },
+  "connections": {
+    "title": "Koppelingen en databronnen",
+    "subtitle": "Ververs gratis officiële koersen met één klik of koppel je eigen BYOK-API-sleutels — verzegeld in de kluis van je werkruimte.",
+    "byokBadge": "Eigen sleutels (BYOK)",
+    "refreshPage": "Status verversen",
+    "loadingTitle": "Databronnen laden",
+    "loadingDescription": "Officiële feeds en providerstatus van de werkruimte worden gecontroleerd…",
+    "errorTitle": "Kon databronnen niet laden",
+    "errorDescription": "Controleer je verbinding met Tresorium en probeer het opnieuw.",
+    "readOnlyBannerTitle": "Alleen-lezen verbindingsstatus",
+    "readOnlyBannerMember": "Alleen een werkruimte-eigenaar kan API-sleutels opslaan, testen of verwijderen. Gratis officiële bronnen kun je wel verversen.",
+    "readOnlyBannerViewer": "Je hebt kijktoegang — je ziet de status van providers zonder toegang tot sleutels of verversingen.",
+    "free": {
+      "title": "Gratis officiële bronnen (zonder API-sleutel)",
+      "description": "Werken direct in elke werkruimte — geen extern account nodig.",
+      "badge": "Zonder API-sleutel",
+      "refreshButton": "Gratis koersen nu verversen",
+      "refreshing": "Verversen…",
+      "viewerDisabledHint": "Voor het verversen van koersen is de rol lid of eigenaar vereist.",
+      "fxTitle": "NBP / ECB wisselkoersen",
+      "fxLatest": "Laatste koers: {{date}}",
+      "fxCurrencies": "Valuta's: {{currencies}}",
+      "fxNone": "Geen vreemde valuta's in actieve rekeningen",
+      "goldTitle": "NBP-goudprijs (PLN/g)",
+      "goldLatest": "{{price}} PLN/g ({{date}})",
+      "goldPending": "Klaar om bij NBP op te halen",
+      "walletsTitle": "On-chain cryptowallets",
+      "walletsCount": "Actieve watch-only adressen: {{count}}",
+      "bondsTitle": "Poolse staatsobligaties",
+      "bondsCount": "Lokaal berekend (EDO/COI/TOS/ROR/DOR): {{count}}",
+      "refreshedOk": "Gratis bronnen ververst (wisselkoersen: {{fxCount}}, wallets: {{walletsCount}}).",
+      "refreshedPartial": "Gratis bronnen deels ververst (wisselkoersen: {{fxCount}}, wallets: {{walletsCount}}). Gecachte waarden zijn behouden.",
+      "cooldownError": "Gratis verversen is tijdelijk beperkt. Probeer het over {{seconds}} s opnieuw."
+    },
+    "byok": {
+      "sectionTitle": "Optionele eigen API-sleutels (BYOK)",
+      "sectionDescription": "Koppel alleen de bronnen die je nodig hebt. Elke sleutel wordt verzegeld onder de werkruimte-DEK en nooit leesbaar teruggegeven."
+    },
+    "status": {
+      "connected": "Gekoppeld",
+      "envConnected": "Server-omgeving",
+      "notConfigured": "Niet ingesteld",
+      "keyHint": "Sleutel: {{hint}}",
+      "tierLabel": "Plan: {{tier}}",
+      "lastTestedOk": "Laatste test: OK ({{date}})",
+      "lastTestedError": "Laatste test: mislukt ({{date}})"
+    },
+    "tiers": {
+      "demo": "Demo (api.coingecko.com)",
+      "coingeckoPro": "Pro (pro-api.coingecko.com)",
+      "free": "Basic / Gratis",
+      "paid": "Betaald",
+      "pro": "Pro"
+    },
+    "actions": {
+      "connectWithTreso": "Instelhandleiding ({{minutes}} min)",
+      "rotateKey": "Sleutel wijzigen",
+      "saveKey": "Verzegelen en opslaan",
+      "testKey": "Verbinding testen",
+      "testing": "Testen…",
+      "deleteKey": "Sleutel verwijderen",
+      "deleting": "Verwijderen…",
+      "openBanks": "Bankkoppelingen openen",
+      "openAiSettings": "AI-instellingen openen",
+      "openValuations": "Bulkwaarderingen",
+      "copyCallbackUrl": "Redirect-URL kopiëren",
+      "copied": "Gekopieerd",
+      "configure": "Configureren",
+      "copiedNotice": "Gekopieerd naar klembord.",
+      "copyFailedNotice": "Kopiëren mislukt — kopieer handmatig."
+    },
+    "form": {
+      "apiKeyLabel": "Je API-sleutel",
+      "apiKeyPlaceholder": "Plak API-sleutel…",
+      "tierSelectLabel": "API-planniveau",
+      "missingApiKey": "Plak een API-sleutel voordat je opslaat.",
+      "envManagedNote": "Deze provider gebruikt een server-omgevingsvariabele. Een werkruimtesleutel overschrijft deze in de versleutelde kluis.",
+      "enableAppIdLabel": "Enable Banking Application ID",
+      "enableAppIdPlaceholder": "Plak applicatie-ID…",
+      "enablePrivateKeyLabel": "Privé RSA-sleutel (PEM)",
+      "enablePrivateKeyPlaceholder": "-----BEGIN PRIVATE KEY-----",
+      "enableRedirectLabel": "Vaste callback-URL (Redirect URL)",
+      "enableMissingFields": "Vul zowel Application ID als de privé RSA-sleutel (PEM) in."
+    },
+    "notices": {
+      "keySaved": "Sleutel voor {{provider}} verzegeld in de werkruimtekluis.",
+      "keyDeleted": "Sleutel voor {{provider}} verwijderd. Eerder gecachte koersen blijven behouden.",
+      "bankConfigSaved": "Enable Banking-gegevens verzegeld in de werkruimtekluis.",
+      "bankConfigDeleted": "Enable Banking-configuratie verwijderd uit de kluis.",
+      "testOk": "{{provider}} verbonden ({{latencyMs}} ms · {{instrument}}: {{price}} {{currency}}).",
+      "testOkUnsaved": "{{provider}}-sleutel werkt ({{latencyMs}} ms · {{instrument}}: {{price}} {{currency}}). Klik op «Verzegelen en opslaan» om te bewaren.",
+      "testRateLimited": "Testlimiet bereikt voor {{provider}}. Wacht {{seconds}} s en probeer opnieuw."
+    },
+    "deleteDialog": {
+      "title": "Gegevens voor {{provider}} verwijderen?",
+      "marketDescription": "De sleutel wordt definitief uit de kluis verwijderd. Historische koersen die al voor deze werkruimte gecacht zijn blijven behouden.",
+      "bankDescription": "Enable Banking verwijderen kan alleen als er geen actieve bankkoppelingen of openstaande autorisaties meer zijn.",
+      "confirm": "Uit kluis verwijderen"
+    },
+    "techNote": {
+      "summary": "Hoe Tresorium je API-sleutels en koerscache beschermt",
+      "encryptionBody": "Elke sleutel wordt met envelopversleuteling (AES-256-GCM) onder de gedeelde werkruimte-DEK verzegeld voor opslag in PostgreSQL met afgedwongen RLS. Leesbare sleutels verlaten nooit de server en niet-opgeslagen concepten worden automatisch gewist bij wisselen of uitloggen.",
+      "isolationBody": "Koersen opgehaald met jouw BYOK-sleutel blijven strikt in de geïsoleerde cache van jouw werkruimte en bereik (privé vs gedeeld) — nooit gedeeld tussen accounts of opgenomen in herdistribueerbare ZIP-exports."
+    },
+    "errors": {
+      "notConfigured": "Geen API-sleutel ingesteld voor deze provider. Plak eerst een sleutel.",
+      "rateLimited": "Aanvraaglimiet bereikt door de provider of beveiligingspauze actief. Wacht even en probeer opnieuw.",
+      "invalidApiKey": "De provider weigerde deze API-sleutel (HTTP 401). Controleer de sleutel en het gekozen plan.",
+      "entitlementDenied": "Deze sleutel geeft geen toegang tot het gekozen plan of de markt (bijv. niet-VS beurzen op Basic, of een Demo-sleutel getest als Pro).",
+      "timeout": "De provider reageerde niet op tijd. Probeer het zo opnieuw.",
+      "providerError": "De provider gaf een technische fout tijdens de test. Probeer later opnieuw.",
+      "invalidTier": "Het gekozen planniveau is niet geldig voor deze provider.",
+      "credentialIntegrity": "Integriteitscontrole van de opgeslagen kluisgegevens mislukte. Sla de sleutel opnieuw op.",
+      "bankConfigInUse": "Enable Banking kan niet worden gewijzigd of verwijderd zolang er actieve bankkoppelingen, open autorisaties of sessie-intrekkingen bestaan.",
+      "bankConfigChanged": "De Enable Banking-configuratie is tussentijds gewijzigd. Vernieuw de pagina en probeer opnieuw.",
+      "invalidRsaKey": "Geef een geldige PEM-gecodeerde privé RSA-sleutel (PKCS#1 of PKCS#8).",
+      "invalidRedirectUrl": "De redirect-URL moet een geldig HTTPS-adres zijn.",
+      "forbidden": "Deze actie vereist eigenaarsrechten in de werkruimte.",
+      "generic": "Actie mislukt. Probeer het opnieuw."
+    },
+    "providers": {
+      "enable_banking": {
+        "name": "Enable Banking (PSD2)",
+        "shortDescription": "Direct alleen-lezen saldi en transacties van Europese banken via open banking (alleen AIS).",
+        "planLabel": "Persoonlijk (Restricted Mode)",
+        "caveat": "De duur van PSD2-toestemming hangt af van je bank en vereist periodieke vernieuwing. Restricted Mode koppelt je eigen rekeningen strikt alleen-lezen.",
+        "signupLabel": "Enable Banking-paneel openen"
+      },
+      "coingecko": {
+        "name": "CoinGecko",
+        "shortDescription": "Automatische cryptokoersen voor watch-only wallets en handmatige cryptoposities.",
+        "planLabel": "Demo- of Pro-plan",
+        "caveat": "Kies het niveau van je sleutel: Demo (api.coingecko.com) of betaald Pro (pro-api.coingecko.com). On-chain saldi verversen ook zonder sleutel.",
+        "signupLabel": "CoinGecko Developer Dashboard openen"
+      },
+      "twelvedata": {
+        "name": "Twelve Data",
+        "shortDescription": "Automatische aandelen- en ETF-koersen voor brokerportefeuilles.",
+        "planLabel": "Basic (US) of betaald plan",
+        "caveat": "Het gratis Basic-plan dekt vooral Amerikaanse beurzen met daglimiet. Europese ETF's en Warschau (XETR/XWAR) vereisen een betaald plan of handmatige bulkwaardering.",
+        "signupLabel": "Aanmelden bij Twelve Data"
+      },
+      "metalpriceapi": {
+        "name": "MetalpriceAPI",
+        "shortDescription": "Wereldwijde spotkoersen voor zilver (XAG), platina (XPT), palladium (XPD) en goud per troy ounce.",
+        "planLabel": "Gratis quotum of betaald plan",
+        "caveat": "Officieel NBP-goud (PLN/g) werkt al helemaal zonder sleutel. MetalpriceAPI is optioneel voor zilver, platina, palladium of USD/EUR-koersen per troy ounce.",
+        "signupLabel": "Aanmelden bij MetalpriceAPI"
+      },
+      "ai_byok": {
+        "name": "AI-assistent & Treso (Modus B)",
+        "shortDescription": "Optionele Treso-chat, bonnen-OCR en categoriesuggesties met je eigen sleutel (Claude, OpenAI, Gemini, OpenRouter) of lokale Ollama.",
+        "planLabel": "Eigen API-sleutel of lokale Ollama",
+        "caveat": "AI staat standaard uit. Elke functie vereist aparte toestemming en gesprekken blijven strikt in het browsergeheugen.",
+        "signupLabel": "AI-providerconsole openen",
+        "activeStatus": "Actief (BYOK)",
+        "localStatus": "Lokaal (Ollama)",
+        "disabledStatus": "Uit",
+        "unknownStatus": "AI-status niet beschikbaar"
+      }
+    },
+    "guide": {
+      "subtitle": "Stap voor stap · zonder AI (nul data naar AI)",
+      "backToTreso": "Terug naar Treso",
+      "estimatedTime": "Ca. {{minutes}} min",
+      "stepsHeading": "3 instelstappen",
+      "copyCallbackHeading": "Vaste Redirect URL",
+      "copyCallbackHint": "Kopieer deze URL en voeg hem toe aan de toegestane redirect-URL's in Enable Banking Control Panel.",
+      "caveatHeading": "Goed om te weten",
+      "focusFormButton": "Naar sleutelformulier",
+      "openAiSettingsButton": "AI-instellingen openen",
+      "statusTesting": "Providerverbinding testen…",
+      "statusOk": "Top! De providersleutel reageerde correct.",
+      "statusError": "De test meldde een fout — bekijk de melding op de kaart of controleer je gekozen plan.",
+      "zeroAiNotice": "Deze gids draait 100 % lokaal. Er worden geen sleutels of financiële gegevens naar AI-chat gestuurd.",
+      "enable_banking": {
+        "step1": {
+          "title": "Log in bij Enable Banking Control Panel",
+          "body": "Maak een persoonlijke app aan in Restricted Mode — bedoeld om je eigen bankrekeningen te koppelen."
+        },
+        "step2": {
+          "title": "Whitelist de Redirect URL en download RSA-sleutel",
+          "body": "Plak de hierboven gekopieerde callback-URL in je app-instellingen en genereer en download het privé RSA-sleutelbestand (PEM)."
+        },
+        "step3": {
+          "title": "Verzegel Application ID en PEM-sleutel in kluis",
+          "body": "Plak beide velden in Tresorium en sla op — koppel daarna je banken op het scherm «Bankkoppelingen»."
+        }
+      },
+      "coingecko": {
+        "step1": {
+          "title": "Open CoinGecko Developer Dashboard",
+          "body": "Log in bij CoinGecko en kies het Demo API-plan (gratis registratie) of een betaald Pro-plan."
+        },
+        "step2": {
+          "title": "Genereer een nieuwe API-sleutel",
+          "body": "Maak op het tabblad API Keys een nieuwe sleutel aan en kopieer het token."
+        },
+        "step3": {
+          "title": "Kies Demo of Pro en test",
+          "body": "Plak de sleutel in Tresorium, kies het juiste Demo- of Pro-niveau, test de verbinding en verzegel hem in de kluis."
+        }
+      },
+      "twelvedata": {
+        "step1": {
+          "title": "Maak een Twelve Data-account aan",
+          "body": "Registreer bij Twelve Data — het Basic-plan biedt een gratis daglimiet vooral voor Amerikaanse beurzen."
+        },
+        "step2": {
+          "title": "Kopieer je sleutel bij API Keys",
+          "body": "Open je dashboard, ga naar API Keys en kopieer je hoofdsleutel."
+        },
+        "step3": {
+          "title": "Test de verbinding en sla op in de kluis",
+          "body": "Plak de sleutel op de Twelve Data-kaart, kies je plan (Basic / Betaald / Pro), test en verzegel hem."
+        }
+      },
+      "metalpriceapi": {
+        "step1": {
+          "title": "Maak een MetalpriceAPI-account aan",
+          "body": "Meld je aan als je automatische koersen wilt voor zilver, platina, palladium of goud in USD/EUR per troy ounce."
+        },
+        "step2": {
+          "title": "Kopieer je API-sleutel uit het dashboard",
+          "body": "Zoek na het inloggen je API-sleutel op het hoofddashboard van MetalpriceAPI en kopieer hem."
+        },
+        "step3": {
+          "title": "Plak, test en verzegel in Tresorium",
+          "body": "Plak de sleutel op de MetalpriceAPI-kaart, test de verbinding en sla op in de kluis."
+        }
+      },
+      "ai_byok": {
+        "step1": {
+          "title": "Kies je AI-provider of lokale Ollama",
+          "body": "Genereer een API-sleutel bij je gewenste provider (Anthropic Claude, OpenAI, Google AI Studio, OpenRouter) of configureer lokale Ollama."
+        },
+        "step2": {
+          "title": "Sla de sleutel op bij «AI en toestemming»",
+          "body": "Open de AI-instellingen, kies je provider en verzegel de sleutel privé in de kluis."
+        },
+        "step3": {
+          "title": "Schakel alleen gewenste toestemmingen in",
+          "body": "Kies apart voor Treso-chat, bonnen-OCR en suggesties — je keert met één klik terug naar zonder AI."
+        }
+      }
+    }
+  },
+  "valuations": {
+    "title": "Bulkwaarderingen",
+    "subtitle": "Werk koersen van aandelen, ETF's, crypto en metalen in één keer bij — zonder API-sleutel. Privé- en gedeelde posities blijven strikt gescheiden.",
+    "readOnlyBadge": "Alleen-lezen",
+    "readOnlyTitle": "Kijkmodus — waarderingen alleen-lezen",
+    "readOnlyDescription": "Je kunt actieve posities en laatste gecachte koersen bekijken, maar opslaan of verversen vereist de rol lid of eigenaar.",
+    "loadingTitle": "Waarderingen laden",
+    "loadingDescription": "Actieve posities, laatste geïsoleerde koersen en feedstatus worden opgehaald…",
+    "errorTitle": "Kon waarderingen niet laden",
+    "errorDescription": "Controleer je verbinding met Tresorium en probeer het opnieuw.",
+    "valuationDayLabel": "Waarderingsdatum",
+    "currencyVsBase": "Genoteerd in {{listing}} (basis: {{base}})",
+    "missingMicHint": "Beurs-MIC ontbreekt — stel de MIC in bij het instrument in Beleggingen voordat je koersen invoert.",
+    "fixMicAction": "Bewerken in Beleggingen",
+    "staleDays": "{{days}} d oud",
+    "staleNever": "Nog geen koers",
+    "inputLabel": "Nieuwe koers voor {{name}} ({{currency}}, {{unit}})",
+    "outlierConfirmLabel": "Koers wijkt {{percent}} af van vorige — bevestig dat deze waarde klopt",
+    "autoAvailableBadge": "Auto-verversen beschikbaar",
+    "manualOnlyBadge": "Handmatige invoer",
+    "actions": {
+      "refreshFree": "Gratis bronnen verversen",
+      "refreshByok": "Verversen met mijn API-sleutel",
+      "refreshingByok": "BYOK verversen…",
+      "importCsv": "Koers-CSV importeren",
+      "openConnections": "Koppelingen en sleutels",
+      "clearDrafts": "Concepten wissen",
+      "saveBatch": "Alle waarderingen opslaan"
+    },
+    "summary": {
+      "holdingsCount": "{{count}} posities",
+      "staleCount": "{{count}} bij te werken",
+      "skippedCount": "{{count}} niet-gekoppelde overgeslagen",
+      "pendingEdits": "{{count}} bewerkt"
+    },
+    "filters": {
+      "label": "Filter op activaklasse",
+      "all": "Alle",
+      "equity": "Aandelen & ETF's",
+      "crypto": "Crypto",
+      "metal": "Metalen",
+      "emptyFiltered": "Geen posities komen overeen met het actieve filter.",
+      "clearFilter": "Filter wissen"
+    },
+    "list": {
+      "title": "Actieve gewaardeerde posities",
+      "description": "Laat ongewijzigde rijen leeg. Handmatige koersen gaan op de gekozen dag vóór automatische feeds en herberekenen direct je nettovermogen."
+    },
+    "columns": {
+      "asset": "Activum & bereik",
+      "holding": "Open positie",
+      "lastPrice": "Laatste koers",
+      "newPrice": "Nieuwe koers",
+      "status": "Bronmodus"
+    },
+    "units": {
+      "perUnit": "per stuk / eenheid",
+      "troyOz": "per troy ounce (t oz)",
+      "nbpGram": "PLN / g (NBP-fixing)"
+    },
+    "saveBar": {
+      "idleHint": "Vul hierboven een of meer nieuwe koersen in om in één keer op te slaan.",
+      "readySummary": "Klaar om {{count}} waardering(en) voor {{day}} op te slaan."
+    },
+    "empty": {
+      "title": "Nog geen gewaardeerde posities",
+      "description": "Zodra je aandelen, ETF's, cryptoposities of fysieke metalen toevoegt, kun je hier alle koersen in seconden bijwerken zonder API-sleutel.",
+      "openInvestments": "Beleggingen openen"
+    },
+    "sources": {
+      "none": "Geen koers",
+      "manualEntry": "Handmatige invoer",
+      "manualCsv": "Koers-CSV",
+      "nbpGold": "NBP Goud",
+      "twelvedata": "Twelve Data",
+      "coingecko": "CoinGecko",
+      "metalpriceapi": "MetalpriceAPI",
+      "marketFeed": "Marktfeed"
+    },
+    "byokStatus": {
+      "refreshed": "Ververst",
+      "skippedNoKey": "Geen sleutel",
+      "entitlementLimited": "Buiten API-plan — handmatig invullen",
+      "rateLimited": "Limiet bereikt",
+      "missingMic": "MIC ontbreekt",
+      "deadlineExceeded": "Time-out",
+      "failed": "Verversen mislukt"
+    },
+    "notices": {
+      "batchSaved": "{{saved}} waardering(en) opgeslagen voor {{day}} (ongewijzigd: {{unchanged}}). Nettovermogenshistorie is herberekend.",
+      "byokRefreshedOk": "{{refreshed}} positie(s) ververst met je BYOK-sleutels.",
+      "byokRefreshedPartial": "{{refreshed}} positie(s) ververst (buiten plan: {{limited}}, fouten of limieten: {{failed}}). Vul de resterende rijen handmatig in.",
+      "byokCooldownError": "BYOK-verversen is tijdelijk beperkt. Probeer over {{seconds}} s opnieuw.",
+      "csvImported": "{{imported}} CSV-koers(en) geïmporteerd (ongewijzigd: {{unchanged}})."
+    },
+    "csvDialog": {
+      "title": "Koers-CSV importeren",
+      "description": "Plak slotkoersregels (day, instrument, currency, price, basis) in de geïsoleerde koersopslag van je werkruimte.",
+      "visibilityLabel": "Doelbereik",
+      "csvLabel": "CSV-inhoud",
+      "fillSample": "Voorbeeld invullen",
+      "placeholder": "day,instrument,currency,price,basis",
+      "emptyError": "Plak minstens één CSV-koersregel voor je importeert.",
+      "submit": "Koersen importeren"
+    },
+    "errors": {
+      "invalidDate": "Kies een geldige waarderingsdatum.",
+      "futureDate": "De waarderingsdatum mag niet in de toekomst liggen.",
+      "invalidDecimal": "Voer een geldig decimaal getal in (bijv. 412,50 of 412.50).",
+      "nonPositive": "De koers moet groter zijn dan nul.",
+      "invalidRows": "Corrigeer ongeldige koerswaarden voor het opslaan.",
+      "duplicateEntries": "Dubbele vermeldingen gevonden voor hetzelfde bereik, instrument, MIC en valuta.",
+      "confirmOutliersFirst": "Bevestig elke koerssprong boven 50 % voordat je opslaat.",
+      "noEntries": "Vul minstens één koers in voordat je opslaat.",
+      "invalidBatchSize": "Je kunt maximaal 200 waarderingen per keer opslaan.",
+      "instrumentNotHeld": "Een of meer gevraagde instrumenten zijn geen actieve posities in je zichtbare bereiken.",
+      "missingMic": "Wijs eerst een geldige beurs-MIC toe voor dit aandeel of deze ETF.",
+      "invalidCurrency": "De valuta komt niet overeen met de noteringsvaluta van het instrument.",
+      "moduleDisabled": "Schakel Beleggingen en vermogen in bij Instellingen om koers-CSV te importeren.",
+      "forbidden": "Je rol staat het opslaan of verversen van waarderingen niet toe.",
+      "rateLimited": "Te veel verversingsaanvragen. Wacht even en probeer opnieuw.",
+      "writerUnavailable": "De publieke koersopslag is tijdelijk niet beschikbaar.",
+      "generic": "De waarderingsactie kon niet worden voltooid. Probeer opnieuw."
+    },
+    "inputLabelWithScope": "Price for {{name}} ({{scope}}, {{currency}} / {{unit}})"
+  }
+}

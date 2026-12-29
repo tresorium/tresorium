@@ -1,0 +1,255 @@
+{
+  "export-backup-guide": {
+    "title": "Přenosná plná záloha trezoru kdykoli po ruce",
+    "body": "Exportujte celou účetní knihu, dokumenty i schéma OpenAPI lokálně bez závislosti na dodavateli. Uchovávejte si offline kopii vedle své nouzové sady pro obnovení.",
+    "actionLabel": "Průvodce zálohou a obnovením",
+    "keywords": [
+      "export",
+      "záloha",
+      "archiv",
+      "openapi",
+      "zip",
+      "kopie"
+    ]
+  },
+  "connections-test-failed-help": {
+    "title": "Test připojení selhal — ověřte tarif a klíč",
+    "body": "Většina chyb vzniká záměnou tarifu (např. CoinGecko Demo vs. Pro) nebo přebytečnou mezerou v klíči. Otevřete průvodce nastavením přímo na kartě poskytovatele.",
+    "actionLabel": "Průvodce Enable Banking",
+    "keywords": [
+      "chyba",
+      "test",
+      "připojení",
+      "api",
+      "klíč",
+      "coingecko",
+      "twelvedata"
+    ]
+  },
+  "security-passkeys-2fa": {
+    "title": "Passkeys, 2FA, relace a tokeny PAT s nejnižšími oprávněními",
+    "body": "Přidejte Passkeys nebo dvoufázové ověření 2FA (TOTP), kontrolujte aktivní relace a omezujte osobní přístupové tokeny PAT přísně na jedinou funkci, která je potřebuje.",
+    "actionLabel": "Průvodce aliasy a Finanční schránkou",
+    "keywords": [
+      "zabezpečení",
+      "passkey",
+      "2fa",
+      "totp",
+      "relace",
+      "pat",
+      "token",
+      "aliasy"
+    ]
+  },
+  "security-2fa-off-help": {
+    "title": "Zapněte 2FA (TOTP) nebo přidejte klíč Passkeys",
+    "body": "Váš účet se momentálně spoléhá pouze na heslo. Přidáním druhého faktoru nebo klíče Passkeys výrazně posílíte ochranu svého finančního trezoru.",
+    "keywords": [
+      "2fa",
+      "totp",
+      "passkey",
+      "heslo",
+      "zabezpečení"
+    ]
+  },
+  "emergency-age-bundle": {
+    "title": "Offline šifrovaný balíček .zip.age pro vaše blízké",
+    "body": "Připravte přehled účtů, pojistek a kontaktů zašifrovaný veřejným klíčem age vašeho příjemce — dešifrovatelný zcela offline bez závislosti na serverech.",
+    "actionLabel": "Návod na obnovení pomocí age",
+    "keywords": [
+      "nouzový",
+      "trezor",
+      "age",
+      "obnovení",
+      "blízcí",
+      "offline"
+    ]
+  },
+  "emergency-no-secrets-rule": {
+    "title": "Hesla, PIN a krypto seedy nepatří do Nouzového trezoru",
+    "body": "Nikdy sem neukládejte soukromé klíče age, bankovní hesla ani 12/24slovné seed fráze — zapište pouze to, kde jsou bezpečně uložené.",
+    "actionLabel": "Přejít k nouzovému balíčku",
+    "keywords": [
+      "nouzový",
+      "tajné údaje",
+      "seed",
+      "heslo",
+      "soukromý klíč",
+      "zabezpečení"
+    ]
+  },
+  "emergency-review-due-help": {
+    "title": "Je čas na pravidelnou kontrolu Nouzového trezoru",
+    "body": "Od vaší poslední revize už uplynula delší doba. Zkontrolujte instituce, příjemce klíčů age a udělejte si krátkou offline zkoušku dešifrování.",
+    "actionLabel": "Průvodce offline dešifrováním",
+    "keywords": [
+      "kontrola",
+      "nouzový",
+      "trezor",
+      "zkouška",
+      "age"
+    ]
+  },
+  "data-health-fix-priority": {
+    "title": "Co opravit v Zdraví dat jako první",
+    "body": "Začněte červenými mezerami ve výpisech, počátečními zůstatky a konflikty importu — ty přímo ovlivňují zůstatky a daňové přehledy. Mezery v tržních kurzech jsou seskupeny níže, aby nikdy nezakryly klíčové chyby účetní knihy.",
+    "actionLabel": "Přejít na seznam problémů",
+    "keywords": [
+      "zdraví dat",
+      "mezery",
+      "výpisy",
+      "počáteční zůstatek",
+      "konflikty"
+    ]
+  },
+  "data-health-critical-signal": {
+    "title": "Kritické chyby integrity ovlivňují úplnost přehledů",
+    "body": "Pomocí přímého odkazu Opravit u každé kritické položky uzavřete mezery ve výpisech nebo srovnejte zůstatky dříve, než se spolehnete na roční daňové součty či čisté jmění.",
+    "actionLabel": "Zkontrolovat hlavní problémy",
+    "keywords": [
+      "zdraví dat",
+      "kritické",
+      "chyba",
+      "oprava"
+    ]
+  },
+  "ai-settings-byok-local": {
+    "title": "100 % volitelná AI: cloud BYOK nebo lokální Ollama",
+    "body": "Tresorium zůstává striktně lokální, dokud nevyberete poskytovatele a neudělíte souhlasy pro jednotlivé funkce. Cloudové API klíče jsou šifrované v trezoru prostoru a všechny souhlasy odvoláte jedním kliknutím.",
+    "actionLabel": "Průvodce nastavením AI",
+    "keywords": [
+      "ai",
+      "nastavení",
+      "byok",
+      "ollama",
+      "souhlas",
+      "soukromí"
+    ]
+  },
+  "ai-settings-local-unavailable-signal": {
+    "title": "Lokální AI engine není na tomto serveru dostupný",
+    "body": "Tresorium nikdy potichu nepřepíná na cloudová API. Zvolte cloudového poskytovatele BYOK nebo požádejte správce serveru o konfiguraci lokálního serveru Ollama.",
+    "keywords": [
+      "ollama",
+      "lokální",
+      "nedostupný",
+      "nastavení ai"
+    ]
+  },
+  "assistant-proposals-workflow": {
+    "title": "Nástroje jen pro čtení, návrhy k potvrzení a dočasný chat",
+    "body": "Každé číslo pochází z deterministických nástrojů pouze pro čtení ve vašem aktivním pohledu. Historie chatu žije jen v paměti prohlížeče, zatímco navržené transakce, rozpočty, pravidla či cíle čekají níže na vaši kontrolu a potvrzení na 1 kliknutí.",
+    "actionLabel": "Přejít na návrhy",
+    "keywords": [
+      "asistent",
+      "treso",
+      "návrhy",
+      "témata",
+      "chat",
+      "mcp"
+    ]
+  },
+  "assistant-disabled-mode-a-signal": {
+    "title": "Používejte lokální Treso i bez zapnuté AI",
+    "body": "Kdykoli otevřete panel Treso — spustíte okamžité přehledy výdajů a rozpočtů, zapíšete transakce, přiložíte lokální účtenky a přečtete si kontextové průvodce bez jediného volání AI.",
+    "actionLabel": "Průvodce nastavením AI",
+    "keywords": [
+      "asistent",
+      "lokální",
+      "bez ai",
+      "treso"
+    ]
+  },
+  "suggestions-vs-assistant-queue": {
+    "title": "Dokumenty a návrhy AI vs. Operace a pravidla (Treso)",
+    "body": "Tato fronta shromažďuje volitelné AI koncepty z OCR účtenek, návrhů kategorií a náhledů bankovních PDF — deterministická pravidla ale vždy běží jako první. Návrhy operací z chatu nebo rychlých příkazů najdete na stránce AI asistent a MCP.",
+    "actionLabel": "Otevřít Operace a pravidla (Treso)",
+    "keywords": [
+      "návrhy ai",
+      "koncepty",
+      "ocr",
+      "kategorie",
+      "fronta",
+      "schválení"
+    ]
+  },
+  "suggestions-pending-signal": {
+    "title": "Čekající návrhy AI vyžadují vaši kontrolu",
+    "body": "Před schválením můžete přímo upravit obchodníka, částku i kategorii. V účetní knize ani dokumentech se nic nezmění, dokud nekliknete na Schválit a uložit.",
+    "actionLabel": "Zkontrolovat koncepty",
+    "keywords": [
+      "návrhy ai",
+      "čekající",
+      "kontrola",
+      "schválit"
+    ]
+  },
+  "export-restore-verify": {
+    "title": "Před obnovením vždy zobrazte náhled plánu",
+    "body": "Vyberte zálohu ZIP a cílové rozsahy a vygenerujte náhled obnovení jen pro čtení s kontrolním součtem SHA-256 a počty záznamů v tabulkách. Samotný zápis vyžaduje opětovné ověření heslem Vlastníka.",
+    "actionLabel": "Průvodce zálohou a obnovením",
+    "keywords": [
+      "export",
+      "obnovení",
+      "náhled",
+      "sha-256",
+      "ověření"
+    ]
+  },
+  "export-scope-warning-signal": {
+    "title": "Plná záloha exportuje všechny vám dostupné rozsahy",
+    "body": "I když máte aktivní pohled přepnutý na Moje nebo Naše, přenosný export ZIP obsahuje všechna data, ke kterým máte v tomto pracovním prostoru přístup.",
+    "actionLabel": "Průvodce zálohou a obnovením",
+    "keywords": [
+      "export",
+      "rozsah",
+      "vše",
+      "záloha",
+      "soukromí"
+    ]
+  },
+  "onboarding-step-1-locale": {
+    "title": "Krok 1: Jazyk, země a základní měna",
+    "body": "Zvolte jazyk prostoru, zemi (která řídí aktivní národní balíčky), časové pásmo a základní měnu. Na tuto obrazovku se můžete kdykoli vrátit.",
+    "keywords": [
+      "nastavení",
+      "jazyk",
+      "země",
+      "měna",
+      "časové pásmo"
+    ]
+  },
+  "onboarding-step-2-goals": {
+    "title": "Krok 2: Vyberte životní cíle nebo klidnou předvolbu",
+    "body": "Začněte režimem Jednoduchý nebo Standardní, aby navigace zůstala vzdušná — zapnete si jen ty nástroje, které dnes skutečně používáte.",
+    "keywords": [
+      "nastavení",
+      "předvolba",
+      "cíle",
+      "jednoduchý",
+      "standardní"
+    ]
+  },
+  "onboarding-step-3-modules": {
+    "title": "Krok 3: Bezpečně přepínejte volitelné moduly",
+    "body": "Zapnutím modulu přidáte jeho obrazovky a přehledy; vypnutím jej čistě skryjete, aniž by se kdy smazaly vaše historické záznamy.",
+    "keywords": [
+      "nastavení",
+      "moduly",
+      "konfigurace",
+      "zapnout",
+      "vypnout"
+    ]
+  },
+  "onboarding-step-4-appearance": {
+    "title": "Krok 4: Motiv, rozvržení a startovní balíček pravidel",
+    "body": "Před uložením si naživo prohlédněte světlý/tmavý režim i boční či horní navigaci. Můžete také použít startovní balíček pravidel pro rychlejší kategorizaci od prvního dne.",
+    "keywords": [
+      "nastavení",
+      "motiv",
+      "vzhled",
+      "rozvržení",
+      "balíček pravidel"
+    ]
+  }
+}

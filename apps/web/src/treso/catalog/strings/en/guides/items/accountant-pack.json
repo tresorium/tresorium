@@ -1,0 +1,51 @@
+{
+  "title": "Accountant Pack: Standard ZIP vs Encrypted .zip.age",
+  "badge": "Re-authentication · Safe delivery",
+  "summary": "Export a complete monthly bundle of invoices and CSV/PDF summaries, choosing between plain ZIP and end-to-end encrypted .zip.age.",
+  "steps": {
+    "select_period": {
+      "title": "Select the billing month or quarter",
+      "body": "Pick the exact accounting period to hand over — Tresorium gathers matching invoices and summary ledgers automatically."
+    },
+    "verify_invoices": {
+      "title": "Verify invoice completeness and totals",
+      "body": "Check that every sales and purchase invoice for the selected period is attached with accurate dates and amounts."
+    },
+    "choose_encryption": {
+      "title": "Choose plain ZIP or encrypted .zip.age",
+      "body": "Pick .zip.age whenever emailing or messaging the file using your accountant's public age key. Use plain ZIP only for direct upload to an encrypted accounting portal."
+    },
+    "reauthenticate": {
+      "title": "Re-authenticate before downloading",
+      "body": "Generating the bundle requires fresh password or Passkey confirmation to protect business documents on unlocked sessions."
+    },
+    "deliver_safely": {
+      "title": "Deliver through a secure channel",
+      "body": "Send the downloaded archive to your accountant and never transmit keys or passwords in the same message as the file."
+    }
+  },
+  "copyBoxes": {
+    "accountant_checklist": {
+      "label": "ZIP vs .zip.age comparison",
+      "content": "• ZIP — only for direct upload into your accountant's HTTPS portal\n• .zip.age — end-to-end encrypted to the recipient's age public key (safe even over regular email)"
+    }
+  },
+  "conditionalWarnings": {
+    "zip_vs_age": {
+      "title": "When to choose ZIP vs encrypted .zip.age",
+      "body": "Standard ZIP is unencrypted — upload it only to a trusted HTTPS accounting portal. For email attachments, choose .zip.age encrypted with your accountant's age public key."
+    }
+  },
+  "caveat": "Bundles are generated on demand from current Business workspace records — review the summary totals before sending.",
+  "primaryCtaLabel": "Jump to pack period selector",
+  "keywords": [
+    "accountant",
+    "pack",
+    "zip",
+    "age",
+    "encryption",
+    "invoices",
+    "reauthentication",
+    "export"
+  ]
+}

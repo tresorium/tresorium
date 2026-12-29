@@ -1,0 +1,55 @@
+{
+  "title": "Beleg- & Rechnungslebenszyklus: Erfassen, Verknüpfen, Garantie",
+  "badge": "Lokal ohne KI · Verschlüsseltes Archiv",
+  "summary": "Begleite ein Dokument vom Foto- oder PDF-Upload über sichere Schwärzung und Feldprüfung bis zur Verknüpfung mit einer Bankbuchung und Garantieverfolgung.",
+  "steps": {
+    "choose_file": {
+      "title": "Belegfoto oder PDF-Rechnung hochladen",
+      "body": "Hänge ein gut lesbares JPEG-, PNG-, WebP-Bild oder ein PDF-Dokument bis 20 MB an. Dateien werden direkt im Tresor deines Arbeitsbereichs verschlüsselt."
+    },
+    "redact_scope": {
+      "title": "Bereich Privat/Gemeinsam wählen und sensible Stellen schwärzen",
+      "body": "Schwärze auf Fotos vor dem Speichern Kartenendziffern oder private Adressen und kontrolliere den Sichtbarkeitsbereich."
+    },
+    "verify_fields": {
+      "title": "Händler, Datum, Gesamtbetrag und Positionen prüfen",
+      "body": "Kontrolliere den Gesamtbetrag sowie optionale Einzelpositionen. Weicht die Positionssumme vom Belegbetrag ab, hebt Tresorium die Differenz sofort hervor."
+    },
+    "link_transactions": {
+      "title": "Mit vorhandener Buchung verknüpfen oder Ausgabe erstellen",
+      "body": "Existiert die Bankbuchung bereits, verknüpfe den Beleg, statt die Ausgabe doppelt anzulegen — oder speichere ihn unter „Nur archivieren“."
+    },
+    "warranty": {
+      "title": "Garantiedauer und Tags ergänzen",
+      "body": "Trage bei Elektronik, Geräten oder Dienstleistungen die Garantiemonate ein, damit der Kaufnachweis jederzeit mit einer Suche griffbereit ist."
+    }
+  },
+  "copyBoxes": {
+    "receipt_checklist": {
+      "label": "Checkliste Belegarchiv",
+      "content": "1. Richtiger Sichtbarkeitsbereich (Privat / Gemeinsam)\n2. Sensible Stellen auf Fotos geschwärzt\n3. Datum und Gesamtbetrag geprüft\n4. Mit Bankbuchung verknüpft (kein Duplikat)\n5. Garantiedauer für langlebige Käufe ergänzt"
+    }
+  },
+  "conditionalWarnings": {
+    "pdf_no_redaction": {
+      "title": "PDF-Dateien unterstützen keine Pixelschwärzung",
+      "body": "Anders als Bilder werden PDFs unverändert gespeichert. Prüfe vor dem Hochladen, dass das Dokument keine unnötigen sensiblen Angaben enthält."
+    },
+    "items_mismatch": {
+      "title": "Positionssumme weicht vom Gesamtbetrag ab",
+      "body": "Prüfe Rabatte, Pfand oder Tippfehler in den Belegpositionen, damit geteilte Kategorien exakt aufgehen."
+    }
+  },
+  "caveat": "Die Belegerfassung läuft standardmäßig zu 100 % lokal, ohne Dateien an externe KI zu senden — solange du nicht ausdrücklich eine OCR-Einwilligung aktivierst.",
+  "primaryCtaLabel": "Zu Dokument-Verknüpfungen springen",
+  "keywords": [
+    "beleg",
+    "rechnung",
+    "archiv",
+    "erfassung",
+    "schwärzung",
+    "garantie",
+    "pdf",
+    "verknüpfung"
+  ]
+}

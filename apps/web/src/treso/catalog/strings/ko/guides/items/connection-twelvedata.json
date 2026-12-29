@@ -1,0 +1,39 @@
+{
+  "title": "Twelve Data (주식 및 ETF)",
+  "badge": "무료 Basic 등급 (주로 미국 거래소)",
+  "summary": "주식·ETF 시세 자동 갱신용 선택 키입니다. 플랜 범위 밖 종목이라도 Tresorium은 가격을 임의로 추정하지 않으며 '일괄 평가'에서 몇 초 만에 업데이트할 수 있습니다.",
+  "steps": {
+    "create_account": {
+      "title": "Twelve Data 계정 만들기",
+      "body": "Twelve Data에 가입하세요 — 무료 Basic 플랜은 주로 미국 거래소를 대상으로 일일 호출 한도를 제공합니다."
+    },
+    "copy_key": {
+      "title": "API Keys에서 기본 키 복사",
+      "body": "Twelve Data 대시보드를 열고 API Keys로 이동해 개인 키를 복사하세요."
+    },
+    "test_or_manual": {
+      "title": "등급 선택 후 테스트 또는 일괄 평가 사용",
+      "body": "Twelve Data 카드에 키를 붙여넣고 등급을 고른 뒤 테스트하세요. API 플랜 밖의 종목은 언제든 수동 또는 CSV로 업데이트할 수 있습니다."
+    }
+  },
+  "copyBoxes": {
+    "twelvedata_checklist": {
+      "label": "주식 및 ETF 팁",
+      "content": "• '투자' 화면에서 각 종목에 거래소 MIC 코드 지정\n• 무료 Basic은 주로 미국 시장 지원\n• 유럽 거래소(GPW / XETRA)는 '일괄 평가'로 간편하게 업데이트"
+    }
+  },
+  "externalLinks": {
+    "signup": "Twelve Data 가입하기"
+  },
+  "caveat": "무료 Basic 등급은 일일 요청 한도와 함께 주로 미국 거래소를 지원합니다. 유럽 ETF 및 바르샤바 상장 종목(XETR/XWAR)은 유료 플랜이나 일괄 수동 평가가 필요합니다.",
+  "primaryCtaLabel": "Twelve Data 양식으로 이동",
+  "keywords": [
+    "twelvedata",
+    "twelve data",
+    "주식",
+    "etf",
+    "거래소",
+    "mic",
+    "시세"
+  ]
+}

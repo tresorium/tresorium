@@ -1,0 +1,39 @@
+{
+  "title": "Twelve Data (ações e ETFs)",
+  "badge": "Plano Basic gratuito principalmente para bolsas dos EUA",
+  "summary": "Chave opcional para atualizar cotações de ações e ETFs. Para ativos fora do seu plano, o Tresorium nunca chuta preços — atualize-os em segundos em Avaliações em lote.",
+  "steps": {
+    "create_account": {
+      "title": "Crie uma conta na Twelve Data",
+      "body": "Cadastre-se na Twelve Data — o plano gratuito Basic oferece cota diária cobrindo principalmente bolsas dos EUA."
+    },
+    "copy_key": {
+      "title": "Copie sua chave principal em API Keys",
+      "body": "Abra seu painel na Twelve Data, acesse API Keys e copie sua chave pessoal."
+    },
+    "test_or_manual": {
+      "title": "Escolha o plano, teste ou use Avaliações em lote",
+      "body": "Cole sua chave no cartão da Twelve Data, selecione o nível do plano e teste. Ativos fora do plano da API sempre podem ser atualizados manualmente ou por CSV."
+    }
+  },
+  "copyBoxes": {
+    "twelvedata_checklist": {
+      "label": "Dica para ações e ETFs",
+      "content": "• Informe o código MIC da bolsa em cada ativo em Investimentos\n• O plano Basic gratuito cobre principalmente mercados dos EUA\n• Bolsas europeias (GPW / XETRA) atualizam facilmente em Avaliações em lote"
+    }
+  },
+  "externalLinks": {
+    "signup": "Abrir cadastro na Twelve Data"
+  },
+  "caveat": "O plano gratuito Basic cobre principalmente bolsas dos EUA com limites diários de requisição. ETFs europeus e ativos de Varsóvia (XETR/XWAR) exigem plano pago ou avaliação manual em lote.",
+  "primaryCtaLabel": "Ir para o formulário Twelve Data",
+  "keywords": [
+    "twelvedata",
+    "twelve data",
+    "ações",
+    "etf",
+    "bolsa",
+    "mic",
+    "cotações"
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "projects": {
+    "title": "Projektek és események",
+    "description": "Kövesd a több hónapos felújításokat, utazásokat és egyszeri projekteket három pénznemben a valódi főkönyvi cashflow torzítása nélkül.",
+    "emptyTitle": "Még nincs projekt",
+    "emptyDescription": "Hozz létre projekt- vagy utazási költségvetést a kiadások, tervezett mérföldkövek és visszatérítések követéséhez a projekt pénznemében.",
+    "activeCount": "{{count}} aktív projekt",
+    "loadingTitle": "Projektek betöltése",
+    "loadingDescription": "Projektköltségvetések és három pénznemű allokációk olvasása.",
+    "errorTitle": "Nem sikerült betölteni a projekteket",
+    "errorDescription": "Hiba történt a projektek betöltése közben. Próbáld újra.",
+    "createButton": "Új projekt",
+    "editButton": "Projekt szerkesztése",
+    "addPlannedButton": "Tervezett tétel",
+    "assignTxButton": "Projekthez rendelés",
+    "openProjectsButton": "Projektek megnyitása",
+    "showArchived": "Archiváltak",
+    "statuses": {
+      "planned": "Tervezett",
+      "active": "Aktív",
+      "completed": "Befejezett",
+      "archived": "Archivált"
+    },
+    "partKinds": {
+      "expense": "Kiadás",
+      "refund": "Visszatérítés",
+      "planned_expense": "Tervezett kiadás",
+      "expected_refund": "Várható visszatérítés"
+    },
+    "kpi": {
+      "budget": "Keret",
+      "spent": "Elköltve",
+      "baseSpent": "Elköltve (alappénznem)",
+      "received": "Kapott visszatérítés",
+      "planned": "Tervezett költségek",
+      "expected": "Várható visszatérítés",
+      "remaining": "Fennmaradó keret",
+      "estimate": "Várható végső költség",
+      "incompleteValue": "Hiányos (nincs FX)"
+    },
+    "flags": {
+      "excludedFromTypical": "Kizárva a tipikus havi költésből",
+      "includedInTypical": "Beleszámít a tipikus havi költésbe",
+      "linkedAsset": "Eszközhöz kapcsolva"
+    },
+    "provenance": {
+      "trigger": "Honnan jön ez a szám?",
+      "period": "Elemzési időszak: {{from}} – {{to}}",
+      "asOf": "Értékelés napja: {{day}}",
+      "currency": "Projekt pénzneme: {{currency}}",
+      "version": "Képlet verziója: {{version}}",
+      "sourcesTitle": "Adat- és FX források",
+      "assumptionsTitle": "Feltételezések",
+      "incompleteTitle": "Hiányos FX adatok — nulla néma behelyettesítés",
+      "incompleteDescription": "Egy vagy több tervezett devizás tételnél hiányzik a forgatókönyvi vagy rögzített FX árfolyam: {{missing}}"
+    },
+    "overruns": {
+      "title": "Kategórialimitek és túllépések",
+      "empty": "Nincs kategóriánkénti limit beállítva ehhez a projekthez.",
+      "colCategory": "Kategória",
+      "colLimit": "Limit",
+      "colSpent": "Nettó költés",
+      "colStatus": "Állapot",
+      "overrunBadge": "Túllépés: {{amount}}",
+      "withinLimitBadge": "Kereten belül"
+    },
+    "topExpenses": {
+      "title": "Legnagyobb kiadási tételek",
+      "empty": "Még nincs tényleges kiadás rendelve ehhez a projekthez.",
+      "colItem": "Tétel",
+      "colDate": "Dátum",
+      "colOriginal": "Eredeti",
+      "colProject": "Projektérték",
+      "colBase": "Alapérték",
+      "colFx": "FX forrás"
+    },
+    "parts": {
+      "title": "Projekttételek és tervezett mérföldkövek",
+      "empty": "Még nincs kapcsolt vagy tervezett tétel.",
+      "colKind": "Típus",
+      "colLabel": "Leírás",
+      "colDate": "Dátum",
+      "colOriginal": "Eredeti",
+      "colProject": "Projektérték",
+      "colFx": "FX / Forgatókönyv",
+      "colActions": "Műveletek",
+      "removeButton": "Eltávolítás",
+      "scenarioTag": "Forgatókönyv: {{source}}",
+      "frozenTag": "Rögzített: {{source}}",
+      "cachedTag": "Tárolt fixing: {{source}}",
+      "filterLabel": "Filter project items",
+      "filterAll": "All",
+      "filterLargest": "Largest expenses",
+      "filterPlanned": "Planned"
+    },
+    "documents": {
+      "title": "Projektdokumentumok",
+      "empty": "Még nincs dokumentum csatolva ehhez a projekthez."
+    },
+    "typical": {
+      "title": "Tipikus havi költés összehasonlítása",
+      "description": "A kizártnak jelölt projektek kimaradnak a tipikus fogyasztásból, az előrejelzési bázisból és az alap FIRE számításból — miközben a történeti cashflow, az egyenlegek és az éves összesítők változatlanok maradnak.",
+      "withoutExcluded": "Tipikus költés (kizárt projektek nélkül)",
+      "withProjects": "Teljes költés (minden projekttel)",
+      "delta": "Kizárt projektek költése az időszakban"
+    },
+    "form": {
+      "createTitle": "Projektköltségvetés létrehozása",
+      "editTitle": "Projektköltségvetés szerkesztése",
+      "nameLabel": "Projekt neve",
+      "namePlaceholder": "pl. Prágai utazás vagy Fürdőszoba-felújítás",
+      "currencyLabel": "Projekt pénzneme",
+      "budgetLabel": "Teljes keret ({{currency}})",
+      "statusLabel": "Állapot",
+      "startsOnLabel": "Kezdő dátum (opcionális)",
+      "endsOnLabel": "Záró dátum (opcionális)",
+      "visibilityLabel": "Hatókör",
+      "visibilityPrivate": "Privát",
+      "visibilityShared": "Közös",
+      "excludeTypicalLabel": "Kizárás a tipikus havi költésből",
+      "excludeTypicalHint": "Kizárja ezt a projektet a tipikus költési átlagokból és előrejelzési bázisból a történeti cashflow és számlaegyenlegek megváltoztatása nélkül.",
+      "saveButton": "Projekt mentése",
+      "saving": "Mentés…",
+      "cancelButton": "Mégse",
+      "plannedTitle": "Tervezett tétel vagy várható visszatérítés",
+      "plannedKindLabel": "Bejegyzés típusa",
+      "plannedLabel": "Leírás",
+      "plannedLabelPlaceholder": "pl. Hotel fennmaradó díj vagy repjegy-visszatérítés",
+      "plannedDateLabel": "Várható dátum",
+      "plannedCurrencyLabel": "Pénznem",
+      "plannedAmountLabel": "Összeg",
+      "scenarioFxLabel": "Forgatókönyvi FX árfolyam {{currency}} pénznemre (opcionális, pl. 0.04)",
+      "scenarioFxHint": "Csak jövőbeli tervezett tételekre vonatkozik; soha nem módosítja a múltbeli kiadásokat.",
+      "addPlannedSubmit": "Tervezett tétel hozzáadása",
+      "quickAssignLabel": "Projekt (opcionális)",
+      "quickAssignNone": "Nincs projekt"
+    },
+    "errors": {
+      "overAllocation": "Az allokáció meghaladja a forrástranzakció fennmaradó felosztatlan összegét.",
+      "notFound": "A projekt vagy forrástétel nem található a látható hatókörödben.",
+      "revisionConflict": "Ez a projekt egy másik lapon megváltozott. Frissíts és próbáld újra.",
+      "invalidAmount": "Adj meg érvényes összeget {{currency}} pénznemben.",
+      "nameRequired": "Adj meg egy projektnevet.",
+      "quickAssignFailed": "A tranzakció mentve, de a projekthez rendelés sikertelen. Rendeld hozzá a Projektek oldalon.",
+      "generic": "A művelet sikertelen. Próbáld újra."
+    },
+    "fxSources": {
+      "identity": "No FX conversion",
+      "scenarioUser": "Custom rate"
+    }
+  }
+}

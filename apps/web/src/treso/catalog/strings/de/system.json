@@ -1,0 +1,253 @@
+{
+  "export-backup-guide": {
+    "title": "Vollständige Tresor-Sicherung jederzeit verfügbar",
+    "body": "Exportiere das gesamte Hauptbuch, Dokumente und das OpenAPI-Schema lokal ohne Anbieterbindung. Bewahre eine Offline-Kopie beim Wiederherstellungsset auf.",
+    "actionLabel": "Backup und sichere Wiederherstellung",
+    "keywords": [
+      "export",
+      "backup",
+      "sicherung",
+      "openapi"
+    ]
+  },
+  "connections-test-failed-help": {
+    "title": "Verbindungstest fehlgeschlagen — Tarif & Schlüssel prüfen",
+    "body": "Die häufigsten Ursachen sind ein falscher Tarif (z. B. CoinGecko Demo vs. Pro) oder versehentliche Leerzeichen im Schlüssel. Öffne die Einrichtungsanleitung direkt auf der Anbieterkarte.",
+    "actionLabel": "Enable-Banking-Anleitung",
+    "keywords": [
+      "fehler",
+      "test",
+      "verbindung",
+      "api",
+      "schlüssel",
+      "coingecko",
+      "twelvedata"
+    ]
+  },
+  "security-passkeys-2fa": {
+    "title": "Passkeys, 2FA, Sitzungen & minimal berechtigte PATs",
+    "body": "Richte einen Passkey oder eine TOTP-2FA-App ein, prüfe aktive Sitzungen und begrenze Personal Access Tokens strikt auf die jeweils benötigte Funktion.",
+    "actionLabel": "Anleitung für Aliase & Posteingang",
+    "keywords": [
+      "sicherheit",
+      "passkey",
+      "2fa",
+      "totp",
+      "sitzungen",
+      "pat",
+      "token",
+      "aliase"
+    ]
+  },
+  "security-2fa-off-help": {
+    "title": "2FA (TOTP) aktivieren oder Passkey registrieren",
+    "body": "Dein Konto ist derzeit nur durch ein Passwort geschützt. Ein zweiter Faktor oder ein Passkey erhöht die Sicherheit deines Finanztresors erheblich.",
+    "keywords": [
+      "2fa",
+      "totp",
+      "passkey",
+      "passwort",
+      "sicherheit"
+    ]
+  },
+  "emergency-age-bundle": {
+    "title": "Offline verschlüsseltes .zip.age-Notfallpaket für Angehörige",
+    "body": "Erstelle eine Übersicht deiner Konten, Policen und Kontakte, verschlüsselt mit dem öffentlichen age-Schlüssel deiner Vertrauensperson — komplett offline entschlüsselbar ohne Server-Abhängigkeit.",
+    "actionLabel": "Anleitung age-Wiederherstellung",
+    "keywords": [
+      "notfall",
+      "tresor",
+      "age",
+      "wiederherstellung",
+      "angehörige",
+      "offline"
+    ]
+  },
+  "emergency-no-secrets-rule": {
+    "title": "Passwörter, PINs und Krypto-Seeds gehören nicht in den Notfalltresor",
+    "body": "Speichere hier niemals private age-Schlüssel, Bankpasswörter oder 12/24-Wort-Wiederherstellungsphrasen — notiere nur, wo sie sicher verwahrt werden.",
+    "actionLabel": "Zum Notfallpaket springen",
+    "keywords": [
+      "notfall",
+      "geheimnisse",
+      "seed",
+      "passwort",
+      "privater schlüssel",
+      "sicherheit"
+    ]
+  },
+  "emergency-review-due-help": {
+    "title": "Zeit für eine regelmäßige Prüfung des Notfalltresors",
+    "body": "Seit deiner letzten Kontrolle ist einige Zeit vergangen. Prüfe Institute, age-Empfänger und führe eine kurze Offline-Entschlüsselungsprobe durch.",
+    "actionLabel": "Anleitung Offline-Entschlüsselung",
+    "keywords": [
+      "prüfung",
+      "notfall",
+      "tresor",
+      "probe",
+      "age"
+    ]
+  },
+  "data-health-fix-priority": {
+    "title": "Was in der Datenqualität zuerst behoben werden sollte",
+    "body": "Beginne mit roten Auszugslücken, Anfangssalden und Importkonflikten — sie wirken sich direkt auf Kontostände und Steuerberichte aus. Marktkurs-Lücken stehen getrennt weiter unten, damit Kernprobleme nie untergehen.",
+    "actionLabel": "Zur Problemübersicht",
+    "keywords": [
+      "datenqualität",
+      "lücken",
+      "auszüge",
+      "anfangssaldo",
+      "konflikte"
+    ]
+  },
+  "data-health-critical-signal": {
+    "title": "Kritische Integritätsprobleme beeinträchtigen Berichte",
+    "body": "Nutze den direkten Beheben-Link bei jedem kritischen Eintrag, um Auszugslücken zu schließen oder Salden abzugleichen, bevor du dich auf Jahres- oder Nettovermögenssummen verlässt.",
+    "actionLabel": "Wichtigste Probleme prüfen",
+    "keywords": [
+      "datenqualität",
+      "kritisch",
+      "fehler",
+      "beheben"
+    ]
+  },
+  "ai-settings-byok-local": {
+    "title": "100 % freiwillige KI: BYOK-Cloud oder lokales Ollama",
+    "body": "Tresorium bleibt strikt lokal, bis du einen Anbieter wählst und gezielt Einwilligungen pro Funktion erteilst. Cloud-API-Schlüssel werden im Tresor verschlüsselt, und alle Freigaben lassen sich mit einem Klick widerrufen.",
+    "actionLabel": "KI-Einrichtungsanleitung",
+    "keywords": [
+      "ki",
+      "einstellungen",
+      "byok",
+      "ollama",
+      "freigabe",
+      "datenschutz"
+    ]
+  },
+  "ai-settings-local-unavailable-signal": {
+    "title": "Lokale KI-Engine auf diesem Server nicht erreichbar",
+    "body": "Tresorium wechselt niemals stillschweigend auf Cloud-APIs. Wähle einen BYOK-Cloud-Anbieter oder bitte deinen Server-Betreiber, den lokalen Ollama-Endpunkt einzurichten.",
+    "keywords": [
+      "ollama",
+      "lokal",
+      "nicht verfügbar",
+      "ki-einstellungen"
+    ]
+  },
+  "assistant-proposals-workflow": {
+    "title": "Lese-Werkzeuge, Inline-Vorschläge & flüchtiger Chat",
+    "body": "Jede Zahl stammt aus deterministischen Lese-Werkzeugen deiner aktiven Ansicht. Chat-Verläufe leben nur im Arbeitsspeicher des Browsers, während vorgeschlagene Buchungen, Budgets, Regeln oder Ziele unten auf deine 1-Klick-Freigabe warten.",
+    "actionLabel": "Zu den Vorschlägen",
+    "keywords": [
+      "assistent",
+      "treso",
+      "vorschläge",
+      "themen",
+      "chat",
+      "mcp"
+    ]
+  },
+  "assistant-disabled-mode-a-signal": {
+    "title": "Lokales Treso ganz ohne KI nutzen",
+    "body": "Öffne den Treso-Bereich jederzeit für sofortige Ausgaben- und Budgetberichte, neue Buchungen, lokale Belege und kontextbezogene Anleitungen komplett ohne KI-Aufrufe.",
+    "actionLabel": "KI-Einrichtungsanleitung",
+    "keywords": [
+      "assistent",
+      "lokal",
+      "ohne ki",
+      "treso"
+    ]
+  },
+  "suggestions-vs-assistant-queue": {
+    "title": "Dokument- & Kategorie-Entwürfe vs. Treso-Vorschläge",
+    "body": "Diese Warteschlange sammelt optionale KI-Entwürfe für Beleg-OCR, unkategorisierte Buchungen und Bank-PDF-Vorschauen — deterministische Regeln laufen immer zuerst. Aktionsvorschläge aus Chat oder Schnellbefehlen findest du unter /assistant.",
+    "actionLabel": "Treso-Aktionen öffnen",
+    "keywords": [
+      "vorschläge",
+      "entwürfe",
+      "ocr",
+      "kategorien",
+      "warteschlange",
+      "freigabe"
+    ]
+  },
+  "suggestions-pending-signal": {
+    "title": "Offene KI-Entwürfe warten auf deine Prüfung",
+    "body": "Bearbeite Händler, Betrag oder Kategorie direkt vor der Freigabe. Nichts ändert sich in Hauptbuch oder Dokumenten, bevor du auf Freigeben & speichern klickst.",
+    "actionLabel": "Entwürfe prüfen",
+    "keywords": [
+      "vorschläge",
+      "offen",
+      "prüfung",
+      "freigeben"
+    ]
+  },
+  "export-restore-verify": {
+    "title": "Wiederherstellungsplan immer vorab prüfen",
+    "body": "Wähle dein ZIP-Backup und die Zielbereiche, um eine schreibgeschützte Vorschau mit SHA-256-Prüfsumme und Datensatzzahlen je Tabelle zu erzeugen. Das eigentliche Wiederherstellen erfordert eine erneute Eigentümer-Passwortbestätigung.",
+    "actionLabel": "Backup- & Wiederherstellungsanleitung",
+    "keywords": [
+      "export",
+      "wiederherstellung",
+      "vorschau",
+      "prüfsumme",
+      "authentifizierung"
+    ]
+  },
+  "export-scope-warning-signal": {
+    "title": "Vollständiges Backup exportiert alle zugänglichen Bereiche",
+    "body": "Auch wenn deine aktuelle Ansicht auf Privat oder Gemeinsam gefiltert ist, enthält der portable ZIP-Export alle Daten, auf die du in diesem Arbeitsbereich Zugriff hast.",
+    "actionLabel": "Backup- & Wiederherstellungsanleitung",
+    "keywords": [
+      "export",
+      "bereich",
+      "alle",
+      "backup",
+      "datenschutz"
+    ]
+  },
+  "onboarding-step-1-locale": {
+    "title": "Schritt 1: Sprache, Land & Basiswährung",
+    "body": "Wähle Sprache, Land (steuert aktive Länderpakete), Zeitzone und Basiswährung deines Arbeitsbereichs. Du kannst diese Einstellungen jederzeit wieder aufrufen.",
+    "keywords": [
+      "einrichtung",
+      "sprache",
+      "land",
+      "währung",
+      "zeitzone"
+    ]
+  },
+  "onboarding-step-2-goals": {
+    "title": "Schritt 2: Lebensziele oder ruhige Voreinstellung wählen",
+    "body": "Starte mit Einfach oder Standard für eine aufgeräumte Navigation — du aktivierst nur die Funktionen, die du heute wirklich brauchst.",
+    "keywords": [
+      "einrichtung",
+      "voreinstellung",
+      "ziele",
+      "einfach",
+      "standard"
+    ]
+  },
+  "onboarding-step-3-modules": {
+    "title": "Schritt 3: Optionale Module sicher ein- und ausschalten",
+    "body": "Aktivierte Module fügen ihre Ansichten und Widgets hinzu; beim Deaktivieren werden sie sauber ausgeblendet, ohne jemals historische Daten zu löschen.",
+    "keywords": [
+      "einrichtung",
+      "module",
+      "konfiguration",
+      "aktivieren",
+      "deaktivieren"
+    ]
+  },
+  "onboarding-step-4-appearance": {
+    "title": "Schritt 4: Design, Layout & optionales Regelpaket",
+    "body": "Teste Hell-/Dunkelmodus sowie Seitenleiste oder Kopfnavigation live vor dem Speichern. Optional kannst du direkt ein Starter-Regelpaket für schnellere Kategorisierung ab dem ersten Tag anwenden.",
+    "keywords": [
+      "einrichtung",
+      "design",
+      "darstellung",
+      "layout",
+      "regelpaket"
+    ]
+  }
+}

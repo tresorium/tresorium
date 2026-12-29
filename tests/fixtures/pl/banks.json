@@ -1,0 +1,451 @@
+{
+  "synthetic": true,
+  "verifiedOnRealSample": false,
+  "notice": "All fixtures in this file are anonymized synthetic golden samples modeled on documented Polish bank CSV export formats. Every bank variant stays verifiedOnRealSample=false until validated against a real anonymized bank export.",
+  "banks": [
+    {
+      "bankId": "pl-mbank",
+      "bankName": "mBank",
+      "exportVersion": "mbank-retail-csv-v1",
+      "synthetic": true,
+      "verifiedOnRealSample": false,
+      "encoding": "utf-8",
+      "delimiter": ";",
+      "currency": "PLN",
+      "confirmedHeaders": [
+        "#Data operacji",
+        "#Opis operacji",
+        "#Rachunek",
+        "#Kategoria",
+        "#Kwota"
+      ],
+      "signConvention": "signed_decimal_comma_with_currency_suffix",
+      "expectedSumMinor": "722294",
+      "csv": "mBank S.A. Bankowość Detaliczna;\nSkr. poczt. 2108; 90-959 Łódź 2;\n#Klient;JAN KOWALSKI;\n#Za okres;2026-03-01;2026-03-31;\n#Waluta;PLN;\n\n#Data operacji;#Opis operacji;#Rachunek;#Kategoria;#Kwota;\n2026-03-05;PRZELEW ZEWNĘTRZNY PRZYCHODZĄCY WYNAGRODZENIE;eKonto 1140...;Wpływy;8 500,00 PLN;\n2026-03-10;ZAKUP PRZY UŻYCIU KARTY BIEDRONKA WARSZAWA;eKonto 1140...;Żywność;-1 234,56 PLN;\n2026-03-14;PŁATNOŚĆ BLIK KAWIARNIA ZŁOTA;eKonto 1140...;Jedzenie poza domem;-42,50 PLN;\n#Saldo końcowe;7 222,94 PLN;;;;\n",
+      "expected": [
+        {
+          "sourceId": null,
+          "booked": "2026-03-05",
+          "occurred": null,
+          "amount": { "minor": "850000", "currency": "PLN" },
+          "payee": "",
+          "title": "PRZELEW ZEWNĘTRZNY PRZYCHODZĄCY WYNAGRODZENIE"
+        },
+        {
+          "sourceId": null,
+          "booked": "2026-03-10",
+          "occurred": null,
+          "amount": { "minor": "-123456", "currency": "PLN" },
+          "payee": "",
+          "title": "ZAKUP PRZY UŻYCIU KARTY BIEDRONKA WARSZAWA"
+        },
+        {
+          "sourceId": null,
+          "booked": "2026-03-14",
+          "occurred": null,
+          "amount": { "minor": "-4250", "currency": "PLN" },
+          "payee": "",
+          "title": "PŁATNOŚĆ BLIK KAWIARNIA ZŁOTA"
+        }
+      ]
+    },
+    {
+      "bankId": "pl-pko-bp",
+      "bankName": "PKO BP",
+      "exportVersion": "ipko-csv-v1",
+      "synthetic": true,
+      "verifiedOnRealSample": false,
+      "encoding": "utf-8",
+      "delimiter": ",",
+      "currency": "PLN",
+      "confirmedHeaders": [
+        "Data operacji",
+        "Data waluty",
+        "Typ transakcji",
+        "Kwota",
+        "Waluta",
+        "Saldo po transakcji",
+        "Opis transakcji"
+      ],
+      "signConvention": "signed_decimal_dot",
+      "expectedSumMinor": "570110",
+      "csv": "\"Data operacji\",\"Data waluty\",\"Typ transakcji\",\"Kwota\",\"Waluta\",\"Saldo po transakcji\",\"Opis transakcji\"\n\"2026-03-02\",\"2026-03-02\",\"Przelew na rachunek\",\"6200.00\",\"PLN\",\"12400.00\",\"Nazwa nadawcy: ACME SP. Z O.O.\",\"Tytuł: Wynagrodzenie za luty 2026\"\n\"2026-03-06\",\"2026-03-05\",\"Płatność kartą\",\"-148.90\",\"PLN\",\"12251.10\",\"Tytuł: SKLEP SPOŻYWCZY ŻABKA WARSZAWA\"\n\"2026-03-12\",\"2026-03-12\",\"Zlecenie stałe\",\"-350.00\",\"PLN\",\"11901.10\",\"Nazwa odbiorcy: ENERGIA POLSKA S.A.\",\"Tytuł: Opłata za prąd marzec\"\n",
+      "expected": [
+        {
+          "sourceId": null,
+          "booked": "2026-03-02",
+          "occurred": "2026-03-02",
+          "amount": { "minor": "620000", "currency": "PLN" },
+          "payee": "ACME SP. Z O.O.",
+          "title": "Wynagrodzenie za luty 2026"
+        },
+        {
+          "sourceId": null,
+          "booked": "2026-03-06",
+          "occurred": "2026-03-05",
+          "amount": { "minor": "-14890", "currency": "PLN" },
+          "payee": "",
+          "title": "SKLEP SPOŻYWCZY ŻABKA WARSZAWA"
+        },
+        {
+          "sourceId": null,
+          "booked": "2026-03-12",
+          "occurred": "2026-03-12",
+          "amount": { "minor": "-35000", "currency": "PLN" },
+          "payee": "ENERGIA POLSKA S.A.",
+          "title": "Opłata za prąd marzec"
+        }
+      ]
+    },
+    {
+      "bankId": "pl-ing",
+      "bankName": "ING Bank Śląski",
+      "exportVersion": "ing-mojeing-csv-v1",
+      "synthetic": true,
+      "verifiedOnRealSample": false,
+      "encoding": "utf-8",
+      "delimiter": ";",
+      "currency": "PLN",
+      "confirmedHeaders": [
+        "Data transakcji",
+        "Data księgowania",
+        "Dane kontrahenta",
+        "Tytuł",
+        "Nr rachunku",
+        "Nazwa banku",
+        "Szczegóły",
+        "Nr transakcji",
+        "Kwota transakcji (waluta rachunku)",
+        "Waluta"
+      ],
+      "signConvention": "signed_decimal_comma_with_source_id",
+      "expectedSumMinor": "228150",
+      "csv": "\"Lista transakcji\";;;;;;;;;;;;\n\"Dokument wygenerowany elektronicznie\";;;;;;;;;;;;\n;;;;;;;;;;;;\n\"Data transakcji\";\"Data księgowania\";\"Dane kontrahenta\";\"Tytuł\";\"Nr rachunku\";\"Nazwa banku\";\"Szczegóły\";\"Nr transakcji\";\"Kwota transakcji (waluta rachunku)\";\"Waluta\";\"Kwota blokady/zwolnienie blokady\";\"Waluta\";\"Saldo po transakcji\"\n\"2026-03-03\";\"2026-03-04\";\"PKP INTERCITY S.A.\";\"Bilet kolejowy Warszawa-Kraków\";\"\";\"\";\"P.KART\";\"'2026030400011223\";\"-169,00\";\"PLN\";\"\";\"\";\"4831,00\"\n\"2026-03-07\";\"2026-03-07\";\"FIRMA PRZYKŁADOWA SP. Z O.O.\";\"Premia kwartalna\";\"PL61109010140000071219812874\";\"Santander\";\"PRZELEW\";\"'2026030700099887\";\"2 450,50\";\"PLN\";\"\";\"\";\"7281,50\"\n\"2026-03-11\";\"\";\"LIDL POLSKA\";\"Blokada karty\";\"\";\"\";\"BLOKADA\";\"\";\"\";\"PLN\";\"-55,00\";\"PLN\";\"\"\n\"Dokument ma charakter informacyjny, nie stanowi dowodu księgowego.\";;;;;;;;;;;;\n",
+      "expected": [
+        {
+          "sourceId": "2026030400011223",
+          "booked": "2026-03-04",
+          "occurred": "2026-03-03",
+          "amount": { "minor": "-16900", "currency": "PLN" },
+          "payee": "PKP INTERCITY S.A.",
+          "title": "Bilet kolejowy Warszawa-Kraków"
+        },
+        {
+          "sourceId": "2026030700099887",
+          "booked": "2026-03-07",
+          "occurred": "2026-03-07",
+          "amount": { "minor": "245050", "currency": "PLN" },
+          "payee": "FIRMA PRZYKŁADOWA SP. Z O.O.",
+          "title": "Premia kwartalna"
+        }
+      ]
+    },
+    {
+      "bankId": "pl-santander",
+      "bankName": "Santander Bank Polska",
+      "exportVersion": "santander-pl-csv-v1",
+      "synthetic": true,
+      "verifiedOnRealSample": false,
+      "encoding": "utf-8",
+      "delimiter": ";",
+      "currency": "PLN",
+      "confirmedHeaders": [
+        "Data księgowania",
+        "Data operacji",
+        "Tytuł transakcji",
+        "Nadawca / Odbiorca",
+        "Rachunek kontrahenta",
+        "Kwota",
+        "Waluta"
+      ],
+      "signConvention": "signed_decimal_comma",
+      "expectedSumMinor": "-191001",
+      "csv": "Data księgowania;Data operacji;Tytuł transakcji;Nadawca / Odbiorca;Rachunek kontrahenta;Kwota;Waluta\n10-03-2026;09-03-2026;Czynsz mieszkaniowy marzec 2026;WSPÓLNOTA MIESZKANIOWA SŁONECZNA;PL12109000000000000000000001;-2 100,00;PLN\n12-03-2026;12-03-2026;Zwrot za zakupy online;ALLEGRO PAY SP. Z O.O.;PL98109000000000000000000002;189,99;PLN\n",
+      "expected": [
+        {
+          "sourceId": null,
+          "booked": "2026-03-10",
+          "occurred": "2026-03-09",
+          "amount": { "minor": "-210000", "currency": "PLN" },
+          "payee": "WSPÓLNOTA MIESZKANIOWA SŁONECZNA",
+          "title": "Czynsz mieszkaniowy marzec 2026"
+        },
+        {
+          "sourceId": null,
+          "booked": "2026-03-12",
+          "occurred": "2026-03-12",
+          "amount": { "minor": "18999", "currency": "PLN" },
+          "payee": "ALLEGRO PAY SP. Z O.O.",
+          "title": "Zwrot za zakupy online"
+        }
+      ]
+    },
+    {
+      "bankId": "pl-pekao",
+      "bankName": "Bank Pekao",
+      "exportVersion": "pekao24-csv-v1",
+      "synthetic": true,
+      "verifiedOnRealSample": false,
+      "encoding": "utf-8",
+      "delimiter": ";",
+      "currency": "PLN",
+      "confirmedHeaders": [
+        "Data księgowania",
+        "Data waluty",
+        "Nadawca / Odbiorca",
+        "Adres nadawcy / odbiorcy",
+        "Rachunek źródłowy",
+        "Rachunek docelowy",
+        "Tytuł",
+        "Kwota operacji",
+        "Waluta",
+        "Numer referencyjny",
+        "Typ operacji"
+      ],
+      "signConvention": "signed_decimal_comma_with_reference_id",
+      "expectedSumMinor": "125255",
+      "csv": "Data księgowania;Data waluty;Nadawca / Odbiorca;Adres nadawcy / odbiorcy;Rachunek źródłowy;Rachunek docelowy;Tytuł;Kwota operacji;Waluta;Numer referencyjny;Typ operacji\n08.03.2026;07.03.2026;APTEKA ZDROWIE;ul. Kwiatowa 5 Warszawa;PL00124000010000000000000001;PL00124000010000000000000002;Zakup leków;-87,45;PLN;PEK20260308001;TRANSAKCJA KARTĄ\n15.03.2026;15.03.2026;URZĄD SKARBOWY;ul. Skarbowa 1 Warszawa;PL00101000010000000000000009;PL00124000010000000000000001;Zwrot podatku PIT;1 340,00;PLN;PEK20260315002;PRZELEW PRZYCHODZĄCY\n",
+      "expected": [
+        {
+          "sourceId": "PEK20260308001",
+          "booked": "2026-03-08",
+          "occurred": "2026-03-07",
+          "amount": { "minor": "-8745", "currency": "PLN" },
+          "payee": "APTEKA ZDROWIE",
+          "title": "Zakup leków"
+        },
+        {
+          "sourceId": "PEK20260315002",
+          "booked": "2026-03-15",
+          "occurred": "2026-03-15",
+          "amount": { "minor": "134000", "currency": "PLN" },
+          "payee": "URZĄD SKARBOWY",
+          "title": "Zwrot podatku PIT"
+        }
+      ]
+    },
+    {
+      "bankId": "pl-alior",
+      "bankName": "Alior Bank",
+      "exportVersion": "alior-online-csv-v1",
+      "synthetic": true,
+      "verifiedOnRealSample": false,
+      "encoding": "utf-8",
+      "delimiter": ";",
+      "currency": "PLN",
+      "confirmedHeaders": [
+        "Data transakcji",
+        "Data księgowania",
+        "Nazwa nadawcy",
+        "Nazwa odbiorcy",
+        "Szczegóły transakcji",
+        "Kwota operacji",
+        "Waluta operacji",
+        "Kwota w walucie rachunku",
+        "Waluta rachunku"
+      ],
+      "signConvention": "signed_decimal_comma_account_currency",
+      "expectedSumMinor": "268880",
+      "csv": "Data transakcji;Data księgowania;Nazwa nadawcy;Nazwa odbiorcy;Szczegóły transakcji;Kwota operacji;Waluta operacji;Kwota w walucie rachunku;Waluta rachunku\n05-03-2026;06-03-2026;JAN KOWALSKI;ORLEN STACJA PALIW;Paliwo ON 45L;-295,80;PLN;-295,80;PLN\n09-03-2026;10-03-2026;JAN KOWALSKI;BOOKING.COM AMSTERDAM;Rezerwacja hotelu;-50,00;EUR;-215,40;PLN\n14-03-2026;14-03-2026;KLIENT BETA SP. Z O.O.;JAN KOWALSKI;Faktura FV/2026/03/01;3 200,00;PLN;3 200,00;PLN\n",
+      "expected": [
+        {
+          "sourceId": null,
+          "booked": "2026-03-06",
+          "occurred": "2026-03-05",
+          "amount": { "minor": "-29580", "currency": "PLN" },
+          "payee": "ORLEN STACJA PALIW",
+          "title": "Paliwo ON 45L"
+        },
+        {
+          "sourceId": null,
+          "booked": "2026-03-10",
+          "occurred": "2026-03-09",
+          "amount": { "minor": "-21540", "currency": "PLN" },
+          "payee": "BOOKING.COM AMSTERDAM",
+          "title": "Rezerwacja hotelu"
+        },
+        {
+          "sourceId": null,
+          "booked": "2026-03-14",
+          "occurred": "2026-03-14",
+          "amount": { "minor": "320000", "currency": "PLN" },
+          "payee": "KLIENT BETA SP. Z O.O.",
+          "title": "Faktura FV/2026/03/01"
+        }
+      ]
+    },
+    {
+      "bankId": "pl-millennium",
+      "bankName": "Bank Millennium",
+      "exportVersion": "millennium-csv-v1",
+      "synthetic": true,
+      "verifiedOnRealSample": false,
+      "encoding": "utf-8",
+      "delimiter": ",",
+      "currency": "PLN",
+      "confirmedHeaders": [
+        "Numer rachunku",
+        "Data transakcji",
+        "Data rozliczenia",
+        "Rodzaj transakcji",
+        "Na konto/Z konta",
+        "Odbiorca/Zleceniodawca",
+        "Opis",
+        "Obciążenia",
+        "Uznania",
+        "Saldo",
+        "Waluta"
+      ],
+      "signConvention": "separate_debit_credit_columns",
+      "expectedSumMinor": "523581",
+      "csv": "\"Numer rachunku\",\"Data transakcji\",\"Data rozliczenia\",\"Rodzaj transakcji\",\"Na konto/Z konta\",\"Odbiorca/Zleceniodawca\",\"Opis\",\"Obciążenia\",\"Uznania\",\"Saldo\",\"Waluta\"\n\"PL83116022020000000012345678\",\"2026-03-04\",\"2026-03-05\",\"PŁATNOŚĆ KARTĄ\",\"\",\"ROSSMANN SDP\",\"Zakupy drogeryjne\",\"-74.20\",\"\",\"4925.80\",\"PLN\"\n\"PL83116022020000000012345678\",\"2026-03-08\",\"2026-03-08\",\"PRZELEW ZEWNĘTRZNY\",\"\",\"TECHCORP S.A.\",\"Wypłata pensji\",\"\",\"5400.00\",\"10325.80\",\"PLN\"\n\"PL83116022020000000012345678\",\"2026-03-11\",\"2026-03-11\",\"PRZELEW WYCHODZĄCY\",\"\",\"ORANGE POLSKA\",\"Abonament telefon\",\"89.99\",\"\",\"10235.81\",\"PLN\"\n",
+      "expected": [
+        {
+          "sourceId": null,
+          "booked": "2026-03-05",
+          "occurred": "2026-03-04",
+          "amount": { "minor": "-7420", "currency": "PLN" },
+          "payee": "ROSSMANN SDP",
+          "title": "Zakupy drogeryjne"
+        },
+        {
+          "sourceId": null,
+          "booked": "2026-03-08",
+          "occurred": "2026-03-08",
+          "amount": { "minor": "540000", "currency": "PLN" },
+          "payee": "TECHCORP S.A.",
+          "title": "Wypłata pensji"
+        },
+        {
+          "sourceId": null,
+          "booked": "2026-03-11",
+          "occurred": "2026-03-11",
+          "amount": { "minor": "-8999", "currency": "PLN" },
+          "payee": "ORANGE POLSKA",
+          "title": "Abonament telefon"
+        }
+      ]
+    },
+    {
+      "bankId": "pl-revolut",
+      "bankName": "Revolut",
+      "exportVersion": "revolut-csv-en-v1",
+      "synthetic": true,
+      "verifiedOnRealSample": false,
+      "encoding": "utf-8",
+      "delimiter": ",",
+      "currency": "PLN",
+      "confirmedHeaders": [
+        "Type",
+        "Product",
+        "Started Date",
+        "Completed Date",
+        "Description",
+        "Amount",
+        "Fee",
+        "Currency",
+        "State",
+        "Balance"
+      ],
+      "signConvention": "signed_amount_minus_positive_fee_completed_only",
+      "expectedSumMinor": "56110",
+      "csv": "Type,Product,Started Date,Completed Date,Description,Amount,Fee,Currency,State,Balance\nTOPUP,Current,2026-03-01 09:10:00,2026-03-01 09:10:05,Apple Pay Top-Up,1000.00,0.00,PLN,COMPLETED,1000.00\nCARD_PAYMENT,Current,2026-03-02 18:45:12,2026-03-03 08:12:00,Zabka Warszawa,-34.90,0.00,PLN,COMPLETED,965.10\nEXCHANGE,Current,2026-03-07 14:00:00,2026-03-07 14:00:01,Exchanged to EUR,-400.00,4.00,PLN,COMPLETED,561.10\nCARD_PAYMENT,Current,2026-03-08 11:00:00,,Pending Hotel Hold,-250.00,0.00,PLN,PENDING,\nCARD_PAYMENT,Current,2026-03-09 12:00:00,2026-03-09 12:05:00,Reverted Merchant,-99.00,0.00,PLN,REVERTED,561.10\n",
+      "expected": [
+        {
+          "sourceId": null,
+          "booked": "2026-03-01",
+          "occurred": "2026-03-01",
+          "amount": { "minor": "100000", "currency": "PLN" },
+          "payee": "Apple Pay Top-Up",
+          "title": "TOPUP"
+        },
+        {
+          "sourceId": null,
+          "booked": "2026-03-03",
+          "occurred": "2026-03-02",
+          "amount": { "minor": "-3490", "currency": "PLN" },
+          "payee": "Zabka Warszawa",
+          "title": "CARD_PAYMENT"
+        },
+        {
+          "sourceId": null,
+          "booked": "2026-03-07",
+          "occurred": "2026-03-07",
+          "amount": { "minor": "-40400", "currency": "PLN" },
+          "payee": "Exchanged to EUR",
+          "title": "EXCHANGE"
+        }
+      ]
+    }
+  ],
+  "variants": {
+    "mbankV2": {
+      "bankId": "pl-mbank",
+      "exportVersion": "mbank-retail-csv-v2",
+      "synthetic": true,
+      "verifiedOnRealSample": false,
+      "expectedSumMinor": "-15500",
+      "csv": "Data operacji;Data księgowania;Opis operacji;Tytuł;Nadawca/Odbiorca;Numer konta;Kwota;Saldo po operacji\n2026-03-05;2026-03-06;PRZELEW WYCHODZĄCY;Opłata za internet;VECTRA S.A.;PL11114000000000000000000001;-155,00 PLN;4 845,00 PLN\n",
+      "expected": [
+        {
+          "sourceId": null,
+          "booked": "2026-03-06",
+          "occurred": "2026-03-05",
+          "amount": { "minor": "-15500", "currency": "PLN" },
+          "payee": "VECTRA S.A.",
+          "title": "Opłata za internet"
+        }
+      ]
+    },
+    "revolutPl": {
+      "bankId": "pl-revolut",
+      "exportVersion": "revolut-csv-pl-v1",
+      "synthetic": true,
+      "verifiedOnRealSample": false,
+      "expectedSumMinor": "-10250",
+      "csv": "Rodzaj,Produkt,Data rozpoczęcia,Data zakończenia,Opis,Kwota,Opłata,Waluta,Stan,Saldo\nPŁATNOŚĆ KARTĄ,Bieżące,2026-03-10 10:15:00,2026-03-10 10:16:00,Piekarnia Grzybki,-100.00,2.50,PLN,ZAKOŃCZONO,897.50\nPŁATNOŚĆ KARTĄ,Bieżące,2026-03-11 12:00:00,,Blokada testowa,-50.00,0.00,PLN,OCZEKUJĄCA,\n",
+      "expected": [
+        {
+          "sourceId": null,
+          "booked": "2026-03-10",
+          "occurred": "2026-03-10",
+          "amount": { "minor": "-10250", "currency": "PLN" },
+          "payee": "Piekarnia Grzybki",
+          "title": "PŁATNOŚĆ KARTĄ"
+        }
+      ]
+    }
+  },
+  "changedHeaders": {
+    "synthetic": true,
+    "verifiedOnRealSample": false,
+    "delimiter": "|",
+    "csv": "DATA_KS|DATA_OP|KONTRAHENT|OPIS_OPERACJI|OBCIAZENIE|UZNANIE|WALUTA|REF_ID\n15.03.2026|14.03.2026|Księgarnia Znak|Książki techniczne|129,90||PLN|CUST-001\n16.03.2026|16.03.2026|Zwrot VAT|Korekta rozliczenia||450,00|PLN|CUST-002\n",
+    "expectedSumMinor": "32010",
+    "expected": [
+      {
+        "sourceId": "CUST-001",
+        "booked": "2026-03-15",
+        "occurred": "2026-03-14",
+        "amount": { "minor": "-12990", "currency": "PLN" },
+        "payee": "Księgarnia Znak",
+        "title": "Książki techniczne"
+      },
+      {
+        "sourceId": "CUST-002",
+        "booked": "2026-03-16",
+        "occurred": "2026-03-16",
+        "amount": { "minor": "45000", "currency": "PLN" },
+        "payee": "Zwrot VAT",
+        "title": "Korekta rozliczenia"
+      }
+    ]
+  },
+  "malformedRows": {
+    "synthetic": true,
+    "verifiedOnRealSample": false,
+    "bankId": "pl-santander",
+    "csv": "Data księgowania;Data operacji;Tytuł transakcji;Nadawca / Odbiorca;Rachunek kontrahenta;Kwota;Waluta\n10-03-2026;10-03-2026;Poprawny przelew;SKLEP A;PL12109000000000000000000001;-50,00;PLN\n31-02-2026;10-03-2026;Błędna data;SKLEP B;PL12109000000000000000000002;-25,00;PLN\n11-03-2026;11-03-2026;Błędna kwota;SKLEP C;PL12109000000000000000000003;NOT_A_NUMBER;PLN\n12-03-2026;12-03-2026;Drugi poprawny;SKLEP D;PL12109000000000000000000004;120,00;PLN\n",
+    "expectedValidSumMinor": "7000"
+  }
+}

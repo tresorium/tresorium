@@ -1,0 +1,63 @@
+{
+  "name": "@tresorium/imports",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "@tresorium/source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./grid": {
+      "@tresorium/source": "./src/grid.ts",
+      "types": "./dist/grid.d.ts",
+      "import": "./dist/grid.js"
+    },
+    "./limits": {
+      "@tresorium/source": "./src/limits.ts",
+      "types": "./dist/limits.d.ts",
+      "import": "./dist/limits.js"
+    },
+    "./mt940": {
+      "@tresorium/source": "./src/mt940.ts",
+      "types": "./dist/mt940.d.ts",
+      "import": "./dist/mt940.js"
+    },
+    "./ofx": {
+      "@tresorium/source": "./src/ofx.ts",
+      "types": "./dist/ofx.d.ts",
+      "import": "./dist/ofx.js"
+    },
+    "./statement": {
+      "@tresorium/source": "./src/statement.ts",
+      "types": "./dist/statement.d.ts",
+      "import": "./dist/statement.js"
+    },
+    "./xml": {
+      "@tresorium/source": "./src/xml.ts",
+      "types": "./dist/xml.d.ts",
+      "import": "./dist/xml.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --emitDeclarationOnly"
+  },
+  "devDependencies": {
+    "typescript": "6.0.3"
+  },
+  "dependencies": {
+    "@tresorium/core": "workspace:*",
+    "@zip.js/zip.js": "2.27.0",
+    "csv-parse": "7.0.3",
+    "fast-xml-parser": "5.12.1",
+    "read-excel-file": "9.3.29"
+  }
+}

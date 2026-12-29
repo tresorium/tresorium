@@ -1,0 +1,51 @@
+{
+  "title": "Kieszonkowe i słoiki dla dzieci",
+  "badge": "Prowadzone przez opiekunów · Bez kont dzieci",
+  "summary": "Skonfiguruj cykliczne kieszonkowe, podział na słoiki (wydatki, oszczędności, cel/darowizny) oraz przejrzystą historię wypłat bez zakładania dzieciom osobnych kont logowania.",
+  "steps": {
+    "create_program": {
+      "title": "Utwórz program kieszonkowego",
+      "body": "Podaj imię dziecka, walutę i docelowy zakres. Program działa jako klarowny rejestr prowadzony wspólnie przez opiekunów."
+    },
+    "cadence_amount": {
+      "title": "Ustal rytm wypłat i bazową kwotę",
+      "body": "Wybierz częstotliwość (tygodniowo albo miesięcznie) i stałą kwotę — ułatwia to naukę planowania budżetu bez ciągłych negocjacji."
+    },
+    "jar_split": {
+      "title": "Podziel kieszonkowe na słoiki (suma 100%)",
+      "body": "Skonfiguruj procentowy podział między słoiki, np. na bieżące wydatki, większy cel oraz odkładanie. Suma udziałów musi wynosić równo 100%."
+    },
+    "record_entry": {
+      "title": "Zaksięguj wpływ lub wydatek ze słoika",
+      "body": "Każdy wpływ, wypłata albo przeniesienie między słoikami trafia do zakładki Historia z pełnym śladem zmian."
+    },
+    "guardians": {
+      "title": "Sprawdź widoczność opiekunów",
+      "body": "W zakładce Opiekunowie zweryfikuj, kto w gospodarstwie domowym może dopisywać wypłaty, a kto ma wyłącznie podgląd."
+    }
+  },
+  "copyBoxes": {
+    "jar_split_template": {
+      "label": "Popularny podział na 3 słoiki (60 / 30 / 10)",
+      "hint": "Przykładowy model edukacyjny — dostosuj proporcje do wieku dziecka.",
+      "content": "Bieżące wydatki: 60%\nWiększy cel / oszczędności: 30%\nDzielenie się / prezenty: 10%"
+    }
+  },
+  "conditionalWarnings": {
+    "guardian_managed_only": {
+      "title": "Rejestr wyłącznie pod kontrolą opiekunów",
+      "body": "Dzieci nie otrzymują osobnych kont logowania ani dostępu do księgi dorosłych — cały moduł służy wspólnemu przeglądaniu na ekranie opiekuna."
+    }
+  },
+  "caveat": "Wpisy w słoikach kieszonkowego są oddzielnym rejestrem edukacyjnym i nie modyfikują sald Twoich kont bankowych bez jawnej transakcji.",
+  "primaryCtaLabel": "Przejdź do słoików kieszonkowego",
+  "keywords": [
+    "kieszonkowe",
+    "słoiki",
+    "dzieci",
+    "rodzina",
+    "opiekunowie",
+    "historia",
+    "podział"
+  ]
+}

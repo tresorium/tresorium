@@ -1,0 +1,59 @@
+{
+  "title": "PIT-38 Çalışma Vergi Raporu (Polonya)",
+  "badge": "Polonya (PL) · Yalnızca çalışma taslağı",
+  "summary": "Tresorium'un kapanan lotları FIFO ile nasıl eşleştirdiğini, para birimlerini NBP D-1 kurlarıyla nasıl çevirdiğini ve resmî beyannamenizi vermeden önce eksikleri nasıl işaretlediğini adım adım inceleyin.",
+  "steps": {
+    "year_rules": {
+      "title": "Vergi yılını seçin ve kural uyumunu doğrulayın",
+      "body": "Seçilen vergi yılının uygulanan kural setiyle eşleştiğini onaylayın. Kural uyumsuzluğu uyarısı görünürse tutarları yalnızca bilgilendirme amaçlı değerlendirin."
+    },
+    "lots_fifo": {
+      "title": "Kapanan lotları ve FIFO maliyet tabanını inceleyin",
+      "body": "Tresorium satışları en eski alış lotlarıyla (FIFO) eşleştirir ve gelir ile maliyetleri bir önceki iş gününe ait resmî NBP kuru (D-1) üzerinden PLN'ye çevirir."
+    },
+    "dividends_wht": {
+      "title": "Yabancı temettüleri ve WHT kesintisini doğrulayın",
+      "body": "Kalan Polonya vergi farkının doğru hesaplanması için her yabancı temettünün ödeme para biriminde brüt tutar ve kesilen stopaj vergisi (WHT) ile kaydedildiğini doğrulayın."
+    },
+    "exclusions": {
+      "title": "IKE, IKZE, PPK ve OIPE istisnalarını onaylayın",
+      "body": "Vergiden muaf Polonya emeklilik hesapları PIT-38'den otomatik olarak hariç tutulur. Hesapların doğru sınıflandırılması için portföy atamalarını kontrol edin."
+    },
+    "reconcile": {
+      "title": "PIT-8C ve aracı kurum ekstreleriyle mutabakat yapın",
+      "body": "Resmî beyannamenizi göndermeden önce taslak toplamlarını her zaman resmî PIT-8C formları veya yıllık aracı kurum ekstreleriyle karşılaştırın."
+    }
+  },
+  "copyBoxes": {
+    "pit38_checklist": {
+      "label": "Beyan öncesi doğrulama listesi",
+      "content": "1. Vergi yılı uygulanan rapor kurallarıyla eşleşiyor\n2. Tüm alış ve satışlar boşluksuz kaydedildi\n3. Yabancı para birimleri için NBP D-1 kurları eksiksiz\n4. Yabancı temettüler kesilen WHT tutarını içeriyor\n5. PIT-8C / yıllık aracı kurum raporuyla mutabık kılındı"
+    }
+  },
+  "conditionalWarnings": {
+    "draft_only": {
+      "title": "Yalnızca çalışma taslağı — resmî beyanname değildir",
+      "body": "Tresorium resmî bir vergi beyannamesi veya vergi danışmanlığı değil, yardımcı bir çalışma özeti hazırlar. Göndermeden önce rakamları her zaman PIT-8C veya yetkili bir danışmanla doğrulayın."
+    },
+    "rules_mismatch": {
+      "title": "Vergi yılı kural seti uyumsuzluğu",
+      "body": "Seçilen vergi yılı bu yıl için doğrulanmış bir kural setiyle eşleşmiyor — yasal oranları ve eşikleri elle doğrulayın."
+    },
+    "incomplete": {
+      "title": "Eksik veri veya NBP döviz kuru tespit edildi",
+      "body": "Bir veya daha fazla işlemde döviz kuru kaydı ya da alış lotu eksik. Yatırımlar ekranında eksik işlemleri tamamlayın veya ücretsiz NBP kurlarını yenileyin."
+    }
+  },
+  "caveat": "PIT-38 özellikle Polonya vergi mukimliği (PL) için geçerlidir ve eksiksiz işlem ile temettü kayıtlarına bağlıdır.",
+  "primaryCtaLabel": "PIT-38 rapor durumuna git",
+  "keywords": [
+    "pit-38",
+    "pit38",
+    "vergi",
+    "fifo",
+    "nbp",
+    "temettüler",
+    "wht",
+    "pit-8c"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "title": "Privasi Rumah Tangga: Milik saya, Bersama, dan Semua",
+  "badge": "Isolasi anggota ketat",
+  "summary": "Pahami dengan pasti siapa yang melihat apa di ruang kerja rumah tangga bersama dan cara mengatur tagihan bersama tanpa membuka rekening pribadi.",
+  "steps": {
+    "check_role": {
+      "title": "Tinjau peran anggota rumah tangga",
+      "body": "Pemilik mengelola pengaturan ruang kerja, Anggota mengedit item bersama selain cakupan pribadi Milik saya, dan Pengamat memiliki akses baca-saja untuk data bersama."
+    },
+    "pick_view": {
+      "title": "Pahami pengalih tampilan di bagian atas",
+      "body": "Beralih antara Milik saya, Bersama, dan Semua di bawah untuk melihat batas visibilitas pasti pada setiap tampilan."
+    },
+    "check_target_visibility": {
+      "title": "Selalu periksa cakupan target saat membuat entri",
+      "body": "Pada tampilan Semua, formulir menampilkan secara eksplisit apakah entri baru disimpan ke Milik saya atau Bersama — Tresorium tidak pernah mengalihkan cakupan diam-diam."
+    },
+    "preview_settlement": {
+      "title": "Penyelesaian tidak pernah membuka rekening pribadi",
+      "body": "Penyelesaian rumah tangga hanya membaca transaksi bersama atau nominal yang secara eksplisit ditandai untuk pembagian bersama."
+    },
+    "republish_or_revoke": {
+      "title": "Cabut undangan atau keluar kapan saja",
+      "body": "Mencabut akses langsung memutus visibilitas ruang kerja bersama sambil menjaga batas privasi tetap utuh."
+    }
+  },
+  "copyBoxes": {
+    "privacy_checklist": {
+      "label": "3 aturan emas privasi rumah tangga",
+      "content": "• Milik saya = ketat hanya rekening, transaksi, dan dokumen pribadi Anda\n• Bersama = rekening, anggaran, dan struk rumah tangga bersama\n• Semua = Milik saya + Bersama milik Anda (TIDAK PERNAH menampilkan data pribadi anggota lain)"
+    }
+  },
+  "variants": {
+    "mine": {
+      "label": "Tampilan: Milik saya",
+      "body": "Menampilkan ketat rekening, transaksi, dokumen, dan portofolio pribadi Anda saja. Tidak ada anggota rumah tangga lain yang dapat mengakses cakupan ini."
+    },
+    "ours": {
+      "label": "Tampilan: Bersama",
+      "body": "Menampilkan rekening, anggaran, tagihan, dan struk rumah tangga bersama yang terlihat bagi anggota rumah tangga berwenang."
+    },
+    "all": {
+      "label": "Tampilan: Semua",
+      "body": "Menggabungkan cakupan Milik saya dengan Bersama untuk ringkasan pribadi Anda — tidak pernah menampilkan keuangan pribadi orang lain."
+    }
+  },
+  "conditionalWarnings": {
+    "all_never_exposes_others": {
+      "title": "Tampilan Semua tidak pernah menampilkan keuangan pribadi orang lain",
+      "body": "Setiap anggota yang membuka tampilan Semua hanya melihat data Milik saya miliknya sendiri digabung dengan data Bersama."
+    }
+  },
+  "caveat": "Isolasi data pribadi vs. bersama ditegakkan di sisi server pada setiap kueri API, termasuk aksi cepat dan obrolan Treso.",
+  "primaryCtaLabel": "Ke kartu privasi rumah tangga",
+  "keywords": [
+    "rumah tangga",
+    "keluarga",
+    "milik saya",
+    "bersama",
+    "semua",
+    "privasi",
+    "visibilitas",
+    "peran"
+  ]
+}

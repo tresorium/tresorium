@@ -1,0 +1,126 @@
+{
+  "emergencyVault": {
+    "title": "緊急アーカイブ",
+    "description": "再認証で保護された、信頼できる家族向けの引き継ぎチェックリストと重要手順書です。",
+    "emptyTitle": "緊急アーカイブは空です",
+    "emptyDescription": "主要な金融機関の参照情報と定期見直しリマインダーを、都度再認証の保護下に保管できます。",
+    "reviewInterval": "{{days}}日ごとに定期見直し",
+    "reviewNeeded": "見直し推奨",
+    "upToDate": "最新",
+    "reviewReasonsTitle": "見直し推奨の理由",
+    "reviewReasons": {
+      "empty_vault": "引き継ぎ項目がまだ保存されていません",
+      "review_date_due": "予定の見直し日に到達しました",
+      "wealth_changed": "前回の更新以降に口座または資産が変更されました"
+    },
+    "forbiddenTitle": "パスワード、PIN、カード番号全桁、CVV、2FAシークレット、リカバリーコード、APIトークン、秘密鍵、シードフレーズの入力は厳禁です。",
+    "limitationNotice": "パターン検証により既知の認証情報形式、カード番号、秘密鍵、シード、トークンは遮断されますが、通常の単語で書かれた任意のパスワードを確実に検出できるわけではありません。パスワードや機密情報は絶対に入力しないでください。生のメモや添付ファイル本文が自動取り込みされることはありません。",
+    "addItemTitle": "管理された引き継ぎ項目を追加",
+    "editItemTitle": "引き継ぎ項目を更新",
+    "formHint": "最大240文字までの簡潔な説明を入力してください。末尾4桁とネットワーク検証済みの暗号資産公開アドレスのみ入力できます。",
+    "itemsTitle": "保存済みの引き継ぎ項目",
+    "itemsDescription": "公開範囲ごとのDEKで暗号化され、通常のZIPバックアップには一切含まれません。",
+    "inventoryTitle": "検出された資産・契約の参照情報",
+    "inventoryDescription": "閲覧可能な範囲からの概要参照情報です（生のメモや添付ファイル本文は含まれません）。",
+    "inventoryCount": "表示対象 {{count}}件",
+    "actions": "操作",
+    "saveBtn": "項目を保存",
+    "updateBtn": "項目を更新",
+    "saving": "保存中...",
+    "editBtn": "編集",
+    "cancelEdit": "キャンセル",
+    "savedNotice": "引き継ぎ項目を暗号化して保存しました。",
+    "updatedNotice": "引き継ぎ項目を更新しました。",
+    "loadError": "緊急アーカイブの項目を読み込めませんでした。",
+    "saveError": "緊急アーカイブの項目を保存できませんでした。",
+    "visibility": {
+      "private": "個人（自分のみ）",
+      "shared": "共有（世帯）"
+    },
+    "fields": {
+      "section": "セクション",
+      "visibility": "公開範囲",
+      "label": "金融機関または項目名",
+      "contact": "連絡窓口",
+      "instruction": "引き継ぎ手順",
+      "last4": "末尾4桁（任意）",
+      "location": "書類またはハードウェアの保管場所（任意）",
+      "publicAddress": "暗号資産の公開アドレス（任意）",
+      "reviewOn": "次回見直し日（任意）"
+    },
+    "placeholders": {
+      "label": "例：メイン銀行の普通口座",
+      "contact": "例：相続相談窓口または担当者の電話番号",
+      "instruction": "例：窓口で必要書類を提示（パスワードやPINは記載しないこと）",
+      "location": "例：自宅書棚2段目のファイル",
+      "publicAddress": "例：bc1... または 0x... または solana:..."
+    },
+    "sections": {
+      "banks": "銀行",
+      "brokers": "証券会社",
+      "bonds": "国債",
+      "crypto": "暗号資産",
+      "metals": "貴金属",
+      "real_estate": "不動産",
+      "vehicles": "車両",
+      "loans": "ローン・負債",
+      "policies": "保険・契約証券",
+      "business": "事業・会計",
+      "instructions": "手順・連絡先"
+    },
+    "export": {
+      "title": "再認証付き・印刷用HTML/PDFエクスポート",
+      "description": "外部リソースゼロ、PWAキャッシュなし、厳密な公開範囲分離のもと、ローカルでPDF印刷できるスタンドアロン型オフラインHTMLを生成します。",
+      "scopeLabel": "含める資産の公開範囲",
+      "views": {
+        "mine": "自分の資産のみ（個人のみ）",
+        "ours": "共有資産のみ（世帯のみ）",
+        "all": "自分＋共有（パートナーの個人データは除外）"
+      },
+      "amountsLabel": "金額の開示レベル",
+      "amounts": {
+        "none": "金額を表示しない（標準）",
+        "approximate": "概算額（千単位で丸め）",
+        "full": "正確な全額"
+      },
+      "includeLocations": "貴重品・ハードウェアの物理的な保管場所を含める",
+      "includeAddresses": "暗号資産の公開アドレスを含める",
+      "selectCol": "含める",
+      "selectionModeLabel": "エクスポート選択モード",
+      "selectionModes": {
+        "explicit": "明示的にチェックした項目のみ（アーカイブ{{items}}件、資産参照{{inventory}}件）",
+        "allInView": "選択した公開範囲内で表示可能な全項目（明示的確認が必要）"
+      },
+      "selectionRequired": "上のアーカイブ項目または資産参照を1件以上選択するか、選択モードを「公開範囲内の全項目」へ明示的に切り替えてください。",
+      "reauthPasswordLabel": "この1回限りのエクスポートを承認するためパスワードを入力",
+      "noAutoDeliveryNotice": "Tresoriumが緊急アーカイブのファイルを自動送信することはなく、デッドマンズスイッチ機能も実装していません。各パートナーが自身の個人パートを確認し個別にエクスポートします。",
+      "downloadHtmlBtn": "確認して印刷用HTMLをダウンロード",
+      "exporting": "認証およびエクスポート中...",
+      "downloadedNotice": "印刷用の緊急アーカイブHTMLをローカルにダウンロードしました。オフラインで開き、必要に応じてPDF印刷してください。",
+      "passwordRequired": "このエクスポートを承認するには現在のパスワードを入力してください。",
+      "reauthFailed": "再認証に失敗しました。パスワードを確認してもう一度お試しください。",
+      "failed": "緊急アーカイブのエクスポートに失敗したか、ブロックされました。",
+      "outOfScopeBadge": "エクスポート範囲外",
+      "summaryTitle": "エクスポート概要",
+      "summaryIncluded": "範囲「{{scope}}」で合計 {{total}} 件（金庫 {{items}} 件、資産目録 {{inventory}} 件）をエクスポートします。",
+      "scopeMismatchWarning": "選択された {{excluded}} 件は現在の範囲（{{scope}}）外のため除外されます。エクスポート前に範囲を「すべて」に広げるか選択を外してください。",
+      "expandScopeAction": "すべての範囲を含める",
+      "pruneExcludedAction": "範囲外の項目を解除",
+      "scopeSyncing": "選択した範囲の概要を同期中…",
+      "scopeSyncError": "選択したエクスポート範囲の項目を読み込めませんでした。もう一度お試しください。"
+    },
+    "bundle": {
+      "recipientLabel": "オフラインage公開受信者キー（任意・.zip.ageバンドル用）",
+      "recipientPlaceholder": "age1pq1... または age1...",
+      "separateChannelHint": "公開用のage受信者キーのみを貼り付けてください（AGE-SECRET-KEY-... は絶対に入力しないでください）。復号用の秘密鍵は物理媒体など別経路で渡し、必ず一度オフライン復号テストを行ってください。",
+      "downloadAgeBtn": "確認して暗号化.zip.ageバンドルをダウンロード",
+      "recipientRequired": "暗号化バンドルを作成するには有効なage公開受信者キー（age1pq1... または age1...）を入力してください。",
+      "downloadedNotice": "暗号化された.zip.age緊急アーカイブバンドルをダウンロードしました。公式age v1.4.0でオフライン復号をテストし、manifest.jsonのSHA-256ハッシュを検証してください。",
+      "failed": "暗号化緊急アーカイブバンドルのエクスポートに失敗したか、ブロックされました。"
+    },
+    "statusChecking": "確認中...",
+    "statusError": "状態を取得できません",
+    "statusEmpty": "未設定",
+    "closeFormBtn": "フォームを隠す"
+  }
+}

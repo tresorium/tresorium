@@ -1,0 +1,78 @@
+{
+  "title": "スマホ通知の受信トレイ自動化",
+  "badge": "AIなしローカル · エイリアス＋トークンのみ",
+  "summary": "Android や iOS の決済通知を Tresorium の受信トレイ確認キューへ直接転送します。届いたイベントはあなたが承認するまで元帳へ記帳されません。",
+  "steps": {
+    "enable_module": {
+      "title": "受信トレイモジュールが有効か確認",
+      "body": "「ワークスペース設定」を開き、対象ワークスペースで「ファイナンス受信トレイ」モジュールが有効になっていることを確認します。"
+    },
+    "create_alias": {
+      "title": "セキュリティ画面で口座エイリアスを作成",
+      "body": "「セキュリティ・アクセス」画面で口座に紐づく短い識別名（例: personal-card）を追加します — スマホから生の IBAN や内部IDを送信する必要はありません。"
+    },
+    "create_token": {
+      "title": "最小権限のデバイストークンを発行",
+      "body": "受信トレイ書き込み専用にスコープを限定した個人アクセストークン（PAT）を作成し、スマホの自動化アプリへ一度だけ直接コピーします。"
+    },
+    "configure_device": {
+      "title": "スマホ側で HTTP POST リクエストを設定",
+      "body": "下のヘッダーおよび JSON ボディのテンプレート（イベントごとに一意の Idempotency-Key を付与）を使い、お使いの自動化アプリに合わせて設定します。"
+    },
+    "test_event": {
+      "title": "テストイベントを送信し受信トレイで承認",
+      "body": "少額のテスト通知を送信し、Tresorium の受信トレイで承認または却下します — 同じ Idempotency-Key による再送は自動で重複排除されます。"
+    }
+  },
+  "copyBoxes": {
+    "inbox_json_template": {
+      "label": "JSON ペイロードテンプレート（機密情報なし）",
+      "hint": "負の最小通貨単位は支出を表します（例: -4299 = -42.99）。accountAlias をセキュリティ画面で作成したエイリアスに置き換えてください。"
+    },
+    "inbox_headers_template": {
+      "label": "HTTP ヘッダーテンプレート",
+      "hint": "<device-inbox-token> はスマホの自動化アプリ内でのみ PAT に置き換えてください — 実トークンをメモやチャットへ貼り付けないでください。"
+    }
+  },
+  "variants": {
+    "macrodroid": {
+      "label": "MacroDroid（Android）",
+      "body": "トリガー：銀行アプリからの通知を受信。アクション：HTTP リクエスト（POST）で application/json、Authorization Bearer ヘッダー、および日時＋金額から生成した Idempotency-Key を送信します。"
+    },
+    "tasker": {
+      "label": "Tasker（Android）",
+      "body": "プロファイル：Event → UI → Notification（銀行アプリ）。タスク：金額と店舗名のローカル変数を使って上記 JSON ペイロードを HTTP Request POST で送信します。"
+    },
+    "apple_shortcuts": {
+      "label": "Apple Shortcuts（iOS）",
+      "body": "オートメーション：Apple Pay トランザクション（ウォレット）。アクション：「URLの内容を取得」を POST に設定し、Authorization と Idempotency-Key ヘッダー、取引金額と加盟店名を渡します。"
+    },
+    "custom": {
+      "label": "カスタムスクリプト / Webhook",
+      "body": "ご利用の Tresorium インスタンスの /api/v1/inbox へ HTTPS POST を送信し、通信リトライで重複が発生しないよう一意の Idempotency-Key ヘッダーを付与してください。"
+    }
+  },
+  "conditionalWarnings": {
+    "no_sensitive_payload": {
+      "title": "カード番号全体や SMS 認証コードは絶対に送信しないでください",
+      "body": "JSON ボディには金額・通貨・日時・店舗名・エイリアスのみを含めてください。カード番号（PAN）、CVV/CVC、ワンタイム認証コードの送信は厳格に禁止されています。"
+    },
+    "no_aliases": {
+      "title": "口座エイリアスがまだ設定されていません",
+      "body": "セキュリティ画面で受信トレイ用エイリアスがまだ作成されていません。スマホからイベントを送る前に少なくとも1つエイリアスを追加してください。"
+    }
+  },
+  "caveat": "受信トレイのイベントは必ず確認キューに入ります — 承認または明示的なルールなしに外部通知が自動で記帳されることはありません。",
+  "primaryCtaLabel": "セキュリティのエイリアス設定へ",
+  "keywords": [
+    "受信トレイ",
+    "macrodroid",
+    "tasker",
+    "apple shortcuts",
+    "ショートカット",
+    "エイリアス",
+    "スマホ",
+    "自動化",
+    "トークン"
+  ]
+}

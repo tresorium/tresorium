@@ -1,0 +1,56 @@
+{
+  "title": "Veilig CSV-afschriften importeren",
+  "badge": "Lokaal zonder AI · Voorbeeld vóór opslaan",
+  "summary": "Importeer banktransacties zonder risico op duplicaten. Tresorium bouwt eerst een volledig voorbeeld, controleert datums en bedragen en markeert conflicten voordat er iets in je grootboek komt.",
+  "steps": {
+    "select_file": {
+      "title": "Kies de doelrekening en het CSV-bestand",
+      "body": "Selecteer één exacte rekening binnen het gekozen bereik (Privé of Samen) en upload het CSV-afschrift dat je bij je bank hebt geëxporteerd (UTF-8 of Windows-1250)."
+    },
+    "mapping": {
+      "title": "Controleer kolomkoppeling en scheidingsteken",
+      "body": "Bevestig dat de kolommen voor datum, bedrag, valuta en tegenpartij overeenkomen met de indeling van je afschrift. Zie de minimale voorbeeldtabel hieronder."
+    },
+    "preview": {
+      "title": "Start het importvoorbeeld",
+      "body": "Klik op Voorbeeld — er wordt nog niets in het grootboek geschreven. Bekijk nieuwe rijen, mogelijke duplicaten en eventuele rijen met opmaakfouten."
+    },
+    "conflicts": {
+      "title": "Los conflicten en ongeldige rijen op",
+      "body": "Kies voor elk gemarkeerd duplicaat Overslaan of Toch importeren. Herstel onjuiste datums of bedragen in je bestand of laat ongeldige rijen uitgesloten."
+    },
+    "verify": {
+      "title": "Sla de batch op en controleer je saldo",
+      "body": "Vergelijk het berekende saldo na het opslaan met je bankafschrift. Ontbreekt eerdere historie, stel dan een beginsaldo in op het scherm Rekeningen."
+    }
+  },
+  "copyBoxes": {
+    "csv_sample": {
+      "label": "Minimale voorbeeldindeling voor CSV",
+      "hint": "Gebruik deze kolomkoppen wanneer je vóór het uploaden zelf een spreadsheet klaarmaakt.",
+      "content": "date,amount,currency,payee,title\n2026-12-10,-42.50,PLN,Bakkerij,Brood\n2026-12-11,4500.00,PLN,Werkgever,Salaris"
+    }
+  },
+  "conditionalWarnings": {
+    "conflicts": {
+      "title": "Mogelijke duplicaten gevonden in het voorbeeld",
+      "body": "Sommige rijen komen overeen met transacties die al in je grootboek staan. Controleer conflicten vóór het opslaan zodat uitgaven niet dubbel worden geteld."
+    },
+    "invalid_rows": {
+      "title": "Sommige rijen bevatten opmaakfouten",
+      "body": "Controleer decimaaltekens, YYYY-MM-DD-datums en valuta's in gemarkeerde rijen — ongeldige records worden nooit stilzwijgend geïmporteerd."
+    }
+  },
+  "caveat": "CSV-import wijzigt nooit bestaande transacties zonder jouw goedkeuring en schrijft altijd strikt binnen het bereik van de gekozen rekening.",
+  "primaryCtaLabel": "Naar importvoorbeeld",
+  "keywords": [
+    "csv",
+    "importeren",
+    "afschrift",
+    "bank",
+    "duplicaten",
+    "conflicten",
+    "koppeling",
+    "kolommen"
+  ]
+}

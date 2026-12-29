@@ -1,0 +1,187 @@
+{
+  "dataHealth": {
+    "title": "資料健康度",
+    "description": "對帳單涵蓋連續性、餘額核對、匯入衝突、不完整單據、轉帳配對、批次成本與估值新鮮度。",
+    "emptyTitle": "沒有資料健康度異常",
+    "emptyDescription": "所選期間內所有受檢帳戶、對帳單、單據與市場資料皆一致完整。",
+    "issueCount": "{{count}} 項待檢視",
+    "loadingTitle": "正在檢查資料健康度",
+    "loadingDescription": "正在評估對帳單涵蓋區間、餘額、匯入、單據與市場資料。",
+    "errorTitle": "無法載入資料健康度",
+    "errorDescription": "請確認網路連線並嘗試重新整理診斷報告。",
+    "disabledTitle": "資料健康度模組已關閉",
+    "disabledDescription": "請於「工作區設定」啟用「資料健康度」模組以追蹤對帳單涵蓋連續性、餘額核對與估值缺口。",
+    "enableModuleAction": "開啟工作區設定",
+    "refresh": "重新整理",
+    "openFullView": "開啟資料健康度",
+    "noScoreNote": "僅提供可執行診斷項目 — 不顯示黑箱數字評分。",
+    "period": {
+      "from": "起始日",
+      "to": "結束日（不含）",
+      "range": "{{from}} 至 {{to}}"
+    },
+    "summary": {
+      "coverageStatus": "對帳單涵蓋",
+      "continuityDate": "資料連續起算日",
+      "statementContinuity": "對帳單自 {{day}} 起連續完整",
+      "continuityUnknown": "尚未建立",
+      "affectedReports": "受影響報表",
+      "noAffectedReports": "無",
+      "openIssues": "待處理項目",
+      "asOf": "檢查基準日 {{day}}"
+    },
+    "coverageStatus": {
+      "complete": "完整",
+      "gapped": "偵測到缺口",
+      "unknown": "未知"
+    },
+    "openingState": {
+      "known": "已知期初餘額",
+      "unknown": "未知期初餘額"
+    },
+    "categories": {
+      "all": "全部",
+      "statements": "對帳單",
+      "balances": "餘額",
+      "imports": "匯入",
+      "documents": "單據",
+      "transfers": "轉帳",
+      "lots": "批次與成本",
+      "market": "市場與報價",
+      "modules": "模組"
+    },
+    "severity": {
+      "error": "需要處理",
+      "warning": "警告",
+      "info": "提示"
+    },
+    "reports": {
+      "accounts": "帳戶",
+      "cashflow": "現金流",
+      "budgets": "預算",
+      "documents": "單據",
+      "net_worth": "淨資產",
+      "tax_pit38": "PIT-38"
+    },
+    "table": {
+      "coverageTitle": "帳戶對帳單涵蓋狀態",
+      "coverageDescription": "已確認並提交的對帳單區間會自動合併；已回溯的批次會自動排除。",
+      "noAccounts": "此檢視中無啟用中的帳戶。",
+      "account": "帳戶",
+      "status": "涵蓋狀態",
+      "opening": "期初餘額",
+      "ranges": "已確認區間",
+      "gaps": "缺口",
+      "completeSince": "連續起算日",
+      "actions": "操作",
+      "noRanges": "未宣告",
+      "noGaps": "無",
+      "importAction": "匯入對帳單",
+      "accountAction": "開啟帳戶",
+      "issuesTitle": "可執行診斷發現",
+      "issuesDescription": "每項發現皆直接連結至對應的授權畫面以便修正。",
+      "finding": "發現項目",
+      "periodCol": "期間",
+      "reportsCol": "受影響報表",
+      "fixAction": "檢視並修正",
+      "openSettings": "開啟模組設定",
+      "marketGapsGroupTitle": "{{count}} 項市場估值缺失",
+      "marketGapsGroupDesc": "已彙整缺失報價，確保關鍵帳本問題置頂顯示。",
+      "expandGroup": "展開列表",
+      "collapseGroup": "收合",
+      "fixValuations": "更新估值"
+    },
+    "issues": {
+      "STATEMENT_GAP": {
+        "title": "缺少對帳單期間",
+        "detail": "{{currency}} 帳戶於已確認對帳單之間存在缺口（{{from}} 至 {{to}}）。"
+      },
+      "STATEMENT_COVERAGE_UNKNOWN": {
+        "title": "對帳單期間尚未確認",
+        "detail": "此帳戶已有交易活動，但尚未確認任何對帳單涵蓋區間。系統絕不會憑空以無消費紀錄推猜缺口。"
+      },
+      "BALANCE_UNRECONCILED": {
+        "title": "期末餘額與對帳單不符",
+        "detail": "截至 {{asOfDay}}，帳本餘額與已確認對帳單收盤 (EOD) 餘額存在差額（差異 {{delta}} {{currency}}）。"
+      },
+      "OPENING_BALANCE_UNKNOWN": {
+        "title": "期初餘額未知",
+        "detail": "請設定已知的期初餘額錨點（自 {{day}} 起），以便驗證累計餘額與淨資產。"
+      },
+      "IMPORT_PARTIAL_ROLLBACK": {
+        "title": "匯入批次已部分回溯",
+        "detail": "該批次有 {{reversedCount}} 項已回溯且 {{blockedCount}} 項受鎖定，其對帳單涵蓋宣告已失效。"
+      },
+      "IMPORT_CONFLICT": {
+        "title": "未解決的匯入衝突",
+        "detail": "匯入核對過程中偵測到 {{count}} 筆衝突資料列。"
+      },
+      "IMPORT_CONFIRMATION_CONFLICT": {
+        "title": "衝突的入帳確認",
+        "detail": "交易跨 {{sources}} 個來源存在 {{count}} 筆互相衝突的確認紀錄。"
+      },
+      "DOCUMENT_INCOMPLETE": {
+        "title": "單據不完整或未關聯",
+        "detail": "單據 ({{docType}}) 缺少必要中繼資料或尚未關聯至交易。"
+      },
+      "TRANSFER_PROPOSAL_PENDING": {
+        "title": "待審核的轉帳配對提案",
+        "detail": "請檢視並確認或拒絕系統提議的內部轉帳配對。"
+      },
+      "TRANSFER_PAIR_INCONSISTENT": {
+        "title": "轉帳配對不一致",
+        "detail": "已關聯的轉帳配對兩端存在不一致（{{reason}}）。"
+      },
+      "LOT_FX_PENDING": {
+        "title": "稅務批次待補匯率",
+        "detail": "{{symbol}} ({{currency}}) 缺少官方匯率換算，阻礙完整稅務與成本基礎輸出。"
+      },
+      "COST_BASIS_GAP": {
+        "title": "缺少取得成本基礎",
+        "detail": "{{symbol}} 的取得歷史或成本基礎不完整（{{reason}}）。"
+      },
+      "MARKET_GAP": {
+        "title": "缺少市場或匯率報價",
+        "detail": "來源 {{source}} 針對 {{instrument}} 回報報價缺口 ({{status}})。"
+      },
+      "BYOK_MARKET_GAP": {
+        "title": "缺少 BYOK 市場報價",
+        "detail": "BYOK 報價供應商 {{source}} 針對 {{instrument}} 回報 {{status}}。"
+      },
+      "VALUATION_STALE": {
+        "title": "估值相對於交易日已過期",
+        "detail": "最新估值日 ({{lastDay}}) 早於預期交易日 ({{expectedDay}})。"
+      },
+      "VALUATION_GAP": {
+        "title": "淨資產計算出現估值缺口",
+        "detail": "{{instrument}} 缺少 {{gapKind}} 定價（影響 {{daysAffected}} 天）。"
+      },
+      "SOURCE_MODULE_DISABLED": {
+        "title": "已停用模組中存在額外診斷項目",
+        "detail": "請於工作區設定啟用該模組，即可檢視並處理此來源的發現項目。"
+      }
+    },
+    "inline": {
+      "cleanTitle": "資料健康度完整無虞",
+      "cleanContinuity": "自 {{day}} 起連續完整",
+      "issuesTitle": "{{count}} 項資料健康度發現",
+      "unknownCoverage": "對帳單涵蓋期間尚未確認",
+      "firstAction": "修正首要問題"
+    },
+    "statementPeriod": {
+      "toggleLabel": "確認對帳單涵蓋期間",
+      "toggleHint": "僅已確認期間會用於偵測對帳單缺口與核對期末餘額，CSV 檔案絕不會自動確認日期。",
+      "suggestedBadge": "依對帳單表頭建議",
+      "fromDayLabel": "對帳單起始日",
+      "toDayLabel": "對帳單結束日",
+      "closingBalanceLabel": "對帳單期末餘額（選填）",
+      "closingBalancePlaceholder": "例如：1250.00",
+      "confirmedSummary": "已確認對帳單涵蓋期間：{{fromDay}} – {{toDay}}"
+    },
+    "topAction": {
+      "badge": "優先修復"
+    },
+    "emptyFilteredTitle": "No issues in this category",
+    "emptyFilteredDescription": "Switch back to all categories to review the remaining items."
+  }
+}

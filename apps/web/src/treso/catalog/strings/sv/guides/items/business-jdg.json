@@ -1,0 +1,60 @@
+{
+  "title": "Enskild firma (JDG): ZUS, PIT, VAT & kostnader",
+  "badge": "Egen Företagsarbetsyta",
+  "summary": "Håll en tydlig gräns mellan total företagskassa och fritt tillgängliga pengar efter att du avsatt månatliga reserver för ZUS, PIT och VAT.",
+  "steps": {
+    "workspace_month": {
+      "title": "Bekräfta att du är i en Företagsarbetsyta",
+      "body": "Företagsverktygen körs strikt inne i en separat Företagsarbetsyta så att fakturor och skattereserver hålls åtskilda från hushållsbudgeten."
+    },
+    "profile_or_manual": {
+      "title": "Ställ in din skatteprofil eller manuella reserver",
+      "body": "Ange beskattningsform, VAT-status och standardavgifter för ZUS i Företagsprofil — eller skriv in månatliga reservbelopp manuellt."
+    },
+    "invoices_costs": {
+      "title": "Registrera intäktsfakturor och bekräfta inköpskostnader",
+      "body": "Bifoga inköpsfakturor under Kostnader och markera dem som bekräftade — obekräftade utkast lyfts fram separat."
+    },
+    "check_reserves": {
+      "title": "Granska fri kassa efter skattereserver",
+      "body": "Vyn Reserver drar bort obetalda skyldigheter för ZUS, PIT och VAT från företagskassan så att du ser vad som verkligen är fritt tillgängligt."
+    },
+    "record_payment": {
+      "title": "Markera betalda skatter och exportera För redovisning",
+      "body": "När betalningarna är gjorda markerar du reserverna som betalda och skapar månadens paket under fliken För redovisning."
+    }
+  },
+  "copyBoxes": {
+    "jdg_checklist": {
+      "label": "Månatlig företagsrutin",
+      "content": "1. Registrera alla månadens intäkts- och inköpsfakturor\n2. Bekräfta fakturorna under fliken Kostnader\n3. Kontrollera reserver för ZUS / PIT / VAT och fri kassa\n4. Markera betalda lagstadgade inbetalningar\n5. Exportera bokföringspaketet För redovisning"
+    }
+  },
+  "conditionalWarnings": {
+    "workspace_required": {
+      "title": "Separat Företagsarbetsyta krävs",
+      "body": "Du befinner dig just nu i en privat eller gemensam hushållsarbetsyta. Byt till eller skapa en Företagsarbetsyta för att använda verktygen för JDG."
+    },
+    "unpaid_reserves": {
+      "title": "Du har obetalda reserver för ZUS / PIT / VAT",
+      "body": "Håll reserverade skattemedel öronmärkta innan du för över överskott till ditt privata konto."
+    },
+    "unconfirmed_invoices": {
+      "title": "Vissa fakturor väntar på bekräftelse",
+      "body": "Bekräfta väntande inköpsfakturor under Kostnader innan du genererar månadens bokföringspaket."
+    }
+  },
+  "caveat": "Reservberäkningarna hjälper dig att skydda kassaflödet — officiella deklarationer ska alltid bekräftas av din redovisningskonsult.",
+  "primaryCtaLabel": "Gå till företagsreserver",
+  "keywords": [
+    "företag",
+    "jdg",
+    "zus",
+    "pit",
+    "vat",
+    "reserver",
+    "kostnader",
+    "fakturor",
+    "kassaflöde"
+  ]
+}

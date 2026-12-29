@@ -1,0 +1,40 @@
+{
+  "title": "CoinGecko（加密资产行情）",
+  "badge": "免费注册 Demo 或 Pro 套餐",
+  "summary": "使用自有 BYOK 密钥自动刷新加密资产价格 — 即使不配密钥，也可随时在“批量估值”中手动或通过 CSV 更新价格。",
+  "steps": {
+    "open_dashboard": {
+      "title": "打开 CoinGecko Developer Dashboard",
+      "body": "登录 CoinGecko，选择免费的 Demo API 套餐或付费 Pro 套餐。"
+    },
+    "generate_key": {
+      "title": "生成新的 API 密钥",
+      "body": "打开 API Keys 标签页，创建新密钥并直接复制到 Tresorium。"
+    },
+    "select_tier_test": {
+      "title": "匹配 Demo 或 Pro 级别并测试",
+      "body": "选择与您的 CoinGecko 套餐一致的级别，运行连接测试并将密钥加密保存至工作区保险库。"
+    }
+  },
+  "copyBoxes": {
+    "coingecko_checklist": {
+      "label": "测试前快速检查",
+      "content": "• 核对套餐级别：Demo API 还是 Pro API\n• 粘贴时确认首尾没有多余空格\n• 无需任何密钥也随时可使用手动批量估值和 CSV 导入"
+    }
+  },
+  "externalLinks": {
+    "signup": "打开 CoinGecko Developer Dashboard"
+  },
+  "caveat": "您的 API 密钥加密保存在工作区保险库中，仅用于拉取公开价格行情 — 绝不涉及交易所或钱包访问。",
+  "primaryCtaLabel": "跳转到 CoinGecko 表单",
+  "keywords": [
+    "coingecko",
+    "加密资产",
+    "比特币",
+    "eth",
+    "api",
+    "密钥",
+    "demo",
+    "pro"
+  ]
+}

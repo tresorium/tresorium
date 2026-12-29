@@ -1,0 +1,232 @@
+{
+  "household": {
+    "title": "Domicílio e espaços",
+    "subtitle": "Alterne entre espaços, crie um cofre compartilhado do domicílio, convide membros verificados com links únicos de 48 horas e gerencie papéis com invalidação instantânea.",
+    "errorTitle": "Não foi possível carregar os espaços do domicílio",
+    "errorDescription": "O servidor não retornou suas participações em espaços. Tente novamente.",
+    "kinds": {
+      "personal": "Pessoal",
+      "household": "Domicílio",
+      "business": "Empresarial"
+    },
+    "roles": {
+      "owner": "Proprietário",
+      "member": "Membro",
+      "viewer": "Leitor"
+    },
+    "disabledNotice": {
+      "title": "Módulo de domicílio desativado",
+      "description": "Ative o módulo Domicílio em Configuração do espaço para convidar membros ou gerenciar papéis. Alternar espaços, aceitar convites, exportar dados e sair voluntariamente permanecem sempre disponíveis.",
+      "openSetup": "Abrir configuração do espaço"
+    },
+    "workspaces": {
+      "title": "Seus espaços",
+      "description": "Alternar limpa imediatamente as visões financeiras em memória e recarrega estritamente dentro do espaço escolhido.",
+      "createButton": "Novo domicílio",
+      "current": "Atual",
+      "switch": "Alternar",
+      "switching": "Alternando…",
+      "isolationHint": "Cada espaço aplica isolamento independente em nível de linha no PostgreSQL. Registros privados ficam estritamente vinculados ao titular."
+    },
+    "createDialog": {
+      "title": "Criar espaço de domicílio",
+      "description": "Espaços pessoais permanecem privados para um único titular. Crie um espaço de domicílio dedicado para colaborar com escopos compartilhados e privados.",
+      "nameLabel": "Nome do domicílio",
+      "namePlaceholder": "ex.: Cofre da Família",
+      "currencyLabel": "Moeda base",
+      "countryLabel": "País",
+      "timezoneLabel": "Fuso horário",
+      "nameRequired": "Informe um nome para o domicílio (1–120 caracteres).",
+      "submit": "Criar e alternar",
+      "submitting": "Criando…",
+      "createdToast": "Espaço de domicílio \"{{name}}\" criado e ativado."
+    },
+    "accept": {
+      "title": "Aceitar um convite",
+      "description": "Cole um link ou token de convite de domicílio emitido para o seu e-mail verificado.",
+      "tokenLabel": "Link ou token de convite",
+      "tokenPlaceholder": "Cole o link ou trs_inv_…",
+      "submit": "Aceitar convite",
+      "submitting": "Aceitando…",
+      "securityNote": "Convites expiram após 48 horas, funcionam estritamente uma vez e exigem um e-mail verificado correspondente ao destinatário convidado.",
+      "joinedToast": "Você entrou em {{workspace}} como {{role}}."
+    },
+    "members": {
+      "title": "Membros do espaço",
+      "description": "Alterações de papel e remoções entram em vigor imediatamente em sessões, PATs e tarefas em segundo plano.",
+      "count": "{{count}} ativos",
+      "youBadge": "Você",
+      "joinedOn": "Entrou em {{date}}",
+      "roleSelectAria": "Alterar papel de {{member}}",
+      "remove": "Remover",
+      "roleUpdatedToast": "Papel do membro atualizado e época incrementada.",
+      "memberRemovedToast": "Membro removido e acesso ao espaço revogado.",
+      "privateDataGuarantee": "Remover ou rebaixar um membro nunca exclui nem transfere seus registros privados ou chaves privadas de criptografia para qualquer proprietário."
+    },
+    "invites": {
+      "title": "Convites",
+      "description": "Apenas proprietários do espaço podem emitir convites. Somente o hash SHA-256 é armazenado no banco de dados; compartilhe o link copiado manualmente.",
+      "personalOnlyTitle": "Espaços pessoais não podem convidar membros",
+      "personalOnlyDescription": "Crie ou alterne para um espaço de domicílio para convidar parceiros ou familiares com escopos compartilhados e privados.",
+      "emailLabel": "E-mail do destinatário",
+      "emailPlaceholder": "parceiro@exemplo.com",
+      "roleLabel": "Papel",
+      "createButton": "Criar link de convite",
+      "creating": "Criando…",
+      "generatedTitle": "Link de convite único pronto para {{email}}",
+      "shownOnceHint": "Copie e envie este link manualmente. Por segurança, o link completo é exibido apenas uma vez e expira em 48 horas.",
+      "linkInputAria": "Link de convite gerado",
+      "copyLink": "Copiar link",
+      "copied": "Copiado",
+      "expiresAt": "Expira em {{time}}",
+      "listTitle": "Histórico de convites",
+      "empty": "Nenhum convite emitido para este espaço ainda.",
+      "revoke": "Revogar",
+      "statuses": {
+        "pending": "Pendente",
+        "accepted": "Aceito",
+        "revoked": "Revogado",
+        "expired": "Expirado"
+      },
+      "headerInviteCta": "Invite household member"
+    },
+    "removeDialog": {
+      "title": "Remover membro do espaço",
+      "description": "Revogar o acesso de {{member}} a este espaço imediatamente? Sua época ativa, tokens do espaço, convites pendentes e tarefas em fila serão interrompidos na hora.",
+      "privacyNote": "Suas contas privadas, transações privadas e DEK do escopo privado permanecem intactos e inacessíveis aos demais membros.",
+      "confirm": "Remover membro"
+    },
+    "leave": {
+      "button": "Sair do espaço"
+    },
+    "leaveDialog": {
+      "title": "Sair deste espaço",
+      "description": "Antes de sair de {{workspace}}, você pode baixar uma exportação ZIP portátil completa de todos os registros compartilhados mais seus registros privados.",
+      "exportTitle": "Exporte seus dados antes (recomendado)",
+      "exportDescription": "Baixe seu arquivo com CSV UTF-8, JSON sem perdas e manifesto SHA-256 antes que sua participação seja revogada.",
+      "exportButton": "Baixar exportação (.zip)",
+      "exporting": "Preparando arquivo…",
+      "openExportPage": "Abrir exportação completa",
+      "exportSuccess": "Baixado {{filename}} ({{size}}).",
+      "exportError": "Não foi possível baixar o arquivo. Tente novamente ou abra a página de Exportação completa.",
+      "soleOwnerWarning": "Você é o último proprietário ativo deste espaço. Promova outro membro a Proprietário antes de sair.",
+      "confirm": "Sair do espaço",
+      "leaving": "Saindo…",
+      "leftToast": "Você saiu do espaço e retornou ao seu espaço padrão."
+    },
+    "errors": {
+      "personalWorkspaceForbidden": "Espaços pessoais não podem convidar membros adicionais. Crie um espaço de domicílio.",
+      "moduleDisabled": "Ative o módulo Domicílio em Configuração do espaço antes de convidar membros ou alterar papéis.",
+      "forbidden": "Você não tem permissão para realizar esta ação.",
+      "lastOwnerRequired": "Todo espaço deve manter pelo menos um proprietário ativo. Promova outro proprietário primeiro.",
+      "alreadyMember": "Você já é um membro ativo deste espaço. Alterações de papel devem ser feitas por um proprietário na lista de membros.",
+      "emailNotVerified": "Verifique seu endereço de e-mail antes de aceitar um convite.",
+      "emailMismatch": "Este convite foi emitido para outro endereço de e-mail.",
+      "inviteExpired": "Este convite expirou (validade de 48 horas).",
+      "inviteRevoked": "Este convite foi revogado.",
+      "inviteAlreadyUsed": "Este convite já foi aceito.",
+      "invalidInvite": "Token ou link de convite inválido.",
+      "invalidEmail": "Informe um endereço de e-mail de destinatário válido.",
+      "memberLimitReached": "O limite de membros do espaço foi atingido.",
+      "generic": "A ação falhou. Verifique os detalhes e tente novamente."
+    },
+    "privacy": {
+      "title": "How family privacy works",
+      "technicalDetails": "Technical security details",
+      "technicalBody": "Each workspace enforces independent PostgreSQL row-level security (RLS) with per-user private encryption keys (DEK) and immediate epoch invalidation on role changes."
+    },
+    "roleConfirmDialog": {
+      "title": "Confirm role change",
+      "description": "Change {{member}}'s role to {{role}}? Owners can manage invitations, shared settings, and member roles.",
+      "confirm": "Update role"
+    }
+  },
+  "settlements": {
+    "title": "Acertos por item",
+    "subtitle": "Compartilhe um registro mínimo de uma compra privada (rótulo, data, valor, ID isolado) com membros do domicílio sem expor outras transações, saldos privados ou IDs privados. Nunca contabilizado em duplicidade nos saldos ou fluxo de caixa.",
+    "isolationBadge": "Visão separada · Sem impacto no saldo",
+    "refresh": "Atualizar",
+    "errorTitle": "Não foi possível carregar os acertos",
+    "errorDescription": "O servidor não retornou os registros de acertos compartilhados. Tente novamente.",
+    "disabledNotice": {
+      "title": "Módulo de domicílio desativado",
+      "description": "Ative o módulo Domicílio em Configuração do espaço para compartilhar novos itens ou republicar alterações. Visualizar e revogar registros compartilhados anteriormente permanece sempre disponível.",
+      "openSetup": "Abrir configuração do espaço"
+    },
+    "shareForm": {
+      "title": "Compartilhar uma compra privada",
+      "description": "Escolha uma única transação privada para visualizar sua projeção compartilhada exata de 4 campos antes de publicar.",
+      "transactionLabel": "Transação privada",
+      "transactionPlaceholder": "Selecione uma compra privada…",
+      "noPrivateTransactions": "Nenhuma transação privada não compartilhada disponível",
+      "labelOverride": "Rótulo compartilhado (opcional)",
+      "labelPlaceholder": "Padrão: favorecido e título",
+      "receiptLabel": "Anexar cópia do recibo",
+      "receiptOffBadge": "Desativado por padrão",
+      "receiptUnavailableHint": "O compartilhamento de anexos de recibos fica desativado por padrão e será liberado com o armazenamento criptografado de documentos (M2-12).",
+      "privacyGuarantee": "O vínculo de origem permanece estritamente no seu escopo privado; outros membros nunca veem transações irmãs ou saldos de conta.",
+      "personalLoanShareHint": "Parcelas confirmadas de empréstimos pessoais ou rateios de despesas também podem ser publicadas seletivamente a partir de Empréstimos pessoais sem expor apelidos locais ou histórico privado de acertos.",
+      "previewButton": "Pré-visualizar registro",
+      "previewing": "Preparando prévia…",
+      "selectRequired": "Selecione uma transação privada para pré-visualizar primeiro.",
+      "publishedToast": "Registro de acerto compartilhado publicado com ID isolado."
+    },
+    "previewDialog": {
+      "title": "Pré-visualizar registro compartilhado mínimo",
+      "description": "Os membros do domicílio verão APENAS os 4 campos abaixo — nada mais da sua conta privada.",
+      "fieldLabel": "Rótulo",
+      "fieldDay": "Data",
+      "fieldAmount": "Valor",
+      "fieldId": "ID do registro",
+      "newIdAssigned": "Novo UUID isolado atribuído na publicação",
+      "receiptOffNote": "O anexo de recibo está desativado (desativado por padrão até M2-12).",
+      "noAutoSyncNote": "Editar a transação privada original não atualiza automaticamente este registro; você precisa republicar explicitamente.",
+      "downloadedCopyCaveat": "Você pode revogar este registro a qualquer momento, mas cópias já baixadas ou salvas em outro local não podem ser recolhidas.",
+      "confirmPublish": "Publicar registro",
+      "publishing": "Publicando…"
+    },
+    "republishDialog": {
+      "title": "Pré-visualizar registro compartilhado atualizado",
+      "description": "Revise os 4 campos exatos que os membros do domicílio verão antes de publicar a atualização. Rótulos personalizados redigidos são preservados salvo edição aqui.",
+      "labelInputLabel": "Rótulo compartilhado",
+      "keepCurrentLabel": "Manter rótulo compartilhado atual",
+      "labelRequired": "Informe um rótulo compartilhado (1–240 caracteres) antes de republicar.",
+      "customLabelPreservedNote": "Rótulos personalizados explícitos permanecem preservados e nunca são sobrescritos pelo seu favorecido ou título privado a menos que você escolha alterá-los.",
+      "confirmRepublish": "Confirmar e republicar"
+    },
+    "list": {
+      "title": "Registros de acertos compartilhados",
+      "description": "Itens mínimos de acerto do domicílio armazenados separadamente de contas, orçamentos e relatórios de fluxo de caixa.",
+      "count": "{{count}} compartilhados",
+      "emptyTitle": "Nenhum acerto compartilhado ainda",
+      "emptyDescription": "Compartilhe uma compra privada acima para acertar uma despesa conjunta sem expor o restante do seu razão privado.",
+      "sharedByYou": "Compartilhado por você",
+      "outdatedBadge": "Original editada",
+      "sourceVoidedBadge": "Original anulada",
+      "snapshotId": "ID {{id}}…",
+      "republish": "Republicar",
+      "republishing": "Republicando…",
+      "republishedToast": "Registro compartilhado atualizado a partir da sua transação privada.",
+      "revoke": "Revogar"
+    },
+    "revokeDialog": {
+      "title": "Revogar acerto compartilhado",
+      "description": "Excluir o registro compartilhado \"{{label}}\", invalidar imediatamente seu link de compartilhamento e agendar a limpeza de qualquer cópia compartilhada?",
+      "downloadedCopyCaveat": "Após a revogação, a cópia compartilhada e o link retornam 404 imediatamente. Cópias já baixadas ou salvas por destinatários não podem ser recolhidas.",
+      "confirm": "Revogar registro",
+      "revoking": "Revogando…",
+      "revokedToast": "Registro compartilhado revogado e links invalidados."
+    },
+    "errors": {
+      "moduleDisabled": "Ative o módulo Domicílio em Configuração do espaço antes de compartilhar ou republicar acertos.",
+      "receiptNotAvailable": "O compartilhamento de anexos de recibos não está disponível até que o armazenamento criptografado de documentos (M2-12) seja ativado.",
+      "alreadyShared": "Esta transação privada já foi compartilhada. Republique ou revogue o registro existente.",
+      "privateRequired": "Apenas transações privadas podem ser compartilhadas como registro de acerto.",
+      "transactionVoided": "Transações anuladas não podem ser compartilhadas nem republicadas.",
+      "forbidden": "Apenas o membro que compartilhou este registro pode modificá-lo ou revogá-lo.",
+      "notFound": "Este registro de acerto compartilhado não existe mais ou já foi revogado.",
+      "generic": "A ação de acerto falhou. Tente novamente.",
+      "previewStale": "A transação de origem mudou desde que esta prévia foi gerada. A prévia foi atualizada — revise o novo valor, data e descrição antes de publicar."
+    }
+  }
+}

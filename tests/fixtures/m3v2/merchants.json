@@ -1,0 +1,434 @@
+{
+  "synthetic": true,
+  "description": "Synthetic Polish bank transaction fixtures for M3v2-03 pl-merchants preview and classification tests.",
+  "fiveExpenseBatch": [
+    {
+      "label": "Biedronka",
+      "payee": "BIEDRONKA 1234 WARSZAWA",
+      "title": "ZAKUP PRZY UŻYCIU KARTY BIEDRONKA WARSZAWA",
+      "amountMinor": "-12450",
+      "currency": "PLN",
+      "expectedRuleId": "pl-pl-groceries-biedronka",
+      "expectedCategoryKey": "groceries"
+    },
+    {
+      "label": "Uber Eats",
+      "payee": "UBER *EATS",
+      "title": "HELP.UBER.COM",
+      "amountMinor": "-5490",
+      "currency": "PLN",
+      "expectedRuleId": "pl-pl-dining-uber-eats",
+      "expectedCategoryKey": "dining"
+    },
+    {
+      "label": "PayU without final merchant",
+      "payee": "PAYU S.A.",
+      "title": "PŁATNOŚĆ PAYU 94817263",
+      "amountMinor": "-8900",
+      "currency": "PLN",
+      "expectedRuleId": null,
+      "expectedCategoryKey": null
+    },
+    {
+      "label": "BP without fuel/station context",
+      "payee": "BP SP. Z O.O.",
+      "title": "PŁATNOŚĆ KARTĄ BP-441",
+      "amountMinor": "-3200",
+      "currency": "PLN",
+      "expectedRuleId": null,
+      "expectedCategoryKey": null
+    },
+    {
+      "label": "Spotify",
+      "payee": "SPOTIFY AB",
+      "title": "PŁATNOŚĆ KARTĄ SPOTIFY STOCKHOLM",
+      "amountMinor": "-2399",
+      "currency": "PLN",
+      "expectedRuleId": "pl-pl-subscriptions-spotify",
+      "expectedCategoryKey": "subscriptions"
+    }
+  ],
+  "excludedDenominatorBatch": [
+    {
+      "label": "Zwrot Spotify (positive refund)",
+      "payee": "SPOTIFY AB",
+      "title": "Zwrot Spotify za subskrypcję",
+      "amountMinor": "2399",
+      "currency": "PLN"
+    },
+    {
+      "label": "Zwrot Spotify (negative reversal wording)",
+      "payee": "SPOTIFY AB",
+      "title": "Zwrot płatności Spotify",
+      "amountMinor": "-2399",
+      "currency": "PLN"
+    },
+    {
+      "label": "Przelew własny",
+      "payee": "JAN KOWALSKI",
+      "title": "Przelew własny na konto oszczędnościowe",
+      "amountMinor": "-150000",
+      "currency": "PLN"
+    },
+    {
+      "label": "Operacja techniczna (Blokada karty Lidl)",
+      "payee": "LIDL POLSKA",
+      "title": "Blokada karty",
+      "amountMinor": "-5500",
+      "currency": "PLN"
+    },
+    {
+      "label": "Operacja techniczna (Przewalutowanie)",
+      "payee": "Exchanged to EUR",
+      "title": "Przewalutowanie EUR/PLN",
+      "amountMinor": "-40000",
+      "currency": "PLN"
+    }
+  ],
+  "positiveMerchants": [
+    {
+      "brand": "Biedronka",
+      "categoryKey": "groceries",
+      "expectedRuleId": "pl-pl-groceries-biedronka",
+      "payee": "",
+      "title": "ZAKUP PRZY UŻYCIU KARTY BIEDRONKA ŁÓDŹ",
+      "amountMinor": "-8740"
+    },
+    {
+      "brand": "Lidl",
+      "categoryKey": "groceries",
+      "expectedRuleId": "pl-pl-groceries-lidl",
+      "payee": "LIDL SP. Z O.O.",
+      "title": "Płatność kartą Lidl #402",
+      "amountMinor": "-11230"
+    },
+    {
+      "brand": "Żabka",
+      "categoryKey": "groceries",
+      "expectedRuleId": "pl-pl-groceries-zabka",
+      "payee": "PŁATNOŚĆ BLIK",
+      "title": "ŻABKA — Z2145 GDAŃSK",
+      "amountMinor": "-1990"
+    },
+    {
+      "brand": "Dino",
+      "categoryKey": "groceries",
+      "expectedRuleId": "pl-pl-groceries-dino",
+      "payee": "DINO POLSKA S.A.",
+      "title": "Zakup kartą Dino 812",
+      "amountMinor": "-6420"
+    },
+    {
+      "brand": "Auchan",
+      "categoryKey": "groceries",
+      "expectedRuleId": "pl-pl-groceries-auchan",
+      "payee": "AUCHAN POLSKA",
+      "title": "Płatność zbliżeniowa Auchan Piaseczno",
+      "amountMinor": "-24510"
+    },
+    {
+      "brand": "Aldi",
+      "categoryKey": "groceries",
+      "expectedRuleId": "pl-pl-groceries-aldi",
+      "payee": "ALDI SP. Z O.O.",
+      "title": "Transakcja kartą ALDI WROCŁAW",
+      "amountMinor": "-9310"
+    },
+    {
+      "brand": "Kaufland",
+      "categoryKey": "groceries",
+      "expectedRuleId": "pl-pl-groceries-kaufland",
+      "payee": "KAUFLAND POLSKA",
+      "title": "Płatność kartą Kaufland Kraków",
+      "amountMinor": "-17850"
+    },
+    {
+      "brand": "Orlen",
+      "categoryKey": "fuel",
+      "expectedRuleId": "pl-pl-fuel-orlen",
+      "payee": "PKN ORLEN STACJA 104",
+      "title": "Paliwo ON Verva",
+      "amountMinor": "-29580"
+    },
+    {
+      "brand": "BP",
+      "categoryKey": "fuel",
+      "expectedRuleId": "pl-pl-fuel-bp",
+      "payee": "BP STACJA PALIW 0312",
+      "title": "Tankowanie Pb95",
+      "amountMinor": "-26000"
+    },
+    {
+      "brand": "Shell",
+      "categoryKey": "fuel",
+      "expectedRuleId": "pl-pl-fuel-shell",
+      "payee": "SHELL POLSKA",
+      "title": "Stacja paliw Shell V-Power",
+      "amountMinor": "-31000"
+    },
+    {
+      "brand": "Circle K",
+      "categoryKey": "fuel",
+      "expectedRuleId": "pl-pl-fuel-circle-k",
+      "payee": "CIRCLE K POLSKA",
+      "title": "Płatność kartą Circle K 041",
+      "amountMinor": "-21500"
+    },
+    {
+      "brand": "Rossmann",
+      "categoryKey": "personal_care",
+      "expectedRuleId": "pl-pl-personal-care-rossmann",
+      "payee": "ROSSMANN SDP",
+      "title": "Zakupy drogeryjne",
+      "amountMinor": "-7420"
+    },
+    {
+      "brand": "Hebe",
+      "categoryKey": "personal_care",
+      "expectedRuleId": "pl-pl-personal-care-hebe",
+      "payee": "DROGERIA HEBE",
+      "title": "Płatność BLIK Hebe 118",
+      "amountMinor": "-5890"
+    },
+    {
+      "brand": "Netflix",
+      "categoryKey": "subscriptions",
+      "expectedRuleId": "pl-pl-subscriptions-netflix",
+      "payee": "NETFLIX.COM",
+      "title": "Subskrypcja miesięczna",
+      "amountMinor": "-6000"
+    },
+    {
+      "brand": "Spotify",
+      "categoryKey": "subscriptions",
+      "expectedRuleId": "pl-pl-subscriptions-spotify",
+      "payee": "SPOTIFY",
+      "title": "Spotify Family PLN",
+      "amountMinor": "-3799"
+    },
+    {
+      "brand": "YouTube Premium",
+      "categoryKey": "subscriptions",
+      "expectedRuleId": "pl-pl-subscriptions-youtube-premium",
+      "payee": "GOOGLE *YOUTUBE PREMIUM",
+      "title": "G.CO/HELPPAY#",
+      "amountMinor": "-2599"
+    },
+    {
+      "brand": "PKP Intercity",
+      "categoryKey": "transport",
+      "expectedRuleId": "pl-pl-transport-pkp-intercity",
+      "payee": "PKP INTERCITY S.A.",
+      "title": "Bilet kolejowy Warszawa-Kraków",
+      "amountMinor": "-16900"
+    },
+    {
+      "brand": "Uber",
+      "categoryKey": "transport",
+      "expectedRuleId": "pl-pl-transport-uber",
+      "payee": "UBER *TRIP",
+      "title": "HELP.UBER.COM",
+      "amountMinor": "-3450"
+    },
+    {
+      "brand": "Bolt",
+      "categoryKey": "transport",
+      "expectedRuleId": "pl-pl-transport-bolt",
+      "payee": "BOLT.EU/O/260310",
+      "title": "Przejazd Bolt Warszawa",
+      "amountMinor": "-2890"
+    },
+    {
+      "brand": "Jakdojade",
+      "categoryKey": "transport",
+      "expectedRuleId": "pl-pl-transport-jakdojade",
+      "payee": "CITY-NAV JAKDOJADE",
+      "title": "Bilet komunikacji miejskiej",
+      "amountMinor": "-440"
+    },
+    {
+      "brand": "Pyszne.pl",
+      "categoryKey": "dining",
+      "expectedRuleId": "pl-pl-dining-pyszne-pl",
+      "payee": "PRZELEWY24*PYSZNE.PL",
+      "title": "Zamówienie jedzenia",
+      "amountMinor": "-6890"
+    },
+    {
+      "brand": "Glovo",
+      "categoryKey": "dining",
+      "expectedRuleId": "pl-pl-dining-glovo",
+      "payee": "GLOVOAPP",
+      "title": "Dostawa obiadu",
+      "amountMinor": "-5240"
+    },
+    {
+      "brand": "Uber Eats",
+      "categoryKey": "dining",
+      "expectedRuleId": "pl-pl-dining-uber-eats",
+      "payee": "PAYU*UBER_EATS",
+      "title": "Dostawa kolacji",
+      "amountMinor": "-6120"
+    },
+    {
+      "brand": "Allegro",
+      "categoryKey": "online_shopping",
+      "expectedRuleId": "pl-pl-online-shopping-allegro",
+      "payee": "PAYU *ALLEGRO.PL",
+      "title": "Zakupy online",
+      "amountMinor": "-18990"
+    },
+    {
+      "brand": "Amazon",
+      "categoryKey": "online_shopping",
+      "expectedRuleId": "pl-pl-online-shopping-amazon",
+      "payee": "AMAZON.PL",
+      "title": "AMZN Mktp PL",
+      "amountMinor": "-14900"
+    },
+    {
+      "brand": "InPost",
+      "categoryKey": "shipping",
+      "expectedRuleId": "pl-pl-shipping-inpost",
+      "payee": "INPOST SP. Z O.O.",
+      "title": "Paczkomat WAW123",
+      "amountMinor": "-1699"
+    },
+    {
+      "brand": "DPD",
+      "categoryKey": "shipping",
+      "expectedRuleId": "pl-pl-shipping-dpd",
+      "payee": "DPD POLSKA",
+      "title": "Przesyłka kurierska",
+      "amountMinor": "-2499"
+    },
+    {
+      "brand": "Orange",
+      "categoryKey": "telecom",
+      "expectedRuleId": "pl-pl-telecom-orange",
+      "payee": "PRZELEW WYCHODZĄCY ORANGE POLSKA",
+      "title": "Abonament telefon",
+      "amountMinor": "-8999"
+    },
+    {
+      "brand": "Play",
+      "categoryKey": "telecom",
+      "expectedRuleId": "pl-pl-telecom-play",
+      "payee": "P4 SP. Z O.O. PLAY",
+      "title": "Faktura Play24",
+      "amountMinor": "-6500"
+    },
+    {
+      "brand": "T-Mobile",
+      "categoryKey": "telecom",
+      "expectedRuleId": "pl-pl-telecom-t-mobile",
+      "payee": "T-MOBILE POLSKA S.A.",
+      "title": "Abonament komórkowy",
+      "amountMinor": "-7900"
+    },
+    {
+      "brand": "Plus",
+      "categoryKey": "telecom",
+      "expectedRuleId": "pl-pl-telecom-plus",
+      "payee": "POLKOMTEL PLUS GSM",
+      "title": "Abonament i internet Plus",
+      "amountMinor": "-7000"
+    },
+    {
+      "brand": "DOZ Apteka",
+      "categoryKey": "health",
+      "expectedRuleId": "pl-pl-health-doz",
+      "payee": "DOZ APTEKA DBAM O ZDROWIE",
+      "title": "Zakup leków",
+      "amountMinor": "-8450"
+    },
+    {
+      "brand": "Apteka Gemini",
+      "categoryKey": "health",
+      "expectedRuleId": "pl-pl-health-gemini",
+      "payee": "APTEKA GEMINI GDAŃSK",
+      "title": "Płatność kartą leki",
+      "amountMinor": "-6320"
+    },
+    {
+      "brand": "Ziko Apteka",
+      "categoryKey": "health",
+      "expectedRuleId": "pl-pl-health-ziko",
+      "payee": "ZIKO APTEKA KRAKÓW",
+      "title": "Zakupy apteczne",
+      "amountMinor": "-4890"
+    },
+    {
+      "brand": "Super-Pharm",
+      "categoryKey": "health",
+      "expectedRuleId": "pl-pl-health-super-pharm",
+      "payee": "SUPER-PHARM POLSKA",
+      "title": "Płatność kartą",
+      "amountMinor": "-9100"
+    },
+    {
+      "brand": "Dr. Max",
+      "categoryKey": "health",
+      "expectedRuleId": "pl-pl-health-dr-max",
+      "payee": "APTEKA DR.MAX",
+      "title": "Zakup leków i suplementów",
+      "amountMinor": "-5540"
+    }
+  ],
+  "negativeCases": [
+    {
+      "label": "PayU alone",
+      "payee": "PayU S.A.",
+      "title": "Płatność PayU 778899",
+      "amountMinor": "-12000"
+    },
+    {
+      "label": "Przelewy24 alone",
+      "payee": "PayPro S.A. Przelewy24",
+      "title": "Płatność P24-12345",
+      "amountMinor": "-8500"
+    },
+    {
+      "label": "BLIK alone",
+      "payee": "BLIK",
+      "title": "Płatność BLIK #991",
+      "amountMinor": "-4200"
+    },
+    {
+      "label": "PKO BP bank fee",
+      "payee": "PKO BP S.A.",
+      "title": "Opłata za prowadzenie rachunku",
+      "amountMinor": "-1500"
+    },
+    {
+      "label": "BP without fuel context",
+      "payee": "BP",
+      "title": "Zakup usług biurowych",
+      "amountMinor": "-4900"
+    },
+    {
+      "label": "Plus without telecom context (Disney Plus)",
+      "payee": "DISNEY PLUS",
+      "title": "Subskrypcja miesięczna",
+      "amountMinor": "-3799"
+    },
+    {
+      "label": "Plus without telecom context (Konto Plus)",
+      "payee": "BANK KONTO PLUS",
+      "title": "Opłata za pakiet Konto Plus",
+      "amountMinor": "-1200"
+    },
+    {
+      "label": "Google Play must not match Play telecom",
+      "payee": "GOOGLE *PLAY",
+      "title": "Google Play Store app",
+      "amountMinor": "-1999"
+    },
+    {
+      "label": "YouTube without Premium",
+      "payee": "YOUTUBE",
+      "title": "YouTube SuperChat",
+      "amountMinor": "-2000"
+    }
+  ]
+}

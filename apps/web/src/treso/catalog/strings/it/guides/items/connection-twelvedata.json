@@ -1,0 +1,39 @@
+{
+  "title": "Twelve Data",
+  "badge": "Piano Basic (US) o a pagamento",
+  "summary": "Quotazioni automatiche di azioni ed ETF per i tuoi portafogli titoli.",
+  "steps": {
+    "create_account": {
+      "title": "Crea un account Twelve Data",
+      "body": "Registrati su Twelve Data — il piano Basic offre una quota giornaliera gratuita principalmente per le borse USA."
+    },
+    "copy_key": {
+      "title": "Copia la chiave da API Keys",
+      "body": "Apri la dashboard del tuo account, vai su API Keys e copia la chiave principale."
+    },
+    "test_or_manual": {
+      "title": "Testa la connessione e salva nel caveau",
+      "body": "Incolla la chiave nella scheda Twelve Data, scegli il piano (Basic / A pagamento / Pro), testa e sigillala nello spazio."
+    }
+  },
+  "copyBoxes": {
+    "twelvedata_checklist": {
+      "label": "Consiglio per azioni ed ETF",
+      "content": "• Assegna il codice MIC di borsa a ciascuno strumento in Investimenti\n• Il piano gratuito Basic copre principalmente le borse USA\n• Le borse europee (GPW / XETRA) si aggiornano facilmente tramite Valutazioni in blocco"
+    }
+  },
+  "externalLinks": {
+    "signup": "Registrati su Twelve Data"
+  },
+  "caveat": "Il piano gratuito Basic copre soprattutto le borse statunitensi con limiti giornalieri. ETF europei e Varsavia (XETR/XWAR) richiedono un piano a pagamento o la valutazione manuale in blocco.",
+  "primaryCtaLabel": "Vai al modulo chiave",
+  "keywords": [
+    "twelvedata",
+    "twelve data",
+    "azioni",
+    "etf",
+    "borsa",
+    "mic",
+    "quotazioni"
+  ]
+}

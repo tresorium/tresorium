@@ -1,0 +1,39 @@
+{
+  "title": "MetalpriceAPI",
+  "badge": "Quota gratuit ou forfait payant",
+  "summary": "Cours spot mondiaux de l'argent (XAG), du platine (XPT), du palladium (XPD) et de l'or à l'once troy.",
+  "steps": {
+    "check_free_nbp": {
+      "title": "Créez un compte MetalpriceAPI",
+      "body": "Inscrivez-vous si vous souhaitez des cours automatisés pour l'argent, le platine, le palladium ou l'or en USD/EUR par once troy."
+    },
+    "copy_key": {
+      "title": "Copiez votre clé API depuis le tableau de bord",
+      "body": "Une fois connecté, repérez votre clé API sur le tableau de bord MetalpriceAPI et copiez-la."
+    },
+    "test_units": {
+      "title": "Collez, testez et scellez dans Tresorium",
+      "body": "Collez la clé dans la carte MetalpriceAPI, testez la connexion et enregistrez-la dans le coffre."
+    }
+  },
+  "copyBoxes": {
+    "metalpriceapi_checklist": {
+      "label": "Unités de cotation des métaux",
+      "content": "• Or NBP (gratuit) : PLN pour 1 gramme\n• MetalpriceAPI : USD / EUR par once troy (31,1035 g)\n• Les prix manuels et CSV fonctionnent toujours sans clé"
+    }
+  },
+  "externalLinks": {
+    "signup": "Créer un compte MetalpriceAPI"
+  },
+  "caveat": "Le cours officiel NBP de l'or (PLN/g) fonctionne déjà sans aucune clé. MetalpriceAPI est optionnel pour l'argent, le platine, le palladium ou les cours en USD/EUR par once troy.",
+  "primaryCtaLabel": "Aller au formulaire de clé",
+  "keywords": [
+    "metalpriceapi",
+    "métaux",
+    "or",
+    "argent",
+    "platine",
+    "once",
+    "nbp"
+  ]
+}

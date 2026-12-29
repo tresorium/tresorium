@@ -1,0 +1,598 @@
+{
+  "macroObservations": {
+    "cpi": [
+      { "kind": "cpi_yoy", "period": "2024-07", "value": { "n": 420, "d": 10000 }, "valueBps": 420, "publishedAt": "2024-08-14", "effectiveFrom": "2024-07-01", "source": "gus:cpi-yoy-fixture" },
+      { "kind": "cpi_yoy", "period": "2025-07", "value": { "n": 300, "d": 10000 }, "valueBps": 300, "publishedAt": "2025-08-14", "effectiveFrom": "2025-07-01", "source": "gus:cpi-yoy-fixture" },
+      { "kind": "cpi_yoy", "period": "2026-07", "value": { "n": 250, "d": 10000 }, "valueBps": 250, "publishedAt": "2026-08-14", "effectiveFrom": "2026-07-01", "source": "gus:cpi-yoy-fixture" },
+      { "kind": "cpi_yoy", "period": "2027-07", "value": { "n": -120, "d": 10000 }, "valueBps": -120, "publishedAt": "2027-08-16", "effectiveFrom": "2027-07-01", "source": "gus:cpi-yoy-fixture" },
+      { "kind": "cpi_yoy", "period": "2027-09", "value": { "n": 300, "d": 10000 }, "valueBps": 300, "publishedAt": "2027-10-15", "effectiveFrom": "2027-09-01", "source": "gus:cpi-yoy-fixture" },
+      { "kind": "cpi_yoy", "period": "2027-10", "value": { "n": 250, "d": 10000 }, "valueBps": 250, "publishedAt": "2027-11-15", "effectiveFrom": "2027-10-01", "source": "gus:cpi-yoy-fixture" },
+      { "kind": "cpi_yoy", "period": "2028-07", "value": { "n": 200, "d": 10000 }, "valueBps": 200, "publishedAt": "2028-08-14", "effectiveFrom": "2028-07-01", "source": "gus:cpi-yoy-fixture" },
+      { "kind": "cpi_yoy", "period": "2028-09", "value": { "n": 300, "d": 10000 }, "valueBps": 300, "publishedAt": "2028-10-16", "effectiveFrom": "2028-09-01", "source": "gus:cpi-yoy-fixture" },
+      { "kind": "cpi_yoy", "period": "2028-10", "value": { "n": 250, "d": 10000 }, "valueBps": 250, "publishedAt": "2028-11-15", "effectiveFrom": "2028-10-01", "source": "gus:cpi-yoy-fixture" },
+      { "kind": "cpi_yoy", "period": "2029-09", "value": { "n": 300, "d": 10000 }, "valueBps": 300, "publishedAt": "2029-10-15", "effectiveFrom": "2029-09-01", "source": "gus:cpi-yoy-fixture" },
+      { "kind": "cpi_yoy", "period": "2029-10", "value": { "n": 250, "d": 10000 }, "valueBps": 250, "publishedAt": "2029-11-15", "effectiveFrom": "2029-10-01", "source": "gus:cpi-yoy-fixture" },
+      { "kind": "cpi_yoy", "period": "2030-09", "value": { "n": 300, "d": 10000 }, "valueBps": 300, "publishedAt": "2030-10-15", "effectiveFrom": "2030-09-01", "source": "gus:cpi-yoy-fixture" },
+      { "kind": "cpi_yoy", "period": "2030-10", "value": { "n": 250, "d": 10000 }, "valueBps": 250, "publishedAt": "2030-11-15", "effectiveFrom": "2030-10-01", "source": "gus:cpi-yoy-fixture" },
+      { "kind": "cpi_yoy", "period": "2031-09", "value": { "n": 300, "d": 10000 }, "valueBps": 300, "publishedAt": "2031-10-15", "effectiveFrom": "2031-09-01", "source": "gus:cpi-yoy-fixture" },
+      { "kind": "cpi_yoy", "period": "2031-10", "value": { "n": 250, "d": 10000 }, "valueBps": 250, "publishedAt": "2031-11-14", "effectiveFrom": "2031-10-01", "source": "gus:cpi-yoy-fixture" },
+      { "kind": "cpi_yoy", "period": "2032-09", "value": { "n": 300, "d": 10000 }, "valueBps": 300, "publishedAt": "2032-10-15", "effectiveFrom": "2032-09-01", "source": "gus:cpi-yoy-fixture" },
+      { "kind": "cpi_yoy", "period": "2032-10", "value": { "n": 250, "d": 10000 }, "valueBps": 250, "publishedAt": "2032-11-15", "effectiveFrom": "2032-10-01", "source": "gus:cpi-yoy-fixture" },
+      { "kind": "cpi_yoy", "period": "2033-09", "value": { "n": 300, "d": 10000 }, "valueBps": 300, "publishedAt": "2033-10-14", "effectiveFrom": "2033-09-01", "source": "gus:cpi-yoy-fixture" },
+      { "kind": "cpi_yoy", "period": "2033-10", "value": { "n": 250, "d": 10000 }, "valueBps": 250, "publishedAt": "2033-11-15", "effectiveFrom": "2033-10-01", "source": "gus:cpi-yoy-fixture" },
+      { "kind": "cpi_yoy", "period": "2034-09", "value": { "n": 300, "d": 10000 }, "valueBps": 300, "publishedAt": "2034-10-16", "effectiveFrom": "2034-09-01", "source": "gus:cpi-yoy-fixture" },
+      { "kind": "cpi_yoy", "period": "2034-10", "value": { "n": 250, "d": 10000 }, "valueBps": 250, "publishedAt": "2034-11-15", "effectiveFrom": "2034-10-01", "source": "gus:cpi-yoy-fixture" },
+      { "kind": "cpi_yoy", "period": "2035-09", "value": { "n": 300, "d": 10000 }, "valueBps": 300, "publishedAt": "2035-10-15", "effectiveFrom": "2035-09-01", "source": "gus:cpi-yoy-fixture" },
+      { "kind": "cpi_yoy", "period": "2035-10", "value": { "n": 250, "d": 10000 }, "valueBps": 250, "publishedAt": "2035-11-15", "effectiveFrom": "2035-10-01", "source": "gus:cpi-yoy-fixture" },
+      { "kind": "cpi_yoy", "period": "2036-10", "value": { "n": 250, "d": 10000 }, "valueBps": 250, "publishedAt": "2036-11-14", "effectiveFrom": "2036-10-01", "source": "gus:cpi-yoy-fixture" },
+      { "kind": "cpi_yoy", "period": "2037-10", "value": { "n": 250, "d": 10000 }, "valueBps": 250, "publishedAt": "2037-11-16", "effectiveFrom": "2037-10-01", "source": "gus:cpi-yoy-fixture" }
+    ],
+    "nbpRef": [
+      { "kind": "nbp_ref_rate", "period": "2025-11-06", "value": { "n": 425, "d": 10000 }, "valueBps": 425, "publishedAt": "2025-11-06", "effectiveFrom": "2025-11-06", "source": "nbp:ref-fixture" },
+      { "kind": "nbp_ref_rate", "period": "2025-12-04", "value": { "n": 400, "d": 10000 }, "valueBps": 400, "publishedAt": "2025-12-04", "effectiveFrom": "2025-12-04", "source": "nbp:ref-fixture" },
+      { "kind": "nbp_ref_rate", "period": "2026-03-05", "value": { "n": 375, "d": 10000 }, "valueBps": 375, "publishedAt": "2026-03-05", "effectiveFrom": "2026-03-05", "source": "nbp:ref-fixture" }
+    ]
+  },
+  "cases": {
+    "OTS0726": {
+      "day1": {
+        "input": { "series": "OTS0726", "units": 2, "boughtOn": "2026-04-15", "asOf": "2026-04-15" },
+        "expected": {
+          "series": "OTS0726",
+          "family": "OTS",
+          "units": 2,
+          "principal": "20000",
+          "accrued": "0",
+          "paid": "0",
+          "capitalized": "0",
+          "fee": "0",
+          "redemption": "20000",
+          "netValue": "20000",
+          "currentRateBps": 200,
+          "maturityOn": "2026-07-15"
+        }
+      },
+      "early_mid": {
+        "input": { "series": "OTS0726", "units": 2, "boughtOn": "2026-04-15", "asOf": "2026-05-15", "redeemOn": "2026-05-15" },
+        "expected": {
+          "series": "OTS0726",
+          "family": "OTS",
+          "units": 2,
+          "principal": "20000",
+          "accrued": "32",
+          "paid": "0",
+          "capitalized": "0",
+          "fee": "32",
+          "redemption": "20000",
+          "netValue": "20000",
+          "currentRateBps": 200,
+          "maturityOn": "2026-07-15"
+        }
+      },
+      "maturity": {
+        "input": { "series": "OTS0726", "units": 2, "boughtOn": "2026-04-15", "asOf": "2026-07-15" },
+        "expected": {
+          "series": "OTS0726",
+          "family": "OTS",
+          "units": 2,
+          "principal": "20000",
+          "accrued": "100",
+          "paid": "0",
+          "capitalized": "0",
+          "fee": "0",
+          "redemption": "20100",
+          "netValue": "20100",
+          "currentRateBps": 200,
+          "maturityOn": "2026-07-15"
+        }
+      }
+    },
+    "ROR1126": {
+      "day1": {
+        "input": { "series": "ROR1126", "units": 3, "boughtOn": "2025-11-30", "asOf": "2025-11-30" },
+        "expected": {
+          "series": "ROR1126",
+          "family": "ROR",
+          "units": 3,
+          "principal": "30000",
+          "accrued": "0",
+          "paid": "0",
+          "capitalized": "0",
+          "fee": "0",
+          "redemption": "30000",
+          "netValue": "30000",
+          "currentRateBps": 450,
+          "maturityOn": "2026-11-30"
+        }
+      },
+      "early_feb_clamp": {
+        "input": { "series": "ROR1126", "units": 3, "boughtOn": "2025-11-30", "asOf": "2026-02-20", "redeemOn": "2026-02-20" },
+        "expected": {
+          "series": "ROR1126",
+          "family": "ROR",
+          "units": 3,
+          "principal": "30000",
+          "accrued": "72",
+          "paid": "219",
+          "capitalized": "0",
+          "fee": "72",
+          "redemption": "30000",
+          "netValue": "30000",
+          "currentRateBps": 400,
+          "maturityOn": "2026-11-30"
+        }
+      },
+      "maturity": {
+        "input": { "series": "ROR1126", "units": 3, "boughtOn": "2025-11-30", "asOf": "2026-11-30" },
+        "expected": {
+          "series": "ROR1126",
+          "family": "ROR",
+          "units": 3,
+          "principal": "30000",
+          "accrued": "93",
+          "paid": "1074",
+          "capitalized": "0",
+          "fee": "0",
+          "redemption": "30093",
+          "netValue": "30093",
+          "currentRateBps": 375,
+          "maturityOn": "2026-11-30"
+        }
+      }
+    },
+    "DOR0128": {
+      "day1": {
+        "input": { "series": "DOR0128", "units": 7, "boughtOn": "2026-01-15", "asOf": "2026-01-15" },
+        "expected": {
+          "series": "DOR0128",
+          "family": "DOR",
+          "units": 7,
+          "principal": "70000",
+          "accrued": "0",
+          "paid": "0",
+          "capitalized": "0",
+          "fee": "0",
+          "redemption": "70000",
+          "netValue": "70000",
+          "currentRateBps": 440,
+          "maturityOn": "2028-01-15"
+        }
+      },
+      "early_period1_units7": {
+        "input": { "series": "DOR0128", "units": 7, "boughtOn": "2026-01-15", "asOf": "2026-02-05", "redeemOn": "2026-02-05" },
+        "expected": {
+          "series": "DOR0128",
+          "family": "DOR",
+          "units": 7,
+          "principal": "70000",
+          "accrued": "175",
+          "paid": "0",
+          "capitalized": "0",
+          "fee": "175",
+          "redemption": "70000",
+          "netValue": "70000",
+          "currentRateBps": 440,
+          "maturityOn": "2028-01-15"
+        }
+      },
+      "mid_period13": {
+        "input": { "series": "DOR0128", "units": 7, "boughtOn": "2026-01-15", "asOf": "2027-02-01" },
+        "expected": {
+          "series": "DOR0128",
+          "family": "DOR",
+          "units": 7,
+          "principal": "70000",
+          "accrued": "126",
+          "paid": "2828",
+          "capitalized": "0",
+          "fee": "126",
+          "redemption": "70000",
+          "netValue": "70126",
+          "currentRateBps": 390,
+          "maturityOn": "2028-01-15"
+        }
+      },
+      "maturity": {
+        "input": { "series": "DOR0128", "units": 7, "boughtOn": "2026-01-15", "asOf": "2028-01-15" },
+        "expected": {
+          "series": "DOR0128",
+          "family": "DOR",
+          "units": 7,
+          "principal": "70000",
+          "accrued": "231",
+          "paid": "5369",
+          "capitalized": "0",
+          "fee": "0",
+          "redemption": "70231",
+          "netValue": "70231",
+          "currentRateBps": 390,
+          "maturityOn": "2028-01-15"
+        }
+      }
+    },
+    "TOS0429": {
+      "day1": {
+        "input": { "series": "TOS0429", "units": 1, "boughtOn": "2026-04-01", "asOf": "2026-04-01" },
+        "expected": {
+          "series": "TOS0429",
+          "family": "TOS",
+          "units": 1,
+          "principal": "10000",
+          "accrued": "0",
+          "paid": "0",
+          "capitalized": "0",
+          "fee": "0",
+          "redemption": "10000",
+          "netValue": "10000",
+          "currentRateBps": 440,
+          "maturityOn": "2029-04-01"
+        }
+      },
+      "cap_year1": {
+        "input": { "series": "TOS0429", "units": 1, "boughtOn": "2026-04-01", "asOf": "2027-04-01" },
+        "expected": {
+          "series": "TOS0429",
+          "family": "TOS",
+          "units": 1,
+          "principal": "10000",
+          "accrued": "0",
+          "paid": "0",
+          "capitalized": "440",
+          "fee": "100",
+          "redemption": "10340",
+          "netValue": "10440",
+          "currentRateBps": 440,
+          "maturityOn": "2029-04-01"
+        }
+      },
+      "mid_year2_leap": {
+        "input": { "series": "TOS0429", "units": 1, "boughtOn": "2026-04-01", "asOf": "2027-10-01", "redeemOn": "2027-10-01" },
+        "expected": {
+          "series": "TOS0429",
+          "family": "TOS",
+          "units": 1,
+          "principal": "10000",
+          "accrued": "230",
+          "paid": "0",
+          "capitalized": "440",
+          "fee": "100",
+          "redemption": "10570",
+          "netValue": "10570",
+          "currentRateBps": 440,
+          "maturityOn": "2029-04-01"
+        }
+      },
+      "maturity": {
+        "input": { "series": "TOS0429", "units": 1, "boughtOn": "2026-04-01", "asOf": "2029-04-01" },
+        "expected": {
+          "series": "TOS0429",
+          "family": "TOS",
+          "units": 1,
+          "principal": "10000",
+          "accrued": "0",
+          "paid": "0",
+          "capitalized": "1379",
+          "fee": "0",
+          "redemption": "11379",
+          "netValue": "11379",
+          "currentRateBps": 440,
+          "maturityOn": "2029-04-01"
+        }
+      }
+    },
+    "COI0929": {
+      "day1": {
+        "input": { "series": "COI0929", "units": 1, "boughtOn": "2025-09-01", "asOf": "2025-09-01" },
+        "expected": {
+          "series": "COI0929",
+          "family": "COI",
+          "units": 1,
+          "principal": "10000",
+          "accrued": "0",
+          "paid": "0",
+          "capitalized": "0",
+          "fee": "0",
+          "redemption": "10000",
+          "netValue": "10000",
+          "currentRateBps": 575,
+          "maturityOn": "2029-09-01"
+        }
+      },
+      "early_fee_capped": {
+        "input": { "series": "COI0929", "units": 1, "boughtOn": "2025-09-01", "asOf": "2025-11-10", "redeemOn": "2025-11-10" },
+        "expected": {
+          "series": "COI0929",
+          "family": "COI",
+          "units": 1,
+          "principal": "10000",
+          "accrued": "110",
+          "paid": "0",
+          "capitalized": "0",
+          "fee": "110",
+          "redemption": "10000",
+          "netValue": "10000",
+          "currentRateBps": 575,
+          "maturityOn": "2029-09-01"
+        }
+      },
+      "year1_paid": {
+        "input": { "series": "COI0929", "units": 1, "boughtOn": "2025-09-01", "asOf": "2026-09-01" },
+        "expected": {
+          "series": "COI0929",
+          "family": "COI",
+          "units": 1,
+          "principal": "10000",
+          "accrued": "0",
+          "paid": "575",
+          "capitalized": "0",
+          "fee": "0",
+          "redemption": "10000",
+          "netValue": "10000",
+          "currentRateBps": 400,
+          "maturityOn": "2029-09-01"
+        }
+      },
+      "deflation_early_fee_capped": {
+        "input": { "series": "COI0929", "units": 1, "boughtOn": "2025-09-01", "asOf": "2028-03-01", "redeemOn": "2028-03-01" },
+        "expected": {
+          "series": "COI0929",
+          "family": "COI",
+          "units": 1,
+          "principal": "10000",
+          "accrued": "75",
+          "paid": "975",
+          "capitalized": "0",
+          "fee": "75",
+          "redemption": "10000",
+          "netValue": "10000",
+          "currentRateBps": 150,
+          "maturityOn": "2029-09-01"
+        }
+      },
+      "maturity": {
+        "input": { "series": "COI0929", "units": 1, "boughtOn": "2025-09-01", "asOf": "2029-09-01" },
+        "expected": {
+          "series": "COI0929",
+          "family": "COI",
+          "units": 1,
+          "principal": "10000",
+          "accrued": "350",
+          "paid": "1125",
+          "capitalized": "0",
+          "fee": "0",
+          "redemption": "10350",
+          "netValue": "10350",
+          "currentRateBps": 350,
+          "maturityOn": "2029-09-01"
+        }
+      }
+    },
+    "EDO1136": {
+      "day1": {
+        "input": { "series": "EDO1136", "units": 1, "boughtOn": "2026-11-01", "asOf": "2026-11-01" },
+        "expected": {
+          "series": "EDO1136",
+          "family": "EDO",
+          "units": 1,
+          "principal": "10000",
+          "accrued": "0",
+          "paid": "0",
+          "capitalized": "0",
+          "fee": "0",
+          "redemption": "10000",
+          "netValue": "10000",
+          "currentRateBps": 535,
+          "maturityOn": "2036-11-01"
+        }
+      },
+      "early_year1_capped": {
+        "input": { "series": "EDO1136", "units": 1, "boughtOn": "2026-11-01", "asOf": "2027-01-10", "redeemOn": "2027-01-10" },
+        "expected": {
+          "series": "EDO1136",
+          "family": "EDO",
+          "units": 1,
+          "principal": "10000",
+          "accrued": "103",
+          "paid": "0",
+          "capitalized": "0",
+          "fee": "103",
+          "redemption": "10000",
+          "netValue": "10000",
+          "currentRateBps": 535,
+          "maturityOn": "2036-11-01"
+        }
+      },
+      "cap_year1": {
+        "input": { "series": "EDO1136", "units": 1, "boughtOn": "2026-11-01", "asOf": "2027-11-01" },
+        "expected": {
+          "series": "EDO1136",
+          "family": "EDO",
+          "units": 1,
+          "principal": "10000",
+          "accrued": "0",
+          "paid": "0",
+          "capitalized": "535",
+          "fee": "300",
+          "redemption": "10235",
+          "netValue": "10535",
+          "currentRateBps": 500,
+          "maturityOn": "2036-11-01"
+        }
+      },
+      "early_year2_leap_full_fee": {
+        "input": { "series": "EDO1136", "units": 1, "boughtOn": "2026-11-01", "asOf": "2028-02-01", "redeemOn": "2028-02-01" },
+        "expected": {
+          "series": "EDO1136",
+          "family": "EDO",
+          "units": 1,
+          "principal": "10000",
+          "accrued": "132",
+          "paid": "0",
+          "capitalized": "535",
+          "fee": "300",
+          "redemption": "10367",
+          "netValue": "10367",
+          "currentRateBps": 500,
+          "maturityOn": "2036-11-01"
+        }
+      },
+      "maturity": {
+        "input": { "series": "EDO1136", "units": 1, "boughtOn": "2026-11-01", "asOf": "2036-11-01" },
+        "expected": {
+          "series": "EDO1136",
+          "family": "EDO",
+          "units": 1,
+          "principal": "10000",
+          "accrued": "0",
+          "paid": "0",
+          "capitalized": "6343",
+          "fee": "0",
+          "redemption": "16343",
+          "netValue": "16343",
+          "currentRateBps": 500,
+          "maturityOn": "2036-11-01"
+        }
+      }
+    },
+    "ROS0929": {
+      "day1": {
+        "input": { "series": "ROS0929", "units": 1, "boughtOn": "2023-09-01", "asOf": "2023-09-01" },
+        "expected": {
+          "series": "ROS0929",
+          "family": "ROS",
+          "units": 1,
+          "principal": "10000",
+          "accrued": "0",
+          "paid": "0",
+          "capitalized": "0",
+          "fee": "0",
+          "redemption": "10000",
+          "netValue": "10000",
+          "currentRateBps": 720,
+          "maturityOn": "2029-09-01"
+        }
+      },
+      "leap_day_2024": {
+        "input": { "series": "ROS0929", "units": 1, "boughtOn": "2023-09-01", "asOf": "2024-02-29" },
+        "expected": {
+          "series": "ROS0929",
+          "family": "ROS",
+          "units": 1,
+          "principal": "10000",
+          "accrued": "356",
+          "paid": "0",
+          "capitalized": "0",
+          "fee": "70",
+          "redemption": "10286",
+          "netValue": "10356",
+          "currentRateBps": 720,
+          "maturityOn": "2029-09-01"
+        }
+      },
+      "early_historical_70n_fee": {
+        "input": { "series": "ROS0929", "units": 1, "boughtOn": "2023-09-01", "asOf": "2025-02-01", "redeemOn": "2025-02-01" },
+        "expected": {
+          "series": "ROS0929",
+          "family": "ROS",
+          "units": 1,
+          "principal": "10000",
+          "accrued": "256",
+          "paid": "0",
+          "capitalized": "720",
+          "fee": "70",
+          "redemption": "10906",
+          "netValue": "10906",
+          "currentRateBps": 570,
+          "maturityOn": "2029-09-01"
+        }
+      },
+      "maturity": {
+        "input": { "series": "ROS0929", "units": 1, "boughtOn": "2023-09-01", "asOf": "2029-09-01" },
+        "expected": {
+          "series": "ROS0929",
+          "family": "ROS",
+          "units": 1,
+          "principal": "10000",
+          "accrued": "0",
+          "paid": "0",
+          "capitalized": "2938",
+          "fee": "0",
+          "redemption": "12938",
+          "netValue": "12938",
+          "currentRateBps": 350,
+          "maturityOn": "2029-09-01"
+        }
+      }
+    },
+    "ROD1238": {
+      "day1": {
+        "input": { "series": "ROD1238", "units": 1, "boughtOn": "2026-12-01", "asOf": "2026-12-01" },
+        "expected": {
+          "series": "ROD1238",
+          "family": "ROD",
+          "units": 1,
+          "principal": "10000",
+          "accrued": "0",
+          "paid": "0",
+          "capitalized": "0",
+          "fee": "0",
+          "redemption": "10000",
+          "netValue": "10000",
+          "currentRateBps": 560,
+          "maturityOn": "2038-12-01"
+        }
+      },
+      "cap_year1": {
+        "input": { "series": "ROD1238", "units": 1, "boughtOn": "2026-12-01", "asOf": "2027-12-01" },
+        "expected": {
+          "series": "ROD1238",
+          "family": "ROD",
+          "units": 1,
+          "principal": "10000",
+          "accrued": "0",
+          "paid": "0",
+          "capitalized": "560",
+          "fee": "300",
+          "redemption": "10260",
+          "netValue": "10560",
+          "currentRateBps": 500,
+          "maturityOn": "2038-12-01"
+        }
+      },
+      "early_year2_leap_full_fee": {
+        "input": { "series": "ROD1238", "units": 1, "boughtOn": "2026-12-01", "asOf": "2028-06-01", "redeemOn": "2028-06-01" },
+        "expected": {
+          "series": "ROD1238",
+          "family": "ROD",
+          "units": 1,
+          "principal": "10000",
+          "accrued": "264",
+          "paid": "0",
+          "capitalized": "560",
+          "fee": "300",
+          "redemption": "10524",
+          "netValue": "10524",
+          "currentRateBps": 500,
+          "maturityOn": "2038-12-01"
+        }
+      },
+      "maturity": {
+        "input": { "series": "ROD1238", "units": 1, "boughtOn": "2026-12-01", "asOf": "2038-12-01" },
+        "expected": {
+          "series": "ROD1238",
+          "family": "ROD",
+          "units": 1,
+          "principal": "10000",
+          "accrued": "0",
+          "paid": "0",
+          "capitalized": "8061",
+          "fee": "0",
+          "redemption": "18061",
+          "netValue": "18061",
+          "currentRateBps": 500,
+          "maturityOn": "2038-12-01"
+        }
+      }
+    }
+  }
+}

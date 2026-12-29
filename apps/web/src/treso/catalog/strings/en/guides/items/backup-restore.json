@@ -1,0 +1,55 @@
+{
+  "title": "Workspace backup & safe restore",
+  "badge": "Local without AI · Dry-run preview first",
+  "summary": "Download a complete portable archive (CSV, JSON, attachments, and SHA-256 manifest) or run a dry-run restore preview to verify every table count before writing any records.",
+  "steps": {
+    "choose_archive_type": {
+      "title": "Choose the right archive for the job",
+      "body": "Application Backup here exports and restores your full Tresorium workspace. Accountant Pack (/business/accountant) exports monthly business invoices and summaries for your bookkeeper, while Emergency Vault (/emergency-vault) builds an age-encrypted recovery bundle for loved ones."
+    },
+    "download_zip_verify": {
+      "title": "Download the full ZIP archive and verify its manifest",
+      "body": "Click Download data backup — by default the archive includes all data accessible to you in the workspace (All scope), regardless of your active Mine / Ours view tab, alongside a SHA-256 manifest."
+    },
+    "store_offline": {
+      "title": "Store the archive safely (decrypted documents inside)",
+      "body": "The backup ZIP contains decrypted receipts and documents, so keep it on encrypted storage. Login secrets, BYOK provider API keys, and non-redistributable commercial market data are excluded from exports."
+    },
+    "preview_restore": {
+      "title": "Run a dry-run restore preview first",
+      "body": "In the Restore section below, select your ZIP file and target scopes (private / shared), then click Preview restore plan to verify the SHA-256 digest, record counts, and any omitted commercial market feeds before committing."
+    },
+    "reauth_commit": {
+      "title": "Re-authenticate and commit the restore",
+      "body": "Restoring data requires the workspace Owner role and fresh password re-authentication. Commit the restore only after checking the preview counts."
+    }
+  },
+  "copyBoxes": {
+    "backup_restore_checklist": {
+      "label": "Backup & restore checklist",
+      "content": "• Application backup (/export): full portable CSV + JSON + attachments + SHA-256 manifest\n• Accountant pack (/business/accountant): monthly business invoices & summary for your bookkeeper\n• Emergency vault (/emergency-vault): age-encrypted recovery bundle for trusted family members\n• Always run Preview restore plan and keep your Owner password ready for re-authentication"
+    }
+  },
+  "conditionalWarnings": {
+    "archive_vs_packs": {
+      "title": "App Backup ≠ Accountant Pack ≠ Emergency Vault",
+      "body": "Use this screen for full portable backups and workspace restoration. Use Accountant Pack for bookkeeper handoffs and Emergency Vault for encrypted family recovery. Provider API keys and commercial market feeds are excluded by design."
+    },
+    "scope_all_default": {
+      "title": "Backup includes all accessible workspace data",
+      "body": "Even when your view switcher is set to Mine or Ours, the full backup ZIP exports all scopes accessible to you. Other household members' private data remains strictly isolated."
+    }
+  },
+  "caveat": "Restore never writes records until you explicitly commit after previewing the plan and completing Owner password re-authentication.",
+  "primaryCtaLabel": "Go to Restore section",
+  "keywords": [
+    "backup",
+    "export",
+    "restore",
+    "zip",
+    "archive",
+    "sha256",
+    "manifest",
+    "recovery"
+  ]
+}

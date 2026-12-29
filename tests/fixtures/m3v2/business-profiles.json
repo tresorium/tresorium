@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "verifiedOn": "2026-12-22",
+  "officialSources": {
+    "zusSocial": "https://www.zus.pl/pl/firmy/rozliczenia-z-zus/skladki-na-ubezpieczenia",
+    "zusHealth": "https://www.zus.pl/-/informacja-w-sprawie-podstawy-wymiaru-sk%C5%82adki-oraz-kwoty-sk%C5%82adki-na-ubezpieczenie-zdrowotne-w-2026-r.",
+    "mfPitRates": "https://podatki.gov.pl/podatki-osobiste/pit/stawki-i-limity",
+    "mfSocialDeduction": "https://podatki.gov.pl/ulgi-i-odliczenia/odliczenie-skladek-na-ubezpieczenie-spoleczne-pit",
+    "mfHealthDeduction": "https://podatki.gov.pl/ulgi-i-odliczenia/odliczenie-skladek-na-ubezpieczenie-zdrowotne-pit"
+  },
+  "syntheticRyczalt10NoDeductions": {
+    "description": "Synthetic test-only 10% flat ryczałt profile without deductions (forbidden in production)",
+    "input": {
+      "period": { "from": "2026-03-01", "to": "2026-04-01" },
+      "profile": "pl-test-ryczalt-10-flat",
+      "version": "test-2026.1",
+      "revenue": "100000",
+      "cost": "0",
+      "outputVat": "23000",
+      "inputVat": "4600",
+      "social": "5000",
+      "health": "2000",
+      "advances": "3000",
+      "corrections": { "zus": "0", "pit": "0", "vat": "0" }
+    },
+    "expected": {
+      "pit": "7000",
+      "vat": "18400",
+      "zus": "7000"
+    }
+  },
+  "verifiedJdg2026Ryczalt12MonthlyVatJan": {
+    "description": "Independent 2026 JDG single-rate 12% ryczałt + monthly VAT + Duży ZUS (sickness + FP/FS) + Tier 1 health (<= 60 000 PLN YTD), aligned with official 2026 ZUS and MF tables",
+    "input": {
+      "period": { "from": "2026-01-01", "to": "2026-02-01" },
+      "profile": "pl-jdg-ryczalt-12-vat-m-2026",
+      "version": "2026.1",
+      "revenue": "1500000",
+      "cost": "0",
+      "outputVat": "345000",
+      "inputVat": "46000",
+      "social": "192676",
+      "health": "49835",
+      "advances": "0",
+      "corrections": { "zus": "0", "pit": "0", "vat": "0" }
+    },
+    "expected": {
+      "zus": "242511",
+      "pit": "155600",
+      "vat": "299000",
+      "deductibleSocial": "178829",
+      "nonDeductibleFpFs": "13847",
+      "deductibleHealth": "24918",
+      "taxableBase": "1296300",
+      "vatCarryForward": "0"
+    }
+  },
+  "verifiedJdg2026Ryczalt12CumulativeAndVatCarry": {
+    "description": "Cumulative March 2026 JDG 12% ryczałt crossing into Tier 2 health (80 000 PLN YTD) with prior advances and excess input VAT carried forward",
+    "input": {
+      "period": { "from": "2026-03-01", "to": "2026-04-01" },
+      "profile": "pl-jdg-ryczalt-12-vat-m-2026",
+      "version": "2026.1",
+      "revenue": "2500000",
+      "ytdRevenue": "8000000",
+      "cost": "0",
+      "outputVat": "100000",
+      "inputVat": "140000",
+      "vatCarryIn": "5000",
+      "social": "192676",
+      "health": "83058",
+      "ytdSocial": "536487",
+      "ytdHealth": "182728",
+      "advances": "580000",
+      "corrections": { "zus": "0", "pit": "0", "vat": "0" }
+    },
+    "expected": {
+      "zus": "275734",
+      "pit": "304700",
+      "vat": "0",
+      "vatCarryForward": "45000"
+    }
+  }
+}

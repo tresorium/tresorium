@@ -1,0 +1,126 @@
+{
+  "emergencyVault": {
+    "title": "Coffre d'urgence",
+    "description": "Liste de continuité protégée par ré-authentification et instructions essentielles pour vos proches de confiance.",
+    "emptyTitle": "Le coffre d'urgence est vide",
+    "emptyDescription": "Enregistrez les références clés d'établissements et des rappels de révision périodique derrière une ré-authentification récente.",
+    "reviewInterval": "Révision périodique tous les {{days}} jour(s)",
+    "reviewNeeded": "Révision recommandée",
+    "upToDate": "À jour",
+    "reviewReasonsTitle": "Motifs de révision",
+    "reviewReasons": {
+      "empty_vault": "Aucun élément de continuité enregistré",
+      "review_date_due": "Date de révision programmée atteinte",
+      "wealth_changed": "Des comptes ou actifs ont changé depuis la dernière mise à jour du coffre"
+    },
+    "forbiddenTitle": "Les mots de passe, codes PIN, numéros complets de carte, cryptogrammes CVV, secrets 2FA, codes de récupération, jetons API, clés privées et phrases de récupération (seed phrases) sont strictement interdits.",
+    "limitationNotice": "La validation par motifs bloque les formats connus d'identifiants, numéros de carte, clés privées, seeds et jetons, mais ne peut garantir la détection de mots de passe arbitraires écrits comme des mots courants. Ne saisissez jamais de mots de passe ni de secrets ; les notes brutes et le texte des pièces jointes ne sont jamais importés automatiquement.",
+    "addItemTitle": "Ajouter une fiche de continuité",
+    "editItemTitle": "Modifier la fiche de continuité",
+    "formHint": "Descriptions courtes jusqu'à 240 caractères. Seuls les 4 derniers chiffres et les adresses crypto publiques validées par réseau sont acceptés.",
+    "itemsTitle": "Fiches de continuité enregistrées",
+    "itemsDescription": "Chiffrées avec la clé DEK de votre périmètre ; jamais incluses dans les sauvegardes ZIP standard.",
+    "inventoryTitle": "Références d'actifs et contrats détectées",
+    "inventoryDescription": "Références synthétiques issues de vos périmètres visibles (aucune note brute ni texte de pièce jointe).",
+    "inventoryCount": "{{count}} élément(s) visible(s)",
+    "actions": "Actions",
+    "saveBtn": "Enregistrer",
+    "updateBtn": "Mettre à jour",
+    "saving": "Enregistrement...",
+    "editBtn": "Modifier",
+    "cancelEdit": "Annuler",
+    "savedNotice": "Fiche de continuité chiffrée et enregistrée.",
+    "updatedNotice": "Fiche de continuité mise à jour.",
+    "loadError": "Impossible de charger les fiches du coffre d'urgence.",
+    "saveError": "Impossible d'enregistrer la fiche du coffre d'urgence.",
+    "visibility": {
+      "private": "Privé (moi uniquement)",
+      "shared": "Partagé (foyer)"
+    },
+    "fields": {
+      "section": "Rubrique",
+      "visibility": "Périmètre",
+      "label": "Établissement ou libellé",
+      "contact": "Canal de contact",
+      "instruction": "Instruction de continuité",
+      "last4": "4 derniers chiffres (optionnel)",
+      "location": "Emplacement du document ou matériel (optionnel)",
+      "publicAddress": "Adresse crypto publique (optionnel)",
+      "reviewOn": "Prochaine date de révision (optionnel)"
+    },
+    "placeholders": {
+      "label": "ex. Compte courant banque principale",
+      "contact": "ex. Service succession ou téléphone du conseiller",
+      "instruction": "ex. Présenter les justificatifs en agence ; aucun mot de passe ni code PIN",
+      "location": "ex. Classeur maison étagère 2",
+      "publicAddress": "ex. bc1... ou 0x... ou solana:..."
+    },
+    "sections": {
+      "banks": "Banques",
+      "brokers": "Courtiers",
+      "bonds": "Obligations d'État",
+      "crypto": "Crypto",
+      "metals": "Métaux précieux",
+      "real_estate": "Immobilier",
+      "vehicles": "Véhicules",
+      "loans": "Prêts et passifs",
+      "policies": "Assurances et polices",
+      "business": "Entreprise et comptabilité",
+      "instructions": "Instructions et contacts"
+    },
+    "export": {
+      "title": "Export HTML/PDF imprimable avec ré-authentification",
+      "description": "Génère un document HTML autonome hors ligne prêt à imprimer en PDF, sans ressource externe, sans cache PWA et avec isolement strict des périmètres.",
+      "scopeLabel": "Périmètre patrimonial inclus",
+      "views": {
+        "mine": "Mon patrimoine (Privé uniquement)",
+        "ours": "Partagé (Foyer uniquement)",
+        "all": "Mon patrimoine + Partagé (Jamais le privé du partenaire)"
+      },
+      "amountsLabel": "Affichage des montants",
+      "amounts": {
+        "none": "Aucun montant (par défaut)",
+        "approximate": "Approximatifs (arrondis au millier)",
+        "full": "Montants exacts complets"
+      },
+      "includeLocations": "Inclure les emplacements physiques des valeurs et matériels",
+      "includeAddresses": "Inclure les adresses crypto publiques",
+      "selectCol": "Inclure",
+      "selectionModeLabel": "Mode de sélection pour l'export",
+      "selectionModes": {
+        "explicit": "Éléments cochés explicitement uniquement ({{items}} fiche(s) du coffre, {{inventory}} référence(s) d'actifs)",
+        "allInView": "Tout ce qui est visible dans le périmètre choisi (confirmation explicite)"
+      },
+      "selectionRequired": "Sélectionnez au moins une fiche du coffre ou une référence d'actif ci-dessus, ou basculez explicitement le mode de sélection pour tout exporter dans ce périmètre.",
+      "reauthPasswordLabel": "Confirmez votre mot de passe pour autoriser cet export à usage unique",
+      "noAutoDeliveryNotice": "Tresorium n'envoie jamais automatiquement les fichiers du coffre d'urgence et n'implémente aucun mécanisme d'envoi automatique après inactivité. Chaque partenaire confirme et exporte sa propre part privée.",
+      "downloadHtmlBtn": "Confirmer et télécharger le HTML imprimable",
+      "exporting": "Autorisation et export...",
+      "downloadedNotice": "Le HTML imprimable du coffre d'urgence a été téléchargé localement. Ouvrez-le hors ligne et imprimez-le en PDF si souhaité.",
+      "passwordRequired": "Saisissez votre mot de passe actuel pour confirmer cet export.",
+      "reauthFailed": "Échec de la ré-authentification. Vérifiez votre mot de passe et réessayez.",
+      "failed": "L'export du coffre d'urgence a échoué ou a été bloqué.",
+      "outOfScopeBadge": "Hors périmètre d'export",
+      "summaryTitle": "Résumé de l'export",
+      "summaryIncluded": "{{total}} entrées seront exportées ({{items}} fiches du coffre, {{inventory}} biens d'inventaire) dans le périmètre : {{scope}}.",
+      "scopeMismatchWarning": "{{excluded}} entrées sélectionnées sont hors du périmètre ({{scope}}) et seraient omises. Étendez le périmètre à Tout ou retirez ces sélections avant d'exporter.",
+      "expandScopeAction": "Inclure tous les périmètres",
+      "pruneExcludedAction": "Décocher les entrées hors périmètre",
+      "scopeSyncing": "Synchronisation du résumé pour le périmètre sélectionné…",
+      "scopeSyncError": "Impossible de charger les éléments pour le périmètre d'exportation sélectionné. Réessayez."
+    },
+    "bundle": {
+      "recipientLabel": "Destinataire public age hors ligne (optionnel, pour archive .zip.age)",
+      "recipientPlaceholder": "age1pq1... ou age1...",
+      "separateChannelHint": "Collez UNIQUEMENT la clé publique age (jamais AGE-SECRET-KEY-...). Transmettez la clé privée de déchiffrement par un canal physique ou hors bande séparé et testez une fois le déchiffrement hors ligne.",
+      "downloadAgeBtn": "Confirmer et télécharger l'archive chiffrée .zip.age",
+      "recipientRequired": "Saisissez une clé publique age valide (age1pq1... ou age1...) pour créer une archive chiffrée.",
+      "downloadedNotice": "Archive chiffrée .zip.age du coffre d'urgence téléchargée. Testez le déchiffrement hors ligne avec l'outil officiel age v1.4.0 et vérifiez les empreintes SHA-256 de manifest.json.",
+      "failed": "L'export de l'archive chiffrée du coffre d'urgence a échoué ou a été bloqué."
+    },
+    "statusChecking": "Vérification...",
+    "statusError": "Statut indisponible",
+    "statusEmpty": "Pas encore configuré",
+    "closeFormBtn": "Masquer le formulaire"
+  }
+}

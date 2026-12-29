@@ -1,0 +1,41 @@
+{
+  "title": "CoinGecko (Tržní kurzy kryptoměn)",
+  "badge": "Bezplatný tarif Demo po registraci nebo Pro",
+  "summary": "Obnovujte ceny kryptoměn automaticky pomocí vlastního klíče BYOK — i bez klíče můžete ceny kdykoli aktualizovat ručně nebo přes CSV v sekci Ocenění.",
+  "steps": {
+    "open_dashboard": {
+      "title": "Otevřete CoinGecko Developer Dashboard",
+      "body": "Přihlaste se do CoinGecko a vyberte buď bezplatný tarif Demo API, nebo placený tarif Pro."
+    },
+    "generate_key": {
+      "title": "Vygenerujte nový API klíč",
+      "body": "Otevřete kartu API Keys, vytvořte nový klíč a zkopírujte jej přímo do Tresorium."
+    },
+    "select_tier_test": {
+      "title": "Zvolte tarif Demo nebo Pro a otestujte spojení",
+      "body": "Zvolte úroveň odpovídající vašemu tarifu CoinGecko, spusťte test připojení a zapečeťte klíč v trezoru pracovního prostoru."
+    }
+  },
+  "copyBoxes": {
+    "coingecko_checklist": {
+      "label": "Rychlá kontrola před testem",
+      "content": "• Zvolte odpovídající tarif: Demo API vs. Pro API\n• Při vkládání zkontrolujte, že klíč neobsahuje mezery na začátku či konci\n• Ruční hromadné Ocenění a CSV fungují vždy bez jakéhokoli klíče"
+    }
+  },
+  "externalLinks": {
+    "signup": "Otevřít CoinGecko Developer Dashboard"
+  },
+  "caveat": "Váš API klíč je zapečetěný v trezoru prostoru a slouží výhradně k načítání veřejných cen — nikdy pro přístup na burzy ani do peněženek.",
+  "primaryCtaLabel": "Přejít na formulář CoinGecko",
+  "keywords": [
+    "coingecko",
+    "krypto",
+    "kryptoměny",
+    "bitcoin",
+    "eth",
+    "api",
+    "klíč",
+    "demo",
+    "pro"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "title": "CoinGecko（加密貨幣市場報價）",
+  "badge": "免費註冊 Demo 或 Pro 方案",
+  "summary": "使用自有 BYOK 金鑰自動重新整理加密貨幣價格 — 沒有金鑰也仍可於「批次估值」手動或透過 CSV 更新價格。",
+  "steps": {
+    "open_dashboard": {
+      "title": "開啟 CoinGecko Developer Dashboard",
+      "body": "登入 CoinGecko 並選擇免費的 Demo API 方案或付費 Pro 方案。"
+    },
+    "generate_key": {
+      "title": "產生新的 API 金鑰",
+      "body": "開啟 API Keys 分頁建立新金鑰，並直接複製到 Tresorium。"
+    },
+    "select_tier_test": {
+      "title": "比對 Demo 或 Pro 等級並測試",
+      "body": "選擇與您 CoinGecko 方案相符的等級，執行連線測試並將金鑰密封儲存至工作區保險庫。"
+    }
+  },
+  "copyBoxes": {
+    "coingecko_checklist": {
+      "label": "測試前快速檢查",
+      "content": "• 核對方案等級：Demo API 或 Pro API\n• 貼上時確認前後沒有多餘空白\n• 不必任何金鑰也隨時可使用手動批次估值與 CSV"
+    }
+  },
+  "externalLinks": {
+    "signup": "開啟 CoinGecko Developer Dashboard"
+  },
+  "caveat": "您的 API 金鑰會密封保存於工作區保險庫中，僅供取得公開市場報價 — 絕不會用於存取交易所或錢包。",
+  "primaryCtaLabel": "前往 CoinGecko 表單",
+  "keywords": [
+    "coingecko",
+    "加密貨幣",
+    "比特幣",
+    "eth",
+    "api",
+    "金鑰",
+    "demo",
+    "pro"
+  ]
+}

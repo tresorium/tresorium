@@ -1,0 +1,1191 @@
+{
+  "brand": {
+    "name": "Tresorium",
+    "subtitle": "Особисті фінанси та капітал"
+  },
+  "common": {
+    "cancel": "Скасувати",
+    "close": "Закрити",
+    "save": "Зберегти",
+    "saving": "Збереження…",
+    "retry": "Спробувати ще раз",
+    "signOut": "Вийти",
+    "skipToContent": "Перейти до основного вмісту",
+    "navigation": "Основна навігація",
+    "toggleMenu": "Перемкнути меню навігації",
+    "switchLanguage": "Змінити мову інтерфейсу",
+    "optIn": "За згодою",
+    "active": "Активно",
+    "enabledCount": "Активно: {{count}}",
+    "delete": "Видалити",
+    "loading": "Завантаження…"
+  },
+  "nav": {
+    "dashboard": "Огляд",
+    "cashflow": "Грошовий потік",
+    "budgets": "Бюджети",
+    "goals": "Цілі",
+    "investments": "Інвестиції",
+    "netWorth": "Чистий капітал",
+    "crypto": "Криптоактиви",
+    "metals": "Дорогоцінні метали",
+    "property": "Майно та борги",
+    "retirement": "Пенсійні ліміти",
+    "bonds": "Державні облігації",
+    "taxReport": "Податковий звіт (PIT-38)",
+    "capture": "Чеки та зйомка",
+    "archive": "Архів і гарантії",
+    "subscriptions": "Підписки",
+    "methods": "Картки та оплата",
+    "forecast": "Прогноз",
+    "household": "Домогосподарство",
+    "settlements": "Взаєморозрахунки",
+    "transactions": "Швидкий запис",
+    "import": "Імпорт виписок",
+    "banks": "Банківські підключення",
+    "accounts": "Рахунки",
+    "rules": "Категорії та правила",
+    "export": "Повна копія даних",
+    "onboarding": "Налаштування простору",
+    "assistant": "ШІ-помічник і MCP",
+    "suggestions": "Пропозиції ШІ",
+    "aiSettings": "ШІ та згоди",
+    "security": "Безпека та доступ",
+    "workspacesSwitch": "Простори та вихід",
+    "activeModulesTitle": "Активні модулі",
+    "groups": {
+      "daily": "Щоденне",
+      "planning": "Планування",
+      "wealth": "Капітал",
+      "system": "Система"
+    },
+    "start": "Старт",
+    "transactionsShort": "Транзакції",
+    "wealthHub": "Капітал",
+    "moreGroup": "Більше",
+    "modeSimple": "Простий режим",
+    "modeFull": "Повний режим",
+    "modeSwitchLabel": "Перемкнути режим навігації",
+    "businessIncome": "Доходи",
+    "businessCosts": "Витрати й податки",
+    "businessDocuments": "Документи",
+    "businessAccountant": "Для бухгалтера",
+    "connections": "З’єднання і дані",
+    "valuations": "Оцінки"
+  },
+  "viewSwitcher": {
+    "label": "Область перегляду",
+    "mine": "Моє",
+    "ours": "Наше",
+    "all": "Усе",
+    "hintMine": "Лише ваші особисті рахунки, транзакції, бюджети та звіти",
+    "hintOurs": "Лише спільні рахунки, транзакції, бюджети та звіти домогосподарства",
+    "hintAll": "Усі доступні вам дані: спільні записи домогосподарства та ваші особисті записи"
+  },
+  "appearance": {
+    "button": "Вигляд",
+    "title": "Тема та оформлення",
+    "description": "Перегляньте й збережіть візуальну тему, колірний режим і розташування навігації.",
+    "themeLabel": "Візуальна тема",
+    "modeLabel": "Колірний режим",
+    "layoutLabel": "Макет навігації",
+    "save": "Зберегти оформлення",
+    "saving": "Збереження…",
+    "saveError": "Не вдалося зберегти налаштування оформлення.",
+    "themes": {
+      "emerald": "Смарагдовий Нео",
+      "cobalt": "Кобальтове скло",
+      "swiss": "Швейцарський приватний банк",
+      "nordic": "Скандинавський спокій",
+      "terminal": "Фінтех Про",
+      "organic": "Органічний крафт"
+    },
+    "modes": {
+      "light": "Світлий",
+      "dark": "Темний",
+      "system": "Системний"
+    },
+    "layouts": {
+      "sidebar": "Бічна панель",
+      "top-nav": "Верхнє меню"
+    },
+    "motionLabel": "Анімації",
+    "motion": {
+      "full": "Повні",
+      "reduced": "Зменшені",
+      "off": "Вимкнено"
+    }
+  },
+  "countries": {
+    "PL": "Польща (PL)",
+    "DE": "Німеччина (DE)",
+    "GB": "Велика Британія (GB)",
+    "US": "США (US)",
+    "FR": "Франція (FR)",
+    "CZ": "Чехія (CZ)",
+    "CH": "Швейцарія (CH)",
+    "NL": "Нідерланди (NL)",
+    "SE": "Швеція (SE)",
+    "CA": "Канада (CA)"
+  },
+  "modules": {
+    "budgets": {
+      "title": "Бюджети",
+      "description": "Місячні конверти категорій, ліміти та порогові сповіщення."
+    },
+    "goals": {
+      "title": "Цілі заощаджень",
+      "description": "Резервний фонд і цільові накопичення."
+    },
+    "subscriptions_cards": {
+      "title": "Підписки та картки",
+      "description": "Регулярні платежі, контроль терміну дії карток і прогноз грошового потоку."
+    },
+    "receipts_invoices": {
+      "title": "Чеки та рахунки",
+      "description": "Зашифроване сховище чеків, гарантії та рахунки з VAT."
+    },
+    "investments_net_worth": {
+      "title": "Інвестиції та чистий капітал",
+      "description": "Портфелі, облігації, злитки й консолідований чистий капітал."
+    },
+    "household": {
+      "title": "Домогосподарство та розподіл",
+      "description": "Спільні бюджети та прозорі взаєморозрахунки між партнерами."
+    },
+    "country_packs": {
+      "title": "Пакети країн",
+      "description": "Локальні парсери банків, офіційні курси FX і податкові обгортки."
+    },
+    "ai_assistant": {
+      "title": "ШІ-помічник",
+      "description": "Локальний або BYOK фінансовий помічник за згодою (вимкнено за замовчуванням)."
+    },
+    "data_health": {
+      "title": "Стан даних",
+      "description": "Діагностика пропущених категорій, прогалин FX і чистоти обліку."
+    },
+    "inbox": {
+      "title": "Фінансові вхідні",
+      "description": "Вхідні чернетки й елементи на перевірці перед проведенням."
+    },
+    "projects": {
+      "title": "Проєкти та події",
+      "description": "Багатоперіодні бюджети для ремонтів, подорожей та особливих проєктів."
+    },
+    "personal_loans": {
+      "title": "Приватні позики",
+      "description": "Особисті позики та розписки з родиною чи друзями."
+    },
+    "contracts": {
+      "title": "Договори та поновлення",
+      "description": "Строки договорів, терміни попередження та нагадування про поновлення."
+    },
+    "asset_costs": {
+      "title": "Витрати на володіння",
+      "description": "Повна вартість володіння (TCO) нерухомістю й авто (потрібен модуль «Інвестиції та чистий капітал»)."
+    },
+    "personal_inflation": {
+      "title": "Особиста інфляція",
+      "description": "Інфляція витрат домогосподарства у порівнянні з офіційним індексом споживчих цін."
+    },
+    "portfolio_planning": {
+      "title": "Планування портфеля",
+      "description": "Цільові алокації, контроль відхилень і ребалансування внесками (потрібен модуль «Інвестиції та чистий капітал»)."
+    },
+    "broker_sync": {
+      "title": "Синхронізація брокерів",
+      "description": "Добровільна синхронізація брокерів лише для читання (потрібен модуль «Інвестиції та чистий капітал»)."
+    },
+    "emergency_vault": {
+      "title": "Екстрене сховище",
+      "description": "Чекліст безперервності з повторною автентифікацією та нагадуваннями про перегляд."
+    },
+    "family_allowances": {
+      "title": "Сімейні кишенькові",
+      "description": "Кишенькові гроші дітей і графіки виплат (потрібен модуль «Домогосподарство та розподіл»)."
+    },
+    "business": {
+      "title": "Бізнес",
+      "description": "Інструменти грошового потоку й підготовки до податків лише для бізнес-простору."
+    }
+  },
+  "offline": {
+    "badge": "Офлайн-режим",
+    "title": "Ви поза мережею",
+    "description": "Фінансові дані залишаються прихованими в офлайні й ніколи не зберігаються на цьому пристрої. Відновіть підключення до мережі, щоб підтвердити сесію та продовжити.",
+    "privacyNote": "Лише онлайн-простір · Жодного локального збереження фінансових даних",
+    "retry": "Перевірити з'єднання",
+    "retrying": "Перевірка з'єднання…"
+  },
+  "security": {
+    "patScopes": {
+      "legend": "Права доступу",
+      "readFinance": "Фінанси лише для читання (Помічник і MCP)",
+      "readTransactions": "Читання транзакцій",
+      "writeTransactions": "Запис транзакцій",
+      "readAccounts": "Читання рахунків",
+      "writeAccounts": "Зміна рахунків",
+      "readBudgets": "Читання бюджетів",
+      "readReports": "Читання звітів",
+      "readDocuments": "Читання документів",
+      "readReceipts": "Читання чеків",
+      "writeReceipts": "Запис чеків"
+    },
+    "never": "Ніколи",
+    "copy": "Копіювати",
+    "copyAll": "Копіювати все",
+    "copied": "Скопійовано",
+    "header": {
+      "subtitle": "Ідентифікація та безпека",
+      "protectedBadge": "Захищений вхід"
+    },
+    "auth": {
+      "heroTitle": "Приватний і спокійний захист ваших фінансів.",
+      "heroDescription": "Входьте за паролем, passkey або двофакторною перевіркою.",
+      "bulletPasskey": "Швидкий вхід через passkey із захистом від фішингу",
+      "bulletTwoFactor": "Додаток автентифікації (2FA) та одноразові резервні коди",
+      "bulletPrivacy": "Сувора ізоляція простору та шифроване зберігання",
+      "techArchitecture": "Захист Argon2id, WebAuthn, зашифрований TOTP і PostgreSQL RLS.",
+      "backToSignIn": "Назад до входу",
+      "twoFactorTitle": "Двоетапна перевірка",
+      "twoFactorDescription": "Введіть код із додатку або одноразовий резервний код.",
+      "totpModeTab": "Код додатку",
+      "recoveryModeTab": "Резервний код",
+      "totpCodeLabel": "6-значний код",
+      "verifyTotpAction": "Підтвердити код",
+      "recoveryCodeLabel": "Одноразовий резервний код",
+      "verifyRecoveryAction": "Підтвердити код",
+      "signInTab": "Увійти",
+      "signUpTab": "Створити акаунт",
+      "emailLabel": "Електронна пошта",
+      "emailPlaceholder": "you@example.ua",
+      "passwordLabel": "Пароль",
+      "passwordPlaceholder": "Введіть пароль",
+      "signInPasswordAction": "Увійти за паролем",
+      "orSeparator": "або",
+      "signInPasskeyAction": "Увійти через passkey",
+      "fullNameLabel": "Повне ім'я",
+      "fullNamePlaceholder": "Олена Коваленко",
+      "newPasswordLabel": "Пароль (мінімум 8 символів)",
+      "newPasswordPlaceholder": "Надійна парольна фраза",
+      "createAccountAction": "Створити акаунт",
+      "signInHeading": "Вхід у Tresorium",
+      "signUpHeading": "Створити обліковий запис Tresorium",
+      "heroTitleSignUp": "Відкрийте приватний фінансовий сейф за 30 секунд.",
+      "heroDescriptionSignUp": "Створіть обліковий запис із надійним паролем. Ключ passkey або 2FA можна додати пізніше в розділі Безпека.",
+      "authTabsLabel": "Вхід або реєстрація",
+      "twoFactorTabsLabel": "Спосіб двоетапної перевірки",
+      "showPassword": "Показати пароль",
+      "hidePassword": "Сховати пароль",
+      "signingIn": "Вхід…",
+      "signingInPasskey": "Очікування passkey…",
+      "creatingAccount": "Створення облікового запису…",
+      "verifyingCode": "Перевірка…",
+      "validation": {
+        "emailRequired": "Введіть коректну адресу електронної пошти.",
+        "passwordRequired": "Введіть пароль.",
+        "nameRequired": "Введіть ваше ім’я.",
+        "passwordTooShort": "Пароль має містити щонайменше 8 символів.",
+        "codeRequired": "Введіть код підтвердження.",
+        "termsRequired": "Прийміть Умови користування, щоб створити обліковий запис.",
+        "turnstileRequired": "Пройдіть перевірку перед продовженням.",
+        "passwordMismatch": "Паролі не збігаються."
+      },
+      "forgotPasswordLink": "Забули пароль?",
+      "termsAcceptPrefix": "Я приймаю",
+      "termsLinkLabel": "Умови користування",
+      "termsAndSeparator": "та",
+      "privacyLinkLabel": "Політику конфіденційності",
+      "updatesOptInLabel": "Надсилати періодичні оновлення продукту на пошту (необов’язково)",
+      "verification": {
+        "title": "Перевірте поштову скриньку",
+        "description": "Ми надіслали посилання для підтвердження на {{email}}. Відкрийте його протягом 24 годин, щоб активувати обліковий запис.",
+        "resendAction": "Надіслати лист повторно",
+        "resending": "Надсилання…",
+        "resentStatus": "Лист для підтвердження надіслано повторно. Перевірте скриньку."
+      },
+      "forgot": {
+        "title": "Скидання пароля",
+        "description": "Введіть електронну пошту вашого облікового запису, і ми надішлемо посилання для скидання пароля.",
+        "submitAction": "Надіслати посилання",
+        "submitting": "Надсилання…",
+        "sentStatus": "Якщо обліковий запис із цією поштою існує, посилання для скидання пароля надіслано."
+      },
+      "reset": {
+        "title": "Встановіть новий пароль",
+        "description": "Оберіть надійний новий пароль. Усі активні сесії буде завершено.",
+        "newPasswordLabel": "Новий пароль (мінімум 8 символів)",
+        "confirmPasswordLabel": "Підтвердьте новий пароль",
+        "submitAction": "Оновити пароль",
+        "submitting": "Збереження…",
+        "successStatus": "Пароль оновлено. Увійдіть із новим паролем."
+      }
+    },
+    "session": {
+      "checking": "Перевірка сесії…",
+      "authenticated": "Увійшли",
+      "totpEnabled": "2FA увімкнено",
+      "totpOff": "2FA вимкнено",
+      "title": "Безпека та вхід",
+      "signedInAs": "Вхід виконано як {{email}}",
+      "accountIdDetails": "Ідентифікатор акаунта"
+    },
+    "reauth": {
+      "title": "Підтвердьте пароль для змін безпеки",
+      "description": "Чутливі зміни потребують свіжого підтвердження.",
+      "passwordPlaceholder": "Поточний пароль",
+      "passwordAria": "Поточний пароль для підтвердження",
+      "confirmAction": "Підтвердити особу"
+    },
+    "passkeys": {
+      "title": "Ключі passkey",
+      "description": "Швидкий вхід через Face ID, Touch ID, Windows Hello або ключ безпеки.",
+      "label": "Назва passkey",
+      "defaultDeviceName": "Основний пристрій",
+      "defaultName": "Passkey Tresorium",
+      "placeholder": "Назва пристрою (напр. Laptop Touch ID)",
+      "registerAction": "Додати passkey",
+      "registeredCount": "Зареєстровані ключі ({{count}})",
+      "empty": "Ключів passkey ще немає.",
+      "synced": "Синхронізований ключ",
+      "deviceBound": "Лише цей пристрій",
+      "removeAction": "Видалити"
+    },
+    "totp": {
+      "title": "Додаток 2FA та резервні коди",
+      "description": "Додайте 6-значний код і надійно збережіть резервні коди.",
+      "enablePasswordLabel": "Підтвердьте пароль, щоб увімкнути 2FA",
+      "enableAction": "Увімкнути 2FA",
+      "setupKeyTitle": "Ключ налаштування",
+      "recoveryCodesSaveTitle": "Одноразові резервні коди (збережіть надійно)",
+      "confirmCodeLabel": "Введіть 6-значний код із додатку",
+      "confirmAction": "Підтвердити 2FA",
+      "activeRecoveryCodes": "Активні резервні коди",
+      "managePasswordLabel": "Підтвердьте пароль для змін 2FA",
+      "regenerateAction": "Створити нові коди",
+      "disableAction": "Вимкнути 2FA"
+    },
+    "sessions": {
+      "title": "Активні пристрої та сесії",
+      "description": "Переглядайте активні браузери та виходьте з пристроїв віддалено.",
+      "refreshAria": "Оновити активні сесії",
+      "refresh": "Оновити",
+      "activeCount": "Активні сесії ({{count}})",
+      "empty": "Активних сесій немає.",
+      "browserFallback": "Сесія браузера",
+      "currentDevice": "Цей пристрій",
+      "ipAndActive": "IP: {{ip}} · Активна {{activeAt}}",
+      "unknownIp": "невідомо",
+      "expiresAt": "Діє до {{expiresAt}}",
+      "revokeAction": "Завершити сесію",
+      "technicalDetails": "Technical details"
+    },
+    "pat": {
+      "title": "Особисті токени доступу",
+      "description": "Обмежені токени для скриптів, резервних копій та інтеграцій.",
+      "createdTitle": "Скопіюйте токен зараз — показується лише один раз",
+      "createdMeta": "{{name}} · діє до {{expiresAt}}",
+      "dismissAria": "Закрити токен",
+      "nameLabel": "Назва токена",
+      "namePlaceholder": "Скрипт бекапу / Синхронізація читання",
+      "expirationLabel": "Термін дії",
+      "daysOption": "{{count}} днів",
+      "createAction": "Створити токен",
+      "activeCount": "Активні токени ({{count}})",
+      "empty": "Активних токенів ще немає.",
+      "expiresAndUsed": "Діє до {{expiresAt}} · Останнє використання {{lastUsedAt}}",
+      "revokeAction": "Відкликати"
+    },
+    "status": {
+      "accountCreated": "Акаунт створено, особистий простір готовий.",
+      "twoFactorRequired": "Пароль прийнято. Завершіть двоетапну перевірку.",
+      "signedIn": "Успішний вхід.",
+      "signedInPasskey": "Увійшли через passkey.",
+      "twoFactorVerified": "Двоетапну перевірку завершено.",
+      "signedInRecovery": "Увійшли за одноразовим резервним кодом.",
+      "signedOut": "Вихід виконано.",
+      "reauthSuccess": "Особу підтверджено.",
+      "passkeyRegistered": "Passkey додано.",
+      "passkeyRemoved": "Passkey видалено.",
+      "totpPendingConfirm": "Збережіть резервні коди та введіть 6-значний код.",
+      "totpEnabled": "2FA активовано.",
+      "recoveryRegenerated": "Нові резервні коди створено.",
+      "totpDisabled": "2FA вимкнено.",
+      "currentSessionRevoked": "Поточну сесію завершено.",
+      "sessionRevoked": "Сесію пристрою завершено.",
+      "patCreated": "Токен створено. Скопіюйте його зараз.",
+      "patRevoked": "Токен відкликано."
+    },
+    "errors": {
+      "signUpFailed": "Не вдалося створити акаунт.",
+      "invalidCredentials": "Невірна пошта або пароль.",
+      "signInFailed": "Помилка входу.",
+      "passkeyFailed": "Помилка входу через passkey.",
+      "invalidTotp": "Невірний код додатку.",
+      "invalidRecovery": "Невірний або використаний резервний код.",
+      "signOutFailed": "Помилка виходу.",
+      "csrfUnavailable": "Токен безпеки недоступний. Оновіть сторінку.",
+      "reauthFailed": "Помилка перевірки пароля.",
+      "passkeyRegisterFailed": "Не вдалося додати passkey.",
+      "passkeyDeleteFailed": "Не вдалося видалити passkey.",
+      "totpInitFailed": "Не вдалося запустити 2FA.",
+      "totpMissingUri": "Не вдалося створити ключ 2FA.",
+      "recoveryRegenFailed": "Не вдалося згенерувати нові коди.",
+      "totpDisableFailed": "Не вдалося вимкнути 2FA.",
+      "sessionRevokeFailed": "Не вдалося завершити сесію.",
+      "patScopeRequired": "Оберіть принаймні один дозвіл.",
+      "patCreateFailed": "Не вдалося створити токен.",
+      "patRevokeFailed": "Не вдалося відкликати токен.",
+      "emailNotVerified": "Спочатку підтвердьте електронну пошту, щоб увійти.",
+      "registrationCapReached": "Ліміт реєстрацій наразі вичерпано.",
+      "registrationClosed": "Реєстрацію нових облікових записів тимчасово закрито.",
+      "turnstileFailed": "Перевірка не пройдена. Спробуйте ще раз.",
+      "resendVerificationFailed": "Не вдалося повторно надіслати лист підтвердження.",
+      "passwordResetRequestFailed": "Не вдалося надіслати лист для скидання пароля.",
+      "passwordResetFailed": "Не вдалося змінити пароль. Посилання могло втратити чинність.",
+      "invalidResetToken": "Посилання для скидання пароля недійсне або його термін минув."
+    },
+    "accountStatus": {
+      "title": "Стан облікового запису та сховища",
+      "statusActive": "Активний",
+      "statusExpiringSoon": "Скоро закінчується",
+      "statusExpired": "Лише читання",
+      "statusSuspended": "Призупинено",
+      "activeUntil": "Активний до {{date}}",
+      "expiredOn": "Термін минув {{date}}",
+      "graceUntil": "Доступ лише для читання до {{date}}",
+      "exportAlwaysAvailable": "Повний переносний експорт ZIP залишається доступним у будь-який час.",
+      "exportZipAction": "Завантажити ZIP-експорт",
+      "storageLabel": "Сховище документів",
+      "storageUsage": "{{used}} MB / {{limit}} MB",
+      "bannerExpiringSoon": "Доступ до облікового запису закінчується {{date}}. Повний ZIP-експорт завжди доступний.",
+      "bannerGrace": "Увімкнено режим лише для читання. Ваші дані доступні для перегляду й ZIP-експорту до {{date}}.",
+      "bannerGraceNoDate": "Увімкнено режим лише для читання. Ваші дані доступні для перегляду й ZIP-експорту.",
+      "bannerSuspended": "Запис у просторі призупинено. Ви й надалі можете переглядати записи та завантажити повний ZIP-експорт.",
+      "bannerManageLink": "Стан запису"
+    },
+    "deleteAccount": {
+      "title": "Видалити обліковий запис",
+      "description": "Назавжди видаліть обліковий запис, власні простори, приватні дані та зашифровані документи.",
+      "openAction": "Видалити обліковий запис",
+      "dialogTitle": "Назавжди видалити обліковий запис?",
+      "dialogDescription": "Це негайно видалить ваші простори, приватні записи та збережені документи. Записи журналу безпеки залишаться псевдонімізованими.",
+      "exportReminder": "Завантажте резервну копію ZIP перед видаленням облікового запису.",
+      "exportAction": "Завантажити копію ZIP",
+      "activeWorkspaceExportNote": "Цей ZIP-архів експортує лише поточний активний робочий простір ({{workspace}}).",
+      "otherWorkspacesNote": "Перед видаленням перейдіть до інших робочих просторів і експортуйте їх окремо: {{workspaces}}.",
+      "personalWorkspaceFallback": "Особистий простір",
+      "householdWorkspaceFallback": "Сімейний простір",
+      "businessWorkspaceFallback": "Бізнес-простір",
+      "passwordLabel": "Підтвердьте поточний пароль для продовження",
+      "passwordPlaceholder": "Поточний пароль",
+      "confirmAction": "Видалити обліковий запис",
+      "deleting": "Видалення…",
+      "errors": {
+        "ownershipTransferRequired": "Передайте права власності на спільні сімейні простори з іншими активними учасниками перед видаленням облікового запису.",
+        "reauthRequired": "Введіть поточний пароль, щоб підтвердити видалення облікового запису.",
+        "deleteFailed": "Не вдалося видалити обліковий запис."
+      }
+    },
+    "blikPreferences": {
+      "title": "Номер телефону BLIK для нагадувань про розрахунки",
+      "description": "Необов’язковий номер, що додається під час ручного створення нагадувань в Особистих позиках.",
+      "label": "Ваш номер телефону BLIK (необов’язково)",
+      "placeholder": "+48 501 234 567",
+      "saveAction": "Зберегти номер BLIK",
+      "clearAction": "Очистити",
+      "privacyNote": "Зберігається виключно у ваших приватних налаштуваннях — недоступний іншим учасникам, не прив’язується до контрагентів і виключений із фінансових експортів.",
+      "savedNotice": "Номер телефону BLIK збережено.",
+      "clearedNotice": "Номер телефону BLIK видалено.",
+      "cardSecretError": "Номери платіжних карток, CVV і PIN суворо заборонені.",
+      "invalidError": "Введіть від 9 до 15 цифр із необов’язковим '+' на початку (напр. +48501234567).",
+      "saveError": "Не вдалося зберегти номер BLIK. Спробуйте ще раз."
+    }
+  },
+  "onboarding": {
+    "badge": "Налаштування за 30 секунд",
+    "title": "Налаштуйте робочий простір Tresorium",
+    "subtitle": "Оберіть мову, регіон, модулі та оформлення. Усе можна змінити пізніше без втрати даних.",
+    "languageLabel": "Мова інтерфейсу",
+    "languageEn": "English",
+    "languagePl": "Polski",
+    "regionSection": "Регіон і валюта",
+    "countryLabel": "Країна",
+    "countryPlaceholder": "Оберіть країну",
+    "countryPackAvailable": "Містить пакет країни {{pack}}",
+    "timezoneLabel": "Часовий пояс",
+    "timezonePlaceholder": "Оберіть часовий пояс",
+    "currencyLabel": "Базова валюта",
+    "currencyPlaceholder": "Оберіть валюту",
+    "presetSection": "Рівень складності простору",
+    "presets": {
+      "simple": {
+        "title": "Простий",
+        "description": "Бюджети та локальний пакет країни, якщо він доступний."
+      },
+      "standard": {
+        "title": "Стандартний",
+        "description": "Бюджети, цілі, підписки, картки, чеки та пакет країни."
+      },
+      "full": {
+        "title": "Повний",
+        "description": "Усі основні модулі фінансів, капіталу й домогосподарства (ШІ залишається за згодою)."
+      },
+      "custom": {
+        "title": "Власний вибір",
+        "description": "Оберіть саме ті модулі, які потрібні вам зараз."
+      }
+    },
+    "customModulesTitle": "Оберіть активні модулі",
+    "customModulesHint": "Вимкнення модуля лише приховує його інструменти й ніколи не видаляє дані.",
+    "workspaceKinds": {
+      "personal": "Особистий",
+      "household": "Домогосподарство",
+      "business": "Бізнес"
+    },
+    "moduleDependencies": {
+      "requires": "Потрібно: {{modules}}",
+      "usedBy": "Використовується у: {{modules}}",
+      "workspaceKindOnly": "Лише для простору типу «{{kind}}»",
+      "disableConfirmTitle": "Вимкнути «{{module}}» та залежні модулі?",
+      "disableConfirmDescription": "Вимкнення модуля «{{module}}» також вимкне залежні модулі: {{dependents}}. Наявні дані буде збережено.",
+      "disableConfirmAction": "Вимкнути всі перелічені"
+    },
+    "appearanceSection": "Візуальна тема та макет",
+    "submit": "Завершити налаштування й відкрити огляд",
+    "submitting": "Збереження простору…",
+    "errorTitle": "Не вдалося зберегти налаштування",
+    "errorFallback": "Перевірте обрані параметри та спробуйте ще раз.",
+    "stepIndicator": "Step {{current}} of {{total}}",
+    "nextStep": "Next",
+    "prevStep": "Back",
+    "finishQuick": "Завершити зі стандартними",
+    "steps": {
+      "language": "Language",
+      "region": "Country & currency",
+      "goals": "Your goals",
+      "appearance": "Appearance"
+    },
+    "tresoStep1": "Hi! I'm Treso. Pick the language that feels most natural to you.",
+    "tresoStep2": "Виберіть країну й базову валюту та підтвердьте часовий пояс.",
+    "tresoStep3": "What do you want to organize first? I'll enable only the tools you need.",
+    "tresoStep4": "Pick the mood of your financial studio — tap any theme to preview it live.",
+    "timezoneAutoSummary": "Auto-detected time zone: {{tz}}",
+    "timezoneChangeToggle": "Change time zone",
+    "goalsSectionTitle": "What would you like to track?",
+    "goalsSectionHint": "Pick any combination of goals or choose a preset below.",
+    "advancedPresetsToggle": "Presets & manual module switches",
+    "lifeGoals": {
+      "everyday": {
+        "title": "Everyday spending & budget",
+        "desc": "Monthly category limits and cashflow pulse."
+      },
+      "savings": {
+        "title": "Cushion & savings goals",
+        "desc": "Build an emergency fund or save for a milestone."
+      },
+      "bills": {
+        "title": "Bills, contracts & receipts",
+        "desc": "Reminders for subscriptions, warranties, and renewals."
+      },
+      "wealth": {
+        "title": "Wealth, investing & retirement",
+        "desc": "Portfolios, bonds, metals, property, and retirement limits."
+      },
+      "household": {
+        "title": "Shared household finances",
+        "desc": "Shared budgets and calm household settlements."
+      },
+      "local": {
+        "title": "Local country pack",
+        "desc": "Official FX rates, local bank parsers, and tax limits."
+      }
+    },
+    "revisitBadge": "Налаштування простору",
+    "revisitTitle": "Редагувати налаштування простору",
+    "saveSettings": "Зберегти налаштування",
+    "allLanguagesLabel": "Усі 22 мови",
+    "showAllLanguages": "Показати всі {{count}} мов",
+    "showPopularLanguages": "Показати популярні мови",
+    "timezoneDeviceSummary": "Визначено з цього пристрою: {{tz}}",
+    "timezoneCountrySummary": "Запропоновано для обраної країни: {{tz}}",
+    "timezoneSavedSummary": "Збережений часовий пояс: {{tz}}",
+    "timezoneManualSummary": "Обраний часовий пояс: {{tz}}",
+    "countryPackNames": {
+      "PL": "Польща (курси NBP, PIT-38, IKE/IKZE)"
+    },
+    "previewSampleLabel": "Приклад балансу сейфа",
+    "previewLiquidBadge": "Готівка та рахунки",
+    "previewGoalBadge": "Фінансова подушка",
+    "layoutDesktopHint": "Бічна та верхня навігація застосовуються на ширших екранах."
+  },
+  "accounts": {
+    "title": "Рахунки",
+    "subtitle": "Ведіть поточні, ощадні, готівкові, кредитні, платіжні та вкладені субрахунки з точним обліком до найменших одиниць.",
+    "addAccount": "Новий рахунок",
+    "showArchived": "Показати архівні",
+    "asOfDate": "Станом на {{day}}",
+    "activeCount": "Активних: {{count}}",
+    "summaryTitle": "Загальний баланс за валютами",
+    "loadingTitle": "Завантаження рахунків…",
+    "loadingDescription": "Отримання доступних рахунків простору та точних залишків.",
+    "errorTitle": "Не вдалося завантажити рахунки",
+    "errorDescription": "Сервер не повернув список рахунків. Спробуйте ще раз.",
+    "emptyTitle": "Рахунків ще немає",
+    "emptyDescription": "Створіть перший поточний, ощадний, готівковий або платіжний рахунок із початковим залишком, щоб розпочати облік.",
+    "createFirst": "Створити перший рахунок",
+    "kinds": {
+      "checking": "Поточний",
+      "savings": "Ощадний",
+      "cash": "Готівка",
+      "credit": "Кредитний",
+      "payment": "Платіжний",
+      "subaccount": "Субрахунок"
+    },
+    "scopes": {
+      "shared": "Спільний",
+      "private": "Особистий"
+    },
+    "archivedBadge": "В архіві",
+    "openingInfo": "Початковий залишок {{amount}} на {{day}}",
+    "parentInfo": "Субрахунок для {{parent}}",
+    "edit": "Змінити",
+    "archive": "В архів",
+    "unarchive": "Відновити",
+    "archiveHistoryHint": "Архівування приховує рахунок з активних списків, але зберігає всю історію операцій.",
+    "dialog": {
+      "createTitle": "Створити рахунок",
+      "createDescription": "Вкажіть тип рахунку, валюту, область доступу та початковий залишок на певну дату.",
+      "editTitle": "Редагувати рахунок",
+      "editDescription": "Оновіть реквізити рахунку або початковий залишок. Область доступу незмінна після створення.",
+      "nameLabel": "Назва рахунку",
+      "namePlaceholder": "напр. Основний поточний рахунок",
+      "kindLabel": "Тип рахунку",
+      "currencyLabel": "Валюта",
+      "scopeLabel": "Область доступу",
+      "scopeImmutableHint": "Область доступу не можна змінити після створення.",
+      "parentLabel": "Батьківський рахунок (необов'язково)",
+      "parentNone": "Немає (основний рахунок)",
+      "openingBalanceLabel": "Початковий залишок",
+      "openingBalanceHint": "Використовуйте крапку як десятковий роздільник (точність: {{scale}} знаків для {{currency}}).",
+      "openingDateLabel": "Дата початкового залишку",
+      "submitCreate": "Створити рахунок",
+      "submitEdit": "Зберегти зміни",
+      "submitting": "Збереження…",
+      "errors": {
+        "nameRequired": "Введіть назву рахунку (1–120 символів).",
+        "invalidAmount": "Введіть коректну суму для {{currency}} (макс. {{scale}} знаків після крапки).",
+        "overflow": "Сума перевищує максимально підтримуване ціле значення реєстру.",
+        "dateRequired": "Оберіть коректну дату початкового залишку.",
+        "revisionConflict": "Цей рахунок було змінено в іншому місці. Оновіть сторінку та спробуйте ще раз.",
+        "currencyConflict": "Валюту не можна змінити після проведення транзакцій за цим рахунком.",
+        "forbidden": "Ваша роль у просторі не дозволяє змінювати рахунки.",
+        "generic": "Не вдалося зберегти рахунок. Перевірте поля та спробуйте ще раз."
+      }
+    }
+  },
+  "quickEntry": {
+    "title": "Швидкий запис і журнал",
+    "subtitle": "Вносьте витрати чи доходи за секунди з точністю до найменших одиниць, діліть за категоріями або анулюйте без втрати історії.",
+    "expense": "Витрата",
+    "income": "Дохід",
+    "amountLabel": "Сума",
+    "amountPlaceholder": "0.00",
+    "accountLabel": "Рахунок",
+    "dateLabel": "Дата",
+    "categoryLabel": "Категорія",
+    "uncategorized": "Без категорії",
+    "addCategory": "Нова категорія",
+    "newCategoryPlaceholder": "Назва категорії",
+    "createCategory": "Додати",
+    "payeeLabel": "Контрагент (необов'язково)",
+    "payeePlaceholder": "напр. Пекарня, Продуктовий магазин",
+    "noteLabel": "Примітка (необов'язково)",
+    "notePlaceholder": "Короткий опис",
+    "taxDeductibleLabel": "Податкове вирахування (%)",
+    "costCenterLabel": "Центр витрат",
+    "submit": "Зберегти запис",
+    "submitting": "Збереження…",
+    "savedToast": "Транзакцію збережено.",
+    "noAccountsTitle": "Спершу створіть рахунок",
+    "noAccountsDescription": "Додайте принаймні один активний рахунок, щоб почати вносити транзакції.",
+    "goToAccounts": "Перейти до рахунків",
+    "loadingTitle": "Завантаження журналу…",
+    "loadingDescription": "Отримання активних рахунків, категорій та останніх записів.",
+    "errorTitle": "Не вдалося завантажити журнал",
+    "errorDescription": "Сервер не повернув дані журналу. Спробуйте ще раз.",
+    "listTitle": "Останні транзакції",
+    "filteredTitle": "Відфільтровані транзакції",
+    "activeFiltersLabel": "Активні фільтри аналітики",
+    "filterRangeBadge": "Період: [{{from}}, {{to}})",
+    "filterViewBadge": "Перегляд: {{view}}",
+    "filterCategoryBadge": "Категорія: {{category}}",
+    "filterUncategorizedBadge": "Лише без категорії",
+    "filterDirectionInflow": "Лише надходження (+)",
+    "filterDirectionOutflow": "Лише витрати (−)",
+    "clearFilters": "Скинути фільтри",
+    "showVoided": "Показати анульовані",
+    "emptyTitle": "Транзакцій ще немає",
+    "emptyDescription": "Скористайтеся формою вище, щоб записати першу транзакцію.",
+    "loadMore": "Завантажити ще",
+    "loadingMore": "Завантаження…",
+    "splitButton": "Розділити",
+    "tagsButton": "Теги",
+    "voidButton": "Анулювати",
+    "voidedBadge": "Анульовано",
+    "splitBadge": "Розділено ({{count}})",
+    "baseConverted": "У базовій: {{amount}}",
+    "changeCategoryLabel": "Змінити категорію",
+    "learnBanner": {
+      "titleCreate": "Створити автоправило для «{{match}}»?",
+      "titleUpdate": "Оновити правило для «{{match}}»?",
+      "categoryArrow": "Призначити категорію «{{category}}»",
+      "hitsSummary": "Збігів: {{total}} транзакцій (без категорії: {{uncategorized}}). Наявні транзакції не будуть перезаписані.",
+      "saveButton": "Зберегти правило",
+      "updateButton": "Оновити правило",
+      "saving": "Збереження правила…",
+      "savedToast": "Правило збережено для майбутніх транзакцій.",
+      "updatedToast": "Наявне правило оновлено для майбутніх транзакцій.",
+      "unchangedToast": "Правило вже активне.",
+      "dismiss": "Приховати"
+    },
+    "tagsDialog": {
+      "title": "Теги транзакції",
+      "description": "Додайте або приберіть теги в межах області доступу цієї транзакції.",
+      "empty": "У цій області ще немає тегів. Створіть їх у розділі «Категорії та правила».",
+      "submit": "Зберегти теги",
+      "submitting": "Збереження…"
+    },
+    "splitDialog": {
+      "title": "Розділити транзакцію",
+      "description": "Розподіліть точну суму між категоріями. Залишки округлення розподіляються за методом найбільшого залишку.",
+      "totalLabel": "Цільова сума",
+      "allocatedLabel": "Розподілено",
+      "remainingLabel": "Залишилось",
+      "balanced": "Збалансовано",
+      "categoryLabel": "Категорія",
+      "toggleSign": "Змінити знак частки",
+      "amountLabel": "Сума",
+      "noteLabel": "Примітка",
+      "notePlaceholder": "Необов'язкова примітка",
+      "addRow": "Додати рядок",
+      "removeRow": "Видалити рядок",
+      "submit": "Зберегти розподіл",
+      "submitting": "Збереження…",
+      "privacyHiddenNotice": "Режим приватності активний — суми розподілу приховані, щоб не розкривати вартість транзакції.",
+      "revealToEdit": "Показати суми для редагування розподілу"
+    },
+    "errors": {
+      "accountRequired": "Оберіть активний рахунок.",
+      "amountRequired": "Введіть коректну ненульову суму для {{currency}} (макс. {{scale}} знаків після крапки).",
+      "dateRequired": "Оберіть коректну дату проведення.",
+      "categoryNameRequired": "Введіть назву категорії (1–80 символів).",
+      "splitPartsInvalid": "Кожен рядок розподілу має містити категорію та коректну суму.",
+      "splitSumMismatch": "Сума рядків розподілу має точно дорівнювати сумі транзакції.",
+      "revisionConflict": "Цю транзакцію було змінено в іншому місці. Оновіть сторінку та спробуйте ще раз.",
+      "voidedConflict": "Анульовані транзакції не можна змінювати.",
+      "missingFx": "На цю дату ще немає офіційного курсу FX.",
+      "overflow": "Сума перевищує максимально підтримуване ціле значення реєстру.",
+      "forbidden": "Ваша роль у просторі не дозволяє проводити або змінювати транзакції.",
+      "generic": "Не вдалося зберегти транзакцію. Спробуйте ще раз.",
+      "transferTargetRequired": "Оберіть інший цільовий рахунок у тій самій області."
+    },
+    "transfer": "Переказ",
+    "transferFromAccount": "З рахунку",
+    "transferToAccount": "На рахунок",
+    "transferNoTargetAccount": "Додайте другий активний рахунок у цій області, щоб записати внутрішній переказ.",
+    "transferTargetAmountLabel": "Отримана сума ({{currency}})",
+    "transferDefaultTitle": "Внутрішній переказ",
+    "saveExpense": "Зберегти витрату",
+    "saveIncome": "Зберегти дохід",
+    "saveTransfer": "Зберегти переказ",
+    "addAccountAndReturn": "Додати рахунок і повернутися",
+    "filterQueryBadge": "Пошук: «{{query}}»",
+    "filterAccountBadge": "Рахунок: {{account}}"
+  },
+  "dashboard": {
+    "greeting": "Огляд простору",
+    "loadingTitle": "Завантаження простору…",
+    "loadingDescription": "Отримання ваших налаштувань, теми та активних модулів.",
+    "errorTitle": "Не вдалося завантажити налаштування простору",
+    "errorDescription": "Сервер не повернув параметри робочого простору. Спробуйте оновити сторінку."
+  },
+  "cashflow": {
+    "loadingTitle": "Завантаження аналітики грошового потоку…",
+    "loadingDescription": "Обчислення точних потоків у найменших одиницях, ієрархії категорій і балансів."
+  },
+  "import": {
+    "loadingTitle": "Завантаження майстра імпорту…",
+    "loadingDescription": "Отримання активних рахунків, збережених шаблонів зіставлення та парсерів банків."
+  },
+  "banks": {
+    "loadingTitle": "Завантаження банківських підключень…",
+    "loadingDescription": "Читання видимих банківських підключень і статусу конфігурації Enable Banking."
+  },
+  "rules": {
+    "loadingTitle": "Завантаження категорій і правил…",
+    "loadingDescription": "Отримання категорій, тегів і правил категоризації вашого простору."
+  },
+  "export": {
+    "loadingTitle": "Завантаження інструментів експорту…",
+    "loadingDescription": "Підготовка параметрів експорту архіву та метаданих OpenAPI 3.0.3."
+  },
+  "budgets": {
+    "loadingTitle": "Завантаження бюджетів…",
+    "loadingDescription": "Обчислення витрат за категоріями, перенесених залишків та активних порогових сповіщень.",
+    "disabledTitle": "Модуль «Бюджети» вимкнено",
+    "disabledDescription": "Увімкніть модуль «Бюджети» в налаштуваннях простору, щоб переглядати та керувати лімітами витрат. Історичні дані бюджетів ніколи не видаляються після вимкнення.",
+    "enableModuleAction": "Відкрити налаштування простору"
+  },
+  "goals": {
+    "loadingTitle": "Завантаження цілей…",
+    "loadingDescription": "Обчислення прогресу в базовій валюті, необхідного щомісячного внеску та прогнозу за темпом за 3 місяці."
+  },
+  "subscriptions": {
+    "loadingTitle": "Завантаження підписок…",
+    "loadingDescription": "Отримання підписок, виявлених пропозицій і сповіщень у вашій активній області."
+  },
+  "methods": {
+    "loadingTitle": "Завантаження способів оплати…",
+    "loadingDescription": "Отримання карток і способів оплати, видимих у вашій активній області."
+  },
+  "forecast": {
+    "loadingTitle": "Завантаження прогнозу…",
+    "loadingDescription": "Обчислення траєкторії балансу та базового рівня змінних витрат."
+  },
+  "capture": {
+    "loadingTitle": "Завантаження зйомки чеків…",
+    "loadingDescription": "Підготовка камери та ефемерних інструментів замальовування перед завантаженням."
+  },
+  "receipt": {
+    "loadingTitle": "Завантаження деталей документа…",
+    "loadingDescription": "Отримання метаданих, кандидатів на зіставлення транзакцій, зв'язків і позицій чека."
+  },
+  "archive": {
+    "loadingTitle": "Завантаження архіву документів…",
+    "loadingDescription": "Пошук видимих документів, повнотекстових збігів і нагадувань про гарантії."
+  },
+  "household": {
+    "loadingTitle": "Завантаження просторів та учасників…",
+    "loadingDescription": "Отримання активних просторів, учасників домогосподарства та активних запрошень."
+  },
+  "settlements": {
+    "loadingTitle": "Завантаження спільних взаєморозрахунків…",
+    "loadingDescription": "Відкриття зашифрованих знімків взаєморозрахунків домогосподарства для цього простору."
+  },
+  "aiSettings": {
+    "loadingTitle": "Завантаження налаштувань ШІ…",
+    "loadingDescription": "Отримання стану вашої особистої згоди та статусу провайдера."
+  },
+  "suggestions": {
+    "loadingTitle": "Завантаження чернеток ШІ…",
+    "loadingDescription": "Отримання пропозицій на розгляді, статусу згоди та видимих категорій."
+  },
+  "assistant": {
+    "loadingTitle": "Завантаження ШІ-помічника…",
+    "loadingDescription": "Підготовка прозорих навичок агента, чернеток пропозицій і параметрів MCP лише для читання."
+  },
+  "portfolio": {
+    "loadingTitle": "Завантаження портфелів",
+    "loadingDescription": "Читання брокерських рахунків, відкритих позицій та журналу угод..."
+  },
+  "crypto": {
+    "loadingTitle": "Завантаження криптоактивів…",
+    "loadingDescription": "Отримання адрес лише для перегляду, ручних позицій і спотових оцінок."
+  },
+  "metals": {
+    "loadingTitle": "Завантаження дорогоцінних металів",
+    "loadingDescription": "Підготовка точної оцінки за масою та ринкового графіка."
+  },
+  "property": {
+    "loadingTitle": "Завантаження майна та кредитів…",
+    "loadingDescription": "Обчислення точних залишків за кредитами та моделювання погашення."
+  },
+  "netWorth": {
+    "loadingTitle": "Завантаження історії чистого капіталу",
+    "loadingDescription": "Отримання опублікованих щоденних рядків оцінки."
+  },
+  "retirement": {
+    "loadingTitle": "Завантаження пенсійних лімітів",
+    "loadingDescription": "Оцінка лімітів обгорток та обсягів внесків."
+  },
+  "bonds": {
+    "loadingTitle": "Завантаження облігацій",
+    "loadingDescription": "Оцінка наявних серій і макроекономічних індексів."
+  },
+  "taxReport": {
+    "loadingTitle": "Розрахунок PIT-38",
+    "loadingDesc": "Агрегація звичайних збігів FIFO, іноземних дивідендів і винятків."
+  },
+  "techNote": {
+    "legalSource": "Правова основа та деталі",
+    "securityDetails": "Технічні деталі безпеки",
+    "details": "Технічні деталі"
+  },
+  "pickers": {
+    "transactionSearchPlaceholder": "Пошук транзакції…",
+    "transactionUntitled": "Транзакція",
+    "transactionSelected": "Обрана транзакція",
+    "clearSelection": "Очистити вибір",
+    "noTransactionsFound": "Відповідних транзакцій не знайдено",
+    "splitSelectLabel": "Оберіть розподіл (необов'язково)",
+    "splitSelectTransactionFirst": "Спочатку оберіть транзакцію",
+    "splitNoneAvailable": "Уся транзакція (без розподілів)",
+    "splitWholeTransaction": "Уся транзакція (необов'язковий розподіл)",
+    "splitCategoryFallback": "Розподіл",
+    "memberSearchPlaceholder": "Оберіть учасника домогосподарства…",
+    "householdMember": "Учасник домогосподарства",
+    "noMembersFound": "Учасників не знайдено",
+    "selectedCategory": "Обрана категорія",
+    "unknownAccount": "Рахунок",
+    "untitledDocument": "Документ",
+    "untitledAsset": "Актив",
+    "untitledSubscription": "Підписка",
+    "unknownParty": "Позика"
+  },
+  "issues": {
+    "actions": {
+      "addSalary": "Додати зарплату",
+      "openSetup": "Відкрити налаштування",
+      "signIn": "Увійти"
+    },
+    "missingPayroll": {
+      "title": "Потрібна зарплата брутто для PPK",
+      "explanation": "Додайте місячну зарплату брутто, якщо користуєтеся PPK, або приховайте PPK."
+    },
+    "missingLimit": {
+      "title": "Річний ліміт ще не оголошено",
+      "explanation": "Офіційні ліміти на цей рік ще не опубліковані."
+    },
+    "limitExceeded": {
+      "title": "Перевищено річний ліміт",
+      "explanation": "Записані внески перевищують річний законний ліміт."
+    },
+    "moduleDisabled": {
+      "title": "Цей розділ вимкнено",
+      "explanation": "Ви можете увімкнути його в будь-який момент без втрати даних."
+    },
+    "conflict": {
+      "title": "Дані змінено в іншому вікні",
+      "explanation": "Оновіть сторінку й перевірте актуальні значення перед збереженням."
+    },
+    "inconsistent": {
+      "title": "Потрібна швидка перевірка записів",
+      "explanation": "Два пов'язані записи ще не узгоджені."
+    },
+    "forbidden": {
+      "title": "Дія недоступна для вашої ролі",
+      "explanation": "Ваша роль дозволяє лише перегляд."
+    },
+    "unauthorized": {
+      "title": "Сесія завершилася",
+      "explanation": "Увійдіть знову, щоб продовжити."
+    },
+    "notFound": {
+      "title": "Елемент не знайдено",
+      "explanation": "Запис міг бути видалений або належить до іншого обсягу."
+    },
+    "networkError": {
+      "title": "Проблема зі з'єднанням",
+      "explanation": "Не вдалося зв'язатися із сервером. Перевірте мережу."
+    },
+    "validationError": {
+      "title": "Перевірте введені дані",
+      "explanation": "Одне або кілька полів заповнено неправильно."
+    },
+    "rateLimited": {
+      "title": "Занадто багато запитів",
+      "explanation": "Зачекайте мить перед наступною спробою."
+    },
+    "aiConsentRequired": {
+      "title": "Доступ ШІ вимкнено",
+      "explanation": "Спочатку увімкніть цю функцію в налаштуваннях ШІ."
+    },
+    "aiKeyRotationRequired": {
+      "title": "Потрібен новий API-ключ",
+      "explanation": "Введіть новий API-ключ при зміні постачальника."
+    },
+    "aiCapabilityUnsupported": {
+      "title": "Не підтримується цим профілем ШІ",
+      "explanation": "Цей постачальник не підтримує пряме читання PDF. Використовуйте CSV/XLSX."
+    },
+    "generic": {
+      "title": "Потребує уваги",
+      "explanation": "Зараз не вдалося завантажити ці дані. Спробуйте оновити за хвилину."
+    }
+  },
+  "wealthHub": {
+    "heroLabel": "Огляд вашого капіталу",
+    "heroDescription": "Рахунки, інвестиції, облігації, пенсійні ліміти та нерухомість в одному спокійному просторі.",
+    "noBalancesYet": "Додайте перший рахунок, щоб побачити загальний капітал.",
+    "manageAccounts": "Керувати рахунками",
+    "enableInvestmentsTitle": "Відстежуйте інвестиції та капітал",
+    "enableInvestmentsDescription": "Увімкніть модуль «Інвестиції та капітал» для портфелів, облігацій, крипто, металів і нерухомості.",
+    "enableInvestmentsAction": "Увімкнути модуль Інвестиції",
+    "tiles": {
+      "accountsDesc": "Активних рахунків: {{count}}.",
+      "netWorthDesc": "Щоденна консолідована історія та структура.",
+      "investmentsDesc": "Портфелі, лоти й дивіденди.",
+      "bondsDesc": "Державні облігації та нараховані відсотки.",
+      "retirementDesc": "Річні ліміти та внески.",
+      "cryptoDesc": "Відстежувані гаманці та ручні позиції.",
+      "metalsDesc": "Фізичне золото та срібло.",
+      "propertyDesc": "Нерухомість, авто та борги.",
+      "taxDesc": "Річний податковий звіт.",
+      "valuationsDesc": "Пакетне оновлення цін акцій, ETF, крипти та металів."
+    },
+    "updateValuations": "Оновити оцінки",
+    "dataConnections": "З’єднання і дані",
+    "heroCashOnlyLabel": "Лише кошти на рахунках ({{currency}})",
+    "statusComplete": "Повна оцінка станом на {{day}}",
+    "statusPartial": "Часткова оцінка ({{day}}) — бракує {{count}} цін або курсів",
+    "statusCashOnlyNoSnapshot": "Лише готівка в {{currency}} — знімок чистого капіталу ще відсутній",
+    "statusCashOnlyModuleOff": "Лише кошти в {{currency}} — увімкніть Інвестиції та чистий капітал для повної оцінки",
+    "statusNetWorthError": "Повна оцінка недоступна — показано лише кошти в {{currency}}",
+    "statusForeignExcluded": "{{count}} рахунків в іноземній валюті не включено до цієї суми",
+    "tileNoValuation": "Немає оцінки",
+    "tilePartialBadge": "Часткова оцінка",
+    "day0Title": "З чого бажаєте почати?",
+    "day0Subtitle": "Додайте перший рахунок, інвестицію або нерухомість — решта заповниться автоматично.",
+    "showAllTools": "Показати всі інструменти капіталу ({{count}})",
+    "hideAllTools": "Сховати додаткові інструменти",
+    "toolsHeading": "Модулі капіталу та активів"
+  },
+  "cmdk": {
+    "button": "Пошук",
+    "title": "Палітра команд",
+    "description": "Перейдіть на будь-який екран, виконайте дію або запитайте Treso.",
+    "placeholder": "Пошук екранів, дій, рахунків чи транзакцій…",
+    "empty": "Нічого не знайдено.",
+    "footerHints": "↑↓ вибір · ↵ відкрити · Esc закрити",
+    "askTreso": "Запитати Treso",
+    "askTresoWithQuery": "Запитати Treso: {{query}}",
+    "groups": {
+      "actions": "Швидкі дії",
+      "destinations": "Перейти до",
+      "transactions": "Транзакції"
+    },
+    "actions": {
+      "addExpense": "Додати витрату",
+      "addIncome": "Додати дохід",
+      "importStatement": "Імпортувати виписку",
+      "scanReceipt": "Сканувати чек",
+      "toggleThemeMode": "Перемкнути світлу / темну тему",
+      "toggleNavMode": "Перемкнути простий / повний режим",
+      "togglePrivacy": "Сховати суми",
+      "showAmounts": "Показати суми"
+    },
+    "txSearching": "Пошук транзакцій…",
+    "txSearchError": "Не вдалося виконати пошук транзакцій. Перевірте з’єднання.",
+    "txSearchEmpty": "Транзакцій за запитом «{{query}}» не знайдено."
+  },
+  "mobileDock": {
+    "quickAdd": "Додати",
+    "sheetTitle": "Додати до сейфа",
+    "sheetDescription": "Запишіть транзакцію, відскануйте чек або імпортуйте виписку.",
+    "expense": "Витрата",
+    "income": "Дохід",
+    "receipt": "Чек",
+    "import": "Імпорт",
+    "transfer": "Переказ між рахунками"
+  },
+  "treso": {
+    "drawerTitle": "Treso",
+    "modeABadge": "Локальний режим (без ШІ)",
+    "modeASubtitle": "Локальні дії, чеки та довідник — без передачі даних",
+    "privacyActiveSubtitle": "Privacy Mode — amounts hidden",
+    "openLabel": "Open Treso guide",
+    "openHint": "Guide · ⌘J",
+    "mutedRestore": "Show Treso",
+    "searchPlaceholder": "Search tips (e.g. PPK, CSV, shortcuts)…",
+    "privacyHide": "Сховати суми",
+    "privacyShow": "Показати суми",
+    "privacyToggle": "Toggle amount privacy mask",
+    "dismissTip": "Dismiss tip",
+    "restoreTips": "Restore tips",
+    "noTipsTitle": "No matching tips",
+    "noTipsDescription": "Try another keyword or restore dismissed tips.",
+    "upgradeTitle": "Want to chat with Treso about your numbers?",
+    "upgradeDescription": "Right now I run 100% locally. You can optionally connect your own key (Claude, ChatGPT, Gemini, OpenRouter) or local Ollama with explicit per-purpose consent.",
+    "upgradeCta": "Configure optional AI",
+    "zeroAiFooter": "Локальний режим (без ШІ)",
+    "muteCta": "Вимкнути Treso",
+    "unmuteCta": "Unmute Treso",
+    "snapHalf": "Half height",
+    "snapFull": "Full height",
+    "privacyAmountHidden": "Суму приховано",
+    "openHintShortcut": "Посібник · {{shortcut}}",
+    "footerHint": "Кожна зміна зберігається лише після вашого підтвердження",
+    "pendingReviewBadge": "На підтвердження ({{count}})",
+    "pendingReviewTitle": "Елементи, що очікують вашого підтвердження",
+    "pendingProposalsLabel": "Операції та правила (Treso)",
+    "pendingProposalsHint": "Транзакції, бюджети, цілі та правила",
+    "pendingDraftsLabel": "Документи та пропозиції AI",
+    "pendingDraftsHint": "OCR чеків, категорії та PDF-виписки",
+    "searchPlaceholderGlobal": "Пошук порад (напр. CSV, бюджет, клавіші)…",
+    "footerHintMobile": "Зберігається лише після підтвердження",
+    "pendingReviewSplitBoth": "Операції ({{ops}}) · Документи й пропозиції ({{drafts}})",
+    "pendingReviewSplitOps": "Операції ({{count}})",
+    "pendingReviewSplitDrafts": "Документи й пропозиції ({{count}})"
+  },
+  "confirm": {
+    "deleting": "Видалення…",
+    "archiving": "Архівування…",
+    "revoking": "Відкликання…",
+    "processing": "Обробка…",
+    "budgetDeleteTitle": "Видалити бюджет «{{name}}»?",
+    "budgetDeleteDesc": "Назавжди видалить бюджет і його сповіщення. Ваші транзакції залишаться збереженими.",
+    "budgetArchiveInstead": "Натомість архівувати",
+    "ruleDeleteTitle": "Видалити правило категоризації?",
+    "ruleDeleteDesc": "Майбутні транзакції більше не класифікуватимуться правилом «{{name}}».",
+    "ruleDisableInstead": "Натомість вимкнути",
+    "tagDeleteTitle": "Видалити тег «{{name}}»?",
+    "tagDeleteDesc": "Видалить тег і від’єднає його від транзакцій без їх видалення.",
+    "txVoidTitle": "Анулювати цю транзакцію?",
+    "txVoidDesc": "{{label}} ({{amount}}) буде виключено з балансів і звітів, але збережено в історії аудиту.",
+    "txVoidAction": "Анулювати транзакцію",
+    "accountArchiveTitle": "Архівувати рахунок «{{name}}»?",
+    "accountArchiveDesc": "Архівовані рахунки приховуються з активних підсумків. Історія зберігається й рахунок можна відновити.",
+    "accountArchiveAction": "Архівувати рахунок",
+    "inboxRejectTitle": "Відхилити вхідний запис?",
+    "inboxRejectDesc": "«{{label}}» буде позначено як відхилений і не проведено в книзі.",
+    "inboxRejectAction": "Відхилити запис",
+    "projectPartDetachTitle": "Від’єднати транзакцію від проєкту?",
+    "projectPartDetachDesc": "«{{label}}» зникне з проєкту, але сама транзакція залишиться в книзі.",
+    "projectPartDeleteTitle": "Видалити запланований пункт проєкту?",
+    "projectPartDeleteDesc": "«{{label}}» буде назавжди видалено із запланованих витрат.",
+    "projectPartDetachAction": "Від’єднати від проєкту",
+    "retirementDeleteTitle": "Видалити пенсійний внесок?",
+    "retirementDeleteDesc": "Видалити внесок {{amount}} за {{day}}? Річний ліміт перерахується негайно.",
+    "retirementDeleteAria": "Видалити внесок за {{day}}",
+    "energyDeleteTitle": "Видалити запис заправки / зарядки?",
+    "energyDeleteDesc": "Видалити запис за {{day}} ({{amount}})? Статистика витрат перерахується.",
+    "energyDeleteAria": "Видалити запис енергії за {{day}}",
+    "securitySessionRevokeTitle": "Вийти на цьому пристрої?",
+    "securitySessionRevokeDesc": "Віддалену сесію ({{device}}) буде негайно завершено.",
+    "securityCurrentSessionRevokeTitle": "Вийти на цьому поточному пристрої?",
+    "securityCurrentSessionRevokeDesc": "Ви завершите активну сесію в цьому браузері та повернетеся на екран входу.",
+    "securityPatRevokeTitle": "Відкликати токен «{{name}}»?",
+    "securityPatRevokeDesc": "Скрипти й інтеграції MCP із цим токеном негайно втратять доступ.",
+    "securityInboxPatRevokeTitle": "Відкликати токен скриньки «{{name}}»?",
+    "securityInboxPatRevokeDesc": "Пересилання з цим токеном перестане доставляти записи.",
+    "securityPasskeyRemoveTitle": "Видалити ключ passkey «{{name}}»?",
+    "securityPasskeyRemoveDesc": "Ви не зможете входити цим ключем, доки не зареєструєте його знову.",
+    "securityTotpDisableTitle": "Вимкнути двоетапну перевірку (2FA)?",
+    "securityTotpDisableDesc": "Обліковий запис захищатиметься лише паролем або passkey без 6-значних кодів.",
+    "methodArchiveTitle": "Архівувати спосіб оплати «{{name}}»?",
+    "methodArchiveDesc": "Нагадування про строк дії картки припиняться. Історія транзакцій збережеться.",
+    "methodArchiveLinkedWarning": "Активних підписок із цією карткою: {{count}} — не забудьте оновити спосіб оплати.",
+    "methodArchiveViewSubs": "Переглянути підписки",
+    "methodArchiveAction": "Архівувати спосіб",
+    "contractNoticeTitle": "Позначити повідомлення про розірвання як надіслане?",
+    "contractNoticeDesc": "Перевірте фактичну дату надсилання повідомлення для «{{name}}».",
+    "contractNoticeDateLabel": "Дата надсилання повідомлення",
+    "contractNoticeAction": "Зберегти дату",
+    "contractCancelConfirmTitle": "Підтвердити розірвання договору?",
+    "contractCancelConfirmDesc": "Перевірте дату підтвердження для «{{name}}».",
+    "contractCancelConfirmDateLabel": "Дата підтвердження розірвання",
+    "contractCancelConfirmAction": "Підтвердити розірвання"
+  }
+}

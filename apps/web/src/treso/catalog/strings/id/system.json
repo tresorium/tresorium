@@ -1,0 +1,255 @@
+{
+  "export-backup-guide": {
+    "title": "Cadangan penuh portabel brankas kapan saja",
+    "body": "Ekspor seluruh buku besar, dokumen, dan skema OpenAPI secara lokal tanpa ketergantungan vendor. Simpan salinan luring bersama kit pemulihan Anda.",
+    "actionLabel": "Panduan cadangan & pemulihan",
+    "keywords": [
+      "ekspor",
+      "cadangan",
+      "arsip",
+      "openapi",
+      "zip",
+      "salinan"
+    ]
+  },
+  "connections-test-failed-help": {
+    "title": "Uji koneksi gagal — periksa paket & kunci",
+    "body": "Sebagian besar kegagalan berasal dari tingkat paket yang tidak cocok (mis. CoinGecko Demo vs Pro) atau spasi berlebih pada kunci. Buka panduan penyiapan di kartu penyedia.",
+    "actionLabel": "Panduan Enable Banking",
+    "keywords": [
+      "galat",
+      "uji",
+      "koneksi",
+      "api",
+      "kunci",
+      "coingecko",
+      "twelvedata"
+    ]
+  },
+  "security-passkeys-2fa": {
+    "title": "Passkeys, 2FA, sesi & token PAT berizin minimal",
+    "body": "Tambahkan Passkey atau autentikator 2FA TOTP, periksa sesi aktif, dan batasi cakupan Personal Access Token khusus untuk fitur yang membutuhkannya.",
+    "actionLabel": "Panduan alias & Kotak masuk",
+    "keywords": [
+      "keamanan",
+      "passkey",
+      "2fa",
+      "totp",
+      "sesi",
+      "pat",
+      "token",
+      "alias"
+    ]
+  },
+  "security-2fa-off-help": {
+    "title": "Aktifkan 2FA (TOTP) atau daftarkan Passkey",
+    "body": "Akun Anda saat ini hanya mengandalkan kata sandi. Menambahkan faktor kedua atau Passkey memperkuat keamanan brankas keuangan Anda secara signifikan.",
+    "keywords": [
+      "2fa",
+      "totp",
+      "passkey",
+      "kata sandi",
+      "keamanan"
+    ]
+  },
+  "emergency-age-bundle": {
+    "title": "Kit pemulihan .zip.age terenkripsi luring untuk keluarga",
+    "body": "Siapkan peta rekening, polis, dan kontak yang dienkripsi ke kunci publik age penerima Anda — dapat didekripsi secara luring tanpa bergantung pada server.",
+    "actionLabel": "Panduan pemulihan age",
+    "keywords": [
+      "darurat",
+      "brankas",
+      "age",
+      "pemulihan",
+      "keluarga",
+      "luring"
+    ]
+  },
+  "emergency-no-secrets-rule": {
+    "title": "Jauhkan kata sandi, PIN, dan seed kripto dari Brankas darurat",
+    "body": "Jangan pernah menyimpan kunci privat age, kata sandi bank, atau frasa pemulihan 12/24 kata di sini — cukup catat di mana semuanya disimpan aman.",
+    "actionLabel": "Ke bundel darurat",
+    "keywords": [
+      "darurat",
+      "rahasia",
+      "seed",
+      "kata sandi",
+      "kunci privat",
+      "keamanan"
+    ]
+  },
+  "emergency-review-due-help": {
+    "title": "Waktunya tinjauan berkala Brankas darurat",
+    "body": "Sudah cukup lama sejak pemeriksaan terakhir Anda. Tinjau daftar lembaga, penerima age, dan lakukan latihan dekripsi luring singkat.",
+    "actionLabel": "Panduan dekripsi luring",
+    "keywords": [
+      "tinjauan",
+      "darurat",
+      "brankas",
+      "latihan",
+      "age"
+    ]
+  },
+  "data-health-fix-priority": {
+    "title": "Apa yang perlu diperbaiki lebih dulu di Kesehatan data",
+    "body": "Mulai dari celah mutasi berwarna merah, saldo awal, dan konflik impor — semuanya memengaruhi saldo dan laporan pajak secara langsung. Celah kuotasi pasar dikelompokkan terpisah di bawah agar tidak menutupi masalah inti buku besar.",
+    "actionLabel": "Ke daftar masalah",
+    "keywords": [
+      "kesehatan data",
+      "celah",
+      "mutasi",
+      "saldo awal",
+      "konflik"
+    ]
+  },
+  "data-health-critical-signal": {
+    "title": "Masalah integritas kritis memengaruhi kelengkapan laporan",
+    "body": "Ikuti tautan Perbaiki langsung pada setiap item kritis untuk menutup celah mutasi atau mencocokkan saldo sebelum mengandalkan total pajak tahunan atau kekayaan bersih.",
+    "actionLabel": "Tinjau masalah utama",
+    "keywords": [
+      "kesehatan data",
+      "kritis",
+      "galat",
+      "perbaiki"
+    ]
+  },
+  "ai-settings-byok-local": {
+    "title": "AI 100% opsional: BYOK cloud atau Ollama lokal",
+    "body": "Tresorium bekerja ketat secara lokal hingga Anda memilih penyedia dan memberi izin per fitur. Kunci API cloud dienkripsi di brankas ruang kerja, dan Anda dapat mencabut semua izin dalam satu klik.",
+    "actionLabel": "Panduan penyiapan AI",
+    "keywords": [
+      "ai",
+      "pengaturan",
+      "byok",
+      "ollama",
+      "izin",
+      "privasi"
+    ]
+  },
+  "ai-settings-local-unavailable-signal": {
+    "title": "Mesin AI lokal tidak dapat dijangkau di server ini",
+    "body": "Tresorium tidak pernah beralih diam-diam ke API cloud. Beralihlah ke penyedia BYOK cloud atau minta operator server Anda mengonfigurasi endpoint Ollama lokal.",
+    "keywords": [
+      "ollama",
+      "lokal",
+      "tidak tersedia",
+      "pengaturan ai"
+    ]
+  },
+  "assistant-proposals-workflow": {
+    "title": "Alat baca-saja, usulan sebaris & obrolan sementara",
+    "body": "Setiap angka berasal dari alat baca-saja deterministik pada tampilan aktif Anda. Percakapan hanya ada di memori peramban, sementara usulan transaksi, anggaran, aturan, atau target menunggu di bawah untuk tinjauan dan konfirmasi 1 klik Anda.",
+    "actionLabel": "Ke daftar usulan",
+    "keywords": [
+      "asisten",
+      "treso",
+      "usulan",
+      "keterampilan",
+      "obrolan",
+      "mcp"
+    ]
+  },
+  "assistant-disabled-mode-a-signal": {
+    "title": "Gunakan Treso lokal tanpa mengaktifkan AI",
+    "body": "Buka panel Treso kapan saja untuk menjalankan laporan pengeluaran/anggaran instan, menambah transaksi, melampirkan struk lokal, dan membaca panduan kontekstual tanpa panggilan AI.",
+    "actionLabel": "Panduan penyiapan AI",
+    "keywords": [
+      "asisten",
+      "lokal",
+      "tanpa ai",
+      "treso"
+    ]
+  },
+  "suggestions-vs-assistant-queue": {
+    "title": "Draf AI dokumen & kategori vs usulan Treso",
+    "body": "Antrean ini menampung draf AI opsional untuk OCR struk, transaksi tanpa kategori, dan pratinjau PDF bank — aturan deterministik selalu berjalan lebih dulu. Usulan aksi dari obrolan atau perintah cepat berada di /assistant.",
+    "actionLabel": "Buka operasi Treso",
+    "keywords": [
+      "saran",
+      "draf",
+      "ocr",
+      "kategori",
+      "antrean",
+      "persetujuan"
+    ]
+  },
+  "suggestions-pending-signal": {
+    "title": "Draf AI tertunda menunggu tinjauan Anda",
+    "body": "Ubah penjual, nominal, atau kategori langsung di tempat sebelum menyetujui. Tidak ada yang berubah pada buku besar atau dokumen hingga Anda mengklik Setujui & simpan.",
+    "actionLabel": "Tinjau draf",
+    "keywords": [
+      "saran",
+      "tertunda",
+      "tinjauan",
+      "setujui"
+    ]
+  },
+  "export-restore-verify": {
+    "title": "Selalu pratinjau rencana pemulihan sebelum menerapkan",
+    "body": "Pilih cadangan ZIP dan cakupan target untuk membuat pratinjau pemulihan baca-saja beserta digest SHA-256 dan jumlah baris per tabel. Penerapan memerlukan autentikasi ulang kata sandi Pemilik.",
+    "actionLabel": "Panduan cadangan & pemulihan",
+    "keywords": [
+      "ekspor",
+      "pemulihan",
+      "pratinjau",
+      "digest",
+      "autentikasi ulang"
+    ]
+  },
+  "export-scope-warning-signal": {
+    "title": "Cadangan penuh mengekspor semua cakupan yang dapat diakses",
+    "body": "Meskipun tampilan aktif Anda disaring ke Milik saya atau Bersama, ekspor ZIP portabel menyertakan semua data yang dapat Anda akses di ruang kerja ini.",
+    "actionLabel": "Panduan cadangan & pemulihan",
+    "keywords": [
+      "ekspor",
+      "cakupan",
+      "semua",
+      "cadangan",
+      "privasi"
+    ]
+  },
+  "onboarding-step-1-locale": {
+    "title": "Langkah 1: Bahasa, negara & mata uang dasar",
+    "body": "Pilih bahasa ruang kerja, negara (yang menentukan paket negara aktif), zona waktu, dan mata uang dasar. Anda dapat kembali ke layar ini kapan saja.",
+    "keywords": [
+      "pengaturan awal",
+      "bahasa",
+      "negara",
+      "mata uang",
+      "zona waktu"
+    ]
+  },
+  "onboarding-step-2-goals": {
+    "title": "Langkah 2: Pilih tujuan hidup atau prasetel tenang",
+    "body": "Mulai dengan Sederhana atau Standar agar navigasi tetap ringkas — Anda hanya mengaktifkan fitur yang benar-benar dipakai saat ini.",
+    "keywords": [
+      "pengaturan awal",
+      "prasetel",
+      "target",
+      "sederhana",
+      "standar"
+    ]
+  },
+  "onboarding-step-3-modules": {
+    "title": "Langkah 3: Aktifkan atau sembunyikan modul opsional dengan aman",
+    "body": "Mengaktifkan modul menampilkan layar dan widgetnya; menonaktifkannya menyembunyikannya dengan rapi tanpa pernah menghapus catatan historis Anda.",
+    "keywords": [
+      "pengaturan awal",
+      "modul",
+      "pengaturan",
+      "aktifkan",
+      "nonaktifkan"
+    ]
+  },
+  "onboarding-step-4-appearance": {
+    "title": "Langkah 4: Tema, tata letak & paket aturan opsional",
+    "body": "Pratinjau mode warna terang/gelap serta navigasi bilah sisi vs atas secara langsung sebelum menyimpan. Anda juga dapat menerapkan paket aturan kategori awal untuk kategorisasi lebih cepat sejak hari pertama.",
+    "keywords": [
+      "pengaturan awal",
+      "tema",
+      "tampilan",
+      "tata letak",
+      "paket aturan"
+    ]
+  }
+}

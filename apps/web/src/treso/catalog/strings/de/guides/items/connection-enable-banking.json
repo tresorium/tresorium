@@ -1,0 +1,39 @@
+{
+  "title": "Enable Banking (PSD2)",
+  "badge": "Privat (Restricted Mode)",
+  "summary": "Direkter schreibgeschützter Abruf von Kontoständen und Umsätzen europäischer Banken per Open Banking (nur AIS).",
+  "steps": {
+    "open_panel": {
+      "title": "Im Enable Banking Control Panel anmelden",
+      "body": "Erstelle eine private Anwendung im Restricted Mode — gedacht für den Abruf deiner eigenen Bankkonten."
+    },
+    "register_callback": {
+      "title": "Redirect-URL eintragen und RSA-Schlüssel laden",
+      "body": "Füge die oben kopierte Callback-URL in die App-Einstellungen ein und lade die erzeugte private RSA-Schlüsseldatei (PEM) herunter."
+    },
+    "save_credentials": {
+      "title": "Application ID und PEM-Schlüssel im Tresor speichern",
+      "body": "Füge beide Felder in Tresorium ein und speichere sie — anschließend kannst du deine Banken unter „Bankverbindungen“ koppeln."
+    }
+  },
+  "copyBoxes": {
+    "enable_banking_callback": {
+      "label": "Feste Redirect-URL"
+    }
+  },
+  "externalLinks": {
+    "signup": "Enable-Banking-Panel öffnen"
+  },
+  "caveat": "Die Gültigkeit der PSD2-Zustimmung hängt von deiner Bank ab und muss regelmäßig erneuert werden. Der Restricted Mode verbindet nur eigene Privatkonten rein lesend.",
+  "primaryCtaLabel": "Zum Schlüsselformular",
+  "keywords": [
+    "enable banking",
+    "psd2",
+    "open banking",
+    "bank",
+    "callback",
+    "weiterleitung",
+    "rsa",
+    "pem"
+  ]
+}

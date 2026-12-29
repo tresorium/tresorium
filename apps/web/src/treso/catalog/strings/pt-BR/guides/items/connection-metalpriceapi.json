@@ -1,0 +1,39 @@
+{
+  "title": "MetalpriceAPI (metais preciosos)",
+  "badge": "Ouro NBP grátis · Chave opcional",
+  "summary": "A cotação de ouro NBP em PLN/g funciona totalmente grátis sem chave API. Adicione a MetalpriceAPI se quiser cotações automáticas de prata, platina, paládio ou ouro em USD/EUR por onça troy.",
+  "steps": {
+    "check_free_nbp": {
+      "title": "Confira se o ouro NBP gratuito já atende",
+      "body": "Se você acompanha apenas ouro físico avaliado em PLN, a fonte oficial do NBP já funciona sem precisar de conta externa."
+    },
+    "copy_key": {
+      "title": "Crie uma conta na MetalpriceAPI e copie a chave",
+      "body": "Entre na MetalpriceAPI e copie sua chave de API no painel principal da conta."
+    },
+    "test_units": {
+      "title": "Teste a conexão e confira as unidades de peso",
+      "body": "Cole sua chave no Tresorium, teste a conectividade e confira onças troy (t oz) versus gramas (PLN/g)."
+    }
+  },
+  "copyBoxes": {
+    "metalpriceapi_checklist": {
+      "label": "Unidades de cotação de metais",
+      "content": "• Ouro NBP (grátis): PLN por 1 grama\n• MetalpriceAPI: USD / EUR por onça troy (31,1035 g)\n• Preços manuais e CSV funcionam sempre sem chave"
+    }
+  },
+  "externalLinks": {
+    "signup": "Abrir cadastro na MetalpriceAPI"
+  },
+  "caveat": "O plano gratuito da MetalpriceAPI tem cota mensal de chamadas — atualize as cotações apenas quando quiser uma avaliação recente.",
+  "primaryCtaLabel": "Ir para o formulário MetalpriceAPI",
+  "keywords": [
+    "metalpriceapi",
+    "metais",
+    "ouro",
+    "prata",
+    "platina",
+    "onça",
+    "nbp"
+  ]
+}

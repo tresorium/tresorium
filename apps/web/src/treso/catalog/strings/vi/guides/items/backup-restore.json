@@ -1,0 +1,55 @@
+{
+  "title": "Sao lưu không gian làm việc & khôi phục an toàn",
+  "badge": "Nội bộ không dùng AI · Xem trước khi ghi",
+  "summary": "Tải về gói lưu trữ di động đầy đủ (CSV, JSON, tệp đính kèm và bảng kê SHA-256) hoặc chạy bản xem trước khôi phục để kiểm tra số lượng từng bảng trước khi ghi bất kỳ bản ghi nào.",
+  "steps": {
+    "choose_archive_type": {
+      "title": "Chọn đúng loại gói lưu trữ cho nhu cầu của bạn",
+      "body": "Sao lưu ứng dụng tại đây dùng để xuất và khôi phục toàn bộ không gian Tresorium. Bộ hồ sơ kế toán (/business/accountant) xuất hóa đơn và bảng tổng hợp kinh doanh hằng tháng cho kế toán, còn Kho dự phòng khẩn cấp (/emergency-vault) tạo gói khôi phục mã hóa age cho người thân."
+    },
+    "download_zip_verify": {
+      "title": "Tải tệp lưu trữ ZIP đầy đủ và kiểm tra bảng kê",
+      "body": "Nhấn Tải bản sao lưu dữ liệu — theo mặc định tệp lưu trữ bao gồm toàn bộ dữ liệu bạn có quyền truy cập trong không gian làm việc (phạm vi Tất cả), không phụ thuộc vào thẻ Của tôi / Chung đang chọn, đi kèm bảng kê SHA-256."
+    },
+    "store_offline": {
+      "title": "Lưu trữ tệp an toàn (bên trong có chứng từ đã giải mã)",
+      "body": "Tệp sao lưu ZIP chứa biên lai và chứng từ ở dạng đã giải mã, vì vậy hãy cất trên thiết bị lưu trữ có mã hóa. Bí mật đăng nhập, khóa API BYOK và dữ liệu thị trường thương mại không được phép phân phối lại được tự động loại khỏi bản xuất."
+    },
+    "preview_restore": {
+      "title": "Chạy bản xem trước khôi phục thử trước tiên",
+      "body": "Trong mục Khôi phục bên dưới, chọn tệp ZIP và phạm vi đích (riêng tư / chung), rồi nhấn Xem trước kế hoạch khôi phục để kiểm tra mã băm SHA-256, số lượng bản ghi và các nguồn dữ liệu thị trường thương mại bị loại trừ trước khi áp dụng."
+    },
+    "reauth_commit": {
+      "title": "Xác thực lại và xác nhận khôi phục",
+      "body": "Khôi phục dữ liệu yêu cầu vai trò Chủ sở hữu không gian làm việc cùng bước xác thực lại mật khẩu mới. Chỉ xác nhận ghi dữ liệu sau khi đã kiểm tra kỹ số liệu trên bản xem trước."
+    }
+  },
+  "copyBoxes": {
+    "backup_restore_checklist": {
+      "label": "Danh sách kiểm tra sao lưu & khôi phục",
+      "content": "• Sao lưu ứng dụng (/export): gói di động đầy đủ gồm CSV + JSON + tệp đính kèm + bảng kê SHA-256\n• Bộ hồ sơ kế toán (/business/accountant): hóa đơn kinh doanh hằng tháng & bảng tổng hợp gửi kế toán\n• Kho dự phòng khẩn cấp (/emergency-vault): gói khôi phục mã hóa age dành cho người thân tin cậy\n• Luôn chạy Xem trước kế hoạch khôi phục và chuẩn bị mật khẩu Chủ sở hữu để xác thực lại"
+    }
+  },
+  "conditionalWarnings": {
+    "archive_vs_packs": {
+      "title": "Sao lưu ứng dụng ≠ Bộ hồ sơ kế toán ≠ Kho dự phòng khẩn cấp",
+      "body": "Dùng màn hình này để sao lưu di động đầy đủ và khôi phục không gian làm việc. Dùng Bộ hồ sơ kế toán để bàn giao cho kế toán và Kho dự phòng khẩn cấp cho bản khôi phục gia đình có mã hóa. Khóa API nhà cung cấp và nguồn dữ liệu thương mại được loại trừ theo thiết kế."
+    },
+    "scope_all_default": {
+      "title": "Bản sao lưu bao gồm toàn bộ dữ liệu bạn được phép xem",
+      "body": "Ngay cả khi bộ chuyển phạm vi đang đặt ở Của tôi hoặc Chung, tệp ZIP sao lưu toàn bộ vẫn xuất tất cả phạm vi bạn có quyền truy cập. Dữ liệu riêng tư của các thành viên hộ gia đình khác vẫn được cách ly nghiêm ngặt."
+    }
+  },
+  "caveat": "Tính năng Khôi phục không bao giờ ghi bản ghi cho đến khi bạn xác nhận rõ ràng sau khi xem trước kế hoạch và hoàn tất xác thực lại mật khẩu Chủ sở hữu.",
+  "primaryCtaLabel": "Đi tới mục Khôi phục",
+  "keywords": [
+    "sao lưu",
+    "xuất dữ liệu",
+    "khôi phục",
+    "zip",
+    "lưu trữ",
+    "sha256",
+    "bảng kê",
+    "phục hồi"
+  ]
+}

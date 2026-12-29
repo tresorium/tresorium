@@ -1,0 +1,39 @@
+{
+  "title": "MetalpriceAPI (metale szlachetne)",
+  "badge": "Złoto NBP za darmo · Klucz opcjonalny",
+  "summary": "Złoto w PLN/g z fixingu NBP działa całkowicie za darmo bez klucza. MetalpriceAPI przydaje się, gdy chcesz automatycznie pobierać ceny srebra, platyny, palladu lub złota w USD/EUR za uncję.",
+  "steps": {
+    "check_free_nbp": {
+      "title": "Sprawdź, czy wystarczy Ci darmowy fixing złota NBP",
+      "body": "Jeśli trzymasz wyłącznie fizyczne złoto wyceniane w PLN, darmowe źródło NBP już działa bez żadnego konta zewnętrznego."
+    },
+    "copy_key": {
+      "title": "Załóż konto MetalpriceAPI i skopiuj klucz",
+      "body": "Po zalogowaniu na dashboard MetalpriceAPI skopiuj swój klucz API z ekranu głównego."
+    },
+    "test_units": {
+      "title": "Przetestuj połączenie i sprawdź jednostki",
+      "body": "Wklej klucz w Tresorium, uruchom test i zwróć uwagę na jednostki: uncje trojańskie (t oz) vs gramy (PLN/g)."
+    }
+  },
+  "copyBoxes": {
+    "metalpriceapi_checklist": {
+      "label": "Jednostki wyceny metali",
+      "content": "• Złoto NBP (darmowe): PLN za 1 gram\n• MetalpriceAPI: USD / EUR za uncję trojańską (31,1035 g)\n• Ręczne ceny i CSV działają zawsze bez klucza"
+    }
+  },
+  "externalLinks": {
+    "signup": "Otwórz panel MetalpriceAPI"
+  },
+  "caveat": "Darmowy plan MetalpriceAPI ma miesięczny limit zapytań — odświeżaj ceny wtedy, gdy faktycznie potrzebujesz nowej wyceny.",
+  "primaryCtaLabel": "Przejdź do formularza MetalpriceAPI",
+  "keywords": [
+    "metalpriceapi",
+    "metale",
+    "złoto",
+    "srebro",
+    "platyna",
+    "uncja",
+    "nbp"
+  ]
+}

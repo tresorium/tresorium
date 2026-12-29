@@ -1,0 +1,58 @@
+{
+  "title": "应急档案与离线 age 恢复",
+  "badge": "离线 .zip.age 加密 · 零密码存储",
+  "summary": "使用无需 Tresorium 服务器即可完全离线解密的 age 公钥加密技术，为亲友准备一份加密的重要财务指引地图。",
+  "steps": {
+    "add_instructions": {
+      "title": "记录账户、联系人与保管位置（切勿写密码！）",
+      "body": "写明您的资产分布在哪些银行、保险机构或顾问处，以及纸质文件的存放地点 — 严禁填写密码或 PIN。"
+    },
+    "recipient_keygen": {
+      "title": "受信接收人离线生成 age 密钥对",
+      "body": "在离线环境中运行 age-keygen 生成密钥对。私钥文件务必保存在 Tresorium 之外（例如实体保险箱内）。"
+    },
+    "verify_public_key": {
+      "title": "仅向 Tresorium 粘贴公钥 (age1…)",
+      "body": "在应急档案接收人中只添加以 age1… 开头的公钥 — 切勿粘贴私钥。"
+    },
+    "export_bundle": {
+      "title": "导出加密的 .zip.age 应急包",
+      "body": "完成二次身份验证后下载加密的 .zip.age 归档包，交给受信联系人或离线妥善保存。"
+    },
+    "offline_drill": {
+      "title": "定期做一次离线解密演练",
+      "body": "每隔 6–12 个月使用下方命令测试一次离线解密，确保真遇到紧急情况时能够顺利恢复。"
+    }
+  },
+  "copyBoxes": {
+    "age_keygen_cmd": {
+      "label": "生成 age 密钥对（本地运行）",
+      "hint": "请离线妥善保管 emergency-recipient.key，仅将输出的公钥 (age1…) 粘贴到 Tresorium 中。"
+    },
+    "age_decrypt_cmd": {
+      "label": "离线解密恢复包",
+      "hint": "完全离线运行，不依赖任何 Tresorium 服务器。"
+    }
+  },
+  "conditionalWarnings": {
+    "never_store_secrets": {
+      "title": "切勿在此存放私钥、PIN 或加密助记词",
+      "body": "应急档案是一份说明“有哪些资产、该联系谁”的指引地图，而非密码管理器。严禁存入 age 私钥、网银密码、CVV 安全码或 12/24 词助记词。"
+    }
+  },
+  "externalLinks": {
+    "age_docs": "age 加密官方文档"
+  },
+  "caveat": "每 6–12 个月复核一次指引并亲手演练一次解密，才能确保恢复包在关键时刻万无一失。",
+  "primaryCtaLabel": "跳转到应急包导出",
+  "keywords": [
+    "应急档案",
+    "应急",
+    "age",
+    "age-keygen",
+    "解密",
+    "恢复",
+    "离线",
+    "备份"
+  ]
+}

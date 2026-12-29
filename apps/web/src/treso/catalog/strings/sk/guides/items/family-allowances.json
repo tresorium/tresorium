@@ -1,0 +1,51 @@
+{
+  "title": "Rodinné vreckové a detské poháre",
+  "badge": "Spravujú rodičia · Bez detských účtov",
+  "summary": "Nastavte pravidelné vreckové, percentuálne rozdelenie do pohárov (míňanie, sporenie, darovanie) a prehľadnú evidenciu bez vytvárania prihlasovacích účtov pre deti.",
+  "steps": {
+    "create_program": {
+      "title": "Vytvorte program vreckového",
+      "body": "Zadajte meno dieťaťa, menu a rozsah. Správcovia vedú celú evidenciu spoločne v jednom pokojnom prehľade."
+    },
+    "cadence_amount": {
+      "title": "Nastavte pravidelnosť a sumu",
+      "body": "Vyberte týždenné alebo mesačné výplaty a stabilnú základnú sumu, aby bolo plánovanie predvídateľné."
+    },
+    "jar_split": {
+      "title": "Nastavte percentá pohárov (súčet 100 %)",
+      "body": "Rozdeľte každú výplatu medzi poháre, napríklad na míňanie, cieľ sporenia a delenie sa. Percentá pohárov musia dávať presne 100 %."
+    },
+    "record_entry": {
+      "title": "Zapisujte výplaty, výdavky alebo presuny",
+      "body": "Každá výplata, nákup aj presun medzi pohármi sa ukladá na karte História s jasným záznamom."
+    },
+    "guardians": {
+      "title": "Skontrolujte oprávnenia správcov",
+      "body": "Otvorte kartu Správcovia a overte, ktorí členovia domácnosti môžu zapisovať položky a ktorí majú prístup iba na čítanie."
+    }
+  },
+  "copyBoxes": {
+    "jar_split_template": {
+      "label": "Klasické rozdelenie na 3 poháre (60 / 30 / 10)",
+      "hint": "Jednoduché počiatočné rozdelenie — pomery upravte podľa veku dieťaťa.",
+      "content": "Pohár na míňanie: 60 %\nSporenie / veľký cieľ: 30 %\nDarovanie / darčeky: 10 %"
+    }
+  },
+  "conditionalWarnings": {
+    "guardian_managed_only": {
+      "title": "Spravované výhradne správcami",
+      "body": "Deti nedostávajú samostatné prihlasovacie údaje ani prístup k účtom dospelých — poháre si prezerajte spoločne na zariadení správcu."
+    }
+  },
+  "caveat": "Poháre vreckového fungujú ako samostatná rodinná evidencia a nikdy nemenia skutočné zostatky vašich bankových účtov, kým nezapíšete samostatnú transakciu.",
+  "primaryCtaLabel": "Prejsť na poháre vreckového",
+  "keywords": [
+    "vreckové",
+    "poháre",
+    "deti",
+    "rodina",
+    "správcovia",
+    "história",
+    "rozdelenie"
+  ]
+}

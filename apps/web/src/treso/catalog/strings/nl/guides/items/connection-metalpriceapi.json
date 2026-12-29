@@ -1,0 +1,39 @@
+{
+  "title": "MetalpriceAPI (Edelmetalen)",
+  "badge": "NBP-goud gratis · Sleutel optioneel",
+  "summary": "NBP-goudfixing in PLN/g werkt helemaal gratis zonder API-sleutel. Voeg MetalpriceAPI toe als je automatische koersen wilt voor zilver, platina, palladium of goud per troy ounce in USD/EUR.",
+  "steps": {
+    "check_free_nbp": {
+      "title": "Controleer of gratis NBP-goudfixing voldoende is",
+      "body": "Volg je alleen fysiek goud gewaardeerd in PLN, dan werkt de officiële NBP-bron direct zonder extern account."
+    },
+    "copy_key": {
+      "title": "Maak een MetalpriceAPI-account aan en kopieer de sleutel",
+      "body": "Log in bij MetalpriceAPI en kopieer je API-sleutel vanaf het hoofddashboard van je account."
+    },
+    "test_units": {
+      "title": "Test de verbinding en controleer gewichtseenheden",
+      "body": "Plak je sleutel in Tresorium, test de verbinding en controleer troy ounces (t oz) versus grammen (PLN/g)."
+    }
+  },
+  "copyBoxes": {
+    "metalpriceapi_checklist": {
+      "label": "Prijseenheden voor edelmetalen",
+      "content": "• NBP-goud (gratis): PLN per 1 gram\n• MetalpriceAPI: USD / EUR per troy ounce (31,1035 g)\n• Handmatige prijzen en CSV werken altijd zonder sleutel"
+    }
+  },
+  "externalLinks": {
+    "signup": "Aanmelden bij MetalpriceAPI"
+  },
+  "caveat": "Het gratis MetalpriceAPI-plan heeft een maandelijks aanroepquotum — ververs koersen alleen wanneer je een nieuwe waardering wilt.",
+  "primaryCtaLabel": "Naar MetalpriceAPI-formulier",
+  "keywords": [
+    "metalpriceapi",
+    "edelmetalen",
+    "goud",
+    "zilver",
+    "platina",
+    "ounce",
+    "nbp"
+  ]
+}

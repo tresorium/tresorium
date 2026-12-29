@@ -1,0 +1,58 @@
+{
+  "title": "Brankas Darurat & Pemulihan age Luring",
+  "badge": "Enkripsi .zip.age luring · Tanpa kata sandi",
+  "summary": "Siapkan peta terenkripsi berisi instruksi penting bagi orang terkasih menggunakan enkripsi kunci publik age yang dapat didekripsi sepenuhnya luring tanpa server Tresorium.",
+  "steps": {
+    "add_instructions": {
+      "title": "Catat rekening, kontak, dan lokasi (tanpa kata sandi!)",
+      "body": "Daftarkan bank, perusahaan asuransi, dan penasihat yang menyimpan aset Anda serta lokasi dokumen fisik — tanpa menulis kata sandi atau PIN."
+    },
+    "recipient_keygen": {
+      "title": "Penerima tepercaya membuat pasangan kunci age",
+      "body": "Jalankan age-keygen secara luring untuk menghasilkan pasangan kunci. Simpan berkas kunci privat ketat di luar Tresorium (misalnya di brankas fisik)."
+    },
+    "verify_public_key": {
+      "title": "Tempel hanya kunci publik (age1…) di Tresorium",
+      "body": "Tambahkan hanya kunci publik yang diawali age1… ke daftar penerima Brankas darurat — jangan pernah menempelkan kunci privat."
+    },
+    "export_bundle": {
+      "title": "Ekspor bundel .zip.age terenkripsi",
+      "body": "Selesaikan autentikasi ulang, unduh arsip .zip.age terenkripsi, lalu serahkan ke kontak tepercaya atau simpan secara luring."
+    },
+    "offline_drill": {
+      "title": "Lakukan latihan dekripsi luring",
+      "body": "Setiap 6–12 bulan, uji dekripsi bundel memakai perintah di bawah agar Anda yakin pemulihan berjalan lancar saat keadaan darurat."
+    }
+  },
+  "copyBoxes": {
+    "age_keygen_cmd": {
+      "label": "Buat pasangan kunci age (jalankan secara lokal)",
+      "hint": "Simpan emergency-recipient.key dengan aman secara luring. Tempel hanya kunci publik yang tercetak (age1…) ke Tresorium."
+    },
+    "age_decrypt_cmd": {
+      "label": "Dekripsi bundel pemulihan secara luring",
+      "hint": "Bekerja sepenuhnya luring tanpa bergantung sedikit pun pada server Tresorium."
+    }
+  },
+  "conditionalWarnings": {
+    "never_store_secrets": {
+      "title": "JANGAN PERNAH simpan kunci privat, PIN, atau frasa seed kripto di sini",
+      "body": "Brankas darurat adalah peta instruksi (aset apa yang ada dan siapa yang dihubungi), bukan pengelola kata sandi. Jangan pernah memasukkan kunci privat age, kata sandi bank, kode CVV, atau frasa seed 12/24 kata."
+    }
+  },
+  "externalLinks": {
+    "age_docs": "Dokumentasi resmi enkripsi age"
+  },
+  "caveat": "Meninjau instruksi setiap 6–12 bulan dan mencoba dekripsi sekali memastikan kit pemulihan Anda berfungsi saat benar-benar dibutuhkan.",
+  "primaryCtaLabel": "Ke ekspor bundel darurat",
+  "keywords": [
+    "darurat",
+    "brankas",
+    "age",
+    "age-keygen",
+    "dekripsi",
+    "pemulihan",
+    "luring",
+    "cadangan"
+  ]
+}

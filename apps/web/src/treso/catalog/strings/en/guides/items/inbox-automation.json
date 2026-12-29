@@ -1,0 +1,78 @@
+{
+  "title": "Phone Inbox Automation",
+  "badge": "Local without AI · Alias + token only",
+  "summary": "Forward payment alerts from Android or iOS straight into your Tresorium Inbox review queue. Incoming events wait for your confirmation before entering the ledger.",
+  "steps": {
+    "enable_module": {
+      "title": "Confirm the Inbox module is enabled",
+      "body": "Check Workspace setup to ensure the Inbox module is turned on for the target workspace."
+    },
+    "create_alias": {
+      "title": "Create an account alias in Security",
+      "body": "On the Security screen add a short human alias (e.g. personal-card) linked to an account — your phone never sends raw IBANs or internal IDs."
+    },
+    "create_token": {
+      "title": "Generate a least-privilege device token",
+      "body": "Create a dedicated Personal Access Token scoped strictly to Inbox writes and copy it once directly into your phone automation app."
+    },
+    "configure_device": {
+      "title": "Configure the HTTP POST request on your phone",
+      "body": "Use the header and JSON body templates below (with a unique idempotency key per event) and pick your automation app variant."
+    },
+    "test_event": {
+      "title": "Send a test event and approve it in Inbox",
+      "body": "Send a small test notification, open Inbox in Tresorium, and approve or dismiss it — retries sharing the same idempotency key are safely deduplicated."
+    }
+  },
+  "copyBoxes": {
+    "inbox_json_template": {
+      "label": "JSON payload template (no secrets)",
+      "hint": "Negative minor units represent an expense (e.g. -4299 = -42.99). Replace accountAlias with the alias created in Security."
+    },
+    "inbox_headers_template": {
+      "label": "HTTP headers template",
+      "hint": "Replace <device-inbox-token> with your PAT inside your phone app only — never paste live tokens into notes or chat."
+    }
+  },
+  "variants": {
+    "macrodroid": {
+      "label": "MacroDroid (Android)",
+      "body": "Trigger: Notification received from your banking app. Action: HTTP Request (POST) with application/json, Authorization Bearer header, and an Idempotency-Key built from timestamp + amount."
+    },
+    "tasker": {
+      "label": "Tasker (Android)",
+      "body": "Profile: Event → UI → Notification (bank app). Task: HTTP Request POST with the JSON payload above using local variables for amount and merchant."
+    },
+    "apple_shortcuts": {
+      "label": "Apple Shortcuts (iOS)",
+      "body": "Automation: Apple Pay Transaction (Wallet). Action: Get Contents of URL using POST, set Authorization and Idempotency-Key headers, and pass the Transaction amount and merchant."
+    },
+    "custom": {
+      "label": "Custom script / webhook",
+      "body": "Send an HTTPS POST to /api/v1/inbox on your Tresorium instance with a unique Idempotency-Key header so network retries never create duplicates."
+    }
+  },
+  "conditionalWarnings": {
+    "no_sensitive_payload": {
+      "title": "Never send full card numbers or SMS codes",
+      "body": "Include only amount, currency, timestamp, merchant, and alias in your JSON body. Card numbers (PAN), CVV/CVC, and one-time security codes are strictly forbidden."
+    },
+    "no_aliases": {
+      "title": "No account aliases configured yet",
+      "body": "You have not created an inbox alias in Security yet. Add at least one alias before sending events from your phone."
+    }
+  },
+  "caveat": "Every Inbox event lands in review first — Tresorium never books external notifications without your approval or an explicit rule.",
+  "primaryCtaLabel": "Jump to aliases in Security",
+  "keywords": [
+    "inbox",
+    "macrodroid",
+    "tasker",
+    "apple shortcuts",
+    "shortcuts",
+    "alias",
+    "phone",
+    "automation",
+    "token"
+  ]
+}

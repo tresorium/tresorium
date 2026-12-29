@@ -1,0 +1,320 @@
+{
+  "capture": {
+    "title": "Camera-opname & veilige documentverwerking",
+    "subtitle": "Maak een bonfoto of upload JPEG, PNG, WebP of PDF (max. 20 MiB). Afbeeldingen worden automatisch rechtgezet en hercodeerd naar WebP waarbij EXIF-, GPS- en camerametadata worden gestript.",
+    "badgeExifStrip": "EXIF & GPS gestript",
+    "badgeMaxSize": "Max. 20 MiB · 30 MP",
+    "disabledTitle": "Module Bonnen & facturen is uitgeschakeld",
+    "disabledDescription": "Schakel de module Bonnen & facturen in bij Werkruimte instellen om bonnen en facturen vast te leggen of te uploaden.",
+    "enableModuleAction": "Werkruimte instellen openen",
+    "privacyWarning": {
+      "title": "Controleer gevoelige gegevens vóór upload (geen automatische OCR of AI)",
+      "body": "Zonder OCR kan Tresorium niet garanderen dat kaartnummers (PAN), CVV/CVC of andere gevoelige tekst in afbeeldingen of gescande PDF's worden herkend. Lak gevoelige delen hieronder zwart af of verwijder het bestand vóór upload.",
+      "noAutoAi": "AI wordt nooit automatisch ingeschakeld om documenten te scannen of bekijken zonder jouw expliciete opt-in-toestemming."
+    },
+    "stage": {
+      "title": "Vastleggen of bestand kiezen",
+      "description": "Enkelbeeld JPEG, PNG, WebP of niet-vertrouwde PDF-bijlage. SVG, geanimeerde WebP/APNG en vervalste bestandsextensies worden geblokkeerd.",
+      "emptyTitle": "Geen bestand geselecteerd",
+      "emptyHint": "Gebruik je achtercamera of kies een JPEG-, PNG-, WebP- of PDF-bestand tot 20 MiB. Teken vóór upload zwarte lakvakken over gevoelige delen op afbeeldingen.",
+      "ephemeralMemoryNote": "Voorvertoningen blijven strikt in tijdelijk RAM-geheugen en worden direct gewist bij weggooien, uploaden, sluiten, wisselen van werkruimte, uitloggen of offline gaan."
+    },
+    "actions": {
+      "takePhoto": "Foto maken",
+      "chooseFile": "Bestand kiezen",
+      "discard": "Bestand weggooien",
+      "verifyAndUpload": "Opschonen & verifiëren",
+      "verifying": "Opschonen…",
+      "verifyAndUploadPrivate": "Uploaden als Privé",
+      "verifyAndUploadShared": "Uploaden als Gedeeld"
+    },
+    "redaction": {
+      "hint": "Sleep over de afbeelding hieronder om kaartnummers, adressen of persoonsgegevens vóór upload definitief met zwarte vlakken af te dekken.",
+      "canvasAria": "Canvas voor zwartlakken vóór upload",
+      "countBadge": "{{count}} afdekking(en)",
+      "undo": "Ongedaan maken",
+      "clear": "Wissen"
+    },
+    "pdf": {
+      "untrustedNotice": "Niet-vertrouwde bijlage (alleen downloaden): Tresorium toont PDF's nooit inline, voert nooit PDF-scripts uit en parst PDF's nooit als bankafschriften. Verwijder het bestand als het gevoelige kaartnummers bevat."
+    },
+    "metadata": {
+      "title": "Documentdetails",
+      "description": "Kies het documenttype en optionele factuur- of rekeningmetadata. Kaartgeheimen zijn strikt geblokkeerd.",
+      "docTypeLabel": "Documenttype",
+      "scopeLabel": "Bereik",
+      "notesLabel": "Notities (optioneel)",
+      "notesPlaceholder": "Korte omschrijving (voer nooit volledige kaartnummers of CVV in)"
+    },
+    "docTypes": {
+      "receipt": "Bon (huishouden)",
+      "invoice": "Factuur (B2B / VAT)",
+      "bill": "Rekening / Nutsvoorziening"
+    },
+    "scopes": {
+      "shared": "Gedeeld (huishouden)",
+      "private": "Privé (van mij)",
+      "privateHint": "Alleen voor jou zichtbaar",
+      "sharedHint": "Zichtbaar voor het huishouden"
+    },
+    "b2b": {
+      "heading": "Optionele B2B- / VAT-velden",
+      "hint": "Opgeslagen in optionele kolommen; blijven leeg voor huishoudbonnen.",
+      "taxIdLabel": "Fiscaal nummer tegenpartij (NIP / VAT)",
+      "taxIdPlaceholder": "bijv. PL5261040828",
+      "netLabel": "Nettobedrag ({{currency}})",
+      "vatLabel": "VAT-bedrag ({{currency}})",
+      "vatRateLabel": "VAT-tarief (%)"
+    },
+    "result": {
+      "title": "Document opgeschoond en geverifieerd",
+      "mime": "Uitvoer-MIME",
+      "size": "Opgeschoonde grootte",
+      "dimensions": "Gecorrigeerde afmetingen",
+      "exif": "Metadata",
+      "exifStrippedYes": "EXIF / GPS / ICC gestript",
+      "pdfUntrusted": "Niet-vertrouwde PDF (alleen downloaden)",
+      "sha256": "SHA-256",
+      "memoryCleared": "Originele voorvertoning en bestandsbuffer zijn uit het browsergeheugen gewist.",
+      "openDetails": "Bondetails openen"
+    },
+    "errors": {
+      "noFile": "Selecteer of fotografeer eerst een bestand.",
+      "empty": "Het geselecteerde bestand is leeg.",
+      "tooLarge": "Bestand overschrijdt de maximale grootte van 20 MiB.",
+      "unsupportedType": "Niet-ondersteund bestandstype. Alleen enkelbeeld JPEG, PNG, WebP en PDF zijn toegestaan (SVG en GIF worden geblokkeerd).",
+      "spoofedType": "Bestandsextensie of MIME-type komt niet overeen met de daadwerkelijke binaire bestandsignatuur.",
+      "animatedNotAllowed": "Geanimeerde PNG (APNG) en geanimeerde WebP zijn niet toegestaan. Upload een enkelbeeldafbeelding.",
+      "pixelLimitExceeded": "Afbeelding overschrijdt de veiligheidslimiet van 30 megapixel (30 MP).",
+      "decodeTimeout": "Het decoderen van de afbeelding overschreed de veiligheidstijdslimiet.",
+      "decodeFailed": "De afbeelding kon niet veilig worden gedecodeerd en is mogelijk beschadigd.",
+      "invalidPdf": "Het PDF-bestand lijkt ongeldig of onvolledig.",
+      "cardSecretForbidden": "Volledige kaartnummers (PAN), CVV/CVC en pincodes zijn strikt verboden in bestandsnamen, fiscale nummers en notities.",
+      "invalidB2bAmount": "Voer een geldig bedrag in dat past bij de valutaprecisie.",
+      "invalidVatRate": "Voer een geldig VAT-tarief in tussen 0 en 100% (tot 2 decimalen).",
+      "moduleDisabled": "Schakel eerst de module Bonnen & facturen in bij Werkruimte instellen.",
+      "forbidden": "Je rol of token heeft geen rechten om bonnen te uploaden (write:receipts vereist).",
+      "generic": "Documentverificatie mislukt. Probeer het opnieuw."
+    },
+    "privacyShortNote": "Lokaal verwerkt op je server; EXIF/GPS-metadata wordt verwijderd."
+  },
+  "receipt": {
+    "untitled": "Naamloos document",
+    "subtitle": "Koppel deze bon of factuur aan geboekte transacties, bewerk N:M-koppelingen en splits gecategoriseerde bonregels zonder rekeningsaldi opnieuw te belasten.",
+    "backToCapture": "Terug naar vastleggen",
+    "readOnlyBadge": "Alleen-lezen",
+    "moduleDisabledReadonly": "Module Bonnen & facturen is momenteel uitgeschakeld. Je kunt bestaande documenten bekijken en downloaden, maar bewerken is vergrendeld.",
+    "errorTitle": "Kan document niet laden",
+    "errorDescription": "Dit document is mogelijk verwijderd of hoort bij een bereik waar je geen toegang toe hebt.",
+    "actions": {
+      "download": "Geverifieerd bestand downloaden",
+      "downloading": "Verifiëren & downloaden…",
+      "saveMetadata": "Metadata opslaan",
+      "runAiOcr": "AI OCR-concept uitvoeren",
+      "runningAiOcr": "AI-concept maken…",
+      "viewSuggestions": "AI-suggesties",
+      "openAiSettings": "AI & toestemming openen"
+    },
+    "metadata": {
+      "title": "Metadata & garanties",
+      "description": "Bewerk winkelier, datum, totaal, garanties en notities. De volledige tekstzoekindex wordt direct bij opslaan bijgewerkt.",
+      "vendorLabel": "Winkelier / leverancier",
+      "vendorPlaceholder": "bijv. Supermarkt, Elektronicawinkel",
+      "dateLabel": "Documentdatum",
+      "totalLabel": "Documenttotaal",
+      "currencyLabel": "Valuta",
+      "warrantyHeading": "Garantie- & wettelijke garantiedatums",
+      "warrantyUntilLabel": "Fabrieksgarantie tot",
+      "statutoryWarrantyLabel": "Wettelijke garantie tot"
+    },
+    "matching": {
+      "title": "Transactiekoppeling & links",
+      "description": "Kandidaten matchen op exact bedrag en valuta, gerangschikt op datumafstand. Niets wordt gekoppeld totdat je expliciet bevestigt.",
+      "suggestionsHeading": "Gerangschikte matchkandidaten",
+      "noAutoLinkBadge": "Geen autokoppeling",
+      "noCandidates": "Geen passende geboekte transacties gevonden binnen ±7 dagen voor dit bedrag en deze valuta.",
+      "unnamedTx": "Naamloze transactie",
+      "sameDay": "Exacte dag",
+      "dayDistance": "±{{days}}d",
+      "remainingHint": "Niet toegewezen: {{amount}}",
+      "confirmLink": "Koppeling bevestigen",
+      "linkedBadge": "Gekoppeld",
+      "createNewTx": "Nieuwe transactie"
+    },
+    "createTx": {
+      "title": "Nieuwe uitgavetransactie aanmaken & koppelen",
+      "expenseAmountLabel": "Uitgavebedrag",
+      "submit": "Boeken & koppelen"
+    },
+    "links": {
+      "heading": "Gekoppelde transacties (N:M toegewezen)",
+      "allocatedTotal": "Toegewezen: {{amount}}",
+      "empty": "Nog geen transacties gekoppeld. Bevestig een voorgestelde match, kies een bestaande transactie of maak er een nieuwe aan.",
+      "allocatedLabel": "Toegewezen bedrag",
+      "remove": "Koppeling verwijderen",
+      "addExistingLabel": "Selecteer transactie uit hetzelfde bereik",
+      "addExistingPlaceholder": "Selecteer te koppelen transactie…",
+      "addButton": "Koppeling toevoegen",
+      "saveAtomic": "Koppelingen atomair opslaan",
+      "noRedebitNote": "Het bewerken of vervangen van koppelingen draait in één atomaire databasetransactie en wijzigt nooit rekeningsaldi."
+    },
+    "items": {
+      "title": "Handmatige bonregels & splitsingen",
+      "description": "Voer artikelen, kortingen en categorieën handmatig in. De netto som wordt strikt gevalideerd voordat splitsingen op de gekoppelde transactie worden toegepast.",
+      "netSumBadge": "Netto regels: {{amount}}",
+      "balancedBadge": "Exact gelijk",
+      "mismatchBadge": "Verschil: {{delta}}",
+      "empty": "Nog geen bonregels. Voeg hieronder regels toe om artikelen, kortingen en categoriesplitsingen bij te houden.",
+      "colLabel": "Artikelnaam",
+      "labelPlaceholder": "bijv. Biologisch brood",
+      "colQty": "Aantal",
+      "colGross": "Bruto",
+      "colDiscount": "Korting",
+      "notesPlaceholder": "Optionele artikelnotitie",
+      "removeRow": "Bonregel verwijderen",
+      "addRow": "Bonregel toevoegen",
+      "saveItems": "Regels opslaan",
+      "applySplits": "Regels toepassen als transactiesplitsing",
+      "splitInvariantNote": "Het toepassen van bonregels werkt transactiesplitsingen bij via M1-11 split() zonder rekeningsaldi opnieuw te belasten of wijzigen.",
+      "moreFields": "Korting / bezit / notities",
+      "hideMoreFields": "Extra velden verbergen"
+    },
+    "toasts": {
+      "metadataSaved": "Documentmetadata en zoekindex opgeslagen.",
+      "linksSaved": "Transactiekoppelingen atomair bijgewerkt.",
+      "transactionCreated": "Nieuwe transactie geboekt en gekoppeld.",
+      "itemsSaved": "Bonregels opgeslagen.",
+      "splitsApplied": "{{count}} splitsregel(s) toegepast op de gekoppelde transactie.",
+      "aiDraftCreated": "AI OCR-concept gemaakt — bekijk en keur het goed bij AI-suggesties voordat wijzigingen worden opgeslagen."
+    },
+    "errors": {
+      "itemsSumMismatch": "De som van de bonregels komt niet overeen met het document- of transactietotaal (422).",
+      "itemsEmpty": "Voeg minimaal één bonregel toe voordat je splitsingen toepast.",
+      "notLinked": "Koppel dit document aan een geboekte transactie voordat je splitsingen toepast.",
+      "multipleLinks": "Document is aan meerdere transacties gekoppeld; gebruik een volledige 1:1-koppeling voordat je bonregels splitst.",
+      "categoryRequired": "Wijs aan elke bonregel een categorie toe voordat je splitsingen toepast.",
+      "exceedsTransaction": "Toegewezen koppelingen zouden het totaalbedrag van de transactie overschrijden.",
+      "exceedsDocument": "Toegewezen koppelingen zouden het totaalbedrag van het document overschrijden.",
+      "scopeMismatch": "Document, rekening, categorie en transactie moeten tot exact hetzelfde bereik behoren.",
+      "currencyMismatch": "Documentvaluta moet overeenkomen met de valuta van de gekoppelde transactie of rekening.",
+      "transferForbidden": "Interne overboekingen kunnen niet aan bonnen of facturen worden gekoppeld.",
+      "cardSecretForbidden": "Volledige kaartnummers (PAN), CVV/CVC en pincodes zijn strikt verboden.",
+      "moduleDisabled": "Schakel de module Bonnen & facturen in bij Werkruimte instellen om wijzigingen aan te brengen.",
+      "accountRequired": "Selecteer een actieve rekening binnen het bereik van dit document.",
+      "itemLabelRequired": "Elke bonregel moet een niet-lege naam hebben.",
+      "invalidAmount": "Voer een geldig decimaal bedrag in dat past bij de valutaprecisie.",
+      "downloadFailed": "Kan het versleutelde document niet verifiëren en downloaden.",
+      "forbidden": "Je werkruimterol staat het wijzigen van bonnen niet toe.",
+      "aiConsentRequired": "AI-bon-OCR staat uit. Schakel eerst toestemming voor bon-OCR en een provider in bij AI & toestemming.",
+      "aiLocalUnavailable": "De lokale AI-engine van de beheerder is niet beschikbaar of niet compatibel met strikte Responses-OCR.",
+      "aiExtractionInvalid": "Het AI-antwoord voldeed niet aan de strikte schema- of veiligheidsvalidatie. Er zijn geen wijzigingen opgeslagen.",
+      "itemInBasketError": "Deze bonregel wordt gebruikt in je persoonlijke inflatiemandje. Verwijder deze eerst uit het mandje voordat je de regel wist.",
+      "resourceInUse": "Deze bonregel is momenteel in gebruik en kan niet worden verwijderd.",
+      "generic": "Bewerking mislukt. Controleer je invoer en probeer het opnieuw."
+    },
+    "unsavedBadge": "Niet-opgeslagen wijzigingen",
+    "backToArchive": "Terug naar Archief",
+    "tabs": {
+      "summary": "Overzicht & koppelingen",
+      "items": "Regels ({{count}})",
+      "metadata": "Metadata & garantie"
+    },
+    "summaryKpi": {
+      "total": "Documenttotaal",
+      "date": "Factuurdatum",
+      "links": "Gekoppelde transacties",
+      "items": "Artikelen",
+      "unset": "Niet ingesteld",
+      "itemsSum": "Som van regels:"
+    },
+    "dirtyNavDialog": {
+      "title": "Niet-opgeslagen wijzigingen negeren?",
+      "description": "U heeft niet-opgeslagen wijzigingen in dit document. Als u nu vertrekt, gaan deze verloren.",
+      "stay": "Op pagina blijven",
+      "discard": "Negeren en verlaten"
+    }
+  },
+  "archive": {
+    "title": "Documentarchief & garanties",
+    "subtitle": "Volledige tekstzoekopdracht over zichtbare leveranciers, bonregels, notities en fiscale nummers. Privédocumenten en aantallen worden nooit tussen leden gedeeld.",
+    "readOnlyBadge": "Alleen-lezen",
+    "moduleDisabledReadonly": "Module Bonnen & facturen is momenteel uitgeschakeld. Je kunt bestaande documenten nog doorzoeken, bekijken en downloaden, maar meldingsacties zijn vergrendeld.",
+    "enableModuleAction": "Werkruimte instellen openen",
+    "errorTitle": "Kan documentarchief niet laden",
+    "errorDescription": "De server heeft je archiefresultaten niet geretourneerd. Probeer het opnieuw.",
+    "actions": {
+      "captureNew": "Vastleggen of uploaden",
+      "openDocument": "Details openen",
+      "download": "Downloaden"
+    },
+    "alerts": {
+      "title": "Garantie- & wettelijke garantieherinneringen",
+      "description": "Automatische herinneringen 30 dagen en 7 dagen vóór het verlopen van fabrieks- en wettelijke garantie. Elke link opent de geautoriseerde documentweergave.",
+      "checkNow": "Garantiemeldingen controleren",
+      "showAcknowledged": "Bevestigde tonen",
+      "hideAcknowledged": "Bevestigde verbergen",
+      "loading": "Garantiemeldingen laden…",
+      "empty": "Geen actieve 30- of 7-daagse garantieherinneringen in deze weergave.",
+      "windowBadge": "{{days}}d-venster",
+      "acknowledgedBadge": "Bevestigd",
+      "acknowledge": "Bevestigen",
+      "acknowledgedToast": "Garantieherinnering bevestigd.",
+      "evaluatedToast": "Garantieherinneringen vernieuwd ({{count}} nieuw).",
+      "compactEmptyTitle": "Geen aankomende garantiemeldingen",
+      "expandToggle": "Details tonen",
+      "collapseToggle": "Verbergen"
+    },
+    "warranty": {
+      "kind": {
+        "warranty": "Garantie",
+        "statutory": "Wettelijke garantie"
+      },
+      "today": "Verloopt vandaag",
+      "inDays": "Over {{count}}d",
+      "expiredDaysAgo": "{{count}}d geleden verlopen",
+      "warrantyDateBadge": "Garantie {{date}} ({{remaining}})",
+      "statutoryDateBadge": "Wettelijk {{date}} ({{remaining}})"
+    },
+    "search": {
+      "title": "Archief doorzoeken",
+      "description": "Zoek leveranciersnamen, handmatige bonregels, notities, bestandsnamen en fiscale nummers strikt binnen je actieve bereikweergave.",
+      "label": "Documenten zoeken",
+      "placeholder": "Zoek leverancier, artikel, notitie of fiscaal nr.…",
+      "submit": "Zoeken",
+      "clear": "Wissen"
+    },
+    "filters": {
+      "docTypeLabel": "Documenttype",
+      "docTypeAll": "Alle typen",
+      "warrantyLabel": "Garantiestatus",
+      "warrantyAll": "Alle garantiestatussen",
+      "warrantyActive": "Actief ({{count}})",
+      "warrantyExpiring30": "Verloopt binnen 30d ({{count}})",
+      "warrantyExpiring7": "Verloopt binnen 7d ({{count}})",
+      "warrantyExpired": "Verlopen ({{count}})",
+      "fromLabel": "Documentdatum vanaf",
+      "toLabel": "Documentdatum tot",
+      "reset": "Filters resetten"
+    },
+    "results": {
+      "heading": "Documenten ({{count}})",
+      "queryActive": "Komt overeen met \"{{query}}\"",
+      "emptyTitle": "Nog geen documenten in deze weergave",
+      "emptyDescription": "Fotografeer of upload een bon, factuur of rekening om je doorzoekbare versleutelde archief op te bouwen.",
+      "noMatchTitle": "Geen overeenkomstige documenten",
+      "noMatchDescription": "Pas je zoektermen, documenttype, garantiefilter of datumbereik aan.",
+      "dateLabel": "Datum: {{date}}",
+      "taxIdLabel": "Fiscaal nr.: {{taxId}}",
+      "itemsCount": "{{count}} bonregel(s)",
+      "activeAlertsBadge": "{{count}} melding(en)",
+      "limitNotice": "Eerste {{shown}} van {{total}} documenten getoond. Verfijn zoekopdracht of datums."
+    },
+    "errors": {
+      "invalidDateRange": "De einddatum moet op of na de begindatum liggen.",
+      "moduleDisabled": "Schakel Bonnen & facturen in bij Werkruimte instellen om garantiemeldingen bij te werken.",
+      "forbidden": "Je werkruimterol staat het bijwerken van garantiemeldingen niet toe.",
+      "downloadFailed": "Kan het versleutelde document niet verifiëren en downloaden.",
+      "generic": "Archiefbewerking mislukt. Probeer het opnieuw."
+    }
+  }
+}

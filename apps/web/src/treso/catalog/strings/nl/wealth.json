@@ -1,0 +1,412 @@
+{
+  "wealth-overview-exclusive": {
+    "title": "Vermogensoverzicht — waarderingen en totalen op één lijn",
+    "body": "Het scherm Vermogen brengt beleggingen, obligaties, edelmetalen, crypto en vastgoed samen in één overzicht. Ververs gratis wisselkoersen en goudprijzen bij Waarderingen zodat elke activaklasse zuiver wordt omgerekend naar de basisvaluta van je werkruimte.",
+    "actionLabel": "Waarderingen & koersen openen",
+    "keywords": [
+      "vermogen",
+      "vermogensoverzicht",
+      "waarderingen",
+      "koersen",
+      "basisvaluta",
+      "activaklassen"
+    ]
+  },
+  "ret-ppk-calm": {
+    "title": "Hoe werkt de PPK-bijdrageruimte?",
+    "body": "PPK schaalt mee als percentage van je bruto maandsalaris (tot 4% werknemer + 4% werkgever). Neem je niet deel aan PPK, klik dan op Verbergen op de kaart — je gegevens blijven ongemoeid.",
+    "actionLabel": "Pensioenlimieten bekijken",
+    "keywords": [
+      "ppk",
+      "salaris",
+      "loon",
+      "bruto",
+      "limiet"
+    ]
+  },
+  "ret-wrappers-guide": {
+    "title": "Uitleg over IKE, IKZE, PPK, PPE & OIPE",
+    "body": "IKE en OIPE stellen pensioenrendement vrij van vermogenswinstbelasting, terwijl IKZE je huidige inkomstenbelasting verlaagt. Gebruik de keuzebalk bovenaan om alleen de regelingen te tonen die je echt hebt.",
+    "keywords": [
+      "ike",
+      "ikze",
+      "ppk",
+      "ppe",
+      "oipe",
+      "pensioen",
+      "belasting"
+    ]
+  },
+  "wealth-hub-guide": {
+    "title": "Al je vermogen in één rustig overzicht",
+    "body": "Het Vermogensoverzicht bundelt betaal- en spaarrekeningen, portefeuilles, obligaties, edelmetalen, crypto en vastgoed. Je kunt beleggingsmodules op elk moment aan- of uitzetten bij Werkruimte instellen zonder historie te verliezen.",
+    "actionLabel": "Rekeningen beheren",
+    "keywords": [
+      "vermogen",
+      "beleggingen",
+      "obligaties",
+      "edelmetalen",
+      "vastgoed"
+    ]
+  },
+  "valuations-batch-guide": {
+    "title": "Werk alle waarderingen bij zonder API-sleutel",
+    "body": "Gebruik Bulkwaarderingen om actuele koersen voor aandelen, ETF's, crypto en edelmetalen in één keer in te vullen — privé- en gedeelde posities blijven strikt gescheiden, koerssprongen >50% vragen om bevestiging en bij opslaan wordt je nettovermogenshistorie direct herberekend.",
+    "actionLabel": "Bulkwaarderingen openen",
+    "keywords": [
+      "waarderingen",
+      "koersen",
+      "handmatig",
+      "bulk",
+      "etf",
+      "aandelen",
+      "crypto",
+      "edelmetalen",
+      "csv",
+      "nettovermogen"
+    ]
+  },
+  "valuations-missing-prices": {
+    "title": "Sommige posities missen nog een waardering",
+    "body": "Minstens één positie heeft nog geen marktprijs. Open Bulkwaarderingen om actuele koersen handmatig in te vullen of ververs gratis officiële bronnen — je nettovermogen wordt direct herberekend.",
+    "actionLabel": "Bulkwaarderingen openen",
+    "keywords": [
+      "waarderingen",
+      "ontbrekend",
+      "prijs",
+      "nettovermogen",
+      "bulk"
+    ]
+  },
+  "valuations-stale-prices": {
+    "title": "Ververs verouderde marktwaarderingen",
+    "body": "Sommige koersen zijn ouder dan de aanbevolen versheidsdrempel. Gebruik de gratis officiële verversing voor NBP/ECB-wisselkoersen, goud en obligaties, of vul actuele prijzen in bij Bulkwaarderingen.",
+    "actionLabel": "Koppelingen & data openen",
+    "keywords": [
+      "verouderd",
+      "koersen",
+      "verversen",
+      "nbp",
+      "ecb",
+      "waarderingen"
+    ]
+  },
+  "tax-pit38-guide": {
+    "title": "Zo wordt het PIT-38-concept opgebouwd",
+    "body": "Tresorium koppelt gesloten posities via FIFO aan officiële NBP D-1-wisselkoersen. Controleer altijd volledigheid en meldingen over ontbrekende wisselkoersen voordat je je officiële aangifte indient.",
+    "actionLabel": "PIT-38-handleiding",
+    "keywords": [
+      "pit38",
+      "pit-38",
+      "belasting",
+      "fifo",
+      "dividenden",
+      "nbp"
+    ]
+  },
+  "tax-oki-guide": {
+    "title": "Zo werkt het jaaroverzicht OKI",
+    "body": "OKI-schattingen blijven strikt binnen je privébereik en volgen ontbrekende waarderingen, voorlopige noemers en afstemmingen met jaaropgaven zonder gedeelde gegevens te mengen.",
+    "actionLabel": "OKI-gids (5 statussen)",
+    "keywords": [
+      "oki",
+      "belasting",
+      "jaarlijks",
+      "simulatie",
+      "afstemming"
+    ]
+  },
+  "investments-holdings-guide": {
+    "title": "Open posities & beurs-MIC-codes",
+    "body": "Zorg dat elk aandeel of elke ETF de juiste beurs-MIC en noteringsvaluta heeft, zodat bulkwaarderingen en valutaomrekeningen exact blijven.",
+    "actionLabel": "Bulkwaarderingen openen",
+    "keywords": [
+      "posities",
+      "beleggingen",
+      "portefeuille",
+      "mic",
+      "etf",
+      "aandelen"
+    ]
+  },
+  "investments-trades-fifo": {
+    "title": "Transactiehistorie bepaalt exacte FIFO-lots",
+    "body": "Volledige aan- en verkoopgegevens inclusief provisies laten Tresorium de exacte FIFO-kostprijs berekenen in zowel handels- als basisvaluta.",
+    "actionLabel": "Naar portefeuillelogboek",
+    "keywords": [
+      "transacties",
+      "fifo",
+      "lots",
+      "kostprijs",
+      "provisies"
+    ]
+  },
+  "investments-dividends-wht": {
+    "title": "Boek brutodividend samen met bronbelasting (WHT)",
+    "body": "Leg bij buitenlandse uitkeringen zowel het brutodividend als de ingehouden bronbelasting (WHT) vast, zodat inkomstenoverzichten van je portefeuille volledig en nauwkeurig blijven.",
+    "actionLabel": "Naar portefeuillelogboek",
+    "keywords": [
+      "dividenden",
+      "wht",
+      "bronbelasting",
+      "bruto",
+      "netto"
+    ]
+  },
+  "investments-planning-rebalance": {
+    "title": "Doelverdeling zonder gedwongen verkoop",
+    "body": "Stel doelgewichten in en zie direct waar nieuwe stortingen naartoe kunnen, zodat je geleidelijk herbalancering bereikt zonder onnodige verkoopwinst te realiseren.",
+    "keywords": [
+      "allocatie",
+      "herbalanceren",
+      "planning",
+      "portefeuille",
+      "gewichten"
+    ]
+  },
+  "investments-broker-file-only": {
+    "title": "Brokerimport alleen via bestanden — nul API-sleutels",
+    "body": "Upload CSV- of XLSX-overzichten die je bij je broker exporteert. Tresorium vraagt bewust nooit om brokerwachtwoorden of API-sleutels.",
+    "actionLabel": "Gids brokerimport via bestand",
+    "keywords": [
+      "broker",
+      "importeren",
+      "bestand",
+      "csv",
+      "xlsx",
+      "ibkr",
+      "xtb",
+      "alleen bestanden"
+    ]
+  },
+  "investments-fx-missing-help": {
+    "title": "Ontbrekende wisselkoersen voor enkele posities",
+    "body": "Ververs gratis NBP/ECB-wisselkoersen of werk waarderingen bij zodat je portefeuilletotalen in basisvaluta geen gaten bevatten.",
+    "actionLabel": "Bulkwaarderingen openen",
+    "keywords": [
+      "wisselkoers",
+      "koersen",
+      "valuta",
+      "nbp",
+      "beleggingen"
+    ]
+  },
+  "tax-pit38-rules-mismatch": {
+    "title": "Let op: belastingjaar wijkt af van de PIT-38-regelset",
+    "body": "Beschouw deze uitkomst uitsluitend als indicatief werkconcept en controleer altijd de actuele wettelijke regels voordat je aangifte doet.",
+    "actionLabel": "PIT-38 stap-voor-stap gids",
+    "keywords": [
+      "pit-38",
+      "regels",
+      "waarschuwing",
+      "concept",
+      "belasting"
+    ]
+  },
+  "tax-oki-provisional-help": {
+    "title": "De OKI-noemer is momenteel nog voorlopig",
+    "body": "Totdat het belastingjaar en de officiële parameters definitief zijn vastgesteld, blijft de OKI-uitkomst voorlopig en kan deze nog veranderen.",
+    "actionLabel": "Bekijk alle 5 OKI-statussen",
+    "keywords": [
+      "oki",
+      "voorlopig",
+      "noemer",
+      "status",
+      "belasting"
+    ]
+  },
+  "net-worth-overview-twr": {
+    "title": "Dagelijkse historie van nettovermogen, TWR & XIRR",
+    "body": "Dagelijkse opnamen combineren bankrekeningen, brokers, obligaties, edelmetalen, crypto en eigen waarde in vastgoed minus schulden. TWR scheidt portefeuillerendement van stortingen, terwijl XIRR je geldgewogen rendement meet.",
+    "keywords": [
+      "nettovermogen",
+      "twr",
+      "xirr",
+      "historie",
+      "dagelijks"
+    ]
+  },
+  "net-worth-fire-tab": {
+    "title": "Simulator voor financiële onafhankelijkheid (FIRE)",
+    "body": "Modelleer je doelkapitaal, veilige onttrekkingspercentage, pensioenrekeningen en de liquiditeitsbrug tot de pensioenleeftijd — volledig deterministisch berekend in je echte basisvaluta.",
+    "keywords": [
+      "fire",
+      "financiële onafhankelijkheid",
+      "onttrekking",
+      "liquiditeitsbrug",
+      "pensioen"
+    ]
+  },
+  "net-worth-diagnostics-tab": {
+    "title": "Historische gaten in waarderingen oplossen",
+    "body": "Diagnostiek markeert precies op welke dagen wisselkoersen, koersen of beginsaldi ontbreken. Vul ontbrekende waarderingen aan of start een herberekening om je historie 100% compleet te maken.",
+    "actionLabel": "Datakwaliteit openen",
+    "keywords": [
+      "nettovermogen",
+      "diagnostiek",
+      "gaten",
+      "herberekenen",
+      "onvolledig"
+    ]
+  },
+  "net-worth-incomplete-signal": {
+    "title": "Op enkele dagen van je nettovermogen ontbreken waarderingen",
+    "body": "Ga naar Diagnostiek of open Bulkwaarderingen om ontbrekende koersen en wisselkoersen voor die datums aan te vullen.",
+    "actionLabel": "Bulkwaarderingen openen",
+    "keywords": [
+      "nettovermogen",
+      "onvolledig",
+      "waarderingen",
+      "gaten"
+    ]
+  },
+  "bonds-polish-treasury-guide": {
+    "title": "Poolse staatsobligaties & simulator vervroegde aflossing",
+    "body": "Volg OTS-, ROR-, DOR-, TOS-, COI-, EDO-, ROS- en ROD-series met exacte nominale waarden, CPI/NBP-rente-indexering en Belka-belastingregels. Gebruik de simulator om aanhouden tot einddatum te vergelijken met kosten voor vervroegde aflossing.",
+    "keywords": [
+      "obligaties",
+      "edo",
+      "coi",
+      "tos",
+      "staatsobligaties",
+      "vervroegde aflossing"
+    ]
+  },
+  "bonds-maturing-signal": {
+    "title": "Obligatiepositie loopt binnen 90 dagen af",
+    "body": "Bekijk of je de aflopende serie wilt doorrollen naar een nieuwe emissie (omruil) of de opbrengst terug wilt storten naar je bankrekening.",
+    "keywords": [
+      "obligaties",
+      "loopt af",
+      "doorrollen",
+      "aflossing"
+    ]
+  },
+  "crypto-public-addresses-only": {
+    "title": "Alleen watch-only publieke adressen & exchange-CSV-lots",
+    "body": "Volg on-chain saldi met publieke adressen of importeer exchange-CSV-lots. Seedphrases, privésleutels en exchange-API-geheimen zijn strikt verboden en worden geblokkeerd.",
+    "actionLabel": "CoinGecko API-gids",
+    "keywords": [
+      "crypto",
+      "wallet",
+      "publiek adres",
+      "csv",
+      "coingecko"
+    ]
+  },
+  "crypto-reconciliation-signal": {
+    "title": "Los afstemmingsverschil in cryptosaldo op",
+    "body": "Het waargenomen on-chain saldo wijkt af van handmatige of CSV-lots. Kies expliciet welk saldo leidend is voor waarderingen of leg de ontbrekende overboeking of netwerkkosten vast.",
+    "keywords": [
+      "crypto",
+      "afstemming",
+      "conflict",
+      "saldo"
+    ]
+  },
+  "metals-purity-spread-nbp": {
+    "title": "Edelmetalen: zuiver gewicht, inkoopspread & NBP-goud",
+    "body": "Leg munten en baren vast met brutogewicht, zuiverheid (bijv. 999,9‰) en handelsspread. De dagelijkse NBP-goudfixing werkt gratis zonder API-sleutel; voeg optioneel MetalpriceAPI toe voor zilver, platina of palladium.",
+    "actionLabel": "MetalpriceAPI-gids",
+    "keywords": [
+      "edelmetalen",
+      "goud",
+      "zilver",
+      "nbp",
+      "zuiverheid",
+      "spread",
+      "ounce"
+    ]
+  },
+  "metals-no-lots-signal": {
+    "title": "Voeg je eerste munt- of barenpositie toe",
+    "body": "Vul gewicht in grammen of troy ounces plus zuiverheid en aankoopprijs in om zowel de spotwaarde als een realistische terugkoopwaarde na spread te zien.",
+    "keywords": [
+      "edelmetalen",
+      "positie",
+      "munt",
+      "baar",
+      "goud"
+    ]
+  },
+  "property-equity-loans": {
+    "title": "Vastgoed, voertuigen, taxaties & eigen waarde",
+    "body": "Volg marktwaarderingen van vastgoed en voertuigen naast gekoppelde leningen om je echte netto eigen waarde te berekenen. Klap een kaart open om kosten, TCO of verhuurrendement te inspecteren.",
+    "keywords": [
+      "vastgoed",
+      "woning",
+      "voertuig",
+      "eigen waarde",
+      "taxatie",
+      "leningen"
+    ]
+  },
+  "property-loan-actual-vs-forecast": {
+    "title": "Werkelijke termijnen versus prognose van aflosschema",
+    "body": "Werkelijke termijnen tonen geboekte aflossingen uit je historie, terwijl het tabblad Prognose toekomstige rentebesparing door extra maandelijkse aflossingen simuleert (lawine versus sneeuwbal).",
+    "keywords": [
+      "lening",
+      "hypotheek",
+      "werkelijk",
+      "prognose",
+      "extra aflossen",
+      "lawine",
+      "sneeuwbal"
+    ]
+  },
+  "property-vehicle-tco-tab": {
+    "title": "Voertuig-TCO & brandstof- of EV-laadlogboek",
+    "body": "Voertuig-TCO scheidt kasuitstroom, gebruikskosten, financieringsrente en afschrijving naar economische TCO en kosten per kilometer. Leg kilometerstanden en tank- of laadsessies vast voor scherpere cijfers.",
+    "keywords": [
+      "voertuig",
+      "tco",
+      "auto",
+      "brandstof",
+      "ev",
+      "kilometerstand",
+      "kosten per km"
+    ]
+  },
+  "property-rental-tab": {
+    "title": "Verhuurprestaties: NOI, kasstroom, ROI & XIRR",
+    "body": "Verhuuranalyse scheidt netto bedrijfsresultaat (NOI), financieringskosten, investeringen, belastingen en waardeverandering, zodat je het werkelijke cash-on-cash- en totaalrendement ziet.",
+    "keywords": [
+      "verhuur",
+      "noi",
+      "roi",
+      "kasstroom",
+      "vastgoed",
+      "rendement"
+    ]
+  },
+  "retirement-neutral-overview": {
+    "title": "Pensioenopbouw en landenpakketten",
+    "body": "Wettelijke stortingslimieten voor pensioen activeren alleen wanneer een ondersteund landenpakket bij je werkruimteland past. Daarbuiten volg je langetermijnsparen via Doelen, Beleggingen en Nettovermogen.",
+    "keywords": [
+      "pensioen",
+      "landenpakket",
+      "sparen",
+      "lange termijn"
+    ]
+  },
+  "bonds-neutral-overview": {
+    "title": "Vastrentend & catalogus staatsobligaties",
+    "body": "Landspecifieke staatsobligatieseries activeren alleen voor ondersteunde landenpakketten. In andere landen volg je obligaties en obligatie-ETF's rechtstreeks bij Beleggingen en Waarderingen.",
+    "keywords": [
+      "obligaties",
+      "vastrentend",
+      "landenpakket",
+      "waarderingen"
+    ]
+  },
+  "tax-report-neutral-overview": {
+    "title": "Belastingwerkbladen hangen af van je werkruimteland",
+    "body": "Landspecifieke belastingwerkbladen activeren strikt wanneer je werkruimteland overeenkomt met een ondersteund landenpakket. Ongeacht het land kun je altijd schone transactie- en dividendlogboeken exporteren.",
+    "keywords": [
+      "belasting",
+      "landenpakket",
+      "exporteren",
+      "logboek"
+    ]
+  }
+}

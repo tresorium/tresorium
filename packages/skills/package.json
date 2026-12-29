@@ -1,0 +1,50 @@
+{
+  "name": "@tresorium/skills",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "subscription-audit",
+    "monthly-review",
+    "lifestyle-creep",
+    "big-purchase",
+    "debt-payoff",
+    "pl-ike-ikze-year-end",
+    "pl-mortgage-vs-edo",
+    "vehicle-tco",
+    "rental-performance",
+    "contribution-rebalance",
+    "financial-independence",
+    "pl-oki-year-end",
+    "contract-deadlines",
+    "accountant-checklist",
+    "receipt-intake",
+    "quick-ledger-entry",
+    "inbox-triage",
+    "wealth-valuation-checkup",
+    "household-split-helper",
+    "workspace-setup-coach"
+  ],
+  "exports": {
+    ".": {
+      "@tresorium/source": "./index.ts",
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --emitDeclarationOnly"
+  },
+  "dependencies": {
+    "@tresorium/core": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "typescript": "6.0.3"
+  }
+}

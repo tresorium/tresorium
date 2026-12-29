@@ -1,0 +1,187 @@
+{
+  "dataHealth": {
+    "title": "Kvalita dát",
+    "description": "Kontinuita pokrytia výpismi, odsúhlasené zostatky, konflikty importu, neúplné dokumenty, páry prevodov, loty a aktuálnosť ocenení.",
+    "emptyTitle": "Žiadne problémy s kvalitou dát",
+    "emptyDescription": "Všetky kontrolované účty, výpisy, dokumenty aj trhové dáta vyzerajú za vybrané obdobie konzistentne.",
+    "issueCount": "{{count}} položiek na kontrolu",
+    "loadingTitle": "Kontrolujem kvalitu dát",
+    "loadingDescription": "Vyhodnocujem pokrytie výpismi, zostatky, importy, dokumenty a trhové dáta.",
+    "errorTitle": "Nepodarilo sa načítať kvalitu dát",
+    "errorDescription": "Skontrolujte pripojenie a skúste obnoviť diagnostiku.",
+    "disabledTitle": "Modul Kvalita dát je vypnutý",
+    "disabledDescription": "Zapnite modul Kvalita dát v Nastavení priestoru, aby ste sledovali pokrytie výpismi, odsúhlasenie zostatkov a medzery v ocenení.",
+    "enableModuleAction": "Otvoriť nastavenie priestoru",
+    "refresh": "Obnoviť",
+    "openFullView": "Otvoriť kvalitu dát",
+    "noScoreNote": "Iba konkrétna diagnostika s krokmi na vyriešenie — žiadne neprehľadné číselné skóre.",
+    "period": {
+      "from": "Od",
+      "to": "Do (bez)",
+      "range": "{{from}} až {{to}}"
+    },
+    "summary": {
+      "coverageStatus": "Pokrytie výpismi",
+      "continuityDate": "Súvislé dáta od",
+      "statementContinuity": "Výpisy súvisle od {{day}}",
+      "continuityUnknown": "Zatiaľ nestanovené",
+      "affectedReports": "Ovplyvnené reporty",
+      "noAffectedReports": "Žiadne",
+      "openIssues": "Otvorené zistenia",
+      "asOf": "Skontrolované k {{day}}"
+    },
+    "coverageStatus": {
+      "complete": "Kompletné",
+      "gapped": "Zistené medzery",
+      "unknown": "Neznáme"
+    },
+    "openingState": {
+      "known": "Známy počiatočný zostatok",
+      "unknown": "Neznámy počiatočný zostatok"
+    },
+    "categories": {
+      "all": "Všetko",
+      "statements": "Výpisy",
+      "balances": "Zostatky",
+      "imports": "Importy",
+      "documents": "Dokumenty",
+      "transfers": "Prevody",
+      "lots": "Loty a nákladová báza",
+      "market": "Trh a kurzy",
+      "modules": "Moduly"
+    },
+    "severity": {
+      "error": "Vyžaduje akciu",
+      "warning": "Upozornenie",
+      "info": "Oznámenie"
+    },
+    "reports": {
+      "accounts": "Účty",
+      "cashflow": "Peňažný tok",
+      "budgets": "Rozpočty",
+      "documents": "Dokumenty",
+      "net_worth": "Čisté imanie",
+      "tax_pit38": "PIT-38"
+    },
+    "table": {
+      "coverageTitle": "Pokrytie účtov výpismi",
+      "coverageDescription": "Potvrdené zaúčtované rozsahy výpisov sa automaticky spájajú. Vrátené dávky sú vylúčené.",
+      "noAccounts": "V tomto zobrazení nie sú žiadne aktívne účty.",
+      "account": "Účet",
+      "status": "Pokrytie",
+      "opening": "Počiatočný zostatok",
+      "ranges": "Potvrdené rozsahy",
+      "gaps": "Medzery",
+      "completeSince": "Súvisle od",
+      "actions": "Akcia",
+      "noRanges": "Nedeklarované",
+      "noGaps": "Žiadne",
+      "importAction": "Importovať výpis",
+      "accountAction": "Otvoriť účet",
+      "issuesTitle": "Zistenia na vyriešenie",
+      "issuesDescription": "Každé zistenie odkazuje priamo na povolenú obrazovku, kde ho možno vyriešiť.",
+      "finding": "Zistenie",
+      "periodCol": "Obdobie",
+      "reportsCol": "Ovplyvnené reporty",
+      "fixAction": "Skontrolovať a opraviť",
+      "openSettings": "Otvoriť nastavenia modulov",
+      "marketGapsGroupTitle": "{{count}} chýbajúcich trhových ocenení",
+      "marketGapsGroupDesc": "Chýbajúce kurzy sú zoskupené, aby kritické chyby zostali navrchu.",
+      "expandGroup": "Rozbaliť zoznam",
+      "collapseGroup": "Zbaliť",
+      "fixValuations": "Doplniť ocenenia"
+    },
+    "issues": {
+      "STATEMENT_GAP": {
+        "title": "Chýbajúce obdobie výpisu",
+        "detail": "Medzera medzi potvrdenými výpismi ({{from}} až {{to}}) pre účet v {{currency}}."
+      },
+      "STATEMENT_COVERAGE_UNKNOWN": {
+        "title": "Obdobie výpisu nie je potvrdené",
+        "detail": "Účet má aktivitu bez akéhokoľvek potvrdeného rozsahu výpisov. Medzery sa nikdy neodhadujú z absencie výdavkov."
+      },
+      "BALANCE_UNRECONCILED": {
+        "title": "Konečný zostatok sa nezhoduje s výpisom",
+        "detail": "K {{asOfDay}} sa zostatok v evidencii líši od potvrdeného koncového EOD zostatku výpisu (rozdiel {{delta}} {{currency}})."
+      },
+      "OPENING_BALANCE_UNKNOWN": {
+        "title": "Počiatočný zostatok je neznámy",
+        "detail": "Nastavte známu kotvu počiatočného zostatku (od {{day}}), aby sa dali overiť priebežné zostatky a čisté imanie."
+      },
+      "IMPORT_PARTIAL_ROLLBACK": {
+        "title": "Čiastočne vrátená dávka importu",
+        "detail": "Dávka mala {{reversedCount}} vrátených a {{blockedCount}} uzamknutých položiek; jej pokrytie výpisom bolo zneplatnené."
+      },
+      "IMPORT_CONFLICT": {
+        "title": "Nevyriešený konflikt importu",
+        "detail": "Počas odsúhlasenia importu bolo zistených {{count}} konfliktných riadkov."
+      },
+      "IMPORT_CONFIRMATION_CONFLICT": {
+        "title": "Konfliktné potvrdenia zaúčtovania",
+        "detail": "Transakcia má {{count}} konfliktných záznamov potvrdenia naprieč {{sources}} zdrojmi."
+      },
+      "DOCUMENT_INCOMPLETE": {
+        "title": "Neúplný alebo neprepojený dokument",
+        "detail": "Dokumentu ({{docType}}) chýbajú povinné metadáta alebo prepojená transakcia."
+      },
+      "TRANSFER_PROPOSAL_PENDING": {
+        "title": "Čakajúci návrh páru prevodov",
+        "detail": "Skontrolujte a potvrďte alebo zamietnite navrhovaný pár interných prevodov."
+      },
+      "TRANSFER_PAIR_INCONSISTENT": {
+        "title": "Nekonzistentný pár prevodov",
+        "detail": "Prepojené strany páru prevodov vykazujú nekonzistenciu ({{reason}})."
+      },
+      "LOT_FX_PENDING": {
+        "title": "Chýbajúci FX kurz na daňovom lote",
+        "detail": "Chýbajúci oficiálny FX prepočet pre {{symbol}} ({{currency}}) blokuje úplný výstup daní a nákladovej bázy."
+      },
+      "COST_BASIS_GAP": {
+        "title": "Chýbajúca obstarávacia nákladová báza",
+        "detail": "História nadobudnutia alebo nákladová báza pre {{symbol}} je neúplná ({{reason}})."
+      },
+      "MARKET_GAP": {
+        "title": "Chýbajúci trhový alebo FX kurz",
+        "detail": "Zdroj {{source}} hlásil medzeru kurzu ({{status}}) pre {{instrument}}."
+      },
+      "BYOK_MARKET_GAP": {
+        "title": "Chýbajúci BYOK trhový kurz",
+        "detail": "BYOK poskytovateľ kurzov {{source}} hlásil {{status}} pre {{instrument}}."
+      },
+      "VALUATION_STALE": {
+        "title": "Zastarané ocenenie voči obchodnej seanse",
+        "detail": "Posledné ocenenie ({{lastDay}}) predchádza očakávanej obchodnej seanse ({{expectedDay}})."
+      },
+      "VALUATION_GAP": {
+        "title": "Medzera ocenenia vo výpočte čistého imania",
+        "detail": "Chýba ocenenie {{gapKind}} pre {{instrument}} ({{daysAffected}} dní)."
+      },
+      "SOURCE_MODULE_DISABLED": {
+        "title": "Ďalšia diagnostika vo vypnutom module",
+        "detail": "Zapnite modul v nastaveniach pracovného priestoru na prezretie a vyriešenie zistení z tohto zdroja."
+      }
+    },
+    "inline": {
+      "cleanTitle": "Kvalita dát vyzerá kompletná",
+      "cleanContinuity": "Súvisle od {{day}}",
+      "issuesTitle": "{{count}} zistení kvality dát",
+      "unknownCoverage": "Pokrytie výpismi zatiaľ nepotvrdené",
+      "firstAction": "Opraviť hlavný problém"
+    },
+    "statementPeriod": {
+      "toggleLabel": "Potvrdiť obdobie pokrytia výpisu",
+      "toggleHint": "Na detekciu medzier výpisov a odsúhlasenie konečných zostatkov sa používajú iba potvrdené obdobia. Súbory CSV nikdy automaticky nepotvrdzujú dátumy.",
+      "suggestedBadge": "Navrhnuté z hlavičky výpisu",
+      "fromDayLabel": "Počiatočný dátum výpisu",
+      "toDayLabel": "Koncový dátum výpisu",
+      "closingBalanceLabel": "Konečný zostatok výpisu (voliteľné)",
+      "closingBalancePlaceholder": "napr. 1250.00",
+      "confirmedSummary": "Potvrdené pokrytie výpisu: {{fromDay}} – {{toDay}}"
+    },
+    "topAction": {
+      "badge": "Prioritná oprava"
+    },
+    "emptyFilteredTitle": "No issues in this category",
+    "emptyFilteredDescription": "Switch back to all categories to review the remaining items."
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "title": "PIT-38 munka-adójelentés (Lengyelország)",
+  "badge": "Lengyelország (PL) · Csak munkaverzió",
+  "summary": "Kövesd végig, hogyan párosítja a Tresorium a lezárt tételeket FIFO módszerrel, hogyan váltja át a devizákat NBP D-1 árfolyammal, és hogyan jelzi a hiányokat a hivatalos bevallás előtt.",
+  "steps": {
+    "year_rules": {
+      "title": "Válaszd ki az adóévet és ellenőrizd a szabályegyezést",
+      "body": "Győződj meg róla, hogy a kiválasztott adóév megegyezik a beépített szabálykészlettel. Ha szabályeltérési figyelmeztetés jelenik meg, kezeld a számokat kizárólag tájékoztatóként."
+    },
+    "lots_fifo": {
+      "title": "Nézd át a lezárt tételeket és a FIFO bekerülési költséget",
+      "body": "A Tresorium az eladásokat a legrégebbi vételi tételekkel párosítja (FIFO), és a bevételeket, valamint költségeket az előző munkanapi (D-1) hivatalos NBP árfolyammal váltja PLN-re."
+    },
+    "dividends_wht": {
+      "title": "Ellenőrizd a külföldi osztalékokat és a WHT-t",
+      "body": "Győződj meg róla, hogy minden külföldi osztaléknál szerepel a bruttó összeg és a levont forrásadó (WHT) a kifizetés pénznemében, így pontosan számolható a fennmaradó lengyel adókülönbözet."
+    },
+    "exclusions": {
+      "title": "Ellenőrizd az IKE, IKZE, PPK és OIPE kizárásokat",
+      "body": "Az adómentes lengyel nyugdíjkeretek automatikusan kimaradnak a PIT-38 számításból. Ellenőrizd a portfólió-besorolásokat, hogy minden számla a helyes kategóriában szerepeljen."
+    },
+    "reconcile": {
+      "title": "Egyeztess a PIT-8C és brókerkivonatokkal",
+      "body": "A hivatalos bevallás benyújtása előtt mindig egyeztesd a tervezet végösszegeit a hivatalos PIT-8C igazolásokkal vagy éves brókerjelentésekkel."
+    }
+  },
+  "copyBoxes": {
+    "pit38_checklist": {
+      "label": "Bevallás előtti ellenőrzőlista",
+      "content": "1. Az adóév megegyezik a beépített jelentési szabályokkal\n2. Minden vétel és eladás hiánytalanul rögzítve van\n3. Teljesek az NBP D-1 árfolyamok a devizás tételeknél\n4. A külföldi osztalékoknál szerepel a levont WHT\n5. Egyeztetve a PIT-8C / éves brókerjelentéssel"
+    }
+  },
+  "conditionalWarnings": {
+    "draft_only": {
+      "title": "Csak munkaverzió — nem hivatalos adóbevallás",
+      "body": "A Tresorium segéd-összesítőt készít, nem hivatalos adóbevallást vagy adótanácsadást. Benyújtás előtt mindig ellenőrizd a számokat a PIT-8C alapján vagy adótanácsadóval."
+    },
+    "rules_mismatch": {
+      "title": "Eltérés az adóév és a szabálykészlet között",
+      "body": "A kiválasztott adóév nem egyezik ellenőrzött szabálykészlettel — ellenőrizd kézzel az adott évi törvényes adókulcsokat és küszöböket."
+    },
+    "incomplete": {
+      "title": "Hiányzó adatok vagy NBP FX-árfolyamok észlelve",
+      "body": "Egy vagy több tranzakcióból hiányzik az FX-pillanatkép vagy a vételi tétel. Pótold a hiányzó ügyleteket a Befektetések menüben, vagy frissítsd az ingyenes NBP árfolyamokat."
+    }
+  },
+  "caveat": "A PIT-38 kifejezetten lengyel adóügyi illetőségre (PL) vonatkozik, és teljes körű ügylet- és osztalék-nyilvántartást feltételez.",
+  "primaryCtaLabel": "Ugrás a PIT-38 jelentés állapotához",
+  "keywords": [
+    "pit-38",
+    "pit38",
+    "adó",
+    "fifo",
+    "nbp",
+    "osztalékok",
+    "wht",
+    "pit-8c"
+  ]
+}

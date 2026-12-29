@@ -1,0 +1,59 @@
+{
+  "title": "PIT-38-belastingconcept (Polen)",
+  "badge": "Polen (PL) · Alleen werkconcept",
+  "summary": "Bekijk stap voor stap hoe Tresorium gesloten posities via FIFO koppelt, valuta's omrekent met NBP D-1-koersen en ontbrekende gegevens signaleert vóór je officiële aangifte.",
+  "steps": {
+    "year_rules": {
+      "title": "Selecteer het belastingjaar en controleer de regelset",
+      "body": "Bevestig dat het gekozen belastingjaar aansluit bij de geïmplementeerde regelset. Verschijnt er een melding over afwijkende regels, beschouw de bedragen dan uitsluitend als indicatief."
+    },
+    "lots_fifo": {
+      "title": "Controleer gesloten lots en FIFO-kostprijs",
+      "body": "Tresorium koppelt verkopen aan de oudste aankooplots (FIFO) en rekent opbrengsten en kosten om naar PLN met de officiële NBP-koers van de voorgaande werkdag (D-1)."
+    },
+    "dividends_wht": {
+      "title": "Controleer buitenlandse dividenden en WHT",
+      "body": "Kijk na of elk buitenlands dividend het brutobedrag en de ingehouden bronbelasting (WHT) in uitkeringsvaluta bevat, zodat het resterende Poolse belastingverschil exact wordt berekend."
+    },
+    "exclusions": {
+      "title": "Bevestig uitsluitingen voor IKE, IKZE, PPK en OIPE",
+      "body": "Vrijgestelde Poolse pensioenregelingen worden automatisch uitgesloten van PIT-38. Controleer de portefeuille-indeling zodat elke rekening juist is geclassificeerd."
+    },
+    "reconcile": {
+      "title": "Stem af met PIT-8C en brokerjaaropgaven",
+      "body": "Vergelijk concepttotalen altijd met officiële PIT-8C-formulieren of jaaroverzichten van je broker voordat je je officiële aangifte indient."
+    }
+  },
+  "copyBoxes": {
+    "pit38_checklist": {
+      "label": "Controlelijst vóór aangifte",
+      "content": "1. Belastingjaar komt overeen met de geïmplementeerde rapportregels\n2. Alle aankopen en verkopen zonder gaten vastgelegd\n3. Volledige NBP D-1-wisselkoersen voor vreemde valuta's\n4. Buitenlandse dividenden bevatten ingehouden WHT\n5. Afgestemd met PIT-8C / jaaroverzicht van je broker"
+    }
+  },
+  "conditionalWarnings": {
+    "draft_only": {
+      "title": "Alleen werkconcept — geen officiële aangifte",
+      "body": "Tresorium maakt een werkoverzicht als hulpmiddel, geen officiële belastingaangifte of fiscaal advies. Controleer cijfers altijd met PIT-8C of een erkend adviseur vóór indiening."
+    },
+    "rules_mismatch": {
+      "title": "Regelset wijkt af van het belastingjaar",
+      "body": "Het gekozen belastingjaar komt niet overeen met een geverifieerde regelset voor dat jaar — controleer wettelijke tarieven en drempels handmatig."
+    },
+    "incomplete": {
+      "title": "Ontbrekende gegevens of NBP-wisselkoersen gevonden",
+      "body": "Een of meer transacties missen wisselkoersopnamen of aankooplots. Vul ontbrekende transacties aan bij Beleggingen of ververs gratis NBP-koersen."
+    }
+  },
+  "caveat": "PIT-38 geldt specifiek voor Poolse belastingplicht (PL) en vereist een volledige registratie van transacties en dividenden.",
+  "primaryCtaLabel": "Naar PIT-38-rapportstatus",
+  "keywords": [
+    "pit-38",
+    "pit38",
+    "belasting",
+    "fifo",
+    "nbp",
+    "dividenden",
+    "wht",
+    "pit-8c"
+  ]
+}

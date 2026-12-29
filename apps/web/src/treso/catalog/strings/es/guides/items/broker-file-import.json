@@ -1,0 +1,54 @@
+{
+  "title": "Importación de historial de bróker (solo archivos)",
+  "badge": "Solo archivos CSV/XLSX · Cero claves API de bróker",
+  "summary": "Importa operaciones bursátiles, dividendos y movimientos de efectivo desde extractos de tu bróker sin compartir jamás contraseñas ni claves API.",
+  "steps": {
+    "choose_portfolio": {
+      "title": "Selecciona la cartera de destino y el ámbito",
+      "body": "Elige la cartera de inversión exacta antes de subir el archivo para que las cuentas ordinarias sujetas a impuestos nunca se mezclen con cuentas de jubilación."
+    },
+    "upload_file": {
+      "title": "Exporta el extracto desde tu bróker y súbelo",
+      "body": "Descarga tu historial de operaciones en CSV o XLSX directamente desde el portal de tu bróker (ej. IBKR, XTB, Trading 212) y arrástralo a Tresorium."
+    },
+    "resolve_instruments": {
+      "title": "Verifica los instrumentos identificados (ISIN, ticker, MIC)",
+      "body": "Confirma el código MIC de mercado y la divisa de cotización de cada valor para que las valoraciones y lotes fiscales se calculen con exactitud."
+    },
+    "check_cash_fees": {
+      "title": "Revisa comisiones, dividendos y retenciones",
+      "body": "Comprueba que las comisiones, cambios de divisa y retenciones en origen sobre dividendos (WHT) sean correctos antes de confirmar."
+    },
+    "verify_lots": {
+      "title": "Confirma y comprueba tus posiciones abiertas",
+      "body": "Compara los títulos resultantes en la pestaña Posiciones con tu extracto de bróker — las importaciones solapadas omiten duplicados de forma segura."
+    }
+  },
+  "copyBoxes": {
+    "broker_checklist": {
+      "label": "Lista de control de importación de bróker",
+      "content": "1. Cartera correcta seleccionada (ordinaria frente a jubilación)\n2. Extracto exportado como CSV/XLSX directamente desde el bróker\n3. ISIN, MIC y divisa de cotización verificados\n4. El recuento final de posiciones coincide con el informe del bróker"
+    }
+  },
+  "conditionalWarnings": {
+    "file_only_policy": {
+      "title": "Política intencionada de solo archivos (sin claves API de bróker)",
+      "body": "Tresorium deliberadamente NUNCA pide claves API de bróker, secretos Flex ni credenciales de acceso bursátil. Importar por archivo elimina todo riesgo de exposición de credenciales."
+    }
+  },
+  "caveat": "Las importaciones por archivo son repetibles y seguras — nunca entregues contraseñas de tu bróker ni tokens API de compraventa.",
+  "primaryCtaLabel": "Ir a importación de bróker",
+  "keywords": [
+    "bróker",
+    "importar",
+    "archivo",
+    "csv",
+    "xlsx",
+    "ibkr",
+    "xtb",
+    "trading212",
+    "isin",
+    "mic",
+    "cartera"
+  ]
+}

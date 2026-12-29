@@ -1,0 +1,268 @@
+{
+  "dash-day0-start": {
+    "title": "Bắt đầu chỉ trong 2 phút",
+    "body": "Thêm tài khoản ngân hàng chính hoặc tải lên sao kê CSV — két của bạn sẽ tính ngay số dư chính xác, phân loại danh mục và nhịp dòng tiền hằng tháng.",
+    "actionLabel": "Nhập sao kê CSV",
+    "keywords": [
+      "bắt đầu",
+      "tài khoản",
+      "csv",
+      "nhập sao kê",
+      "khởi đầu"
+    ]
+  },
+  "dash-vault-overview": {
+    "title": "Toàn cảnh tài sản trong một góc nhìn gọn gàng",
+    "body": "Thẻ két trên cùng hiển thị chính xác số dư ròng và xu hướng 12 tháng. Các mục chờ duyệt được gom gọn trong một nút duy nhất để bạn dễ kiểm soát.",
+    "actionLabel": "Mở Tổng quan tài sản",
+    "keywords": [
+      "tổng quan",
+      "két",
+      "tài sản ròng",
+      "xu hướng"
+    ]
+  },
+  "tx-quick-entry": {
+    "title": "Nhập nhanh & quy tắc tự động",
+    "body": "Mỗi khi bạn gán danh mục cho một đối tác giao dịch, Tresorium có thể lưu quy tắc để các giao dịch về sau tự động được phân loại.",
+    "actionLabel": "Danh mục & quy tắc",
+    "keywords": [
+      "giao dịch",
+      "chi tiêu",
+      "thu nhập",
+      "quy tắc",
+      "danh mục"
+    ]
+  },
+  "import-banks-guide": {
+    "title": "Xem trước an toàn trước khi nhập",
+    "body": "Mọi lượt nhập CSV đều hiển thị bản xem trước đầy đủ và đánh dấu các dòng có khả năng trùng lặp trước khi bất kỳ dữ liệu nào ghi vào sổ cái.",
+    "actionLabel": "Hướng dẫn nhập CSV",
+    "keywords": [
+      "nhập sao kê",
+      "csv",
+      "ngân hàng",
+      "trùng lặp",
+      "sao kê"
+    ]
+  },
+  "dash-day0-first-tx": {
+    "title": "Tài khoản đã sẵn sàng — thêm giao dịch đầu tiên hoặc CSV",
+    "body": "Tài khoản của bạn đã được thiết lập nhưng sổ cái vẫn đang trống. Hãy tải lên sao kê CSV gần đây hoặc nhập nhanh một khoản chi trong Treso (vd. '45.50 Tiệm bánh') để các biểu đồ bắt đầu hiển thị.",
+    "actionLabel": "Hướng dẫn nhập CSV",
+    "keywords": [
+      "bắt đầu",
+      "đầu tiên",
+      "giao dịch",
+      "csv",
+      "nhập sao kê"
+    ]
+  },
+  "accounts-opening-balance": {
+    "title": "Số dư đầu kỳ & ranh giới phạm vi Của tôi / Chung",
+    "body": "Nhập chính xác số dư đầu kỳ tại ngày bạn bắt đầu theo dõi để Tresorium khớp từng đồng với ngân hàng. Phạm vi Của tôi và Chung quyết định quyền hiển thị trong hộ gia đình.",
+    "actionLabel": "Cách hoạt động của quyền riêng tư hộ gia đình",
+    "keywords": [
+      "tài khoản",
+      "số dư đầu kỳ",
+      "số dư",
+      "của tôi",
+      "chung",
+      "phạm vi"
+    ]
+  },
+  "accounts-opening-unknown": {
+    "title": "Bổ sung số dư đầu kỳ còn thiếu",
+    "body": "Một hoặc nhiều tài khoản chưa có số dư đầu kỳ. Nếu thiếu mốc này, số dư tính toán chỉ phản ánh các giao dịch đã nhập thay vì toàn bộ số dư thực tế tại ngân hàng.",
+    "actionLabel": "Mở Tài khoản",
+    "keywords": [
+      "số dư đầu kỳ",
+      "số dư",
+      "còn thiếu",
+      "tài khoản"
+    ]
+  },
+  "tx-transfer-vs-expense": {
+    "title": "Chuyển khoản nội bộ không phải là chi tiêu",
+    "body": "Khi chuyển tiền giữa các tài khoản của chính mình (sang tiết kiệm hoặc thanh toán thẻ tín dụng), hãy chọn Chuyển khoản thay vì Chi tiêu để tổng chi hằng tháng luôn chính xác.",
+    "actionLabel": "Chuyển tới ô danh mục",
+    "keywords": [
+      "chuyển khoản",
+      "chi tiêu",
+      "giao dịch",
+      "tính trùng",
+      "danh mục"
+    ]
+  },
+  "import-conflicts-help": {
+    "title": "Xử lý các xung đột được đánh dấu trước khi lưu",
+    "body": "Bản xem trước phát hiện các dòng trùng khớp với giao dịch đã có trong sổ cái. Hãy rà từng xung đột và chọn Bỏ qua hoặc Vẫn nhập trước khi ghi lô sao kê.",
+    "actionLabel": "Mở hướng dẫn CSV",
+    "keywords": [
+      "nhập sao kê",
+      "xung đột",
+      "trùng lặp",
+      "csv",
+      "xem trước"
+    ]
+  },
+  "import-invalid-rows-help": {
+    "title": "Sửa các dòng sai định dạng trong tệp CSV",
+    "body": "Một số dòng có ngày, số tiền hoặc loại tiền tệ không hợp lệ. Kiểm tra ánh xạ cột trong bản xem trước — các dòng lỗi sẽ không bao giờ bị nhập âm thầm.",
+    "actionLabel": "Xem mẫu bố cục CSV",
+    "keywords": [
+      "nhập sao kê",
+      "lỗi định dạng",
+      "dòng lỗi",
+      "csv",
+      "định dạng",
+      "dấu phân cách"
+    ]
+  },
+  "inbox-automation-overview": {
+    "title": "Hộp thư đến: hàng đợi duyệt thông báo thanh toán từ điện thoại",
+    "body": "Thông báo thanh toán từ MacroDroid, Tasker hoặc Apple Shortcuts sẽ vào hàng đợi này trước. Không có giao dịch nào được ghi vào sổ cái cho đến khi bạn phê duyệt.",
+    "actionLabel": "Hướng dẫn thiết lập trên điện thoại",
+    "keywords": [
+      "hộp thư đến",
+      "điện thoại",
+      "macrodroid",
+      "tasker",
+      "shortcuts",
+      "tự động hóa",
+      "thông báo"
+    ]
+  },
+  "inbox-review-queue-help": {
+    "title": "Các sự kiện Hộp thư đến đang chờ bạn quyết định",
+    "body": "Phê duyệt thông báo thanh toán hợp lệ, gán danh mục hoặc bỏ qua bản ghi trùng. Các sự kiện đã bỏ qua có cùng khóa idempotency sẽ không xuất hiện lại.",
+    "actionLabel": "Cách Hộp thư đến hoạt động",
+    "keywords": [
+      "hộp thư đến",
+      "hàng đợi",
+      "chờ duyệt",
+      "kiểm tra"
+    ]
+  },
+  "cashflow-sankey-overview": {
+    "title": "Cách đọc biểu đồ dòng tiền Sankey",
+    "body": "Biểu đồ tách nguồn thu ở bên trái với chi tiêu và tiết kiệm ở bên phải. Các giao dịch chuyển khoản nội bộ đã xác nhận giữa các tài khoản của bạn được tự động loại trừ để không làm phình tổng số.",
+    "actionLabel": "Kiểm tra giao dịch",
+    "keywords": [
+      "dòng tiền",
+      "sankey",
+      "thu nhập",
+      "chi tiêu",
+      "tiết kiệm",
+      "chuyển khoản"
+    ]
+  },
+  "cashflow-bars-mobile": {
+    "title": "Thanh danh mục và xem chi tiết tức thì",
+    "body": "Chạm vào bất kỳ thanh danh mục nào để mở thẳng các giao dịch tương ứng trong kỳ đã chọn. Bạn có thể chuyển qua lại giữa chế độ cột gọn và biểu đồ Sankey đầy đủ bất cứ lúc nào.",
+    "keywords": [
+      "dòng tiền",
+      "biểu đồ cột",
+      "di động",
+      "danh mục",
+      "chi tiết"
+    ]
+  },
+  "cashflow-compare-yearly": {
+    "title": "So sánh theo tháng và xu hướng cả năm",
+    "body": "Dùng chế độ So sánh để thấy rõ biến động theo từng tháng của mỗi danh mục, hoặc chuyển sang Theo năm để đối chiếu cả 12 tháng song song với độ chính xác đến từng đơn vị tiền tệ nhỏ nhất.",
+    "keywords": [
+      "dòng tiền",
+      "so sánh",
+      "theo năm",
+      "xu hướng",
+      "theo tháng"
+    ]
+  },
+  "cashflow-uncategorized-signal": {
+    "title": "Có giao dịch chưa phân loại trong kỳ này",
+    "body": "Một số giao dịch trong khoảng thời gian này chưa được gán danh mục. Hãy phân loại hoặc tạo quy tắc xác định để các báo cáo về sau luôn sạch gọn tự động.",
+    "actionLabel": "Mở Danh mục & quy tắc",
+    "keywords": [
+      "chưa phân loại",
+      "quy tắc",
+      "danh mục",
+      "dòng tiền"
+    ]
+  },
+  "banks-ais-readonly": {
+    "title": "Ngân hàng mở chỉ đọc (AIS) & thời hạn đồng ý 90 ngày",
+    "body": "Kết nối ngân hàng chỉ sử dụng quyền truy vấn thông tin tài khoản (AIS) — Tresorium không bao giờ có quyền thực hiện thanh toán. Quyền đồng ý thường có hiệu lực 90 ngày và bạn có thể gia hạn hoặc thu hồi bất cứ lúc nào.",
+    "actionLabel": "Hướng dẫn Enable Banking",
+    "keywords": [
+      "ngân hàng",
+      "enable banking",
+      "ais",
+      "psd2",
+      "chấp thuận",
+      "chỉ đọc"
+    ]
+  },
+  "banks-consent-expiring-signal": {
+    "title": "Quyền kết nối ngân hàng sắp hết hạn trong 14 ngày",
+    "body": "Hãy gia hạn ủy quyền ngân hàng trước khi hết hạn để việc nhập giao dịch tự động không bị gián đoạn.",
+    "keywords": [
+      "ngân hàng",
+      "chấp thuận",
+      "sắp hết hạn",
+      "gia hạn",
+      "90 ngày"
+    ]
+  },
+  "banks-connection-expired-signal": {
+    "title": "Một kết nối ngân hàng đã hết hạn",
+    "body": "Kết nối lại ngân hàng để tiếp tục đồng bộ sao kê mới. Toàn bộ giao dịch đã đồng bộ trước đó vẫn được lưu an toàn trong sổ cái.",
+    "keywords": [
+      "ngân hàng",
+      "hết hạn",
+      "kết nối lại",
+      "đồng bộ"
+    ]
+  },
+  "rules-priority-order": {
+    "title": "Cách hoạt động của thứ tự ưu tiên quy tắc xác định",
+    "body": "Quy tắc luôn chạy trước mọi gợi ý AI tùy chọn, theo thứ tự ưu tiên tăng dần (số nhỏ hơn áp dụng trước). Bạn có thể kiểm thử biểu thức chính quy hoặc cài bộ quy tắc mẫu theo khu vực bất cứ lúc nào.",
+    "keywords": [
+      "quy tắc",
+      "ưu tiên",
+      "regex",
+      "phân loại",
+      "bộ quy tắc"
+    ]
+  },
+  "rules-categories-hierarchy": {
+    "title": "Danh mục hai cấp và lưu trữ an toàn",
+    "body": "Giữ nhóm danh mục cấp một rõ ràng (vd. Nhà ở, Ăn uống, Di chuyển) cùng các danh mục con tùy chọn bên dưới. Lưu trữ một danh mục sẽ ẩn nó khỏi danh sách chọn mà vẫn giữ nguyên báo cáo lịch sử.",
+    "keywords": [
+      "danh mục",
+      "phân cấp",
+      "lưu trữ",
+      "danh mục con"
+    ]
+  },
+  "rules-tags-crosscut": {
+    "title": "Gắn thẻ xuyên danh mục mà không làm phình cây danh mục",
+    "body": "Dùng thẻ cho các chủ đề trải dài nhiều danh mục — như một chuyến đi, khoản khấu trừ thuế hoặc chi phí công tác cần hoàn ứng — thay vì nhân bản quá nhiều danh mục.",
+    "keywords": [
+      "thẻ",
+      "nhãn",
+      "lọc",
+      "danh mục"
+    ]
+  },
+  "rules-empty-signal": {
+    "title": "Chưa có quy tắc phân loại nào đang bật",
+    "body": "Tạo quy tắc đầu tiên cho một đối tác quen thuộc hoặc áp dụng bộ quy tắc khởi đầu để giao dịch nhập về tự động được phân loại.",
+    "keywords": [
+      "quy tắc",
+      "khởi đầu",
+      "trống",
+      "tự động hóa"
+    ]
+  }
+}

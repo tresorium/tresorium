@@ -1,0 +1,225 @@
+{
+  "budgets-goals-guide": {
+    "title": "Sakin bütçeler ve acil durum yastığı",
+    "body": "En yüksek etkili 3–5 kategoriniz için aylık üst sınırlar belirleyin ve istikrarlı aylık ilerlemeyi görmek için bunları bir acil durum yastığı hedefiyle eşleştirin.",
+    "actionLabel": "Hedefleri aç",
+    "keywords": [
+      "bütçe",
+      "hedef",
+      "yastık",
+      "birikim"
+    ]
+  },
+  "budgets-rollover-alerts": {
+    "title": "Aylık bütçeler, devir ve sakin eşik uyarıları",
+    "body": "En önemli 3–5 kategoriye limit koyun. Kullanılmayan tutarı sonraki aya aktarmak için devri etkinleştirin ve özel uyarı eşikleri seçin (örn. %80 ve %100).",
+    "actionLabel": "Kategorileri yönet",
+    "keywords": [
+      "bütçeler",
+      "devir",
+      "limit",
+      "uyarılar",
+      "eşikler"
+    ]
+  },
+  "budgets-over-limit-signal": {
+    "title": "Bir veya daha fazla bütçe %100 sınırına ulaştı",
+    "body": "Kategoriyi hangi işlemlerin limit üzerine taşıdığını inceleyin veya tek seferlik bir proje giderinin tipik aylık harcamadan hariç tutulması gerekip gerekmediğini kontrol edin.",
+    "actionLabel": "İşlemleri incele",
+    "keywords": [
+      "bütçe",
+      "limit aşımı",
+      "uyarı",
+      "fazla harcama"
+    ]
+  },
+  "goals-envelope-vs-account": {
+    "title": "Sanal zarflar ve özel birikim hesapları",
+    "body": "Yeni banka hesabı açmadan mevcut bir hesabın bir kısmını ayırmak için zarf hedefi kullanın ya da tüm bakiyesini otomatik izlemek için özel bir birikim hesabını bağlayın.",
+    "actionLabel": "Hesapları kontrol et",
+    "keywords": [
+      "hedefler",
+      "zarf",
+      "özel hesap",
+      "birikim",
+      "acil durum fonu"
+    ]
+  },
+  "goals-balance-unknown-signal": {
+    "title": "Hedef ilerlemesi için açılış bakiyesi gerekli",
+    "body": "Bağlı hesaplardan en az birinin açılış bakiyesi bilinmiyor. Hedef ilerlemenizin ve tahmini bitiş tarihinizin doğru hesaplanması için Hesaplar ekranında açılış bakiyesini belirleyin.",
+    "actionLabel": "Hesapları aç",
+    "keywords": [
+      "hedefler",
+      "açılış bakiyesi",
+      "bilinmiyor",
+      "hesaplar"
+    ]
+  },
+  "subscriptions-recurring-audit": {
+    "title": "Ödeme kartına göre düzenli abonelik denetimi",
+    "body": "Aylık ve yıllık abonelikleri tahsil edildikleri kartla birlikte takip edin. Tresorium ayrıca hiçbir şey gözden kaçmasın diye tekrarlanan işlem desenlerini otomatik olarak algılar.",
+    "actionLabel": "Ödeme yöntemlerini yönet",
+    "keywords": [
+      "abonelikler",
+      "düzenli",
+      "kartlar",
+      "denetim",
+      "aylık",
+      "yıllık"
+    ]
+  },
+  "subscriptions-upcoming-signal": {
+    "title": "Yaklaşan abonelik yenilemeleri tespit edildi",
+    "body": "Bir sonraki fatura döneminden önce artık kullanmadığınız planları duraklatmak veya iptal etmek için önümüzdeki 1, 7 veya 30 gün içindeki yenilemeleri kontrol edin.",
+    "keywords": [
+      "abonelikler",
+      "yenileme",
+      "yaklaşan",
+      "uyarı"
+    ]
+  },
+  "methods-last4-safety": {
+    "title": "Yalnızca son 4 hane ve kayıp kart etki kontrolü",
+    "body": "Yalnızca bir etiket, son 4 hane ve son kullanma ayını saklayın — tam kart numaraları (PAN), CVV ve PIN kesinlikle engellenir. Bir kart kaybolduğunda veya değiştiğinde etkilenen tüm abonelikleri görmek için etki simülatörünü kullanın.",
+    "actionLabel": "Abonelikleri aç",
+    "keywords": [
+      "yöntemler",
+      "kartlar",
+      "son 4 hane",
+      "son kullanma",
+      "etki",
+      "pan"
+    ]
+  },
+  "methods-expired-card-signal": {
+    "title": "Etkin bir ödeme kartının süresi doldu",
+    "body": "Düzenli ödemelerin beklenmedik şekilde başarısız olmaması için bağlı abonelikleri gözden geçirin ve ödeme yöntemlerini güncelleyin.",
+    "actionLabel": "Abonelikleri incele",
+    "keywords": [
+      "kart",
+      "süresi doldu",
+      "ödeme yöntemi",
+      "abonelikler"
+    ]
+  },
+  "forecast-horizon-whatif": {
+    "title": "Nakit akışı projeksiyonu ve geçici senaryo denemeleri",
+    "body": "Tahmin ekranı başlangıç bakiyenizi, planlı akışları, abonelikleri, kredileri ve geçmiş değişken harcamaları 1–12 ay boyunca birleştirir. Senaryo değişiklikleri yalnızca bellekte kalır ve defterinizi asla değiştirmez.",
+    "keywords": [
+      "tahmin",
+      "projeksiyon",
+      "senaryo",
+      "ufuk",
+      "nakit akışı"
+    ]
+  },
+  "forecast-insufficient-history-signal": {
+    "title": "Değişken harcamalar için en az bir tam aylık geçmiş ekleyin",
+    "body": "İşlenmiş işlemlerle dolu tam bir takvim ayı olmadan değişken harcamalar sıfır varsayılır. Temel projeksiyonu gerçekçi kılmak için güncel bir CSV ekstresi içe aktarın.",
+    "actionLabel": "CSV içe aktarma rehberi",
+    "keywords": [
+      "tahmin",
+      "geçmiş",
+      "temel",
+      "csv",
+      "içe aktar"
+    ]
+  },
+  "projects-envelope-exclude-typical": {
+    "title": "Tadilat ve seyahatleri aylık bütçelerden ayırın",
+    "body": "Gerçekleşen işlemleri, iadeleri ve planlı giderleri tek bir proje zarfında toplayın. Büyük tek seferlik projelerin normal aylık ortalamalarınızı bozmaması için «Tipik harcamadan hariç tut» seçeneğini açın.",
+    "keywords": [
+      "projeler",
+      "tadilat",
+      "seyahat",
+      "tipik harcama",
+      "zarf"
+    ]
+  },
+  "projects-incomplete-signal": {
+    "title": "Proje toplamları için eksik döviz kurları gerekiyor",
+    "body": "Bu projedeki yabancı para birimli bir veya daha fazla öğenin kendi tarihine ait döviz kuru eksik. Toplamların eksiksiz hesaplanması için ücretsiz kurları yenileyin veya manuel kur girin.",
+    "actionLabel": "Değerlemeleri aç",
+    "keywords": [
+      "projeler",
+      "döviz",
+      "eksik",
+      "para birimi"
+    ]
+  },
+  "personal-loans-pseudonyms": {
+    "title": "Yerel takma adlarla ortak faturalar ve bireysel alacaklar",
+    "body": "Arkadaşlarınızı veya aile bireylerini kısa yerel takma adlarla tanımlayın (asla e-posta veya telefon gibi kişisel veriler kullanmayın). Açık alacakların net varlığınıza dahil edilip edilmeyeceğini belirlemek için standart ve temkinli mod arasında geçiş yapın.",
+    "keywords": [
+      "bireysel borçlar",
+      "alacak",
+      "bölüşüm",
+      "takma ad",
+      "mahsup"
+    ]
+  },
+  "personal-loans-open-signal": {
+    "title": "Kısmi geri ödemeleri kapatma veya bakiyeleri mahsuplaştırma",
+    "body": "Orijinal gider işleminizi değiştirmeden banka havalesi, nakit geri ödeme veya karşılıklı mahsuplaşma kaydetmek için herhangi bir açık alacakta Kapat seçeneğini kullanın.",
+    "keywords": [
+      "bireysel borçlar",
+      "kapat",
+      "geri ödeme",
+      "mahsup"
+    ]
+  },
+  "contracts-notice-windows": {
+    "title": "Sözleşme fesih bildirim süresini asla kaçırmayın",
+    "body": "Sigorta poliçelerini, kira, fatura ve telekom sözleşmelerini açık ihbar süreleriyle takip edin. Tresorium, sessiz otomatik yenileme devreye girmeden önceki son iptal tarihini hesaplar.",
+    "keywords": [
+      "sözleşmeler",
+      "ihbar",
+      "son tarih",
+      "otomatik yenileme",
+      "sigorta"
+    ]
+  },
+  "contracts-expiring-signal": {
+    "title": "Sözleşme ihbar penceresi yaklaşıyor",
+    "body": "Otomatik yenilemeden önce pazarlık yapmak, sağlayıcı değiştirmek veya iptal etmek için zamanınız kalması adına yaklaşan ihbar tarihlerine sahip sözleşmeleri gözden geçirin.",
+    "keywords": [
+      "sözleşmeler",
+      "süresi doluyor",
+      "son tarih",
+      "yenileme"
+    ]
+  },
+  "inflation-l1-categories": {
+    "title": "Düzenli harcamalardan Seviye 1 kişisel enflasyon",
+    "body": "Seviye 1, düzenli kategorileriniz ve aboneliklerinizdeki gerçek yıllık harcama değişimini otomatik olarak karşılaştırarak fiyat etkilerini miktar değişimlerinden ayırır.",
+    "keywords": [
+      "enflasyon",
+      "kişisel enflasyon",
+      "yıllık",
+      "kategoriler",
+      "seviye 1"
+    ]
+  },
+  "inflation-l2-basket": {
+    "title": "Seviye 2 ürün sepeti ve gramaj küçültme takibi",
+    "body": "Seviye 2, onaylı fiş kalemlerinizden kesin birim fiyatları (kg, litre veya adet başına) takip eder ve aynı fiyata ambalaj boyutu küçüldüğünde gramaj küçültmeyi (shrinkflation) işaretler.",
+    "keywords": [
+      "enflasyon",
+      "sepet",
+      "gramaj küçültme",
+      "fiş kalemleri",
+      "seviye 2"
+    ]
+  },
+  "inflation-consent-signal": {
+    "title": "Seviye 2'yi açmak için özel sepet onayını verin",
+    "body": "Ürün sepetiniz kesinlikle yalnızca size özeldir. Fiş kalemlerini kişisel enflasyon sepetinizde normalleştirmeye başlamak için bu ekranda açık onay verin.",
+    "keywords": [
+      "enflasyon",
+      "onay",
+      "sepet",
+      "gizlilik"
+    ]
+  }
+}

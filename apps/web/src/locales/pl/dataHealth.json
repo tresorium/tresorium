@@ -1,0 +1,187 @@
+{
+  "dataHealth": {
+    "title": "Kondycja danych",
+    "description": "Ciągłość pokrycia wyciągami, zgodność sald, konflikty importu, niepełne dokumenty, pary przelewów, loty podatkowe i świeżość wycen.",
+    "emptyTitle": "Brak problemów z jakością danych",
+    "emptyDescription": "Wszystkie sprawdzone konta, wyciągi, dokumenty i notowania są spójne w wybranym okresie.",
+    "issueCount": "Pozycje do przeglądu: {{count}}",
+    "loadingTitle": "Sprawdzanie kondycji danych",
+    "loadingDescription": "Analiza pokrycia wyciągami, sald, importów, dokumentów i danych rynkowych.",
+    "errorTitle": "Nie udało się wczytać kondycji danych",
+    "errorDescription": "Sprawdź połączenie i odśwież diagnostykę.",
+    "disabledTitle": "Moduł kondycji danych jest wyłączony",
+    "disabledDescription": "Włącz moduł Kondycja danych w konfiguracji przestrzeni, aby kontrolować ciągłość wyciągów, zgodność sald i luki wycen.",
+    "enableModuleAction": "Otwórz ustawienia modułów",
+    "refresh": "Odśwież",
+    "openFullView": "Otwórz kondycję danych",
+    "noScoreNote": "Wyłącznie konkretne działania naprawcze — bez nieprzejrzystej oceny punktowej.",
+    "period": {
+      "from": "Od",
+      "to": "Do (wyłącznie)",
+      "range": "od {{from}} do {{to}}"
+    },
+    "summary": {
+      "coverageStatus": "Pokrycie wyciągami",
+      "continuityDate": "Ciągłość danych od",
+      "statementContinuity": "Wyciągi ciągłe od {{day}}",
+      "continuityUnknown": "Jeszcze nieustalona",
+      "affectedReports": "Raporty z wpływem",
+      "noAffectedReports": "Brak",
+      "openIssues": "Otwarte niezgodności",
+      "asOf": "Stan na dzień {{day}}"
+    },
+    "coverageStatus": {
+      "complete": "Kompletne",
+      "gapped": "Wykryto luki",
+      "unknown": "Nieznane"
+    },
+    "openingState": {
+      "known": "Znane saldo otwarcia",
+      "unknown": "Nieznane saldo otwarcia"
+    },
+    "categories": {
+      "all": "Wszystkie",
+      "statements": "Wyciągi",
+      "balances": "Salda",
+      "imports": "Importy",
+      "documents": "Dokumenty",
+      "transfers": "Przelewy",
+      "lots": "Loty i koszty nabycia",
+      "market": "Rynek i kursy",
+      "modules": "Moduły"
+    },
+    "severity": {
+      "error": "Wymaga działania",
+      "warning": "Ostrzeżenie",
+      "info": "Informacja"
+    },
+    "reports": {
+      "accounts": "Konta",
+      "cashflow": "Przepływy",
+      "budgets": "Budżety",
+      "documents": "Dokumenty",
+      "net_worth": "Majątek netto",
+      "tax_pit38": "PIT-38"
+    },
+    "table": {
+      "coverageTitle": "Pokrycie wyciągami według konta",
+      "coverageDescription": "Potwierdzone zatwierdzone zakresy wyciągów są scalane automatycznie. Cofnięte paczki są wykluczane.",
+      "noAccounts": "Brak aktywnych kont w tym widoku.",
+      "account": "Konto",
+      "status": "Pokrycie",
+      "opening": "Saldo otwarcia",
+      "ranges": "Potwierdzone zakresy",
+      "gaps": "Luki",
+      "completeSince": "Ciągłość od",
+      "actions": "Akcja",
+      "noRanges": "Nie zadeklarowano",
+      "noGaps": "Brak",
+      "importAction": "Importuj wyciąg",
+      "accountAction": "Otwórz konto",
+      "issuesTitle": "Wykryte niezgodności",
+      "issuesDescription": "Każda pozycja prowadzi bezpośrednio do dozwolonego ekranu naprawy.",
+      "finding": "Zdarzenie",
+      "periodCol": "Okres",
+      "reportsCol": "Wpływ na raporty",
+      "fixAction": "Sprawdź i napraw",
+      "openSettings": "Otwórz ustawienia modułu",
+      "marketGapsGroupTitle": "{{count}} braków wycen rynkowych",
+      "marketGapsGroupDesc": "Zgrupowano brakujące lub nieaktualne wyceny, aby krytyczne błędy księgi były widoczne na górze.",
+      "expandGroup": "Rozwiń listę",
+      "collapseGroup": "Zwiń",
+      "fixValuations": "Uzupełnij wyceny"
+    },
+    "issues": {
+      "STATEMENT_GAP": {
+        "title": "Brakujący okres wyciągu",
+        "detail": "Luka między potwierdzonymi wyciągami ({{from}} – {{to}}) dla konta w walucie {{currency}}."
+      },
+      "STATEMENT_COVERAGE_UNKNOWN": {
+        "title": "Niepotwierdzony zakres wyciągów",
+        "detail": "Konto ma aktywność bez potwierdzonego okresu wyciągu. Luki nigdy nie są zgadywane na podstawie ciszy zakupowej."
+      },
+      "BALANCE_UNRECONCILED": {
+        "title": "Saldo końcowe niezgodne z wyciągiem",
+        "detail": "Na dzień {{asOfDay}} saldo w księdze różni się od potwierdzonego salda EOD (różnica {{delta}} {{currency}})."
+      },
+      "OPENING_BALANCE_UNKNOWN": {
+        "title": "Nieznane saldo otwarcia",
+        "detail": "Ustaw znane saldo otwarcia (od {{day}}), aby umożliwić pełne uzgodnienie sald i majątku netto."
+      },
+      "IMPORT_PARTIAL_ROLLBACK": {
+        "title": "Częściowo cofnięta paczka importu",
+        "detail": "Paczka ma cofnięte pozycje ({{reversedCount}}) oraz zablokowane ({{blockedCount}}); jej pokrycie wyciągami zostało unieważnione."
+      },
+      "IMPORT_CONFLICT": {
+        "title": "Nierozwiązany konflikt importu",
+        "detail": "Wykryto {{count}} wiersz(y) w stanie konfliktu podczas uzgadniania importu."
+      },
+      "IMPORT_CONFIRMATION_CONFLICT": {
+        "title": "Rozbieżne potwierdzenia księgowania",
+        "detail": "Transakcja posiada {{count}} rozbieżne potwierdzenia z {{sources}} źródeł."
+      },
+      "DOCUMENT_INCOMPLETE": {
+        "title": "Niepełny lub niepowiązany dokument",
+        "detail": "Dokument ({{docType}}) nie ma kompletu wymaganych danych lub powiązania z transakcją."
+      },
+      "TRANSFER_PROPOSAL_PENDING": {
+        "title": "Oczekująca propozycja pary przelewów",
+        "detail": "Sprawdź i zatwierdź lub odrzuć proponowaną parę przelewu wewnętrznego."
+      },
+      "TRANSFER_PAIR_INCONSISTENT": {
+        "title": "Niespójna para przelewów",
+        "detail": "Powiązane strony przelewu zawierają niezgodność ({{reason}})."
+      },
+      "LOT_FX_PENDING": {
+        "title": "Oczekujący kurs walutowy dla lotu podatkowego",
+        "detail": "Brak oficjalnego przeliczenia FX dla {{symbol}} ({{currency}}) blokuje pełny wynik podatkowy i koszt nabycia."
+      },
+      "COST_BASIS_GAP": {
+        "title": "Brakująca podstawa nabycia",
+        "detail": "Historia nabycia lub koszt zakupu dla {{symbol}} jest niepełna ({{reason}})."
+      },
+      "MARKET_GAP": {
+        "title": "Brakujący kurs rynkowy lub walutowy",
+        "detail": "Źródło {{source}} zgłosiło lukę ({{status}}) dla {{instrument}}."
+      },
+      "BYOK_MARKET_GAP": {
+        "title": "Brakujący kurs z dostawcy BYOK",
+        "detail": "Dostawca BYOK {{source}} zgłosił status {{status}} dla {{instrument}}."
+      },
+      "VALUATION_STALE": {
+        "title": "Nieaktualna wycena względem sesji giełdowej",
+        "detail": "Ostatnia wycena ({{lastDay}}) poprzedza oczekiwaną sesję giełdową ({{expectedDay}})."
+      },
+      "VALUATION_GAP": {
+        "title": "Luka wyceny w przebiegu majątku netto",
+        "detail": "Brakujące dane {{gapKind}} dla {{instrument}} (liczba dni: {{daysAffected}})."
+      },
+      "SOURCE_MODULE_DISABLED": {
+        "title": "Dodatkowa diagnostyka w wyłączonym module",
+        "detail": "Włącz moduł w ustawieniach przestrzeni, aby przeglądać i rozwiązywać niezgodności z tego źródła."
+      }
+    },
+    "inline": {
+      "cleanTitle": "Kondycja danych jest spójna",
+      "cleanContinuity": "Ciągłość od {{day}}",
+      "issuesTitle": "Niezgodności danych: {{count}}",
+      "unknownCoverage": "Pokrycie wyciągami nie zostało jeszcze potwierdzone",
+      "firstAction": "Napraw pierwszą niezgodność"
+    },
+    "statementPeriod": {
+      "toggleLabel": "Potwierdź okres pokrycia wyciągu",
+      "toggleHint": "Tylko potwierdzone okresy służą do wykrywania luk i uzgadniania salda końcowego. Pliki CSV nigdy nie zatwierdzają dat automatycznie.",
+      "suggestedBadge": "Zasugerowano z nagłówka wyciągu",
+      "fromDayLabel": "Data początku wyciągu",
+      "toDayLabel": "Data końca wyciągu",
+      "closingBalanceLabel": "Saldo końcowe z wyciągu (opcjonalnie)",
+      "closingBalancePlaceholder": "np. 1250,00",
+      "confirmedSummary": "Potwierdzone pokrycie wyciągu: {{fromDay}} – {{toDay}}"
+    },
+    "topAction": {
+      "badge": "Priorytetowa naprawa"
+    },
+    "emptyFilteredTitle": "Brak problemów w tej kategorii",
+    "emptyFilteredDescription": "Przełącz filtr na „Wszystkie”, aby zobaczyć pozostałe elementy do sprawdzenia."
+  }
+}

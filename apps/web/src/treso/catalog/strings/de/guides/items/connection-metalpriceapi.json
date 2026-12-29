@@ -1,0 +1,39 @@
+{
+  "title": "MetalpriceAPI",
+  "badge": "Freikontingent oder Bezahltarif",
+  "summary": "Globale Spotkurse für Silber (XAG), Platin (XPT), Palladium (XPD) und Gold je Feinunze.",
+  "steps": {
+    "check_free_nbp": {
+      "title": "MetalpriceAPI-Konto erstellen",
+      "body": "Registriere dich, wenn du automatische Kurse für Silber, Platin, Palladium oder Gold in USD/EUR je Feinunze möchtest."
+    },
+    "copy_key": {
+      "title": "API-Schlüssel aus dem Dashboard kopieren",
+      "body": "Nach dem Anmelden findest du deinen API-Schlüssel direkt im Haupt-Dashboard von MetalpriceAPI."
+    },
+    "test_units": {
+      "title": "In Tresorium einfügen, testen und versiegeln",
+      "body": "Füge den Schlüssel in die MetalpriceAPI-Karte ein, teste die Verbindung und sichere ihn im Tresor."
+    }
+  },
+  "copyBoxes": {
+    "metalpriceapi_checklist": {
+      "label": "Preiseinheiten für Edelmetalle",
+      "content": "• NBP-Gold (kostenlos): PLN pro 1 Gramm\n• MetalpriceAPI: USD / EUR pro Feinunze (31,1035 g)\n• Manuelle Preise und CSV funktionieren jederzeit ohne Schlüssel"
+    }
+  },
+  "externalLinks": {
+    "signup": "Bei MetalpriceAPI registrieren"
+  },
+  "caveat": "Der offizielle NBP-Goldpreis (PLN/g) funktioniert bereits völlig ohne Schlüssel. MetalpriceAPI ist optional für Silber, Platin, Palladium oder USD/EUR-Feinunzenkurse.",
+  "primaryCtaLabel": "Zum Schlüsselformular",
+  "keywords": [
+    "metalpriceapi",
+    "edelmetalle",
+    "gold",
+    "silber",
+    "platin",
+    "feinunze",
+    "nbp"
+  ]
+}

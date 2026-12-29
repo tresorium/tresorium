@@ -1,0 +1,78 @@
+{
+  "title": "Telefonos Beérkező automatizálás",
+  "badge": "Helyi, AI nélkül · Csak alias + token",
+  "summary": "Továbbítsd az Android vagy iOS fizetési értesítéseidet közvetlenül a Tresorium Beérkező jóváhagyási sorába. A bejövő események a jóváhagyásodra várnak, mielőtt bekerülnének a főkönyvbe.",
+  "steps": {
+    "enable_module": {
+      "title": "Ellenőrizd, hogy a Beérkező modul be van-e kapcsolva",
+      "body": "Nézd meg a Munkaterület beállításaiban, hogy a Pénzügyi beérkező modul aktív-e a cél munkaterületen."
+    },
+    "create_alias": {
+      "title": "Hozz létre számlaaliast a Biztonság képernyőn",
+      "body": "A Biztonság képernyőn adj hozzá egy rövid, emberi nevet (pl. sajat-kartya) egy számlához kapcsolva — így a telefonod soha nem küld nyers IBAN-számot vagy belső azonosítót."
+    },
+    "create_token": {
+      "title": "Generálj korlátozott jogosultságú eszköztokent",
+      "body": "Hozz létre egy külön, szigorúan a Beérkező írására korlátozott személyes hozzáférési tokent (PAT), és másold be egyszer közvetlenül a telefonos automatizáló alkalmazásodba."
+    },
+    "configure_device": {
+      "title": "Állítsd be a HTTP POST kérést a telefonodon",
+      "body": "Használd az alábbi fejléc- és JSON-törzssablonokat (eseményenként egyedi idempotenciakulccsal), és válaszd ki az automatizáló alkalmazásod változatát."
+    },
+    "test_event": {
+      "title": "Küldj teszteseményt és hagyd jóvá a Beérkezőben",
+      "body": "Küldj egy kis tesztértesítést, nyisd meg a Pénzügyi beérkezőt a Tresoriumban, és hagyd jóvá vagy vesd el — az azonos idempotenciakulcsú újrapróbálkozások biztonságosan kiszűrődnek."
+    }
+  },
+  "copyBoxes": {
+    "inbox_json_template": {
+      "label": "JSON törzssablon (titkok nélkül)",
+      "hint": "A negatív legkisebb pénzegység kiadást jelöl (pl. -4299 = -42,99). Cseréld le az accountAlias értékét a Biztonság képernyőn létrehozott aliasra."
+    },
+    "inbox_headers_template": {
+      "label": "HTTP fejlécsablon",
+      "hint": "A <device-inbox-token> értéket kizárólag a telefonos alkalmazáson belül cseréld le a PAT-tokenedre — soha ne illessz be éles tokent jegyzetekbe vagy csevegésbe."
+    }
+  },
+  "variants": {
+    "macrodroid": {
+      "label": "MacroDroid (Android)",
+      "body": "Eseményindító: Értesítés érkezett a banki alkalmazásból. Művelet: HTTP kérés (POST) application/json típussal, Authorization Bearer fejléccel és időbélyegből + összegből képzett Idempotency-Key értékkel."
+    },
+    "tasker": {
+      "label": "Tasker (Android)",
+      "body": "Profil: Event → UI → Notification (banki alkalmazás). Feladat: HTTP Request POST a fenti JSON-törzzsel, helyi változókat használva az összeghez és a kereskedőhöz."
+    },
+    "apple_shortcuts": {
+      "label": "Apple Shortcuts (iOS)",
+      "body": "Automatizálás: Apple Pay tranzakció (Tárca). Művelet: Get Contents of URL POST metódussal, Authorization és Idempotency-Key fejlécekkel, átadva a tranzakció összegét és kereskedőjét."
+    },
+    "custom": {
+      "label": "Egyéni szkript / webhook",
+      "body": "Küldj HTTPS POST kérést a Tresorium példányod /api/v1/inbox végpontjára egyedi Idempotency-Key fejléccel, hogy a hálózati újrapróbálkozások soha ne hozzanak létre duplikátumot."
+    }
+  },
+  "conditionalWarnings": {
+    "no_sensitive_payload": {
+      "title": "Soha ne küldj teljes kártyaszámot vagy SMS-kódot",
+      "body": "A JSON-törzsben csak az összeget, pénznemet, időbélyeget, kereskedőt és aliast küldd el. A kártyaszámok (PAN), CVV/CVC és egyszeri biztonsági kódok szigorúan tiltottak."
+    },
+    "no_aliases": {
+      "title": "Még nincs beállítva számlaalias",
+      "body": "A Biztonság képernyőn még nem hoztál létre beérkező aliast. Adj hozzá legalább egy aliast, mielőtt eseményeket küldesz a telefonodról."
+    }
+  },
+  "caveat": "Minden beérkező esemény először ellenőrzésre kerül — a Tresorium soha nem könyvel külső értesítéseket jóváhagyásod vagy kifejezett szabály nélkül.",
+  "primaryCtaLabel": "Ugrás az aliasokhoz a Biztonságnál",
+  "keywords": [
+    "beérkező",
+    "macrodroid",
+    "tasker",
+    "apple shortcuts",
+    "parancsok",
+    "alias",
+    "telefon",
+    "automatizálás",
+    "token"
+  ]
+}

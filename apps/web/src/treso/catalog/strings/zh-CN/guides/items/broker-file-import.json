@@ -1,0 +1,54 @@
+{
+  "title": "券商交易历史导入（纯文件策略）",
+  "badge": "仅限 CSV/XLSX 文件 · 零券商 API 密钥",
+  "summary": "无需提供任何券商密码或 API 密钥，直接通过券商导出的对账单文件导入股票交易、分红与资金流水。",
+  "steps": {
+    "choose_portfolio": {
+      "title": "选择目标投资组合与范围",
+      "body": "上传前请先选准目标组合，避免应税券商账户与免税养老账户混在一起。"
+    },
+    "upload_file": {
+      "title": "从券商导出对账单并上传",
+      "body": "直接从券商后台（如 IBKR、XTB、Trading 212）导出 CSV 或 XLSX 格式的交易记录，拖入 Tresorium 即可。"
+    },
+    "resolve_instruments": {
+      "title": "确认匹配标的（ISIN、代码、MIC）",
+      "body": "核实每只证券的交易所 MIC 与挂牌币种，确保估值和税务批次计算准确。"
+    },
+    "check_cash_fees": {
+      "title": "核对佣金、股息与预扣税",
+      "body": "提交前检查手续费、货币兑换和股息 WHT 是否准确。"
+    },
+    "verify_lots": {
+      "title": "提交并核对当前持仓",
+      "body": "将“持仓”标签页中的最终股数与券商报告核对 — 重叠时间段的重复导入会自动安全跳过。"
+    }
+  },
+  "copyBoxes": {
+    "broker_checklist": {
+      "label": "券商文件导入核查清单",
+      "content": "1. 选对目标组合（应税账户 vs 养老账户）\n2. 直接从券商后台导出 CSV/XLSX 对账单\n3. 核实 ISIN、MIC 与挂牌币种\n4. 最终持仓数量与券商报告一致"
+    }
+  },
+  "conditionalWarnings": {
+    "file_only_policy": {
+      "title": "有意坚持纯文件策略（不收券商 API 密钥）",
+      "body": "Tresorium 刻意绝不索取券商 API 密钥、Flex 密钥或交易登录凭据。纯文件导入从根源上消除了凭据泄露风险。"
+    }
+  },
+  "caveat": "文件导入可安全重复执行 — 请永远不要向外泄露券商密码或交易 API 令牌。",
+  "primaryCtaLabel": "跳转到券商文件导入",
+  "keywords": [
+    "券商",
+    "导入",
+    "文件",
+    "csv",
+    "xlsx",
+    "ibkr",
+    "xtb",
+    "trading212",
+    "isin",
+    "mic",
+    "组合"
+  ]
+}

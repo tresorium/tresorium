@@ -1,0 +1,40 @@
+{
+  "title": "CoinGecko (Crypto market quotes)",
+  "badge": "Free Demo plan on signup or Pro",
+  "summary": "Refresh crypto prices automatically with your own BYOK key — without a key you can still update prices manually or via CSV in Batch valuations.",
+  "steps": {
+    "open_dashboard": {
+      "title": "Open CoinGecko Developer Dashboard",
+      "body": "Sign in to CoinGecko and choose either the free Demo API plan or a paid Pro plan."
+    },
+    "generate_key": {
+      "title": "Generate a new API key",
+      "body": "Open the API Keys tab, create a new key, and copy it directly into Tresorium."
+    },
+    "select_tier_test": {
+      "title": "Match Demo or Pro tier and test",
+      "body": "Select the tier matching your CoinGecko plan, run the connection test, and seal the key in your workspace vault."
+    }
+  },
+  "copyBoxes": {
+    "coingecko_checklist": {
+      "label": "Quick pre-test check",
+      "content": "• Match plan tier: Demo API vs Pro API\n• Ensure no leading/trailing spaces when pasting\n• Manual Batch valuations and CSV always work without any key"
+    }
+  },
+  "externalLinks": {
+    "signup": "Open CoinGecko Developer Dashboard"
+  },
+  "caveat": "Your API key is sealed in your workspace vault and used only for public price quotes — never for exchange or wallet access.",
+  "primaryCtaLabel": "Jump to CoinGecko form",
+  "keywords": [
+    "coingecko",
+    "crypto",
+    "bitcoin",
+    "eth",
+    "api",
+    "key",
+    "demo",
+    "pro"
+  ]
+}

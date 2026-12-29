@@ -1,0 +1,187 @@
+{
+  "dataHealth": {
+    "title": "Datahälsa",
+    "description": "Kontinuitet i utdragstäckning, avstämda saldon, importkonflikter, ofullständiga dokument, överföringspar, poster och värderingsaktualitet.",
+    "emptyTitle": "Inga datahälsoproblem",
+    "emptyDescription": "Alla kontrollerade konton, utdrag, dokument och marknadsdata ser konsekventa ut för den valda perioden.",
+    "issueCount": "{{count}} punkt(er) att granska",
+    "loadingTitle": "Kontrollerar datahälsa",
+    "loadingDescription": "Utvärderar utdragstäckning, saldon, importer, dokument och marknadsdata.",
+    "errorTitle": "Det gick inte att läsa in datahälsa",
+    "errorDescription": "Kontrollera din anslutning och försök uppdatera diagnostiken.",
+    "disabledTitle": "Modulen Datahälsa är avstängd",
+    "disabledDescription": "Aktivera modulen Datahälsa under Konfigurera arbetsyta för att följa utdragstäckning, saldoavstämning och värderingsluckor.",
+    "enableModuleAction": "Öppna arbetsytans inställningar",
+    "refresh": "Uppdatera",
+    "openFullView": "Öppna datahälsa",
+    "noScoreNote": "Endast åtgärdsbar diagnostik — inga ogenomskinliga sifferbetyg.",
+    "period": {
+      "from": "Från",
+      "to": "Till (exklusive)",
+      "range": "{{from}} till {{to}}"
+    },
+    "summary": {
+      "coverageStatus": "Utdragstäckning",
+      "continuityDate": "Sammanhängande data sedan",
+      "statementContinuity": "Sammanhängande utdrag sedan {{day}}",
+      "continuityUnknown": "Ej fastställd ännu",
+      "affectedReports": "Berörda rapporter",
+      "noAffectedReports": "Inga",
+      "openIssues": "Öppna fynd",
+      "asOf": "Kontrollerat per {{day}}"
+    },
+    "coverageStatus": {
+      "complete": "Komplett",
+      "gapped": "Luckor upptäckta",
+      "unknown": "Okänd"
+    },
+    "openingState": {
+      "known": "Känt ingående saldo",
+      "unknown": "Okänt ingående saldo"
+    },
+    "categories": {
+      "all": "Alla",
+      "statements": "Kontoutdrag",
+      "balances": "Saldon",
+      "imports": "Importer",
+      "documents": "Dokument",
+      "transfers": "Överföringar",
+      "lots": "Poster & anskaffning",
+      "market": "Marknad & kurser",
+      "modules": "Moduler"
+    },
+    "severity": {
+      "error": "Åtgärd krävs",
+      "warning": "Varning",
+      "info": "Notis"
+    },
+    "reports": {
+      "accounts": "Konton",
+      "cashflow": "Kassaflöde",
+      "budgets": "Budgetar",
+      "documents": "Dokument",
+      "net_worth": "Nettoförmögenhet",
+      "tax_pit38": "PIT-38"
+    },
+    "table": {
+      "coverageTitle": "Kontons utdragstäckning",
+      "coverageDescription": "Bekräftade bokförda utdragsintervall slås samman automatiskt. Återställda omgångar exkluderas.",
+      "noAccounts": "Inga aktiva konton i den här vyn.",
+      "account": "Konto",
+      "status": "Täckning",
+      "opening": "Ingående saldo",
+      "ranges": "Bekräftade intervall",
+      "gaps": "Luckor",
+      "completeSince": "Sammanhängande sedan",
+      "actions": "Åtgärd",
+      "noRanges": "Ej deklarerad",
+      "noGaps": "Inga",
+      "importAction": "Importera utdrag",
+      "accountAction": "Öppna konto",
+      "issuesTitle": "Åtgärdsbara fynd",
+      "issuesDescription": "Varje fynd länkar direkt till rätt vy där det kan åtgärdas.",
+      "finding": "Fynd",
+      "periodCol": "Period",
+      "reportsCol": "Berörda rapporter",
+      "fixAction": "Granska & åtgärda",
+      "openSettings": "Öppna modulinställningar",
+      "marketGapsGroupTitle": "{{count}} saknade marknadsvärderingar",
+      "marketGapsGroupDesc": "Saknade kurser grupperade så att kritiska bokföringsfel syns först.",
+      "expandGroup": "Visa lista",
+      "collapseGroup": "Fäll ihop",
+      "fixValuations": "Uppdatera värderingar"
+    },
+    "issues": {
+      "STATEMENT_GAP": {
+        "title": "Saknad kontoutdragsperiod",
+        "detail": "Lucka mellan bekräftade kontoutdrag ({{from}} till {{to}}) för konto i {{currency}}."
+      },
+      "STATEMENT_COVERAGE_UNKNOWN": {
+        "title": "Kontoutdragsperiod ej bekräftad",
+        "detail": "Kontot har aktivitet utan något bekräftat utdragsintervall. Luckor gissas aldrig utifrån frånvaro av utgifter."
+      },
+      "BALANCE_UNRECONCILED": {
+        "title": "Utgående saldo matchar inte kontoutdraget",
+        "detail": "Per {{asOfDay}} avviker huvudbokssaldot från bekräftat dagsavslutssaldo i utdraget (differens {{delta}} {{currency}})."
+      },
+      "OPENING_BALANCE_UNKNOWN": {
+        "title": "Ingående saldo är okänt",
+        "detail": "Ange ett känt ingående saldo (sedan {{day}}) så att löpande saldon och nettoförmögenhet kan verifieras."
+      },
+      "IMPORT_PARTIAL_ROLLBACK": {
+        "title": "Delvis återställd importomgång",
+        "detail": "Omgången hade {{reversedCount}} återställda och {{blockedCount}} låsta post(er); dess utdragstäckning har ogiltigförklarats."
+      },
+      "IMPORT_CONFLICT": {
+        "title": "Olöst importkonflikt",
+        "detail": "{{count}} konfliktrad(er) upptäcktes vid importavstämning."
+      },
+      "IMPORT_CONFIRMATION_CONFLICT": {
+        "title": "Motstridiga bokföringsbekräftelser",
+        "detail": "Transaktionen har {{count}} motstridiga bekräftelseposter över {{sources}} källa(or)."
+      },
+      "DOCUMENT_INCOMPLETE": {
+        "title": "Ofullständigt eller okopplat dokument",
+        "detail": "Dokument ({{docType}}) saknar obligatorisk metadata eller en kopplad transaktion."
+      },
+      "TRANSFER_PROPOSAL_PENDING": {
+        "title": "Väntande förslag på överföringspar",
+        "detail": "Granska och bekräfta eller avvisa det föreslagna interna överföringsparet."
+      },
+      "TRANSFER_PAIR_INCONSISTENT": {
+        "title": "Inkonsekvent överföringspar",
+        "detail": "De kopplade delarna i överföringsparet har en avvikelse ({{reason}})."
+      },
+      "LOT_FX_PENDING": {
+        "title": "Väntande FX-kurs på skattepost",
+        "detail": "Saknad officiell FX-omräkning för {{symbol}} ({{currency}}) blockerar komplett skatte- och anskaffningsunderlag."
+      },
+      "COST_BASIS_GAP": {
+        "title": "Saknat anskaffningsvärde",
+        "detail": "Anskaffningshistorik eller omkostnadsbelopp är ofullständigt för {{symbol}} ({{reason}})."
+      },
+      "MARKET_GAP": {
+        "title": "Saknad marknads- eller FX-kurs",
+        "detail": "Kurslucka rapporterad av {{source}} ({{status}}) för {{instrument}}."
+      },
+      "BYOK_MARKET_GAP": {
+        "title": "Saknad BYOK-marknadskurs",
+        "detail": "BYOK-kursleverantören {{source}} rapporterade {{status}} för {{instrument}}."
+      },
+      "VALUATION_STALE": {
+        "title": "Inaktuell värdering i förhållande till handelsdag",
+        "detail": "Senaste värdering ({{lastDay}}) ligger före förväntad handelsdag ({{expectedDay}})."
+      },
+      "VALUATION_GAP": {
+        "title": "Värderingslucka i nettoförmögenhetskörning",
+        "detail": "Saknar {{gapKind}}-prissättning för {{instrument}} ({{daysAffected}} dag(ar))."
+      },
+      "SOURCE_MODULE_DISABLED": {
+        "title": "Ytterligare diagnostik i inaktiverad modul",
+        "detail": "Aktivera modulen i arbetsytans inställningar för att granska och åtgärda fynd från den här källan."
+      }
+    },
+    "inline": {
+      "cleanTitle": "Datahälsan ser komplett ut",
+      "cleanContinuity": "Sammanhängande sedan {{day}}",
+      "issuesTitle": "{{count}} datahälsofynd",
+      "unknownCoverage": "Utdragstäckning ännu ej bekräftad",
+      "firstAction": "Åtgärda främsta fynd"
+    },
+    "statementPeriod": {
+      "toggleLabel": "Bekräfta täckningsperiod för kontoutdrag",
+      "toggleHint": "Endast bekräftade perioder används för att upptäcka utdragsluckor och stämma av utgående saldon. CSV-filer bekräftar aldrig datum automatiskt.",
+      "suggestedBadge": "Föreslagen från utdragshuvud",
+      "fromDayLabel": "Utdragets startdatum",
+      "toDayLabel": "Utdragets slutdatum",
+      "closingBalanceLabel": "Utdragets utgående saldo (valfritt)",
+      "closingBalancePlaceholder": "t.ex. 1250.00",
+      "confirmedSummary": "Bekräftad utdragstäckning: {{fromDay}} – {{toDay}}"
+    },
+    "topAction": {
+      "badge": "Prioriterad åtgärd"
+    },
+    "emptyFilteredTitle": "No issues in this category",
+    "emptyFilteredDescription": "Switch back to all categories to review the remaining items."
+  }
+}

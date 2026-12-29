@@ -1,0 +1,56 @@
+{
+  "title": "Importação segura de extratos CSV",
+  "badge": "Local sem IA · Prévia antes de salvar",
+  "summary": "Importe transações bancárias sem risco de duplicidade. O Tresorium monta primeiro uma prévia completa, valida datas e valores e destaca conflitos antes que qualquer dado entre no livro-razão.",
+  "steps": {
+    "select_file": {
+      "title": "Escolha a conta de destino e o arquivo CSV",
+      "body": "Selecione exatamente uma conta no escopo escolhido (Meu ou Nosso) e envie o extrato CSV exportado do seu banco (UTF-8 ou Windows-1250)."
+    },
+    "mapping": {
+      "title": "Confira o mapeamento de colunas e o separador",
+      "body": "Confirme que as colunas de data, valor, moeda e favorecido correspondem ao formato do seu extrato. Veja o modelo mínimo abaixo."
+    },
+    "preview": {
+      "title": "Execute a prévia de importação",
+      "body": "Clique em Prévia — nada é gravado no razão ainda. Revise as linhas novas, possíveis duplicidades e eventuais linhas com erros de formatação."
+    },
+    "conflicts": {
+      "title": "Resolva conflitos e linhas inválidas",
+      "body": "Para cada duplicidade sinalizada, escolha Ignorar ou Importar mesmo assim. Corrija datas ou valores inválidos no arquivo ou deixe as linhas inválidas excluídas."
+    },
+    "verify": {
+      "title": "Confirme o lote e verifique o saldo",
+      "body": "Após confirmar, compare o saldo resultante com o extrato do banco. Se faltar histórico anterior, defina um saldo inicial na tela Contas."
+    }
+  },
+  "copyBoxes": {
+    "csv_sample": {
+      "label": "Modelo mínimo de arquivo CSV",
+      "hint": "Use este cabeçalho se preparar uma planilha personalizada antes do envio.",
+      "content": "date,amount,currency,payee,title\n2026-12-10,-42.50,PLN,Padaria,Pão\n2026-12-11,4500.00,PLN,Empregador,Salário"
+    }
+  },
+  "conditionalWarnings": {
+    "conflicts": {
+      "title": "Possíveis duplicidades detectadas na prévia",
+      "body": "Algumas linhas coincidem com transações já presentes no seu livro-razão. Revise os conflitos antes de confirmar para não contar despesas em dobro."
+    },
+    "invalid_rows": {
+      "title": "Algumas linhas contêm erros de formatação",
+      "body": "Confira separadores decimais, datas no formato AAAA-MM-DD e moedas nas linhas destacadas — registros inválidos nunca são importados silenciosamente."
+    }
+  },
+  "caveat": "A importação CSV nunca altera transações existentes sem sua aprovação e grava sempre dentro do escopo da conta selecionada.",
+  "primaryCtaLabel": "Ir para prévia de importação",
+  "keywords": [
+    "csv",
+    "importar",
+    "extrato",
+    "banco",
+    "duplicidades",
+    "conflitos",
+    "mapeamento",
+    "colunas"
+  ]
+}

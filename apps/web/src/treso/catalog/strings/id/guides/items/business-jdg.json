@@ -1,0 +1,60 @@
+{
+  "title": "Usaha Perorangan (JDG): ZUS, PIT, VAT & Biaya",
+  "badge": "Ruang kerja bisnis terpisah",
+  "summary": "Jaga batas tegas antara total kas bisnis dan dana yang benar-benar tersedia setelah menyisihkan cadangan bulanan ZUS, PIT, dan VAT.",
+  "steps": {
+    "workspace_month": {
+      "title": "Pastikan Anda berada di ruang kerja Bisnis",
+      "body": "Alat bisnis hanya berjalan di dalam ruang kerja Bisnis khusus agar faktur dan cadangan pajak tetap terpisah dari anggaran rumah tangga."
+    },
+    "profile_or_manual": {
+      "title": "Atur profil pajak atau cadangan manual",
+      "body": "Tetapkan bentuk pajak, status VAT, dan bawaan iuran sosial di Profil — atau masukkan target cadangan bulanan secara manual."
+    },
+    "invoices_costs": {
+      "title": "Catat faktur penjualan dan konfirmasi biaya pembelian",
+      "body": "Lampirkan faktur pembelian di tab Biaya lalu tandai terkonfirmasi — draf yang belum dikonfirmasi ditampilkan secara terpisah."
+    },
+    "check_reserves": {
+      "title": "Tinjau kas bebas setelah cadangan pajak",
+      "body": "Tampilan Cadangan mengurangi kewajiban ZUS, PIT, dan VAT yang belum dibayar dari kas bisnis sehingga Anda melihat dana yang aman digunakan."
+    },
+    "record_payment": {
+      "title": "Tandai pembayaran pajak lunas dan ekspor untuk akuntan",
+      "body": "Setelah transfer dikirim, tandai cadangan sudah dibayar lalu buat bundel bulanan di tab Paket akuntan."
+    }
+  },
+  "copyBoxes": {
+    "jdg_checklist": {
+      "label": "Ritme bisnis bulanan",
+      "content": "1. Catat seluruh faktur pendapatan dan pembelian bulanan\n2. Konfirmasi faktur di tab Biaya\n3. Periksa cadangan ZUS / PIT / VAT dan kas bebas\n4. Tandai transfer kewajiban yang sudah dibayar\n5. Ekspor Paket akuntan"
+    }
+  },
+  "conditionalWarnings": {
+    "workspace_required": {
+      "title": "Memerlukan ruang kerja Bisnis terpisah",
+      "body": "Anda saat ini berada di ruang kerja pribadi atau rumah tangga. Beralih ke atau buat ruang kerja Bisnis untuk memakai alat usaha perorangan."
+    },
+    "unpaid_reserves": {
+      "title": "Ada cadangan ZUS / PIT / VAT yang belum dibayar",
+      "body": "Biarkan dana cadangan pajak tetap terpisah sebelum mentransfer kelebihan laba ke rekening pribadi Anda."
+    },
+    "unconfirmed_invoices": {
+      "title": "Sebagian faktur menunggu konfirmasi",
+      "body": "Konfirmasi faktur pembelian yang masih tertunda di tab Biaya sebelum membuat bundel akuntan bulanan."
+    }
+  },
+  "caveat": "Estimasi cadangan membantu menjaga arus kas — pelaporan pajak resmi harus selalu dikonfirmasi bersama akuntan Anda.",
+  "primaryCtaLabel": "Ke cadangan bisnis",
+  "keywords": [
+    "bisnis",
+    "jdg",
+    "zus",
+    "pit",
+    "vat",
+    "cadangan",
+    "biaya",
+    "faktur",
+    "arus kas"
+  ]
+}

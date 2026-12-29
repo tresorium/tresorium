@@ -1,0 +1,52 @@
+{
+  "title": "회계사 패키지: 일반 ZIP vs 암호화 .zip.age",
+  "badge": "재인증 필수 · 안전한 전달",
+  "summary": "월간 인보이스와 CSV/PDF 요약이 담긴 전체 묶음을 내보내고, 일반 ZIP과 종단간 암호화 .zip.age 중 상황에 맞게 선택하세요.",
+  "steps": {
+    "select_period": {
+      "title": "청구 월 또는 분기 선택",
+      "body": "전달할 정확한 회계 기간을 선택하면 Tresorium이 해당 인보이스와 요약 원장을 자동으로 수집합니다."
+    },
+    "verify_invoices": {
+      "title": "인보이스 완전성 및 합계 확인",
+      "body": "선택한 기간의 모든 매출·매입 인보이스가 정확한 날짜와 금액으로 첨부되었는지 점검하세요."
+    },
+    "choose_encryption": {
+      "title": "일반 ZIP 또는 암호화 .zip.age 선택",
+      "body": "이메일이나 메신저로 보낼 때는 세무사·회계사의 age 공개 키로 암호화하는 .zip.age를 선택하세요. 일반 ZIP은 암호화된 회계 포털에 직접 업로드할 때만 사용하세요."
+    },
+    "reauthenticate": {
+      "title": "다운로드 전 재인증 완료",
+      "body": "잠금 해제된 세션에서 사업 문서를 보호하기 위해 패키지를 생성하려면 비밀번호 또는 Passkeys 재확인이 필요합니다."
+    },
+    "deliver_safely": {
+      "title": "안전한 경로로 전달",
+      "body": "다운로드한 아카이브를 회계사에게 전달하고, 키나 비밀번호는 파일과 같은 메시지로 절대 함께 보내지 마세요."
+    }
+  },
+  "copyBoxes": {
+    "accountant_checklist": {
+      "label": "ZIP vs .zip.age 비교",
+      "content": "• ZIP — 회계사의 HTTPS 포털에 직접 업로드할 때만 사용\n• .zip.age — 수신자의 age 공개 키로 종단간 암호화 (일반 이메일 전송에도 안전)"
+    }
+  },
+  "conditionalWarnings": {
+    "zip_vs_age": {
+      "title": "ZIP과 암호화 .zip.age 선택 기준",
+      "body": "일반 ZIP은 암호화되지 않으므로 신뢰할 수 있는 HTTPS 회계 포털에 직접 올릴 때만 사용하세요. 이메일 첨부에는 회계사의 age 공개 키로 암호화된 .zip.age를 선택하세요."
+    }
+  },
+  "caveat": "패키지는 현재 비즈니스 워크스페이스 기록을 바탕으로 요청 시 생성됩니다 — 발송 전에 요약 합계를 확인하세요.",
+  "primaryCtaLabel": "패키지 기간 선택으로 이동",
+  "keywords": [
+    "회계사",
+    "세무사",
+    "패키지",
+    "zip",
+    "age",
+    "암호화",
+    "인보이스",
+    "재인증",
+    "내보내기"
+  ]
+}

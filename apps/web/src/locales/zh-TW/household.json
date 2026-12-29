@@ -1,0 +1,232 @@
+{
+  "household": {
+    "title": "家庭與工作區",
+    "subtitle": "切換工作區、建立共同家庭保險庫、透過 48 小時一次性連結邀請已驗證成員，並以即時紀元失效機制管理角色。",
+    "errorTitle": "無法載入家庭工作區",
+    "errorDescription": "伺服器未回傳您的工作區成員資格，請再試一次。",
+    "kinds": {
+      "personal": "個人",
+      "household": "家庭",
+      "business": "商業"
+    },
+    "roles": {
+      "owner": "擁有者",
+      "member": "成員",
+      "viewer": "檢視者"
+    },
+    "disabledNotice": {
+      "title": "家庭模組已停用",
+      "description": "請於「工作區設定」啟用「家庭」模組以邀請成員或管理角色。切換工作區、接受邀請、匯出資料與自主退出永遠保持可用。",
+      "openSetup": "開啟工作區設定"
+    },
+    "workspaces": {
+      "title": "您的工作區",
+      "description": "切換時會立即清除記憶體中的財務畫面，並嚴格於目標工作區內重新載入。",
+      "createButton": "建立家庭",
+      "current": "目前使用",
+      "switch": "切換",
+      "switching": "切換中…",
+      "isolationHint": "每個工作區皆強制執行獨立的 PostgreSQL 資料列層級隔離，私人紀錄嚴格歸屬於擁有者本人。"
+    },
+    "createDialog": {
+      "title": "建立家庭工作區",
+      "description": "個人工作區僅供單一擁有者私人使用。建立專屬家庭工作區，即可同時運用共同與私人範圍協作。",
+      "nameLabel": "家庭名稱",
+      "namePlaceholder": "例如：家庭保險庫",
+      "currencyLabel": "基準幣別",
+      "countryLabel": "國家／地區",
+      "timezoneLabel": "時區",
+      "nameRequired": "請輸入家庭名稱（1–120 個字元）。",
+      "submit": "建立並切換",
+      "submitting": "建立中…",
+      "createdToast": "已建立並切換至家庭工作區「{{name}}」。"
+    },
+    "accept": {
+      "title": "接受邀請",
+      "description": "貼上寄發至您已驗證電子郵件的家庭邀請連結或權杖。",
+      "tokenLabel": "邀請連結或權杖",
+      "tokenPlaceholder": "貼上連結或 trs_inv_…",
+      "submit": "接受邀請",
+      "submitting": "接受中…",
+      "securityNote": "邀請將於 48 小時後過期、僅限使用一次，且必須由符合受邀對象的已驗證電子郵件接受。",
+      "joinedToast": "已以「{{role}}」身分加入 {{workspace}}。"
+    },
+    "members": {
+      "title": "工作區成員",
+      "description": "角色更新與移除成員會立即在所有工作階段、PAT 與背景作業中生效。",
+      "count": "啟用中 {{count}} 人",
+      "youBadge": "您",
+      "joinedOn": "加入於 {{date}}",
+      "roleSelectAria": "變更 {{member}} 的角色",
+      "remove": "移除",
+      "roleUpdatedToast": "成員角色已更新且紀元已遞增。",
+      "memberRemovedToast": "成員已移除且工作區存取權已撤銷。",
+      "privateDataGuarantee": "移除或降級成員絕不會刪除其私人紀錄，也不會將其私人紀錄或私人加密金鑰移轉給任何擁有者。"
+    },
+    "invites": {
+      "title": "邀請管理",
+      "description": "僅工作區擁有者可發送邀請。資料庫僅儲存 SHA-256 雜湊值，請手動複製並分享連結。",
+      "personalOnlyTitle": "個人工作區無法邀請成員",
+      "personalOnlyDescription": "請建立或切換至家庭工作區，即可邀請伴侶或家人共享共同與私人範圍。",
+      "emailLabel": "受邀者電子郵件",
+      "emailPlaceholder": "partner@example.com",
+      "roleLabel": "角色",
+      "createButton": "產生邀請連結",
+      "creating": "產生中…",
+      "generatedTitle": "已為 {{email}} 產生一次性邀請連結",
+      "shownOnceHint": "請手動複製並傳送此連結。基於安全考量，完整連結僅顯示一次，並將於 48 小時後過期。",
+      "linkInputAria": "產生的邀請連結",
+      "copyLink": "複製連結",
+      "copied": "已複製",
+      "expiresAt": "到期時間 {{time}}",
+      "listTitle": "邀請紀錄",
+      "empty": "此工作區尚未發送任何邀請。",
+      "revoke": "撤銷",
+      "statuses": {
+        "pending": "待接受",
+        "accepted": "已接受",
+        "revoked": "已撤銷",
+        "expired": "已過期"
+      },
+      "headerInviteCta": "Invite household member"
+    },
+    "removeDialog": {
+      "title": "移除工作區成員",
+      "description": "確定要立即撤銷 {{member}} 對此工作區的存取權嗎？其啟用中的紀元、工作區權杖、待處理邀請與佇列作業將立即終止。",
+      "privacyNote": "其私人帳戶、私人交易與私人範圍 DEK 將保持原封不動，其他成員無法存取。",
+      "confirm": "移除成員"
+    },
+    "leave": {
+      "button": "退出工作區"
+    },
+    "leaveDialog": {
+      "title": "退出此工作區",
+      "description": "退出 {{workspace}} 之前，您可以下載完整的攜帶式 ZIP 壓縮檔，包含所有共同紀錄與您個人的私人紀錄。",
+      "exportTitle": "先匯出您的資料（建議）",
+      "exportDescription": "在成員資格撤銷前，先下載您的 UTF-8 CSV、無損 JSON 與 SHA-256 資訊清單壓縮檔。",
+      "exportButton": "下載匯出檔 (.zip)",
+      "exporting": "準備壓縮檔中…",
+      "openExportPage": "開啟完整匯出",
+      "exportSuccess": "已下載 {{filename}}（{{size}}）。",
+      "exportError": "無法下載壓縮檔，您可以重試或開啟完整匯出頁面。",
+      "soleOwnerWarning": "您是此工作區最後一位啟用中的擁有者，退出前請先將另一名成員升級為擁有者。",
+      "confirm": "退出工作區",
+      "leaving": "退出中…",
+      "leftToast": "您已退出該工作區並切換回您的預設工作區。"
+    },
+    "errors": {
+      "personalWorkspaceForbidden": "個人工作區無法邀請其他成員，請改建立家庭工作區。",
+      "moduleDisabled": "邀請成員或變更角色前，請先於「工作區設定」啟用「家庭」模組。",
+      "forbidden": "您沒有權限執行此操作。",
+      "lastOwnerRequired": "每個工作區必須保留至少一位啟用中的擁有者，請先升級另一名擁有者。",
+      "alreadyMember": "您已是此工作區的啟用成員。角色變更須由擁有者於成員清單中執行。",
+      "emailNotVerified": "接受邀請前請先驗證您的電子郵件地址。",
+      "emailMismatch": "此邀請是發給其他電子郵件地址。",
+      "inviteExpired": "此邀請已過期（48 小時有效期限）。",
+      "inviteRevoked": "此邀請已被撤銷。",
+      "inviteAlreadyUsed": "此邀請已被接受。",
+      "invalidInvite": "無效的邀請權杖或連結。",
+      "invalidEmail": "請輸入有效的受邀者電子郵件地址。",
+      "memberLimitReached": "工作區成員人數已達上限。",
+      "generic": "操作失敗，請確認內容後再試。"
+    },
+    "privacy": {
+      "title": "How family privacy works",
+      "technicalDetails": "Technical security details",
+      "technicalBody": "Each workspace enforces independent PostgreSQL row-level security (RLS) with per-user private encryption keys (DEK) and immediate epoch invalidation on role changes."
+    },
+    "roleConfirmDialog": {
+      "title": "Confirm role change",
+      "description": "Change {{member}}'s role to {{role}}? Owners can manage invitations, shared settings, and member roles.",
+      "confirm": "Update role"
+    }
+  },
+  "settlements": {
+    "title": "單筆拆帳結算",
+    "subtitle": "與家庭成員分享單筆私人消費的最小化快照（名稱、日期、金額、隔離 ID），絕不暴露同帳本其他交易、私人帳戶餘額或私人 ID，且絕不重複計入餘額或現金流。",
+    "isolationBadge": "獨立檢視 · 零餘額影響",
+    "refresh": "重新整理",
+    "errorTitle": "無法載入拆帳結算",
+    "errorDescription": "伺服器未回傳共同結算快照，請再試一次。",
+    "disabledNotice": {
+      "title": "家庭模組已停用",
+      "description": "請於「工作區設定」啟用「家庭」模組以分享新項目或重新發布更新。檢視與撤銷既有分享快照永遠保持可用。",
+      "openSetup": "開啟工作區設定"
+    },
+    "shareForm": {
+      "title": "分享單筆私人消費",
+      "description": "挑選一筆私人交易，發布前先預覽其精確的 4 欄位共享投影。",
+      "transactionLabel": "私人交易",
+      "transactionPlaceholder": "選擇一筆私人消費…",
+      "noPrivateTransactions": "目前無未分享的私人交易",
+      "labelOverride": "共同顯示名稱（選填）",
+      "labelPlaceholder": "預設採用交易對象與標題",
+      "receiptLabel": "附加收據副本",
+      "receiptOffBadge": "預設關閉",
+      "receiptUnavailableHint": "收據附件分享預設關閉，將於加密單據儲存 (M2-12) 啟用後開放。",
+      "privacyGuarantee": "來源對應嚴格保留於您的私人範圍，其他成員絕無法看到相鄰項目或帳戶餘額。",
+      "personalLoanShareHint": "私人借貸或共同支出債權的已確認部分，亦可從「私人借貸」選擇性發布，且不會暴露本機化名或私人結算紀錄。",
+      "previewButton": "預覽快照",
+      "previewing": "準備預覽中…",
+      "selectRequired": "請先選擇一筆私人交易以進行預覽。",
+      "publishedToast": "共同結算快照已使用隔離 ID 發布。"
+    },
+    "previewDialog": {
+      "title": "預覽最小化共同快照",
+      "description": "家庭成員只會看到以下 4 個欄位 — 不會看到您私人帳戶中的任何其他資訊。",
+      "fieldLabel": "名稱",
+      "fieldDay": "日期",
+      "fieldAmount": "金額",
+      "fieldId": "快照 ID",
+      "newIdAssigned": "發布時將指派全新的隔離 UUID",
+      "receiptOffNote": "收據附件已停用（在 M2-12 前預設關閉）。",
+      "noAutoSyncNote": "編輯原始私人交易不會自動更新此快照，您必須明確重新發布。",
+      "downloadedCopyCaveat": "您隨時可以撤銷此快照，但收件者已下載或另存於他處的副本無法收回。",
+      "confirmPublish": "發布快照",
+      "publishing": "發布中…"
+    },
+    "republishDialog": {
+      "title": "預覽更新後的共同快照",
+      "description": "發布更新前，請檢視家庭成員將看到的精確 4 個欄位。除非您在此編輯，否則已自訂的遮蔽名稱將予保留。",
+      "labelInputLabel": "共同顯示名稱",
+      "keepCurrentLabel": "保留目前的共同名稱",
+      "labelRequired": "重新發布前請輸入共同名稱（1–240 個字元）。",
+      "customLabelPreservedNote": "明確自訂的名稱會保持遮蔽狀態，除非您主動修改，否則絕不會被私人交易對象或標題覆寫。",
+      "confirmRepublish": "確認並重新發布"
+    },
+    "list": {
+      "title": "共同結算快照",
+      "description": "與帳戶、預算及現金流報表分開儲存的最小化家庭結算項目。",
+      "count": "已分享 {{count}} 筆",
+      "emptyTitle": "尚無共同結算項目",
+      "emptyDescription": "於上方分享單筆私人消費，即可在不暴露其餘私人帳本的前提下結算共同支出。",
+      "sharedByYou": "由您分享",
+      "outdatedBadge": "原紀錄已編輯",
+      "sourceVoidedBadge": "原紀錄已作廢",
+      "snapshotId": "ID {{id}}…",
+      "republish": "重新發布",
+      "republishing": "重新發布中…",
+      "republishedToast": "已依您的私人交易更新共同快照。",
+      "revoke": "撤銷"
+    },
+    "revokeDialog": {
+      "title": "撤銷共同結算快照",
+      "description": "確定要刪除共同快照「{{label}}」、立即使其分享連結失效，並排程清理任何共用副本嗎？",
+      "downloadedCopyCaveat": "撤銷後，共用副本與連結會立即回傳 404。收件者先前已下載或儲存的副本無法收回。",
+      "confirm": "撤銷快照",
+      "revoking": "撤銷中…",
+      "revokedToast": "共同快照已撤銷且連結已失效。"
+    },
+    "errors": {
+      "moduleDisabled": "分享或重新發布結算項目前，請先於「工作區設定」啟用「家庭」模組。",
+      "receiptNotAvailable": "在啟用加密單據儲存 (M2-12) 前，無法分享收據附件。",
+      "alreadyShared": "此私人交易已分享過，請改用重新發布或撤銷既有快照。",
+      "privateRequired": "僅私人交易可作為結算快照分享。",
+      "transactionVoided": "已作廢的交易不可分享或重新發布。",
+      "forbidden": "僅分享此快照的成員可修改或撤銷。",
+      "notFound": "此共同結算快照已不存在或已被撤銷。",
+      "generic": "結算操作失敗，請再試一次。",
+      "previewStale": "自產生此預覽以來，來源交易已發生變更。預覽已重新整理——請在發布前核對更新後的金額、日期和標籤。"
+    }
+  }
+}

@@ -1,0 +1,320 @@
+{
+  "capture": {
+    "title": "Aparat i bezpieczne przyjęcie pliku",
+    "subtitle": "Zrób zdjęcie paragonu lub wgraj plik JPEG, PNG, WebP albo PDF (maks. 20 MiB). Obrazy są automatycznie obracane i zapisywane jako WebP bez metadanych EXIF, GPS ani danych aparatu.",
+    "badgeExifStrip": "EXIF i GPS usunięte",
+    "badgeMaxSize": "Maks. 20 MiB · 30 MP",
+    "disabledTitle": "Moduł Paragony i faktury jest wyłączony",
+    "disabledDescription": "Włącz moduł Paragony i faktury w konfiguracji przestrzeni, aby robić zdjęcia i wgrywać dokumenty.",
+    "enableModuleAction": "Otwórz konfigurację",
+    "privacyWarning": {
+      "title": "Sprawdź wrażliwe dane przed wysłaniem (brak automatycznego OCR i AI)",
+      "body": "Bez OCR Tresorium nie może zagwarantować wykrycia numeru karty (PAN), kodu CVV/CVC ani innych sekretów w pikselach obrazu lub skanie PDF. Zamaluj wrażliwe fragmenty poniżej albo odrzuć plik przed wysłaniem.",
+      "noAutoAi": "AI nigdy nie jest włączane automatycznie do skanowania dokumentów bez Twojej wyraźnej zgody."
+    },
+    "stage": {
+      "title": "Zrób zdjęcie lub wybierz plik",
+      "description": "Pojedynczy obraz JPEG, PNG, WebP lub nieufny załącznik PDF. Pliki SVG, animowane WebP/APNG i mylące rozszerzenia są odrzucane.",
+      "emptyTitle": "Nie wybrano pliku",
+      "emptyHint": "Użyj tylnego aparatu albo wybierz plik JPEG, PNG, WebP lub PDF do 20 MiB. Na obrazach możesz ręcznie zamalować wrażliwe pola czarnymi prostokątami przed wysłaniem.",
+      "ephemeralMemoryNote": "Podgląd istnieje wyłącznie w ulotnej pamięci RAM i jest natychmiast czyszczony po odrzuceniu, wysłaniu, zamknięciu, zmianie przestrzeni, wylogowaniu lub utracie sieci."
+    },
+    "actions": {
+      "takePhoto": "Zrób zdjęcie",
+      "chooseFile": "Wybierz plik",
+      "discard": "Odrzuć plik",
+      "verifyAndUpload": "Oczyść i zweryfikuj plik",
+      "verifying": "Oczyszczanie…",
+      "verifyAndUploadPrivate": "Zapisz jako Prywatne",
+      "verifyAndUploadShared": "Zapisz jako Wspólne"
+    },
+    "redaction": {
+      "hint": "Przeciągnij po obrazie poniżej, aby przed wysłaniem trwale zakryć czarnymi prostokątami numery kart, adresy lub dane osobowe.",
+      "canvasAria": "Obszar redakcji obrazu przed wysłaniem",
+      "countBadge": "Redakcje: {{count}}",
+      "undo": "Cofnij",
+      "clear": "Wyczyść"
+    },
+    "pdf": {
+      "untrustedNotice": "Nieufny załącznik wyłącznie do pobrania: Tresorium nie renderuje PDF inline, nie uruchamia skryptów PDF i nie parsuje PDF jako wyciągów bankowych. Odrzuć plik, jeśli zawiera wrażliwe dane karty."
+    },
+    "metadata": {
+      "title": "Szczegóły dokumentu",
+      "description": "Wybierz typ dokumentu oraz opcjonalne pola faktury/rachunku. Sekrety kart są bezwzględnie blokowane.",
+      "docTypeLabel": "Typ dokumentu",
+      "scopeLabel": "Zakres",
+      "notesLabel": "Notatki (opcjonalnie)",
+      "notesPlaceholder": "Krótki opis (nigdy nie wpisuj pełnych numerów kart ani CVV)"
+    },
+    "docTypes": {
+      "receipt": "Paragon (domowy)",
+      "invoice": "Faktura (B2B / VAT)",
+      "bill": "Rachunek / media"
+    },
+    "scopes": {
+      "shared": "Wspólny (domowy)",
+      "private": "Prywatny (mój)",
+      "privateHint": "Widoczne tylko dla Ciebie",
+      "sharedHint": "Widoczne dla domowników"
+    },
+    "b2b": {
+      "heading": "Opcjonalne pola B2B / VAT",
+      "hint": "Przechowywane w kolumnach opcjonalnych; pozostają puste dla paragonów domowych.",
+      "taxIdLabel": "NIP / VAT kontrahenta",
+      "taxIdPlaceholder": "np. PL5261040828",
+      "netLabel": "Kwota netto ({{currency}})",
+      "vatLabel": "Kwota VAT ({{currency}})",
+      "vatRateLabel": "Stawka VAT (%)"
+    },
+    "result": {
+      "title": "Dokument oczyszczony i zweryfikowany",
+      "mime": "Docelowy typ MIME",
+      "size": "Rozmiar po oczyszczeniu",
+      "dimensions": "Wymiary po obróceniu",
+      "exif": "Metadane",
+      "exifStrippedYes": "EXIF / GPS / ICC usunięte",
+      "pdfUntrusted": "Nieufny PDF (tylko do pobrania)",
+      "sha256": "SHA-256",
+      "memoryCleared": "Oryginalny podgląd i bufor pliku zostały wyczyszczone z pamięci przeglądarki.",
+      "openDetails": "Otwórz szczegóły paragonu"
+    },
+    "errors": {
+      "noFile": "Najpierw wybierz plik lub zrób zdjęcie.",
+      "empty": "Wybrany plik jest pusty.",
+      "tooLarge": "Plik przekracza maksymalny limit 20 MiB.",
+      "unsupportedType": "Nieobsługiwany typ pliku. Dozwolone są wyłącznie jednoklatkowe JPEG, PNG, WebP oraz PDF (SVG i GIF są zablokowane).",
+      "spoofedType": "Rozszerzenie pliku lub typ MIME nie zgadza się z rzeczywistą sygnaturą binarną pliku.",
+      "animatedNotAllowed": "Animowane obrazy PNG (APNG) i WebP są zabronione. Wgraj pojedynczy kadr.",
+      "pixelLimitExceeded": "Obraz przekracza limit bezpieczeństwa 30 megapikseli (30 MP).",
+      "decodeTimeout": "Dekodowanie obrazu przekroczyło limit czasu.",
+      "decodeFailed": "Nie udało się bezpiecznie zdekodować obrazu — plik może być uszkodzony.",
+      "invalidPdf": "Plik PDF jest uszkodzony lub niekompletny.",
+      "cardSecretForbidden": "Pełne numery kart (PAN), kody CVV/CVC oraz PIN są zabronione w nazwie pliku, NIP i notatkach.",
+      "invalidB2bAmount": "Podaj poprawną kwotę zgodną z precyzją waluty.",
+      "invalidVatRate": "Podaj poprawną stawkę VAT od 0 do 100% (do 2 miejsc po przecinku).",
+      "moduleDisabled": "Najpierw włącz moduł Paragony i faktury w konfiguracji przestrzeni.",
+      "forbidden": "Twoja rola lub token nie ma uprawnień do wgrywania paragonów (wymagane write:receipts).",
+      "generic": "Weryfikacja dokumentu nie powiodła się. Spróbuj ponownie."
+    },
+    "privacyShortNote": "Przetwarzane lokalnie na Twoim serwerze; metadane EXIF/GPS są usuwane przed zapisem."
+  },
+  "receipt": {
+    "untitled": "Dokument bez tytułu",
+    "subtitle": "Dopasuj paragon lub fakturę do zaksięgowanych transakcji, zarządzaj powiązaniami N:M i rozbij pozycje na kategorie bez ponownego obciążania salda konta.",
+    "backToCapture": "Powrót do aparatu",
+    "readOnlyBadge": "Tylko do odczytu",
+    "moduleDisabledReadonly": "Moduł Paragony i faktury jest wyłączony. Możesz przeglądać i pobierać zapisane dokumenty, lecz edycja jest zablokowana.",
+    "errorTitle": "Nie udało się wczytać dokumentu",
+    "errorDescription": "Dokument mógł zostać usunięty lub należy do zakresu, do którego nie masz dostępu.",
+    "actions": {
+      "download": "Pobierz zweryfikowany plik",
+      "downloading": "Weryfikacja i pobieranie…",
+      "saveMetadata": "Zapisz metadane",
+      "runAiOcr": "Uruchom szkic OCR AI",
+      "runningAiOcr": "Tworzenie szkicu AI…",
+      "viewSuggestions": "Sugestie AI",
+      "openAiSettings": "Otwórz AI i zgody"
+    },
+    "metadata": {
+      "title": "Metadane i gwarancje",
+      "description": "Edytuj sprzedawcę, datę, kwotę, terminy gwarancji i notatki. Indeks wyszukiwania pełnotekstowego odświeża się natychmiast po zapisie.",
+      "vendorLabel": "Sprzedawca / sklep",
+      "vendorPlaceholder": "np. Biedronka, Sklep elektroniczny",
+      "dateLabel": "Data dokumentu",
+      "totalLabel": "Kwota całkowita",
+      "currencyLabel": "Waluta",
+      "warrantyHeading": "Daty gwarancji i rękojmi",
+      "warrantyUntilLabel": "Gwarancja producenta do",
+      "statutoryWarrantyLabel": "Rękojmia ustawowa do"
+    },
+    "matching": {
+      "title": "Dopasowanie transakcji i powiązania",
+      "description": "Propozycje dopasowują dokładną kwotę i walutę według odległości daty. Nic nie jest łączone automatycznie bez Twojego potwierdzenia.",
+      "suggestionsHeading": "Ranking propozycji dopasowania",
+      "noAutoLinkBadge": "Brak auto-łączenia",
+      "noCandidates": "Brak pasujących zaksięgowanych transakcji w oknie ±7 dni dla tej kwoty i waluty.",
+      "unnamedTx": "Transakcja bez nazwy",
+      "sameDay": "Ten sam dzień",
+      "dayDistance": "±{{days}} dni",
+      "remainingHint": "Nieprzydzielone: {{amount}}",
+      "confirmLink": "Potwierdź powiązanie",
+      "linkedBadge": "Powiązano",
+      "createNewTx": "Nowa transakcja"
+    },
+    "createTx": {
+      "title": "Utwórz i powiąż nową transakcję wydatkową",
+      "expenseAmountLabel": "Kwota wydatku",
+      "submit": "Zaksięguj i powiąż"
+    },
+    "links": {
+      "heading": "Powiązane transakcje (przydziały N:M)",
+      "allocatedTotal": "Przydzielono: {{amount}}",
+      "empty": "Brak powiązanych transakcji. Potwierdź propozycję z rankingu, wybierz istniejącą transakcję albo utwórz nową.",
+      "allocatedLabel": "Przydzielona kwota",
+      "remove": "Usuń powiązanie",
+      "addExistingLabel": "Wybierz transakcję z tego samego zakresu",
+      "addExistingPlaceholder": "Wybierz transakcję do powiązania…",
+      "addButton": "Dodaj powiązanie",
+      "saveAtomic": "Zapisz powiązania atomowo",
+      "noRedebitNote": "Edycja wielu powiązań odbywa się w jednej atomowej transakcji bazodanowej i nigdy nie zmienia sald kont."
+    },
+    "items": {
+      "title": "Ręczne pozycje paragonu i podział",
+      "description": "Wpisz pozycje, rabaty i kategorie ręcznie. Pełna suma netto jest ściśle weryfikowana przed rozbiciem powiązanej transakcji.",
+      "netSumBadge": "Suma pozycji netto: {{amount}}",
+      "balancedBadge": "Zgodna suma",
+      "mismatchBadge": "Różnica: {{delta}}",
+      "empty": "Brak pozycji paragonu. Dodaj pozycje poniżej, aby zapisać zakupy, zniżki i podział na kategorie.",
+      "colLabel": "Nazwa pozycji",
+      "labelPlaceholder": "np. Chleb żytni",
+      "colQty": "Ilość",
+      "colGross": "Brutto",
+      "colDiscount": "Zniżka",
+      "notesPlaceholder": "Opcjonalna notatka do pozycji",
+      "removeRow": "Usuń pozycję",
+      "addRow": "Dodaj pozycję",
+      "saveItems": "Zapisz pozycje",
+      "applySplits": "Zastosuj pozycje jako podział transakcji",
+      "splitInvariantNote": "Zastosowanie pozycji rozbija powiązaną transakcję przez M1-11 split() bez ponownego obciążania konta.",
+      "moreFields": "Rabat / aktywo / notatki",
+      "hideMoreFields": "Ukryj dodatkowe pola"
+    },
+    "toasts": {
+      "metadataSaved": "Metadane dokumentu i indeks wyszukiwania zostały zapisane.",
+      "linksSaved": "Powiązania transakcji zostały zapisane atomowo.",
+      "transactionCreated": "Nowa transakcja została zaksięgowana i powiązana.",
+      "itemsSaved": "Pozycje paragonu zostały zapisane.",
+      "splitsApplied": "Zastosowano podział na {{count}} pozycji w powiązanej transakcji.",
+      "aiDraftCreated": "Utworzono szkic OCR AI — sprawdź go i zatwierdź w zakładce Sugestie AI przed zapisaniem zmian."
+    },
+    "errors": {
+      "itemsSumMismatch": "Suma pozycji paragonu nie zgadza się z kwotą dokumentu lub powiązanej transakcji (422).",
+      "itemsEmpty": "Dodaj co najmniej jedną pozycję przed zastosowaniem podziału.",
+      "notLinked": "Najpierw powiąż dokument z zaksięgowaną transakcją.",
+      "multipleLinks": "Dokument jest powiązany z wieloma transakcjami; do rozbicia pozycji wymagane jest pełne powiązanie 1:1.",
+      "categoryRequired": "Przypisz kategorię do każdej pozycji paragonu przed zastosowaniem podziału.",
+      "exceedsTransaction": "Łączna kwota powiązań przekracza kwotę transakcji.",
+      "exceedsDocument": "Łączna kwota powiązań przekracza kwotę dokumentu.",
+      "scopeMismatch": "Dokument, konto, kategoria i transakcja muszą należeć do tego samego zakresu.",
+      "currencyMismatch": "Waluta dokumentu musi być zgodna z walutą powiązanej transakcji lub konta.",
+      "transferForbidden": "Transfery wewnętrzne nie mogą być wiązane z paragonami ani fakturami.",
+      "cardSecretForbidden": "Pełne numery kart (PAN), kody CVV/CVC oraz PIN są bezwzględnie zabronione.",
+      "moduleDisabled": "Włącz moduł Paragony i faktury w konfiguracji przestrzeni, aby wprowadzać zmiany.",
+      "accountRequired": "Wybierz aktywne konto w zakresie tego dokumentu.",
+      "itemLabelRequired": "Każda pozycja paragonu musi mieć niepustą nazwę.",
+      "invalidAmount": "Podaj poprawną kwotę zgodną z precyzją waluty.",
+      "downloadFailed": "Nie udało się zweryfikować ani pobrać zaszyfrowanego dokumentu.",
+      "forbidden": "Twoja rola w przestrzeni nie pozwala na edycję paragonów.",
+      "aiConsentRequired": "OCR paragonów AI jest wyłączony. Najpierw włącz zgodę na OCR oraz dostawcę w ustawieniach AI i zgód.",
+      "aiLocalUnavailable": "Lokalny silnik AI operatora jest niedostępny lub niezgodny ze ścisłym profilem Responses OCR.",
+      "aiExtractionInvalid": "Odpowiedź AI nie przeszła ścisłej walidacji schematu lub bezpieczeństwa. Nie zapisano żadnych zmian.",
+      "itemInBasketError": "Ta pozycja jest używana w prywatnym koszyku inflacji. Usuń ją najpierw z koszyka przed usunięciem z paragonu.",
+      "resourceInUse": "Ta pozycja paragonu jest obecnie używana i nie można jej usunąć.",
+      "generic": "Operacja nie powiodła się. Sprawdź dane i spróbuj ponownie."
+    },
+    "unsavedBadge": "Niezapisane zmiany",
+    "backToArchive": "Wróć do Archiwum",
+    "tabs": {
+      "summary": "Podsumowanie i powiązanie",
+      "items": "Pozycje ({{count}})",
+      "metadata": "Metadane i gwarancja"
+    },
+    "summaryKpi": {
+      "total": "Suma dokumentu",
+      "date": "Data wystawienia",
+      "links": "Powiązane transakcje",
+      "items": "Liczba pozycji",
+      "unset": "Nie podano",
+      "itemsSum": "Suma pozycji:"
+    },
+    "dirtyNavDialog": {
+      "title": "Odrzucić niezapisane zmiany?",
+      "description": "Masz niezapisane zmiany w szczegółach tego dokumentu. Jeśli opuścisz stronę teraz, niezapisane dane zostaną utracone.",
+      "stay": "Zostań na stronie",
+      "discard": "Odrzuć zmiany i przejdź"
+    }
+  },
+  "archive": {
+    "title": "Archiwum dokumentów i gwarancje",
+    "subtitle": "Wyszukiwanie pełnotekstowe po widocznych sprzedawcach, pozycjach paragonu, notatkach i NIP. Prywatne dokumenty oraz liczniki nigdy nie wyciekają między domownikami.",
+    "readOnlyBadge": "Tylko do odczytu",
+    "moduleDisabledReadonly": "Moduł Paragony i faktury jest wyłączony. Nadal możesz wyszukiwać, przeglądać i pobierać zapisane dokumenty, lecz akcje alertów są zablokowane.",
+    "enableModuleAction": "Otwórz konfigurację",
+    "errorTitle": "Nie udało się załadować archiwum",
+    "errorDescription": "Serwer nie zwrócił wyników archiwum. Spróbuj ponownie.",
+    "actions": {
+      "captureNew": "Dodaj lub zrób zdjęcie",
+      "openDocument": "Otwórz szczegóły",
+      "download": "Pobierz"
+    },
+    "alerts": {
+      "title": "Przypomnienia o gwarancji i rękojmi",
+      "description": "Automatyczne przypomnienia na 30 i 7 dni przed końcem gwarancji producenta lub rękojmi. Każdy link prowadzi do autoryzowanego widoku dokumentu.",
+      "checkNow": "Sprawdź gwarancje",
+      "showAcknowledged": "Pokaż potwierdzone",
+      "hideAcknowledged": "Ukryj potwierdzone",
+      "loading": "Ładowanie przypomnień o gwarancji…",
+      "empty": "Brak aktywnych przypomnień 30- i 7-dniowych w tym widoku.",
+      "windowBadge": "Okno {{days}} dni",
+      "acknowledgedBadge": "Potwierdzono",
+      "acknowledge": "Potwierdź",
+      "acknowledgedToast": "Przypomnienie o gwarancji zostało potwierdzone.",
+      "evaluatedToast": "Odświeżono przypomnienia o gwarancji (nowe: {{count}}).",
+      "compactEmptyTitle": "Brak nadchodzących przypomnień gwarancyjnych",
+      "expandToggle": "Pokaż szczegóły",
+      "collapseToggle": "Ukryj"
+    },
+    "warranty": {
+      "kind": {
+        "warranty": "Gwarancja",
+        "statutory": "Rękojmia"
+      },
+      "today": "Wygasa dzisiaj",
+      "inDays": "Za {{count}} dni",
+      "expiredDaysAgo": "Wygasła {{count}} dni temu",
+      "warrantyDateBadge": "Gwarancja {{date}} ({{remaining}})",
+      "statutoryDateBadge": "Rękojmia {{date}} ({{remaining}})"
+    },
+    "search": {
+      "title": "Przeszukaj archiwum",
+      "description": "Wyszukuj sprzedawców, ręczne pozycje paragonu, notatki, nazwy plików i NIP wyłącznie w bieżącym zakresie widoku.",
+      "label": "Szukaj dokumentów",
+      "placeholder": "Szukaj sprzedawcy, produktu, notatki lub NIP…",
+      "submit": "Szukaj",
+      "clear": "Wyczyść"
+    },
+    "filters": {
+      "docTypeLabel": "Typ dokumentu",
+      "docTypeAll": "Wszystkie typy",
+      "warrantyLabel": "Status gwarancji",
+      "warrantyAll": "Wszystkie stany gwarancji",
+      "warrantyActive": "Aktywne ({{count}})",
+      "warrantyExpiring30": "Wygasające w 30 dni ({{count}})",
+      "warrantyExpiring7": "Wygasające w 7 dni ({{count}})",
+      "warrantyExpired": "Wygasłe ({{count}})",
+      "fromLabel": "Data dokumentu od",
+      "toLabel": "Data dokumentu do",
+      "reset": "Wyczyść filtry"
+    },
+    "results": {
+      "heading": "Dokumenty ({{count}})",
+      "queryActive": "Zapytanie: „{{query}}”",
+      "emptyTitle": "Brak dokumentów w tym widoku",
+      "emptyDescription": "Zrób zdjęcie lub wgraj paragon, fakturę albo rachunek, aby zbudować przeszukiwalne szyfrowane archiwum.",
+      "noMatchTitle": "Brak pasujących dokumentów",
+      "noMatchDescription": "Zmień frazę wyszukiwania, typ dokumentu, filtr gwarancji lub zakres dat.",
+      "dateLabel": "Data: {{date}}",
+      "taxIdLabel": "NIP: {{taxId}}",
+      "itemsCount": "Pozycje: {{count}}",
+      "activeAlertsBadge": "Alerty: {{count}}",
+      "limitNotice": "Wyświetlono pierwsze {{shown}} z {{total}} dokumentów. Zawęź wyszukiwanie lub filtr dat, aby zobaczyć pozostałe."
+    },
+    "errors": {
+      "invalidDateRange": "Data końcowa nie może być wcześniejsza niż data początkowa.",
+      "moduleDisabled": "Włącz moduł Paragony i faktury w konfiguracji przestrzeni, aby aktualizować alerty gwarancyjne.",
+      "forbidden": "Twoja rola w przestrzeni nie pozwala na zarządzanie alertami gwarancyjnymi.",
+      "downloadFailed": "Nie udało się zweryfikować ani pobrać zaszyfrowanego dokumentu.",
+      "generic": "Operacja w archiwum nie powiodła się. Spróbuj ponownie."
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Activitate independentă (JDG): ZUS, PIT, VAT și costuri",
+  "badge": "Spațiu dedicat de afaceri",
+  "summary": "Păstrează o delimitare clară între totalul numerarului firmei și fondurile cu adevărat disponibile după punerea deoparte a rezervelor lunare ZUS, PIT și VAT.",
+  "steps": {
+    "workspace_month": {
+      "title": "Confirmă că te afli într-un spațiu de Afaceri",
+      "body": "Instrumentele de firmă funcționează strict într-un spațiu dedicat de Afaceri, astfel încât facturile și rezervele fiscale să rămână separate de bugetele gospodăriei."
+    },
+    "profile_or_manual": {
+      "title": "Configurează profilul fiscal sau rezervele manuale",
+      "body": "Setează forma de impozitare, statutul VAT și contribuțiile sociale implicite în Profil — sau introdu manual țintele lunare de rezerve."
+    },
+    "invoices_costs": {
+      "title": "Înregistrează facturile de vânzare și confirmă costurile de achiziție",
+      "body": "Atașează facturile de achiziție în fila Costuri și marchează-le ca confirmate — schițele neconfirmate sunt afișate separat."
+    },
+    "check_reserves": {
+      "title": "Verifică numerarul liber după rezervele fiscale",
+      "body": "Vederea Rezerve scade obligațiile ZUS, PIT și VAT de plată din numerarul firmei, ca să vezi ce sumă poți folosi în siguranță."
+    },
+    "record_payment": {
+      "title": "Marchează taxele plătite și exportă pentru contabil",
+      "body": "După ce trimiți transferurile, marchează rezervele ca plătite și generează pachetul lunar din fila Pachet contabil."
+    }
+  },
+  "copyBoxes": {
+    "jdg_checklist": {
+      "label": "Ritmul lunar al firmei",
+      "content": "1. Înregistrează toate facturile lunare de venit și achiziție\n2. Confirmă facturile în fila Costuri\n3. Verifică rezervele ZUS / PIT / VAT și numerarul liber\n4. Marchează plățile fiscale efectuate\n5. Exportă pachetul pentru contabil"
+    }
+  },
+  "conditionalWarnings": {
+    "workspace_required": {
+      "title": "Este necesar un spațiu dedicat de Afaceri",
+      "body": "Te afli momentan într-un spațiu personal sau de gospodărie. Comută la un spațiu de Afaceri sau creează unul nou pentru a folosi instrumentele JDG."
+    },
+    "unpaid_reserves": {
+      "title": "Ai rezerve ZUS / PIT / VAT neplătite",
+      "body": "Păstrează fondurile rezervate pentru taxe separat înainte de a transfera profitul excedentar în contul tău personal."
+    },
+    "unconfirmed_invoices": {
+      "title": "Unele facturi așteaptă confirmare",
+      "body": "Confirmă facturile de achiziție în așteptare din fila Costuri înainte să generezi pachetul lunar pentru contabil."
+    }
+  },
+  "caveat": "Estimările de rezerve te ajută să îți protejezi fluxul de numerar — declarațiile oficiale trebuie confirmate întotdeauna de contabil.",
+  "primaryCtaLabel": "Mergi la rezervele firmei",
+  "keywords": [
+    "afacere",
+    "jdg",
+    "zus",
+    "pit",
+    "vat",
+    "rezerve",
+    "costuri",
+    "facturi",
+    "flux de numerar"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "title": "Confidențialitatea în gospodărie: Ale mele, Ale noastre și Toate",
+  "badge": "Izolare strictă între membri",
+  "summary": "Înțelege exact cine vede ce într-un spațiu partajat de gospodărie și cum să coordonezi facturile comune fără a expune conturile private.",
+  "steps": {
+    "check_role": {
+      "title": "Verifică rolurile membrilor gospodăriei",
+      "body": "Proprietarii gestionează configurarea spațiului, Membrii editează elementele partajate alături de domeniul lor privat Ale mele, iar Vizualizatorii au acces doar-citire la datele partajate."
+    },
+    "pick_view": {
+      "title": "Înțelege selectorul de vedere din bara de sus",
+      "body": "Comută mai jos între Ale mele, Ale noastre și Toate pentru a vedea limita exactă de vizibilitate pentru fiecare vedere."
+    },
+    "check_target_visibility": {
+      "title": "Verifică mereu domeniul țintă când adaugi înregistrări",
+      "body": "În vederea Toate, formularele afișează explicit dacă înregistrările noi se salvează în Ale mele sau Ale noastre — Tresorium nu schimbă niciodată domeniul tacit."
+    },
+    "preview_settlement": {
+      "title": "Decontările nu expun niciodată conturile private",
+      "body": "Decontările gospodăriei citesc doar tranzacțiile partajate sau sumele marcate explicit pentru împărțire comună."
+    },
+    "republish_or_revoke": {
+      "title": "Revocă invitații sau părăsește spațiul oricând",
+      "body": "Revocarea accesului oprește imediat vizibilitatea în spațiul partajat, păstrând intacte limitele private."
+    }
+  },
+  "copyBoxes": {
+    "privacy_checklist": {
+      "label": "3 reguli ferme de confidențialitate în gospodărie",
+      "content": "• Ale mele = strict conturile, tranzacțiile și documentele tale private\n• Ale noastre = conturile, bugetele și bonurile partajate ale gospodăriei\n• Toate = Ale mele + Ale noastre (NU afișează niciodată datele private ale altui membru)"
+    }
+  },
+  "variants": {
+    "mine": {
+      "label": "Vedere: Ale mele",
+      "body": "Afișează strict conturile, tranzacțiile, documentele și portofoliile tale private. Niciun alt membru al gospodăriei nu poate accesa acest domeniu."
+    },
+    "ours": {
+      "label": "Vedere: Ale noastre",
+      "body": "Afișează conturile, bugetele, facturile și bonurile partajate ale gospodăriei, vizibile membrilor autorizați."
+    },
+    "all": {
+      "label": "Vedere: Toate",
+      "body": "Combină propriul tău domeniu Ale mele cu datele partajate Ale noastre pentru o imagine de ansamblu personală — nu expune niciodată finanțele private ale altei persoane."
+    }
+  },
+  "conditionalWarnings": {
+    "all_never_exposes_others": {
+      "title": "Vederea Toate nu expune niciodată finanțele private ale altcuiva",
+      "body": "Fiecare membru care selectează Toate vede exclusiv propriile date Ale mele combinate cu datele partajate Ale noastre."
+    }
+  },
+  "caveat": "Izolarea dintre Privat și Partajat este aplicată pe server la fiecare interogare API, inclusiv în acțiunile rapide și în chatul Treso.",
+  "primaryCtaLabel": "Mergi la cardul de confidențialitate",
+  "keywords": [
+    "gospodărie",
+    "familie",
+    "ale mele",
+    "ale noastre",
+    "toate",
+    "confidențialitate",
+    "vizibilitate",
+    "roluri"
+  ]
+}

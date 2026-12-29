@@ -1,0 +1,253 @@
+{
+  "export-backup-guide": {
+    "title": "Úplná záloha trezoru kedykoľvek poruke",
+    "body": "Exportujte celú knihu, dokumenty aj schému OpenAPI lokálne bez závislosti od dodávateľa. Uchovávajte offline kópiu spolu so sadou na obnovenie.",
+    "actionLabel": "Záloha a bezpečné obnovenie dát",
+    "keywords": [
+      "export",
+      "záloha",
+      "kópia",
+      "openapi"
+    ]
+  },
+  "connections-test-failed-help": {
+    "title": "Test pripojenia zlyhal — overte tarifu a kľúč",
+    "body": "Väčšina chýb vzniká nesprávne zvolenou tarifou (napr. CoinGecko Demo vs. Pro) alebo zablúdenou medzerou v kľúči. Otvorte sprievodcu nastavením priamo na karte poskytovateľa.",
+    "actionLabel": "Sprievodca Enable Banking",
+    "keywords": [
+      "chyba",
+      "test",
+      "pripojenie",
+      "api",
+      "kľúč",
+      "coingecko",
+      "twelvedata"
+    ]
+  },
+  "security-passkeys-2fa": {
+    "title": "Passkeys, 2FA, relácie a tokeny PAT s minimálnymi oprávneniami",
+    "body": "Pridajte kľúč Passkey alebo overovaciu aplikáciu 2FA (TOTP), kontrolujte aktívne relácie a obmedzte osobné prístupové tokeny (PAT) prísne na funkciu, ktorá ich potrebuje.",
+    "actionLabel": "Sprievodca aliasmi a Schránkou",
+    "keywords": [
+      "zabezpečenie",
+      "passkey",
+      "2fa",
+      "totp",
+      "relácie",
+      "pat",
+      "token",
+      "aliasy"
+    ]
+  },
+  "security-2fa-off-help": {
+    "title": "Zapnite 2FA (TOTP) alebo zaregistrujte Passkey",
+    "body": "Váš účet sa momentálne spolieha iba na heslo. Pridanie druhého faktora alebo kľúča Passkey výrazne posilní ochranu vášho finančného trezoru.",
+    "keywords": [
+      "2fa",
+      "totp",
+      "passkey",
+      "heslo",
+      "zabezpečenie"
+    ]
+  },
+  "emergency-age-bundle": {
+    "title": "Offline šifrovaný balík obnovenia .zip.age pre blízkych",
+    "body": "Pripravte mapu účtov, poistiek a kontaktov zašifrovanú verejným kľúčom age vášho príjemcu — dešifrovateľnú úplne offline bez akejkoľvek závislosti od servera.",
+    "actionLabel": "Sprievodca obnovením cez age",
+    "keywords": [
+      "núdzový",
+      "trezor",
+      "age",
+      "obnovenie",
+      "blízki",
+      "offline"
+    ]
+  },
+  "emergency-no-secrets-rule": {
+    "title": "Heslá, PINy a krypto seedy nepatria do Núdzového trezoru",
+    "body": "Nikdy sem neukladajte súkromné kľúče age, bankové heslá ani 12/24-slovné seed frázy — zapíšte iba miesto, kde sú bezpečne uschované.",
+    "actionLabel": "Prejsť na núdzový balík",
+    "keywords": [
+      "núdzový",
+      "tajné údaje",
+      "seed",
+      "heslo",
+      "súkromný kľúč",
+      "zabezpečenie"
+    ]
+  },
+  "emergency-review-due-help": {
+    "title": "Je čas na pravidelnú kontrolu Núdzového trezoru",
+    "body": "Od vašej poslednej kontroly už uplynul nejaký čas. Prejdite si inštitúcie, príjemcov kľúčov age a urobte si rýchlu skúšku offline dešifrovania.",
+    "actionLabel": "Sprievodca offline dešifrovaním",
+    "keywords": [
+      "kontrola",
+      "núdzový",
+      "trezor",
+      "skúška",
+      "age"
+    ]
+  },
+  "data-health-fix-priority": {
+    "title": "Čo opraviť v Kvalite dát ako prvé",
+    "body": "Začnite červenými medzerami vo výpisoch, počiatočnými zostatkami a konfliktmi importu — tie priamo ovplyvňujú zostatky aj daňové zostavy. Medzery v trhových kurzoch sú zoskupené zvlášť nižšie, aby nikdy neprekryli základné problémy evidencie.",
+    "actionLabel": "Prejsť na zoznam problémov",
+    "keywords": [
+      "kvalita dát",
+      "medzery",
+      "výpisy",
+      "počiatočný zostatok",
+      "konflikty"
+    ]
+  },
+  "data-health-critical-signal": {
+    "title": "Kritické problémy integrity ovplyvňujú úplnosť prehľadov",
+    "body": "Kliknite na priamy odkaz Opraviť pri každej kritickej položke, aby ste uzavreli medzery vo výpisoch alebo odsúhlasili zostatky skôr, než sa spoľahnete na ročné daňové či majetkové súčty.",
+    "actionLabel": "Skontrolovať hlavné problémy",
+    "keywords": [
+      "kvalita dát",
+      "kritické",
+      "chyba",
+      "oprava"
+    ]
+  },
+  "ai-settings-byok-local": {
+    "title": "100 % voliteľná AI: cloud BYOK alebo lokálna Ollama",
+    "body": "Tresorium zostáva prísne lokálne, kým si nevyberiete poskytovateľa a neudelíte súhlasy pre konkrétne funkcie. Cloudové API kľúče sú šifrované v trezore priestoru a všetky súhlasy môžete odvolať jedným kliknutím.",
+    "actionLabel": "Sprievodca nastavením AI",
+    "keywords": [
+      "ai",
+      "nastavenia",
+      "byok",
+      "ollama",
+      "súhlas",
+      "súkromie"
+    ]
+  },
+  "ai-settings-local-unavailable-signal": {
+    "title": "Lokálny AI engine nie je na tomto serveri dostupný",
+    "body": "Tresorium sa nikdy potichu neprepína na cloudové API. Prepnite na cloudového poskytovateľa BYOK alebo požiadajte prevádzkovateľa servera o nastavenie lokálneho endpointu Ollama.",
+    "keywords": [
+      "ollama",
+      "lokálny",
+      "nedostupný",
+      "nastavenia ai"
+    ]
+  },
+  "assistant-proposals-workflow": {
+    "title": "Nástroje iba na čítanie, návrhy priamo v karte a dočasný čet",
+    "body": "Každé číslo pochádza z deterministických nástrojov iba na čítanie vo vašom aktívnom zobrazení. Správy četu existujú len v pamäti prehliadača, zatiaľ čo navrhnuté transakcie, rozpočty, pravidlá alebo ciele čakajú nižšie na vašu kontrolu a potvrdenie na 1 klik.",
+    "actionLabel": "Prejsť na návrhy",
+    "keywords": [
+      "asistent",
+      "treso",
+      "návrhy",
+      "zručnosti",
+      "čet",
+      "mcp"
+    ]
+  },
+  "assistant-disabled-mode-a-signal": {
+    "title": "Používajte lokálne Treso bez zapnutia AI",
+    "body": "Kedykoľvek otvorte panel Treso a spúšťajte okamžité prehľady výdavkov a rozpočtov, pridávajte transakcie, prikladajte lokálne doklady a čítajte kontextových sprievodcov úplne bez volaní AI.",
+    "actionLabel": "Sprievodca nastavením AI",
+    "keywords": [
+      "asistent",
+      "lokálne",
+      "bez ai",
+      "treso"
+    ]
+  },
+  "suggestions-vs-assistant-queue": {
+    "title": "AI koncepty dokumentov a kategórií vs. návrhy Treso",
+    "body": "Tento front zhromažďuje voliteľné AI koncepty pre OCR dokladov, nezaradené transakcie a náhľady bankových PDF — deterministické pravidlá sa vždy spúšťajú ako prvé. Návrhy akcií z četu alebo rýchlych príkazov nájdete na /assistant.",
+    "actionLabel": "Otvoriť operácie v Treso",
+    "keywords": [
+      "návrhy",
+      "koncepty",
+      "ocr",
+      "kategórie",
+      "front",
+      "schválenie"
+    ]
+  },
+  "suggestions-pending-signal": {
+    "title": "Čakajúce AI koncepty čakajú na vašu kontrolu",
+    "body": "Pred schválením môžete priamo v karte upraviť dodávateľa, sumu alebo kategóriu. V evidencii ani dokumentoch sa nič nezmení, kým nekliknete na Schváliť a uložiť.",
+    "actionLabel": "Skontrolovať koncepty",
+    "keywords": [
+      "návrhy",
+      "čakajúce",
+      "kontrola",
+      "schváliť"
+    ]
+  },
+  "export-restore-verify": {
+    "title": "Pred spustením obnovenia vždy skontrolujte náhľad plánu",
+    "body": "Vyberte ZIP zálohu a cieľové rozsahy pre vytvorenie náhľadu plánu obnovenia iba na čítanie s kontrolným súčtom SHA-256 a počtami záznamov v tabuľkách. Potvrdenie obnovenia vyžaduje opätovné overenie heslom Vlastníka.",
+    "actionLabel": "Sprievodca zálohou a obnovením",
+    "keywords": [
+      "export",
+      "obnovenie",
+      "náhľad",
+      "kontrolný súčet",
+      "overenie"
+    ]
+  },
+  "export-scope-warning-signal": {
+    "title": "Úplná záloha exportuje všetky vám dostupné rozsahy",
+    "body": "Aj keď je vaše aktívne zobrazenie filtrované na Moje alebo Naše, prenosný ZIP export zahŕňa všetky údaje, ku ktorým máte v tomto pracovnom priestore prístup.",
+    "actionLabel": "Sprievodca zálohou a obnovením",
+    "keywords": [
+      "export",
+      "rozsah",
+      "všetko",
+      "záloha",
+      "súkromie"
+    ]
+  },
+  "onboarding-step-1-locale": {
+    "title": "Krok 1: Jazyk, krajina a základná mena",
+    "body": "Vyberte jazyk pracovného priestoru, krajinu (ktorá riadi aktívne krajinské balíky), časové pásmo a základnú menu. Na túto obrazovku sa môžete kedykoľvek vrátiť.",
+    "keywords": [
+      "nastavenie",
+      "jazyk",
+      "krajina",
+      "mena",
+      "časové pásmo"
+    ]
+  },
+  "onboarding-step-2-goals": {
+    "title": "Krok 2: Vyberte životné ciele alebo pokojný predvolený rozsah",
+    "body": "Začnite s Jednoduchým alebo Štandardným rozsahom, aby zostala navigácia prehľadná — zapnete si len tie funkcie, ktoré dnes naozaj používate.",
+    "keywords": [
+      "nastavenie",
+      "predvoľba",
+      "ciele",
+      "jednoduchý",
+      "štandardný"
+    ]
+  },
+  "onboarding-step-3-modules": {
+    "title": "Krok 3: Bezpečné zapínanie a vypínanie voliteľných modulov",
+    "body": "Zapnutím modulu pridáte jeho obrazovku a widgety; vypnutím ho čisto skryjete bez akéhokoľvek mazania historických záznamov.",
+    "keywords": [
+      "nastavenie",
+      "moduly",
+      "priestor",
+      "zapnúť",
+      "vypnúť"
+    ]
+  },
+  "onboarding-step-4-appearance": {
+    "title": "Krok 4: Motív, rozloženie a voliteľný balík pravidiel",
+    "body": "Ešte pred uložením si naživo vyskúšajte svetlý/tmavý režim a bočnú vs. hornú navigáciu. Môžete pridať aj štartovací balík pravidiel pre rýchlejšie triedenie od prvého dňa.",
+    "keywords": [
+      "nastavenie",
+      "motív",
+      "vzhľad",
+      "rozloženie",
+      "balík pravidiel"
+    ]
+  }
+}

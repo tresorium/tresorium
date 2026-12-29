@@ -1,0 +1,152 @@
+{
+  "projects": {
+    "title": "项目与活动",
+    "description": "以三币种核算追踪跨月装修、旅行和一次性专项计划，同时不扭曲真实账本现金流。",
+    "emptyTitle": "暂无项目",
+    "emptyDescription": "创建项目或旅行预算，按其结算币种追踪实际支出、计划里程碑与退款。",
+    "activeCount": "{{count}} 个活跃项目",
+    "loadingTitle": "正在加载项目",
+    "loadingDescription": "正在读取您的项目预算与三币种分摊记录。",
+    "errorTitle": "无法加载项目",
+    "errorDescription": "加载项目时出错，请重试。",
+    "createButton": "新建项目",
+    "editButton": "编辑项目",
+    "addPlannedButton": "添加计划项",
+    "assignTxButton": "关联至项目",
+    "openProjectsButton": "打开项目",
+    "showArchived": "显示已归档",
+    "statuses": {
+      "planned": "计划中",
+      "active": "进行中",
+      "completed": "已完成",
+      "archived": "已归档"
+    },
+    "partKinds": {
+      "expense": "实际支出",
+      "refund": "实际退款",
+      "planned_expense": "计划支出",
+      "expected_refund": "预期退款"
+    },
+    "kpi": {
+      "budget": "预算",
+      "spent": "已支出",
+      "baseSpent": "基准币种已支出",
+      "received": "已收退款",
+      "planned": "计划成本",
+      "expected": "预期退款",
+      "remaining": "剩余预算",
+      "estimate": "预计最终成本",
+      "incompleteValue": "不完整（缺少汇率）"
+    },
+    "flags": {
+      "excludedFromTypical": "已从日常月均支出中排除",
+      "includedInTypical": "已计入日常月均支出",
+      "linkedAsset": "已关联至资产"
+    },
+    "provenance": {
+      "trigger": "这个数字从何而来？",
+      "period": "分析期间：{{from}} – {{to}}",
+      "asOf": "估值基准日：{{day}}",
+      "currency": "项目币种：{{currency}}",
+      "version": "公式版本：{{version}}",
+      "sourcesTitle": "数据与汇率来源",
+      "assumptionsTitle": "假设说明",
+      "incompleteTitle": "汇率数据不完整 — 绝不静默归零",
+      "incompleteDescription": "一项或多项外币计划条目缺少情景汇率或定盘汇率：{{missing}}"
+    },
+    "overruns": {
+      "title": "分类限额与超支",
+      "empty": "该项目尚未配置分类限额。",
+      "colCategory": "分类",
+      "colLimit": "限额",
+      "colSpent": "净支出",
+      "colStatus": "状态",
+      "overrunBadge": "超支 {{amount}}",
+      "withinLimitBadge": "未超支"
+    },
+    "topExpenses": {
+      "title": "最大支出项目",
+      "empty": "尚未向该项目分配实际支出。",
+      "colItem": "条目",
+      "colDate": "日期",
+      "colOriginal": "原币金额",
+      "colProject": "项目币种",
+      "colBase": "基准币种",
+      "colFx": "汇率来源"
+    },
+    "parts": {
+      "title": "项目明细与计划里程碑",
+      "empty": "暂无关联条目或计划项。",
+      "colKind": "类型",
+      "colLabel": "说明",
+      "colDate": "日期",
+      "colOriginal": "原币金额",
+      "colProject": "项目币种",
+      "colFx": "汇率 / 情景",
+      "colActions": "操作",
+      "removeButton": "移除",
+      "scenarioTag": "情景：{{source}}",
+      "frozenTag": "冻结：{{source}}",
+      "cachedTag": "缓存定盘：{{source}}",
+      "filterLabel": "Filter project items",
+      "filterAll": "All",
+      "filterLargest": "Largest expenses",
+      "filterPlanned": "Planned"
+    },
+    "documents": {
+      "title": "项目文档",
+      "empty": "该项目暂未附加任何文档。"
+    },
+    "typical": {
+      "title": "日常月均支出对比",
+      "description": "标记为排除的项目将不计入日常消费均值、预测基线与默认 FIRE 测算，但历史现金流、账户余额与年度总额保持不变。",
+      "withoutExcluded": "日常支出（不含已排除项目）",
+      "withProjects": "总支出（含全部项目）",
+      "delta": "期内已排除项目支出"
+    },
+    "form": {
+      "createTitle": "创建项目预算",
+      "editTitle": "编辑项目预算",
+      "nameLabel": "项目名称",
+      "namePlaceholder": "例如：布拉格旅行或卫生间翻新",
+      "currencyLabel": "项目币种",
+      "budgetLabel": "总预算 ({{currency}})",
+      "statusLabel": "状态",
+      "startsOnLabel": "开始日期（可选）",
+      "endsOnLabel": "结束日期（可选）",
+      "visibilityLabel": "可见范围",
+      "visibilityPrivate": "私有",
+      "visibilityShared": "共享",
+      "excludeTypicalLabel": "从日常月均支出中排除",
+      "excludeTypicalHint": "将此项目从日常消费均值与预测基线中剔除，不会更改历史现金流或账户余额。",
+      "saveButton": "保存项目",
+      "saving": "保存中…",
+      "cancelButton": "取消",
+      "plannedTitle": "添加计划项或预期退款",
+      "plannedKindLabel": "条目类型",
+      "plannedLabel": "说明",
+      "plannedLabelPlaceholder": "例如：酒店尾款或机票押金退款",
+      "plannedDateLabel": "预计日期",
+      "plannedCurrencyLabel": "币种",
+      "plannedAmountLabel": "金额",
+      "scenarioFxLabel": "折算为 {{currency}} 的情景汇率（可选，例如 0.04）",
+      "scenarioFxHint": "仅适用于未来计划条目，绝不修改历史支出。",
+      "addPlannedSubmit": "添加计划条目",
+      "quickAssignLabel": "所属项目（可选）",
+      "quickAssignNone": "不关联项目"
+    },
+    "errors": {
+      "overAllocation": "分配金额超过源交易的剩余未分配金额。",
+      "notFound": "在您的可见范围内未找到该项目或源条目。",
+      "revisionConflict": "该项目已在其他标签页被修改，请刷新后重试。",
+      "invalidAmount": "请输入有效的 {{currency}} 金额。",
+      "nameRequired": "请输入项目名称。",
+      "quickAssignFailed": "交易已保存，但关联至项目失败。请前往“项目”页面手动关联。",
+      "generic": "操作失败，请重试。"
+    },
+    "fxSources": {
+      "identity": "No FX conversion",
+      "scenarioUser": "Custom rate"
+    }
+  }
+}

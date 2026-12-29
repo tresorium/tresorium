@@ -1,0 +1,268 @@
+{
+  "dash-day0-start": {
+    "title": "Cómo empezar en 2 minutos",
+    "body": "Añade tu cuenta bancaria principal o sube un extracto CSV — tu bóveda calcula al instante saldos exactos, categorías y el pulso mensual.",
+    "actionLabel": "Importar extracto CSV",
+    "keywords": [
+      "empezar",
+      "cuenta",
+      "csv",
+      "importar",
+      "primeros pasos"
+    ]
+  },
+  "dash-vault-overview": {
+    "title": "Tu bóveda de un vistazo sereno",
+    "body": "La tarjeta superior muestra tu saldo neto exacto y la evolución de 12 meses. Los elementos pendientes quedan ordenados en el botón único de revisión.",
+    "actionLabel": "Abrir Patrimonio",
+    "keywords": [
+      "resumen",
+      "bóveda",
+      "patrimonio neto",
+      "tendencia"
+    ]
+  },
+  "tx-quick-entry": {
+    "title": "Registro rápido y reglas automáticas",
+    "body": "Cada vez que asignas una categoría a un destinatario, Tresorium puede guardar una regla para categorizar automáticamente los movimientos futuros.",
+    "actionLabel": "Categorías y reglas",
+    "keywords": [
+      "movimientos",
+      "gasto",
+      "ingreso",
+      "reglas",
+      "categorías"
+    ]
+  },
+  "import-banks-guide": {
+    "title": "Vista previa segura antes de importar",
+    "body": "Cada importación CSV muestra primero una vista previa completa y marca posibles duplicados antes de que nada toque tu libro mayor.",
+    "actionLabel": "Guía de importación CSV",
+    "keywords": [
+      "importar",
+      "csv",
+      "banco",
+      "duplicados",
+      "extracto"
+    ]
+  },
+  "dash-day0-first-tx": {
+    "title": "Cuenta lista — añade tu primer movimiento o CSV",
+    "body": "Tu cuenta ya está creada, pero el libro sigue vacío. Sube un extracto CSV reciente o escribe un gasto en Treso (ej. «45,50 Panadería») para dar vida a los gráficos.",
+    "actionLabel": "Guía paso a paso CSV",
+    "keywords": [
+      "empezar",
+      "primero",
+      "movimiento",
+      "csv",
+      "importar"
+    ]
+  },
+  "accounts-opening-balance": {
+    "title": "Saldo inicial y límite entre Mío y Nuestro",
+    "body": "Configura un saldo inicial exacto para el día en que empiezas el seguimiento y Tresorium cuadrará al céntimo con tu banco. Mío frente a Nuestro controla la visibilidad en el hogar.",
+    "actionLabel": "Cómo funciona la privacidad del hogar",
+    "keywords": [
+      "cuentas",
+      "cuenta",
+      "saldo inicial",
+      "saldo",
+      "mío",
+      "nuestro"
+    ]
+  },
+  "accounts-opening-unknown": {
+    "title": "Completa el saldo inicial pendiente",
+    "body": "Una o más cuentas aún no tienen saldo inicial. Sin ese dato, el saldo calculado solo refleja los movimientos importados en lugar del saldo real de tu banco.",
+    "actionLabel": "Abrir Cuentas",
+    "keywords": [
+      "saldo inicial",
+      "saldo",
+      "falta",
+      "cuenta"
+    ]
+  },
+  "tx-transfer-vs-expense": {
+    "title": "Las transferencias propias no son gastos",
+    "body": "Cuando mueves dinero entre tus propias cuentas (ahorro o pago de tarjeta de crédito), elige Transferencia en lugar de Gasto para mantener intacto tu gasto mensual.",
+    "actionLabel": "Ir al campo de categoría",
+    "keywords": [
+      "transferencia",
+      "gasto",
+      "movimientos",
+      "doble conteo",
+      "categoría"
+    ]
+  },
+  "import-conflicts-help": {
+    "title": "Resuelve los conflictos detectados antes de guardar",
+    "body": "La vista previa detectó filas que coinciden con movimientos ya registrados. Revisa cada conflicto y elige Omitir o Importar de todos modos antes de confirmar el lote.",
+    "actionLabel": "Abrir guía CSV",
+    "keywords": [
+      "importar",
+      "conflictos",
+      "duplicados",
+      "csv",
+      "vista previa"
+    ]
+  },
+  "import-invalid-rows-help": {
+    "title": "Corrige las filas con formato incorrecto en tu CSV",
+    "body": "Algunas filas tienen una fecha, importe o divisa no válidos. Revisa el mapeo de columnas en la vista previa — las filas inválidas nunca se importan en silencio.",
+    "actionLabel": "Ver ejemplo de formato CSV",
+    "keywords": [
+      "importar",
+      "inválido",
+      "filas",
+      "csv",
+      "formato",
+      "separador"
+    ]
+  },
+  "inbox-automation-overview": {
+    "title": "Bandeja: cola segura para alertas del teléfono",
+    "body": "Los avisos de pago enviados desde MacroDroid, Tasker o Apple Shortcuts llegan primero aquí para revisión. Nada entra en tu libro hasta que lo apruebas.",
+    "actionLabel": "Configuración del móvil paso a paso",
+    "keywords": [
+      "bandeja",
+      "teléfono",
+      "macrodroid",
+      "tasker",
+      "shortcuts",
+      "automatización",
+      "notificaciones"
+    ]
+  },
+  "inbox-review-queue-help": {
+    "title": "Eventos pendientes en la Bandeja esperan tu decisión",
+    "body": "Aprueba avisos de pago válidos, asigna categorías o descarta duplicados. Los eventos descartados con el mismo Idempotency-Key no volverán a aparecer.",
+    "actionLabel": "Cómo funciona la Bandeja",
+    "keywords": [
+      "bandeja",
+      "cola",
+      "pendientes",
+      "revisión"
+    ]
+  },
+  "cashflow-sankey-overview": {
+    "title": "Cómo leer el diagrama de flujo Sankey",
+    "body": "El diagrama separa tus ingresos a la izquierda de tus gastos y ahorro a la derecha. Las transferencias internas confirmadas entre tus propias cuentas se excluyen automáticamente para no inflar totales.",
+    "actionLabel": "Ver movimientos",
+    "keywords": [
+      "flujo",
+      "sankey",
+      "ingresos",
+      "gastos",
+      "ahorro",
+      "transferencias"
+    ]
+  },
+  "cashflow-bars-mobile": {
+    "title": "Barras por categoría y acceso rápido al detalle",
+    "body": "Toca cualquier barra de categoría para saltar directamente a sus movimientos del periodo seleccionado. Puedes alternar en cualquier momento entre la vista compacta en barras y el diagrama Sankey completo.",
+    "keywords": [
+      "flujo",
+      "barras",
+      "móvil",
+      "categorías",
+      "detalle"
+    ]
+  },
+  "cashflow-compare-yearly": {
+    "title": "Comparar meses y tendencias anuales",
+    "body": "Usa Comparar para detectar cambios exactos mes a mes por categoría, o cambia a Anual para revisar los 12 meses lado a lado con precisión al céntimo.",
+    "keywords": [
+      "flujo",
+      "comparar",
+      "anual",
+      "tendencia",
+      "mes"
+    ]
+  },
+  "cashflow-uncategorized-signal": {
+    "title": "Hay movimientos sin categoría en este periodo",
+    "body": "Algunas operaciones de este intervalo aún no tienen categoría. Asígnalas o crea una regla determinista para que los futuros informes se mantengan limpios automáticamente.",
+    "actionLabel": "Abrir Categorías y reglas",
+    "keywords": [
+      "sin categoría",
+      "reglas",
+      "categorías",
+      "flujo"
+    ]
+  },
+  "banks-ais-readonly": {
+    "title": "Banca abierta de solo lectura (AIS) y permiso de 90 días",
+    "body": "Las conexiones bancarias usan acceso de solo lectura (AIS) — Tresorium nunca puede iniciar pagos. Los permisos bancarios suelen durar 90 días y pueden renovarse o revocarse en cualquier momento.",
+    "actionLabel": "Guía de Enable Banking",
+    "keywords": [
+      "bancos",
+      "enable banking",
+      "ais",
+      "psd2",
+      "consentimiento",
+      "solo lectura"
+    ]
+  },
+  "banks-consent-expiring-signal": {
+    "title": "Un permiso bancario caduca en menos de 14 días",
+    "body": "Renueva tu autorización bancaria antes de que caduque para que la importación automática de movimientos continúe sin huecos.",
+    "keywords": [
+      "banco",
+      "permiso",
+      "caduca",
+      "renovar",
+      "90 días"
+    ]
+  },
+  "banks-connection-expired-signal": {
+    "title": "Una conexión bancaria ha caducado",
+    "body": "Vuelve a conectar el banco para reanudar la descarga de nuevos extractos. Los movimientos ya sincronizados permanecen seguros en tu libro.",
+    "keywords": [
+      "banco",
+      "caducado",
+      "reconectar",
+      "sincronización"
+    ]
+  },
+  "rules-priority-order": {
+    "title": "Cómo funciona la prioridad de las reglas deterministas",
+    "body": "Las reglas siempre se aplican antes que cualquier sugerencia opcional de IA, por orden de prioridad (el número más bajo gana primero). Puedes probar expresiones regulares o instalar un paquete regional en cualquier momento.",
+    "keywords": [
+      "reglas",
+      "prioridad",
+      "regex",
+      "categorización",
+      "paquete de reglas"
+    ]
+  },
+  "rules-categories-hierarchy": {
+    "title": "Categorías en dos niveles y archivo seguro",
+    "body": "Mantén claras las categorías principales (ej. Vivienda, Alimentación, Transporte) con subcategorías opcionales debajo. Archivar una categoría la oculta de los selectores sin perder los informes históricos.",
+    "keywords": [
+      "categorías",
+      "jerarquía",
+      "archivar",
+      "subcategorías"
+    ]
+  },
+  "rules-tags-crosscut": {
+    "title": "Etiquetas transversales sin duplicar categorías",
+    "body": "Usa etiquetas para temas que cruzan varias categorías — como un viaje, una deducción fiscal o un gasto reembolsable — en lugar de multiplicar tu árbol de categorías.",
+    "keywords": [
+      "etiquetas",
+      "tags",
+      "filtro",
+      "categorías"
+    ]
+  },
+  "rules-empty-signal": {
+    "title": "Aún no tienes reglas de categorización activas",
+    "body": "Crea tu primera regla para un destinatario recurrente o aplica un paquete inicial para que los movimientos importados se clasifiquen solos.",
+    "keywords": [
+      "reglas",
+      "inicial",
+      "vacío",
+      "automatización"
+    ]
+  }
+}

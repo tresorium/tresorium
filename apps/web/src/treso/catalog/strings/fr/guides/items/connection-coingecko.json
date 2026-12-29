@@ -1,0 +1,40 @@
+{
+  "title": "CoinGecko",
+  "badge": "Forfait Demo ou Pro",
+  "summary": "Cours automatisés des cryptomonnaies pour portefeuilles observés et positions manuelles.",
+  "steps": {
+    "open_dashboard": {
+      "title": "Ouvrez CoinGecko Developer Dashboard",
+      "body": "Connectez-vous à CoinGecko et choisissez le forfait Demo API (inscription gratuite) ou un forfait Pro payant."
+    },
+    "generate_key": {
+      "title": "Générez une nouvelle clé API",
+      "body": "Dans l'onglet API Keys, créez une nouvelle clé et copiez le jeton généré."
+    },
+    "select_tier_test": {
+      "title": "Choisissez Demo ou Pro puis testez",
+      "body": "Collez la clé dans Tresorium, sélectionnez le niveau Demo ou Pro adapté, lancez un test et scellez-la dans le coffre."
+    }
+  },
+  "copyBoxes": {
+    "coingecko_checklist": {
+      "label": "Vérification rapide avant le test",
+      "content": "• Sélectionner la bonne offre : Demo API ou Pro API\n• Vérifier l'absence d'espaces superflus lors du collage\n• Les Valorisations groupées manuelles et CSV fonctionnent toujours sans clé"
+    }
+  },
+  "externalLinks": {
+    "signup": "Ouvrir CoinGecko Developer Dashboard"
+  },
+  "caveat": "Choisissez le niveau correspondant à votre clé : Demo (api.coingecko.com) ou Pro payant (pro-api.coingecko.com). Les soldes on-chain s'actualisent déjà sans clé.",
+  "primaryCtaLabel": "Aller au formulaire de clé",
+  "keywords": [
+    "coingecko",
+    "crypto",
+    "bitcoin",
+    "eth",
+    "api",
+    "clé",
+    "demo",
+    "pro"
+  ]
+}

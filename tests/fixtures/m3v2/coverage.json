@@ -1,0 +1,10 @@
+{
+  "expectedPeriod": { "from": "2026-01-01", "to": "2026-04-01" },
+  "coveredFills": [
+    { "from": "2026-01-01", "to": "2026-02-01" },
+    { "from": "2026-03-01", "to": "2026-04-01" }
+  ],
+  "expectedMissingFeb": [{ "from": "2026-02-01", "to": "2026-03-01" }],
+  "missingCostBases": 2,
+  "staleQuotes": 1
+}

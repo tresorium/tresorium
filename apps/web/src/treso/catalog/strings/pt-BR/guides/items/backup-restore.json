@@ -1,0 +1,55 @@
+{
+  "title": "Backup e restauração segura do espaço",
+  "badge": "Local sem IA · Prévia antes de gravar",
+  "summary": "Baixe um arquivo portátil completo (CSV, JSON, anexos e manifesto SHA-256) ou rode uma prévia simulada de restauração para verificar a contagem de cada tabela antes de gravar qualquer registro.",
+  "steps": {
+    "choose_archive_type": {
+      "title": "Escolha o arquivo certo para a tarefa",
+      "body": "O Backup do aplicativo aqui exporta e restaura todo o seu espaço Tresorium. O Pacote para o contador (/business/accountant) exporta faturas e resumos empresariais mensais, enquanto o Cofre de emergência (/emergency-vault) monta um kit de recuperação criptografado com age para familiares."
+    },
+    "download_zip_verify": {
+      "title": "Baixe o arquivo ZIP completo e confira o manifesto",
+      "body": "Clique em Baixar backup de dados — por padrão o arquivo inclui todos os dados acessíveis a você no espaço (escopo Tudo), independentemente da aba ativa Meu / Nosso, junto com um manifesto SHA-256."
+    },
+    "store_offline": {
+      "title": "Guarde o arquivo com segurança (contém documentos descriptografados)",
+      "body": "O ZIP de backup contém recibos e documentos descriptografados, portanto mantenha-o em armazenamento criptografado. Segredos de login, chaves API BYOK e dados comerciais de mercado não redistribuíveis são excluídos das exportações."
+    },
+    "preview_restore": {
+      "title": "Rode primeiro uma prévia simulada da restauração",
+      "body": "Na seção Restaurar abaixo, selecione seu arquivo ZIP e os escopos de destino (privado / compartilhado) e clique em Prévia do plano de restauração para conferir o hash SHA-256, as contagens de registros e eventuais cotações comerciais omitidas antes de confirmar."
+    },
+    "reauth_commit": {
+      "title": "Reautentique-se e confirme a restauração",
+      "body": "Restaurar dados exige o papel de Proprietário do espaço e uma nova autenticação com senha. Confirme a restauração apenas após revisar as contagens da prévia."
+    }
+  },
+  "copyBoxes": {
+    "backup_restore_checklist": {
+      "label": "Lista de verificação de backup e restauração",
+      "content": "• Backup do aplicativo (/export): arquivo portátil completo com CSV + JSON + anexos + manifesto SHA-256\n• Pacote para o contador (/business/accountant): faturas empresariais mensais e resumo para contabilidade\n• Cofre de emergência (/emergency-vault): kit de recuperação criptografado com age para familiares de confiança\n• Sempre rode a Prévia do plano de restauração e tenha sua senha de Proprietário em mãos para reautenticação"
+    }
+  },
+  "conditionalWarnings": {
+    "archive_vs_packs": {
+      "title": "Backup do app ≠ Pacote do contador ≠ Cofre de emergência",
+      "body": "Use esta tela para backups portáteis completos e restauração do espaço. Use Para contador para entregas à contabilidade e Cofre de emergência para recuperação familiar criptografada. Chaves API de provedores e feeds comerciais de mercado são excluídos por segurança."
+    },
+    "scope_all_default": {
+      "title": "O backup inclui todos os dados acessíveis do espaço",
+      "body": "Mesmo com o seletor de visão em Meu ou Nosso, o backup completo em ZIP exporta todos os escopos acessíveis a você. Os dados privados de outros membros do domicílio permanecem estritamente isolados."
+    }
+  },
+  "caveat": "A restauração nunca grava registros até você confirmar explicitamente após revisar a prévia do plano e concluir a reautenticação com senha de Proprietário.",
+  "primaryCtaLabel": "Ir para a seção Restaurar",
+  "keywords": [
+    "backup",
+    "exportar",
+    "restaurar",
+    "zip",
+    "arquivo",
+    "sha256",
+    "manifesto",
+    "recuperação"
+  ]
+}

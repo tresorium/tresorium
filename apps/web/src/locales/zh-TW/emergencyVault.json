@@ -1,0 +1,126 @@
+{
+  "emergencyVault": {
+    "title": "應急檔案",
+    "description": "受重新驗證保護的緊急應變檢核表與重要指示，供受信任的家庭聯絡人參考。",
+    "emptyTitle": "應急檔案目前為空",
+    "emptyDescription": "在重新驗證保護下儲存重要金融機構參照資訊與定期檢視提醒。",
+    "reviewInterval": "每 {{days}} 天定期檢視一次",
+    "reviewNeeded": "建議檢視",
+    "upToDate": "已為最新",
+    "reviewReasonsTitle": "檢視觸發原因",
+    "reviewReasons": {
+      "empty_vault": "尚未儲存任何緊急應變項目",
+      "review_date_due": "已達預定檢視日期",
+      "wealth_changed": "自上次更新應急檔案以來帳戶或資產已有變動"
+    },
+    "forbiddenTitle": "嚴禁儲存密碼、PIN、完整卡號、CVV、2FA 密鑰、復原碼、API 權杖、私鑰與助記詞。",
+    "limitationNotice": "格式驗證可攔截已知的憑證格式、卡號、私鑰、助記詞與權杖，但無法保證偵測以一般文字撰寫的任意密碼。切勿輸入密碼或機密；原始備註與附件文字絕不會自動匯入。",
+    "addItemTitle": "新增受控緊急應變項目",
+    "editItemTitle": "更新緊急應變項目",
+    "formHint": "簡短說明上限 240 字元。僅接受卡號末 4 碼與通過網路格式驗證的公開加密貨幣地址。",
+    "itemsTitle": "已儲存的緊急應變項目",
+    "itemsDescription": "以您的範圍 DEK 加密儲存，絕不納入標準 ZIP 備份。",
+    "inventoryTitle": "偵測到的資產與合約參照",
+    "inventoryDescription": "來自您可見範圍的高層級摘要參照（不含原始備註或附件文字）。",
+    "inventoryCount": "{{count}} 個可見項目",
+    "actions": "操作",
+    "saveBtn": "儲存項目",
+    "updateBtn": "更新項目",
+    "saving": "儲存中…",
+    "editBtn": "編輯",
+    "cancelEdit": "取消",
+    "savedNotice": "緊急應變項目已加密並儲存。",
+    "updatedNotice": "緊急應變項目已更新。",
+    "loadError": "無法載入應急檔案項目。",
+    "saveError": "無法儲存應急檔案項目。",
+    "visibility": {
+      "private": "私人（僅我本人）",
+      "shared": "共同（家庭）"
+    },
+    "fields": {
+      "section": "區段",
+      "visibility": "範圍",
+      "label": "機構或項目名稱",
+      "contact": "聯絡管道",
+      "instruction": "應變處理指示",
+      "last4": "末 4 碼（選填）",
+      "location": "文件或硬體存放位置（選填）",
+      "publicAddress": "公開加密貨幣地址（選填）",
+      "reviewOn": "下次檢視日期（選填）"
+    },
+    "placeholders": {
+      "label": "例如：主要銀行活存帳戶",
+      "contact": "例如：繼承專線或理專電話",
+      "instruction": "例如：攜帶證明文件至分行辦理；切勿填寫密碼或 PIN",
+      "location": "例如：家中書櫃第 2 層資料夾",
+      "publicAddress": "例如：bc1...、0x... 或 solana:..."
+    },
+    "sections": {
+      "banks": "銀行",
+      "brokers": "券商",
+      "bonds": "政府公債",
+      "crypto": "加密貨幣",
+      "metals": "貴金屬",
+      "real_estate": "不動產",
+      "vehicles": "車輛",
+      "loans": "貸款與負債",
+      "policies": "保險與保單",
+      "business": "商業與會計",
+      "instructions": "指示與聯絡人"
+    },
+    "export": {
+      "title": "需重新驗證之可列印 HTML/PDF 匯出",
+      "description": "產生可離線於本機列印為 PDF 的獨立 HTML 文件，零外部資源、不經 PWA 快取且嚴格隔離範圍。",
+      "scopeLabel": "納入的財富範圍",
+      "views": {
+        "mine": "我的財富（僅私人）",
+        "ours": "共同（僅家庭）",
+        "all": "我的 + 共同（絕不含伴侶私人）"
+      },
+      "amountsLabel": "金額揭露程度",
+      "amounts": {
+        "none": "不顯示金額（預設）",
+        "approximate": "約略金額（四捨五入至千位）",
+        "full": "完整精確金額"
+      },
+      "includeLocations": "包含貴重物品與硬體的實體存放位置",
+      "includeAddresses": "包含公開加密貨幣地址",
+      "selectCol": "納入",
+      "selectionModeLabel": "匯出選取模式",
+      "selectionModes": {
+        "explicit": "僅匯出明確勾選項目（{{items}} 項應急項目、{{inventory}} 項資產參照）",
+        "allInView": "所選範圍內全部可見內容（須明確確認）"
+      },
+      "selectionRequired": "請於上方至少勾選一項應急項目或資產參照，或明確切換選取模式以匯出範圍內全部內容。",
+      "reauthPasswordLabel": "請確認密碼以授權此次一次性匯出",
+      "noAutoDeliveryNotice": "Tresorium 絕不會自動寄送應急檔案，也不提供失聯自動觸發機制。每位伴侶皆須自行確認並匯出其私人部分。",
+      "downloadHtmlBtn": "確認並下載可列印 HTML",
+      "exporting": "授權並匯出中…",
+      "downloadedNotice": "已於本機下載可列印的應急檔案 HTML，您可以離線開啟並視需要列印成 PDF。",
+      "passwordRequired": "請輸入您目前的密碼以確認此次匯出。",
+      "reauthFailed": "重新驗證失敗，請確認密碼後再試一次。",
+      "failed": "應急檔案匯出失敗或遭封鎖。",
+      "outOfScopeBadge": "超出匯出範圍",
+      "summaryTitle": "匯出摘要",
+      "summaryIncluded": "將在「{{scope}}」範圍內匯出 {{total}} 筆記錄（{{items}} 筆保險箱條目，{{inventory}} 筆資產清單）。",
+      "scopeMismatchWarning": "有 {{excluded}} 項已選記錄超出目前範圍（{{scope}}）將被省略。匯出前請將範圍擴大為「全部」或取消勾選這些項目。",
+      "expandScopeAction": "包含全部範圍",
+      "pruneExcludedAction": "取消勾選範圍外條目",
+      "scopeSyncing": "正在同步所選範圍的摘要…",
+      "scopeSyncError": "無法載入所選匯出範圍的項目，請重試。"
+    },
+    "bundle": {
+      "recipientLabel": "離線 age 公鑰接收者（選填，用於 .zip.age 加密包）",
+      "recipientPlaceholder": "age1pq1... 或 age1...",
+      "separateChannelHint": "僅貼上公開的 age 接收者公鑰（切勿貼上 AGE-SECRET-KEY-...）。請透過獨立的實體或帶外管道交付解密私鑰，並事先離線測試解密一次。",
+      "downloadAgeBtn": "確認並下載加密 .zip.age 封裝檔",
+      "recipientRequired": "請輸入有效的公開 age 接收者（age1pq1... 或 age1...）以建立加密封裝檔。",
+      "downloadedNotice": "已下載加密的 .zip.age 應急檔案封裝檔。請使用官方 age v1.4.0 測試離線解密並驗證 manifest.json 中的 SHA-256 雜湊值。",
+      "failed": "加密應急檔案封裝檔匯出失敗或遭封鎖。"
+    },
+    "statusChecking": "檢查中...",
+    "statusError": "無法取得狀態",
+    "statusEmpty": "尚未設定",
+    "closeFormBtn": "隱藏表單"
+  }
+}

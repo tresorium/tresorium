@@ -1,0 +1,51 @@
+{
+  "title": "Paket Akuntan: ZIP Biasa vs .zip.age Terenkripsi",
+  "badge": "Autentikasi ulang · Pengiriman aman",
+  "summary": "Ekspor bundel bulanan lengkap berisi faktur dan ringkasan CSV/PDF, dengan pilihan antara ZIP biasa dan .zip.age terenkripsi ujung-ke-ujung.",
+  "steps": {
+    "select_period": {
+      "title": "Pilih bulan atau kuartal pembukuan",
+      "body": "Tentukan periode akuntansi yang akan diserahkan — Tresorium mengumpulkan faktur dan buku ringkasan yang cocok secara otomatis."
+    },
+    "verify_invoices": {
+      "title": "Periksa kelengkapan dan total faktur",
+      "body": "Pastikan semua faktur penjualan dan pembelian pada periode terpilih sudah terlampir dengan tanggal dan nominal yang tepat."
+    },
+    "choose_encryption": {
+      "title": "Pilih ZIP biasa atau .zip.age terenkripsi",
+      "body": "Pilih .zip.age setiap kali mengirim berkas lewat email atau pesan menggunakan kunci publik age akuntan Anda. Gunakan ZIP biasa hanya untuk unggah langsung ke portal akuntansi terenkripsi."
+    },
+    "reauthenticate": {
+      "title": "Lakukan autentikasi ulang sebelum mengunduh",
+      "body": "Pembuatan bundel memerlukan konfirmasi kata sandi atau Passkeys terbaru untuk melindungi dokumen bisnis pada sesi yang sedang terbuka."
+    },
+    "deliver_safely": {
+      "title": "Kirim melalui saluran yang aman",
+      "body": "Kirimkan arsip yang diunduh ke akuntan Anda dan jangan pernah mengirim kunci atau kata sandi di pesan yang sama dengan berkasnya."
+    }
+  },
+  "copyBoxes": {
+    "accountant_checklist": {
+      "label": "Perbandingan ZIP vs .zip.age",
+      "content": "• ZIP — hanya untuk unggah langsung ke portal HTTPS akuntan Anda\n• .zip.age — terenkripsi ujung-ke-ujung ke kunci publik age penerima (aman bahkan lewat email biasa)"
+    }
+  },
+  "conditionalWarnings": {
+    "zip_vs_age": {
+      "title": "Kapan memilih ZIP vs .zip.age terenkripsi",
+      "body": "ZIP biasa tidak terenkripsi — unggah hanya ke portal akuntansi HTTPS yang tepercaya. Untuk lampiran email, pilih .zip.age yang dienkripsi dengan kunci publik age akuntan Anda."
+    }
+  },
+  "caveat": "Bundel dibuat sesuai permintaan dari catatan ruang kerja Bisnis saat ini — tinjau total ringkasan sebelum mengirim.",
+  "primaryCtaLabel": "Ke pemilih periode paket",
+  "keywords": [
+    "akuntan",
+    "paket",
+    "zip",
+    "age",
+    "enkripsi",
+    "faktur",
+    "autentikasi ulang",
+    "ekspor"
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "dash-day0-start": {
+    "title": "Kom igång på 2 minuter",
+    "body": "Lägg till ditt huvudkonto eller ladda upp ett CSV-utdrag — valvet beräknar genast exakta saldon, kategorier och månadspuls.",
+    "actionLabel": "Importera CSV-utdrag",
+    "keywords": [
+      "start",
+      "konto",
+      "csv",
+      "import",
+      "kom igång"
+    ]
+  },
+  "dash-vault-overview": {
+    "title": "Hela ditt valv i en lugn överblick",
+    "body": "Det översta valvkortet visar ditt exakta nettosaldo och 12-månaderstrend. Väntande poster ligger samlade i den enda granskningsknappen.",
+    "actionLabel": "Öppna Förmögenhet",
+    "keywords": [
+      "översikt",
+      "valv",
+      "nettoförmögenhet",
+      "trend"
+    ]
+  },
+  "tx-quick-entry": {
+    "title": "Snabbregistrering & automatiska regler",
+    "body": "När du tilldelar en mottagare en kategori kan Tresorium spara en regel så att framtida transaktioner kategoriseras automatiskt.",
+    "actionLabel": "Kategorier & regler",
+    "keywords": [
+      "transaktioner",
+      "utgift",
+      "inkomst",
+      "regler",
+      "kategorier"
+    ]
+  },
+  "import-banks-guide": {
+    "title": "Trygg förhandsgranskning före import",
+    "body": "Varje CSV-import visar en fullständig förhandsgranskning och flaggar möjliga dubbletter innan någonting bokförs i huvudboken.",
+    "actionLabel": "Guide för CSV-import",
+    "keywords": [
+      "import",
+      "csv",
+      "bank",
+      "dubbletter",
+      "kontoutdrag"
+    ]
+  },
+  "dash-day0-first-tx": {
+    "title": "Kontot är redo — lägg till din första transaktion eller CSV",
+    "body": "Ditt konto är klart, men huvudboken är fortfarande tom. Ladda upp ett aktuellt CSV-utdrag eller skriv en utgift i Treso (t.ex. ”45,50 Bageri”) för att väcka diagrammen till liv.",
+    "actionLabel": "Steg-för-steg för CSV-import",
+    "keywords": [
+      "start",
+      "första",
+      "transaktion",
+      "csv",
+      "import"
+    ]
+  },
+  "accounts-opening-balance": {
+    "title": "Ingående saldo & gränsen mellan Mitt och Vårt",
+    "body": "Ange ett exakt ingående saldo för startdagen så att Tresorium stämmer på öret mot banken. Mitt respektive Vårt styr synligheten i hushållet.",
+    "actionLabel": "Så fungerar hushållsintegritet",
+    "keywords": [
+      "konton",
+      "konto",
+      "ingående",
+      "saldo",
+      "mitt",
+      "vårt"
+    ]
+  },
+  "accounts-opening-unknown": {
+    "title": "Komplettera saknat ingående saldo",
+    "body": "Ett eller flera konton saknar ännu ingående saldo. Utan det visar det beräknade saldot bara importerade poster och inte hela ditt banksaldo.",
+    "actionLabel": "Öppna Konton",
+    "keywords": [
+      "ingående",
+      "saldo",
+      "saknas",
+      "konto"
+    ]
+  },
+  "tx-transfer-vs-expense": {
+    "title": "Egna överföringar är inte utgifter",
+    "body": "När du flyttar pengar mellan dina egna konton (till sparkonto eller betalning av kreditkort), välj Överföring i stället för Utgift så att månadsutgifterna förblir korrekta.",
+    "actionLabel": "Fokusera kategorifältet",
+    "keywords": [
+      "överföring",
+      "utgift",
+      "transaktioner",
+      "dubbelräkning",
+      "kategori"
+    ]
+  },
+  "import-conflicts-help": {
+    "title": "Lös flaggade konflikter före sparning",
+    "body": "Förhandsgranskningen hittade rader som matchar befintliga poster i huvudboken. Granska varje konflikt och välj Hoppa över eller Importera ändå innan du sparar batchen.",
+    "actionLabel": "Öppna CSV-genomgången",
+    "keywords": [
+      "import",
+      "konflikter",
+      "dubbletter",
+      "csv",
+      "förhandsgranskning"
+    ]
+  },
+  "import-invalid-rows-help": {
+    "title": "Rätta felformaterade rader i din CSV-fil",
+    "body": "Vissa rader har ogiltigt datum, belopp eller valuta. Kontrollera kolumnmappningen i förhandsgranskningen — ogiltiga rader importeras aldrig i smyg.",
+    "actionLabel": "Visa CSV-exempelformat",
+    "keywords": [
+      "import",
+      "ogiltiga",
+      "rader",
+      "csv",
+      "format",
+      "avgränsare"
+    ]
+  },
+  "inbox-automation-overview": {
+    "title": "Ekonomisk inkorg: trygg granskningskö för mobilnotiser",
+    "body": "Betalningsaviseringar från MacroDroid, Tasker eller Apple Shortcuts hamnar här för granskning först. Ingenting når huvudboken förrän du godkänner.",
+    "actionLabel": "Mobilinställning steg för steg",
+    "keywords": [
+      "inkorg",
+      "mobil",
+      "macrodroid",
+      "tasker",
+      "shortcuts",
+      "automatisering",
+      "aviseringar"
+    ]
+  },
+  "inbox-review-queue-help": {
+    "title": "Väntande inkorgshändelser inväntar ditt beslut",
+    "body": "Godkänn giltiga betalningsaviseringar, välj kategorier eller avfärda dubbletter. Avfärdade händelser med samma idempotency-nyckel dyker inte upp igen.",
+    "actionLabel": "Så fungerar Inkorgen",
+    "keywords": [
+      "inkorg",
+      "kö",
+      "väntande",
+      "granskning"
+    ]
+  },
+  "cashflow-sankey-overview": {
+    "title": "Så läser du Sankey-diagrammet för kassaflöde",
+    "body": "Flödet skiljer dina inflöden till vänster från utgifter och sparande till höger. Bekräftade interna överföringar mellan dina egna konton utesluts automatiskt så att de aldrig blåser upp summorna.",
+    "actionLabel": "Granska transaktioner",
+    "keywords": [
+      "kassaflöde",
+      "sankey",
+      "inkomst",
+      "utgifter",
+      "sparande",
+      "överföringar"
+    ]
+  },
+  "cashflow-bars-mobile": {
+    "title": "Kategoristaplar och snabb fördjupning",
+    "body": "Tryck på valfri kategoristapel för att hoppa direkt till de underliggande transaktionerna för vald period. Du kan när som helst växla mellan den kompakta stapelvyn och hela Sankey-flödet.",
+    "keywords": [
+      "kassaflöde",
+      "staplar",
+      "mobil",
+      "kategorier",
+      "detaljvy"
+    ]
+  },
+  "cashflow-compare-yearly": {
+    "title": "Jämför månader och årsvisa trender",
+    "body": "Använd Jämför för att se exakta skiftningar månad för månad per kategori, eller växla till Årsvis för att granska alla 12 månader sida vid sida i exakta ören.",
+    "keywords": [
+      "kassaflöde",
+      "jämför",
+      "årsvis",
+      "trend",
+      "månad"
+    ]
+  },
+  "cashflow-uncategorized-signal": {
+    "title": "Okategoriserade poster finns i denna period",
+    "body": "Vissa transaktioner i intervallet saknar ännu kategori. Tilldela dem eller lägg till en deterministisk regel så att kommande rapporter förblir prydliga automatiskt.",
+    "actionLabel": "Öppna Kategorier & regler",
+    "keywords": [
+      "okategoriserad",
+      "regler",
+      "kategorier",
+      "kassaflöde"
+    ]
+  },
+  "banks-ais-readonly": {
+    "title": "Skrivskyddad open banking (AIS) & 90-dagars samtycke",
+    "body": "Bankkopplingar använder enbart läsbehörighet via Account Information Service — Tresorium kan aldrig initiera betalningar. Banksamtycken gäller normalt i 90 dagar och kan förnyas eller återkallas när som helst.",
+    "actionLabel": "Guide för Enable Banking",
+    "keywords": [
+      "banker",
+      "enable banking",
+      "ais",
+      "psd2",
+      "samtycke",
+      "skrivskyddad"
+    ]
+  },
+  "banks-consent-expiring-signal": {
+    "title": "Banksamtycket löper ut inom 14 dagar",
+    "body": "Förnya din bankauktorisering innan den löper ut så att automatisk transaktionsimport fortsätter utan luckor.",
+    "keywords": [
+      "bank",
+      "samtycke",
+      "löper ut",
+      "förnya",
+      "90 dagar"
+    ]
+  },
+  "banks-connection-expired-signal": {
+    "title": "En bankkoppling har löpt ut",
+    "body": "Återanslut banken för att fortsätta hämta nya kontoutdrag. Redan synkroniserade transaktioner ligger kvar tryggt i huvudboken.",
+    "keywords": [
+      "bank",
+      "utgången",
+      "återanslut",
+      "synk"
+    ]
+  },
+  "rules-priority-order": {
+    "title": "Så fungerar deterministisk regelprioritet",
+    "body": "Regler körs alltid före valfria AI-förslag, i prioritetsordning (lägst tal vinner först). Du kan testa regex-mönster eller installera ett regionalt startpaket när som helst.",
+    "keywords": [
+      "regler",
+      "prioritet",
+      "regex",
+      "kategorisering",
+      "regelpaket"
+    ]
+  },
+  "rules-categories-hierarchy": {
+    "title": "Tvånivåkategorier och trygg arkivering",
+    "body": "Håll toppkategorierna tydliga (t.ex. Boende, Mat, Transport) med valfria underkategorier. Att arkivera en kategori döljer den i listor utan att påverka historiska rapporter.",
+    "keywords": [
+      "kategorier",
+      "hierarki",
+      "arkivera",
+      "underkategorier"
+    ]
+  },
+  "rules-tags-crosscut": {
+    "title": "Tvärgående taggar utan att duplicera kategorier",
+    "body": "Använd taggar för teman som spänner över flera kategorier — som en resa, ett skatteavdrag eller utlägg som ska ersättas — i stället för att bygga ett spretigt kategoriträd.",
+    "keywords": [
+      "taggar",
+      "etiketter",
+      "filter",
+      "kategorier"
+    ]
+  },
+  "rules-empty-signal": {
+    "title": "Inga aktiva kategoriseringsregler ännu",
+    "body": "Skapa din första regel för en återkommande mottagare eller använd ett startpaket så kategoriseras importerade transaktioner automatiskt.",
+    "keywords": [
+      "regler",
+      "startpaket",
+      "tom",
+      "automatisering"
+    ]
+  }
+}

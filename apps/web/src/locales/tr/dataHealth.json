@@ -1,0 +1,187 @@
+{
+  "dataHealth": {
+    "title": "Veri sağlığı",
+    "description": "Ekstre kapsamı sürekliliği, mutabık bakiyeler, içe aktarma çakışmaları, eksik belgeler, transfer çiftleri, lotlar ve değerleme güncelliği.",
+    "emptyTitle": "Veri sağlığı sorunu yok",
+    "emptyDescription": "Seçilen dönem için kontrol edilen tüm hesaplar, ekstreler, belgeler ve piyasa verileri tutarlı görünüyor.",
+    "issueCount": "İncelenecek {{count}} öğe",
+    "loadingTitle": "Veri sağlığı kontrol ediliyor",
+    "loadingDescription": "Ekstre kapsamı, bakiyeler, içe aktarmalar, belgeler ve piyasa verileri değerlendiriliyor.",
+    "errorTitle": "Veri sağlığı yüklenemedi",
+    "errorDescription": "Bağlantınızı kontrol edip tanılama verilerini yenilemeyi deneyin.",
+    "disabledTitle": "Veri sağlığı modülü kapalı",
+    "disabledDescription": "Ekstre kapsamını, bakiye mutabakatını ve değerleme boşluklarını izlemek için Alan kurulumundan Veri sağlığı modülünü etkinleştirin.",
+    "enableModuleAction": "Alan kurulumunu aç",
+    "refresh": "Yenile",
+    "openFullView": "Veri sağlığını aç",
+    "noScoreNote": "Yalnızca eyleme dönüştürülebilir tanılamalar — kapalı sayısal puan yok.",
+    "period": {
+      "from": "Başlangıç",
+      "to": "Bitiş (hariç)",
+      "range": "{{from}} – {{to}}"
+    },
+    "summary": {
+      "coverageStatus": "Ekstre kapsamı",
+      "continuityDate": "Kesintisiz veri başlangıcı",
+      "statementContinuity": "{{day}} tarihinden beri ekstreler kesintisiz",
+      "continuityUnknown": "Henüz belirlenmedi",
+      "affectedReports": "Etkilenen raporlar",
+      "noAffectedReports": "Yok",
+      "openIssues": "Açık bulgular",
+      "asOf": "{{day}} itibarıyla kontrol edildi"
+    },
+    "coverageStatus": {
+      "complete": "Tam",
+      "gapped": "Boşluklar tespit edildi",
+      "unknown": "Bilinmiyor"
+    },
+    "openingState": {
+      "known": "Açılış bakiyesi biliniyor",
+      "unknown": "Açılış bakiyesi bilinmiyor"
+    },
+    "categories": {
+      "all": "Tümü",
+      "statements": "Ekstreler",
+      "balances": "Bakiyeler",
+      "imports": "İçe aktarmalar",
+      "documents": "Belgeler",
+      "transfers": "Transferler",
+      "lots": "Lotlar ve maliyet",
+      "market": "Piyasa ve kurlar",
+      "modules": "Modüller"
+    },
+    "severity": {
+      "error": "İşlem gerekli",
+      "warning": "Uyarı",
+      "info": "Bilgi"
+    },
+    "reports": {
+      "accounts": "Hesaplar",
+      "cashflow": "Nakit akışı",
+      "budgets": "Bütçeler",
+      "documents": "Belgeler",
+      "net_worth": "Net varlık",
+      "tax_pit38": "PIT-38"
+    },
+    "table": {
+      "coverageTitle": "Hesap ekstre kapsamı",
+      "coverageDescription": "Onaylı ve işlenmiş ekstre aralıkları otomatik birleştirilir. Geri alınan toplu aktarımlar hariç tutulur.",
+      "noAccounts": "Bu görünümde etkin hesap yok.",
+      "account": "Hesap",
+      "status": "Kapsam",
+      "opening": "Açılış bakiyesi",
+      "ranges": "Onaylı aralıklar",
+      "gaps": "Boşluklar",
+      "completeSince": "Kesintisiz başlangıç",
+      "actions": "İşlem",
+      "noRanges": "Belirtilmedi",
+      "noGaps": "Yok",
+      "importAction": "Ekstre içe aktar",
+      "accountAction": "Hesabı aç",
+      "issuesTitle": "Eyleme dönüştürülebilir bulgular",
+      "issuesDescription": "Her bulgu doğrudan çözülebileceği yetkili ekrana bağlanır.",
+      "finding": "Bulgu",
+      "periodCol": "Dönem",
+      "reportsCol": "Etkilenen raporlar",
+      "fixAction": "İncele ve düzelt",
+      "openSettings": "Modül ayarlarını aç",
+      "marketGapsGroupTitle": "{{count}} piyasa değerleme eksiği",
+      "marketGapsGroupDesc": "Eksik fiyatlar gruplandı; kritik kayıt sorunları üstte kalır.",
+      "expandGroup": "Listeyi aç",
+      "collapseGroup": "Daralt",
+      "fixValuations": "Değerlemeleri güncelle"
+    },
+    "issues": {
+      "STATEMENT_GAP": {
+        "title": "Eksik ekstre dönemi",
+        "detail": "{{currency}} hesabı için onaylı ekstreler arasında boşluk var ({{from}} – {{to}})."
+      },
+      "STATEMENT_COVERAGE_UNKNOWN": {
+        "title": "Ekstre dönemi onaylanmadı",
+        "detail": "Hesapta hareket var ancak onaylı ekstre aralığı yok. Harcama sessizliğinden boşluk tahmin edilmez."
+      },
+      "BALANCE_UNRECONCILED": {
+        "title": "Kapanış bakiyesi ekstreyle uyuşmuyor",
+        "detail": "{{asOfDay}} itibarıyla defter bakiyesi onaylı ekstre gün sonu bakiyesinden farklı (fark {{delta}} {{currency}})."
+      },
+      "OPENING_BALANCE_UNKNOWN": {
+        "title": "Açılış bakiyesi bilinmiyor",
+        "detail": "Kümülatif bakiyelerin ve net varlığın doğrulanabilmesi için bilinen bir açılış bakiyesi referansı ({{day}} itibarıyla) belirleyin."
+      },
+      "IMPORT_PARTIAL_ROLLBACK": {
+        "title": "Kısmen geri alınan içe aktarma toplu işi",
+        "detail": "Toplu işte {{reversedCount}} geri alınan ve {{blockedCount}} kilitli öğe vardı; ekstre kapsamı geçersiz kılındı."
+      },
+      "IMPORT_CONFLICT": {
+        "title": "Çözülmemiş içe aktarma çakışması",
+        "detail": "İçe aktarma mutabakatı sırasında {{count}} çakışan satır tespit edildi."
+      },
+      "IMPORT_CONFIRMATION_CONFLICT": {
+        "title": "Çakışan işlem onayları",
+        "detail": "İşlemde {{sources}} kaynak arasında {{count}} çakışan onay kaydı var."
+      },
+      "DOCUMENT_INCOMPLETE": {
+        "title": "Eksik veya bağlantısız belge",
+        "detail": "Belgede ({{docType}}) zorunlu üst veriler veya bağlı bir işlem eksik."
+      },
+      "TRANSFER_PROPOSAL_PENDING": {
+        "title": "Bekleyen transfer çifti önerisi",
+        "detail": "Önerilen iç transfer çiftini inceleyip onaylayın veya reddedin."
+      },
+      "TRANSFER_PAIR_INCONSISTENT": {
+        "title": "Tutarsız transfer çifti",
+        "detail": "Bağlı transfer çiftinin bacakları arasında tutarsızlık var ({{reason}})."
+      },
+      "LOT_FX_PENDING": {
+        "title": "Vergi lotunda bekleyen döviz kuru",
+        "detail": "{{symbol}} ({{currency}}) için eksik resmi döviz kuru çevrimi, eksiksiz vergi ve maliyet tabanı çıktısını engelliyor."
+      },
+      "COST_BASIS_GAP": {
+        "title": "Eksik edinim maliyet tabanı",
+        "detail": "{{symbol}} için edinim geçmişi veya maliyet tabanı eksik ({{reason}})."
+      },
+      "MARKET_GAP": {
+        "title": "Eksik piyasa veya kur fiyatı",
+        "detail": "{{source}} kaynağı {{instrument}} için fiyat boşluğu bildirdi ({{status}})."
+      },
+      "BYOK_MARKET_GAP": {
+        "title": "Eksik BYOK piyasa fiyatı",
+        "detail": "BYOK fiyat sağlayıcısı {{source}}, {{instrument}} için {{status}} bildirdi."
+      },
+      "VALUATION_STALE": {
+        "title": "İşlem seansına göre eski değerleme",
+        "detail": "Son değerleme ({{lastDay}}), beklenen işlem seansından ({{expectedDay}}) önce."
+      },
+      "VALUATION_GAP": {
+        "title": "Net varlık çalışmasında değerleme boşluğu",
+        "detail": "{{instrument}} için eksik {{gapKind}} fiyatlaması ({{daysAffected}} gün)."
+      },
+      "SOURCE_MODULE_DISABLED": {
+        "title": "Kapalı modülde ek tanılamalar",
+        "detail": "Bu kaynaktan gelen bulguları inceleyip çözmek için çalışma alanı ayarlarından modülü etkinleştirin."
+      }
+    },
+    "inline": {
+      "cleanTitle": "Veri sağlığı eksiksiz görünüyor",
+      "cleanContinuity": "{{day}} tarihinden beri kesintisiz",
+      "issuesTitle": "{{count}} veri sağlığı bulgusu",
+      "unknownCoverage": "Ekstre kapsamı henüz onaylanmadı",
+      "firstAction": "Öncelikli sorunu düzelt"
+    },
+    "statementPeriod": {
+      "toggleLabel": "Ekstre kapsam dönemini onayla",
+      "toggleHint": "Yalnızca onaylı dönemler ekstre boşluklarını algılamak ve kapanış bakiyelerini eşleştirmek için kullanılır. CSV dosyaları tarihleri asla otomatik onaylamaz.",
+      "suggestedBadge": "Ekstre başlığından önerildi",
+      "fromDayLabel": "Ekstre başlangıç tarihi",
+      "toDayLabel": "Ekstre bitiş tarihi",
+      "closingBalanceLabel": "Ekstre kapanış bakiyesi (isteğe bağlı)",
+      "closingBalancePlaceholder": "örn. 1250.00",
+      "confirmedSummary": "Onaylı ekstre kapsamı: {{fromDay}} – {{toDay}}"
+    },
+    "topAction": {
+      "badge": "Öncelikli düzeltme"
+    },
+    "emptyFilteredTitle": "No issues in this category",
+    "emptyFilteredDescription": "Switch back to all categories to review the remaining items."
+  }
+}

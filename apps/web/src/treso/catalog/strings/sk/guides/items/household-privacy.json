@@ -1,0 +1,65 @@
+{
+  "title": "Súkromie domácnosti: Moje, Naše a Všetko",
+  "badge": "Prísna izolácia členov",
+  "summary": "Zistite presne, kto čo vidí v zdieľanom pracovnom priestore domácnosti a ako spoločne riešiť účty bez odhalenia súkromných financií.",
+  "steps": {
+    "check_role": {
+      "title": "Skontrolujte roly členov domácnosti",
+      "body": "Vlastníci spravujú nastavenie priestoru, Členovia upravujú zdieľané položky popri svojom súkromnom rozsahu Moje a Pozorovatelia majú prístup k zdieľaným údajom iba na čítanie."
+    },
+    "pick_view": {
+      "title": "Pochopte horný prepínač zobrazenia",
+      "body": "Nižšie si prepnite medzi pohľadmi Moje, Naše a Všetko, aby ste videli presnú hranicu viditeľnosti každého pohľadu."
+    },
+    "check_target_visibility": {
+      "title": "Pri vytváraní záznamov vždy skontrolujte cieľový rozsah",
+      "body": "V pohľade Všetko formuláre výslovne zobrazujú, či sa nový záznam uloží do Moje alebo Naše — Tresorium nikdy potichu neprepína rozsah."
+    },
+    "preview_settlement": {
+      "title": "Vyrovnania nikdy neodhalia súkromné účty",
+      "body": "Domáce vyrovnania čítajú iba zdieľané transakcie alebo sumy, ktoré ste výslovne označili na spoločné rozdelenie."
+    },
+    "republish_or_revoke": {
+      "title": "Kedykoľvek odvolajte pozvánky alebo odíďte",
+      "body": "Odvolanie prístupu okamžite ukončí viditeľnosť zdieľaného priestoru, pričom súkromné hranice zostávajú nedotknuté."
+    }
+  },
+  "copyBoxes": {
+    "privacy_checklist": {
+      "label": "3 neporušiteľné pravidlá súkromia domácnosti",
+      "content": "• Moje = prísne vaše súkromné účty, transakcie a dokumenty\n• Naše = zdieľané účty, rozpočty a doklady domácnosti\n• Všetko = vaše Moje + Naše (NIKDY nezobrazuje súkromné údaje iného člena)"
+    }
+  },
+  "variants": {
+    "mine": {
+      "label": "Pohľad: Moje",
+      "body": "Zobrazuje prísne vaše súkromné účty, transakcie, dokumenty a portfóliá. Žiadny iný člen domácnosti k tomuto rozsahu nemá prístup."
+    },
+    "ours": {
+      "label": "Pohľad: Naše",
+      "body": "Zobrazuje zdieľané účty domácnosti, rozpočty, účty a doklady viditeľné pre oprávnených členov domácnosti."
+    },
+    "all": {
+      "label": "Pohľad: Všetko",
+      "body": "Spája váš vlastný rozsah Moje so zdieľaným rozsahom Naše do vášho osobného prehľadu — nikdy neodhalí súkromné financie inej osoby."
+    }
+  },
+  "conditionalWarnings": {
+    "all_never_exposes_others": {
+      "title": "Pohľad Všetko nikdy neodhalí súkromné financie nikoho iného",
+      "body": "Každý člen v pohľade Všetko vidí výlučne svoje vlastné údaje Moje spojené so zdieľanými údajmi Naše."
+    }
+  },
+  "caveat": "Oddelenie súkromného a zdieľaného rozsahu sa vynucuje na strane servera pri každej API požiadavke vrátane rýchlych akcií a četu Treso.",
+  "primaryCtaLabel": "Prejsť na kartu súkromia domácnosti",
+  "keywords": [
+    "domácnosť",
+    "rodina",
+    "moje",
+    "naše",
+    "všetko",
+    "súkromie",
+    "viditeľnosť",
+    "roly"
+  ]
+}

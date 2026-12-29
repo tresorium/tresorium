@@ -1,0 +1,978 @@
+{
+  "aiSettings": {
+    "title": "Transpor AI & izin opsional",
+    "subtitle": "AI nonaktif secara bawaan. Hubungkan kunci penyedia Anda atau Ollama lokal dalam 3 langkah, pilih tugas yang diizinkan, atau matikan semuanya dalam satu klik.",
+    "errorTitle": "Tidak dapat memuat pengaturan AI",
+    "errorDescription": "Server tidak mengembalikan konfigurasi izin AI pribadi Anda. Silakan coba lagi.",
+    "viewerReadOnlyBadge": "Pengamat baca-saja",
+    "viewerReadOnlyNotice": "Peran ruang kerja Anda bersifat baca-saja. Pengamat dapat memeriksa pengungkapan privasi AI tetapi tidak dapat mengaktifkan transpor AI atau menyimpan kunci API.",
+    "status": {
+      "disabled": "Nonaktif · Nol lalu lintas keluar",
+      "cloudByok": "Cloud BYOK aktif",
+      "localOperator": "Mesin operator lokal aktif"
+    },
+    "disclosure": {
+      "recipientTitle": "Penerima data / host",
+      "recipientNone": "Tidak ada (AI nonaktif)",
+      "recipientRemoteHint": "Koneksi HTTPS langsung terenkripsi hanya ke penyedia ini.",
+      "recipientLocalHint": "Dikonfigurasi ketat oleh operator server. Kunci BYOK cloud Anda tidak pernah dikirim ke mesin lokal.",
+      "recipientDisabledHint": "Tidak ada pencarian DNS atau permintaan AI keluar yang dilakukan saat nonaktif.",
+      "transmissionTitle": "Cakupan transmisi",
+      "activePurposesCount": "{{count}} dari 4 tujuan diaktifkan",
+      "transmissionZeroByDefault": "Tidak ada data yang meninggalkan Tresorium kecuali mode transpor dan izin tugas tertentu di bawah ini sama-sama diaktifkan secara eksplisit.",
+      "costTitle": "Kebijakan biaya penyedia",
+      "costCloudByok": "Cloud BYOK menggunakan kunci API Anda sendiri dan ditagih langsung oleh penyedia AI pilihan Anda sesuai tarif token mereka.",
+      "costLocalOperator": "Mesin operator lokal berjalan pada infrastruktur yang dikonfigurasi operator server Anda tanpa tagihan API penyedia cloud.",
+      "previewDraftLabel": "Pratinjau draf (belum disimpan)",
+      "savedActiveLabel": "Konfigurasi aktif tersimpan",
+      "currentlySavedSummary": "Tersimpan saat ini: {{status}} · host: {{host}} · izin: {{count}}"
+    },
+    "consents": {
+      "heading": "Izin opsional per tujuan",
+      "description": "Setiap tujuan nonaktif secara bawaan dan tercakup ketat pada akun pengguna pribadi Anda. Aktifkan hanya tugas yang benar-benar Anda inginkan.",
+      "lastUpdated": "Preferensi izin terakhir diperbarui: {{date}}",
+      "receiptOcr": {
+        "title": "Draf OCR struk & faktur",
+        "scope": "Hanya mengirim berkas struk atau faktur tersanitasi terpilih untuk mengekstrak draf pedagang, tanggal, total, dan item baris guna tinjauan Anda."
+      },
+      "categorySuggestions": {
+        "title": "Saran kategori",
+        "scope": "Hanya mengirim penerima tersanitasi, judul, jumlah, dan daftar kategori Anda untuk menyarankan draf kategori. Nomor kartu dan kredensial tidak pernah dikirim."
+      },
+      "bankPdfPreview": {
+        "title": "Pratinjau mutasi bank PDF",
+        "scope": "Mengirim seluruh berkas mutasi PDF yang dipilih untuk menghasilkan pratinjau draf yang dapat diubah sebelum impor manual."
+      },
+      "assistant": {
+        "title": "Asisten AI keuangan",
+        "scope": "Hanya mengirim perintah eksplisit Anda dan metrik bercakupan minimal yang dibutuhkan untuk menjawab pertanyaan atau membuat usulan draf berbatas TTL."
+      }
+    },
+    "provider": {
+      "heading": "Penyedia & brankas kunci BYOK",
+      "description": "Pilih antara tanpa lalu lintas AI keluar, penyedia BYOK HTTPS Anda sendiri, atau mesin lokal terkonfigurasi operator.",
+      "modeLabel": "Mode transpor",
+      "modes": {
+        "disabled": "Nonaktif — nol lalu lintas AI keluar",
+        "cloudByok": "Cloud BYOK — penyedia HTTPS & kunci API Anda sendiri",
+        "localOperatorAvailable": "Mesin operator lokal ({{host}})",
+        "localOperatorUnavailable": "Mesin operator lokal (belum dikonfigurasi oleh operator server)"
+      },
+      "localOperatorNotice": "Asal mesin AI lokal dikonfigurasi ketat oleh operator server (TRESORIUM_LOCAL_AI_ORIGIN) dan tidak dapat diisi oleh pengguna akhir.",
+      "cloudProviderLabel": "Format penyedia cloud",
+      "cloudProviders": {
+        "openai": "OpenAI (https://api.openai.com/v1)",
+        "openaiCompatible": "Host HTTPS kompatibel OpenAI"
+      },
+      "modelLabel": "Nama model jarak jauh",
+      "modelPlaceholder": "mis. gpt-4.1-mini",
+      "baseUrlLabel": "URL dasar HTTPS jarak jauh",
+      "baseUrlHint": "Hanya HTTPS, nama host DNS publik pada port 443, tanpa alamat IP mentah, tanpa kredensial di URL, dan tanpa pengalihan.",
+      "apiKeyLabel": "Kunci API Anda",
+      "apiKeyStored": "Kunci tersegel ({{hint}})",
+      "apiKeyNotSet": "Belum ada kunci tersimpan",
+      "apiKeyPlaceholder": "Tempel kunci API penyedia Anda…",
+      "apiKeyReplacePlaceholder": "Masukkan kunci baru untuk merotasi kunci tersegel…",
+      "removeKey": "Hapus kunci",
+      "removingKey": "Menghapus…",
+      "apiKeySecurityHint": "Kunci Anda dienkripsi dengan AES-256-GCM di bawah DEK cakupan pribadi Anda, tidak pernah dikembalikan dalam respons API atau ekspor, dan segera dihapus dari memori peramban setelah disimpan.",
+      "localConfiguredTitle": "Mesin lokal operator siap: {{host}}",
+      "localUnconfiguredTitle": "Mesin operator lokal belum dikonfigurasi",
+      "localNoCloudKeyHint": "Tresorium menghapus semua tajuk Authorization cloud saat memanggil mesin operator lokal.",
+      "localModelLabel": "Nama model lokal",
+      "localModelPlaceholder": "mis. llama3.2-vision"
+    },
+    "actions": {
+      "save": "Simpan pengaturan AI",
+      "discardDraft": "Buang draf"
+    },
+    "revoke": {
+      "heading": "Cabut semua izin AI",
+      "description": "Matikan keempat tujuan AI sekaligus dan nonaktifkan transpor AI dalam satu klik.",
+      "wipeKeyLabel": "Hapus permanen juga kunci API BYOK tersimpan saya",
+      "guarantee": "Langsung berlaku — nol permintaan AI keluar yang diizinkan setelah pencabutan.",
+      "button": "Cabut semua izin AI",
+      "revoking": "Mencabut…"
+    },
+    "notices": {
+      "saved": "Pengaturan AI dan preferensi izin pribadi disimpan.",
+      "keyRemoved": "Kunci API BYOK tersegel dihapus permanen.",
+      "consentRevoked": "Semua izin AI dicabut dan transpor AI dinonaktifkan."
+    },
+    "errors": {
+      "urlForbidden": "URL dasar jarak jauh harus berupa nama host HTTPS publik valid di port 443 tanpa kredensial, literal IP, atau alamat lokal.",
+      "localUnconfigured": "Operator server belum mengonfigurasi mesin AI lokal pada instans ini.",
+      "cardSecretForbidden": "Nomor kartu (PAN), CVV/CVC, atau nilai PIN dilarang keras di kolom pengaturan.",
+      "revisionConflict": "Pengaturan Anda berubah di tab lain. Muat ulang dan coba lagi.",
+      "forbidden": "Peran ruang kerja Anda tidak mengizinkan pengubahan pengaturan AI.",
+      "keyTooShort": "Kunci API BYOK harus minimal 8 karakter.",
+      "generic": "Tidak dapat memperbarui pengaturan AI. Silakan coba lagi.",
+      "keyRotationRequired": "Beralih ke penyedia atau server lain memerlukan kunci API baru dalam penyimpanan yang sama.",
+      "capabilityUnsupported": "Penyedia atau format koneksi aktif tidak mendukung jenis dokumen ini (seperti mutasi bank PDF lengkap)."
+    },
+    "steps": {
+      "step1Title": "Langkah 1 · Pilih penyedia AI",
+      "step1Desc": "Tresorium bekerja 100% tanpa AI. Pilih penyedia cloud dengan kunci sendiri, Ollama lokal, atau biarkan AI nonaktif.",
+      "step2Title": "Langkah 2 · Kunci, model & koneksi",
+      "step2Desc": "Masukkan kunci API dan pilih model. Kunci disimpan dengan aman dan tidak pernah ditampilkan lagi.",
+      "step3Title": "Langkah 3 · Pilih tugas yang boleh dibantu AI",
+      "step3Desc": "Setiap tugas punya izin terpisah. AI selalu membuat draf untuk Anda tinjau lebih dulu.",
+      "step2LocalTitle": "2. Status mesin lokal (tanpa kunci cloud)",
+      "step2LocalDesc": "Mode ini memakai operator lokal yang diatur admin — tidak perlu kunci API eksternal."
+    },
+    "cards": {
+      "disabledTitle": "AI nonaktif",
+      "disabledDesc": "Nol permintaan keluar. Tresorium tetap sepenuhnya tanpa AI.",
+      "anthropicTitle": "Anthropic Claude",
+      "anthropicDesc": "Analisis keuangan kuat, OCR struk, dan pratinjau mutasi PDF lengkap.",
+      "openaiTitle": "OpenAI ChatGPT",
+      "openaiDesc": "Asisten cepat, pembacaan struk, dan pratinjau mutasi bank PDF.",
+      "geminiTitle": "Google Gemini",
+      "geminiDesc": "Model cepat dan hemat dengan OCR struk serta dukungan PDF bawaan.",
+      "openaiCompatibleTitle": "OpenRouter / server kustom",
+      "openaiCompatibleDesc": "Server HTTPS kompatibel apa pun seperti OpenRouter, Groq, atau Mistral.",
+      "localOperatorTitle": "Ollama lokal",
+      "localOperatorDesc": "Mesin privat yang diatur administrator server tanpa biaya token.",
+      "selectedBadge": "Dipilih",
+      "pinnedHostBadge": "Alamat resmi: {{host}}",
+      "unavailableBadge": "Belum diatur",
+      "pdfSupportedTag": "Struk + PDF",
+      "imageOnlyTag": "Struk (gambar)"
+    },
+    "protocol": {
+      "label": "Format koneksi",
+      "chatCompletions": "Chat standar (OpenRouter / Groq / Mistral)",
+      "responses": "OpenAI Responses (juga mendukung mutasi PDF)",
+      "hint": "Sebagian besar penyedia seperti OpenRouter menggunakan format chat standar.",
+      "suggestedModels": "Model yang disarankan:"
+    },
+    "recipientChange": {
+      "title": "Anda mengubah penerima data AI",
+      "description": "Anda beralih dari {{from}} ke {{to}}. Demi keamanan, tempel kunci API baru untuk penyedia baru dan konfirmasi izin Anda.",
+      "confirmLabel": "Saya mengonfirmasi pengiriman tugas terpilih ke {{host}} dengan kunci baru ini",
+      "freshKeyRequiredHint": "Tempel kunci API baru untuk {{host}} di atas untuk menyimpan."
+    },
+    "capabilities": {
+      "bankPdfUnsupportedBadge": "Tidak tersedia di format ini",
+      "bankPdfUnsupportedNote": "Format ini mendukung asisten, saran kategori, dan gambar struk, tetapi tidak membaca file mutasi PDF penuh. Pilih Anthropic Claude, OpenAI, atau Google Gemini untuk PDF."
+    },
+    "disabledCardHint": "AI saat ini nonaktif. Pilih penyedia di Langkah 1 atau simpan untuk tetap tanpa AI.",
+    "techNote": {
+      "summary": "Detail teknis keamanan & privasi",
+      "encryption": "Kunci API Anda dienkripsi dengan AES-256-GCM di bawah kunci brankas pribadi Anda, tidak masuk ekspor atau log, dan langsung dihapus dari memori peramban setelah disimpan.",
+      "network": "Permintaan cloud hanya memakai HTTPS port 443 dengan DNS terpin, verifikasi TLS/SNI, pemblokiran IP privat dan pengalihan, tanpa proxy."
+    },
+    "unsavedBannerTitle": "Ada perubahan draf yang belum disimpan",
+    "unsavedBannerDesc": "Pengaturan aktif tidak berubah hingga Anda menekan Simpan."
+  },
+  "suggestions": {
+    "title": "Saran AI & antrean tinjauan",
+    "subtitle": "Setiap ekstraksi AI tetap berupa draf tertunda hingga Anda meninjau, mengubah, dan menyetujuinya secara eksplisit. Aturan deterministik M1 selalu berjalan terlebih dahulu tanpa panggilan AI.",
+    "humanInLoopBadge": "Draf AI · perlu persetujuan manusia",
+    "readOnlyBadge": "Baca-saja",
+    "errorTitle": "Tidak dapat memuat saran AI",
+    "errorDescription": "Silakan coba muat ulang antrean saran AI ruang kerja Anda.",
+    "emptyTitle": "Tidak ada draf AI yang cocok dengan filter ini",
+    "emptyDescription": "Jalankan draf OCR AI opsional dari struk atau minta saran kategori saat izin AI pribadi Anda diaktifkan.",
+    "modulePartialNotice": "Satu atau lebih modul opsional (Struk & faktur atau Asisten AI) dinonaktifkan. Anda dapat memeriksa draf, tetapi persetujuan dikunci untuk modul nonaktif.",
+    "untitledReceipt": "Draf OCR struk",
+    "bankPdfTitle": "Pratinjau mutasi bank PDF ({{count}} baris)",
+    "expiresAt": "Kedaluwarsa: {{date}}",
+    "optInBanner": {
+      "offTitle": "Saran AI nonaktif secara bawaan (nol lalu lintas keluar)",
+      "offDescription": "Tresorium bekerja 100% tanpa AI. Aktifkan izin opsional per tujuan dan konfigurasi penyedia BYOK atau mesin operator lokal Anda untuk membuat draf.",
+      "configureCta": "Atur AI & izin",
+      "activeLabel": "Izin AI pribadi:",
+      "on": "AKTIF",
+      "off": "NONAKTIF",
+      "partialOffTitle": "Saran dokumen dan kategori otomatis dimatikan",
+      "partialOffDescription": "Chat AI tetap aktif, sedangkan izin untuk OCR struk, saran kategori, dan pratinjau mutasi PDF dimatikan. Aktifkan izin yang diinginkan di pengaturan AI & izin untuk membuat draf di antrean ini."
+    },
+    "badges": {
+      "aiDraftRequiresApproval": "Saran AI (draf — perlu persetujuan)"
+    },
+    "kinds": {
+      "receipt_ocr": "OCR Struk",
+      "category_suggestion": "Saran kategori",
+      "bank_pdf_preview": "Pratinjau PDF bank"
+    },
+    "kindDescriptions": {
+      "receipt_ocr": "Ubah pedagang, tanggal, total, dan item baris sebelum menyimpan ke dokumen. Tidak ada yang ditautkan atau dicatat otomatis.",
+      "category_suggestion": "Hanya disarankan bila tidak ada aturan deterministik yang cocok. Pilih atau konfirmasi kategori bercakupan sama sebelum menyetujui.",
+      "bank_pdf_preview": "Baris pratinjau dapat diubah yang diekstrak dari mutasi bank PDF. Menyetujui hanya mengonfirmasi baris pratinjau dan tidak pernah membukukan transaksi otomatis."
+    },
+    "statuses": {
+      "pending": "Menunggu tinjauan",
+      "approved": "Disetujui",
+      "rejected": "Ditolak",
+      "expired": "Kedaluwarsa"
+    },
+    "providers": {
+      "cloud_byok": "Cloud BYOK",
+      "local_operator": "Operator lokal"
+    },
+    "filters": {
+      "statusLabel": "Status draf",
+      "allStatuses": "Semua status",
+      "kindLabel": "Jenis saran",
+      "allKinds": "Semua jenis",
+      "documentScoped": "Disaring menurut dokumen",
+      "clearDocument": "Tampilkan semua dokumen"
+    },
+    "receipt": {
+      "vendorLabel": "Pedagang / Penjual",
+      "vendorPlaceholder": "mis. Apotek, Supermarket",
+      "dayLabel": "Tanggal struk",
+      "totalLabel": "Jumlah total",
+      "currencyLabel": "Mata uang",
+      "itemsHeading": "Item baris terekstrak ({{count}})",
+      "addItem": "Tambah item",
+      "noItems": "Tidak ada item baris terekstrak. Anda dapat menyetujui metadata saja atau menambahkan item secara manual.",
+      "itemLabel": "Label item",
+      "itemAmount": "Jumlah",
+      "itemCategory": "Kategori",
+      "noCategory": "Tanpa kategori",
+      "removeItem": "Hapus item",
+      "sumMismatchHint": "Jumlah item baris ({{itemsSum}}) harus cocok dengan total struk sebelum disimpan.",
+      "suggestedHints": "{{count}} kandidat transaksi tercatat yang cocok ditemukan (petunjuk baca-saja).",
+      "suggestedHintsNote": "Kandidat tidak pernah ditautkan otomatis — tinjau dan tautkan secara eksplisit di halaman detail struk.",
+      "applySplitsLabel": "Terapkan juga item baris sebagai pembagian pada transaksi tertaut (tanpa mengubah saldo rekening)"
+    },
+    "category": {
+      "rationaleLabel": "Alasan model",
+      "selectLabel": "Kategori untuk ditetapkan saat disetujui"
+    },
+    "bankPdf": {
+      "noAutoPostNote": "Menyetujui mengonfirmasi baris pratinjau dapat diubah ini untuk impor manual — nol transaksi buku besar yang dibukukan otomatis.",
+      "emptyRows": "Tidak ada baris mutasi yang diekstrak.",
+      "bookedOn": "Tanggal pembukuan",
+      "amount": "Jumlah",
+      "payee": "Penerima",
+      "memo": "Memo / judul",
+      "removeRow": "Hapus baris",
+      "openImport": "Buka impor mutasi"
+    },
+    "actions": {
+      "refresh": "Segarkan",
+      "openAiSettings": "AI & izin",
+      "openSetup": "Pengaturan ruang",
+      "openDocument": "Buka dokumen",
+      "reject": "Tolak draf",
+      "approveAndSave": "Setujui & simpan",
+      "saving": "Menyimpan…",
+      "openAssistantQueue": "Operasi di Treso",
+      "showAllDrafts": "Tampilkan semua status",
+      "addReceiptCta": "Tambah struk",
+      "openTransactionsCta": "Buka transaksi"
+    },
+    "notices": {
+      "approved": "Draf AI disetujui dan perubahan disimpan.",
+      "bankPdfApproved": "Baris pratinjau PDF bank disetujui untuk impor manual (nol transaksi dibukukan otomatis).",
+      "rejected": "Draf AI ditolak tanpa perubahan pada data Anda."
+    },
+    "errors": {
+      "cardSecretForbidden": "Nomor kartu (PAN), CVV/CVC, dan PIN dilarang keras.",
+      "draftExpired": "Draf AI ini sudah kedaluwarsa. Buat draf baru jika masih diperlukan.",
+      "alreadyDecided": "Draf AI ini sudah disetujui atau ditolak.",
+      "settlementManaged": "Dokumen kelolaan penyelesaian tidak dapat diubah melalui draf OCR AI.",
+      "splitCategoryConflict": "Transaksi ini sudah memiliki pembagian dan tidak dapat menerima penetapan satu kategori.",
+      "transferCategoryForbidden": "Transfer internal terkonfirmasi tidak dapat diberi kategori.",
+      "moduleDisabled": "Aktifkan modul ruang kerja terkait di Pengaturan ruang sebelum menyetujui draf ini.",
+      "invalidDraft": "Nilai draf gagal melewati validasi ketat (periksa total, tanggal, dan kategori).",
+      "invalidCategory": "Pilih kategori aktif yang berada di cakupan yang sama persis.",
+      "itemLabelRequired": "Setiap item struk harus memiliki label yang tidak kosong.",
+      "invalidAmount": "Masukkan jumlah desimal valid sesuai presisi mata uang.",
+      "sumMismatch": "Jumlah item baris harus sama dengan total struk sebelum persetujuan.",
+      "forbidden": "Peran ruang kerja Anda tidak mengizinkan persetujuan atau penolakan draf AI.",
+      "generic": "Tidak dapat memproses draf AI ini. Periksa entri Anda dan coba lagi."
+    },
+    "emptyQueueTitle": "Antrean saran Anda kosong"
+  },
+  "assistant": {
+    "loadErrorTitle": "Tidak dapat memuat ruang kerja asisten",
+    "loadErrorDescription": "Periksa koneksi Anda dan coba lagi.",
+    "retry": "Coba lagi",
+    "eyebrow": "Alat baca-saja · Usulan 1 klik · MCP bawaan",
+    "title": "Asisten AI & keterampilan terbuka",
+    "subtitle": "Ajukan pertanyaan yang didukung perhitungan unit terkecil deterministik pada tampilan aktif Anda. Asisten tidak dapat langsung mengubah rekening, transaksi, anggaran, aturan, atau target.",
+    "viewBadge": "Tampilan aktif: {{view}}",
+    "moduleDisabledTitle": "Modul Asisten AI dinonaktifkan",
+    "moduleDisabledDescription": "Aktifkan modul Asisten AI & MCP di Pengaturan ruang untuk menjalankan pertanyaan, meninjau usulan, atau menghubungkan klien MCP eksternal. Nol permintaan AI dikirim saat nonaktif.",
+    "openSetup": "Buka pengaturan ruang",
+    "optInRequiredTitle": "Asisten AI memerlukan izin eksplisit Anda",
+    "optInRequiredDescription": "Panggilan AI tetap nonaktif ketat sampai Anda memilih penyedia (cloud BYOK atau Ollama operator lokal) dan mengaktifkan izin asisten AI di pengaturan AI & izin. Nol permintaan telah dikirim.",
+    "localUnavailableTitle": "Mesin AI lokal belum dikonfigurasi pada server ini",
+    "localUnavailableDescription": "Profil Anda diatur ke Mesin operator lokal yang saat ini tidak tersedia. Tresorium tidak pernah beralih diam-diam ke API cloud — ganti penyedia atau hubungi operator server Anda.",
+    "openAiSettings": "Buka pengaturan AI & izin",
+    "providerBadgeLocal": "Operator lokal · {{model}}",
+    "providerBadgeCloud": "Cloud BYOK · {{model}}",
+    "providerBadgeOff": "AI nonaktif",
+    "skillsTitle": "Open Agent Skills (SKILL.md)",
+    "skillsDescription": "Buku panduan analitik transparan yang terpasang di Tresorium. Setiap keterampilan hanya menggunakan alat deterministik terdaftar tanpa panggilan eksternal.",
+    "skillGeneral": "Pertanyaan umum",
+    "skillGeneralDescription": "Tanyakan bebas menggunakan hingga {{count}} alat keuangan baca-saja deterministik yang aktif untuk ruang kerja ini.",
+    "skillToolsLabel": "Alat diizinkan",
+    "skillSelectedBadge": "Dipilih",
+    "skillCatalog": {
+      "subscription-audit": {
+        "title": "Audit Langganan",
+        "description": "Audit langganan rutin aktif berdasarkan metode pembayaran, hitung biaya tahunan, dan buat draf usulan anggaran atau aturan opsional."
+      },
+      "monthly-review": {
+        "title": "Tinjauan Bulanan",
+        "description": "Ringkas pemasukan, pengeluaran, rincian kategori, progres anggaran bulanan, dan struk cocok beserta draf usulan aturan atau anggaran opsional."
+      },
+      "lifestyle-creep": {
+        "title": "Cek Inflasi Gaya Hidup",
+        "description": "Bandingkan pengeluaran periode terakhir dengan patokan sebelumnya, periksa pergeseran langganan rutin dan tekanan anggaran, serta buat usulan batas atau tabungan."
+      },
+      "big-purchase": {
+        "title": "Simulator Pembelian Besar",
+        "description": "Simulasikan rencana pembelian besar pada proyeksi arus kas deterministik dan secara opsional usulkan amplop target tabungan."
+      },
+      "debt-payoff": {
+        "title": "Perencana Pelunasan Utang",
+        "description": "Bandingkan jadwal pelunasan utang avalanche vs snowball secara deterministik dengan pengalihan cicilan otomatis pada pinjaman terlihat."
+      },
+      "pl-ike-ikze-year-end": {
+        "title": "Cek Batas Akhir Tahun IKE / IKZE PL",
+        "description": "Evaluasi sisa ruang kontribusi tahunan IKE, IKZE, OIPE, PPE, dan PPK Polandia serta periksa estimasi paparan pajak draf PIT-38 menggunakan alat baca-saja."
+      },
+      "pl-mortgage-vs-edo": {
+        "title": "Pelunasan KPR PL vs Obligasi EDO",
+        "description": "Bandingkan penghematan bunga pelunasan dipercepat KPR secara deterministik melawan simulasi obligasi negara EDO Polandia 10 tahun terindeks inflasi dan dampak pajak Belka 19%."
+      },
+      "vehicle-tco": {
+        "title": "Total Biaya Kepemilikan Kendaraan",
+        "description": "Analisis biaya kepemilikan kendaraan sebenarnya dengan memisahkan arus keluar kas, biaya operasional, bunga pembiayaan, perubahan nilai, TCO ekonomis, dan biaya per kilometer."
+      },
+      "rental-performance": {
+        "title": "Tinjauan Kinerja Properti Sewa",
+        "description": "Evaluasi pendapatan operasional bersih properti sewa, arus kas setelah pembiayaan, ROI, imbal hasil cash-on-cash, XIRR, pelunasan pokok, dan perubahan nilai."
+      },
+      "contribution-rebalance": {
+        "title": "Perencana Penyeimbangan Kontribusi",
+        "description": "Hitung alokasi beli-saja yang tepat untuk kontribusi portofolio baru sesuai bobot target, ukuran lot, dan biaya broker tanpa memicu penjualan."
+      },
+      "financial-independence": {
+        "title": "Simulator Kemandirian Finansial",
+        "description": "Simulasikan target modal kemandirian finansial, rasio cakupan, proyeksi tahun target, tambahan tabungan bulanan, jembatan likuiditas, dan jalur kekayaan riil."
+      },
+      "pl-oki-year-end": {
+        "title": "Tinjauan Akhir Tahun OKI PL",
+        "description": "Tinjau batas tabungan dan investasi tahunan OKI Polandia, proyeksi pajak nilai aset, pemotongan pajak luar negeri, selisih rekonsiliasi, dan pemisahan PIT-38."
+      },
+      "contract-deadlines": {
+        "title": "Tinjauan Pemberitahuan & Perpanjangan Kontrak",
+        "description": "Tinjau jendela pemberitahuan kontrak mendatang, batas akhir pembatalan, biaya perpanjangan, dan dampaknya terhadap arus kas rumah tangga mendatang."
+      },
+      "accountant-checklist": {
+        "title": "Cek Kelengkapan Faktur Akuntan",
+        "description": "Periksa likuiditas ruang kerja bisnis, cadangan ZUS/PIT/VAT belum terbayar, dan jumlah faktur belum terkonfirmasi sebelum menyiapkan serah terima akuntan manual."
+      },
+      "receipt-intake": {
+        "title": "Receipt intake & companion actions",
+        "description": "Inspect a staged receipt or invoice, match accounts, categories, and assets, and draft optional split, loan, or cost proposals."
+      },
+      "quick-ledger-entry": {
+        "title": "Quick ledger entry & edit",
+        "description": "Look up visible accounts, categories, and recent transactions, then prepare a draft proposal to add or update an entry."
+      },
+      "inbox-triage": {
+        "title": "Inbox notification triage",
+        "description": "Review pending private inbox events, match them with visible accounts and categories, and draft booking proposals for approval."
+      },
+      "wealth-valuation-checkup": {
+        "title": "Wealth valuation checkup",
+        "description": "Inspect FX, gold, portfolio, and asset valuations for staleness and draft free quote refreshes or manual valuation updates."
+      },
+      "household-split-helper": {
+        "title": "Household & shared split helper",
+        "description": "Inspect visible accounts, shared transactions, personal loans, and subscriptions to draft settlements, IOUs, or split subscriptions."
+      },
+      "workspace-setup-coach": {
+        "title": "Workspace setup coach",
+        "description": "Review enabled workspace modules and help workspace owners draft safe proposals to enable or disable optional domain modules."
+      }
+    },
+    "skillStarterPrompts": {
+      "subscription-audit": "Audit semua langganan rutin berdasarkan kartu dan soroti paket yang tumpang tindih atau berbiaya tinggi.",
+      "monthly-review": "Berikan tinjauan deterministik pengeluaran dan anggaran bulanan saya untuk bulan ini.",
+      "lifestyle-creep": "Bandingkan kategori pengeluaran dan komitmen rutin terakhir saya untuk mendeteksi inflasi gaya hidup.",
+      "big-purchase": "Simulasikan pembelian besar mendatang pada proyeksi arus kas 6 bulan dan cek apakah saldo tetap positif.",
+      "debt-payoff": "Bandingkan jadwal pelunasan avalanche vs snowball pada pinjaman aktif saya dengan tambahan pembayaran bulanan.",
+      "pl-ike-ikze-year-end": "Periksa sisa batas IKE, IKZE, OIPE, PPE, dan PPK Polandia saya tahun ini dan ringkas paparan draf PIT-38.",
+      "pl-mortgage-vs-edo": "Bandingkan penghematan pelunasan dipercepat KPR dengan obligasi negara EDO Polandia 10 tahun terindeks inflasi setelah pajak Belka 19%.",
+      "vehicle-tco": "Berapa biaya sebenarnya kendaraan saya dalam arus keluar kas, TCO ekonomis, dan per kilometer pada periode ini?",
+      "rental-performance": "Apakah properti sewa saya masih layak setelah biaya operasional, pembiayaan, capex, pajak, dan perubahan nilai dipisahkan?",
+      "contribution-rebalance": "Bagaimana sebaiknya saya membagi kontribusi portofolio berikutnya ke target saya dengan lot diskret dan biaya tanpa menjual?",
+      "financial-independence": "Kapan saya dapat mencapai kemandirian finansial dengan asumsi saat ini, dan jembatan likuiditas apa yang saya butuhkan?",
+      "pl-oki-year-end": "Berikan tinjauan akhir tahun OKI Polandia meliputi batas, pajak nilai aset, pajak dipotong luar negeri, dan selisih rekonsiliasi.",
+      "contract-deadlines": "Jendela pemberitahuan kontrak dan batas pembatalan mana saja yang segera tiba, dan bagaimana perpanjangan memengaruhi arus kas?",
+      "accountant-checklist": "Apakah semua faktur bisnis saya sudah dikonfirmasi untuk akuntan, dan apakah cadangan ZUS, PIT, dan VAT tercukupi untuk periode ini?",
+      "receipt-intake": "Review my latest staged receipt and prepare a matching expense, asset cost, or shared split proposal.",
+      "quick-ledger-entry": "Help me draft a new transaction or update an existing uncategorized entry in my ledger.",
+      "inbox-triage": "Review my pending inbox notifications and draft booking proposals with matching accounts and categories.",
+      "wealth-valuation-checkup": "Check which asset valuations or market quotes are stale and draft a free refresh or manual valuation update.",
+      "household-split-helper": "Review recent shared expenses and subscriptions, and draft a household settlement or personal loan split proposal.",
+      "workspace-setup-coach": "Review which workspace modules are enabled and suggest safe optional modules I might enable or turn off."
+    },
+    "composerTitle": "Tanya asisten",
+    "composerDescription": "Seluruh total dihitung secara deterministik oleh Tresorium dalam unit terkecil. Teks transaksi dibingkai sebagai data tidak tepercaya sehingga injeksi prompt tidak dapat memicu penulisan.",
+    "promptLabel": "Pertanyaan keuangan Anda",
+    "promptPlaceholder": "mis. Berapa pengeluaran bulanan saya untuk langganan streaming per kartu, dan bagaimana saldo 6 bulan saya jika membelanjakan 2.000 PLN bulan depan?",
+    "submitButton": "Tanya asisten",
+    "submittingButton": "Menganalisis secara deterministik…",
+    "clearSkill": "Hapus keterampilan",
+    "safetyNote": "Nol penulisan DB langsung · store=false · Jangan pernah tempel PAN kartu, CVV, atau PIN.",
+    "answerTitle": "Jawaban asisten",
+    "answerMeta": "{{provider}} · {{model}} · Tampilan: {{view}}",
+    "answerUntrustedReminder": "Verifikasi rekomendasi sebelum menyetujui perubahan yang diusulkan.",
+    "toolCitationsTitle": "Alat deterministik dijalankan ({{count}})",
+    "toolCitationReadonly": "Baca-saja",
+    "toolCitationProposal": "Draf usulan",
+    "toolCitationError": "Diblokir / gagal",
+    "proposalsCreatedBanner": "{{count}} usulan tertunda dibuat di bawah — tinjau dan setujui secara eksplisit dengan 1 klik.",
+    "proposalsTitle": "Usulan tertunda (persetujuan 1 klik)",
+    "proposalsDescription": "Asisten hanya dapat membuat draf usulan sementara (TTL <= 7 hari). Tidak ada yang berubah pada buku besar, aturan, anggaran, atau target sampai Anda menyetujui secara eksplisit.",
+    "proposalsEmptyTitle": "Belum ada usulan",
+    "proposalsEmptyDescription": "Saat asisten merekomendasikan aturan kategorisasi baru, batas anggaran, atau target tabungan, draf akan muncul di sini untuk tinjauan 1 klik Anda.",
+    "viewerReadOnlyNote": "Peran ruang kerja Anda adalah Pengamat (baca-saja). Hanya Pemilik dan Anggota yang dapat menyetujui atau menolak usulan.",
+    "proposalKinds": {
+      "propose_rule": "Usulan aturan",
+      "propose_budget": "Usulan anggaran",
+      "propose_goal": "Usulan target tabungan",
+      "propose_transaction": "Transaction proposal",
+      "propose_transaction_update": "Transaction update",
+      "propose_receipt_commit": "Receipt commit",
+      "propose_refresh_free_quotes": "Free quote refresh",
+      "propose_account": "Account proposal",
+      "propose_account_archive": "Archive / restore account",
+      "propose_category": "Category proposal",
+      "propose_tag": "Tag proposal",
+      "propose_subscription": "Subscription proposal",
+      "propose_subscription_update": "Subscription update",
+      "propose_contract": "Contract proposal",
+      "propose_contract_update": "Contract update",
+      "propose_project": "Project proposal",
+      "propose_personal_loan": "Personal loan / split proposal",
+      "propose_household_settlement": "Household settlement share",
+      "propose_inbox_book": "Inbox item booking",
+      "propose_manual_valuation": "Manual valuation",
+      "propose_crypto_holding": "Crypto holding proposal",
+      "propose_metal_holding": "Precious metal holding",
+      "propose_bond_lot": "Treasury bond lot",
+      "propose_portfolio_trade": "Portfolio trade",
+      "propose_property_asset": "Property / vehicle asset",
+      "propose_asset_cost": "Asset cost allocation",
+      "propose_business_cost": "Business cost allocation",
+      "propose_budget_update": "Budget update",
+      "propose_goal_update": "Goal update",
+      "propose_rule_update": "Rule update",
+      "propose_workspace_modules": "Workspace module change"
+    },
+    "proposalStatus": {
+      "pending": "Menunggu tinjauan",
+      "approved": "Disetujui",
+      "rejected": "Ditolak",
+      "expired": "Kedaluwarsa",
+      "applying": "Applying…"
+    },
+    "proposalFields": {
+      "rationale": "Alasan",
+      "scope": "Cakupan",
+      "scopePrivate": "Pribadi",
+      "scopeShared": "Bersama",
+      "pattern": "Pola",
+      "matchField": "Kolom pencocokan",
+      "priority": "Prioritas",
+      "categoryId": "ID Kategori",
+      "limit": "Batas bulanan",
+      "month": "Bulan mulai",
+      "goalName": "Nama target",
+      "target": "Jumlah target",
+      "targetDate": "Tanggal target",
+      "notes": "Catatan",
+      "expiresAt": "Kedaluwarsa: {{time}}",
+      "appliedResource": "ID sumber daya diterapkan: {{id}}",
+      "matchFieldValues": {
+        "payee": "Penerima",
+        "title": "Judul",
+        "both": "Penerima & judul"
+      }
+    },
+    "approveButton": "Setujui & terapkan",
+    "approvingButton": "Menerapkan…",
+    "rejectButton": "Tolak",
+    "rejectingButton": "Menolak…",
+    "refreshProposals": "Segarkan",
+    "mcpTitle": "Server MCP baca-saja bawaan",
+    "mcpDescription": "Hubungkan agen AI eksternal (Claude Desktop, Cursor, OpenAI Agents) melalui Streamable HTTP menggunakan Personal Access Token bercakupan. Ketat baca-saja — nol alat pengubah atau usulan diekspos.",
+    "mcpEndpointLabel": "Endpoint Streamable HTTP",
+    "mcpCopyEndpoint": "Salin URL",
+    "mcpCopiedEndpoint": "Disalin",
+    "mcpAuthRequirement": "Tajuk wajib: Authorization: Bearer <PAT> dengan cakupan read:finance (sesi kuki ditolak; setiap panggilan diaudit).",
+    "mcpToolsHeading": "Katalog alat baca-saja (disaring menurut modul & negara ruang kerja aktif, maks. {{count}})",
+    "mcpCreatePatButton": "Kelola token read:finance di Keamanan",
+    "feedback": {
+      "approved": "Usulan disetujui dan diterapkan ke ruang kerja Anda.",
+      "rejected": "Usulan ditolak tanpa perubahan pada data Anda."
+    },
+    "errors": {
+      "cardSecretForbidden": "Nomor kartu (PAN), CVV/CVC, dan PIN dilarang keras.",
+      "moduleDisabled": "Aktifkan modul Asisten AI di Pengaturan ruang terlebih dahulu.",
+      "consentRequired": "Aktifkan izin opsional asisten AI di pengaturan AI & izin terlebih dahulu.",
+      "localUnavailable": "Mesin operator AI lokal tidak dikonfigurasi pada server ini.",
+      "proposalExpired": "Usulan ini telah kedaluwarsa dan tidak dapat lagi diterapkan.",
+      "alreadyDecided": "Usulan ini sudah disetujui atau ditolak.",
+      "forbidden": "Peran ruang kerja Anda tidak mengizinkan tindakan ini.",
+      "queryFailed": "Tidak dapat menyelesaikan pertanyaan asisten. Periksa pengaturan penyedia AI Anda dan coba lagi.",
+      "decisionFailed": "Tidak dapat memperbarui usulan ini. Muat ulang dan coba lagi."
+    },
+    "openLocalTreso": "Buka Treso lokal (tanpa AI)",
+    "disabledSkillsHint": "Tersedia setelah AI diaktifkan ({{count}} keahlian)",
+    "mcpAdvancedTitle": "Untuk pengguna mahir (MCP)",
+    "mcpExpandToggle": "Tampilkan detail MCP",
+    "mcpCollapseToggle": "Sembunyikan detail MCP",
+    "reviewInQueueBelow": "Tinjau di bawah",
+    "openSuggestionsQueue": "Draf dokumen & kategori",
+    "proposalsHistoryTitle": "Riwayat usulan ({{count}})",
+    "proposalsHistoryShow": "Tampilkan riwayat",
+    "proposalsHistoryHide": "Sembunyikan riwayat",
+    "skillOperationalBadge": "Action"
+  },
+  "tresoChat": {
+    "modeBBadge": "Chat AI",
+    "modeBSubtitle": "Analis keuangan · sesi sementara di memori",
+    "tabChat": "Chat AI",
+    "tabGuide": "Panduan",
+    "expandFullView": "Buka tampilan asisten penuh",
+    "clearConversation": "Bersihkan chat",
+    "privacyShieldButton": "Apa yang dikirim?",
+    "privacyShieldTitle": "Apa yang keluar dari Tresorium saat ini?",
+    "privacyShieldRecipient": "Penerima aktif: {{host}}",
+    "privacyShieldScope": "Hanya pertanyaan Anda, maksimal 6 giliran terakhir di memori, dan angka pasti minimal yang keluar dari Tresorium. Nomor kartu dan sandi diblokir.",
+    "privacyShieldEphemeralNote": "Percakapan ini hanya ada di memori — tidak pernah disimpan ke basis data atau browser dan langsung dihapus saat keluar, ganti ruang/tampilan, ganti penyedia, atau offline.",
+    "privacyShieldDisableAi": "Matikan AI",
+    "privacyShieldDisablingAi": "Mematikan…",
+    "privacyShieldTechSummary": "Detail keamanan teknis",
+    "privacyShieldTechBody": "Panggilan melewati transport HTTPS terpin Tresorium (validasi DNS/TLS, tanpa pengalihan, store=false). Alat hanya baca dan usulan perlu persetujuan Anda.",
+    "contextScreenLabel": "Layar: {{screen}}",
+    "topicsHeading": "Topik disarankan",
+    "topicsShowAll": "Semua topik ({{count}})",
+    "topicsShowLess": "Tampilkan lebih sedikit",
+    "emptyGreetingTitle": "Tanya Treso tentang angka Anda",
+    "emptyGreetingBody": "Pilih topik di atas atau tanyakan dengan bahasa sehari-hari. Setiap angka berasal dari perhitungan pasti pada tampilan aktif.",
+    "composerPlaceholder": "Tanyakan soal pengeluaran, langganan, batas, atau proyeksi…",
+    "sendButton": "Kirim",
+    "citationsSummary": "Alat pasti yang diperiksa ({{count}})",
+    "inFlightError": "Treso masih memproses pesan Anda sebelumnya. Tunggu sebentar lalu coba lagi.",
+    "offlineClearedNotice": "Koneksi terputus — percakapan dihapus dari memori demi privasi Anda.",
+    "providerPills": {
+      "anthropic": "Claude · cloud",
+      "openai": "GPT · cloud",
+      "gemini": "Gemini · cloud",
+      "openai_compatible": "Server khusus · cloud",
+      "local_operator": "Ollama · lokal"
+    },
+    "thinkingStages": {
+      "stage1": "Memeriksa transaksi Anda…",
+      "stage2": "Membandingkan anggaran dan kategori…",
+      "stage3": "Menyiapkan ringkasan…"
+    },
+    "receiptAttachedUserMessage": "Attached receipt: {{filename}}",
+    "receiptStagedAssistantMessage": "Receipt staged safely. Review the fields below and confirm how to save it.",
+    "receiptWithPromptPlaceholder": "Optional note for Treso about this receipt (or press Send to review)…",
+    "multiProposalHeading": "Perubahan yang diusulkan ({{count}})",
+    "multiProposalReview": "Tinjau",
+    "multiProposalCollapse": "Tutup",
+    "multiProposalMaskedItem": "Usulan #{{index}} (nominal tersembunyi)",
+    "multiProposalStatusPending": "Menunggu",
+    "multiProposalStatusApproved": "Disetujui",
+    "multiProposalStatusRejected": "Ditolak",
+    "multiProposalStatusExpired": "Kedaluwarsa",
+    "privacyShieldAttachmentsNote": "Struk lampiran dienkripsi dan disimpan lokal; gambar hanya dikirim ke AI saat izin OCR aktif dan mode hanya-lokal nonaktif.",
+    "privacyShieldRevokeDetail": "Mematikan semua fitur AI langsung mencabut seluruh persetujuan AI (obrolan, OCR, kategori, PDF). Kunci API juga bisa dihapus di Pengaturan AI.",
+    "privacyShieldMaskNote": "Menyembunyikan nominal melindungi layar. Ini tidak mengubah persetujuan AI Anda.",
+    "partialProposalFailure": "{{saved}} usulan disimpan · {{failed}} tidak dapat disiapkan. Periksa detail yang kurang atau coba lagi.",
+    "allProposalsFailed": "Tidak dapat menyiapkan {{failed}} usulan — tidak ada perubahan yang disimpan."
+  },
+  "tresoProposal": {
+    "affectedCount": "Cocok dengan {{count}} transaksi terlihat di cakupan ini",
+    "approveAction": "Setujui",
+    "editAction": "Edit",
+    "rejectAction": "Tolak",
+    "approvedTitle": "Disetujui dan diterapkan — tampilan diperbarui",
+    "rejectedTitle": "Ditolak tanpa perubahan",
+    "editingHintBanner": "Diisi otomatis dari saran Treso. Menyimpan akan menggantikan usulan tertunda.",
+    "categoryLabel": "Kategori"
+  },
+  "tresoAction": {
+    "deterministicImpactLabel": "Exact change preview",
+    "cautionBanner": "High-impact action — verify amounts, accounts, and scope carefully before confirming.",
+    "confirmAction": "Confirm",
+    "reviewInApp": "Open view",
+    "conflictBanner": "This record was modified elsewhere while you were reviewing it. Refresh to load the latest version before trying again.",
+    "cooldownBanner": "Free quotes were refreshed recently. Wait {{seconds}} seconds and try again.",
+    "diffField": "Field",
+    "diffBefore": "Before",
+    "diffAfter": "After",
+    "pickAccount": "Select account",
+    "transactionKindLabel": "Entry type",
+    "fromAccountLabel": "From account",
+    "toAccountLabel": "To account",
+    "counterAmountLabel": "Destination amount",
+    "refreshHint": "Refreshes free NBP/ECB exchange rates, NBP gold price, and local Polish retail bond valuations.",
+    "refreshSummary": "Updated {{fx}} FX rates and {{bonds}} bond series.",
+    "txKinds": {
+      "expense": "Expense",
+      "income": "Income",
+      "transfer": "Transfer"
+    },
+    "receipt": {
+      "thumbnailAlt": "Staged receipt preview",
+      "ocrBadgeActive": "OCR extracted",
+      "ocrBadgeLocal": "Local staging",
+      "ocrFallbackNotice": "Automatic reading was unavailable — enter the amount manually or link this file to an existing bank transaction.",
+      "commitModeLabel": "How to save this receipt",
+      "modes": {
+        "create_transaction": "Expense + Archive",
+        "link_existing": "Link to transaction",
+        "archive_only": "Archive only"
+      },
+      "linkTransactionLabel": "Matching transaction",
+      "linkTransactionPlaceholder": "Choose a transaction to link",
+      "noCandidatesHint": "No recent unlinked transactions found in this scope — create a new expense or archive only.",
+      "docTypeLabel": "Document type",
+      "docTypes": {
+        "receipt": "Receipt",
+        "invoice": "Invoice",
+        "bill": "Bill"
+      },
+      "warrantyMonthsLabel": "Warranty (months)",
+      "warrantyPlaceholder": "e.g. 24"
+    },
+    "validation": {
+      "accountRequired": "Select an account matching the chosen scope.",
+      "counterAccountRequired": "Select a different destination account in the same scope.",
+      "amountRequired": "Enter a valid positive amount.",
+      "counterAmountRequired": "Enter a valid positive destination amount.",
+      "dateRequired": "Select a valid date.",
+      "categoryRequired": "Select a category matching the chosen scope.",
+      "patternRequired": "Enter a matching pattern.",
+      "nameRequired": "Enter a name.",
+      "linkTransactionRequired": "Choose a transaction to link this receipt to.",
+      "warrantyInvalid": "Enter a warranty duration between 0 and 240 months.",
+      "moduleRequired": "Keep at least one module to enable or disable.",
+      "splitAmountInvalid": "Jumlah langganan tidak sesuai dengan pembagian biaya yang dikonfigurasi."
+    },
+    "errors": {
+      "scopeMismatch": "Selected account or category does not match the chosen scope. Pick a matching item and confirm again."
+    },
+    "modifiedBadge": "Diubah sebelum disetujui",
+    "fieldModifiedTag": "diedit",
+    "invalidDraftSummary": "Perbaiki kolom yang ditandai untuk menghitung ulang dampak pastinya lalu konfirmasi.",
+    "applyingBanner": "Sedang menerapkan operasi ini. Jika koneksi terputus, segarkan status sebentar lagi.",
+    "applyingRefreshAction": "Segarkan status",
+    "fields": {
+      "name": "Name",
+      "kind": "Type",
+      "currency": "Currency",
+      "openingBalance": "Opening balance",
+      "color": "Color",
+      "cadence": "Cadence",
+      "nextDueOn": "Next due date",
+      "status": "Status",
+      "paymentMethod": "Payment method",
+      "noneSelected": "None",
+      "provider": "Provider",
+      "decision": "Decision",
+      "endsOn": "End date",
+      "renewalAmount": "Renewal amount",
+      "noticePeriod": "Notice period",
+      "noticeUnit": "Unit",
+      "autoRenew": "Auto-renew",
+      "budget": "Budget",
+      "party": "Person / counterparty",
+      "dueOn": "Due date",
+      "label": "Label",
+      "includeReceipt": "Include attached receipt",
+      "price": "Unit price",
+      "valuationDay": "Valuation date",
+      "quantityAtoms": "Quantity (base units)",
+      "costBasis": "Acquisition cost",
+      "form": "Form",
+      "units": "Units",
+      "weight": "Gross weight",
+      "weightUnit": "Weight unit",
+      "series": "Bond series",
+      "portfolio": "Portfolio",
+      "postCashMovement": "Post settlement cash movement",
+      "asset": "Asset",
+      "netAmount": "Net amount",
+      "vatAmount": "VAT amount",
+      "costCenter": "Cost center",
+      "period": "Period",
+      "rollover": "Carry over unused balance",
+      "fundingMode": "Funding mode",
+      "ruleEnabled": "Rule active",
+      "enableModules": "Modules to enable",
+      "disableModules": "Modules to disable",
+      "autoAddedParents": "Also enables required: {{modules}}",
+      "subscriptionSplitTitle": "Pembagian biaya berulang",
+      "dueOffsetBadge": "Jatuh tempo +{{days}} hr",
+      "autoAccrueOn": "Akrual otomatis",
+      "autoAccrueOff": "Akrual manual",
+      "splitDisabled": "Pembagian dinonaktifkan",
+      "ownShareBadge": "Bagian Anda: {{amount}}",
+      "shareToHousehold": "Publikasikan juga ke penyelesaian bersama rumah tangga",
+      "shareToHouseholdWarning": "Peringatan: mengonfirmasi akan memublikasikan transaksi pribadi ini ke buku bersama rumah tangga yang terlihat oleh semua anggota.",
+      "shareLabelPlaceholder": "Label penyelesaian bersama (opsional)",
+      "forcePostNew": "Paksa catat sebagai transaksi baru (lewati pencocokan)",
+      "matchTransactionDisclosure": "Akan ditautkan ke transaksi yang sudah cocok alih-alih membuat transaksi baru.",
+      "unlinkTransaction": "Hapus tautan"
+    },
+    "archiveActions": {
+      "archive": "Archive account",
+      "restore": "Restore account"
+    },
+    "accountKinds": {
+      "checking": "Checking",
+      "savings": "Savings",
+      "cash": "Cash",
+      "credit": "Credit card",
+      "payment": "Payment wallet",
+      "subaccount": "Sub-account"
+    },
+    "cadences": {
+      "weekly": "Weekly",
+      "monthly": "Monthly",
+      "quarterly": "Quarterly",
+      "yearly": "Yearly",
+      "custom": "Custom"
+    },
+    "subscriptionStatuses": {
+      "active": "Active",
+      "paused": "Paused",
+      "cancelled": "Cancelled"
+    },
+    "contractKinds": {
+      "life_insurance": "Life insurance",
+      "home_insurance": "Home insurance",
+      "auto_insurance": "Auto insurance",
+      "telecom": "Internet & telecom",
+      "utilities": "Utilities",
+      "lease": "Lease / rental",
+      "loyalty": "Membership",
+      "other": "Other"
+    },
+    "contractDecisions": {
+      "undecided": "Undecided",
+      "keep": "Keep",
+      "cancel": "Cancel",
+      "renewed": "Renewed"
+    },
+    "noticeUnits": {
+      "days": "Days",
+      "months": "Months",
+      "manual": "Manual date"
+    },
+    "projectStatuses": {
+      "planned": "Planned",
+      "active": "Active",
+      "completed": "Completed"
+    },
+    "loanKinds": {
+      "expense": "Shared expense",
+      "lent": "Lent",
+      "borrowed": "Borrowed"
+    },
+    "inboxActions": {
+      "book": "Book to ledger",
+      "dismiss": "Dismiss without booking"
+    },
+    "inboxDismissNote": "Marks the inbox notification dismissed with zero ledger entries.",
+    "metalForms": {
+      "coin": "Coin",
+      "bar": "Bar",
+      "other": "Other"
+    },
+    "propertyKinds": {
+      "real_estate": "Real estate",
+      "vehicle": "Vehicle"
+    },
+    "assetCostKinds": {
+      "fuel": "Fuel",
+      "charging": "EV charging",
+      "insurance": "Insurance",
+      "service": "Service",
+      "tires": "Tires",
+      "parking_tolls": "Parking & tolls",
+      "inspection": "Inspection",
+      "wash_other": "Wash & other",
+      "financing_fee": "Financing fee",
+      "utilities": "Utilities",
+      "admin_hoa": "HOA / admin",
+      "property_tax": "Property tax",
+      "maintenance": "Maintenance",
+      "renovation": "Renovation",
+      "capex": "Capital expenditure",
+      "other": "Other"
+    },
+    "goalFundingModes": {
+      "envelope": "Virtual envelope",
+      "dedicated_account": "Dedicated account"
+    },
+    "visibility": {
+      "private": "Pribadi",
+      "shared": "Bersama"
+    }
+  },
+  "tresoWorkbench": {
+    "tabWorkbench": "Actions",
+    "commandPlaceholder": "48.20 Coffee · +5000 salary · spending…",
+    "commandSubmit": "Run local command",
+    "attachReceipt": "Attach receipt or PDF",
+    "scopeToggleLabel": "Switch scope between Mine and Ours",
+    "noAiToggle": "Lokal saja (tanpa AI)",
+    "stagingReceiptStatus": "Encrypting and preparing receipt…",
+    "receiptsDisabledNotice": "The Receipts & invoices module is turned off for this workspace. Enable it in Workspace setup to attach and archive receipts.",
+    "quickActionsHeading": "Quick actions & instant reports",
+    "zeroLlmBadge": "Mode lokal (tanpa AI)",
+    "localDraftRationale": "Prepared locally in Mode A — review fields and confirm to save.",
+    "transferTemplate": "transfer 100 ",
+    "defaultGoalName": "Savings goal",
+    "quickActions": {
+      "new_expense": "+ Expense",
+      "new_income": "+ Income",
+      "new_transfer": "+ Transfer",
+      "attach_receipt": "Receipt / PDF",
+      "new_budget": "+ Budget",
+      "new_goal": "+ Goal",
+      "refresh_free_quotes": "Refresh free quotes",
+      "report_spending": "Spending",
+      "report_budgets": "Budgets",
+      "report_forecast": "Forecast"
+    },
+    "reports": {
+      "get_spending_breakdown": "Spending summary",
+      "get_budget_status": "Budget progress",
+      "run_cashflow_forecast": "Cashflow forecast",
+      "get_subscriptions_by_card": "Recurring subscriptions",
+      "get_data_health": "Data health",
+      "generic": "Instant report"
+    },
+    "reportLabels": {
+      "expenses": "Expenses",
+      "income": "Income",
+      "net": "Net",
+      "noBudgets": "No active budgets in this view yet.",
+      "closingBalance": "Projected closing",
+      "lowestBalance": "Lowest point",
+      "forecastNegativeWarning": "Projected balance dips below zero during this horizon.",
+      "readySummary": "Report calculated locally from your ledger.",
+      "uncategorizedCategory": "Tanpa kategori"
+    },
+    "ambiguous": {
+      "defaultHint": "I could not match that phrase locally. Pick one of the quick actions below or connect optional AI for natural language.",
+      "accountNotFound": "No matching active account found in this currency and scope. Create an account or pick a quick action below.",
+      "transferAccountsNotFound": "Could not match two accounts in the same scope for this transfer. Try the transfer quick action below.",
+      "crossCurrencyTransfer": "Cross-currency transfers need the destination amount — open the transfer card below to fill both currencies.",
+      "categoryNotFound": "Could not match that category in this scope. Pick a quick action below.",
+      "ambiguousAccount": "Lebih dari satu rekening cocok dalam cakupan ini. Masukkan nama rekening yang lebih spesifik atau pilih manual.",
+      "ambiguousTransferAccounts": "Lebih dari satu pasangan rekening cocok untuk transfer ini. Masukkan nama rekening yang lebih spesifik.",
+      "ambiguousCategory": "Lebih dari satu kategori cocok dalam cakupan ini. Masukkan nama kategori yang lebih spesifik."
+    },
+    "errors": {
+      "fileTooLarge": "File exceeds the 20 MB limit. Choose a smaller image or PDF.",
+      "unsupportedFile": "Unsupported file format. Attach a JPEG, PNG, WebP image, or PDF document.",
+      "generic": "Could not complete this local action. Please check your input and try again."
+    },
+    "targetVisibilityToggle": "Entri baru disimpan sebagai: {{scope}} (klik untuk ubah)",
+    "targetVisibilityReadonly": "Entri baru disimpan sebagai: {{scope}}",
+    "localOnlyReceiptBadge": "Hanya lokal (0 AI OCR)",
+    "scopeMissing": {
+      "noAccountInScope": "Tidak ada rekening aktif di cakupan terpilih ({{scope}}). Cakupan tidak berpindah otomatis.",
+      "noTransferAccountsInScope": "Diperlukan minimal 2 rekening aktif di cakupan {{scope}} untuk membuat draf transfer.",
+      "noCategoryInScope": "Tidak ada kategori pengeluaran aktif di cakupan terpilih ({{scope}}). Cakupan tidak berpindah otomatis.",
+      "switchScopeCta": "Alihkan ke cakupan: {{scope}}",
+      "openAccountsCta": "Tambah rekening",
+      "openRulesCta": "Tambah kategori"
+    },
+    "quickForm": {
+      "title_new_expense": "Pengeluaran baru",
+      "title_new_income": "Pemasukan baru",
+      "title_new_transfer": "Transfer baru",
+      "title_new_budget": "Anggaran baru",
+      "title_new_goal": "Target tabungan baru",
+      "hint": "Masukkan nominal sebenarnya — usulan baru dibuat setelah mengklik \"Siapkan usulan\".",
+      "amountLabel": "Nominal ({{currency}})",
+      "amountPlaceholder": "mis. 45,50",
+      "counterAmountLabel": "Nominal tujuan ({{currency}})",
+      "limitLabel": "Batas bulanan ({{currency}})",
+      "targetLabel": "Nominal target ({{currency}})",
+      "accountLabel": "Akun",
+      "fromAccountLabel": "Dari akun",
+      "toAccountLabel": "Ke akun",
+      "categoryLabel": "Kategori",
+      "payeeLabel": "Penerima atau catatan (opsional)",
+      "payeePlaceholder": "mis. Belanja, kopi, sewa",
+      "goalNameLabel": "Nama target",
+      "goalNamePlaceholder": "mis. Dana darurat",
+      "dateLabel": "Tanggal",
+      "submitAction": "Siapkan usulan",
+      "cancelAction": "Batal",
+      "privacyBlockedHint": "Tampilkan formulir ini untuk mengisi nominal saat Mode Privasi aktif."
+    },
+    "securityScreenHelpHint": "Anda berada di layar keamanan — panduan lokal diprioritaskan di sini.",
+    "commandPlaceholderMasked": "Ketik perintah (mis. pengeluaran, anggaran, laporan)…",
+    "showQuickActions": "Tampilkan aksi",
+    "hideQuickActions": "Sembunyikan aksi",
+    "receiptsDisabledMemberNotice": "The Receipts & invoices module is turned off for this workspace. Ask a workspace owner to enable it in Workspace setup.",
+    "enableReceiptsQuickProposal": "Prepare proposal to enable Receipts",
+    "enableReceiptsProposalTitle": "Enable Receipts & invoices module",
+    "enableReceiptsProposalRationale": "Owner requested enabling the Receipts & invoices module to attach and archive receipts in Treso.",
+    "enableReceiptsProposalChatMessage": "I prepared a workspace module proposal below. Confirm it to enable Receipts & invoices."
+  },
+  "tresoPrivacy": {
+    "maskedNotice": "Mode Privasi menyembunyikan nominal di layar ini.",
+    "revealAction": "Tampilkan nominal",
+    "hideAction": "Sembunyikan lagi",
+    "confirmBlockedHint": "Tampilkan nominal di kartu ini terlebih dahulu untuk meninjau dan mengonfirmasi.",
+    "receiptThumbnailHidden": "Pratinjau dokumen disembunyikan di Mode Privasi",
+    "chatMaskedPlaceholder": "Pesan disembunyikan di Mode Privasi",
+    "chatRevealAction": "Tampilkan obrolan",
+    "chatHideAction": "Sembunyikan obrolan",
+    "attachmentHidden": "Lampiran disembunyikan",
+    "amountPlaceholderNeutral": "Masukkan nominal"
+  },
+  "tresoGuide": {
+    "stripHeading": "Panduan untuk layar ini",
+    "openTopic": "Buka panduan",
+    "collapseStrip": "Ciutkan bilah panduan",
+    "expandStrip": "Tampilkan panduan untuk layar ini",
+    "focusedTopicBadge": "Topik dipilih",
+    "howItWorksButton": "Bagaimana cara kerjanya?",
+    "interactiveBadge": "Panduan langkah demi langkah",
+    "loopbackCallbackWarning": "URL ini mengarah ke lingkungan lokal (localhost/127.0.0.1). Di produksi, gunakan URL HTTPS publik instans Tresorium Anda.",
+    "copyFailedManualHint": "Salin otomatis diblokir — pilih teks di atas lalu salin manual (Ctrl/Cmd+C).",
+    "copyTemplateLabel": "Templat untuk disalin",
+    "copyButton": "Salin",
+    "stepsHeadingCount": "{{count}} langkah pengaturan",
+    "variantsHeading": "Pilih varian",
+    "statusMeaningsHeading": "Arti status",
+    "sectionActiveSignals": "Tips aktif saat ini",
+    "sectionForScreen": "Untuk layar ini",
+    "sectionInteractiveGuides": "Panduan langkah demi langkah",
+    "sectionRelated": "Terkait",
+    "sectionGeneral": "Umum",
+    "openInteractiveGuide": "Buka panduan",
+    "hiddenTipsHeading": "Tips tersembunyi ({{count}})",
+    "restoreSingleTip": "Pulihkan",
+    "restoreScreenTips": "Pulihkan untuk layar ini",
+    "dragHandleLabel": "Perluas atau ciutkan panel Treso",
+    "moduleDisabledTitle": "Modul ini sedang dinonaktifkan",
+    "moduleDisabledBody": "Menonaktifkan modul opsional menyembunyikan tampilan tanpa menghapus data. Anda dapat mengaktifkannya lagi kapan saja.",
+    "readOnlyFallbackNote": "Peran Anda adalah Penampil (hanya-baca). Panduan menampilkan tips aman tanpa aksi tulis."
+  }
+}

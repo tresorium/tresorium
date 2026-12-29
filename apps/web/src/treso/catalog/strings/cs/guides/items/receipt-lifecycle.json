@@ -1,0 +1,55 @@
+{
+  "title": "Životní cyklus účtenek a faktur: sken, propojení, záruka",
+  "badge": "Lokálně bez AI · Šifrovaný archiv",
+  "summary": "Sledujte cestu dokladu od pořízení fotografie či PDF přes bezpečné začernění a kontrolu polí až po propojení s bankovní transakcí a hlídání záruky.",
+  "steps": {
+    "choose_file": {
+      "title": "Nahrajte fotografii účtenky nebo PDF fakturu",
+      "body": "Přiložte ostrý obrázek JPEG, PNG, WebP nebo dokument PDF do 20 MB. Soubory jsou šifrované uvnitř trezoru vašeho pracovního prostoru."
+    },
+    "redact_scope": {
+      "title": "Zvolte rozsah Moje/Naše a začerněte citlivé údaje",
+      "body": "Na obrázcích před uložením zamaskujte koncovky karet nebo osobní adresy a pečlivě ověřte rozsah viditelnosti."
+    },
+    "verify_fields": {
+      "title": "Zkontrolujte obchodníka, datum, součet a položky",
+      "body": "Ověřte celkovou částku a volitelné řádky položek. Pokud se součet položek odchyluje od celkové částky dokladu, Tresorium rozdíl zvýrazní."
+    },
+    "link_transactions": {
+      "title": "Propojte s existující transakcí nebo vytvořte výdaj",
+      "body": "Pokud bankovní transakce už existuje, účtenku s ní propojte místo duplikování výdaje — nebo ji uložte jen do sekce Archiv a záruky."
+    },
+    "warranty": {
+      "title": "Doplňte délku záruky a štítky",
+      "body": "U elektroniky, spotřebičů nebo služeb zapište délku záruky v měsících, abyste doklad o koupi kdykoli našli jedním vyhledáním."
+    }
+  },
+  "copyBoxes": {
+    "receipt_checklist": {
+      "label": "Kontrolní seznam archivace dokladu",
+      "content": "1. Správný rozsah viditelnosti (Moje / Naše)\n2. Citlivé oblasti na fotografiích začerněné\n3. Ověřené datum a celková částka\n4. Propojeno s bankovní transakcí (bez duplicity)\n5. Doplněná záruka u zboží dlouhodobé spotřeby"
+    }
+  },
+  "conditionalWarnings": {
+    "pdf_no_redaction": {
+      "title": "Soubory PDF nepodporují pixelové začernění",
+      "body": "Na rozdíl od obrázků se PDF ukládají beze změny. Před nahráním ověřte, že dokument neobsahuje zbytečné citlivé údaje."
+    },
+    "items_mismatch": {
+      "title": "Součet položek se liší od celkové částky dokladu",
+      "body": "Zkontrolujte slevy, zálohy na obaly nebo překlepy v řádcích účtenky, aby rozdělení do kategorií zůstalo přesné."
+    }
+  },
+  "caveat": "Výchozí příprava účtenky běží 100 % lokálně a neposílá soubory žádné externí AI, dokud výslovně nezapnete souhlas s OCR.",
+  "primaryCtaLabel": "Přejít na vazby dokumentu",
+  "keywords": [
+    "účtenka",
+    "faktura",
+    "archiv",
+    "sken",
+    "začernění",
+    "záruka",
+    "pdf",
+    "propojení"
+  ]
+}

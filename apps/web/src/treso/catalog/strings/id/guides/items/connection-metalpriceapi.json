@@ -1,0 +1,39 @@
+{
+  "title": "MetalpriceAPI (Logam mulia)",
+  "badge": "Emas NBP gratis · Kunci opsional",
+  "summary": "Penetapan harga emas NBP dalam PLN/g bekerja sepenuhnya gratis tanpa kunci API. Tambahkan MetalpriceAPI jika Anda menginginkan kuotasi otomatis perak, platinum, paladium, atau emas troy ounce USD/EUR.",
+  "steps": {
+    "check_free_nbp": {
+      "title": "Cek apakah penetapan emas NBP gratis sudah cukup",
+      "body": "Jika Anda hanya melacak emas fisik yang dinilai dalam PLN, feed resmi NBP sudah langsung bekerja tanpa akun eksternal."
+    },
+    "copy_key": {
+      "title": "Buat akun MetalpriceAPI dan salin kunci",
+      "body": "Masuk ke MetalpriceAPI lalu salin kunci API Anda dari dasbor utama akun."
+    },
+    "test_units": {
+      "title": "Uji konektivitas dan periksa satuan berat",
+      "body": "Tempel kunci ke Tresorium, uji konektivitas, lalu periksa kembali satuan troy ounce (t oz) dibandingkan gram (PLN/g)."
+    }
+  },
+  "copyBoxes": {
+    "metalpriceapi_checklist": {
+      "label": "Satuan harga logam mulia",
+      "content": "• Emas NBP (gratis): PLN per 1 gram\n• MetalpriceAPI: USD / EUR per troy ounce (31,1035 g)\n• Harga manual dan CSV selalu bekerja tanpa kunci"
+    }
+  },
+  "externalLinks": {
+    "signup": "Buka pendaftaran MetalpriceAPI"
+  },
+  "caveat": "Paket gratis MetalpriceAPI memiliki kuota panggilan bulanan — segarkan kuotasi hanya saat Anda memerlukan valuasi terbaru.",
+  "primaryCtaLabel": "Ke formulir MetalpriceAPI",
+  "keywords": [
+    "metalpriceapi",
+    "logam",
+    "emas",
+    "perak",
+    "platinum",
+    "ons",
+    "nbp"
+  ]
+}

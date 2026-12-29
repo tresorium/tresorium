@@ -1,0 +1,58 @@
+{
+  "title": "Coffre d'urgence et récupération hors ligne age",
+  "badge": "Chiffrement .zip.age hors ligne · Zéro mot de passe",
+  "summary": "Préparez une carte chiffrée d'instructions essentielles pour vos proches à l'aide du chiffrement par clé publique age, déchiffrable totalement hors ligne sans les serveurs Tresorium.",
+  "steps": {
+    "add_instructions": {
+      "title": "Documentez comptes, contacts et emplacements (sans mots de passe !)",
+      "body": "Listez vos banques, assureurs et conseillers ainsi que l'emplacement de vos documents papier — sans jamais écrire de mots de passe ni de codes PIN."
+    },
+    "recipient_keygen": {
+      "title": "Votre personne de confiance génère une paire de clés age",
+      "body": "Exécutez age-keygen hors ligne pour produire une paire de clés. Conservez la clé privée strictement hors de Tresorium (par exemple dans un coffre physique)."
+    },
+    "verify_public_key": {
+      "title": "Collez uniquement la clé publique (age1…) dans Tresorium",
+      "body": "Ajoutez uniquement la clé publique commençant par age1… aux destinataires de votre Coffre d'urgence — ne collez jamais la clé privée."
+    },
+    "export_bundle": {
+      "title": "Exportez l'archive chiffrée .zip.age",
+      "body": "Confirmez la réauthentification, téléchargez l'archive chiffrée .zip.age et remettez-la à votre contact de confiance ou stockez-la hors ligne."
+    },
+    "offline_drill": {
+      "title": "Effectuez un exercice de déchiffrement hors ligne",
+      "body": "Tous les 6 à 12 mois, testez le déchiffrement de l'archive avec la commande ci-dessous afin de vérifier que la récupération fonctionne parfaitement en cas d'urgence."
+    }
+  },
+  "copyBoxes": {
+    "age_keygen_cmd": {
+      "label": "Générer une paire de clés age (en local)",
+      "hint": "Conservez emergency-recipient.key en sécurité hors ligne. Collez uniquement la clé publique affichée (age1…) dans Tresorium."
+    },
+    "age_decrypt_cmd": {
+      "label": "Déchiffrer le kit de secours hors ligne",
+      "hint": "Fonctionne entièrement hors ligne sans aucune dépendance aux serveurs Tresorium."
+    }
+  },
+  "conditionalWarnings": {
+    "never_store_secrets": {
+      "title": "NE STOCKEZ JAMAIS ici de clés privées, PIN ou phrases crypto",
+      "body": "Le Coffre d'urgence est une carte d'orientation (ce qui existe et qui contacter), pas un gestionnaire de mots de passe. N'y placez jamais de clés privées age, mots de passe bancaires, codes CVV ou phrases de récupération de 12/24 mots."
+    }
+  },
+  "externalLinks": {
+    "age_docs": "Documentation officielle du chiffrement age"
+  },
+  "caveat": "Relire vos instructions tous les 6 à 12 mois et pratiquer une fois le déchiffrement garantit un kit de secours fiable le moment venu.",
+  "primaryCtaLabel": "Aller à l'export du kit d'urgence",
+  "keywords": [
+    "urgence",
+    "coffre",
+    "age",
+    "age-keygen",
+    "déchiffrer",
+    "récupération",
+    "hors ligne",
+    "sauvegarde"
+  ]
+}

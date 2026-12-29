@@ -1,0 +1,60 @@
+{
+  "title": "Eenmanszaak (JDG): ZUS, PIT, VAT & kosten",
+  "badge": "Aparte zakelijke werkruimte",
+  "summary": "Houd een duidelijke scheiding tussen je totale zakelijke kas en echt vrij besteedbaar geld nadat je maandelijks ZUS-, PIT- en VAT-reserves hebt gereserveerd.",
+  "steps": {
+    "workspace_month": {
+      "title": "Controleer of je in een Zakelijke werkruimte werkt",
+      "body": "Zakelijke functies draaien uitsluitend binnen een aparte Zakelijke werkruimte, zodat facturen en belastingreserves strikt gescheiden blijven van je huishoudbudget."
+    },
+    "profile_or_manual": {
+      "title": "Stel je belastingprofiel of handmatige reserves in",
+      "body": "Vul je belastingvorm, VAT-status en standaardwaarden voor sociale bijdragen in bij Profiel — of voer maandelijkse reservedoelen handmatig in."
+    },
+    "invoices_costs": {
+      "title": "Boek verkoopfacturen en bevestig inkoopkosten",
+      "body": "Voeg inkoopfacturen toe op het tabblad Kosten en markeer ze als bevestigd — onbevestigde concepten worden apart uitgelicht."
+    },
+    "check_reserves": {
+      "title": "Bekijk je vrije kas na belastingreserves",
+      "body": "Het overzicht Reserves trekt openstaande ZUS-, PIT- en VAT-verplichtingen af van je zakelijke saldo zodat je ziet welk bedrag veilig beschikbaar is."
+    },
+    "record_payment": {
+      "title": "Markeer belastingbetalingen als betaald en exporteer voor je boekhouder",
+      "body": "Zodra betalingen zijn overgemaakt, markeer je de reserves als betaald en maak je het maandpakket aan op het tabblad Boekhoudpakket."
+    }
+  },
+  "copyBoxes": {
+    "jdg_checklist": {
+      "label": "Maandelijks zakelijk ritme",
+      "content": "1. Boek alle maandelijkse omzet- en inkoopfacturen\n2. Bevestig facturen op het tabblad Kosten\n3. Controleer ZUS- / PIT- / VAT-reserves en vrije kas\n4. Markeer betaalde wettelijke overboekingen\n5. Exporteer het boekhoudpakket"
+    }
+  },
+  "conditionalWarnings": {
+    "workspace_required": {
+      "title": "Aparte Zakelijke werkruimte vereist",
+      "body": "Je bevindt je nu in een persoonlijke of huishoudwerkruimte. Wissel naar of maak een Zakelijke werkruimte om de JDG-functies te gebruiken."
+    },
+    "unpaid_reserves": {
+      "title": "Je hebt onbetaalde ZUS- / PIT- / VAT-reserves",
+      "body": "Houd gereserveerde belastinggelden apart voordat je winstoverschot naar je privérekening overboekt."
+    },
+    "unconfirmed_invoices": {
+      "title": "Enkele facturen wachten op bevestiging",
+      "body": "Bevestig openstaande inkoopfacturen op het tabblad Kosten voordat je het maandelijkse boekhoudpakket genereert."
+    }
+  },
+  "caveat": "Reserveschattingen helpen je kasstroom te beschermen — laat officiële aangiften altijd bevestigen door je boekhouder.",
+  "primaryCtaLabel": "Naar zakelijke reserves",
+  "keywords": [
+    "zakelijk",
+    "jdg",
+    "zus",
+    "pit",
+    "vat",
+    "reserves",
+    "kosten",
+    "facturen",
+    "kasstroom"
+  ]
+}

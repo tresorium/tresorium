@@ -1,0 +1,232 @@
+{
+  "household": {
+    "title": "Famiglia e spazi di lavoro",
+    "subtitle": "Cambia spazio, crea una cassaforte familiare condivisa, invita membri verificati con link monouso da 48 ore e gestisci i ruoli con revoca immediata dell'epoca.",
+    "errorTitle": "Impossibile caricare gli spazi familiari",
+    "errorDescription": "Il server non ha restituito le tue appartenenze agli spazi di lavoro. Riprova.",
+    "kinds": {
+      "personal": "Personale",
+      "household": "Famiglia",
+      "business": "Azienda"
+    },
+    "roles": {
+      "owner": "Proprietario",
+      "member": "Membro",
+      "viewer": "Osservatore"
+    },
+    "disabledNotice": {
+      "title": "Il modulo Famiglia è disattivato",
+      "description": "Attiva il modulo Famiglia in Configurazione per invitare membri o gestire ruoli. Il cambio spazio, l'accettazione inviti, l'esportazione dati e l'uscita volontaria restano sempre disponibili.",
+      "openSetup": "Apri configurazione"
+    },
+    "workspaces": {
+      "title": "I tuoi spazi di lavoro",
+      "description": "Il cambio spazio svuota immediatamente le viste finanziarie in memoria e ricarica rigorosamente entro lo spazio di destinazione.",
+      "createButton": "Nuova famiglia",
+      "current": "Attuale",
+      "switch": "Passa",
+      "switching": "Cambio…",
+      "isolationHint": "Ogni spazio applica un isolamento indipendente a livello di riga su PostgreSQL. Le voci private restano strettamente legate al loro proprietario."
+    },
+    "createDialog": {
+      "title": "Crea spazio familiare",
+      "description": "Gli spazi personali restano privati per un singolo proprietario. Crea uno spazio familiare dedicato per collaborare con ambiti condivisi e privati.",
+      "nameLabel": "Nome famiglia",
+      "namePlaceholder": "es. Cassaforte Famiglia",
+      "currencyLabel": "Valuta di base",
+      "countryLabel": "Paese",
+      "timezoneLabel": "Fuso orario",
+      "nameRequired": "Inserisci un nome per la famiglia (1–120 caratteri).",
+      "submit": "Crea e apri",
+      "submitting": "Creazione…",
+      "createdToast": "Creato e aperto lo spazio familiare \"{{name}}\"."
+    },
+    "accept": {
+      "title": "Accetta un invito",
+      "description": "Incolla un link o token di invito familiare emesso per il tuo indirizzo email verificato.",
+      "tokenLabel": "Link o token di invito",
+      "tokenPlaceholder": "Incolla link o trs_inv_…",
+      "submit": "Accetta invito",
+      "submitting": "Accettazione…",
+      "securityNote": "Gli inviti scadono dopo 48 ore, funzionano una sola volta e richiedono un'email verificata corrispondente al destinatario invitato.",
+      "joinedToast": "Accesso effettuato a {{workspace}} come {{role}}."
+    },
+    "members": {
+      "title": "Membri dello spazio",
+      "description": "Aggiornamenti di ruolo e rimozioni hanno effetto immediato su sessioni, PAT e attività in background.",
+      "count": "{{count}} attivi",
+      "youBadge": "Tu",
+      "joinedOn": "Iscritto il {{date}}",
+      "roleSelectAria": "Cambia ruolo per {{member}}",
+      "remove": "Rimuovi",
+      "roleUpdatedToast": "Ruolo del membro aggiornato ed epoca incrementata.",
+      "memberRemovedToast": "Membro rimosso e accesso allo spazio revocato.",
+      "privateDataGuarantee": "Rimuovere o declassare un membro non elimina né trasferisce mai le sue voci private o chiavi di cifratura private ad alcun proprietario."
+    },
+    "invites": {
+      "title": "Inviti",
+      "description": "Solo i proprietari dello spazio possono emettere inviti. Nel database è salvato solo l'hash SHA-256; condividi manualmente il link copiato.",
+      "personalOnlyTitle": "Gli spazi personali non possono invitare membri",
+      "personalOnlyDescription": "Crea o seleziona uno spazio familiare per invitare partner o familiari con ambiti condivisi e privati.",
+      "emailLabel": "Email destinatario",
+      "emailPlaceholder": "partner@esempio.it",
+      "roleLabel": "Ruolo",
+      "createButton": "Crea link invito",
+      "creating": "Creazione…",
+      "generatedTitle": "Link di invito monouso pronto per {{email}}",
+      "shownOnceHint": "Copia e invia manualmente questo link. Per sicurezza il link completo viene mostrato una sola volta e scade in 48 ore.",
+      "linkInputAria": "Link di invito generato",
+      "copyLink": "Copia link",
+      "copied": "Copiato",
+      "expiresAt": "Scade {{time}}",
+      "listTitle": "Cronologia inviti",
+      "empty": "Nessun invito ancora emesso per questo spazio.",
+      "revoke": "Revoca",
+      "statuses": {
+        "pending": "In attesa",
+        "accepted": "Accettato",
+        "revoked": "Revocato",
+        "expired": "Scaduto"
+      },
+      "headerInviteCta": "Invite household member"
+    },
+    "removeDialog": {
+      "title": "Rimuovi membro dallo spazio",
+      "description": "Revocare immediatamente l'accesso di {{member}} a questo spazio? La sua epoca attiva, i token dello spazio, gli inviti in sospeso e i job accodati si interromperanno subito.",
+      "privacyNote": "I suoi conti privati, movimenti privati e la DEK dell'ambito privato restano intatti e inaccessibili agli altri membri.",
+      "confirm": "Rimuovi membro"
+    },
+    "leave": {
+      "button": "Lascia spazio"
+    },
+    "leaveDialog": {
+      "title": "Lascia questo spazio di lavoro",
+      "description": "Prima di lasciare {{workspace}}, puoi scaricare un'esportazione ZIP portabile completa di tutte le voci condivise più le tue voci private.",
+      "exportTitle": "Esporta prima i tuoi dati (consigliato)",
+      "exportDescription": "Scarica il tuo archivio CSV UTF-8, JSON senza perdite e manifest SHA-256 prima che l'appartenenza venga revocata.",
+      "exportButton": "Scarica esportazione (.zip)",
+      "exporting": "Preparazione archivio…",
+      "openExportPage": "Apri esportazione completa",
+      "exportSuccess": "Scaricato {{filename}} ({{size}}).",
+      "exportError": "Impossibile scaricare l'archivio. Puoi riprovare o aprire la pagina Esportazione completa.",
+      "soleOwnerWarning": "Sei l'ultimo proprietario attivo di questo spazio. Promuovi un altro membro a Proprietario prima di uscire.",
+      "confirm": "Lascia spazio",
+      "leaving": "Uscita…",
+      "leftToast": "Hai lasciato lo spazio e sei tornato al tuo spazio predefinito."
+    },
+    "errors": {
+      "personalWorkspaceForbidden": "Gli spazi personali non possono invitare altri membri. Crea invece uno spazio familiare.",
+      "moduleDisabled": "Attiva il modulo Famiglia in Configurazione prima di invitare membri o modificare ruoli.",
+      "forbidden": "Non hai i permessi per eseguire questa azione.",
+      "lastOwnerRequired": "Ogni spazio deve mantenere almeno un proprietario attivo. Promuovi prima un altro proprietario.",
+      "alreadyMember": "Sei già un membro attivo di questo spazio. I cambi di ruolo devono essere effettuati da un proprietario nell'elenco membri.",
+      "emailNotVerified": "Verifica il tuo indirizzo email prima di accettare un invito.",
+      "emailMismatch": "Questo invito è stato emesso per un indirizzo email diverso.",
+      "inviteExpired": "Questo invito è scaduto (validità 48 ore).",
+      "inviteRevoked": "Questo invito è stato revocato.",
+      "inviteAlreadyUsed": "Questo invito è già stato accettato.",
+      "invalidInvite": "Token o link di invito non valido.",
+      "invalidEmail": "Inserisci un indirizzo email destinatario valido.",
+      "memberLimitReached": "È stato raggiunto il limite di membri dello spazio di lavoro.",
+      "generic": "Azione non riuscita. Verifica i dettagli e riprova."
+    },
+    "privacy": {
+      "title": "How family privacy works",
+      "technicalDetails": "Technical security details",
+      "technicalBody": "Each workspace enforces independent PostgreSQL row-level security (RLS) with per-user private encryption keys (DEK) and immediate epoch invalidation on role changes."
+    },
+    "roleConfirmDialog": {
+      "title": "Confirm role change",
+      "description": "Change {{member}}'s role to {{role}}? Owners can manage invitations, shared settings, and member roles.",
+      "confirm": "Update role"
+    }
+  },
+  "settlements": {
+    "title": "Conguagli per singola voce",
+    "subtitle": "Condividi un'istantanea minima di un singolo acquisto privato (etichetta, data, importo, ID isolato) con i membri della famiglia senza esporre altri movimenti, saldi privati o ID privati. Mai conteggiato due volte in saldi o flussi.",
+    "isolationBadge": "Vista separata · Zero impatto sui saldi",
+    "refresh": "Aggiorna",
+    "errorTitle": "Impossibile caricare i conguagli",
+    "errorDescription": "Il server non ha restituito le istantanee dei conguagli condivisi. Riprova.",
+    "disabledNotice": {
+      "title": "Il modulo Famiglia è disattivato",
+      "description": "Attiva il modulo Famiglia in Configurazione per condividere nuove voci o ripubblicare modifiche. Visualizzazione e revoca delle istantanee già condivise restano sempre disponibili.",
+      "openSetup": "Apri configurazione"
+    },
+    "shareForm": {
+      "title": "Condividi un acquisto privato",
+      "description": "Scegli un singolo movimento privato per vedere in anteprima la sua proiezione condivisa esatta a 4 campi prima della pubblicazione.",
+      "transactionLabel": "Movimento privato",
+      "transactionPlaceholder": "Seleziona un acquisto privato…",
+      "noPrivateTransactions": "Nessun movimento privato non condiviso disponibile",
+      "labelOverride": "Etichetta condivisa (opzionale)",
+      "labelPlaceholder": "Predefinito: beneficiario e descrizione",
+      "receiptLabel": "Allega copia scontrino",
+      "receiptOffBadge": "Disattivato per default",
+      "receiptUnavailableHint": "La condivisione dell'allegato scontrino è disattivata per default e si sbloccherà con l'archiviazione documenti cifrata (M2-12).",
+      "privacyGuarantee": "La mappatura di origine resta rigorosamente nel tuo ambito privato; gli altri membri non vedono mai altre voci né i saldi dei conti.",
+      "personalLoanShareHint": "Anche le quote confermate di prestiti personali o spese condivise possono essere pubblicate selettivamente da Prestiti personali senza esporre pseudonimi locali o cronologia privata.",
+      "previewButton": "Anteprima istantanea",
+      "previewing": "Preparazione anteprima…",
+      "selectRequired": "Seleziona prima un movimento privato per l'anteprima.",
+      "publishedToast": "Istantanea di conguaglio condiviso pubblicata con ID isolato."
+    },
+    "previewDialog": {
+      "title": "Anteprima istantanea condivisa minima",
+      "description": "I membri della famiglia vedranno SOLO i 4 campi qui sotto — nient'altro del tuo conto privato.",
+      "fieldLabel": "Etichetta",
+      "fieldDay": "Data",
+      "fieldAmount": "Importo",
+      "fieldId": "ID istantanea",
+      "newIdAssigned": "Nuovo UUID isolato assegnato alla pubblicazione",
+      "receiptOffNote": "L'allegato scontrino è disattivato (disattivato per default fino a M2-12).",
+      "noAutoSyncNote": "La modifica del movimento privato originale non aggiorna automaticamente questa istantanea; dovrai ripubblicarla esplicitamente.",
+      "downloadedCopyCaveat": "Puoi revocare questa istantanea in qualsiasi momento, ma le copie già scaricate o salvate altrove non possono essere richiamate.",
+      "confirmPublish": "Pubblica istantanea",
+      "publishing": "Pubblicazione…"
+    },
+    "republishDialog": {
+      "title": "Anteprima istantanea condivisa aggiornata",
+      "description": "Verifica gli esatti 4 campi visibili ai membri della famiglia prima di pubblicare l'aggiornamento. Le etichette oscurate personalizzate vengono mantenute salvo modifica qui.",
+      "labelInputLabel": "Etichetta condivisa",
+      "keepCurrentLabel": "Mantieni etichetta condivisa attuale",
+      "labelRequired": "Inserisci un'etichetta condivisa (1–240 caratteri) prima di ripubblicare.",
+      "customLabelPreservedNote": "Le etichette personalizzate esplicite restano oscurate e non vengono mai sovrascritte con il beneficiario o il titolo privato a meno che tu non scelga di cambiarle.",
+      "confirmRepublish": "Conferma e ripubblica"
+    },
+    "list": {
+      "title": "Istantanee conguagli condivisi",
+      "description": "Voci minime di conguaglio familiare memorizzate separatamente da conti, budget e report dei flussi di cassa.",
+      "count": "{{count}} condivisi",
+      "emptyTitle": "Nessun conguaglio condiviso",
+      "emptyDescription": "Condividi qui sopra un acquisto privato per regolare una spesa comune senza esporre il resto del tuo registro privato.",
+      "sharedByYou": "Condiviso da te",
+      "outdatedBadge": "Originale modificato",
+      "sourceVoidedBadge": "Originale annullato",
+      "snapshotId": "ID {{id}}…",
+      "republish": "Ripubblica",
+      "republishing": "Ripubblicazione…",
+      "republishedToast": "Istantanea condivisa aggiornata dal tuo movimento privato.",
+      "revoke": "Revoca"
+    },
+    "revokeDialog": {
+      "title": "Revoca conguaglio condiviso",
+      "description": "Eliminare l'istantanea condivisa \"{{label}}\", invalidare subito il suo link di condivisione e accodare la pulizia di eventuali copie condivise?",
+      "downloadedCopyCaveat": "Dopo la revoca la copia condivisa e il link restituiscono subito 404. Le copie già scaricate o salvate dai destinatari non possono essere richiamate.",
+      "confirm": "Revoca istantanea",
+      "revoking": "Revoca…",
+      "revokedToast": "Istantanea condivisa revocata e link invalidati."
+    },
+    "errors": {
+      "moduleDisabled": "Attiva il modulo Famiglia in Configurazione prima di condividere o ripubblicare conguagli.",
+      "receiptNotAvailable": "La condivisione degli allegati scontrino non è disponibile finché non è attiva l'archiviazione cifrata dei documenti (M2-12).",
+      "alreadyShared": "Questo movimento privato è già condiviso. Ripubblica o revoca invece l'istantanea esistente.",
+      "privateRequired": "Solo i movimenti privati possono essere condivisi come istantanea di conguaglio.",
+      "transactionVoided": "I movimenti annullati non possono essere condivisi o ripubblicati.",
+      "forbidden": "Solo il membro che ha condiviso questa istantanea può modificarla o revocarla.",
+      "notFound": "Questa istantanea di conguaglio condiviso non esiste più o è già stata revocata.",
+      "generic": "Operazione di conguaglio non riuscita. Riprova.",
+      "previewStale": "La transazione di origine è cambiata da quando è stata generata questa anteprima. L'anteprima è stata aggiornata — verifica il nuovo importo, la data e l'etichetta prima di pubblicare."
+    }
+  }
+}

@@ -1,0 +1,320 @@
+{
+  "capture": {
+    "title": "Tangkap kamera & unggah dokumen aman",
+    "subtitle": "Ambil foto struk atau unggah JPEG, PNG, WebP, atau PDF (maks. 20 MiB). Gambar otomatis diluruskan dan dikode ulang ke WebP dengan metadata EXIF, GPS, dan kamera dihapus.",
+    "badgeExifStrip": "EXIF & GPS dihapus",
+    "badgeMaxSize": "Maks. 20 MiB · 30 MP",
+    "disabledTitle": "Modul Struk & faktur dinonaktifkan",
+    "disabledDescription": "Aktifkan modul Struk & faktur di Pengaturan ruang untuk mengambil atau mengunggah struk dan faktur.",
+    "enableModuleAction": "Buka pengaturan ruang",
+    "privacyWarning": {
+      "title": "Tinjau data sensitif sebelum unggah (tanpa OCR atau AI otomatis)",
+      "body": "Tanpa OCR, Tresorium tidak dapat menjamin pendeteksian nomor kartu (PAN), CVV/CVC, atau teks sensitif lain di dalam piksel gambar atau PDF pindaian. Tutupi area sensitif dengan kotak hitam di bawah ini atau buang berkas sebelum mengunggah.",
+      "noAutoAi": "AI tidak pernah diaktifkan secara otomatis untuk memindai atau memeriksa dokumen tanpa izin opsional eksplisit dari Anda."
+    },
+    "stage": {
+      "title": "Ambil foto atau pilih berkas",
+      "description": "Lampiran JPEG, PNG, WebP bingkai tunggal, atau PDF tidak tepercaya. SVG, WebP/APNG animasi, dan ekstensi berkas palsu diblokir.",
+      "emptyTitle": "Belum ada berkas dipilih",
+      "emptyHint": "Gunakan kamera belakang atau pilih berkas JPEG, PNG, WebP, atau PDF hingga 20 MiB. Gambar kotak sensor hitam pada area sensitif gambar sebelum mengunggah.",
+      "ephemeralMemoryNote": "Pratinjau hanya berada di RAM sementara dan langsung dihapus saat dibuang, diunggah, ditutup, berganti ruang kerja, keluar, atau luring."
+    },
+    "actions": {
+      "takePhoto": "Ambil foto",
+      "chooseFile": "Pilih berkas",
+      "discard": "Buang berkas",
+      "verifyAndUpload": "Sanitasi & verifikasi berkas",
+      "verifying": "Menyanitasi…",
+      "verifyAndUploadPrivate": "Unggah sebagai Pribadi",
+      "verifyAndUploadShared": "Unggah sebagai Bersama"
+    },
+    "redaction": {
+      "hint": "Seret di atas gambar di bawah ini untuk menutup permanen nomor kartu, alamat, atau detail pribadi dengan kotak hitam sebelum mengunggah.",
+      "canvasAria": "Kanvas penyensoran gambar sebelum unggah",
+      "countBadge": "{{count}} sensor",
+      "undo": "Urungkan",
+      "clear": "Bersihkan"
+    },
+    "pdf": {
+      "untrustedNotice": "Lampiran khusus unduh tidak tepercaya: Tresorium tidak pernah merender PDF secara langsung, tidak pernah menjalankan skrip PDF, dan tidak pernah mengurai PDF sebagai mutasi bank. Buang berkas jika berisi nomor kartu sensitif."
+    },
+    "metadata": {
+      "title": "Detail dokumen",
+      "description": "Pilih jenis dokumen dan metadata faktur/tagihan opsional. Rahasia kartu diblokir ketat.",
+      "docTypeLabel": "Jenis dokumen",
+      "scopeLabel": "Cakupan",
+      "notesLabel": "Catatan (opsional)",
+      "notesPlaceholder": "Deskripsi singkat (jangan pernah masukkan nomor kartu lengkap atau CVV)"
+    },
+    "docTypes": {
+      "receipt": "Struk (rumah tangga)",
+      "invoice": "Faktur (B2B / VAT)",
+      "bill": "Tagihan / Utilitas"
+    },
+    "scopes": {
+      "shared": "Bersama (rumah tangga)",
+      "private": "Pribadi (milik saya)",
+      "privateHint": "Hanya terlihat oleh Anda",
+      "sharedHint": "Terlihat oleh anggota rumah tangga"
+    },
+    "b2b": {
+      "heading": "Kolom B2B / VAT opsional",
+      "hint": "Disimpan di kolom opsional; dibiarkan kosong untuk struk rumah tangga.",
+      "taxIdLabel": "ID Pajak pihak lawan (NIP / VAT)",
+      "taxIdPlaceholder": "mis. PL5261040828",
+      "netLabel": "Jumlah neto ({{currency}})",
+      "vatLabel": "Jumlah VAT ({{currency}})",
+      "vatRateLabel": "Tarif VAT (%)"
+    },
+    "result": {
+      "title": "Dokumen disanitasi dan diverifikasi",
+      "mime": "MIME keluaran",
+      "size": "Ukuran tersanitasi",
+      "dimensions": "Dimensi terorientasi",
+      "exif": "Metadata",
+      "exifStrippedYes": "EXIF / GPS / ICC dihapus",
+      "pdfUntrusted": "PDF tidak tepercaya (khusus unduh)",
+      "sha256": "SHA-256",
+      "memoryCleared": "Pratinjau asli dan penyangga berkas telah dihapus dari memori peramban.",
+      "openDetails": "Buka detail struk"
+    },
+    "errors": {
+      "noFile": "Pilih atau ambil berkas terlebih dahulu.",
+      "empty": "Berkas yang dipilih kosong.",
+      "tooLarge": "Berkas melebihi batas ukuran maksimum 20 MiB.",
+      "unsupportedType": "Jenis berkas tidak didukung. Hanya JPEG, PNG, WebP bingkai tunggal, dan PDF yang diizinkan (SVG dan GIF diblokir).",
+      "spoofedType": "Ekstensi berkas atau jenis MIME tidak cocok dengan tanda tangan biner berkas sebenarnya.",
+      "animatedNotAllowed": "Gambar PNG animasi (APNG) dan WebP animasi tidak diizinkan. Unggah gambar bingkai tunggal.",
+      "pixelLimitExceeded": "Gambar melebihi batas keamanan 30 megapiksel (30 MP).",
+      "decodeTimeout": "Pendekodean gambar melampaui batas waktu keamanan.",
+      "decodeFailed": "Gambar tidak dapat didekode dengan aman dan mungkin rusak.",
+      "invalidPdf": "Berkas PDF tampak rusak atau terpotong.",
+      "cardSecretForbidden": "Nomor kartu lengkap (PAN), CVV/CVC, dan PIN dilarang keras di nama berkas, ID pajak, dan catatan.",
+      "invalidB2bAmount": "Masukkan jumlah moneter yang valid sesuai presisi mata uang.",
+      "invalidVatRate": "Masukkan tarif VAT valid antara 0 dan 100% (maks. 2 angka desimal).",
+      "moduleDisabled": "Aktifkan modul Struk & faktur di Pengaturan ruang terlebih dahulu.",
+      "forbidden": "Peran atau token Anda tidak memiliki izin mengunggah struk (memerlukan write:receipts).",
+      "generic": "Verifikasi dokumen gagal. Silakan coba lagi."
+    },
+    "privacyShortNote": "Diproses lokal di server Anda; metadata EXIF/GPS dihapus sebelum disimpan."
+  },
+  "receipt": {
+    "untitled": "Dokumen tanpa judul",
+    "subtitle": "Cocokkan struk atau faktur ini ke transaksi tercatat, ubah alokasi tautan N:M, dan bagi item baris berkategori tanpa mendebit ulang saldo rekening.",
+    "backToCapture": "Kembali ke tangkap",
+    "readOnlyBadge": "Baca-saja",
+    "moduleDisabledReadonly": "Modul Struk & faktur sedang dinonaktifkan. Anda dapat memeriksa dan mengunduh dokumen yang ada, tetapi pengubahan dikunci.",
+    "errorTitle": "Tidak dapat memuat dokumen",
+    "errorDescription": "Dokumen ini mungkin telah dihapus atau berada di cakupan yang tidak dapat Anda akses.",
+    "actions": {
+      "download": "Unduh berkas terverifikasi",
+      "downloading": "Memverifikasi & mengunduh…",
+      "saveMetadata": "Simpan metadata",
+      "runAiOcr": "Jalankan draf OCR AI",
+      "runningAiOcr": "Membuat draf AI…",
+      "viewSuggestions": "Saran AI",
+      "openAiSettings": "Buka AI & izin"
+    },
+    "metadata": {
+      "title": "Metadata & garansi",
+      "description": "Ubah pedagang, tanggal, total, garansi, dan catatan. Indeks pencarian teks penuh langsung diperbarui saat disimpan.",
+      "vendorLabel": "Pedagang / Penjual",
+      "vendorPlaceholder": "mis. Supermarket, Toko Elektronik",
+      "dateLabel": "Tanggal dokumen",
+      "totalLabel": "Total dokumen",
+      "currencyLabel": "Mata uang",
+      "warrantyHeading": "Tanggal garansi & jaminan hukum",
+      "warrantyUntilLabel": "Garansi produsen hingga",
+      "statutoryWarrantyLabel": "Jaminan hukum hingga"
+    },
+    "matching": {
+      "title": "Pencocokan transaksi & tautan",
+      "description": "Kandidat mencocokkan jumlah dan mata uang tepat yang diurutkan menurut jarak tanggal. Tidak ada yang ditautkan sebelum Anda mengonfirmasi secara eksplisit.",
+      "suggestionsHeading": "Kandidat kecocokan berperingkat",
+      "noAutoLinkBadge": "Tanpa tautan otomatis",
+      "noCandidates": "Tidak ada transaksi tercatat yang cocok dalam ±7 hari untuk jumlah dan mata uang ini.",
+      "unnamedTx": "Transaksi tanpa judul",
+      "sameDay": "Hari sama",
+      "dayDistance": "±{{days}}h",
+      "remainingHint": "Belum dialokasikan: {{amount}}",
+      "confirmLink": "Konfirmasi tautan",
+      "linkedBadge": "Tertaut",
+      "createNewTx": "Transaksi baru"
+    },
+    "createTx": {
+      "title": "Buat & tautkan transaksi pengeluaran baru",
+      "expenseAmountLabel": "Jumlah pengeluaran",
+      "submit": "Catat & tautkan transaksi"
+    },
+    "links": {
+      "heading": "Transaksi tertaut (alokasi N:M)",
+      "allocatedTotal": "Dialokasikan: {{amount}}",
+      "empty": "Belum ada transaksi tertaut. Konfirmasi saran berperingkat, pilih transaksi yang ada, atau buat yang baru.",
+      "allocatedLabel": "Jumlah dialokasikan",
+      "remove": "Hapus tautan",
+      "addExistingLabel": "Pilih transaksi cakupan sama",
+      "addExistingPlaceholder": "Pilih transaksi untuk ditautkan…",
+      "addButton": "Tambah tautan",
+      "saveAtomic": "Simpan tautan secara atomik",
+      "noRedebitNote": "Mengubah atau mengganti tautan berjalan dalam satu transaksi basis data atomik dan tidak pernah mengubah saldo rekening."
+    },
+    "items": {
+      "title": "Item baris struk manual & pembagian",
+      "description": "Masukkan item, diskon, dan kategori secara manual. Jumlah neto penuh divalidasi ketat sebelum menerapkan pembagian ke transaksi tertaut.",
+      "netSumBadge": "Neto item: {{amount}}",
+      "balancedBadge": "Cocok tepat",
+      "mismatchBadge": "Selisih: {{delta}}",
+      "empty": "Belum ada item baris. Tambahkan item di bawah untuk melacak pembelian rinci, diskon, dan pembagian kategori.",
+      "colLabel": "Label item",
+      "labelPlaceholder": "mis. Roti organik",
+      "colQty": "Jml",
+      "colGross": "Bruto",
+      "colDiscount": "Diskon",
+      "notesPlaceholder": "Catatan item opsional",
+      "removeRow": "Hapus item baris",
+      "addRow": "Tambah item baris",
+      "saveItems": "Simpan item",
+      "applySplits": "Terapkan item ke pembagian transaksi",
+      "splitInvariantNote": "Menerapkan item struk memperbarui pembagian kategori transaksi melalui M1-11 split() tanpa mendebit ulang atau mengubah saldo rekening.",
+      "moreFields": "Diskon / aset / catatan",
+      "hideMoreFields": "Sembunyikan kolom tambahan"
+    },
+    "toasts": {
+      "metadataSaved": "Metadata dokumen dan indeks pencarian disimpan.",
+      "linksSaved": "Tautan transaksi diperbarui secara atomik.",
+      "transactionCreated": "Transaksi baru tercatat dan ditautkan.",
+      "itemsSaved": "Item baris struk disimpan.",
+      "splitsApplied": "Menerapkan {{count}} baris pembagian ke transaksi tertaut.",
+      "aiDraftCreated": "Draf OCR AI dibuat — tinjau dan setujui di Saran AI sebelum perubahan apa pun disimpan."
+    },
+    "errors": {
+      "itemsSumMismatch": "Jumlah item struk tidak cocok dengan total dokumen atau transaksi tertaut (422).",
+      "itemsEmpty": "Tambahkan setidaknya satu item baris sebelum menerapkan pembagian.",
+      "notLinked": "Tautkan dokumen ini ke transaksi tercatat sebelum menerapkan pembagian.",
+      "multipleLinks": "Dokumen tertaut ke beberapa transaksi; gunakan tautan penuh 1:1 sebelum menerapkan pembagian item struk.",
+      "categoryRequired": "Tetapkan kategori ke setiap item baris struk sebelum menerapkan pembagian.",
+      "exceedsTransaction": "Tautan teralokasi akan melebihi jumlah total transaksi.",
+      "exceedsDocument": "Tautan teralokasi akan melebihi jumlah total dokumen.",
+      "scopeMismatch": "Dokumen, rekening, kategori, dan transaksi harus berada di cakupan yang sama persis.",
+      "currencyMismatch": "Mata uang dokumen harus cocok dengan mata uang transaksi atau rekening tertaut.",
+      "transferForbidden": "Transaksi transfer internal tidak dapat ditautkan ke struk atau faktur.",
+      "cardSecretForbidden": "Nomor kartu lengkap (PAN), CVV/CVC, dan PIN dilarang keras.",
+      "moduleDisabled": "Aktifkan modul Struk & faktur di Pengaturan ruang untuk melakukan perubahan.",
+      "accountRequired": "Pilih rekening aktif dalam cakupan dokumen ini.",
+      "itemLabelRequired": "Setiap item baris struk harus memiliki label yang tidak kosong.",
+      "invalidAmount": "Masukkan jumlah desimal yang valid sesuai presisi mata uang.",
+      "downloadFailed": "Tidak dapat memverifikasi dan mengunduh dokumen terenkripsi.",
+      "forbidden": "Peran ruang kerja Anda tidak mengizinkan pengubahan struk.",
+      "aiConsentRequired": "OCR struk AI dinonaktifkan. Aktifkan izin OCR struk dan penyedia di pengaturan AI & izin terlebih dahulu.",
+      "aiLocalUnavailable": "Mesin AI operator lokal tidak tersedia atau tidak kompatibel dengan OCR Responses ketat.",
+      "aiExtractionInvalid": "Respons AI gagal melewati validasi skema atau keamanan ketat. Tidak ada perubahan yang disimpan.",
+      "itemInBasketError": "Item struk ini dipakai di keranjang inflasi pribadi Anda. Hapus dari keranjang sebelum menghapus baris.",
+      "resourceInUse": "Item struk ini sedang digunakan dan tidak dapat dihapus.",
+      "generic": "Operasi gagal. Periksa masukan Anda dan coba lagi."
+    },
+    "unsavedBadge": "Perubahan belum disimpan",
+    "backToArchive": "Kembali ke Arsip",
+    "tabs": {
+      "summary": "Ringkasan & tautan",
+      "items": "Item ({{count}})",
+      "metadata": "Metadata & garansi"
+    },
+    "summaryKpi": {
+      "total": "Total dokumen",
+      "date": "Tanggal terbit",
+      "links": "Transaksi terkait",
+      "items": "Baris item",
+      "unset": "Belum diisi",
+      "itemsSum": "Jumlah item:"
+    },
+    "dirtyNavDialog": {
+      "title": "Buang perubahan yang belum disimpan?",
+      "description": "Anda memiliki perubahan yang belum disimpan pada dokumen ini. Jika keluar sekarang, perubahan tersebut akan hilang.",
+      "stay": "Tetap di halaman",
+      "discard": "Buang dan keluar"
+    }
+  },
+  "archive": {
+    "title": "Arsip dokumen & garansi",
+    "subtitle": "Pencarian teks penuh lintas penjual terlihat, item struk, catatan, dan ID pajak. Dokumen dan hitungan pribadi tidak pernah diekspos antaranggota.",
+    "readOnlyBadge": "Baca-saja",
+    "moduleDisabledReadonly": "Modul Struk & faktur sedang dinonaktifkan. Anda masih dapat mencari, memeriksa, dan mengunduh dokumen yang ada, sementara aksi peringatan dikunci.",
+    "enableModuleAction": "Buka pengaturan ruang",
+    "errorTitle": "Tidak dapat memuat arsip dokumen",
+    "errorDescription": "Server tidak mengembalikan hasil arsip Anda. Coba lagi.",
+    "actions": {
+      "captureNew": "Tangkap atau unggah",
+      "openDocument": "Buka detail",
+      "download": "Unduh"
+    },
+    "alerts": {
+      "title": "Pengingat garansi & jaminan hukum",
+      "description": "Pengingat otomatis 30 hari dan 7 hari untuk tanggal garansi produsen dan jaminan hukum. Setiap tautan membuka tampilan dokumen berizin.",
+      "checkNow": "Periksa peringatan garansi",
+      "showAcknowledged": "Tampilkan yang dikonfirmasi",
+      "hideAcknowledged": "Sembunyikan yang dikonfirmasi",
+      "loading": "Memuat peringatan garansi…",
+      "empty": "Tidak ada pengingat garansi 30 hari atau 7 hari yang aktif di tampilan ini.",
+      "windowBadge": "Jendela {{days}}h",
+      "acknowledgedBadge": "Dikonfirmasi",
+      "acknowledge": "Konfirmasi",
+      "acknowledgedToast": "Pengingat garansi dikonfirmasi.",
+      "evaluatedToast": "Pengingat garansi disegarkan ({{count}} baru).",
+      "compactEmptyTitle": "Tidak ada pengingat garansi mendatang",
+      "expandToggle": "Tampilkan detail",
+      "collapseToggle": "Sembunyikan"
+    },
+    "warranty": {
+      "kind": {
+        "warranty": "Garansi",
+        "statutory": "Jaminan hukum"
+      },
+      "today": "Berakhir hari ini",
+      "inDays": "Dalam {{count}}h",
+      "expiredDaysAgo": "Berakhir {{count}}h lalu",
+      "warrantyDateBadge": "Garansi {{date}} ({{remaining}})",
+      "statutoryDateBadge": "Jaminan {{date}} ({{remaining}})"
+    },
+    "search": {
+      "title": "Cari arsip",
+      "description": "Cari nama penjual, item baris struk manual, catatan, nama berkas, dan ID pajak ketat di dalam cakupan tampilan aktif Anda.",
+      "label": "Cari dokumen",
+      "placeholder": "Cari penjual, item, catatan, atau ID pajak…",
+      "submit": "Cari",
+      "clear": "Bersihkan"
+    },
+    "filters": {
+      "docTypeLabel": "Jenis dokumen",
+      "docTypeAll": "Semua jenis",
+      "warrantyLabel": "Status garansi",
+      "warrantyAll": "Semua status garansi",
+      "warrantyActive": "Aktif ({{count}})",
+      "warrantyExpiring30": "Berakhir dalam 30h ({{count}})",
+      "warrantyExpiring7": "Berakhir dalam 7h ({{count}})",
+      "warrantyExpired": "Kedaluwarsa ({{count}})",
+      "fromLabel": "Tanggal dokumen dari",
+      "toLabel": "Tanggal dokumen hingga",
+      "reset": "Atur ulang filter"
+    },
+    "results": {
+      "heading": "Dokumen ({{count}})",
+      "queryActive": "Cocok dengan \"{{query}}\"",
+      "emptyTitle": "Belum ada dokumen di tampilan ini",
+      "emptyDescription": "Ambil foto atau unggah struk, faktur, atau tagihan untuk mulai membangun arsip terenkripsi yang dapat dicari.",
+      "noMatchTitle": "Tidak ada dokumen yang cocok",
+      "noMatchDescription": "Sesuaikan kata kunci pencarian, jenis dokumen, filter garansi, atau rentang tanggal Anda.",
+      "dateLabel": "Tanggal: {{date}}",
+      "taxIdLabel": "ID Pajak: {{taxId}}",
+      "itemsCount": "{{count}} item baris",
+      "activeAlertsBadge": "{{count}} peringatan",
+      "limitNotice": "Menampilkan {{shown}} pertama dari {{total}} dokumen. Persempit pencarian atau filter tanggal."
+    },
+    "errors": {
+      "invalidDateRange": "Tanggal berakhir harus sama dengan atau setelah tanggal mulai.",
+      "moduleDisabled": "Aktifkan Struk & faktur di Pengaturan ruang untuk memperbarui peringatan garansi.",
+      "forbidden": "Peran ruang kerja Anda tidak mengizinkan pembaruan peringatan garansi.",
+      "downloadFailed": "Tidak dapat memverifikasi dan mengunduh dokumen terenkripsi.",
+      "generic": "Operasi arsip gagal. Silakan coba lagi."
+    }
+  }
+}

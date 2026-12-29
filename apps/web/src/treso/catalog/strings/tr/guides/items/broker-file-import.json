@@ -1,0 +1,54 @@
+{
+  "title": "Aracı Kurum Geçmişi İçe Aktarma (Yalnızca Dosya Politikası)",
+  "badge": "Yalnızca CSV/XLSX dosyaları · Sıfır aracı kurum API anahtarı",
+  "summary": "Aracı kurum parolalarınızı veya API anahtarlarınızı asla paylaşmadan, ekstre dosyalarından hisse işlemlerini, temettüleri ve nakit hareketlerini içe aktarın.",
+  "steps": {
+    "choose_portfolio": {
+      "title": "Hedef portföyü ve kapsamı seçin",
+      "body": "Vergiye tabi yatırım hesaplarının emeklilik hesaplarıyla asla karışmaması için yüklemeden önce tam yatırım portföyünü seçin."
+    },
+    "upload_file": {
+      "title": "Aracı kurumunuzdan ekstreyi dışa aktarıp yükleyin",
+      "body": "İşlem geçmişinizi doğrudan aracı kurum portalınızdan (örn. IBKR, XTB, Trading 212) CSV veya XLSX olarak indirin ve Tresorium'a bırakın."
+    },
+    "resolve_instruments": {
+      "title": "Eşleşen enstrümanları doğrulayın (ISIN, sembol, MIC)",
+      "body": "Değerlemelerin ve vergi lotlarının temiz hesaplanması için her menkul kıymetin borsa MIC kodunu ve işlem para birimini onaylayın."
+    },
+    "check_cash_fees": {
+      "title": "Komisyonları, temettüleri ve kesilen vergiyi kontrol edin",
+      "body": "Kaydetmeden önce komisyonların, döviz çevirimlerinin ve temettü WHT tutarlarının doğru göründüğünü onaylayın."
+    },
+    "verify_lots": {
+      "title": "Kaydedin ve açık pozisyonları kontrol edin",
+      "body": "Pozisyonlar sekmesindeki son hisse adetlerini aracı kurum ekstrenizle karşılaştırın — örtüşen içe aktarımlar yinelenen kayıtları güvenle atlar."
+    }
+  },
+  "copyBoxes": {
+    "broker_checklist": {
+      "label": "Aracı kurum dosya içe aktarma kontrol listesi",
+      "content": "1. Doğru portföy seçildi (vergiye tabi veya emeklilik)\n2. Ekstre doğrudan aracı kurumdan CSV/XLSX olarak dışa aktarıldı\n3. ISIN, MIC ve işlem para birimi doğrulandı\n4. Son pozisyon adetleri aracı kurum raporuyla eşleşiyor"
+    }
+  },
+  "conditionalWarnings": {
+    "file_only_policy": {
+      "title": "Bilinçli yalnızca dosya politikası (aracı kurum API anahtarı yok)",
+      "body": "Tresorium bilinçli olarak ASLA aracı kurum API anahtarı, Flex gizli anahtarı veya alım-satım giriş bilgisi istemez. Yalnızca dosya üzerinden içe aktarım, kimlik bilgisi sızıntı riskini ortadan kaldırır."
+    }
+  },
+  "caveat": "Dosya içe aktarımları tekrarlanabilir ve güvenlidir — aracı kurum parolalarınızı veya alım-satım API belirteçlerinizi asla paylaşmayın.",
+  "primaryCtaLabel": "Aracı kurum dosya içe aktarımına git",
+  "keywords": [
+    "aracı kurum",
+    "içe aktar",
+    "dosya",
+    "csv",
+    "xlsx",
+    "ibkr",
+    "xtb",
+    "trading212",
+    "isin",
+    "mic",
+    "portföy"
+  ]
+}

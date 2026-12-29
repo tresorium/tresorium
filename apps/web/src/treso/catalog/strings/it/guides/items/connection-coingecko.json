@@ -1,0 +1,40 @@
+{
+  "title": "CoinGecko",
+  "badge": "Piano Demo o Pro",
+  "summary": "Quotazioni automatiche delle criptovalute per wallet osservati e posizioni manuali.",
+  "steps": {
+    "open_dashboard": {
+      "title": "Apri CoinGecko Developer Dashboard",
+      "body": "Accedi a CoinGecko e scegli il piano Demo API (registrazione gratuita) oppure un piano Pro a pagamento."
+    },
+    "generate_key": {
+      "title": "Genera una nuova chiave API",
+      "body": "Nella scheda API Keys, crea una nuova chiave e copia il token generato."
+    },
+    "select_tier_test": {
+      "title": "Seleziona Demo o Pro e testa",
+      "body": "Incolla la chiave in Tresorium, seleziona il piano Demo o Pro corrispondente, avvia il test e sigillala nel caveau."
+    }
+  },
+  "copyBoxes": {
+    "coingecko_checklist": {
+      "label": "Controllo rapido prima del test",
+      "content": "• Abbina il piano corretto: Demo API vs Pro API\n• Verifica che non ci siano spazi iniziali o finali quando incolli la chiave\n• Valutazioni in blocco manuali e CSV funzionano sempre senza chiave"
+    }
+  },
+  "externalLinks": {
+    "signup": "Apri CoinGecko Developer Dashboard"
+  },
+  "caveat": "Scegli il livello corrispondente alla tua chiave: Demo (api.coingecko.com) o Pro a pagamento (pro-api.coingecko.com). I saldi on-chain si aggiornano comunque senza chiave.",
+  "primaryCtaLabel": "Vai al modulo chiave",
+  "keywords": [
+    "coingecko",
+    "cripto",
+    "bitcoin",
+    "eth",
+    "api",
+    "chiave",
+    "demo",
+    "pro"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Prowadzenie JDG: rezerwy ZUS, PIT, VAT i koszty",
+  "badge": "Oddzielna przestrzeń firmowa",
+  "summary": "Utrzymuj stałą jasność między pieniędzmi na koncie firmowym a tym, co faktycznie możesz wydać po odłożeniu ZUS, PIT i VAT.",
+  "steps": {
+    "workspace_month": {
+      "title": "Upewnij się, że pracujesz w przestrzeni firmowej",
+      "body": "Moduł JDG działa wyłącznie w dedykowanej przestrzeni firmowej, dzięki czemu faktury i rezerwy nie mieszają się z budżetem domowym."
+    },
+    "profile_or_manual": {
+      "title": "Skonfiguruj profil podatkowy albo tryb ręczny",
+      "body": "W zakładce Profil ustaw formę opodatkowania (skala, liniowy, ryczałt), status VAT oraz składki ZUS — albo wprowadzaj kwoty rezerw ręcznie."
+    },
+    "invoices_costs": {
+      "title": "Dodaj faktury sprzedażowe i potwierdź koszty",
+      "body": "W zakładce Koszty przypisz faktury zakupowe i oznacz je jako potwierdzone — niepotwierdzone szkice są sygnalizowane osobno."
+    },
+    "check_reserves": {
+      "title": "Sprawdź wolną gotówkę po odjęciu rezerw",
+      "body": "Widok Rezerwy odejmuje bieżące zobowiązania ZUS, PIT i VAT od salda firmowego, abyś od razu widział bezpieczną kwotę do dyspozycji."
+    },
+    "record_payment": {
+      "title": "Oznacz przelewy podatkowe i przygotuj paczkę",
+      "body": "Po wysłaniu przelewów do ZUS i US oznacz rezerwy jako opłacone, a na koniec miesiąca wygeneruj paczkę w zakładce Dla księgowej."
+    }
+  },
+  "copyBoxes": {
+    "jdg_checklist": {
+      "label": "Miesięczny rytm JDG w Tresorium",
+      "content": "1. Zaksięguj przychody i wszystkie faktury kosztowe miesiąca\n2. Potwierdź status faktur w zakładce Koszty\n3. Sprawdź rezerwy ZUS / PIT / VAT i wolną gotówkę\n4. Oznacz opłacone zobowiązania podatkowe\n5. Wygeneruj paczkę dla księgowej"
+    }
+  },
+  "conditionalWarnings": {
+    "workspace_required": {
+      "title": "Wymagana osobna przestrzeń firmowa",
+      "body": "Jesteś obecnie w przestrzeni prywatnej lub rodzinnej. Przełącz się na przestrzeń firmową albo utwórz nową, aby korzystać z narzędzi JDG."
+    },
+    "unpaid_reserves": {
+      "title": "Masz nieopłacone rezerwy ZUS / PIT / VAT",
+      "body": "Pamiętaj o odłożeniu środków na bieżące zobowiązania publicznoprawne przed wypłatą nadwyżki na konto prywatne."
+    },
+    "unconfirmed_invoices": {
+      "title": "Część faktur czeka na potwierdzenie",
+      "body": "Zatwierdź oczekujące faktury kosztowe w zakładce Koszty przed wysłaniem miesięcznego zestawienia do księgowości."
+    }
+  },
+  "caveat": "Wyliczenia rezerw ZUS, PIT i VAT w Tresorium mają charakter wspierający płynność — ostateczne deklaracje zawsze potwierdza Twoje biuro rachunkowe.",
+  "primaryCtaLabel": "Przejdź do rezerw JDG",
+  "keywords": [
+    "jdg",
+    "firma",
+    "zus",
+    "pit",
+    "vat",
+    "rezerwy",
+    "koszty",
+    "faktury",
+    "wolna gotówka"
+  ]
+}

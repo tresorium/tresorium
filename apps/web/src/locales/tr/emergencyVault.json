@@ -1,0 +1,126 @@
+{
+  "emergencyVault": {
+    "title": "Acil durum kasası",
+    "description": "Güvenilir aile kişileri için yeniden kimlik doğrulama korumalı süreklilik kontrol listesi ve temel talimatlar.",
+    "emptyTitle": "Acil durum kasası boş",
+    "emptyDescription": "Kritik kurum referanslarını ve düzenli gözden geçirme hatırlatmalarını yeni kimlik doğrulama arkasında saklayın.",
+    "reviewInterval": "Her {{days}} günde bir düzenli gözden geçirme",
+    "reviewNeeded": "Gözden geçirme önerilir",
+    "upToDate": "Güncel",
+    "reviewReasonsTitle": "Gözden geçirme tetikleyicileri",
+    "reviewReasons": {
+      "empty_vault": "Henüz süreklilik kaydı eklenmedi",
+      "review_date_due": "Planlanan gözden geçirme tarihine ulaşıldı",
+      "wealth_changed": "Son kasa güncellemesinden beri hesaplar veya varlıklar değişti"
+    },
+    "forbiddenTitle": "Parolalar, PIN kodları, tam kart numaraları, CVV kodları, 2FA sırları, kurtarma kodları, API belirteçleri, özel anahtarlar ve tohum ifadeleri kesinlikle yasaktır.",
+    "limitationNotice": "Desen doğrulaması bilinen kimlik bilgisi biçimlerini, kart numaralarını, özel anahtarları, tohum ifadelerini ve belirteçleri engeller; ancak sıradan kelimelerle yazılmış parolaların yakalanmasını garanti edemez. Asla parola veya gizli anahtar girmeyin; ham notlar ve ek metinleri hiçbir zaman otomatik içe aktarılmaz.",
+    "addItemTitle": "Kontrollü süreklilik kaydı ekle",
+    "editItemTitle": "Süreklilik kaydını güncelle",
+    "formHint": "En fazla 240 karakterlik kısa açıklamalar. Yalnızca son 4 hane ve ağ doğrulamalı herkese açık kripto adresleri kabul edilir.",
+    "itemsTitle": "Kayıtlı süreklilik öğeleri",
+    "itemsDescription": "Kapsam DEK anahtarınızla şifrelenir; standart ZIP yedeklerine asla dahil edilmez.",
+    "inventoryTitle": "Algılanan varlık ve sözleşme referansları",
+    "inventoryDescription": "Görünür kapsamlarınızdaki üst düzey referanslar (ham not veya ek metni içermez).",
+    "inventoryCount": "{{count}} görünür öğe",
+    "actions": "İşlemler",
+    "saveBtn": "Kaydı ekle",
+    "updateBtn": "Kaydı güncelle",
+    "saving": "Kaydediliyor...",
+    "editBtn": "Düzenle",
+    "cancelEdit": "İptal",
+    "savedNotice": "Süreklilik kaydı şifrelenip kaydedildi.",
+    "updatedNotice": "Süreklilik kaydı güncellendi.",
+    "loadError": "Acil durum kasası kayıtları yüklenemedi.",
+    "saveError": "Acil durum kasası kaydı kaydedilemedi.",
+    "visibility": {
+      "private": "Özel (yalnızca ben)",
+      "shared": "Ortak (hane)"
+    },
+    "fields": {
+      "section": "Bölüm",
+      "visibility": "Kapsam",
+      "label": "Kurum veya öğe etiketi",
+      "contact": "İletişim kanalı",
+      "instruction": "Süreklilik talimatı",
+      "last4": "Son 4 hane (isteğe bağlı)",
+      "location": "Belge veya donanım konumu (isteğe bağlı)",
+      "publicAddress": "Herkese açık kripto adresi (isteğe bağlı)",
+      "reviewOn": "Sonraki gözden geçirme tarihi (isteğe bağlı)"
+    },
+    "placeholders": {
+      "label": "örn. Ana banka vadesiz hesabı",
+      "contact": "örn. Veraset hattı veya danışman telefonu",
+      "instruction": "örn. Belgeleri şubede ibraz edin; parola veya PIN yazmayın",
+      "location": "örn. Ev klasörü 2. raf",
+      "publicAddress": "örn. bc1... veya 0x... ya da solana:..."
+    },
+    "sections": {
+      "banks": "Bankalar",
+      "brokers": "Aracı kurumlar",
+      "bonds": "Devlet tahvilleri",
+      "crypto": "Kripto",
+      "metals": "Değerli metaller",
+      "real_estate": "Gayrimenkul",
+      "vehicles": "Araçlar",
+      "loans": "Krediler ve borçlar",
+      "policies": "Sigorta ve poliçeler",
+      "business": "İşletme ve muhasebe",
+      "instructions": "Talimatlar ve kişiler"
+    },
+    "export": {
+      "title": "Yeniden kimlik doğrulamalı yazdırılabilir HTML/PDF dışa aktarımı",
+      "description": "Sıfır harici kaynak, PWA önbelleği olmadan ve sıkı kapsam yalıtımıyla yerelde PDF yazdırmak için tek başına çevrimdışı HTML belgesi üretir.",
+      "scopeLabel": "Dahil edilen varlık kapsamı",
+      "views": {
+        "mine": "Benim varlığım (Yalnızca özel)",
+        "ours": "Ortak (Yalnızca hane)",
+        "all": "Benim + Ortak (Eşin özel kayıtları asla dahil edilmez)"
+      },
+      "amountsLabel": "Tutar paylaşım düzeyi",
+      "amounts": {
+        "none": "Tutar yok (varsayılan)",
+        "approximate": "Yaklaşık (binlere yuvarlanmış)",
+        "full": "Tam kesin tutarlar"
+      },
+      "includeLocations": "Değerli eşya ve donanımların fiziksel konumlarını dahil et",
+      "includeAddresses": "Herkese açık kripto adreslerini dahil et",
+      "selectCol": "Dahil et",
+      "selectionModeLabel": "Dışa aktarma seçim modu",
+      "selectionModes": {
+        "explicit": "Yalnızca açıkça işaretlenen kayıtlar ({{items}} kasa öğesi, {{inventory}} varlık referansı)",
+        "allInView": "Seçilen kapsamda görünür olan her şey (açık onay)"
+      },
+      "selectionRequired": "Yukarıdan en az bir kasa öğesi veya varlık referansı seçin ya da kapsamdaki her şeyi dışa aktarmak için seçim modunu açıkça değiştirin.",
+      "reauthPasswordLabel": "Bu tek kullanımlık dışa aktarımı yetkilendirmek için parolanızı onaylayın",
+      "noAutoDeliveryNotice": "Tresorium, Acil durum kasası dosyalarını asla otomatik göndermez ve hareketsizlik tetikleyicisi uygulamaz. Her eş kendi özel bölümünü ayrı onaylayıp dışa aktarır.",
+      "downloadHtmlBtn": "Onayla ve yazdırılabilir HTML indir",
+      "exporting": "Yetkilendiriliyor ve dışa aktarılıyor...",
+      "downloadedNotice": "Yazdırılabilir Acil durum kasası HTML dosyası yerelde indirildi. Çevrimdışı açıp isterseniz PDF olarak yazdırabilirsiniz.",
+      "passwordRequired": "Bu dışa aktarımı onaylamak için mevcut parolanızı girin.",
+      "reauthFailed": "Yeniden kimlik doğrulama başarısız. Parolanızı kontrol edip tekrar deneyin.",
+      "failed": "Acil durum kasası dışa aktarımı başarısız oldu veya engellendi.",
+      "outOfScopeBadge": "Dışa aktarma kapsamı dışında",
+      "summaryTitle": "Dışa aktarma özeti",
+      "summaryIncluded": "{{scope}} kapsamında {{total}} kayıt ({{items}} kasa öğesi, {{inventory}} envanter kaydı) dışa aktarılacak.",
+      "scopeMismatchWarning": "Seçili {{excluded}} kayıt geçerli kapsamın ({{scope}}) dışında ve atlanacaktır. Dışa aktarmadan önce kapsamı Tümü yapın veya kapsam dışı seçimleri kaldırın.",
+      "expandScopeAction": "Tüm kapsamları dahil et",
+      "pruneExcludedAction": "Kapsam dışı kayıtların işaretini kaldır",
+      "scopeSyncing": "Seçilen kapsam için özet eşitleniyor…",
+      "scopeSyncError": "Seçilen dışa aktarma kapsamı için öğeler yüklenemedi. Tekrar deneyin."
+    },
+    "bundle": {
+      "recipientLabel": "Çevrimdışı age açık alıcı anahtarı (isteğe bağlı, .zip.age paketi için)",
+      "recipientPlaceholder": "age1pq1... veya age1...",
+      "separateChannelHint": "YALNIZCA açık age alıcı anahtarını yapıştırın (asla AGE-SECRET-KEY-... girmeyin). Özel şifre çözme anahtarını ayrı bir fiziksel veya harici kanaldan iletin ve çevrimdışı çözmeyi bir kez test edin.",
+      "downloadAgeBtn": "Onayla ve şifreli .zip.age paketini indir",
+      "recipientRequired": "Şifreli paket oluşturmak için geçerli bir açık age alıcısı (age1pq1... veya age1...) girin.",
+      "downloadedNotice": "Şifreli .zip.age Acil durum kasası paketi indirildi. Resmi age v1.4.0 ile çevrimdışı çözmeyi test edin ve manifest.json SHA-256 özetlerini doğrulayın.",
+      "failed": "Şifreli Acil durum kasası paketi dışa aktarımı başarısız oldu veya engellendi."
+    },
+    "statusChecking": "Kontrol ediliyor...",
+    "statusError": "Durum kullanılamıyor",
+    "statusEmpty": "Henüz yapılandırılmadı",
+    "closeFormBtn": "Formu gizle"
+  }
+}

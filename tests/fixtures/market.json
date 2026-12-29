@@ -1,0 +1,346 @@
+{
+  "twelveData": {
+    "gpwSpot": {
+      "symbol": "CDR",
+      "name": "CD Projekt S.A.",
+      "exchange": "GPW",
+      "mic_code": "XWAR",
+      "currency": "PLN",
+      "datetime": "2026-01-09",
+      "timestamp": 1767974700,
+      "open": "182.1000",
+      "high": "185.9000",
+      "low": "181.4000",
+      "close": "184.551234567890123456",
+      "previous_close": "182.0000",
+      "is_market_open": false
+    },
+    "usSpot": {
+      "symbol": "CDR",
+      "name": "Cedar Corp",
+      "exchange": "NYSE",
+      "mic_code": "XNYS",
+      "currency": "USD",
+      "datetime": "2026-01-09",
+      "timestamp": 1767992400,
+      "open": "41.8000",
+      "high": "42.5000",
+      "low": "41.5000",
+      "close": "42.1250",
+      "previous_close": "41.9000",
+      "is_market_open": false
+    },
+    "gpwHistoryRaw": {
+      "meta": {
+        "symbol": "CDR",
+        "interval": "1day",
+        "currency": "PLN",
+        "exchange_timezone": "Europe/Warsaw",
+        "exchange": "GPW",
+        "mic_code": "XWAR",
+        "type": "Common Stock"
+      },
+      "values": [
+        {
+          "datetime": "2026-01-08",
+          "open": "180.0000",
+          "high": "183.0000",
+          "low": "179.5000",
+          "close": "182.0000",
+          "volume": "512000"
+        },
+        {
+          "datetime": "2026-01-09",
+          "open": "182.1000",
+          "high": "185.9000",
+          "low": "181.4000",
+          "close": "184.551234567890123456",
+          "volume": "625400"
+        }
+      ],
+      "status": "ok"
+    },
+    "usHistoryRaw": {
+      "meta": {
+        "symbol": "CDR",
+        "interval": "1day",
+        "currency": "USD",
+        "exchange_timezone": "America/New_York",
+        "exchange": "NYSE",
+        "mic_code": "XNYS",
+        "type": "Common Stock"
+      },
+      "values": [
+        {
+          "datetime": "2026-01-08",
+          "open": "41.0000",
+          "high": "42.1000",
+          "low": "40.9000",
+          "close": "41.9000",
+          "volume": "210000"
+        },
+        {
+          "datetime": "2026-01-09",
+          "open": "41.8000",
+          "high": "42.5000",
+          "low": "41.5000",
+          "close": "42.1250",
+          "volume": "240000"
+        }
+      ],
+      "status": "ok"
+    },
+    "usHistoryRawWithSplit": {
+      "meta": {
+        "symbol": "NVDA",
+        "interval": "1day",
+        "currency": "USD",
+        "exchange_timezone": "America/New_York",
+        "exchange": "NASDAQ",
+        "mic_code": "XNAS",
+        "adjust": "none",
+        "type": "Common Stock"
+      },
+      "values": [
+        {
+          "datetime": "2026-01-07",
+          "open": "1190.0000",
+          "high": "1210.0000",
+          "low": "1185.0000",
+          "close": "1200.0000",
+          "volume": "1000000"
+        },
+        {
+          "datetime": "2026-01-08",
+          "open": "120.5000",
+          "high": "122.0000",
+          "low": "119.5000",
+          "close": "121.0000",
+          "split_factor": "10",
+          "volume": "10500000"
+        }
+      ],
+      "status": "ok"
+    },
+    "usHistorySplitAdjusted": {
+      "meta": {
+        "symbol": "NVDA",
+        "interval": "1day",
+        "currency": "USD",
+        "exchange_timezone": "America/New_York",
+        "exchange": "NASDAQ",
+        "mic_code": "XNAS",
+        "adjust": "splits",
+        "adjusted": true,
+        "type": "Common Stock"
+      },
+      "values": [
+        {
+          "datetime": "2026-01-07",
+          "open": "119.0000",
+          "high": "121.0000",
+          "low": "118.5000",
+          "close": "120.0000",
+          "volume": "10000000"
+        },
+        {
+          "datetime": "2026-01-08",
+          "open": "120.5000",
+          "high": "122.0000",
+          "low": "119.5000",
+          "close": "121.0000",
+          "volume": "10500000"
+        }
+      ],
+      "status": "ok"
+    },
+    "usHistoryMixedAdjustedClose": {
+      "meta": {
+        "symbol": "NVDA",
+        "interval": "1day",
+        "currency": "USD",
+        "exchange_timezone": "America/New_York",
+        "exchange": "NASDAQ",
+        "mic_code": "XNAS",
+        "type": "Common Stock"
+      },
+      "values": [
+        {
+          "datetime": "2026-01-07",
+          "close": "120.0000",
+          "adjusted_close": "120.0000",
+          "basis": "adjusted"
+        },
+        {
+          "datetime": "2026-01-08",
+          "close": "121.0000",
+          "adjusted_close": "121.0000"
+        }
+      ],
+      "status": "ok"
+    },
+    "emptySeries": {
+      "meta": {
+        "symbol": "CDR",
+        "interval": "1day",
+        "currency": "PLN",
+        "exchange_timezone": "Europe/Warsaw",
+        "exchange": "GPW",
+        "mic_code": "XWAR",
+        "type": "Common Stock"
+      },
+      "values": [],
+      "status": "ok"
+    },
+    "error403Entitlement": {
+      "code": 403,
+      "message": "Exchange XWAR requires a Pro plan or BYOK entitlement",
+      "status": "error"
+    },
+    "error429RateLimit": {
+      "code": 429,
+      "message": "You have run out of API credits for the current minute",
+      "status": "error"
+    },
+    "invalidDto": {
+      "meta": {
+        "symbol": "CDR",
+        "interval": "1day",
+        "currency": "PLN",
+        "mic_code": "XWAR"
+      },
+      "values": [
+        {
+          "datetime": "2026-01-09",
+          "close": "-12.50"
+        }
+      ],
+      "status": "ok"
+    }
+  },
+  "coinGecko": {
+    "coins": [
+      {
+        "id": "pepe",
+        "symbol": "pepe",
+        "name": "Pepe"
+      },
+      {
+        "id": "pepe-2",
+        "symbol": "pepe",
+        "name": "Pepe"
+      }
+    ],
+    "simplePriceText": "{\"pepe\":{\"usd\":0.0000184321987654321,\"last_updated_at\":1767974400},\"pepe-2\":{\"usd\":0.0000007654321987654321,\"last_updated_at\":1767974400}}",
+    "marketChartRangePepeText": "{\"prices\":[[1767571200000,0.0000184321987654321],[1767657600000,0.0000191122334455667],[1767700800000,0.0000195000000000001]],\"market_caps\":[[1767571200000,7700000000]],\"total_volumes\":[[1767571200000,1200000000]]}",
+    "marketChartRangePepe2Text": "{\"prices\":[[1767571200000,0.0000007654321987654321],[1767657600000,0.0000008111222333444555]],\"market_caps\":[[1767571200000,12000000]],\"total_volumes\":[[1767571200000,900000]]}",
+    "emptySeries": {
+      "prices": [],
+      "market_caps": [],
+      "total_volumes": []
+    },
+    "error403": {
+      "status": {
+        "error_code": 10002,
+        "error_message": "Access forbidden for Demo API key tier"
+      }
+    },
+    "error429": {
+      "status": {
+        "error_code": 429,
+        "error_message": "Rate limit exceeded"
+      }
+    },
+    "error365RangeExceeded": {
+      "error_code": 10012,
+      "error": "Your request exceeds the allowed time range. Public/Demo API users are limited to querying historical data within the past 365 days."
+    },
+    "invalidDto": {
+      "prices": [
+        ["not-a-timestamp", -1]
+      ]
+    }
+  },
+  "metalpriceApi": {
+    "latestDirectAndInvertedText": "{\"success\":true,\"base\":\"USD\",\"timestamp\":1767974400,\"unit\":\"troy_oz\",\"rates\":{\"XAU\":0.00037735849056603774,\"USDXAU\":2650.0000000000001234}}",
+    "latestInvertedOnlyText": "{\"success\":true,\"base\":\"USD\",\"timestamp\":1767974400,\"unit\":\"troy_oz\",\"rates\":{\"XAU\":0.0004}}",
+    "historicalDayText": "{\"success\":true,\"base\":\"USD\",\"date\":\"2026-01-05\",\"timestamp\":1767657599,\"unit\":\"troy_oz\",\"rates\":{\"USDXAU\":2642.123456789012345}}",
+    "conflictingQuotingDirection": {
+      "success": true,
+      "base": "USD",
+      "timestamp": 1767974400,
+      "unit": "troy_oz",
+      "rates": {
+        "XAU": 2650.0,
+        "USDXAU": 2650.0
+      }
+    },
+    "unexpectedUnit": {
+      "success": true,
+      "base": "USD",
+      "timestamp": 1767974400,
+      "unit": "gram",
+      "rates": {
+        "USDXAU": 85.2
+      }
+    },
+    "emptyRates": {
+      "success": true,
+      "base": "USD",
+      "timestamp": 1767974400,
+      "unit": "troy_oz",
+      "rates": {}
+    },
+    "error403": {
+      "success": false,
+      "error": {
+        "statusCode": 403,
+        "code": 105,
+        "type": "function_access_restricted",
+        "info": "Current plan does not support this endpoint or symbol"
+      }
+    },
+    "error429": {
+      "success": false,
+      "error": {
+        "statusCode": 429,
+        "code": 104,
+        "type": "usage_limit_reached",
+        "info": "Monthly API request quota reached"
+      }
+    },
+    "invalidDto": {
+      "success": true,
+      "base": "USD",
+      "timestamp": 1767974400,
+      "rates": {
+        "USDXAU": 0
+      }
+    }
+  },
+  "nbpGold": {
+    "latest": [
+      {
+        "data": "2026-01-09",
+        "cena": 351.42
+      }
+    ],
+    "range": [
+      {
+        "data": "2026-01-05",
+        "cena": 348.19
+      },
+      {
+        "data": "2026-01-07",
+        "cena": 350.05
+      }
+    ],
+    "invalidDto": [
+      {
+        "data": "2026-01-09",
+        "cena": -350
+      }
+    ]
+  },
+  "csvEodSample": "day,instrument,currency,price,basis\n2026-01-05,equity:XWAR:CDR,PLN,184.551234567890123456,raw\n2026-01-06,equity:XWAR:CDR,PLN,185.1250,raw\n2026-01-05,equity:XNYS:CDR,USD,42.1250,raw\n2026-01-05,goldPL:XAU,PLN,348.19,fixing\n"
+}

@@ -1,0 +1,41 @@
+{
+  "title": "IA opcional (chave BYOK própria ou Ollama local)",
+  "badge": "Desativada por padrão · Consentimentos opcionais",
+  "summary": "Todo o Tresorium, os comandos locais do Treso e os guias funcionam sem IA. Se quiser análise conversacional ou OCR de recibos, conecte sua própria chave de provedor em nuvem ou o Ollama local.",
+  "steps": {
+    "choose_mode": {
+      "title": "Escolha nuvem BYOK ou Ollama local",
+      "body": "Decida entre usar sua própria chave de API (Claude, OpenAI, Gemini, OpenRouter) ou um servidor Ollama local configurado pelo operador."
+    },
+    "save_provider": {
+      "title": "Salve a configuração em IA e consentimento",
+      "body": "Sele sua chave de API no cofre do espaço ou selecione o Ollama local e verifique o host destinatário ativo."
+    },
+    "enable_consents": {
+      "title": "Ative apenas os consentimentos que desejar",
+      "body": "Ligue ou desligue chat do Treso, OCR de recibos e sugestões de categoria separadamente — você pode voltar ao Modo local (sem IA) com um clique a qualquer momento."
+    }
+  },
+  "copyBoxes": {
+    "ai_checklist": {
+      "label": "Salvaguardas de privacidade de IA",
+      "content": "• Conversas de chat vivem estritamente na memória do navegador\n• Números de cartão (PAN), CVV e PIN são bloqueados nas duas pontas\n• Ferramentas de IA nunca alteram registros do razão sem seu clique explícito em Confirmar"
+    }
+  },
+  "externalLinks": {
+    "signup": "Abrir console do provedor de IA (Anthropic)"
+  },
+  "caveat": "Mesmo com a IA ativada, toda ação de gravação passa por um cartão de prévia de proposta com diferenças exatas e exige sua confirmação explícita.",
+  "primaryCtaLabel": "Abrir IA e consentimento",
+  "keywords": [
+    "ia",
+    "ai",
+    "byok",
+    "ollama",
+    "claude",
+    "openai",
+    "gemini",
+    "consentimentos",
+    "chat"
+  ]
+}

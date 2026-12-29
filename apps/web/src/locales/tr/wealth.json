@@ -1,0 +1,901 @@
+{
+  "crypto": {
+    "title": "Kripto bakiyeleri",
+    "watchOnlyBadge": "Salt izleme",
+    "subtitle": "Herkese açık adres gözlemi, manuel varlıklar, borsa CSV aktarımları ve bakiye mutabakatı.",
+    "includeArchived": "Arşivlenenleri göster",
+    "disabledTitle": "Yatırımlar modülü kapalı",
+    "disabledDescription": "Kripto bakiyelerini takip etmek için Alan kurulumundan Yatırımlar ve net varlık modülünü etkinleştirin.",
+    "enableModuleAction": "Alan kurulumunu aç",
+    "errorTitle": "Kripto verileri yüklenemedi",
+    "errorDescription": "Bağlantınızı kontrol edip yenilemeyi deneyin.",
+    "securityNoticeTitle": "Yalnızca herkese açık adresler — asla özel anahtar veya tohum ifadesi yapıştırmayın",
+    "securityNoticeBody": "Herkese açık bir adres eklemek, bakiye sorgulanırken bu adresi yapılandırılmış blokzincir RPC/Esplora sağlayıcısına iletir. Özel anahtarlar (WIF, hex, xprv, Solana anahtar çiftleri), anahtar depoları ve 12–24 kelimelik tohum ifadeleri kesin olarak reddedilir.",
+    "actions": {
+      "addAddress": "Açık adres ekle",
+      "addManual": "Manuel pozisyon ekle",
+      "importCsv": "Borsa CSV aktar",
+      "refreshBalance": "Bakiyeyi yenile",
+      "archive": "Arşivle",
+      "retry": "Tekrar dene",
+      "cancel": "İptal",
+      "save": "Kaydet",
+      "updateValuations": "Değerlemeleri güncelle",
+      "openConnections": "Veri kaynakları"
+    },
+    "toasts": {
+      "addressAdded": "Salt izleme açık adresi kaydedildi.",
+      "balanceRefreshed": "Gözlenen bakiye anlık görüntüsü kaydedildi.",
+      "addressArchived": "Adres arşivlendi; gözlem geçmişi korundu.",
+      "manualAdded": "Manuel kripto pozisyonu kaydedildi.",
+      "csvImported": "{{imported}} satır aktarıldı ({{duplicates}} mükerrer atlandı).",
+      "reconciled": "Mutabakat kararı kaydedildi."
+    },
+    "addresses": {
+      "title": "Gözlenen açık adresler",
+      "description": "Doğrudan herkese açık zincir düğümlerinden sorgulanan salt okunur yerel anlık bakiyeler.",
+      "emptyTitle": "Henüz salt izleme adresi yok",
+      "emptyDescription": "Sağlayıcı bildirimini onayladıktan sonra bir Bitcoin, EVM veya Solana açık adresi ekleyin.",
+      "archived": "Arşivli",
+      "neverObserved": "Henüz sorgulanmadı",
+      "observedAt": "Gözlem: {{time}}",
+      "historyCount": "Geçmiş ({{count}})",
+      "showEmpty": "Salt okunur adres ekle",
+      "hideEmpty": "Gizle"
+    },
+    "manual": {
+      "title": "Manuel pozisyonlar ve borsa CSV",
+      "description": "Gözlenen düğüm anlık görüntülerinden ayrı tutulan kendi kayıtlı varlıklarınız.",
+      "emptyTitle": "Henüz manuel pozisyon yok",
+      "emptyDescription": "Manuel bir kripto lotu ekleyin veya bir borsa CSV ekstresi içe aktarın.",
+      "costBasis": "Maliyet tabanı",
+      "source": {
+        "manual": "Manuel",
+        "exchange_csv": "Borsa CSV"
+      }
+    },
+    "reconciliation": {
+      "title": "Bakiye mutabakatı",
+      "description": "Yeni transferler veya ağ ücretleri oluştuğunda manuel defter varlıkları ile gözlenen zincir bakiyeleri ayrışır.",
+      "conflictCount": "{{count}} uyuşmazlık",
+      "manualVsObserved": "Manuel: {{manual}} {{symbol}} · Gözlenen: {{observed}} {{symbol}} · Fark: {{delta}} {{symbol}}",
+      "preferObserved": "Gözleneni tercih et",
+      "preferManual": "Manueli tercih et",
+      "status": {
+        "aligned": "Uyumlu",
+        "conflict": "Uyuşmazlık",
+        "resolved": "Çözüldü",
+        "pending_observation": "Gözlem bekliyor",
+        "manual_only": "Yalnızca manuel giriş"
+      },
+      "manualOnlyDetail": "İzlenen zincir üstü adres yok — manuel bakiye: {{manual}} {{symbol}}"
+    },
+    "prices": {
+      "title": "CoinGecko spot ve geçmiş",
+      "description": "Takip edilen varlıklarınız için önbelleğe alınmış değerlemeler.",
+      "points": "{{count}} fiyat noktası",
+      "spotAt": "Fiyat: {{time}} · {{source}}",
+      "dayCol": "Gün",
+      "timestampCol": "Fiyat zamanı",
+      "priceCol": "Fiyat",
+      "noHistory": "Henüz geçmiş fiyat noktası yok.",
+      "stale": "Eski önbellek",
+      "entitlementMissing": "Fiyat yenileme için yetki gerekir",
+      "sources": {
+        "manual_entry": "Manual entry"
+      }
+    },
+    "addressDialog": {
+      "title": "Salt izleme açık adresi ekle",
+      "description": "Yalnızca herkese açık bir alıcı adresi girin. Asla anahtar veya kurtarma kelimeleri yapıştırmayın.",
+      "secretWarning": "Güvenlik kontrolü: WIF anahtarları, 64-hex özel anahtarlar, xprv, anahtar depoları ve 12–24 kelimelik tohum ifadeleri herhangi bir RPC isteğinden önce engellenir.",
+      "labelPlaceholder": "örn. Soğuk donanım cüzdanı BTC",
+      "addressPlaceholder": "bc1q..., 0x... veya Solana adresi",
+      "disclosureCheckbox": "Bu bakiyeyi sorgulamanın açık adresi harici RPC/Esplora sağlayıcısına ileteceğini anlıyorum.",
+      "fetchInitial": "Güncel zincir içi bakiyeyi hemen getir"
+    },
+    "manualDialog": {
+      "title": "Manuel kripto pozisyonu ekle",
+      "description": "Gözlenen RPC anlık görüntülerini değiştirmeden bir varlık kaydedin."
+    },
+    "csvDialog": {
+      "title": "Borsa CSV içe aktar",
+      "description": "Spot alım, satım, yatırma, çekme ve komisyonları deterministik olarak ayrıştırın.",
+      "useTemplate": "Örnek CSV doldur"
+    },
+    "fields": {
+      "chain": "Ağ",
+      "visibility": "Görünürlük",
+      "label": "Etiket",
+      "address": "Açık adres",
+      "symbol": "Varlık sembolü",
+      "tradeKind": "Yön",
+      "quantity": "Adet",
+      "acquiredAt": "Zaman damgası",
+      "costBasis": "Maliyet tabanı",
+      "currency": "Para birimi",
+      "externalId": "Harici kimlik (isteğe bağlı)",
+      "notes": "Notlar (isteğe bağlı)",
+      "csvText": "CSV içeriği"
+    },
+    "errors": {
+      "secretForbidden": "Özel anahtarlar, tohum ifadeleri ve anahtar depoları kesinlikle yasaktır.",
+      "cardSecretForbidden": "Kart sırları yasaktır.",
+      "disclosureRequired": "Önce açık adresin RPC/Esplora sağlayıcısına iletilmesini onaylayın.",
+      "invalidAddress": "Seçilen ağ için geçerli bir açık adres girin.",
+      "unsupportedChain": "Desteklenmeyen blokzincir ağı.",
+      "duplicateAddress": "Bu açık adres bu kapsamda zaten kayıtlı.",
+      "chainMismatch": "RPC düğümü beklenenden farklı bir zincir kimliği bildirdi.",
+      "duplicateExternalId": "Bu harici kimliğe sahip bir pozisyon zaten var.",
+      "coingeckoMismatch": "CoinGecko varlık kimliği ağın yerel parasıyla eşleşmelidir.",
+      "invalidCsv": "Borsa CSV satırları ayrıştırılamadı.",
+      "invalidQuantity": "Adet, fiyat ve tarih biçimini kontrol edin.",
+      "moduleDisabled": "Önce Alan kurulumundan Yatırımlar ve net varlık modülünü etkinleştirin.",
+      "forbidden": "Çalışma alanı rolünüz bu işleme izin vermiyor.",
+      "generic": "Kripto isteği tamamlanamadı. Lütfen tekrar deneyin."
+    },
+    "summary": {
+      "holdingsValue": "Kripto varlık değeri",
+      "observedValue": "İzlenen cüzdan değeri",
+      "manualValue": "Manuel varlık değeri",
+      "observedAlso": "İzlenen cüzdanlar: {{amount}}",
+      "noValuationYet": "Henüz piyasa değerlemesi yok",
+      "valuedCount": "{{valued}} değerlenen pozisyon",
+      "positionsCount": "Takip edilen kayıtlar",
+      "positionsSub": "{{manual}} manuel · {{addresses}} izlenen",
+      "observedAlsoLabel": "İzlenen cüzdanlar:",
+      "closedManualPositions": "Tüm manuel pozisyonlar kapatıldı",
+      "partialValuation": "Kısmi değerleme: {{open}} açık varlıktan {{valued}} tanesi"
+    },
+    "chains": {
+      "other": "Other network"
+    },
+    "tradeKinds": {
+      "buy": "Buy",
+      "sell": "Sell",
+      "deposit": "Deposit",
+      "withdrawal": "Withdrawal",
+      "fee": "Fee"
+    }
+  },
+  "metals": {
+    "title": "Fiziksel değerli metaller",
+    "subtitle": "Sikkeler, külçeler, kesin saf ağırlık, geri alım makası değerlemesi ve resmi NBP sabitlemesi.",
+    "refresh": "Fiyatları yenile",
+    "refreshing": "Yenileniyor…",
+    "addLot": "Metal lotu ekle",
+    "disabled": {
+      "title": "Yatırımlar ve net varlık kapalı",
+      "description": "Fiziksel altın, gümüş, platin ve paladyumu takip etmek için Alan kurulumundan Yatırımlar ve net varlık modülünü etkinleştirin.",
+      "action": "Alan kurulumunu aç"
+    },
+    "controls": {
+      "unitLabel": "Görüntüleme birimi",
+      "unitGrams": "Gram (g)",
+      "unitOunces": "Troy ons (t oz)",
+      "currencyLabel": "Para birimi",
+      "metalLabel": "Grafik metali",
+      "includeArchived": "Arşivlenenleri göster"
+    },
+    "metalNames": {
+      "XAU": "Altın (XAU)",
+      "XAG": "Gümüş (XAG)",
+      "XPT": "Platin (XPT)",
+      "XPD": "Paladyum (XPD)"
+    },
+    "forms": {
+      "coin": "Sikke",
+      "bar": "Külçe",
+      "other": "Diğer"
+    },
+    "visibility": {
+      "shared": "Ortak",
+      "private": "Özel"
+    },
+    "summary": {
+      "costLabel": "Edinim maliyeti",
+      "spotLabel": "Spot değer",
+      "buybackLabel": "Geri alım değeri (makas sonrası)",
+      "spreadCostLabel": "Satıcı makas maliyeti",
+      "spotGainLabel": "spota göre",
+      "buybackGainLabel": "geri alıma göre",
+      "lotsCount": "{{total}} lottan {{valued}} tanesi değerlendi",
+      "pureMassLabel": "Saf ağırlık",
+      "fxOrQuoteMissing": "Fiyat veya döviz kuru bekleniyor",
+      "byMetalTitle": "Metale göre varlıklar"
+    },
+    "chart": {
+      "title": "Uluslararası spot ve geçmiş",
+      "description": "Görüntüleme birimi ({{unit}}) ve para birimi ({{currency}}) yalnızca fiyatları çevirir; kayıtlı saf ağırlık asla değişmez.",
+      "spotNow": "Spot: {{price}}",
+      "delayedNotice": "Akış gecikmesi: ~{{seconds}} sn ({{tier}} · {{source}})",
+      "delayLive": "Akış kaynağı: {{tier}} · {{source}}",
+      "stale": "Eski önbellek",
+      "entitlementMissing": "Canlı yenileme için fiyat yetkisi gerekir; önbellek veya manuel veriler gösteriliyor.",
+      "pollHint": "Sekme etkinken her {{seconds}} saniyede bir otomatik yenilenir.",
+      "tradingViewNotice": "Etkileşimli grafik TradingView Lightweight Charts™ ile çalışır (Apache-2.0, Copyright TradingView, Inc.).",
+      "tradingViewLinkLabel": "TradingView",
+      "noHistory": "Seçilen metal için önbellekte henüz geçmiş fiyat noktası yok.",
+      "tableCaption": "Grafik serisiyle eşleşen erişilebilir fiyat geçmişi tablosu",
+      "colDay": "Gün",
+      "colQuotedAt": "Fiyat zamanı",
+      "colPricePerUnit": "Fiyat ({{currency}} / {{unit}})",
+      "colSource": "Kaynak",
+      "scopeLabel": "Fiyat serisi kapsamı"
+    },
+    "nbp": {
+      "title": "Resmi NBP Altın Referansı (PLN/g)",
+      "badge": "goldPL:XAU · Sabitleme",
+      "description": "Uluslararası XAU spot akışlarıyla asla karıştırılmayan ayrı resmi Narodowy Bank Polski gram başına saf altın sabitlemesi (1000‰).",
+      "noQuote": "Önbellekte henüz resmi NBP altın fiyatı yok.",
+      "rateLabel": "Resmi sabitleme fiyatı",
+      "effectiveDayLabel": "Geçerlilik günü: {{day}}",
+      "separationNote": "Yalnızca referanstır — yukarıdaki uluslararası spot varlıklar {{instrument}} üzerinde kalır.",
+      "colDay": "Geçerlilik günü",
+      "colRate": "NBP fiyatı (PLN/g)"
+    },
+    "lots": {
+      "title": "Fiziksel metal lotları",
+      "description": "Kesin rasyonel brüt ağırlık, saflık (‰) ve saf ağırlık, birim ve para birimi değişikliklerinde değişmez olarak korunur.",
+      "emptyTitle": "Henüz metal lotu kaydedilmedi",
+      "emptyDescription": "Saf ağırlığı ve geri alım değerini izlemek için bir sikke, külçe veya diğer fiziksel değerli metal lotu ekleyin.",
+      "viewerNotice": "Görüntüleyici erişimi salt okunurdur. Lot eklemek veya güncellemek için bir çalışma alanı sahibine veya düzenleyiciye başvurun.",
+      "pureLabel": "Saf ağırlık",
+      "grossLabel": "Brüt × saflık",
+      "spreadLabel": "Geri alım makası",
+      "acquiredLabel": "Alım",
+      "costLabel": "Maliyet",
+      "spotLabel": "Spot",
+      "buybackLabel": "Geri alım",
+      "archivedBadge": "Arşivli",
+      "edit": "Düzenle",
+      "archive": "Arşivle",
+      "archiveConfirmTitle": "Metal lotu arşivlensin mi?",
+      "archiveConfirmDescription": "Arşivleme, geçmiş kaydını korurken {{name}} lotunu etkin toplamlardan çıkarır.",
+      "archiveConfirmAction": "Lotu arşivle"
+    },
+    "dialog": {
+      "createTitle": "Fiziksel metal lotu ekle",
+      "createDescription": "Sikke veya külçe ağırlığını, binde cinsinden saflığı (‰), alış maliyetini ve satıcı geri alım makasını kaydedin.",
+      "editTitle": "Metal lotunu düzenle",
+      "editDescription": "Kayıtlı ağırlığı, saflığı, edinim maliyetini veya satıcı makasını güncelleyin.",
+      "unitMassNote": "Saf ağırlık, brüt ağırlık ve saflıktan kesin bir rasyonel sayı olarak bir kez hesaplanır."
+    },
+    "fields": {
+      "visibility": "Görünürlük",
+      "metalCode": "Metal",
+      "form": "Biçim",
+      "name": "Lot adı",
+      "namePlaceholder": "örn. Britannia 1 oz altın sikke",
+      "units": "Adet",
+      "grossWeight": "Adet başına brüt ağırlık",
+      "grossUnit": "Giriş ağırlık birimi",
+      "purityPerMille": "Saflık (‰)",
+      "acquiredOn": "Alım tarihi",
+      "costAmount": "Toplam edinim maliyeti",
+      "costCurrency": "Maliyet para birimi",
+      "spreadPercent": "Geri alım makası (%)",
+      "notes": "Notlar (isteğe bağlı)"
+    },
+    "errors": {
+      "moduleDisabled": "Önce Alan kurulumundan Yatırımlar ve net varlık modülünü etkinleştirin.",
+      "forbidden": "Çalışma alanı rolünüz metal lotlarını değiştirmeye izin vermiyor.",
+      "notFound": "Bu metal lotu etkin kapsamda bulunamadı.",
+      "cardSecretForbidden": "Kart sırları kesinlikle yasaktır.",
+      "invalidLot": "Ağırlığı, saflığı (0 < ‰ ≤ 1000), maliyeti ve makası (%0–100) kontrol edin.",
+      "generic": "Değerli metaller verisi yüklenemedi veya güncellenemedi. Lütfen tekrar deneyin."
+    },
+    "actions": {
+      "updateValuations": "Değerlemeleri güncelle",
+      "openConnections": "Veri kaynakları"
+    }
+  },
+  "property": {
+    "title": "Gayrimenkul, araçlar ve borçlar",
+    "subtitle": "Gayrimenkul ve araç değerlemeleri, kesin kredi ödeme planları ve borç kapatma planlaması.",
+    "errorTitle": "Gayrimenkul ve borç verileri yüklenemedi",
+    "moduleDisabledTitle": "Yatırımlar ve net varlık kapalı",
+    "moduleDisabledDescription": "Gayrimenkulleri, kredileri ve borç kapatma planlarını takip etmek için Alan kurulumundan modülü etkinleştirin.",
+    "openSetup": "Alan kurulumunu aç",
+    "refresh": "Yenile",
+    "addProperty": "Varlık ekle",
+    "editProperty": "Varlığı düzenle",
+    "propertyDialogDesc": "Edinimi, isteğe bağlı satış gelirini ve varlık ayrıntılarını takip edin.",
+    "addAppraisal": "Değerleme",
+    "addLoan": "Kredi ekle",
+    "editLoan": "Krediyi düzenle",
+    "loanDialogDesc": "Kesin rasyonel amortisman; oran veya mod güncellemeleri ileri taksitleri yeniden hesaplar.",
+    "recordPayment": "Ödeme kaydet",
+    "kpiAssets": "Varlık değeri",
+    "kpiAssetsSub": "{{active}} etkin · {{disposed}} elden çıkarıldı",
+    "kpiDebt": "Kalan borç",
+    "kpiDebtSub": "{{active}} etkin · {{closed}} kapandı",
+    "kpiEquity": "Net gayrimenkul özsermayesi",
+    "fxMissingNote": "{{count}} öğe için temel para birimi kuru eksik",
+    "assetsTitle": "Gayrimenkul ve araçlar",
+    "assetsDescription": "Edinim/satış tarihleri ve dönemsel değerleme geçmişi.",
+    "assetsEmptyTitle": "Henüz gayrimenkul veya araç yok",
+    "assetsEmptyDescription": "Değerlemeleri ve bağlı borçları kaydetmek için bir gayrimenkul veya araç ekleyin.",
+    "disposedBadge": "Elden çıkarıldı {{day}}",
+    "acquiredMeta": "Edinim {{day}} · Maliyet {{cost}}",
+    "proceedsMeta": "Satış geliri {{amount}}",
+    "gainLossLabel": "K/Z {{amount}}",
+    "equityLabel": "Özsermaye {{amount}}",
+    "appraisalTimelineTitle": "Değerleme geçmişi",
+    "loansTitle": "Krediler ve konut kredileri",
+    "loansDescription": "Fiilen işlenmiş geri ödemeler ileri tahmin çizelgelerinden kesinlikle ayrı tutulur.",
+    "loansEmptyTitle": "Henüz kayıtlı kredi yok",
+    "loansEmptyDescription": "Geri ödemeleri ve erken ödemeleri takip etmek için konut, taşıt veya ihtiyaç kredisi ekleyin.",
+    "closedBadge": "Ödendi",
+    "loanMeta": "Yıllık {{rate}} · Taksit {{payment}} · {{remaining}}/{{term}} ay kaldı",
+    "principalMeta": "Başlangıç {{amount}}",
+    "actualTab": "Gerçekleşen ({{count}})",
+    "forecastTab": "Tahmin ({{months}} ay)",
+    "actualSummary": "Ödenen {{total}} (faiz {{interest}})",
+    "forecastSummary": "Tahmini kalan faiz {{interest}}",
+    "actualEmpty": "Henüz gerçekleşmiş taksit kaydedilmedi.",
+    "forecastEmpty": "Planlı kalan taksit yok.",
+    "plannerTitle": "Borç kapatma planlayıcı",
+    "plannerDescription": "Serbest kalan taksitlerin otomatik devriyle çığ ve kartopu stratejilerini karşılaştırın.",
+    "extraMonthlyLabel": "Ek aylık bütçe ({{currency}})",
+    "simulate": "Simüle et",
+    "simulating": "Simüle ediliyor…",
+    "plannerEmpty": "Borç kapatma stratejilerini simüle etmek için pozitif bakiyeli etkin bir kredi ekleyin.",
+    "baselineCard": "Yalnızca asgariler",
+    "monthsCount": "{{months}} ay",
+    "totalInterestLabel": "Faiz {{amount}}",
+    "debtFreeDateLabel": "Borç bitişi {{date}}",
+    "recommendedBadge": "En düşük faiz",
+    "savedSummary": "{{interest}} tasarruf · {{months}} ay daha hızlı",
+    "visPrivate": "Özel",
+    "visShared": "Ortak",
+    "noneProperty": "Yok",
+    "colDate": "Tarih",
+    "colMethod": "Yöntem",
+    "colValue": "Değer",
+    "colNotes": "Notlar",
+    "colOpening": "Açılış",
+    "colPrincipal": "Anapara",
+    "colInterest": "Faiz",
+    "colExtra": "Ek ödeme",
+    "colTotal": "Toplam",
+    "colOutstanding": "Bakiye",
+    "colLoan": "Kredi",
+    "colBalance": "Bakiye",
+    "colRate": "Oran",
+    "colPayoffMonth": "Ay",
+    "colDebtFreeDate": "Borç bitişi",
+    "assetKinds": {
+      "real_estate": "Gayrimenkul",
+      "vehicle": "Araç"
+    },
+    "methods": {
+      "manual": "Manuel",
+      "appraisal": "Ekspertiz",
+      "market_index": "Piyasa endeksi",
+      "purchase": "Satın alma",
+      "disposal": "Satış"
+    },
+    "loanKinds": {
+      "mortgage": "Konut kredisi",
+      "auto": "Taşıt kredisi",
+      "personal": "İhtiyaç kredisi",
+      "credit_card": "Kredi kartı",
+      "student": "Öğrenim kredisi",
+      "other": "Diğer"
+    },
+    "modes": {
+      "shorten": "Vadeyi kısalt",
+      "reduce": "Taksiti düşür"
+    },
+    "strategies": {
+      "avalanche": "Çığ (en yüksek faiz)",
+      "snowball": "Kartopu (en düşük bakiye)"
+    },
+    "fields": {
+      "visibility": "Görünürlük",
+      "currency": "Para birimi",
+      "kind": "Tür",
+      "name": "Ad",
+      "lender": "Kredi veren (isteğe bağlı)",
+      "acquiredOn": "Edinim tarihi",
+      "acquisitionCost": "Edinim maliyeti",
+      "disposedOn": "Satış tarihi",
+      "disposalProceeds": "Satış geliri",
+      "notes": "Notlar",
+      "prepaymentMode": "Erken ödeme etkisi",
+      "principal": "Anapara",
+      "ratePct": "Yıllık oran (%)",
+      "termMonths": "Vade (ay)",
+      "remainingMonths": "Kalan (ay)",
+      "linkedProperty": "Bağlı varlık",
+      "startedOn": "Başlangıç tarihi",
+      "extraPrepayment": "Ek erken ödeme",
+      "extraOnly": "Yalnızca erken ödeme (aylık vade dışı)",
+      "paymentOverride": "Ödeme tutarı geçersiz kılma (isteğe bağlı)"
+    },
+    "errors": {
+      "moduleDisabled": "Önce Alan kurulumundan Yatırımlar ve net varlık modülünü etkinleştirin.",
+      "forbidden": "Rolünüz varlıkları veya kredileri değiştirmeye izin vermiyor.",
+      "notFound": "Varlık veya kredi etkin kapsamda bulunamadı.",
+      "cardSecretForbidden": "Kart sırları kesinlikle yasaktır.",
+      "conflict": "Bu işlem mevcut varlık veya kredi durumuyla çakışıyor.",
+      "invalidInput": "Tarihleri, tutarları, oranları ve vade alanlarını kontrol edin.",
+      "generic": "Gayrimenkul ve kredi verileri yüklenemedi veya güncellenemedi."
+    },
+    "plannerToggle": "Simülatörü aç",
+    "acquiredDayPrefix": "Edinildi {{day}} · Maliyet",
+    "proceedsPrefix": "Satış geliri",
+    "gainLossPrefix": "Kâr/zarar",
+    "equityPrefix": "Öz sermaye"
+  },
+  "netWorth": {
+    "title": "Net varlık geçmişi",
+    "subtitle": "İleriye bakma veya cüzdan geçmişi uydurma olmadan günlük çoklu varlık servet yeniden inşası.",
+    "recompute": "Geçmişi yeniden hesapla",
+    "recomputing": "Yeniden hesaplanıyor…",
+    "openSetup": "Alan kurulumunu aç",
+    "disabledTitle": "Yatırımlar ve net varlık kapalı",
+    "disabledDescription": "Günlük net varlık geçmişini görmek için Alan kurulumundan modülü etkinleştirin.",
+    "errorTitle": "Net varlık geçmişi yüklenemedi",
+    "emptyTitle": "Henüz net varlık geçmişi yok",
+    "emptyDescription": "Günlük varlıkları, yükümlülükleri ve net varlığı oluşturmak için yeniden hesaplama çalıştırın.",
+    "kpi": {
+      "total": "Net varlık",
+      "assets": "Toplam varlık",
+      "liabilities": "Yükümlülükler",
+      "status": "Tamlık",
+      "change": "Aralıktaki değişim: {{delta}}",
+      "generation": "Nesil #{{gen}}",
+      "twr": "Zaman ağırlıklı getiri (TWR)",
+      "xirr": "Para ağırlıklı getiri (XIRR)",
+      "twrSub": "{{count}} alt dönem",
+      "xirrSub": "{{flows}} dış akış, {{transfers}} transfer hariç",
+      "unavailable": "Kullanılamıyor",
+      "changeIncludesContributions": "Dönem değişimi (katkılar dahil): {{delta}}"
+    },
+    "perfWarn": {
+      "EMPTY_PERIODS": "En az 2 gün gerekir",
+      "MISSING_BOUNDARY_VALUATION": "Sınır değerlemesi eksik",
+      "NON_POSITIVE_START": "Başlangıç bakiyesi pozitif değil",
+      "INSUFFICIENT_FLOWS": "Zıt yönlü akışlar gerekir",
+      "NO_SIGN_CHANGE": "Akışlarda işaret değişimi yok",
+      "MULTIPLE_SIGN_CHANGES": "Birden fazla kök — manuel analiz edin",
+      "UNRESOLVED_BRACKET": "Çözücü sınırları dışında",
+      "UNRESOLVED_CONVERGENCE": "Yakınsamadı"
+    },
+    "status": {
+      "complete": "Tam",
+      "gaps": "{{count}} eksik fiyat"
+    },
+    "chart": {
+      "title": "Zaman içinde net varlık",
+      "attribution": "Grafikler TradingView tarafından sağlanır",
+      "partialNotice": "Grafik kısmi değerlemeler kullanıyor: {{instruments}} araçta eksik fiyat ({{gaps}} boşluk).",
+      "insufficientHistory": "Eğilim çizgisi için en az 2 günlük anlık görüntü gerekir.",
+      "includesContributionsNote": "Net değer değişimi hem piyasa hareketlerini hem de yeni para giriş/çıkışlarını içerir."
+    },
+    "breakdown": {
+      "title": "Varlık ve yükümlülük dağılımı",
+      "cash": "Nakit ve mevduat",
+      "broker": "Aracı kurum menkul kıymetleri",
+      "wallet": "Gözlenen cüzdanlar",
+      "walletUnobserved": "Henüz gözlenmedi",
+      "manualCrypto": "Manuel kripto",
+      "metals": "Değerli metaller",
+      "property": "Gayrimenkul ve araçlar",
+      "bonds": "Tahviller",
+      "receivables": "Bireysel alacaklar",
+      "loans": "Krediler",
+      "payables": "Bireysel borçlar",
+      "unvalued": "Değerlenmedi",
+      "partial": "Kısmi değerleme"
+    },
+    "gaps": {
+      "title": "Değerleme boşlukları",
+      "description": "Sıfır ikame edilmeden {{count}} eksik piyasa fiyatı tespit edildi.",
+      "noneDescription": "Seçilen aralıktaki tüm değerlenen varlıkların güncel fiyatı var.",
+      "groupedDescription": "{{instruments}} araçta toplam {{count}} eksik günlük fiyat kaydı var.",
+      "fixInValuations": "Değerlemeleri güncelle",
+      "lastKnown": "Son bilinen: {{day}}",
+      "daysMissing": "{{count}} gün eksik"
+    },
+    "table": {
+      "title": "Günlük özetler",
+      "day": "Gün"
+    },
+    "errors": {
+      "moduleDisabled": "Önce Alan kurulumundan Yatırımlar ve net varlık modülünü etkinleştirin.",
+      "forbidden": "Rolünüz net varlığı yeniden hesaplamaya izin vermiyor.",
+      "staleEpoch": "Yeniden hesaplama sırasında çalışma alanı üyeliği değişti. Tekrar deneyin.",
+      "staleRevision": "Yeniden hesaplama sırasında temel kayıtlar değişti. Tekrar deneyin.",
+      "generic": "Net varlık geçmişi yüklenemedi veya yeniden hesaplanamadı."
+    },
+    "tabs": {
+      "overview": "Genel bakış ve grafik",
+      "daily": "Günlük döküm",
+      "fire": "FIRE simülatörü",
+      "diagnostics": "Tanılama"
+    },
+    "ranges": {
+      "1M": "1A",
+      "6M": "6A",
+      "1Y": "1Y",
+      "3Y": "3Y",
+      "ALL": "Tümü"
+    }
+  },
+  "connections": {
+    "title": "Bağlantılar ve veri kaynakları",
+    "subtitle": "Ücretsiz resmî kurları tek tıkla yenileyin veya kendi BYOK API anahtarlarınızı bağlayın — çalışma alanı kasanızda mühürlenir.",
+    "byokBadge": "Kendi Anahtarın (BYOK)",
+    "refreshPage": "Durumu yenile",
+    "loadingTitle": "Veri kaynakları yükleniyor",
+    "loadingDescription": "Resmî akışlar ve sağlayıcı durumu kontrol ediliyor…",
+    "errorTitle": "Veri kaynakları yüklenemedi",
+    "errorDescription": "Tresorium bağlantınızı kontrol edip tekrar deneyin.",
+    "readOnlyBannerTitle": "Salt okunur bağlantı durumu",
+    "readOnlyBannerMember": "API anahtarlarını yalnızca çalışma alanı sahibi kaydedebilir, test edebilir veya silebilir. Ücretsiz resmî kaynakları yine de yenileyebilirsiniz.",
+    "readOnlyBannerViewer": "Görüntüleyici rolündesiniz — anahtarlara veya veri yenilemeye erişmeden sağlayıcı durumunu görebilirsiniz.",
+    "free": {
+      "title": "Ücretsiz resmî kaynaklar (API anahtarsız)",
+      "description": "Her çalışma alanında hemen çalışır — harici kayıt gerekmez.",
+      "badge": "API anahtarsız",
+      "refreshButton": "Ücretsiz kurları şimdi yenile",
+      "refreshing": "Yenileniyor…",
+      "viewerDisabledHint": "Kurları yenilemek için üye veya sahip yetkisi gerekir.",
+      "fxTitle": "NBP / ECB döviz kurları",
+      "fxLatest": "Son kur: {{date}}",
+      "fxCurrencies": "Para birimleri: {{currencies}}",
+      "fxNone": "Etkin hesaplarda yabancı para birimi yok",
+      "goldTitle": "NBP Altın fiyatı (PLN/g)",
+      "goldLatest": "{{price}} PLN/g ({{date}})",
+      "goldPending": "NBP'den yenilenmeye hazır",
+      "walletsTitle": "Zincir üstü kripto cüzdanları",
+      "walletsCount": "Etkin salt okunur adresler: {{count}}",
+      "bondsTitle": "Polonya devlet tahvilleri",
+      "bondsCount": "Yerel hesaplanır (EDO/COI/TOS/ROR/DOR): {{count}}",
+      "refreshedOk": "Ücretsiz kaynaklar yenilendi (döviz: {{fxCount}}, cüzdan: {{walletsCount}}).",
+      "refreshedPartial": "Ücretsiz kaynaklar kısmen yenilendi (döviz: {{fxCount}}, cüzdan: {{walletsCount}}). Önbellekteki değerler korundu.",
+      "cooldownError": "Ücretsiz yenileme geçici olarak sınırlandı. {{seconds}} sn sonra tekrar deneyin."
+    },
+    "byok": {
+      "sectionTitle": "İsteğe bağlı kişisel API anahtarları (BYOK)",
+      "sectionDescription": "Yalnızca ihtiyacınız olan kaynakları bağlayın. Her anahtar çalışma alanı DEK'i ile mühürlenir ve asla düz metin olarak dönmez."
+    },
+    "status": {
+      "connected": "Bağlı",
+      "envConnected": "Sunucu ortamı",
+      "notConfigured": "Yapılandırılmadı",
+      "keyHint": "Anahtar: {{hint}}",
+      "tierLabel": "Plan: {{tier}}",
+      "lastTestedOk": "Son test: Başarılı ({{date}})",
+      "lastTestedError": "Son test: Hata ({{date}})"
+    },
+    "tiers": {
+      "demo": "Demo (api.coingecko.com)",
+      "coingeckoPro": "Pro (pro-api.coingecko.com)",
+      "free": "Basic / Ücretsiz",
+      "paid": "Ücretli",
+      "pro": "Pro"
+    },
+    "actions": {
+      "connectWithTreso": "Kurulum rehberi ({{minutes}} dk)",
+      "rotateKey": "Anahtarı değiştir",
+      "saveKey": "Mühürle ve kaydet",
+      "testKey": "Bağlantıyı test et",
+      "testing": "Test ediliyor…",
+      "deleteKey": "Anahtarı kaldır",
+      "deleting": "Kaldırılıyor…",
+      "openBanks": "Banka bağlantılarını aç",
+      "openAiSettings": "YZ ayarlarını aç",
+      "openValuations": "Toplu değerleme",
+      "copyCallbackUrl": "Yönlendirme URL'sini kopyala",
+      "copied": "Kopyalandı",
+      "configure": "Yapılandır",
+      "copiedNotice": "Panoya kopyalandı.",
+      "copyFailedNotice": "Kopyalanamadı — lütfen elle kopyalayın."
+    },
+    "form": {
+      "apiKeyLabel": "API anahtarınız",
+      "apiKeyPlaceholder": "API anahtarını yapıştırın…",
+      "tierSelectLabel": "API plan seviyesi",
+      "missingApiKey": "Kaydetmeden önce bir API anahtarı yapıştırın.",
+      "envManagedNote": "Bu sağlayıcı sunucu ortam değişkenini kullanır. Çalışma alanı anahtarı kaydetmek şifreli kasada bunun üzerine yazar.",
+      "enableAppIdLabel": "Enable Banking Application ID",
+      "enableAppIdPlaceholder": "Uygulama kimliğini yapıştırın…",
+      "enablePrivateKeyLabel": "Özel RSA Anahtarı (PEM)",
+      "enablePrivateKeyPlaceholder": "-----BEGIN PRIVATE KEY-----",
+      "enableRedirectLabel": "Sabit geri dönüş URL'si (Redirect URL)",
+      "enableMissingFields": "Hem Application ID hem de özel RSA anahtarını (PEM) girin."
+    },
+    "notices": {
+      "keySaved": "{{provider}} anahtarı mühürlenip çalışma alanı kasasına kaydedildi.",
+      "keyDeleted": "{{provider}} anahtarı kaldırıldı. Önceden önbelleğe alınan kurlar korundu.",
+      "bankConfigSaved": "Enable Banking kimlik bilgileri kasaya mühürlendi.",
+      "bankConfigDeleted": "Enable Banking yapılandırması kasadan kaldırıldı.",
+      "testOk": "{{provider}} bağlandı ({{latencyMs}} ms · {{instrument}}: {{price}} {{currency}}).",
+      "testOkUnsaved": "{{provider}} anahtarı doğrulandı ({{latencyMs}} ms · {{instrument}}: {{price}} {{currency}}). Saklamak için «Mühürle ve kaydet» düğmesine tıklayın.",
+      "testRateLimited": "{{provider}} için test limiti doldu. {{seconds}} sn bekleyip tekrar deneyin."
+    },
+    "deleteDialog": {
+      "title": "{{provider}} bilgileri kaldırılsın mı?",
+      "marketDescription": "Anahtar kasadan kalıcı olarak silinir. Bu çalışma alanı için önbelleğe alınmış geçmiş fiyatlar korunur.",
+      "bankDescription": "Enable Banking yapılandırmasını kaldırmaya yalnızca etkin banka bağlantısı veya bekleyen yetkilendirme olmadığında izin verilir.",
+      "confirm": "Kasadan kaldır"
+    },
+    "techNote": {
+      "summary": "Tresorium API anahtarlarınızı ve fiyat önbelleğini nasıl korur?",
+      "encryptionBody": "Her anahtar zorunlu RLS'li PostgreSQL'e yazılmadan önce çalışma alanı ortak DEK'i ile zarf şifrelemeyle (AES-256-GCM) mühürlenir. Düz metin anahtarlar asla tarayıcıya veya günlüklere dönmez; kaydedilmemiş taslaklar alan değişiminde veya çıkışta silinir.",
+      "isolationBody": "BYOK anahtarınızla çekilen kurlar yalnızca çalışma alanınızın kapsam-yalıtımlı önbelleğinde (özel / ortak) tutulur — hesaplar arasında paylaşılmaz ve ZIP dışa aktarımlarına girmez."
+    },
+    "errors": {
+      "notConfigured": "Bu sağlayıcı için kayıtlı API anahtarı yok. Test etmeden önce anahtar yapıştırın.",
+      "rateLimited": "Sağlayıcı veya koruma sınırı isteklere geçici limit koydu. Kısa süre bekleyip tekrar deneyin.",
+      "invalidApiKey": "Sağlayıcı bu API anahtarını reddetti (HTTP 401). Anahtarı ve seçili planı kontrol edin.",
+      "entitlementDenied": "Bu anahtar istenen plan veya piyasayı kapsamıyor (örn. Basic planda ABD dışı borsalar veya Pro olarak test edilen Demo anahtarı).",
+      "timeout": "Sağlayıcı zaman aşımı içinde yanıt vermedi. Kısa süre sonra tekrar deneyin.",
+      "providerError": "Sağlayıcı test sırasında teknik bir hata döndürdü. Daha sonra tekrar deneyin.",
+      "invalidTier": "Seçilen plan seviyesi bu sağlayıcı için geçerli değil.",
+      "credentialIntegrity": "Kasadaki bilgilerin bütünlük doğrulaması başarısız oldu. Anahtarı yeniden kaydedin.",
+      "bankConfigInUse": "Etkin banka bağlantıları, bekleyen yetkilendirmeler veya oturum iptal işleri varken Enable Banking değiştirilemez veya silinemez.",
+      "bankConfigChanged": "İşlem sırasında Enable Banking yapılandırması değişti. Sayfayı yenileyip tekrar deneyin.",
+      "invalidRsaKey": "Geçerli bir PEM kodlu özel RSA anahtarı girin (PKCS#1 veya PKCS#8).",
+      "invalidRedirectUrl": "Yönlendirme URL'si geçerli bir HTTPS adresi olmalıdır.",
+      "forbidden": "Bu işlem çalışma alanı sahibi yetkisi gerektirir.",
+      "generic": "İşlem başarısız oldu. Lütfen tekrar deneyin."
+    },
+    "providers": {
+      "enable_banking": {
+        "name": "Enable Banking (PSD2)",
+        "shortDescription": "Açık bankacılık üzerinden Avrupa bankalarından doğrudan salt okunur bakiye ve hareketler (yalnızca AIS).",
+        "planLabel": "Kişisel (Restricted Mode)",
+        "caveat": "PSD2 onay süresi bankanıza bağlıdır ve düzenli yenileme gerektirir. Restricted Mode kendi kişisel hesaplarınızı yalnızca okuma modunda bağlar.",
+        "signupLabel": "Enable Banking panelini aç"
+      },
+      "coingecko": {
+        "name": "CoinGecko",
+        "shortDescription": "Salt okunur cüzdanlar ve manuel kripto varlıkları için otomatik kripto fiyatları.",
+        "planLabel": "Demo veya Pro planı",
+        "caveat": "Anahtarınıza uygun seviyeyi seçin: Demo (api.coingecko.com) veya ücretli Pro (pro-api.coingecko.com). Zincir üstü cüzdan bakiyeleri anahtarsız da yenilenir.",
+        "signupLabel": "CoinGecko Developer Dashboard'u aç"
+      },
+      "twelvedata": {
+        "name": "Twelve Data",
+        "shortDescription": "Aracı kurum portföyleri için otomatik hisse ve ETF fiyatları.",
+        "planLabel": "Basic (US) veya ücretli plan",
+        "caveat": "Ücretsiz Basic planı günlük limit ile ağırlıklı olarak ABD borsalarını kapsar. Avrupa ETF'leri ve Varşova (XETR/XWAR) için ücretli plan veya toplu manuel değerleme gerekir.",
+        "signupLabel": "Twelve Data'ya kaydol"
+      },
+      "metalpriceapi": {
+        "name": "MetalpriceAPI",
+        "shortDescription": "Gümüş (XAG), platin (XPT), paladyum (XPD) ve troy ons altın için küresel spot fiyatlar.",
+        "planLabel": "Ücretsiz kota veya ücretli plan",
+        "caveat": "Resmî NBP altını (PLN/g) zaten anahtarsız çalışır. MetalpriceAPI gümüş, platin, paladyum veya USD/EUR troy ons fiyatları için isteğe bağlıdır.",
+        "signupLabel": "MetalpriceAPI'ye kaydol"
+      },
+      "ai_byok": {
+        "name": "YZ Asistanı ve Treso (Mod B)",
+        "shortDescription": "Kendi anahtarınız (Claude, OpenAI, Gemini, OpenRouter) veya yerel Ollama ile isteğe bağlı Treso sohbeti, fiş OCR ve kategori önerileri.",
+        "planLabel": "Kendi API anahtarınız veya yerel Ollama",
+        "caveat": "YZ varsayılan olarak kapalıdır. Her özellik ayrı onay gerektirir ve Treso sohbetleri yalnızca tarayıcı belleğinde kalır.",
+        "signupLabel": "YZ sağlayıcı konsolunu aç",
+        "activeStatus": "Etkin (BYOK)",
+        "localStatus": "Yerel (Ollama)",
+        "disabledStatus": "Kapalı",
+        "unknownStatus": "AI durumu alınamadı"
+      }
+    },
+    "guide": {
+      "subtitle": "Adım adım · yapay zekasız Modu (YZ'ye veri gönderilmez)",
+      "backToTreso": "Treso'ya dön",
+      "estimatedTime": "Yakl. {{minutes}} dk",
+      "stepsHeading": "3 kurulum adımı",
+      "copyCallbackHeading": "Sabit Redirect URL",
+      "copyCallbackHint": "Bu URL'yi kopyalayıp Enable Banking Control Panel'deki izin verilen yönlendirme adreslerine ekleyin.",
+      "caveatHeading": "Bilinmesi gerekenler",
+      "focusFormButton": "Anahtar formuna git",
+      "openAiSettingsButton": "YZ ayarlarını aç",
+      "statusTesting": "Sağlayıcı bağlantısı test ediliyor…",
+      "statusOk": "Harika! Sağlayıcı anahtarı sorunsuz yanıt verdi.",
+      "statusError": "Test hata bildirdi — karttaki mesajı veya seçili plan seviyesini kontrol edin.",
+      "zeroAiNotice": "Bu rehber %100 yerel çalışır. Hiçbir anahtar veya finansal veri YZ sohbetine gönderilmez.",
+      "enable_banking": {
+        "step1": {
+          "title": "Enable Banking Control Panel'de oturum açın",
+          "body": "Kendi banka hesaplarınızı bağlamak için Restricted Mode'da kişisel bir uygulama oluşturun."
+        },
+        "step2": {
+          "title": "Redirect URL'yi ekleyin ve RSA anahtarını indirin",
+          "body": "Yukarıda kopyalanan callback URL'sini uygulama ayarlarına yapıştırın, ardından özel RSA anahtarı (PEM) dosyasını oluşturup indirin."
+        },
+        "step3": {
+          "title": "Application ID ve PEM anahtarını kasaya mühürleyin",
+          "body": "Her iki değeri Tresorium'a yapıştırıp kaydedin — mühürlendikten sonra «Banka bağlantıları» ekranından bankalarınızı bağlayın."
+        }
+      },
+      "coingecko": {
+        "step1": {
+          "title": "CoinGecko Developer Dashboard'u açın",
+          "body": "CoinGecko hesabınıza girin ve Demo API (ücretsiz kayıt) veya ücretli Pro planını seçin."
+        },
+        "step2": {
+          "title": "Yeni bir API anahtarı oluşturun",
+          "body": "API Keys sekmesinde yeni anahtar oluşturun ve üretilen belirteci kopyalayın."
+        },
+        "step3": {
+          "title": "Demo veya Pro seçip test edin",
+          "body": "Anahtarı Tresorium'a yapıştırın, planınıza uygun Demo veya Pro seviyesini seçin, test edin ve kasaya mühürleyin."
+        }
+      },
+      "twelvedata": {
+        "step1": {
+          "title": "Twelve Data hesabı oluşturun",
+          "body": "Twelve Data'ya kaydolun — Basic planı ağırlıklı olarak ABD borsaları için ücretsiz günlük kota sunar."
+        },
+        "step2": {
+          "title": "Anahtarınızı API Keys'ten kopyalayın",
+          "body": "Hesap panelinizi açın, API Keys bölümüne gidin ve ana anahtarınızı kopyalayın."
+        },
+        "step3": {
+          "title": "Bağlantıyı test edip kasaya kaydedin",
+          "body": "Anahtarı Twelve Data kartına yapıştırın, planınızı seçin (Basic / Ücretli / Pro), test edin ve alanınıza mühürleyin."
+        }
+      },
+      "metalpriceapi": {
+        "step1": {
+          "title": "MetalpriceAPI hesabı oluşturun",
+          "body": "Gümüş, platin, paladyum veya USD/EUR troy ons altın için otomatik fiyat istiyorsanız kaydolun."
+        },
+        "step2": {
+          "title": "API anahtarını panelden kopyalayın",
+          "body": "Giriş yaptıktan sonra MetalpriceAPI ana panelindeki API anahtarınızı bulun ve kopyalayın."
+        },
+        "step3": {
+          "title": "Tresorium'da yapıştırın, test edin ve mühürleyin",
+          "body": "Anahtarı MetalpriceAPI kartına yapıştırın, bağlantıyı test edin ve çalışma alanı kasasına kaydedin."
+        }
+      },
+      "ai_byok": {
+        "step1": {
+          "title": "YZ sağlayıcınızı veya yerel Ollama'yı seçin",
+          "body": "Tercih ettiğiniz sağlayıcıdan (Anthropic Claude, OpenAI, Google AI Studio, OpenRouter) API anahtarı üretin veya yerel Ollama kurun."
+        },
+        "step2": {
+          "title": "Anahtarı «YZ ve onay» ekranında kaydedin",
+          "body": "YZ ayarlarını açın, sağlayıcınızı seçin ve anahtarı kasada özel olarak mühürleyin."
+        },
+        "step3": {
+          "title": "Yalnızca istediğiniz onayları açın",
+          "body": "Treso sohbeti, fiş OCR ve kategori önerilerini ayrı ayrı seçin — tek tıkla yapay zekasız Moduna dönebilirsiniz."
+        }
+      }
+    }
+  },
+  "valuations": {
+    "title": "Toplu değerlemeler",
+    "subtitle": "Hisse, ETF, kripto ve metal fiyatlarınızı tek seferde güncelleyin — API anahtarı gerekmez. Özel ve ortak varlıklar kesin olarak ayrı tutulur.",
+    "readOnlyBadge": "Salt okunur",
+    "readOnlyTitle": "Görüntüleyici modu — salt okunur değerlemeler",
+    "readOnlyDescription": "Etkin varlıkları ve son önbellek fiyatlarını görebilirsiniz; kaydetmek veya yenilemek için üye ya da sahip yetkisi gerekir.",
+    "loadingTitle": "Değerlemeler yükleniyor",
+    "loadingDescription": "Etkin varlıklar, kapsam-yalıtımlı son fiyatlar ve akış durumu toplanıyor…",
+    "errorTitle": "Değerlemeler yüklenemedi",
+    "errorDescription": "Tresorium bağlantınızı kontrol edip tekrar deneyin.",
+    "valuationDayLabel": "Değerleme tarihi",
+    "currencyVsBase": "{{listing}} cinsinden işlem görür (baz: {{base}})",
+    "missingMicHint": "Borsa MIC kodu eksik — fiyat girmeden önce Yatırımlar'daki enstrümana MIC atayın.",
+    "fixMicAction": "Yatırımlar'da düzenle",
+    "staleDays": "{{days}} gün önce",
+    "staleNever": "Henüz fiyat yok",
+    "inputLabel": "{{name}} için yeni fiyat ({{currency}}, {{unit}})",
+    "outlierConfirmLabel": "Fiyat son kura göre {{percent}} farklı — bu değerin doğru olduğunu onaylıyorum",
+    "autoAvailableBadge": "Otomatik yenileme uygun",
+    "manualOnlyBadge": "Manuel giriş",
+    "actions": {
+      "refreshFree": "Ücretsiz kaynakları yenile",
+      "refreshByok": "API anahtarımla yenile",
+      "refreshingByok": "BYOK yenileniyor…",
+      "importCsv": "CSV kurları içe aktar",
+      "openConnections": "Bağlantılar ve anahtarlar",
+      "clearDrafts": "Taslakları temizle",
+      "saveBatch": "Tüm değerlemeleri kaydet"
+    },
+    "summary": {
+      "holdingsCount": "{{count}} varlık",
+      "staleCount": "{{count}} güncellenmeli",
+      "skippedCount": "{{count}} eşleşmeyen atlandı",
+      "pendingEdits": "{{count}} düzenlendi"
+    },
+    "filters": {
+      "label": "Varlık sınıfına göre filtrele",
+      "all": "Tümü",
+      "equity": "Hisse ve ETF",
+      "crypto": "Kripto",
+      "metal": "Metaller",
+      "emptyFiltered": "Etkin filtreyle eşleşen varlık yok.",
+      "clearFilter": "Filtreyi temizle"
+    },
+    "list": {
+      "title": "Etkin fiyatlanan varlıklar",
+      "description": "Değişmeyen satırları boş bırakın. Manuel fiyatlar seçilen gün için otomatik akışların önüne geçer ve net varlık geçmişini anında yeniden hesaplar."
+    },
+    "columns": {
+      "asset": "Varlık ve kapsam",
+      "holding": "Açık pozisyon",
+      "lastPrice": "Son fiyat",
+      "newPrice": "Yeni fiyat",
+      "status": "Kaynak modu"
+    },
+    "units": {
+      "perUnit": "birim / adet başına",
+      "troyOz": "troy ons başına (t oz)",
+      "nbpGram": "PLN / g (NBP sabitleme)"
+    },
+    "saveBar": {
+      "idleHint": "Toplu kaydetmeyi etkinleştirmek için yukarıya en az bir yeni fiyat girin.",
+      "readySummary": "{{day}} için {{count}} değerleme kaydedilmeye hazır."
+    },
+    "empty": {
+      "title": "Henüz fiyatlanan varlık yok",
+      "description": "Hisse, ETF, kripto veya fiziksel metal eklediğinizde tüm fiyatlarını burada API anahtarsız saniyeler içinde güncelleyebilirsiniz.",
+      "openInvestments": "Yatırımları aç"
+    },
+    "sources": {
+      "none": "Fiyat yok",
+      "manualEntry": "Manuel giriş",
+      "manualCsv": "CSV kurları",
+      "nbpGold": "NBP Altın",
+      "twelvedata": "Twelve Data",
+      "coingecko": "CoinGecko",
+      "metalpriceapi": "MetalpriceAPI",
+      "marketFeed": "Piyasa akışı"
+    },
+    "byokStatus": {
+      "refreshed": "Yenilendi",
+      "skippedNoKey": "Anahtar yok",
+      "entitlementLimited": "API planı dışında — elle girin",
+      "rateLimited": "Limit aşıldı",
+      "missingMic": "MIC eksik",
+      "deadlineExceeded": "Zaman aşımı",
+      "failed": "Yenileme başarısız"
+    },
+    "notices": {
+      "batchSaved": "{{day}} için {{saved}} değerleme kaydedildi (değişmeyen: {{unchanged}}). Net varlık geçmişi yeniden hesaplandı.",
+      "byokRefreshedOk": "BYOK anahtarlarınızla {{refreshed}} varlık yenilendi.",
+      "byokRefreshedPartial": "{{refreshed}} varlık yenilendi (plan dışı: {{limited}}, hata veya limit: {{failed}}). Kalan satırları elle doldurabilirsiniz.",
+      "byokCooldownError": "BYOK yenileme geçici olarak sınırlandı. {{seconds}} sn sonra tekrar deneyin.",
+      "csvImported": "{{imported}} CSV fiyatı içe aktarıldı (değişmeyen: {{unchanged}})."
+    },
+    "csvDialog": {
+      "title": "CSV fiyatlarını içe aktar",
+      "description": "Gün sonu fiyat satırlarını (day, instrument, currency, price, basis) çalışma alanınızın yalıtılmış deposuna yapıştırın.",
+      "visibilityLabel": "Hedef kapsam",
+      "csvLabel": "CSV içeriği",
+      "fillSample": "Örnek doldur",
+      "placeholder": "day,instrument,currency,price,basis",
+      "emptyError": "İçe aktarmadan önce en az bir CSV fiyat satırı yapıştırın.",
+      "submit": "Fiyatları içe aktar"
+    },
+    "errors": {
+      "invalidDate": "Geçerli bir değerleme tarihi seçin.",
+      "futureDate": "Değerleme tarihi gelecekte olamaz.",
+      "invalidDecimal": "Geçerli bir ondalık sayı girin (örn. 412,50 veya 412.50).",
+      "nonPositive": "Fiyat sıfırdan büyük olmalıdır.",
+      "invalidRows": "Kaydetmeden önce geçersiz fiyat girişlerini düzeltin.",
+      "duplicateEntries": "Aynı kapsam, enstrüman, MIC ve para birimi için yinelenen satırlar bulundu.",
+      "confirmOutliersFirst": "Kaydetmeden önce %50 üzeri tüm fiyat değişimlerini onaylayın.",
+      "noEntries": "Kaydetmeden önce en az bir fiyat girin.",
+      "invalidBatchSize": "Tek seferde en fazla 200 değerleme kaydedebilirsiniz.",
+      "instrumentNotHeld": "İstenen enstrümanlardan biri veya birkaçı görünür kapsamlarınızda etkin pozisyon değil.",
+      "missingMic": "Bu hisse/ETF'yi kaydetmeden veya yenilemeden önce geçerli bir borsa MIC kodu atayın.",
+      "invalidCurrency": "Para birimi enstrümanın işlem para birimiyle eşleşmiyor.",
+      "moduleDisabled": "CSV fiyatlarını içe aktarmak için kurulumda Yatırımlar ve net varlık modülünü açın.",
+      "forbidden": "Çalışma alanı rolünüz değerleme kaydetmeye veya yenilemeye izin vermiyor.",
+      "rateLimited": "Çok fazla yenileme isteği. Kısa süre bekleyip tekrar deneyin.",
+      "writerUnavailable": "Genel piyasa fiyat yazıcısı geçici olarak kullanılamıyor.",
+      "generic": "Değerleme isteği tamamlanamadı. Lütfen tekrar deneyin."
+    },
+    "inputLabelWithScope": "Price for {{name}} ({{scope}}, {{currency}} / {{unit}})"
+  }
+}

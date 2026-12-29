@@ -1,0 +1,21 @@
+# Time-bounded Trivy ignorefile used ONLY for raw upstream base-image scans in CI
+# while waiting for Docker Official Images to publish an alpine:3.25.x rebuild
+# containing busybox >= 1.38.0-r12.
+#
+# Security rationale:
+# - The Tresorium runtime OCI image (`Dockerfile`) runs `apk upgrade --no-cache`,
+#   upgrading busybox/busybox-binsh/ssl_client to 1.38.0-r13+, and is scanned
+#   WITHOUT this ignorefile (0 HIGH, 0 CRITICAL).
+# - `postgres:18.7-alpine` runs on an isolated `internal` Docker network in
+#   `compose.yaml` and never invokes `busybox wget` over FTP.
+vulnerabilities:
+  - id: CVE-2026-124747
+    purls:
+      - pkg:apk/alpine/busybox
+      - pkg:apk/alpine/busybox-binsh
+      - pkg:apk/alpine/ssl_client
+    statement: >-
+      BusyBox wget FTP resume heap overflow fixed in Alpine 3.25 apk 1.38.0-r12+
+      (pending upstream Docker Official Images alpine:3.25 rebuild). Patched in
+      Tresorium runtime image via apk upgrade; unused in internal-only postgres:18.7-alpine.
+    expired_at: 2027-01-20

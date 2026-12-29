@@ -1,0 +1,41 @@
+{
+  "title": "CoinGecko (가상자산 시장 시세)",
+  "badge": "무료 Demo 가입 또는 Pro",
+  "summary": "개인 BYOK 키로 가상자산 시세를 자동 새로고침하세요 — 키 없이도 '일괄 평가'에서 수동 또는 CSV로 가격을 업데이트할 수 있습니다.",
+  "steps": {
+    "open_dashboard": {
+      "title": "CoinGecko Developer Dashboard 열기",
+      "body": "CoinGecko에 로그인해 무료 Demo API 플랜 또는 유료 Pro 플랜을 선택하세요."
+    },
+    "generate_key": {
+      "title": "새 API 키 생성",
+      "body": "API Keys 탭을 열어 새 키를 만들고 Tresorium에 바로 복사하세요."
+    },
+    "select_tier_test": {
+      "title": "Demo 또는 Pro 등급을 맞추고 테스트",
+      "body": "가입한 CoinGecko 플랜과 일치하는 등급을 선택해 연결 테스트를 실행한 뒤 워크스페이스 금고에 봉인 저장하세요."
+    }
+  },
+  "copyBoxes": {
+    "coingecko_checklist": {
+      "label": "테스트 전 빠른 확인",
+      "content": "• 플랜 등급 일치 확인: Demo API vs Pro API\n• 붙여넣기 시 앞뒤 공백이 없는지 확인\n• 수동 일괄 평가와 CSV는 키 없이도 언제든 작동"
+    }
+  },
+  "externalLinks": {
+    "signup": "CoinGecko Developer Dashboard 열기"
+  },
+  "caveat": "API 키는 워크스페이스 금고에 봉인 저장되며 공개 시세 조회에만 사용됩니다 — 거래소나 지갑 접근에는 절대 사용되지 않습니다.",
+  "primaryCtaLabel": "CoinGecko 양식으로 이동",
+  "keywords": [
+    "coingecko",
+    "가상자산",
+    "암호화폐",
+    "비트코인",
+    "eth",
+    "api",
+    "키",
+    "demo",
+    "pro"
+  ]
+}

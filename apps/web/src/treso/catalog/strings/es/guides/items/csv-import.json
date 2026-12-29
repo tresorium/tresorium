@@ -1,0 +1,56 @@
+{
+  "title": "Importación segura de extractos CSV",
+  "badge": "Local sin IA · Vista previa antes de guardar",
+  "summary": "Importa movimientos bancarios sin riesgo de duplicados. Tresorium genera primero una vista previa completa, verifica fechas e importes y señala conflictos antes de tocar tu libro.",
+  "steps": {
+    "select_file": {
+      "title": "Elige la cuenta de destino y el archivo CSV",
+      "body": "Selecciona una cuenta exacta dentro del ámbito elegido (Mío o Nuestro) y sube el extracto CSV exportado desde tu banco (UTF-8 o Windows-1250)."
+    },
+    "mapping": {
+      "title": "Verifica el mapeo de columnas y el separador",
+      "body": "Confirma que las columnas de fecha, importe, divisa y destinatario encajan con tu extracto. Consulta debajo el diseño mínimo de ejemplo."
+    },
+    "preview": {
+      "title": "Ejecuta la vista previa de importación",
+      "body": "Pulsa Vista previa — todavía no se escribe nada en el libro. Revisa filas nuevas, posibles duplicados y filas con errores de formato."
+    },
+    "conflicts": {
+      "title": "Resuelve conflictos y filas no válidas",
+      "body": "En cada duplicado detectado elige Omitir o Importar de todos modos. Corrige fechas o importes erróneos en tu archivo o deja excluidas las filas inválidas."
+    },
+    "verify": {
+      "title": "Confirma el lote y comprueba el saldo",
+      "body": "Tras guardar, compara el saldo resultante con tu extracto bancario. Si falta historial previo, configura un saldo inicial en la pantalla Cuentas."
+    }
+  },
+  "copyBoxes": {
+    "csv_sample": {
+      "label": "Diseño mínimo de ejemplo CSV",
+      "hint": "Usa estos encabezados si preparas tu propia hoja de cálculo antes de subirla.",
+      "content": "date,amount,currency,payee,title\n2026-12-10,-42.50,PLN,Panadería,Pan\n2026-12-11,4500.00,PLN,Empleador,Salario"
+    }
+  },
+  "conditionalWarnings": {
+    "conflicts": {
+      "title": "Posibles duplicados detectados en la vista previa",
+      "body": "Algunas filas coinciden con movimientos que ya existen en tu libro. Revisa los conflictos antes de confirmar para no contar gastos por duplicado."
+    },
+    "invalid_rows": {
+      "title": "Algunas filas contienen errores de formato",
+      "body": "Comprueba separadores decimales, fechas YYYY-MM-DD y divisas en las filas resaltadas — los registros no válidos nunca se importan en silencio."
+    }
+  },
+  "caveat": "La importación CSV nunca modifica movimientos existentes sin tu aprobación y escribe siempre estrictamente en el ámbito de la cuenta seleccionada.",
+  "primaryCtaLabel": "Ir a la vista previa de importación",
+  "keywords": [
+    "csv",
+    "importar",
+    "extracto",
+    "banco",
+    "duplicados",
+    "conflictos",
+    "mapeo",
+    "columnas"
+  ]
+}

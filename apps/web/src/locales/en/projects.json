@@ -1,0 +1,152 @@
+{
+  "projects": {
+    "title": "Projects & events",
+    "description": "Track multi-month renovations, trips, and one-off initiatives across three currencies without distorting your real ledger cashflow.",
+    "emptyTitle": "No projects yet",
+    "emptyDescription": "Create a project or trip budget to track expenses, planned milestones, and refunds in its settlement currency.",
+    "activeCount": "{{count}} active project(s)",
+    "loadingTitle": "Loading projects",
+    "loadingDescription": "Reading your project budgets and three-currency allocations.",
+    "errorTitle": "Could not load projects",
+    "errorDescription": "Something went wrong while loading projects. Try again.",
+    "createButton": "New project",
+    "editButton": "Edit project",
+    "addPlannedButton": "Add planned item",
+    "assignTxButton": "Assign to project",
+    "openProjectsButton": "Open projects",
+    "showArchived": "Show archived",
+    "statuses": {
+      "planned": "Planned",
+      "active": "Active",
+      "completed": "Completed",
+      "archived": "Archived"
+    },
+    "partKinds": {
+      "expense": "Expense",
+      "refund": "Refund",
+      "planned_expense": "Planned expense",
+      "expected_refund": "Expected refund"
+    },
+    "kpi": {
+      "budget": "Budget",
+      "spent": "Spent",
+      "baseSpent": "Base currency spent",
+      "received": "Received refunds",
+      "planned": "Planned costs",
+      "expected": "Expected refunds",
+      "remaining": "Remaining budget",
+      "estimate": "Projected final cost",
+      "incompleteValue": "Incomplete (missing FX)"
+    },
+    "flags": {
+      "excludedFromTypical": "Excluded from typical monthly spend",
+      "includedInTypical": "Included in typical monthly spend",
+      "linkedAsset": "Linked to an asset"
+    },
+    "provenance": {
+      "trigger": "Where does this number come from?",
+      "period": "Analysis period: {{from}} – {{to}}",
+      "asOf": "Valued as of: {{day}}",
+      "currency": "Project currency: {{currency}}",
+      "version": "Formula version: {{version}}",
+      "sourcesTitle": "Data & FX sources",
+      "assumptionsTitle": "Assumptions",
+      "incompleteTitle": "Incomplete FX data — no silent zeros",
+      "incompleteDescription": "One or more planned foreign-currency items lack a scenario or fixing FX rate: {{missing}}"
+    },
+    "overruns": {
+      "title": "Category limits & overruns",
+      "empty": "No per-category limits configured for this project.",
+      "colCategory": "Category",
+      "colLimit": "Limit",
+      "colSpent": "Net spent",
+      "colStatus": "Status",
+      "overrunBadge": "Over by {{amount}}",
+      "withinLimitBadge": "Within limit"
+    },
+    "topExpenses": {
+      "title": "Largest expense items",
+      "empty": "No actual expenses allocated to this project yet.",
+      "colItem": "Item",
+      "colDate": "Date",
+      "colOriginal": "Original",
+      "colProject": "Project value",
+      "colBase": "Base value",
+      "colFx": "FX source"
+    },
+    "parts": {
+      "title": "Project entries & planned milestones",
+      "empty": "No entries linked or planned yet.",
+      "colKind": "Type",
+      "colLabel": "Description",
+      "colDate": "Date",
+      "colOriginal": "Original",
+      "colProject": "Project value",
+      "colFx": "FX / Scenario",
+      "colActions": "Actions",
+      "removeButton": "Remove",
+      "scenarioTag": "Scenario: {{source}}",
+      "frozenTag": "Frozen: {{source}}",
+      "cachedTag": "Cached fixing: {{source}}",
+      "filterLabel": "Filter project items",
+      "filterAll": "All",
+      "filterLargest": "Largest expenses",
+      "filterPlanned": "Planned"
+    },
+    "documents": {
+      "title": "Project documents",
+      "empty": "No documents attached to this project yet."
+    },
+    "typical": {
+      "title": "Typical monthly spending comparison",
+      "description": "Projects marked as excluded are omitted from typical consumption, forecast baseline, and default FIRE — while historical cashflow, balances, and annual totals stay unchanged.",
+      "withoutExcluded": "Typical spend (without excluded projects)",
+      "withProjects": "Total spend (with all projects)",
+      "delta": "Excluded project spend in period"
+    },
+    "form": {
+      "createTitle": "Create project budget",
+      "editTitle": "Edit project budget",
+      "nameLabel": "Project name",
+      "namePlaceholder": "e.g. Prague trip or Bathroom renovation",
+      "currencyLabel": "Project currency",
+      "budgetLabel": "Total budget ({{currency}})",
+      "statusLabel": "Status",
+      "startsOnLabel": "Start date (optional)",
+      "endsOnLabel": "End date (optional)",
+      "visibilityLabel": "Scope",
+      "visibilityPrivate": "Private",
+      "visibilityShared": "Shared",
+      "excludeTypicalLabel": "Exclude from typical monthly spending",
+      "excludeTypicalHint": "Excludes this project from typical spending averages and forecast baseline without changing historical cashflow or account balances.",
+      "saveButton": "Save project",
+      "saving": "Saving…",
+      "cancelButton": "Cancel",
+      "plannedTitle": "Add planned item or expected refund",
+      "plannedKindLabel": "Entry type",
+      "plannedLabel": "Description",
+      "plannedLabelPlaceholder": "e.g. Hotel balance or flight deposit refund",
+      "plannedDateLabel": "Expected date",
+      "plannedCurrencyLabel": "Currency",
+      "plannedAmountLabel": "Amount",
+      "scenarioFxLabel": "Scenario FX rate to {{currency}} (optional, e.g. 0.04)",
+      "scenarioFxHint": "Applies only to future planned items; never alters historical expenses.",
+      "addPlannedSubmit": "Add planned entry",
+      "quickAssignLabel": "Project (optional)",
+      "quickAssignNone": "No project"
+    },
+    "errors": {
+      "overAllocation": "Allocation exceeds the remaining unallocated amount of the source transaction.",
+      "notFound": "Project or source item was not found in your visible scope.",
+      "revisionConflict": "This project changed in another tab. Refresh and try again.",
+      "invalidAmount": "Enter a valid amount for {{currency}}.",
+      "nameRequired": "Enter a project name.",
+      "quickAssignFailed": "Transaction was saved, but assigning it to the project failed. Assign it from Projects.",
+      "generic": "Action failed. Please try again."
+    },
+    "fxSources": {
+      "identity": "No FX conversion",
+      "scenarioUser": "Custom rate"
+    }
+  }
+}

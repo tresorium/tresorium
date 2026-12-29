@@ -1,0 +1,78 @@
+{
+  "title": "Handy-Posteingangs-Automatisierung",
+  "badge": "Lokal ohne KI · Nur Alias + Token",
+  "summary": "Leite Zahlungshinweise von Android oder iOS direkt in deine Tresorium-Posteingangs-Prüfliste weiter. Eingehende Ereignisse warten auf deine Bestätigung, bevor sie ins Hauptbuch gelangen.",
+  "steps": {
+    "enable_module": {
+      "title": "Prüfen, ob das Posteingangs-Modul aktiv ist",
+      "body": "Stelle unter Einrichtung sicher, dass das Modul Posteingang für den gewünschten Arbeitsbereich eingeschaltet ist."
+    },
+    "create_alias": {
+      "title": "Konto-Alias unter Sicherheit anlegen",
+      "body": "Lege auf der Sicherheitsseite einen kurzen sprechenden Alias (z. B. personal-card) für ein Konto an — dein Telefon übermittelt niemals echte IBANs oder interne IDs."
+    },
+    "create_token": {
+      "title": "Minimal berechtigtes Geräte-Token erstellen",
+      "body": "Erzeuge ein eigenes Personal Access Token, das strikt auf Posteingangs-Schreibzugriffe begrenzt ist, und kopiere es einmalig direkt in deine Automatisierungs-App."
+    },
+    "configure_device": {
+      "title": "HTTP-POST-Anfrage auf dem Smartphone einrichten",
+      "body": "Nutze die Header- und JSON-Vorlagen unten (mit eindeutigem Idempotency-Key je Ereignis) und wähle die Variante deiner Automatisierungs-App."
+    },
+    "test_event": {
+      "title": "Testereignis senden und im Posteingang freigeben",
+      "body": "Sende eine kleine Testmeldung, öffne den Posteingang in Tresorium und gib sie frei oder verwirf sie — Wiederholungen mit demselben Idempotency-Key werden sicher dedupliziert."
+    }
+  },
+  "copyBoxes": {
+    "inbox_json_template": {
+      "label": "JSON-Payload-Vorlage (ohne Geheimnisse)",
+      "hint": "Negative kleinste Währungseinheiten stehen für Ausgaben (z. B. -4299 = -42,99). Ersetze accountAlias durch den unter Sicherheit angelegten Alias."
+    },
+    "inbox_headers_template": {
+      "label": "HTTP-Header-Vorlage",
+      "hint": "Ersetze <device-inbox-token> ausschließlich in deiner Smartphone-App durch dein PAT — füge aktive Tokens niemals in Notizen oder Chats ein."
+    }
+  },
+  "variants": {
+    "macrodroid": {
+      "label": "MacroDroid (Android)",
+      "body": "Auslöser: Benachrichtigung deiner Banking-App empfangen. Aktion: HTTP-Anfrage (POST) mit application/json, Authorization-Bearer-Header und einem Idempotency-Key aus Zeitstempel + Betrag."
+    },
+    "tasker": {
+      "label": "Tasker (Android)",
+      "body": "Profil: Ereignis → UI → Benachrichtigung (Banking-App). Task: HTTP-POST-Anfrage mit dem JSON-Body oben und lokalen Variablen für Betrag und Händler."
+    },
+    "apple_shortcuts": {
+      "label": "Apple Shortcuts (iOS)",
+      "body": "Automation: Apple-Pay-Transaktion (Wallet). Aktion: Inhalte von URL abrufen per POST, Authorization- und Idempotency-Key-Header setzen sowie Betrag und Händler übergeben."
+    },
+    "custom": {
+      "label": "Eigenes Skript / Webhook",
+      "body": "Sende einen HTTPS-POST an /api/v1/inbox deiner Tresorium-Instanz mit eindeutigem Idempotency-Key-Header, damit erneute Zustellversuche keine Duplikate erzeugen."
+    }
+  },
+  "conditionalWarnings": {
+    "no_sensitive_payload": {
+      "title": "Niemals vollständige Kartennummern oder SMS-Codes senden",
+      "body": "Übertrage im JSON-Body ausschließlich Betrag, Währung, Zeitstempel, Händler und Alias. Kartennummern (PAN), CVV/CVC und Einmalcodes sind strikt verboten."
+    },
+    "no_aliases": {
+      "title": "Noch keine Konto-Aliase eingerichtet",
+      "body": "Du hast unter Sicherheit noch keinen Posteingangs-Alias angelegt. Erstelle mindestens einen Alias, bevor du Ereignisse vom Telefon sendest."
+    }
+  },
+  "caveat": "Jedes Posteingangs-Ereignis landet zuerst in der Prüfliste — Tresorium bucht externe Benachrichtigungen niemals ohne deine Freigabe oder eine ausdrückliche Regel.",
+  "primaryCtaLabel": "Zu den Aliasen unter Sicherheit",
+  "keywords": [
+    "posteingang",
+    "macrodroid",
+    "tasker",
+    "apple shortcuts",
+    "shortcuts",
+    "alias",
+    "handy",
+    "automatisierung",
+    "token"
+  ]
+}

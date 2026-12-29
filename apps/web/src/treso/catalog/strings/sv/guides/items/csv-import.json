@@ -1,0 +1,56 @@
+{
+  "title": "Trygg CSV-import av kontoutdrag",
+  "badge": "Lokalt utan AI · Förhandsgranskning före sparning",
+  "summary": "Importera banktransaktioner utan risk för dubbletter. Tresorium bygger först en komplett förhandsgranskning, kontrollerar datum och belopp och lyfter fram konflikter innan något hamnar i huvudboken.",
+  "steps": {
+    "select_file": {
+      "title": "Välj målkonto och CSV-fil",
+      "body": "Välj ett exakt konto i rätt omfång (Mitt eller Vårt) och ladda upp det CSV-utdrag du exporterat från banken (UTF-8 eller Windows-1250)."
+    },
+    "mapping": {
+      "title": "Kontrollera kolumnmappning och avgränsare",
+      "body": "Säkerställ att kolumnerna för datum, belopp, valuta och mottagare stämmer med filens struktur. Se det minimala exemplet nedan."
+    },
+    "preview": {
+      "title": "Kör förhandsgranskningen",
+      "body": "Klicka på Förhandsgranska — ingenting skrivs till huvudboken ännu. Granska nya rader, möjliga dubbletter och eventuella rader med formatfel."
+    },
+    "conflicts": {
+      "title": "Lös konflikter och ogiltiga rader",
+      "body": "Välj Hoppa över eller Importera ändå för varje flaggad dubblett. Rätta felaktiga datum eller belopp i filen eller låt ogiltiga rader förbli utelämnade."
+    },
+    "verify": {
+      "title": "Bekräfta importen och stäm av saldot",
+      "body": "Jämför det nya saldot med ditt bankutdrag efter sparning. Saknas tidigare historik anger du ett ingående saldo i vyn Konton."
+    }
+  },
+  "copyBoxes": {
+    "csv_sample": {
+      "label": "Minimalt CSV-exempelformat",
+      "hint": "Använd den här kolumnraden om du förbereder ett eget kalkylblad före uppladdning.",
+      "content": "date,amount,currency,payee,title\n2026-12-10,-42.50,PLN,Bageri,Bröd\n2026-12-11,4500.00,PLN,Arbetsgivare,Lön"
+    }
+  },
+  "conditionalWarnings": {
+    "conflicts": {
+      "title": "Möjliga dubbletter hittades i förhandsgranskningen",
+      "body": "Vissa rader matchar transaktioner som redan finns i huvudboken. Granska konflikterna innan du sparar så att utgifter inte dubbelräknas."
+    },
+    "invalid_rows": {
+      "title": "Vissa rader innehåller formatfel",
+      "body": "Kontrollera decimaltecken, datumformat (YYYY-MM-DD) och valutor på markerade rader — ogiltiga poster importeras aldrig i smyg."
+    }
+  },
+  "caveat": "CSV-import ändrar aldrig befintliga transaktioner utan ditt godkännande och skriver alltid enbart i det valda kontots omfång.",
+  "primaryCtaLabel": "Gå till förhandsgranskning av import",
+  "keywords": [
+    "csv",
+    "import",
+    "kontoutdrag",
+    "bank",
+    "dubbletter",
+    "konflikter",
+    "mappning",
+    "kolumner"
+  ]
+}

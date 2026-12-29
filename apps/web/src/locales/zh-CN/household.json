@@ -1,0 +1,232 @@
+{
+  "household": {
+    "title": "家庭与工作区",
+    "subtitle": "切换工作区、创建共享家庭金库、通过 48 小时一次性链接邀请已验证成员，并以即时纪元失效机制管理角色权限。",
+    "errorTitle": "无法加载家庭工作区",
+    "errorDescription": "服务器未返回您的工作区成员信息，请重试。",
+    "kinds": {
+      "personal": "个人",
+      "household": "家庭",
+      "business": "企业"
+    },
+    "roles": {
+      "owner": "所有者",
+      "member": "成员",
+      "viewer": "只读成员"
+    },
+    "disabledNotice": {
+      "title": "家庭模块已禁用",
+      "description": "请在工作区设置中启用“家庭”模块以邀请成员或管理角色。切换工作区、接受邀请、导出数据及主动退出始终保持可用。",
+      "openSetup": "打开工作区设置"
+    },
+    "workspaces": {
+      "title": "您的工作区",
+      "description": "切换时会立即清空内存中的财务视图，并严格在目标工作区内重新加载。",
+      "createButton": "新建家庭",
+      "current": "当前",
+      "switch": "切换",
+      "switching": "切换中…",
+      "isolationHint": "每个工作区均强制执行独立的 PostgreSQL 行级隔离。私有记录严格归属于其所有者。"
+    },
+    "createDialog": {
+      "title": "创建家庭工作区",
+      "description": "个人工作区始终仅限单一所有者私密使用。请创建专属家庭工作区，在共享与私有双范围下协作。",
+      "nameLabel": "家庭名称",
+      "namePlaceholder": "例如：家庭财富金库",
+      "currencyLabel": "基准货币",
+      "countryLabel": "国家/地区",
+      "timezoneLabel": "时区",
+      "nameRequired": "请输入家庭名称（1–120 个字符）。",
+      "submit": "创建并切换",
+      "submitting": "创建中…",
+      "createdToast": "已创建并切换至家庭工作区“{{name}}”。"
+    },
+    "accept": {
+      "title": "接受邀请",
+      "description": "粘贴发送至您已验证邮箱的家庭邀请链接或令牌。",
+      "tokenLabel": "邀请链接或令牌",
+      "tokenPlaceholder": "粘贴链接或 trs_inv_…",
+      "submit": "接受邀请",
+      "submitting": "处理中…",
+      "securityNote": "邀请 48 小时后过期、严格限用一次，且要求登录账号的已验证邮箱与受邀邮箱完全一致。",
+      "joinedToast": "已以“{{role}}”身份加入 {{workspace}}。"
+    },
+    "members": {
+      "title": "工作区成员",
+      "description": "角色变更与移除操作会立即在所有会话、PAT 令牌和后台任务中生效。",
+      "count": "活跃 {{count}} 人",
+      "youBadge": "您",
+      "joinedOn": "加入于 {{date}}",
+      "roleSelectAria": "更改 {{member}} 的角色",
+      "remove": "移除",
+      "roleUpdatedToast": "成员角色已更新，访问纪元已递增。",
+      "memberRemovedToast": "成员已移除，工作区访问权限已撤销。",
+      "privateDataGuarantee": "移除或降级成员绝不会删除其私有记录，也不会将其私有数据或私有加密密钥移交给任何所有者。"
+    },
+    "invites": {
+      "title": "邀请管理",
+      "description": "仅工作区所有者可签发邀请。数据库仅保存 SHA-256 哈希；请手动复制并发送邀请链接。",
+      "personalOnlyTitle": "个人工作区无法邀请成员",
+      "personalOnlyDescription": "请创建或切换至家庭工作区，以在共享与私有双范围下邀请伴侣或家人。",
+      "emailLabel": "受邀人邮箱",
+      "emailPlaceholder": "partner@example.com",
+      "roleLabel": "角色",
+      "createButton": "生成邀请链接",
+      "creating": "生成中…",
+      "generatedTitle": "已为 {{email}} 生成一次性邀请链接",
+      "shownOnceHint": "请复制并手动发送此链接。为保障安全，完整链接仅展示一次，48 小时后失效。",
+      "linkInputAria": "已生成的邀请链接",
+      "copyLink": "复制链接",
+      "copied": "已复制",
+      "expiresAt": "过期于 {{time}}",
+      "listTitle": "邀请记录",
+      "empty": "此工作区尚未发出任何邀请。",
+      "revoke": "撤销",
+      "statuses": {
+        "pending": "待接受",
+        "accepted": "已接受",
+        "revoked": "已撤销",
+        "expired": "已过期"
+      },
+      "headerInviteCta": "Invite household member"
+    },
+    "removeDialog": {
+      "title": "移除工作区成员",
+      "description": "确定立即撤销 {{member}} 对此工作区的访问权限吗？其当前访问纪元、工作区令牌、待处理邀请及排队任务将立刻中止。",
+      "privacyNote": "其私有账户、私有交易及私有范围 DEK 将保持完整，其他成员绝无法访问。",
+      "confirm": "移除成员"
+    },
+    "leave": {
+      "button": "退出工作区"
+    },
+    "leaveDialog": {
+      "title": "退出此工作区",
+      "description": "在退出 {{workspace}} 前，您可以下载包含全部共享记录与您个人私有记录的完整便携式 ZIP 导出包。",
+      "exportTitle": "建议先导出您的数据",
+      "exportDescription": "在成员资格失效前，下载您的 UTF-8 CSV、无损 JSON 与 SHA-256 清单归档包。",
+      "exportButton": "下载导出包 (.zip)",
+      "exporting": "正在准备归档…",
+      "openExportPage": "打开完整导出页",
+      "exportSuccess": "已下载 {{filename}} ({{size}})。",
+      "exportError": "无法下载归档，您可以重试或打开完整导出页。",
+      "soleOwnerWarning": "您是此工作区的最后一位活跃所有者，请先将另一位成员提升为所有者后再退出。",
+      "confirm": "退出工作区",
+      "leaving": "退出中…",
+      "leftToast": "您已退出该工作区，并切回默认工作区。"
+    },
+    "errors": {
+      "personalWorkspaceForbidden": "个人工作区不能邀请其他成员，请改为创建家庭工作区。",
+      "moduleDisabled": "邀请成员或更改角色前，请先在工作区设置中启用“家庭”模块。",
+      "forbidden": "您无权执行此操作。",
+      "lastOwnerRequired": "每个工作区必须至少保留一名活跃所有者，请先提升另一位所有者。",
+      "alreadyMember": "您已是该工作区的活跃成员。角色变更需由所有者在成员列表中操作。",
+      "emailNotVerified": "接受邀请前，请先验证您的电子邮箱。",
+      "emailMismatch": "此邀请是签发给其他邮箱地址的。",
+      "inviteExpired": "该邀请已过期（48 小时有效期）。",
+      "inviteRevoked": "该邀请已被撤销。",
+      "inviteAlreadyUsed": "该邀请已被接受。",
+      "invalidInvite": "无效的邀请令牌或链接。",
+      "invalidEmail": "请输入有效的受邀人邮箱地址。",
+      "memberLimitReached": "工作区成员人数已达上限。",
+      "generic": "操作失败，请核对信息后重试。"
+    },
+    "privacy": {
+      "title": "How family privacy works",
+      "technicalDetails": "Technical security details",
+      "technicalBody": "Each workspace enforces independent PostgreSQL row-level security (RLS) with per-user private encryption keys (DEK) and immediate epoch invalidation on role changes."
+    },
+    "roleConfirmDialog": {
+      "title": "Confirm role change",
+      "description": "Change {{member}}'s role to {{role}}? Owners can manage invitations, shared settings, and member roles.",
+      "confirm": "Update role"
+    }
+  },
+  "settlements": {
+    "title": "单笔消费结算",
+    "subtitle": "仅向家庭成员共享单笔私有消费的极简快照（标签、日期、金额、隔离 ID），绝不泄露同账户其他交易、私有余额或原始 ID，且绝不在余额或现金流中重复计入。",
+    "isolationBadge": "独立视图 · 零余额影响",
+    "refresh": "刷新",
+    "errorTitle": "无法加载结算记录",
+    "errorDescription": "服务器未返回共享结算快照，请重试。",
+    "disabledNotice": {
+      "title": "家庭模块已禁用",
+      "description": "请在工作区设置中启用“家庭”模块以共享新条目或重新发布变更。查看和撤销既有共享快照始终可用。",
+      "openSetup": "打开工作区设置"
+    },
+    "shareForm": {
+      "title": "共享一笔私有消费",
+      "description": "选择一笔私有交易，在发布前预览精确的 4 字段共享投影。",
+      "transactionLabel": "私有交易",
+      "transactionPlaceholder": "选择一笔私有消费…",
+      "noPrivateTransactions": "暂无可共享的未分享私有交易",
+      "labelOverride": "共享标签（可选）",
+      "labelPlaceholder": "默认使用交易对方与标题",
+      "receiptLabel": "附带收据副本",
+      "receiptOffBadge": "默认关闭",
+      "receiptUnavailableHint": "收据附件共享默认关闭，将在启用加密文档存储 (M2-12) 后解锁。",
+      "privacyGuarantee": "源记录映射严格留在您的私有范围内；其他成员绝无法看到相邻交易或账户余额。",
+      "personalLoanShareHint": "私人借贷或共同消费中已确认的份额也可从“私人借贷”页选择性发布，绝不泄露本地代称或私有结算历史。",
+      "previewButton": "预览快照",
+      "previewing": "正在生成预览…",
+      "selectRequired": "请先选择一笔私有交易以预览。",
+      "publishedToast": "共享结算快照已使用隔离 ID 发布。"
+    },
+    "previewDialog": {
+      "title": "预览极简共享快照",
+      "description": "家庭成员仅能看到下方 4 个字段 — 绝不会看到您私有账户中的其他任何信息。",
+      "fieldLabel": "标签",
+      "fieldDay": "日期",
+      "fieldAmount": "金额",
+      "fieldId": "快照 ID",
+      "newIdAssigned": "发布时分配全新隔离 UUID",
+      "receiptOffNote": "收据附件共享已关闭（在 M2-12 前默认关闭）。",
+      "noAutoSyncNote": "修改原始私有交易不会自动同步至此快照；如需更新请手动重新发布。",
+      "downloadedCopyCaveat": "您可随时撤销此快照，但对方已下载或另存的副本无法撤回。",
+      "confirmPublish": "发布快照",
+      "publishing": "发布中…"
+    },
+    "republishDialog": {
+      "title": "预览更新后的共享快照",
+      "description": "发布更新前，请复核家庭成员将看到的精确 4 个字段。除非在此修改，否则您自定义的脱敏标签将被保留。",
+      "labelInputLabel": "共享标签",
+      "keepCurrentLabel": "保留当前共享标签",
+      "labelRequired": "重新发布前请输入共享标签（1–240 个字符）。",
+      "customLabelPreservedNote": "显式设置的自定义标签将保持脱敏状态，除非您主动更改，否则绝不会被私有交易对方或标题覆盖。",
+      "confirmRepublish": "确认并重新发布"
+    },
+    "list": {
+      "title": "共享结算快照",
+      "description": "独立于账户、预算和现金流报表存放的极简家庭结算记录。",
+      "count": "已共享 {{count}} 项",
+      "emptyTitle": "暂无共享结算",
+      "emptyDescription": "在上方共享一笔私有消费以分摊家庭支出，同时不暴露您私有账本的其余内容。",
+      "sharedByYou": "由您共享",
+      "outdatedBadge": "原交易已编辑",
+      "sourceVoidedBadge": "原交易已作废",
+      "snapshotId": "ID {{id}}…",
+      "republish": "重新发布",
+      "republishing": "重新发布中…",
+      "republishedToast": "已根据您的私有交易更新共享快照。",
+      "revoke": "撤销"
+    },
+    "revokeDialog": {
+      "title": "撤销共享结算",
+      "description": "确定删除共享快照“{{label}}”、立即失效其分享链接并排队清理共享副本吗？",
+      "downloadedCopyCaveat": "撤销后，共享副本与链接将立即返回 404。接收方此前已下载或保存的副本无法撤回。",
+      "confirm": "撤销快照",
+      "revoking": "撤销中…",
+      "revokedToast": "共享快照已撤销，分享链接已失效。"
+    },
+    "errors": {
+      "moduleDisabled": "共享或重新发布结算前，请先在工作区设置中启用“家庭”模块。",
+      "receiptNotAvailable": "启用加密文档存储 (M2-12) 前，暂不支持共享收据附件。",
+      "alreadyShared": "该私有交易已共享，请直接重新发布或撤销现有快照。",
+      "privateRequired": "仅私有交易可作为结算快照共享。",
+      "transactionVoided": "已作废的交易不可共享或重新发布。",
+      "forbidden": "仅发布此快照的成员可修改或撤销。",
+      "notFound": "该共享结算快照不存在或已被撤销。",
+      "generic": "结算操作失败，请重试。",
+      "previewStale": "自生成此预览以来，源交易已发生变更。预览已刷新——请在发布前核对更新后的金额、日期和标签。"
+    }
+  }
+}

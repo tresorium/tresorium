@@ -1,0 +1,39 @@
+{
+  "title": "MetalpriceAPI (ädelmetaller)",
+  "badge": "NBP-guld gratis · Valfri nyckel",
+  "summary": "NBP-guldfixing i PLN/g fungerar helt gratis utan API-nyckel. Lägg till MetalpriceAPI om du vill ha automatiska kurser för silver, platina, palladium eller guld i USD/EUR per troy ounce.",
+  "steps": {
+    "check_free_nbp": {
+      "title": "Kontrollera om kostnadsfri NBP-guldfixing räcker",
+      "body": "Om du bara följer fysiskt guld värderat i PLN fungerar det officiella NBP-flödet redan utan något externt konto."
+    },
+    "copy_key": {
+      "title": "Skapa ett MetalpriceAPI-konto och kopiera nyckeln",
+      "body": "Logga in på MetalpriceAPI och kopiera din API-nyckel från huvudpanelen."
+    },
+    "test_units": {
+      "title": "Testa anslutningen och kontrollera viktenheter",
+      "body": "Klistra in nyckeln i Tresorium, testa anslutningen och dubbelkolla troy ounces (t oz) mot gram (PLN/g)."
+    }
+  },
+  "copyBoxes": {
+    "metalpriceapi_checklist": {
+      "label": "Prisenheter för ädelmetaller",
+      "content": "• NBP-guld (gratis): PLN per 1 gram\n• MetalpriceAPI: USD / EUR per troy ounce (31,1035 g)\n• Manuella priser och CSV fungerar alltid utan nyckel"
+    }
+  },
+  "externalLinks": {
+    "signup": "Öppna registrering hos MetalpriceAPI"
+  },
+  "caveat": "Gratisplanen hos MetalpriceAPI har en månatlig anropskvot — uppdatera bara kurser när du behöver en färsk värdering.",
+  "primaryCtaLabel": "Gå till MetalpriceAPI-formuläret",
+  "keywords": [
+    "metalpriceapi",
+    "ädelmetaller",
+    "guld",
+    "silver",
+    "platina",
+    "uns",
+    "nbp"
+  ]
+}

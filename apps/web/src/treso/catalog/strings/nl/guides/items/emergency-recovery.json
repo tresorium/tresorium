@@ -1,0 +1,58 @@
+{
+  "title": "Noodkluis & offline herstel met age",
+  "badge": "Offline .zip.age-versleuteling · Nul wachtwoorden",
+  "summary": "Bereid een versleuteld overzicht met essentiële instructies voor naasten voor met publieke-sleutelversleuteling via age, volledig offline te ontsleutelen zonder Tresorium-servers.",
+  "steps": {
+    "add_instructions": {
+      "title": "Noteer rekeningen, contacten en vindplaatsen (geen wachtwoorden!)",
+      "body": "Vermeld bij welke banken, verzekeraars en adviseurs je vermogen staat en waar papieren documenten liggen — zonder ooit wachtwoorden of PIN's op te schrijven."
+    },
+    "recipient_keygen": {
+      "title": "Vertrouwde ontvanger genereert een age-sleutelpaar",
+      "body": "Voer age-keygen offline uit om een sleutelpaar aan te maken. Bewaar het privésleutelbestand strikt buiten Tresorium (bijvoorbeeld in een fysieke kluis)."
+    },
+    "verify_public_key": {
+      "title": "Plak alleen de publieke sleutel (age1…) in Tresorium",
+      "body": "Voeg uitsluitend de publieke sleutel beginnend met age1… toe aan de ontvangers van je Noodkluis — plak nooit de privésleutel."
+    },
+    "export_bundle": {
+      "title": "Exporteer het versleutelde .zip.age-pakket",
+      "body": "Bevestig herauthenticatie, download het versleutelde .zip.age-archief en geef het aan je vertrouwenspersoon of bewaar het offline."
+    },
+    "offline_drill": {
+      "title": "Voer een offline ontsleutelingsoefening uit",
+      "body": "Test elke 6–12 maanden het ontsleutelen van het pakket met onderstaande opdracht, zodat je zeker weet dat herstel in een noodsituatie soepel werkt."
+    }
+  },
+  "copyBoxes": {
+    "age_keygen_cmd": {
+      "label": "Genereer een age-sleutelpaar (lokaal uitvoeren)",
+      "hint": "Bewaar emergency-recipient.key veilig offline. Plak alleen de getoonde publieke sleutel (age1…) in Tresorium."
+    },
+    "age_decrypt_cmd": {
+      "label": "Ontsleutel het herstelpakket offline",
+      "hint": "Werkt volledig offline zonder enige afhankelijkheid van Tresorium-servers."
+    }
+  },
+  "conditionalWarnings": {
+    "never_store_secrets": {
+      "title": "Sla hier NOOIT privésleutels, PIN's of crypto-seedphrases op",
+      "body": "De Noodkluis is een routekaart met instructies (wat er is en wie te benaderen), geen wachtwoordmanager. Zet er nooit privésleutels van age, bankwachtwoorden, CVV-codes of herstelzinnen van 12/24 woorden in."
+    }
+  },
+  "externalLinks": {
+    "age_docs": "Officiële documentatie van age-versleuteling"
+  },
+  "caveat": "Door je instructies elke 6–12 maanden na te lopen en één keer het ontsleutelen te oefenen, weet je zeker dat je herstelpakket werkt wanneer het erop aankomt.",
+  "primaryCtaLabel": "Naar export van noodpakket",
+  "keywords": [
+    "noodkluis",
+    "kluis",
+    "age",
+    "age-keygen",
+    "ontsleutelen",
+    "herstel",
+    "offline",
+    "back-up"
+  ]
+}

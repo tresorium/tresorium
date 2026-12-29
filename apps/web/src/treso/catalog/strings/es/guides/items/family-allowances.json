@@ -1,0 +1,51 @@
+{
+  "title": "Pagas familiares y huchas infantiles",
+  "badge": "Gestionado por tutores · Sin cuentas infantiles",
+  "summary": "Configura pagas periódicas, reparto porcentual por huchas (gastar, ahorrar, compartir) y un historial transparente sin crear cuentas de acceso para menores.",
+  "steps": {
+    "create_program": {
+      "title": "Crea un programa de pagas",
+      "body": "Introduce el nombre del menor, la divisa y el ámbito. Los tutores gestionan el registro juntos desde una vista clara."
+    },
+    "cadence_amount": {
+      "title": "Define la frecuencia y el importe periódico",
+      "body": "Elige abonos semanales o mensuales y una cantidad fija para que aprender a presupuestar sea predecible."
+    },
+    "jar_split": {
+      "title": "Configura los porcentajes de las huchas (total 100 %)",
+      "body": "Reparte cada paga entre huchas como gasto, meta de ahorro y compartir. Los porcentajes deben sumar exactamente el 100 %."
+    },
+    "record_entry": {
+      "title": "Registra abonos, compras o traspasos",
+      "body": "Cada paga, compra o traspaso entre huchas queda anotado en la pestaña Historial con una trazabilidad clara."
+    },
+    "guardians": {
+      "title": "Revisa los permisos de los tutores",
+      "body": "Abre la pestaña Tutores para comprobar qué miembros del hogar pueden registrar movimientos y quién tiene solo lectura."
+    }
+  },
+  "copyBoxes": {
+    "jar_split_template": {
+      "label": "Reparto clásico en 3 huchas (60 / 30 / 10)",
+      "hint": "Un punto de partida sencillo — ajusta los porcentajes a la edad de tu hijo o hija.",
+      "content": "Hucha Gastar: 60 %\nAhorro / gran meta: 30 %\nCompartir / regalos: 10 %"
+    }
+  },
+  "conditionalWarnings": {
+    "guardian_managed_only": {
+      "title": "Gestionado únicamente por tutores",
+      "body": "Los menores no reciben credenciales propias ni acceso a cuentas de adultos — revisad juntos las huchas en el dispositivo de un tutor."
+    }
+  },
+  "caveat": "Las huchas de pagas funcionan como un libro familiar independiente y nunca alteran el saldo real de tus cuentas bancarias salvo que registres un movimiento aparte.",
+  "primaryCtaLabel": "Ir a las huchas de pagas",
+  "keywords": [
+    "pagas",
+    "huchas",
+    "niños",
+    "familia",
+    "tutores",
+    "historial",
+    "reparto"
+  ]
+}

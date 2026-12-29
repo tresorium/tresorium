@@ -1,0 +1,56 @@
+{
+  "title": "Biztonságos CSV-kivonat importálása",
+  "badge": "Helyi, AI nélkül · Előnézet mentés előtt",
+  "summary": "Importálj banki tranzakciókat duplikálási kockázat nélkül. A Tresorium először teljes előnézetet készít, ellenőrzi a dátumokat és összegeket, és jelzi az ütközéseket, mielőtt bármi bekerülne a főkönyvedbe.",
+  "steps": {
+    "select_file": {
+      "title": "Válaszd ki a célszámlát és a CSV-fájlt",
+      "body": "Jelölj ki pontosan egy számlát a választott hatókörben (Saját vagy Közös), és töltsd fel a bankodtól exportált CSV-kivonatot (UTF-8 vagy Windows-1250)."
+    },
+    "mapping": {
+      "title": "Ellenőrizd az oszlop-hozzárendelést és az elválasztót",
+      "body": "Győződj meg róla, hogy a dátum, összeg, pénznem és partner oszlopai egyeznek a kivonatod felépítésével. Lásd alább a minimális mintaszerkezetet."
+    },
+    "preview": {
+      "title": "Futtasd az import előnézetét",
+      "body": "Kattints az Előnézet gombra — ekkor még semmi nem kerül a főkönyvbe. Nézd át az új sorokat, a lehetséges duplikátumokat és az esetleges formátumhibás sorokat."
+    },
+    "conflicts": {
+      "title": "Oldd fel az ütközéseket és az érvénytelen sorokat",
+      "body": "Minden megjelölt duplikátumnál válaszd a Kihagyás vagy az Importálás mindenképp lehetőséget. Javítsd a hibás dátumokat vagy összegeket a fájlodban, vagy hagyd ki az érvénytelen sorokat."
+    },
+    "verify": {
+      "title": "Véglegesítsd a köteget és ellenőrizd az egyenleget",
+      "body": "Mentés után hasonlítsd össze a kapott egyenleget a bankkivonatoddal. Ha a korábbi előzmény hiányzik, állíts be nyitó egyenleget a Számlák képernyőn."
+    }
+  },
+  "copyBoxes": {
+    "csv_sample": {
+      "label": "Minimális minta CSV-felépítés",
+      "hint": "Használd ezt a fejlécszerkezetet, ha saját táblázatot készítesz elő feltöltés előtt.",
+      "content": "date,amount,currency,payee,title\n2026-12-10,-42.50,PLN,Pékség,Kenyér\n2026-12-11,4500.00,PLN,Munkáltató,Fizetés"
+    }
+  },
+  "conditionalWarnings": {
+    "conflicts": {
+      "title": "Lehetséges duplikátumok találhatók az előnézetben",
+      "body": "Néhány sor egyezik a főkönyvedben már szereplő tranzakciókkal. Véglegesítés előtt nézd át az ütközéseket, hogy a kiadások ne számolódjanak duplán."
+    },
+    "invalid_rows": {
+      "title": "Néhány sor formátumhibát tartalmaz",
+      "body": "Ellenőrizd a tizedeselválasztókat, az ÉÉÉÉ-HH-NN dátumokat és a pénznemeket a kiemelt sorokban — az érvénytelen rekordok soha nem importálódnak csendben."
+    }
+  },
+  "caveat": "A CSV-import soha nem módosítja a meglévő tranzakciókat a jóváhagyásod nélkül, és mindig szigorúan a kiválasztott számla hatókörébe ír.",
+  "primaryCtaLabel": "Ugrás az import előnézetéhez",
+  "keywords": [
+    "csv",
+    "import",
+    "kivonat",
+    "bank",
+    "duplikátumok",
+    "ütközések",
+    "hozzárendelés",
+    "oszlopok"
+  ]
+}

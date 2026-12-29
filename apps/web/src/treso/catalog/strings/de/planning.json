@@ -1,0 +1,226 @@
+{
+  "budgets-goals-guide": {
+    "title": "Ruhige Budgets & Notgroschen",
+    "body": "Verfolge monatliche Obergrenzen für deine 3–5 wichtigsten Kategorien und kombiniere sie mit einem Notgroschen-Ziel für stetigen monatlichen Fortschritt.",
+    "actionLabel": "Ziele öffnen",
+    "keywords": [
+      "budget",
+      "ziel",
+      "notgroschen",
+      "sparen"
+    ]
+  },
+  "budgets-rollover-alerts": {
+    "title": "Monatsbudgets, Übertrag & ruhige Schwellenwarnungen",
+    "body": "Lege Limits für die 3–5 wichtigsten Kategorien fest. Aktiviere den Übertrag (Rollover), um ungenutzte Beträge in den Folgemonat mitzunehmen, und wähle eigene Warnschwellen (z. B. 80 % und 100 %).",
+    "actionLabel": "Kategorien verwalten",
+    "keywords": [
+      "budgets",
+      "übertrag",
+      "rollover",
+      "limit",
+      "warnungen",
+      "schwellen"
+    ]
+  },
+  "budgets-over-limit-signal": {
+    "title": "Ein oder mehrere Budgets haben 100 % erreicht",
+    "body": "Prüfe, welche Buchungen das Limit überschritten haben, oder ob eine einmalige Projektausgabe aus den typischen Monatsausgaben ausgeklammert werden sollte.",
+    "actionLabel": "Buchungen prüfen",
+    "keywords": [
+      "budget",
+      "über limit",
+      "warnung",
+      "überschreitung"
+    ]
+  },
+  "goals-envelope-vs-account": {
+    "title": "Virtuelle Umschläge vs. eigene Sparkonten",
+    "body": "Nutze ein Umschlag-Ziel, um einen Teil eines bestehenden Kontos gedanklich zu reservieren, ohne ein neues Bankkonto zu eröffnen — oder verknüpfe ein eigenes Sparkonto für automatischen Saldenabgleich.",
+    "actionLabel": "Konten prüfen",
+    "keywords": [
+      "ziele",
+      "umschlag",
+      "sparkonto",
+      "sparen",
+      "notgroschen"
+    ]
+  },
+  "goals-balance-unknown-signal": {
+    "title": "Zielfortschritt braucht einen bekannten Anfangssaldo",
+    "body": "Mindestens ein verknüpftes Konto hat noch keinen Anfangssaldo. Ergänze ihn unter Konten, damit Zielfortschritt und voraussichtliches Zieldatum exakt berechnet werden.",
+    "actionLabel": "Konten öffnen",
+    "keywords": [
+      "ziele",
+      "anfangssaldo",
+      "unbekannt",
+      "konten"
+    ]
+  },
+  "subscriptions-recurring-audit": {
+    "title": "Wiederkehrende Abbuchungen pro Zahlungskarte prüfen",
+    "body": "Verwalte monatliche und jährliche Abos direkt mit der jeweiligen Karte. Tresorium erkennt wiederkehrende Buchungsmuster außerdem automatisch, damit nichts unter dem Radar durchrutscht.",
+    "actionLabel": "Zahlarten verwalten",
+    "keywords": [
+      "abos",
+      "wiederkehrend",
+      "karten",
+      "prüfung",
+      "monatlich",
+      "jährlich"
+    ]
+  },
+  "subscriptions-upcoming-signal": {
+    "title": "Anstehende Abo-Verlängerungen erkannt",
+    "body": "Prüfe Verlängerungen der nächsten 1, 7 oder 30 Tage, um nicht mehr genutzte Tarife rechtzeitig vor der nächsten Abbuchung zu pausieren oder zu kündigen.",
+    "keywords": [
+      "abos",
+      "verlängerung",
+      "anstehend",
+      "hinweis"
+    ]
+  },
+  "methods-last4-safety": {
+    "title": "Nur die letzten 4 Ziffern & Verlust-Auswirkungsprüfung",
+    "body": "Speichere ausschließlich Bezeichnung, die letzten 4 Ziffern und den Ablaufmonat — vollständige Kartennummern (PAN), CVV und PIN werden strikt blockiert. Mit der Auswirkungsprüfung siehst du bei Kartenverlust sofort alle betroffenen Abos.",
+    "actionLabel": "Abos öffnen",
+    "keywords": [
+      "zahlarten",
+      "karten",
+      "letzte 4 ziffern",
+      "ablauf",
+      "verlust",
+      "pan"
+    ]
+  },
+  "methods-expired-card-signal": {
+    "title": "Eine aktive Zahlungskarte ist abgelaufen",
+    "body": "Prüfe verknüpfte Abos und aktualisiere deren Zahlart, damit wiederkehrende Abbuchungen nicht unerwartet fehlschlagen.",
+    "actionLabel": "Abos prüfen",
+    "keywords": [
+      "karte",
+      "abgelaufen",
+      "zahlart",
+      "abos"
+    ]
+  },
+  "forecast-horizon-whatif": {
+    "title": "Cashflow-Prognose & temporäre Was-wäre-wenn-Szenarien",
+    "body": "Die Prognose kombiniert deinen Startsaldo, geplante Buchungen, Abos, Kredite und historische variable Ausgaben über 1–12 Monate. Was-wäre-wenn-Anpassungen bleiben rein im Arbeitsspeicher und verändern niemals dein Hauptbuch.",
+    "keywords": [
+      "prognose",
+      "cashflow",
+      "was-wäre-wenn",
+      "horizont",
+      "szenario"
+    ]
+  },
+  "forecast-insufficient-history-signal": {
+    "title": "Mindestens einen vollen Monat Historie für variable Ausgaben ergänzen",
+    "body": "Ohne einen vollständigen Kalendermonat gebuchter Transaktionen stehen variable Ausgaben standardmäßig auf null. Importiere einen aktuellen CSV-Auszug für eine realistische Ausgangsbasis.",
+    "actionLabel": "CSV-Import-Anleitung",
+    "keywords": [
+      "prognose",
+      "historie",
+      "basis",
+      "csv",
+      "import"
+    ]
+  },
+  "projects-envelope-exclude-typical": {
+    "title": "Renovierungen & Reisen von Monatsbudgets trennen",
+    "body": "Bündele tatsächliche Buchungen, Erstattungen und geplante Kosten in einem Projektumschlag. Aktiviere „Aus typischen Ausgaben ausschließen“, damit große Einmalprojekte deine normalen Monatsdurchschnitte nicht verzerren.",
+    "keywords": [
+      "projekte",
+      "renovierung",
+      "reise",
+      "typische ausgaben",
+      "umschlag"
+    ]
+  },
+  "projects-incomplete-signal": {
+    "title": "Projektsummen benötigen fehlende Wechselkurse",
+    "body": "Mindestens ein Fremdwährungsposten in diesem Projekt hat keinen Wechselkurs für sein Datum. Aktualisiere kostenlose FX-Kurse oder trage einen manuellen Kurs ein, damit alle Summen vollständig berechnet werden.",
+    "actionLabel": "Bewertungen öffnen",
+    "keywords": [
+      "projekte",
+      "fx",
+      "unvollständig",
+      "währung"
+    ]
+  },
+  "personal-loans-pseudonyms": {
+    "title": "Geteilte Rechnungen & private Auslagen mit lokalen Spitznamen",
+    "body": "Bezeichne Freunde oder Familie mit kurzen lokalen Spitznamen (niemals E-Mail-Adressen oder Telefonnummern). Wechsle zwischen Standard- und Vorsichtsmodus, um zu steuern, ob offene Forderungen zum Nettovermögen zählen.",
+    "keywords": [
+      "privatkredite",
+      "auslagen",
+      "aufteilen",
+      "forderungen",
+      "spitzname"
+    ]
+  },
+  "personal-loans-open-signal": {
+    "title": "Teilrückzahlungen ausgleichen oder Salden verrechnen",
+    "body": "Nutze „Ausgleichen“ bei jeder offenen Forderung, um Überweisungen, Barzahlungen oder gegenseitige Verrechnungen festzuhalten, ohne die ursprüngliche Ausgabe zu verändern.",
+    "keywords": [
+      "privatkredite",
+      "ausgleichen",
+      "rückzahlung",
+      "verrechnung"
+    ]
+  },
+  "contracts-notice-windows": {
+    "title": "Keine Kündigungsfrist mehr verpassen",
+    "body": "Erfasse Versicherungen, Mietverträge, Energie- und Telekom-Verträge mit klaren Kündigungsfristen. Tresorium berechnet den spätesten Kündigungstermin, bevor eine stille Verlängerung greift.",
+    "keywords": [
+      "verträge",
+      "kündigungsfrist",
+      "frist",
+      "verlängerung",
+      "versicherung"
+    ]
+  },
+  "contracts-expiring-signal": {
+    "title": "Kündigungsfrist eines Vertrags rückt näher",
+    "body": "Prüfe Verträge mit anstehenden Fristen, damit genug Zeit zum Nachverhandeln, Wechseln oder Kündigen vor der automatischen Verlängerung bleibt.",
+    "keywords": [
+      "verträge",
+      "läuft aus",
+      "frist",
+      "verlängerung"
+    ]
+  },
+  "inflation-l1-categories": {
+    "title": "Stufe 1: Persönliche Inflation aus wiederkehrenden Ausgaben",
+    "body": "Stufe 1 vergleicht deine realen Ausgaben im Jahresvergleich über wiederkehrende Kategorien und Abos automatisch und trennt Preiseffekte von Mengenänderungen.",
+    "keywords": [
+      "inflation",
+      "persönliche inflation",
+      "jahresvergleich",
+      "kategorien",
+      "stufe 1"
+    ]
+  },
+  "inflation-l2-basket": {
+    "title": "Stufe 2: Produktwarenkorb & Shrinkflation erkennen",
+    "body": "Stufe 2 verfolgt exakte Grundpreise (pro kg, Liter oder Stück) aus bestätigten Belegpositionen und meldet Shrinkflation, wenn Packungsgrößen bei gleichem Preis schrumpfen.",
+    "keywords": [
+      "inflation",
+      "warenkorb",
+      "shrinkflation",
+      "belegpositionen",
+      "stufe 2"
+    ]
+  },
+  "inflation-consent-signal": {
+    "title": "Private Warenkorb-Freigabe für Stufe 2 bestätigen",
+    "body": "Dein Produktwarenkorb bleibt strikt privat. Erteile auf dieser Ansicht deine ausdrückliche Zustimmung, um Belegpositionen in deinen persönlichen Inflationswarenkorb zu normalisieren.",
+    "keywords": [
+      "inflation",
+      "zustimmung",
+      "warenkorb",
+      "datenschutz"
+    ]
+  }
+}

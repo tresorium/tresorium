@@ -1,0 +1,39 @@
+{
+  "title": "Twelve Data",
+  "badge": "Forfait Basic (US) ou payant",
+  "summary": "Cotations automatiques d'actions et d'ETF pour vos portefeuilles titres.",
+  "steps": {
+    "create_account": {
+      "title": "Créez un compte Twelve Data",
+      "body": "Inscrivez-vous sur Twelve Data — le forfait Basic offre un quota journalier gratuit principalement pour les bourses US."
+    },
+    "copy_key": {
+      "title": "Copiez votre clé depuis API Keys",
+      "body": "Ouvrez votre tableau de bord, accédez à API Keys et copiez votre clé principale."
+    },
+    "test_or_manual": {
+      "title": "Testez la connexion et enregistrez au coffre",
+      "body": "Collez la clé dans la carte Twelve Data, choisissez votre niveau (Basic / Payant / Pro), testez et scellez-la dans votre espace."
+    }
+  },
+  "copyBoxes": {
+    "twelvedata_checklist": {
+      "label": "Conseil pour actions et ETF",
+      "content": "• Renseignez le code MIC de bourse sur chaque titre dans Investissements\n• L'offre gratuite Basic couvre surtout les marchés américains\n• Les places européennes (GPW / XETRA) se mettent à jour facilement via Valorisations groupées"
+    }
+  },
+  "externalLinks": {
+    "signup": "Créer un compte Twelve Data"
+  },
+  "caveat": "Le forfait gratuit Basic couvre surtout les bourses américaines (US) avec quota quotidien. Les ETF européens et Varsovie (XETR/XWAR) nécessitent un forfait payant ou la valorisation manuelle groupée.",
+  "primaryCtaLabel": "Aller au formulaire de clé",
+  "keywords": [
+    "twelvedata",
+    "twelve data",
+    "actions",
+    "etf",
+    "bourse",
+    "mic",
+    "cotations"
+  ]
+}

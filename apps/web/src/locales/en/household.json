@@ -1,0 +1,232 @@
+{
+  "household": {
+    "title": "Household & workspaces",
+    "subtitle": "Switch between personal and family vaults, invite household members with single-use 48-hour links, and manage access calmly.",
+    "errorTitle": "Could not load household workspaces",
+    "errorDescription": "The server did not return your workspace memberships. Please try again.",
+    "kinds": {
+      "personal": "Personal",
+      "household": "Household",
+      "business": "Business"
+    },
+    "roles": {
+      "owner": "Owner",
+      "member": "Member",
+      "viewer": "Viewer"
+    },
+    "disabledNotice": {
+      "title": "Household module is disabled",
+      "description": "Enable the Household module in Workspace setup to invite members or manage roles. Switching workspaces, accepting invitations, exporting data, and voluntary leave always remain available.",
+      "openSetup": "Open workspace setup"
+    },
+    "workspaces": {
+      "title": "Your workspaces",
+      "description": "Switching clears in-memory financial views immediately and reloads strictly within the target workspace.",
+      "createButton": "New household",
+      "current": "Current",
+      "switch": "Switch",
+      "switching": "Switching…",
+      "isolationHint": "Each vault is kept completely separate. Private accounts and entries always stay visible only to their owner."
+    },
+    "createDialog": {
+      "title": "Create household workspace",
+      "description": "Personal workspaces remain private to a single owner. Create a dedicated household workspace to collaborate with shared and private scopes.",
+      "nameLabel": "Household name",
+      "namePlaceholder": "e.g. Family Vault",
+      "currencyLabel": "Base currency",
+      "countryLabel": "Country",
+      "timezoneLabel": "Timezone",
+      "nameRequired": "Enter a household name (1–120 characters).",
+      "submit": "Create & switch",
+      "submitting": "Creating…",
+      "createdToast": "Created and switched to household workspace \"{{name}}\"."
+    },
+    "accept": {
+      "title": "Accept an invitation",
+      "description": "Paste a household invite link or token issued to your verified email address.",
+      "tokenLabel": "Invite link or token",
+      "tokenPlaceholder": "Paste link or trs_inv_…",
+      "submit": "Accept invitation",
+      "submitting": "Accepting…",
+      "securityNote": "Invitations expire after 48 hours, work strictly once, and require a verified email matching the invited recipient.",
+      "joinedToast": "Joined {{workspace}} as {{role}}."
+    },
+    "members": {
+      "title": "Workspace members",
+      "description": "Role updates and removals take effect immediately across sessions, PATs, and background jobs.",
+      "count": "{{count}} active",
+      "youBadge": "You",
+      "joinedOn": "Joined {{date}}",
+      "roleSelectAria": "Change role for {{member}}",
+      "remove": "Remove",
+      "roleUpdatedToast": "Member role updated and epoch incremented.",
+      "memberRemovedToast": "Member removed and workspace access revoked.",
+      "privateDataGuarantee": "Removing a member or changing their role never deletes or exposes their private records to anyone else."
+    },
+    "invites": {
+      "title": "Invitations",
+      "description": "Only workspace owners can issue invitations. Only the SHA-256 hash is stored in the database; share the copied link manually.",
+      "personalOnlyTitle": "Personal workspaces cannot invite members",
+      "personalOnlyDescription": "Create or switch to a household workspace to invite partners or family members with shared and private scopes.",
+      "emailLabel": "Recipient email",
+      "emailPlaceholder": "partner@example.com",
+      "roleLabel": "Role",
+      "createButton": "Create invite link",
+      "creating": "Creating…",
+      "generatedTitle": "One-time invite link ready for {{email}}",
+      "shownOnceHint": "Copy and send this link manually. For security, the full link is shown only once and expires in 48 hours.",
+      "linkInputAria": "Generated invitation link",
+      "copyLink": "Copy link",
+      "copied": "Copied",
+      "expiresAt": "Expires {{time}}",
+      "listTitle": "Invitation history",
+      "empty": "No invitations issued for this workspace yet.",
+      "revoke": "Revoke",
+      "statuses": {
+        "pending": "Pending",
+        "accepted": "Accepted",
+        "revoked": "Revoked",
+        "expired": "Expired"
+      },
+      "headerInviteCta": "Invite household member"
+    },
+    "removeDialog": {
+      "title": "Remove workspace member",
+      "description": "Revoke {{member}}'s access to this workspace immediately? Their active epoch, workspace tokens, pending invites, and queued jobs will stop at once.",
+      "privacyNote": "Their private accounts, private transactions, and private scope DEK remain untouched and inaccessible to other members.",
+      "confirm": "Remove member"
+    },
+    "leave": {
+      "button": "Leave workspace"
+    },
+    "leaveDialog": {
+      "title": "Leave this workspace",
+      "description": "Before leaving {{workspace}}, you can download a complete portable ZIP export of all shared records plus your own private records.",
+      "exportTitle": "Export your data first (recommended)",
+      "exportDescription": "Download your UTF-8 CSV, lossless JSON, and SHA-256 manifest archive before your membership is revoked.",
+      "exportButton": "Download export (.zip)",
+      "exporting": "Preparing archive…",
+      "openExportPage": "Open full export",
+      "exportSuccess": "Downloaded {{filename}} ({{size}}).",
+      "exportError": "Could not download archive. You can retry or open the full Export page.",
+      "soleOwnerWarning": "You are the last active owner of this workspace. Promote another member to Owner before leaving.",
+      "confirm": "Leave workspace",
+      "leaving": "Leaving…",
+      "leftToast": "You have left the workspace and switched back to your default workspace."
+    },
+    "errors": {
+      "personalWorkspaceForbidden": "Personal workspaces cannot invite additional members. Create a household workspace instead.",
+      "moduleDisabled": "Enable the Household module in Workspace setup before inviting members or changing roles.",
+      "forbidden": "You do not have permission to perform this action.",
+      "lastOwnerRequired": "Every workspace must keep at least one active owner. Promote another owner first.",
+      "alreadyMember": "You are already an active member of this workspace. Role changes must be performed by an owner in the members list.",
+      "emailNotVerified": "Verify your email address before accepting an invitation.",
+      "emailMismatch": "This invitation was issued for a different email address.",
+      "inviteExpired": "This invitation has expired (48-hour TTL).",
+      "inviteRevoked": "This invitation has been revoked.",
+      "inviteAlreadyUsed": "This invitation has already been accepted.",
+      "invalidInvite": "Invalid invitation token or link.",
+      "invalidEmail": "Enter a valid recipient email address.",
+      "memberLimitReached": "Workspace member limit has been reached.",
+      "generic": "Action failed. Please check the details and try again."
+    },
+    "privacy": {
+      "title": "How family privacy works",
+      "technicalDetails": "Technical security details",
+      "technicalBody": "Each workspace enforces independent PostgreSQL row-level security (RLS) with per-user private encryption keys (DEK) and immediate epoch invalidation on role changes."
+    },
+    "roleConfirmDialog": {
+      "title": "Confirm role change",
+      "description": "Change {{member}}'s role to {{role}}? Owners can manage invitations, shared settings, and member roles.",
+      "confirm": "Update role"
+    }
+  },
+  "settlements": {
+    "title": "Single-item settlements",
+    "subtitle": "Share a minimal snapshot of one private purchase (label, date, amount, isolated ID) with household members without exposing sibling transactions, private account balances, or private IDs. Never double-counted in balances or cashflow.",
+    "isolationBadge": "Separate view · Zero balance impact",
+    "refresh": "Refresh",
+    "errorTitle": "Could not load settlements",
+    "errorDescription": "The server did not return shared settlement snapshots. Please try again.",
+    "disabledNotice": {
+      "title": "Household module is disabled",
+      "description": "Enable the Household module in Workspace setup to share new items or re-publish changes. Viewing and revoking previously shared snapshots always remain available.",
+      "openSetup": "Open workspace setup"
+    },
+    "shareForm": {
+      "title": "Share one private purchase",
+      "description": "Pick a single private transaction to preview its exact 4-field shared projection before publishing.",
+      "transactionLabel": "Private transaction",
+      "transactionPlaceholder": "Select a private purchase…",
+      "noPrivateTransactions": "No unshared private transactions available",
+      "labelOverride": "Shared label (optional)",
+      "labelPlaceholder": "Defaults to payee & title",
+      "receiptLabel": "Attach receipt copy",
+      "receiptOffBadge": "Off by default",
+      "receiptUnavailableHint": "Receipt attachment sharing is off by default and will unlock with encrypted document storage (M2-12).",
+      "privacyGuarantee": "Source mapping stays strictly in your private scope; other members never see sibling items or account balances.",
+      "personalLoanShareHint": "Confirmed portions of personal loan or shared expense claims can also be published selectively from Personal loans without exposing local pseudonyms or private settlement history.",
+      "previewButton": "Preview snapshot",
+      "previewing": "Preparing preview…",
+      "selectRequired": "Select a private transaction to preview first.",
+      "publishedToast": "Shared settlement snapshot published with an isolated ID."
+    },
+    "previewDialog": {
+      "title": "Preview minimal shared snapshot",
+      "description": "Household members will see ONLY the 4 fields below — nothing else from your private account.",
+      "fieldLabel": "Label",
+      "fieldDay": "Date",
+      "fieldAmount": "Amount",
+      "fieldId": "Snapshot ID",
+      "newIdAssigned": "Brand-new isolated UUID assigned on publish",
+      "receiptOffNote": "Receipt attachment is disabled (off by default until M2-12).",
+      "noAutoSyncNote": "Editing the original private transaction will not automatically update this snapshot; you must explicitly re-publish.",
+      "downloadedCopyCaveat": "You can revoke this snapshot at any time, but copies already downloaded or saved elsewhere cannot be recalled.",
+      "confirmPublish": "Publish snapshot",
+      "publishing": "Publishing…"
+    },
+    "republishDialog": {
+      "title": "Preview updated shared snapshot",
+      "description": "Review the exact 4 fields that household members will see before publishing the update. Custom redacted labels are preserved unless you edit them here.",
+      "labelInputLabel": "Shared label",
+      "keepCurrentLabel": "Keep current shared label",
+      "labelRequired": "Enter a shared label (1–240 characters) before re-publishing.",
+      "customLabelPreservedNote": "Explicit custom labels stay redacted and are never overwritten with your private payee or title unless you choose to change them.",
+      "confirmRepublish": "Confirm & re-publish"
+    },
+    "list": {
+      "title": "Shared settlement snapshots",
+      "description": "Minimal household settlement items stored separately from accounts, budgets, and cashflow reports.",
+      "count": "{{count}} shared",
+      "emptyTitle": "No shared settlements yet",
+      "emptyDescription": "Share one private purchase above to settle a shared expense without exposing the rest of your private ledger.",
+      "sharedByYou": "Shared by you",
+      "outdatedBadge": "Original edited",
+      "sourceVoidedBadge": "Original voided",
+      "snapshotId": "ID {{id}}…",
+      "republish": "Re-publish",
+      "republishing": "Re-publishing…",
+      "republishedToast": "Shared snapshot updated from your private transaction.",
+      "revoke": "Revoke"
+    },
+    "revokeDialog": {
+      "title": "Revoke shared settlement",
+      "description": "Delete the shared snapshot \"{{label}}\", invalidate its share link immediately, and queue cleanup of any shared copy?",
+      "downloadedCopyCaveat": "After revocation the shared copy and link immediately return 404. Copies already downloaded or saved by recipients cannot be recalled.",
+      "confirm": "Revoke snapshot",
+      "revoking": "Revoking…",
+      "revokedToast": "Shared snapshot revoked and links invalidated."
+    },
+    "errors": {
+      "moduleDisabled": "Enable the Household module in Workspace setup before sharing or re-publishing settlements.",
+      "receiptNotAvailable": "Receipt attachment sharing is not available until encrypted document storage (M2-12) is enabled.",
+      "alreadyShared": "This private transaction is already shared. Re-publish or revoke the existing snapshot instead.",
+      "privateRequired": "Only private transactions can be shared as a settlement snapshot.",
+      "transactionVoided": "Voided transactions cannot be shared or re-published.",
+      "forbidden": "Only the member who shared this snapshot can modify or revoke it.",
+      "notFound": "This shared settlement snapshot no longer exists or has already been revoked.",
+      "generic": "Settlement action failed. Please try again.",
+      "previewStale": "The source transaction changed since this preview was generated. The preview has been refreshed — review the updated amount, date, and label before publishing."
+    }
+  }
+}

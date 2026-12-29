@@ -1,0 +1,39 @@
+{
+  "title": "Twelve Data (Saham & ETF)",
+  "badge": "Paket Basic gratis terutama untuk bursa AS",
+  "summary": "Kunci opsional untuk menyegarkan kuotasi saham dan ETF. Untuk simbol di luar cakupan paket Anda, Tresorium tidak pernah menebak harga — perbarui dalam hitungan detik melalui Valuasi massal.",
+  "steps": {
+    "create_account": {
+      "title": "Buat akun Twelve Data",
+      "body": "Daftar di Twelve Data — paket Basic gratis menyediakan kuota harian yang utamanya mencakup bursa AS."
+    },
+    "copy_key": {
+      "title": "Salin kunci utama Anda dari API Keys",
+      "body": "Buka dasbor Twelve Data, masuk ke bagian API Keys, lalu salin kunci pribadi Anda."
+    },
+    "test_or_manual": {
+      "title": "Pilih paket, uji, atau gunakan Valuasi massal",
+      "body": "Tempel kunci ke kartu Twelve Data, pilih tingkat paket Anda, lalu uji. Instrumen di luar paket API selalu dapat diperbarui secara manual atau lewat CSV."
+    }
+  },
+  "copyBoxes": {
+    "twelvedata_checklist": {
+      "label": "Tips untuk saham & ETF",
+      "content": "• Tetapkan kode MIC bursa pada setiap instrumen di Investasi\n• Paket Basic gratis terutama mencakup pasar AS\n• Bursa Eropa (GPW / XETRA) mudah diperbarui lewat Valuasi massal"
+    }
+  },
+  "externalLinks": {
+    "signup": "Buka pendaftaran Twelve Data"
+  },
+  "caveat": "Paket Basic gratis utamanya mencakup bursa AS dengan batas permintaan harian. ETF Eropa dan pencatatan Warsawa (XETR/XWAR) memerlukan paket berbayar atau valuasi manual massal.",
+  "primaryCtaLabel": "Ke formulir Twelve Data",
+  "keywords": [
+    "twelvedata",
+    "twelve data",
+    "saham",
+    "etf",
+    "bursa",
+    "mic",
+    "kuotasi"
+  ]
+}

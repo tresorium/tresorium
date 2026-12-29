@@ -1,0 +1,1191 @@
+{
+  "brand": {
+    "name": "Tresorium",
+    "subtitle": "Hệ điều hành Tài chính & Tài sản Cá nhân"
+  },
+  "common": {
+    "cancel": "Hủy",
+    "close": "Đóng",
+    "save": "Lưu",
+    "saving": "Đang lưu…",
+    "retry": "Thử lại",
+    "signOut": "Đăng xuất",
+    "skipToContent": "Chuyển đến nội dung chính",
+    "navigation": "Điều hướng chính",
+    "toggleMenu": "Bật/tắt menu điều hướng",
+    "switchLanguage": "Chuyển ngôn ngữ giao diện",
+    "optIn": "Tự chọn",
+    "active": "Đang bật",
+    "enabledCount": "{{count}} đang bật",
+    "delete": "Xóa",
+    "loading": "Đang tải…"
+  },
+  "nav": {
+    "dashboard": "Tổng quan",
+    "cashflow": "Dòng tiền & Sankey",
+    "budgets": "Ngân sách",
+    "goals": "Mục tiêu",
+    "investments": "Đầu tư",
+    "netWorth": "Tài sản ròng",
+    "crypto": "Số dư tiền mã hóa",
+    "metals": "Kim loại quý",
+    "property": "Bất động sản & nợ",
+    "retirement": "Hạn mức hưu trí",
+    "bonds": "Trái phiếu kho bạc",
+    "taxReport": "Báo cáo thuế (PIT-38)",
+    "capture": "Chụp hóa đơn & biên lai",
+    "archive": "Lưu trữ & bảo hành",
+    "subscriptions": "Gói đăng ký",
+    "methods": "Thẻ & phương thức",
+    "forecast": "Dự báo",
+    "household": "Hộ gia đình",
+    "settlements": "Quyết toán",
+    "transactions": "Nhập nhanh",
+    "import": "Nhập sao kê",
+    "banks": "Kết nối ngân hàng",
+    "accounts": "Tài khoản",
+    "rules": "Danh mục & quy tắc",
+    "export": "Sao lưu toàn bộ",
+    "onboarding": "Thiết lập không gian",
+    "assistant": "Trợ lý AI & MCP",
+    "suggestions": "Gợi ý AI",
+    "aiSettings": "AI & chấp thuận",
+    "security": "Bảo mật & Truy cập",
+    "workspacesSwitch": "Không gian & rời đi",
+    "activeModulesTitle": "Mô-đun đang bật",
+    "groups": {
+      "daily": "Hằng ngày",
+      "planning": "Kế hoạch",
+      "wealth": "Tài sản",
+      "system": "Hệ thống"
+    },
+    "start": "Trang chủ",
+    "transactionsShort": "Giao dịch",
+    "wealthHub": "Tài sản",
+    "moreGroup": "Thêm",
+    "modeSimple": "Chế độ đơn giản",
+    "modeFull": "Chế độ đầy đủ",
+    "modeSwitchLabel": "Đổi chế độ điều hướng",
+    "businessIncome": "Doanh thu",
+    "businessCosts": "Chi phí & thuế",
+    "businessDocuments": "Chứng từ",
+    "businessAccountant": "Cho kế toán",
+    "connections": "Kết nối & dữ liệu",
+    "valuations": "Định giá"
+  },
+  "viewSwitcher": {
+    "label": "Phạm vi hiển thị",
+    "mine": "Của tôi",
+    "ours": "Chung",
+    "all": "Tất cả",
+    "hintMine": "Chỉ tài khoản, giao dịch, ngân sách và báo cáo riêng tư của bạn",
+    "hintOurs": "Chỉ tài khoản, giao dịch, ngân sách và báo cáo chung của hộ gia đình",
+    "hintAll": "Toàn bộ dữ liệu bạn được xem: bản ghi chung của hộ gia đình cùng bản ghi riêng của bạn"
+  },
+  "appearance": {
+    "button": "Giao diện",
+    "title": "Chủ đề & Giao diện",
+    "description": "Xem trước và lưu chủ đề hình ảnh, chế độ màu và bố cục điều hướng của bạn.",
+    "themeLabel": "Chủ đề hình ảnh",
+    "modeLabel": "Chế độ màu",
+    "layoutLabel": "Bố cục điều hướng",
+    "save": "Lưu giao diện",
+    "saving": "Đang lưu…",
+    "saveError": "Không thể lưu tùy chọn giao diện.",
+    "themes": {
+      "emerald": "Ngọc lục bảo Neo",
+      "cobalt": "Kính Cobalt",
+      "swiss": "Ngân hàng Tư nhân Thụy Sĩ",
+      "nordic": "Tĩnh lặng Bắc Âu",
+      "terminal": "Fintech Pro",
+      "organic": "Thủ công Hữu cơ"
+    },
+    "modes": {
+      "light": "Sáng",
+      "dark": "Tối",
+      "system": "Hệ thống"
+    },
+    "layouts": {
+      "sidebar": "Thanh bên",
+      "top-nav": "Thanh trên"
+    },
+    "motionLabel": "Hiệu ứng chuyển động",
+    "motion": {
+      "full": "Đầy đủ",
+      "reduced": "Giảm bớt",
+      "off": "Tắt"
+    }
+  },
+  "countries": {
+    "PL": "Ba Lan (PL)",
+    "DE": "Đức (DE)",
+    "GB": "Vương quốc Anh (GB)",
+    "US": "Hoa Kỳ (US)",
+    "FR": "Pháp (FR)",
+    "CZ": "Séc (CZ)",
+    "CH": "Thụy Sĩ (CH)",
+    "NL": "Hà Lan (NL)",
+    "SE": "Thụy Điển (SE)",
+    "CA": "Canada (CA)"
+  },
+  "modules": {
+    "budgets": {
+      "title": "Ngân sách",
+      "description": "Phong bì chi tiêu theo danh mục hằng tháng, hạn mức và cảnh báo ngưỡng."
+    },
+    "goals": {
+      "title": "Mục tiêu tiết kiệm",
+      "description": "Quỹ khẩn cấp và các mục tiêu tiết kiệm chuyên biệt."
+    },
+    "subscriptions_cards": {
+      "title": "Gói đăng ký & thẻ",
+      "description": "Hóa đơn định kỳ, theo dõi hết hạn thẻ và dự báo dòng tiền."
+    },
+    "receipts_invoices": {
+      "title": "Hóa đơn & biên lai",
+      "description": "Kho biên lai mã hóa, bảo hành và hóa đơn VAT."
+    },
+    "investments_net_worth": {
+      "title": "Đầu tư & tài sản ròng",
+      "description": "Danh mục đầu tư, trái phiếu, vàng thỏi và tài sản ròng hợp nhất."
+    },
+    "household": {
+      "title": "Hộ gia đình & chia chi phí",
+      "description": "Ngân sách chung và quyết toán công bằng giữa các thành viên."
+    },
+    "country_packs": {
+      "title": "Gói quốc gia",
+      "description": "Trình phân tích sao kê ngân hàng địa phương, tỷ giá chính thức và khung thuế."
+    },
+    "ai_assistant": {
+      "title": "Trợ lý AI",
+      "description": "Trợ lý tài chính tự chọn chạy cục bộ hoặc BYOK (mặc định tắt)."
+    },
+    "data_health": {
+      "title": "Sức khỏe dữ liệu",
+      "description": "Chẩn đoán thiếu danh mục, thiếu tỷ giá và độ sạch của sổ cái."
+    },
+    "inbox": {
+      "title": "Hộp thư tài chính",
+      "description": "Bản nháp đến và mục chờ duyệt trước khi ghi sổ."
+    },
+    "projects": {
+      "title": "Dự án & sự kiện",
+      "description": "Ngân sách nhiều kỳ cho sửa chữa nhà, du lịch và dự án đặc biệt."
+    },
+    "personal_loans": {
+      "title": "Khoản vay cá nhân",
+      "description": "Các khoản vay riêng và giấy nợ với gia đình hoặc bạn bè."
+    },
+    "contracts": {
+      "title": "Hợp đồng & gia hạn",
+      "description": "Hạn hợp đồng, thời hạn báo trước và nhắc nhở gia hạn."
+    },
+    "asset_costs": {
+      "title": "Chi phí sở hữu tài sản",
+      "description": "Tổng chi phí sở hữu bất động sản và phương tiện (yêu cầu Đầu tư & tài sản ròng)."
+    },
+    "personal_inflation": {
+      "title": "Lạm phát cá nhân",
+      "description": "So sánh lạm phát chi tiêu hộ gia đình với chỉ số CPI chính thức."
+    },
+    "portfolio_planning": {
+      "title": "Kế hoạch danh mục đầu tư",
+      "description": "Phân bổ mục tiêu, kiểm tra độ lệch và tái cân bằng theo khoản góp mới (yêu cầu Đầu tư & tài sản ròng)."
+    },
+    "broker_sync": {
+      "title": "Đồng bộ sàn giao dịch",
+      "description": "Đồng bộ sàn giao dịch chỉ đọc theo cơ chế tự chọn (yêu cầu Đầu tư & tài sản ròng)."
+    },
+    "emergency_vault": {
+      "title": "Kho dự phòng khẩn cấp",
+      "description": "Danh sách kiểm tra duy trì liên tục có bảo vệ xác thực lại và nhắc rà soát định kỳ."
+    },
+    "family_allowances": {
+      "title": "Tiền tiêu vặt gia đình",
+      "description": "Tiền tiêu vặt của trẻ và lịch phát định kỳ (yêu cầu Hộ gia đình & chia chi phí)."
+    },
+    "business": {
+      "title": "Kinh doanh",
+      "description": "Công cụ dòng tiền và chuẩn bị thuế chỉ có trong không gian kinh doanh."
+    }
+  },
+  "offline": {
+    "badge": "Chế độ ngoại tuyến",
+    "title": "Bạn đang ngoại tuyến",
+    "description": "Dữ liệu tài chính luôn được ẩn khi ngoại tuyến và không bao giờ lưu trên thiết bị này. Hãy kết nối lại mạng để xác minh phiên và tiếp tục.",
+    "privacyNote": "Không gian chỉ trực tuyến · Không lưu trữ tài chính cục bộ",
+    "retry": "Thử kết nối lại",
+    "retrying": "Đang kiểm tra kết nối…"
+  },
+  "security": {
+    "patScopes": {
+      "legend": "Quyền hạn",
+      "readFinance": "Tài chính chỉ đọc (Trợ lý & MCP)",
+      "readTransactions": "Đọc giao dịch",
+      "writeTransactions": "Ghi giao dịch",
+      "readAccounts": "Đọc tài khoản",
+      "writeAccounts": "Ghi tài khoản",
+      "readBudgets": "Đọc ngân sách",
+      "readReports": "Đọc báo cáo",
+      "readDocuments": "Đọc tài liệu",
+      "readReceipts": "Đọc biên lai",
+      "writeReceipts": "Ghi biên lai"
+    },
+    "never": "Chưa từng",
+    "copy": "Sao chép",
+    "copyAll": "Sao chép tất cả",
+    "copied": "Đã sao chép",
+    "header": {
+      "subtitle": "Danh tính & bảo mật",
+      "protectedBadge": "Đăng nhập bảo vệ"
+    },
+    "auth": {
+      "heroTitle": "Bảo mật riêng tư, an tâm cho tài chính gia đình.",
+      "heroDescription": "Đăng nhập bằng mật khẩu, passkey thiết bị hoặc xác thực hai bước.",
+      "bulletPasskey": "Đăng nhập nhanh, chống giả mạo bằng passkey",
+      "bulletTwoFactor": "Ứng dụng xác thực (2FA) và mã khôi phục dùng một lần",
+      "bulletPrivacy": "Cô lập không gian làm việc nghiêm ngặt và lưu trữ mã hóa",
+      "techArchitecture": "Bảo vệ bởi Argon2id, WebAuthn, TOTP mã hóa và PostgreSQL RLS.",
+      "backToSignIn": "Quay lại đăng nhập",
+      "twoFactorTitle": "Xác thực hai bước",
+      "twoFactorDescription": "Nhập mã xác thực hoặc mã khôi phục dùng một lần.",
+      "totpModeTab": "Mã xác thực",
+      "recoveryModeTab": "Mã khôi phục",
+      "totpCodeLabel": "Mã 6 chữ số",
+      "verifyTotpAction": "Xác minh mã",
+      "recoveryCodeLabel": "Mã khôi phục dùng một lần",
+      "verifyRecoveryAction": "Xác minh mã",
+      "signInTab": "Đăng nhập",
+      "signUpTab": "Tạo tài khoản",
+      "emailLabel": "Địa chỉ email",
+      "emailPlaceholder": "ban@vidu.vn",
+      "passwordLabel": "Mật khẩu",
+      "passwordPlaceholder": "Nhập mật khẩu",
+      "signInPasswordAction": "Đăng nhập bằng mật khẩu",
+      "orSeparator": "hoặc",
+      "signInPasskeyAction": "Đăng nhập bằng passkey",
+      "fullNameLabel": "Họ và tên",
+      "fullNamePlaceholder": "Nguyễn Minh Anh",
+      "newPasswordLabel": "Mật khẩu (tối thiểu 8 ký tự)",
+      "newPasswordPlaceholder": "Cụm mật khẩu mạnh",
+      "createAccountAction": "Tạo tài khoản",
+      "signInHeading": "Đăng nhập Tresorium",
+      "signUpHeading": "Tạo tài khoản Tresorium",
+      "heroTitleSignUp": "Khởi tạo két tài chính gia đình riêng tư trong 30 giây.",
+      "heroDescriptionSignUp": "Tạo tài khoản với mật khẩu mạnh. Bạn có thể thêm passkey hoặc 2FA bất cứ lúc nào trong Bảo mật.",
+      "authTabsLabel": "Đăng nhập hoặc tạo tài khoản",
+      "twoFactorTabsLabel": "Phương thức xác minh hai bước",
+      "showPassword": "Hiện mật khẩu",
+      "hidePassword": "Ẩn mật khẩu",
+      "signingIn": "Đang đăng nhập…",
+      "signingInPasskey": "Đang chờ passkey…",
+      "creatingAccount": "Đang tạo tài khoản…",
+      "verifyingCode": "Đang xác minh…",
+      "validation": {
+        "emailRequired": "Nhập địa chỉ email hợp lệ.",
+        "passwordRequired": "Nhập mật khẩu của bạn.",
+        "nameRequired": "Nhập họ tên của bạn.",
+        "passwordTooShort": "Mật khẩu cần tối thiểu 8 ký tự.",
+        "codeRequired": "Nhập mã xác minh.",
+        "termsRequired": "Hãy đồng ý với Điều khoản dịch vụ để tạo tài khoản.",
+        "turnstileRequired": "Hoàn tất bước xác minh trước khi tiếp tục.",
+        "passwordMismatch": "Mật khẩu không khớp."
+      },
+      "forgotPasswordLink": "Quên mật khẩu?",
+      "termsAcceptPrefix": "Tôi đồng ý với",
+      "termsLinkLabel": "Điều khoản dịch vụ",
+      "termsAndSeparator": "và",
+      "privacyLinkLabel": "Chính sách quyền riêng tư",
+      "updatesOptInLabel": "Nhận thông báo cập nhật sản phẩm thỉnh thoảng qua email (tùy chọn)",
+      "verification": {
+        "title": "Kiểm tra hộp thư đến",
+        "description": "Chúng tôi đã gửi liên kết xác minh tới {{email}}. Hãy mở liên kết trong vòng 24 giờ để kích hoạt tài khoản.",
+        "resendAction": "Gửi lại email xác minh",
+        "resending": "Đang gửi…",
+        "resentStatus": "Đã gửi lại email xác minh. Vui lòng kiểm tra hộp thư đến."
+      },
+      "forgot": {
+        "title": "Đặt lại mật khẩu",
+        "description": "Nhập email tài khoản của bạn để nhận liên kết đặt lại mật khẩu.",
+        "submitAction": "Gửi liên kết đặt lại",
+        "submitting": "Đang gửi…",
+        "sentStatus": "Nếu có tài khoản gắn với email này, liên kết đặt lại mật khẩu đã được gửi."
+      },
+      "reset": {
+        "title": "Đặt mật khẩu mới",
+        "description": "Chọn một mật khẩu mới đủ mạnh. Tất cả các phiên đăng nhập hiện tại sẽ bị đăng xuất.",
+        "newPasswordLabel": "Mật khẩu mới (tối thiểu 8 ký tự)",
+        "confirmPasswordLabel": "Xác nhận mật khẩu mới",
+        "submitAction": "Cập nhật mật khẩu",
+        "submitting": "Đang cập nhật…",
+        "successStatus": "Đã cập nhật mật khẩu. Hãy đăng nhập bằng mật khẩu mới."
+      }
+    },
+    "session": {
+      "checking": "Đang kiểm tra phiên…",
+      "authenticated": "Đã xác thực",
+      "totpEnabled": "2FA đang bật",
+      "totpOff": "2FA đang tắt",
+      "title": "Bảo mật & đăng nhập",
+      "signedInAs": "Đã đăng nhập với {{email}}",
+      "accountIdDetails": "Mã định danh tài khoản"
+    },
+    "reauth": {
+      "title": "Xác nhận mật khẩu để thay đổi bảo mật",
+      "description": "Thay đổi nhạy cảm yêu cầu xác minh gần đây.",
+      "passwordPlaceholder": "Mật khẩu hiện tại",
+      "passwordAria": "Mật khẩu hiện tại để xác minh",
+      "confirmAction": "Xác nhận danh tính"
+    },
+    "passkeys": {
+      "title": "Passkey",
+      "description": "Đăng nhập nhanh bằng Face ID, Touch ID, Windows Hello hoặc khóa bảo mật.",
+      "label": "Tên passkey",
+      "defaultDeviceName": "Thiết bị chính",
+      "defaultName": "Passkey Tresorium",
+      "placeholder": "Tên thiết bị (vd. Laptop Touch ID)",
+      "registerAction": "Thêm passkey",
+      "registeredCount": "Passkey đã đăng ký ({{count}})",
+      "empty": "Chưa đăng ký passkey nào.",
+      "synced": "Passkey đồng bộ",
+      "deviceBound": "Chỉ thiết bị này",
+      "removeAction": "Xóa"
+    },
+    "totp": {
+      "title": "Ứng dụng xác thực & mã khôi phục",
+      "description": "Thêm bước mã 6 chữ số và lưu mã dự phòng an toàn.",
+      "enablePasswordLabel": "Xác nhận mật khẩu hiện tại để bật 2FA",
+      "enableAction": "Bật 2FA",
+      "setupKeyTitle": "Khóa thiết lập",
+      "recoveryCodesSaveTitle": "Mã khôi phục dùng một lần (lưu cẩn thận)",
+      "confirmCodeLabel": "Nhập mã 6 chữ số từ ứng dụng xác thực",
+      "confirmAction": "Xác nhận 2FA",
+      "activeRecoveryCodes": "Mã khôi phục đang hoạt động",
+      "managePasswordLabel": "Xác nhận mật khẩu để thay đổi 2FA",
+      "regenerateAction": "Tạo mã khôi phục mới",
+      "disableAction": "Tắt 2FA"
+    },
+    "sessions": {
+      "title": "Thiết bị & phiên đang hoạt động",
+      "description": "Kiểm tra các trình duyệt đã đăng nhập và đăng xuất từ xa.",
+      "refreshAria": "Làm mới phiên đang hoạt động",
+      "refresh": "Làm mới",
+      "activeCount": "Phiên đang hoạt động ({{count}})",
+      "empty": "Không có phiên nào đang hoạt động.",
+      "browserFallback": "Phiên trình duyệt",
+      "currentDevice": "Thiết bị này",
+      "ipAndActive": "IP: {{ip}} · Hoạt động {{activeAt}}",
+      "unknownIp": "không rõ",
+      "expiresAt": "Hết hạn {{expiresAt}}",
+      "revokeAction": "Đăng xuất",
+      "technicalDetails": "Technical details"
+    },
+    "pat": {
+      "title": "Mã truy cập cá nhân",
+      "description": "Mã giới hạn quyền cho script, sao lưu hoặc tích hợp chỉ đọc.",
+      "createdTitle": "Sao chép mã ngay — chỉ hiển thị một lần",
+      "createdMeta": "{{name}} · hết hạn {{expiresAt}}",
+      "dismissAria": "Đóng mã đã tạo",
+      "nameLabel": "Tên mã",
+      "namePlaceholder": "Sao lưu / Đồng bộ chỉ đọc",
+      "expirationLabel": "Thời hạn",
+      "daysOption": "{{count}} ngày",
+      "createAction": "Tạo mã truy cập",
+      "activeCount": "Mã đang hoạt động ({{count}})",
+      "empty": "Chưa có mã truy cập nào.",
+      "expiresAndUsed": "Hết hạn {{expiresAt}} · Dùng lần cuối {{lastUsedAt}}",
+      "revokeAction": "Thu hồi"
+    },
+    "status": {
+      "accountCreated": "Đã tạo tài khoản và không gian cá nhân sẵn sàng.",
+      "twoFactorRequired": "Mật khẩu hợp lệ. Hãy hoàn tất xác thực hai bước.",
+      "signedIn": "Đăng nhập thành công.",
+      "signedInPasskey": "Đăng nhập bằng passkey thành công.",
+      "twoFactorVerified": "Đã hoàn tất xác thực hai bước.",
+      "signedInRecovery": "Đăng nhập bằng mã khôi phục dùng một lần.",
+      "signedOut": "Đã đăng xuất.",
+      "reauthSuccess": "Đã xác nhận danh tính.",
+      "passkeyRegistered": "Đã thêm passkey.",
+      "passkeyRemoved": "Đã xóa passkey.",
+      "totpPendingConfirm": "Lưu mã khôi phục và nhập mã 6 chữ số để bật 2FA.",
+      "totpEnabled": "Xác thực hai bước 2FA đã bật.",
+      "recoveryRegenerated": "Đã tạo bộ mã khôi phục mới.",
+      "totpDisabled": "Đã tắt xác thực hai bước 2FA.",
+      "currentSessionRevoked": "Đã đăng xuất phiên hiện tại.",
+      "sessionRevoked": "Đã đăng xuất phiên thiết bị.",
+      "patCreated": "Đã tạo mã truy cập. Hãy sao chép ngay.",
+      "patRevoked": "Đã thu hồi mã truy cập."
+    },
+    "errors": {
+      "signUpFailed": "Không thể tạo tài khoản.",
+      "invalidCredentials": "Email hoặc mật khẩu không đúng.",
+      "signInFailed": "Đăng nhập thất bại.",
+      "passkeyFailed": "Đăng nhập bằng passkey thất bại.",
+      "invalidTotp": "Mã xác thực không hợp lệ.",
+      "invalidRecovery": "Mã khôi phục không hợp lệ hoặc đã dùng.",
+      "signOutFailed": "Đăng xuất thất bại.",
+      "csrfUnavailable": "Không lấy được mã bảo mật. Hãy tải lại trang.",
+      "reauthFailed": "Xác minh mật khẩu thất bại.",
+      "passkeyRegisterFailed": "Không thể thêm passkey.",
+      "passkeyDeleteFailed": "Không thể xóa passkey.",
+      "totpInitFailed": "Không thể bắt đầu thiết lập 2FA.",
+      "totpMissingUri": "Không thể tạo khóa thiết lập 2FA.",
+      "recoveryRegenFailed": "Không thể tạo mã khôi phục mới.",
+      "totpDisableFailed": "Không thể tắt 2FA.",
+      "sessionRevokeFailed": "Không thể kết thúc phiên.",
+      "patScopeRequired": "Chọn ít nhất một quyền truy cập.",
+      "patCreateFailed": "Không thể tạo mã truy cập.",
+      "patRevokeFailed": "Không thể thu hồi mã truy cập.",
+      "emailNotVerified": "Vui lòng xác minh địa chỉ email trước khi đăng nhập.",
+      "registrationCapReached": "Hiện đã hết suất đăng ký tài khoản.",
+      "registrationClosed": "Hiện đã tạm đóng đăng ký tài khoản mới.",
+      "turnstileFailed": "Xác minh không thành công. Vui lòng thử lại.",
+      "resendVerificationFailed": "Không thể gửi lại email xác minh.",
+      "passwordResetRequestFailed": "Không thể gửi email đặt lại mật khẩu.",
+      "passwordResetFailed": "Không thể đặt lại mật khẩu. Liên kết có thể đã hết hạn.",
+      "invalidResetToken": "Liên kết đặt lại mật khẩu không hợp lệ hoặc đã hết hạn."
+    },
+    "accountStatus": {
+      "title": "Trạng thái tài khoản & lưu trữ",
+      "statusActive": "Đang hoạt động",
+      "statusExpiringSoon": "Sắp hết hạn",
+      "statusExpired": "Chỉ đọc",
+      "statusSuspended": "Tạm dừng",
+      "activeUntil": "Hoạt động đến {{date}}",
+      "expiredOn": "Hết hạn vào {{date}}",
+      "graceUntil": "Quyền chỉ đọc đến {{date}}",
+      "exportAlwaysAvailable": "Xuất dữ liệu ZIP đầy đủ luôn sẵn sàng bất cứ lúc nào.",
+      "exportZipAction": "Tải bản xuất ZIP",
+      "storageLabel": "Dung lượng tài liệu",
+      "storageUsage": "{{used}} MB / {{limit}} MB",
+      "bannerExpiringSoon": "Quyền truy cập tài khoản sẽ hết hạn vào {{date}}. Bản xuất ZIP đầy đủ luôn sẵn sàng.",
+      "bannerGrace": "Đang ở chế độ chỉ đọc. Dữ liệu của bạn vẫn có thể xem và xuất ZIP đến {{date}}.",
+      "bannerGraceNoDate": "Đang ở chế độ chỉ đọc. Dữ liệu của bạn vẫn có thể xem và xuất ZIP.",
+      "bannerSuspended": "Quyền ghi vào không gian làm việc đang tạm dừng. Bạn vẫn có thể xem dữ liệu và tải bản xuất ZIP đầy đủ.",
+      "bannerManageLink": "Trạng thái tài khoản"
+    },
+    "deleteAccount": {
+      "title": "Xóa tài khoản",
+      "description": "Xóa vĩnh viễn tài khoản, không gian làm việc thuộc sở hữu của bạn, dữ liệu riêng tư và tài liệu đã mã hóa.",
+      "openAction": "Xóa tài khoản",
+      "dialogTitle": "Xóa vĩnh viễn tài khoản của bạn?",
+      "dialogDescription": "Thao tác này sẽ xóa ngay các không gian làm việc bạn sở hữu, bản ghi riêng tư và tài liệu đã lưu. Nhật ký kiểm tra bảo mật được giữ ở dạng ẩn danh.",
+      "exportReminder": "Hãy tải bản sao lưu ZIP trước khi xóa tài khoản của bạn.",
+      "exportAction": "Tải bản sao lưu ZIP",
+      "activeWorkspaceExportNote": "Tệp ZIP này chỉ xuất không gian làm việc đang hoạt động hiện tại ({{workspace}}).",
+      "otherWorkspacesNote": "Hãy chuyển sang và xuất riêng từng không gian làm việc khác trước khi xóa tài khoản: {{workspaces}}.",
+      "personalWorkspaceFallback": "Không gian cá nhân",
+      "householdWorkspaceFallback": "Không gian gia đình",
+      "businessWorkspaceFallback": "Không gian doanh nghiệp",
+      "passwordLabel": "Xác nhận mật khẩu hiện tại để tiếp tục",
+      "passwordPlaceholder": "Mật khẩu hiện tại",
+      "confirmAction": "Xóa tài khoản",
+      "deleting": "Đang xóa…",
+      "errors": {
+        "ownershipTransferRequired": "Hãy chuyển quyền sở hữu các không gian gia đình dùng chung có thành viên đang hoạt động khác trước khi xóa tài khoản.",
+        "reauthRequired": "Nhập mật khẩu hiện tại để xác nhận việc xóa tài khoản.",
+        "deleteFailed": "Không thể xóa tài khoản của bạn."
+      }
+    },
+    "blikPreferences": {
+      "title": "Số điện thoại BLIK cho lời nhắc thanh toán",
+      "description": "Số điện thoại tùy chọn được thêm khi bạn soạn lời nhắc thanh toán thủ công trong Khoản vay cá nhân.",
+      "label": "Số điện thoại BLIK của bạn (tùy chọn)",
+      "placeholder": "+48 501 234 567",
+      "saveAction": "Lưu số BLIK",
+      "clearAction": "Xóa",
+      "privacyNote": "Chỉ lưu trong tùy chọn riêng tư của bạn — không chia sẻ với thành viên khác, không lưu trên đối tác và loại trừ khỏi bản xuất tài chính.",
+      "savedNotice": "Đã lưu số điện thoại BLIK.",
+      "clearedNotice": "Đã xóa số điện thoại BLIK.",
+      "cardSecretError": "Nghiêm cấm nhập số thẻ thanh toán, CVV hoặc mã PIN.",
+      "invalidError": "Nhập từ 9 đến 15 chữ số, có thể bắt đầu bằng '+' (ví dụ +48501234567).",
+      "saveError": "Không thể lưu số điện thoại BLIK. Vui lòng thử lại."
+    }
+  },
+  "onboarding": {
+    "badge": "Thiết lập trong 30 giây",
+    "title": "Thiết lập không gian Tresorium của bạn",
+    "subtitle": "Chọn ngôn ngữ, khu vực, mô-đun và giao diện. Bạn có thể thay đổi mọi thứ sau đó mà không mất dữ liệu.",
+    "languageLabel": "Ngôn ngữ giao diện",
+    "languageEn": "English",
+    "languagePl": "Polski",
+    "regionSection": "Khu vực & tiền tệ",
+    "countryLabel": "Quốc gia",
+    "countryPlaceholder": "Chọn quốc gia",
+    "countryPackAvailable": "Bao gồm gói quốc gia {{pack}}",
+    "timezoneLabel": "Múi giờ",
+    "timezonePlaceholder": "Chọn múi giờ",
+    "currencyLabel": "Tiền tệ cơ sở",
+    "currencyPlaceholder": "Chọn tiền tệ",
+    "presetSection": "Mức độ chi tiết không gian",
+    "presets": {
+      "simple": {
+        "title": "Đơn giản",
+        "description": "Ngân sách cùng gói quốc gia địa phương nếu có."
+      },
+      "standard": {
+        "title": "Tiêu chuẩn",
+        "description": "Ngân sách, mục tiêu, gói đăng ký, thẻ, biên lai và gói quốc gia."
+      },
+      "full": {
+        "title": "Đầy đủ",
+        "description": "Toàn bộ mô-đun tài chính cốt lõi, tài sản và hộ gia đình (AI vẫn ở chế độ tự chọn)."
+      },
+      "custom": {
+        "title": "Tùy chọn",
+        "description": "Chọn chính xác các mô-đun bạn muốn bật ngay lúc này."
+      }
+    },
+    "customModulesTitle": "Chọn mô-đun đang bật",
+    "customModulesHint": "Tắt mô-đun chỉ ẩn công cụ trong không gian làm việc và không bao giờ xóa dữ liệu.",
+    "workspaceKinds": {
+      "personal": "Cá nhân",
+      "household": "Hộ gia đình",
+      "business": "Kinh doanh"
+    },
+    "moduleDependencies": {
+      "requires": "Yêu cầu: {{modules}}",
+      "usedBy": "Được yêu cầu bởi: {{modules}}",
+      "workspaceKindOnly": "Chỉ dành cho không gian {{kind}}",
+      "disableConfirmTitle": "Tắt {{module}} và các mô-đun phụ thuộc?",
+      "disableConfirmDescription": "Tắt {{module}} cũng sẽ tắt các mô-đun phụ thuộc sau: {{dependents}}. Dữ liệu hiện có vẫn được giữ nguyên.",
+      "disableConfirmAction": "Tắt tất cả mục đã liệt kê"
+    },
+    "appearanceSection": "Chủ đề hình ảnh & bố cục",
+    "submit": "Hoàn tất & mở tổng quan",
+    "submitting": "Đang lưu không gian…",
+    "errorTitle": "Không thể lưu tùy chọn",
+    "errorFallback": "Vui lòng kiểm tra lại lựa chọn và thử lại.",
+    "stepIndicator": "Step {{current}} of {{total}}",
+    "nextStep": "Next",
+    "prevStep": "Back",
+    "finishQuick": "Hoàn tất với mặc định",
+    "steps": {
+      "language": "Language",
+      "region": "Country & currency",
+      "goals": "Your goals",
+      "appearance": "Appearance"
+    },
+    "tresoStep1": "Hi! I'm Treso. Pick the language that feels most natural to you.",
+    "tresoStep2": "Chọn quốc gia, tiền tệ cơ sở và xác nhận múi giờ của bạn.",
+    "tresoStep3": "What do you want to organize first? I'll enable only the tools you need.",
+    "tresoStep4": "Pick the mood of your financial studio — tap any theme to preview it live.",
+    "timezoneAutoSummary": "Auto-detected time zone: {{tz}}",
+    "timezoneChangeToggle": "Change time zone",
+    "goalsSectionTitle": "What would you like to track?",
+    "goalsSectionHint": "Pick any combination of goals or choose a preset below.",
+    "advancedPresetsToggle": "Presets & manual module switches",
+    "lifeGoals": {
+      "everyday": {
+        "title": "Everyday spending & budget",
+        "desc": "Monthly category limits and cashflow pulse."
+      },
+      "savings": {
+        "title": "Cushion & savings goals",
+        "desc": "Build an emergency fund or save for a milestone."
+      },
+      "bills": {
+        "title": "Bills, contracts & receipts",
+        "desc": "Reminders for subscriptions, warranties, and renewals."
+      },
+      "wealth": {
+        "title": "Wealth, investing & retirement",
+        "desc": "Portfolios, bonds, metals, property, and retirement limits."
+      },
+      "household": {
+        "title": "Shared household finances",
+        "desc": "Shared budgets and calm household settlements."
+      },
+      "local": {
+        "title": "Local country pack",
+        "desc": "Official FX rates, local bank parsers, and tax limits."
+      }
+    },
+    "revisitBadge": "Cài đặt không gian",
+    "revisitTitle": "Chỉnh sửa thiết lập không gian",
+    "saveSettings": "Lưu cài đặt",
+    "allLanguagesLabel": "Tất cả 22 ngôn ngữ",
+    "showAllLanguages": "Hiển thị tất cả {{count}} ngôn ngữ",
+    "showPopularLanguages": "Hiển thị ngôn ngữ phổ biến",
+    "timezoneDeviceSummary": "Phát hiện từ thiết bị này: {{tz}}",
+    "timezoneCountrySummary": "Gợi ý theo quốc gia đã chọn: {{tz}}",
+    "timezoneSavedSummary": "Múi giờ đã lưu: {{tz}}",
+    "timezoneManualSummary": "Múi giờ đã chọn: {{tz}}",
+    "countryPackNames": {
+      "PL": "Ba Lan (tỷ giá NBP, PIT-38, IKE/IKZE)"
+    },
+    "previewSampleLabel": "Số dư mẫu của két",
+    "previewLiquidBadge": "Tiền mặt & tài khoản",
+    "previewGoalBadge": "Quỹ dự phòng",
+    "layoutDesktopHint": "Bố cục thanh bên và thanh trên áp dụng cho màn hình máy tính bảng và máy tính."
+  },
+  "accounts": {
+    "title": "Tài khoản",
+    "subtitle": "Theo dõi tài khoản thanh toán, tiết kiệm, tiền mặt, tín dụng, ví thanh toán và tài khoản phụ với số dư chính xác theo đơn vị nhỏ nhất.",
+    "addAccount": "Tài khoản mới",
+    "showArchived": "Hiện đã lưu trữ",
+    "asOfDate": "Tính đến {{day}}",
+    "activeCount": "{{count}} đang hoạt động",
+    "summaryTitle": "Tổng số dư theo tiền tệ",
+    "loadingTitle": "Đang tải tài khoản…",
+    "loadingDescription": "Đang lấy danh sách tài khoản hiển thị và số dư chính xác.",
+    "errorTitle": "Không thể tải tài khoản",
+    "errorDescription": "Máy chủ không trả về danh sách tài khoản. Vui lòng thử lại.",
+    "emptyTitle": "Chưa có tài khoản nào",
+    "emptyDescription": "Tạo tài khoản thanh toán, tiết kiệm, tiền mặt hoặc ví thanh toán đầu tiên kèm số dư đầu kỳ để bắt đầu theo dõi sổ cái.",
+    "createFirst": "Tạo tài khoản đầu tiên",
+    "kinds": {
+      "checking": "Thanh toán",
+      "savings": "Tiết kiệm",
+      "cash": "Tiền mặt",
+      "credit": "Tín dụng",
+      "payment": "Ví thanh toán",
+      "subaccount": "Tài khoản phụ"
+    },
+    "scopes": {
+      "shared": "Chung",
+      "private": "Riêng tư"
+    },
+    "archivedBadge": "Đã lưu trữ",
+    "openingInfo": "Đầu kỳ {{amount}} ngày {{day}}",
+    "parentInfo": "Tài khoản phụ của {{parent}}",
+    "edit": "Sửa",
+    "archive": "Lưu trữ",
+    "unarchive": "Khôi phục",
+    "archiveHistoryHint": "Lưu trữ sẽ ẩn tài khoản khỏi chế độ xem hiện hành nhưng vẫn giữ nguyên toàn bộ lịch sử sổ cái.",
+    "dialog": {
+      "createTitle": "Tạo tài khoản",
+      "createDescription": "Thiết lập loại tài khoản, tiền tệ, phạm vi và số dư đầu kỳ tại một ngày cụ thể.",
+      "editTitle": "Sửa tài khoản",
+      "editDescription": "Cập nhật thông tin hoặc số dư đầu kỳ. Phạm vi không thể thay đổi sau khi tạo.",
+      "nameLabel": "Tên tài khoản",
+      "namePlaceholder": "VD: Tài khoản thanh toán chính",
+      "kindLabel": "Loại tài khoản",
+      "currencyLabel": "Tiền tệ",
+      "scopeLabel": "Phạm vi",
+      "scopeImmutableHint": "Không thể thay đổi phạm vi sau khi tạo.",
+      "parentLabel": "Tài khoản cha (tùy chọn)",
+      "parentNone": "Không có (tài khoản cấp cao nhất)",
+      "openingBalanceLabel": "Số dư đầu kỳ",
+      "openingBalanceHint": "Dùng dấu chấm thập phân (tối đa {{scale}} chữ số thập phân cho {{currency}}).",
+      "openingDateLabel": "Ngày số dư đầu kỳ",
+      "submitCreate": "Tạo tài khoản",
+      "submitEdit": "Lưu thay đổi",
+      "submitting": "Đang lưu…",
+      "errors": {
+        "nameRequired": "Nhập tên tài khoản (1–120 ký tự).",
+        "invalidAmount": "Nhập số tiền thập phân hợp lệ cho {{currency}} (tối đa {{scale}} chữ số thập phân).",
+        "overflow": "Số tiền vượt quá giới hạn số nguyên tối đa của sổ cái.",
+        "dateRequired": "Chọn ngày số dư đầu kỳ hợp lệ.",
+        "revisionConflict": "Tài khoản này đã được sửa ở nơi khác. Hãy tải lại và thử lại.",
+        "currencyConflict": "Không thể đổi tiền tệ sau khi tài khoản đã có giao dịch ghi sổ.",
+        "forbidden": "Vai trò không gian của bạn không cho phép chỉnh sửa tài khoản.",
+        "generic": "Không thể lưu tài khoản. Vui lòng kiểm tra các trường và thử lại."
+      }
+    }
+  },
+  "quickEntry": {
+    "title": "Nhập nhanh & sổ cái",
+    "subtitle": "Ghi khoản chi hoặc thu trong vài giây theo đơn vị nhỏ nhất chính xác, tách theo danh mục hoặc hủy mà không mất lịch sử.",
+    "expense": "Khoản chi",
+    "income": "Khoản thu",
+    "amountLabel": "Số tiền",
+    "amountPlaceholder": "0.00",
+    "accountLabel": "Tài khoản",
+    "dateLabel": "Ngày",
+    "categoryLabel": "Danh mục",
+    "uncategorized": "Chưa phân loại",
+    "addCategory": "Danh mục mới",
+    "newCategoryPlaceholder": "Tên danh mục",
+    "createCategory": "Thêm",
+    "payeeLabel": "Đối tác / nơi nhận (tùy chọn)",
+    "payeePlaceholder": "VD: Tiệm bánh, Siêu thị",
+    "noteLabel": "Ghi chú (tùy chọn)",
+    "notePlaceholder": "Mô tả ngắn",
+    "taxDeductibleLabel": "Khấu trừ thuế (%)",
+    "costCenterLabel": "Trung tâm chi phí",
+    "submit": "Lưu giao dịch",
+    "submitting": "Đang lưu…",
+    "savedToast": "Đã ghi nhận giao dịch.",
+    "noAccountsTitle": "Hãy tạo tài khoản trước",
+    "noAccountsDescription": "Thêm ít nhất một tài khoản đang hoạt động để bắt đầu ghi giao dịch.",
+    "goToAccounts": "Mở tài khoản",
+    "loadingTitle": "Đang tải sổ cái…",
+    "loadingDescription": "Đang lấy tài khoản đang hoạt động, danh mục và giao dịch gần đây.",
+    "errorTitle": "Không thể tải sổ cái",
+    "errorDescription": "Máy chủ không trả về dữ liệu sổ cái. Vui lòng thử lại.",
+    "listTitle": "Giao dịch gần đây",
+    "filteredTitle": "Giao dịch đã lọc",
+    "activeFiltersLabel": "Bộ lọc phân tích đang áp dụng",
+    "filterRangeBadge": "Kỳ: [{{from}}, {{to}})",
+    "filterViewBadge": "Chế độ xem: {{view}}",
+    "filterCategoryBadge": "Danh mục: {{category}}",
+    "filterUncategorizedBadge": "Chỉ mục chưa phân loại",
+    "filterDirectionInflow": "Chỉ dòng tiền vào (+)",
+    "filterDirectionOutflow": "Chỉ dòng tiền ra (−)",
+    "clearFilters": "Xóa bộ lọc",
+    "showVoided": "Hiện giao dịch đã hủy",
+    "emptyTitle": "Chưa có giao dịch nào",
+    "emptyDescription": "Dùng biểu mẫu nhanh phía trên để ghi giao dịch đầu tiên của bạn.",
+    "loadMore": "Tải thêm",
+    "loadingMore": "Đang tải…",
+    "splitButton": "Tách",
+    "tagsButton": "Thẻ",
+    "voidButton": "Hủy",
+    "voidedBadge": "Đã hủy",
+    "splitBadge": "Tách ({{count}})",
+    "baseConverted": "Quy đổi: {{amount}}",
+    "changeCategoryLabel": "Đổi danh mục",
+    "learnBanner": {
+      "titleCreate": "Tạo quy tắc tự động cho \"{{match}}\"?",
+      "titleUpdate": "Cập nhật quy tắc cho \"{{match}}\"?",
+      "categoryArrow": "Gán vào {{category}}",
+      "hitsSummary": "Khớp {{total}} giao dịch ({{uncategorized}} chưa phân loại). Các giao dịch hiện có sẽ không bị ghi đè.",
+      "saveButton": "Lưu quy tắc",
+      "updateButton": "Cập nhật quy tắc",
+      "saving": "Đang lưu quy tắc…",
+      "savedToast": "Đã lưu quy tắc cho các giao dịch sau.",
+      "updatedToast": "Đã cập nhật quy tắc cho các giao dịch sau.",
+      "unchangedToast": "Quy tắc này đã được bật.",
+      "dismiss": "Bỏ qua"
+    },
+    "tagsDialog": {
+      "title": "Thẻ giao dịch",
+      "description": "Gắn hoặc gỡ thẻ trong phạm vi của giao dịch này.",
+      "empty": "Chưa có thẻ nào trong phạm vi này. Tạo thẻ tại mục Danh mục & quy tắc.",
+      "submit": "Lưu thẻ",
+      "submitting": "Đang lưu…"
+    },
+    "splitDialog": {
+      "title": "Tách giao dịch",
+      "description": "Phân bổ chính xác tổng số tiền vào các danh mục. Phần lẻ tiền tệ được chia theo phương pháp phần dư lớn nhất.",
+      "totalLabel": "Mục tiêu",
+      "allocatedLabel": "Đã phân bổ",
+      "remainingLabel": "Còn lại",
+      "balanced": "Đã cân bằng",
+      "categoryLabel": "Danh mục",
+      "toggleSign": "Đảo dấu dòng tách",
+      "amountLabel": "Số tiền",
+      "noteLabel": "Ghi chú",
+      "notePlaceholder": "Ghi chú tùy chọn",
+      "addRow": "Thêm dòng tách",
+      "removeRow": "Xóa dòng",
+      "submit": "Lưu phân tách",
+      "submitting": "Đang lưu…",
+      "privacyHiddenNotice": "Chế độ Riêng tư đang bật — các khoản chia đã được ẩn để không lộ giá trị giao dịch.",
+      "revealToEdit": "Hiện số tiền để chỉnh sửa phần chia"
+    },
+    "errors": {
+      "accountRequired": "Chọn một tài khoản đang hoạt động.",
+      "amountRequired": "Nhập số tiền khác 0 hợp lệ cho {{currency}} (tối đa {{scale}} chữ số thập phân).",
+      "dateRequired": "Chọn ngày hạch toán hợp lệ.",
+      "categoryNameRequired": "Nhập tên danh mục (1–80 ký tự).",
+      "splitPartsInvalid": "Mỗi dòng tách cần có danh mục và số tiền thập phân hợp lệ.",
+      "splitSumMismatch": "Tổng các dòng tách phải bằng chính xác số tiền giao dịch.",
+      "revisionConflict": "Giao dịch này đã được sửa ở nơi khác. Hãy tải lại và thử lại.",
+      "voidedConflict": "Không thể chỉnh sửa giao dịch đã hủy.",
+      "missingFx": "Chưa có tỷ giá FX chính thức cho ngày này.",
+      "overflow": "Số tiền vượt quá giới hạn số nguyên tối đa của sổ cái.",
+      "forbidden": "Vai trò không gian của bạn không cho phép ghi hoặc sửa giao dịch.",
+      "generic": "Không thể lưu giao dịch. Vui lòng thử lại.",
+      "transferTargetRequired": "Chọn một tài khoản đích khác trong cùng phạm vi."
+    },
+    "transfer": "Chuyển khoản",
+    "transferFromAccount": "Từ tài khoản",
+    "transferToAccount": "Đến tài khoản",
+    "transferNoTargetAccount": "Thêm tài khoản hoạt động thứ hai trong phạm vi này để ghi nhận chuyển khoản nội bộ.",
+    "transferTargetAmountLabel": "Số tiền nhận ({{currency}})",
+    "transferDefaultTitle": "Chuyển khoản nội bộ",
+    "saveExpense": "Lưu chi tiêu",
+    "saveIncome": "Lưu thu nhập",
+    "saveTransfer": "Lưu chuyển khoản",
+    "addAccountAndReturn": "Thêm tài khoản & ghi giao dịch",
+    "filterQueryBadge": "Tìm kiếm: “{{query}}”",
+    "filterAccountBadge": "Tài khoản: {{account}}"
+  },
+  "dashboard": {
+    "greeting": "Tổng quan không gian",
+    "loadingTitle": "Đang tải không gian…",
+    "loadingDescription": "Đang lấy tùy chọn, chủ đề và các mô-đun đang bật.",
+    "errorTitle": "Không thể tải tùy chọn không gian",
+    "errorDescription": "Máy chủ không trả về cài đặt không gian của bạn. Hãy thử tải lại."
+  },
+  "cashflow": {
+    "loadingTitle": "Đang tải phân tích dòng tiền…",
+    "loadingDescription": "Đang tính dòng tiền theo đơn vị nhỏ nhất, phân cấp danh mục và số dư."
+  },
+  "import": {
+    "loadingTitle": "Đang tải trình nhập sao kê…",
+    "loadingDescription": "Đang lấy tài khoản đang hoạt động, mẫu ánh xạ đã lưu và bộ phân tích ngân hàng."
+  },
+  "banks": {
+    "loadingTitle": "Đang tải kết nối ngân hàng…",
+    "loadingDescription": "Đang đọc các kết nối ngân hàng hiển thị và trạng thái cấu hình Enable Banking."
+  },
+  "rules": {
+    "loadingTitle": "Đang tải danh mục & quy tắc…",
+    "loadingDescription": "Đang lấy danh mục, thẻ và quy tắc phân loại của không gian làm việc."
+  },
+  "export": {
+    "loadingTitle": "Đang tải công cụ xuất dữ liệu…",
+    "loadingDescription": "Đang chuẩn bị điều khiển xuất kho lưu trữ và siêu dữ liệu OpenAPI 3.0.3."
+  },
+  "budgets": {
+    "loadingTitle": "Đang tải ngân sách…",
+    "loadingDescription": "Đang tính chi tiêu theo danh mục, số dư chuyển kỳ và cảnh báo ngưỡng đang hoạt động.",
+    "disabledTitle": "Mô-đun Ngân sách đang tắt",
+    "disabledDescription": "Bật mô-đun Ngân sách trong Thiết lập không gian để xem và quản lý phong bì chi tiêu. Dữ liệu ngân sách lịch sử không bao giờ bị xóa khi tắt.",
+    "enableModuleAction": "Mở thiết lập không gian"
+  },
+  "goals": {
+    "loadingTitle": "Đang tải mục tiêu…",
+    "loadingDescription": "Đang tính tiến độ theo tiền tệ cơ sở, mức tiết kiệm hằng tháng cần thiết và dự kiến đạt theo nhịp 3 tháng."
+  },
+  "subscriptions": {
+    "loadingTitle": "Đang tải gói đăng ký…",
+    "loadingDescription": "Đang lấy gói đăng ký, đề xuất và cảnh báo trong phạm vi hiện hành."
+  },
+  "methods": {
+    "loadingTitle": "Đang tải phương thức thanh toán…",
+    "loadingDescription": "Đang lấy thẻ và phương thức thanh toán hiển thị trong phạm vi hiện hành."
+  },
+  "forecast": {
+    "loadingTitle": "Đang tải dự báo…",
+    "loadingDescription": "Đang tính quỹ đạo số dư và mức nền chi tiêu biến đổi."
+  },
+  "capture": {
+    "loadingTitle": "Đang tải trình chụp biên lai…",
+    "loadingDescription": "Đang chuẩn bị máy ảnh và công cụ che thông tin tạm thời trước khi tải lên."
+  },
+  "receipt": {
+    "loadingTitle": "Đang tải chi tiết tài liệu…",
+    "loadingDescription": "Đang lấy siêu dữ liệu, gợi ý giao dịch xếp hạng, liên kết và các dòng mục trên biên lai."
+  },
+  "archive": {
+    "loadingTitle": "Đang tải kho tài liệu…",
+    "loadingDescription": "Đang truy vấn tài liệu hiển thị, kết quả tìm kiếm toàn văn và nhắc nhở bảo hành."
+  },
+  "household": {
+    "loadingTitle": "Đang tải không gian & thành viên…",
+    "loadingDescription": "Đang lấy không gian đang hoạt động, thành viên hộ gia đình và lời mời chờ xử lý."
+  },
+  "settlements": {
+    "loadingTitle": "Đang tải quyết toán chung…",
+    "loadingDescription": "Đang mở ảnh chụp quyết toán hộ gia đình được mã hóa cho không gian này."
+  },
+  "aiSettings": {
+    "loadingTitle": "Đang tải cài đặt AI…",
+    "loadingDescription": "Đang lấy trạng thái chấp thuận tự chọn riêng tư và trạng thái nhà cung cấp."
+  },
+  "suggestions": {
+    "loadingTitle": "Đang tải bản nháp AI…",
+    "loadingDescription": "Đang lấy các gợi ý chờ duyệt, trạng thái chấp thuận và danh mục hiển thị."
+  },
+  "assistant": {
+    "loadingTitle": "Đang tải trợ lý AI…",
+    "loadingDescription": "Đang chuẩn bị Agent Skills minh bạch, đề xuất chờ duyệt và thông tin MCP chỉ đọc."
+  },
+  "portfolio": {
+    "loadingTitle": "Đang tải danh mục đầu tư",
+    "loadingDescription": "Đang đọc tài khoản chứng khoán, vị thế đang mở và sổ lệnh giao dịch..."
+  },
+  "crypto": {
+    "loadingTitle": "Đang tải tài sản tiền mã hóa…",
+    "loadingDescription": "Đang lấy địa chỉ chỉ theo dõi, vị thế thủ công và định giá giao ngay."
+  },
+  "metals": {
+    "loadingTitle": "Đang tải kim loại quý",
+    "loadingDescription": "Đang chuẩn bị định giá theo khối lượng chính xác và biểu đồ thị trường."
+  },
+  "property": {
+    "loadingTitle": "Đang tải tài sản & khoản vay…",
+    "loadingDescription": "Đang tính số dư khoản vay chính xác và mô phỏng trả nợ."
+  },
+  "netWorth": {
+    "loadingTitle": "Đang tải lịch sử tài sản ròng",
+    "loadingDescription": "Đang lấy các dòng định giá hằng ngày đã phát hành."
+  },
+  "retirement": {
+    "loadingTitle": "Đang tải hạn mức hưu trí",
+    "loadingDescription": "Đang đánh giá hạn mức tài khoản ưu đãi thuế và mức đóng góp."
+  },
+  "bonds": {
+    "loadingTitle": "Đang tải trái phiếu",
+    "loadingDescription": "Đang định giá các lô nắm giữ và kỳ chốt lãi suất vĩ mô."
+  },
+  "taxReport": {
+    "loadingTitle": "Đang tính PIT-38",
+    "loadingDesc": "Đang tổng hợp khớp lệnh FIFO thông thường, cổ tức nước ngoài và các mục loại trừ."
+  },
+  "techNote": {
+    "legalSource": "Cơ sở pháp lý & chi tiết",
+    "securityDetails": "Chi tiết kỹ thuật bảo mật",
+    "details": "Chi tiết kỹ thuật"
+  },
+  "pickers": {
+    "transactionSearchPlaceholder": "Tìm giao dịch…",
+    "transactionUntitled": "Giao dịch",
+    "transactionSelected": "Giao dịch đã chọn",
+    "clearSelection": "Xóa lựa chọn",
+    "noTransactionsFound": "Không tìm thấy giao dịch phù hợp",
+    "splitSelectLabel": "Chọn khoản chia (tùy chọn)",
+    "splitSelectTransactionFirst": "Hãy chọn giao dịch trước",
+    "splitNoneAvailable": "Toàn bộ giao dịch (không chia)",
+    "splitWholeTransaction": "Toàn bộ giao dịch (tùy chọn chia)",
+    "splitCategoryFallback": "Khoản chia",
+    "memberSearchPlaceholder": "Chọn thành viên gia đình…",
+    "householdMember": "Thành viên gia đình",
+    "noMembersFound": "Không tìm thấy thành viên phù hợp",
+    "selectedCategory": "Danh mục đã chọn",
+    "unknownAccount": "Tài khoản",
+    "untitledDocument": "Tài liệu",
+    "untitledAsset": "Tài sản",
+    "untitledSubscription": "Gói đăng ký",
+    "unknownParty": "Khoản vay"
+  },
+  "issues": {
+    "actions": {
+      "addSalary": "Thêm lương",
+      "openSetup": "Mở thiết lập",
+      "signIn": "Đăng nhập"
+    },
+    "missingPayroll": {
+      "title": "Cần lương gộp để ước tính PPK",
+      "explanation": "Hãy nhập lương gộp hàng tháng nếu bạn tham gia PPK, hoặc ẩn PPK."
+    },
+    "missingLimit": {
+      "title": "Hạn mức năm chưa được công bố",
+      "explanation": "Hạn mức chính thức cho năm này chưa được ban hành."
+    },
+    "limitExceeded": {
+      "title": "Đã vượt hạn mức đóng góp năm",
+      "explanation": "Các khoản đóng góp đã ghi nhận vượt quá hạn mức năm theo quy định."
+    },
+    "moduleDisabled": {
+      "title": "Mục này đang tắt",
+      "explanation": "Bạn có thể bật lại bất kỳ lúc nào trong phần thiết lập mà không mất dữ liệu."
+    },
+    "conflict": {
+      "title": "Dữ liệu đã thay đổi ở màn hình khác",
+      "explanation": "Hãy làm mới và kiểm tra giá trị mới nhất trước khi lưu."
+    },
+    "inconsistent": {
+      "title": "Bản ghi cần kiểm tra nhanh",
+      "explanation": "Hai mục liên kết chưa khớp với nhau."
+    },
+    "forbidden": {
+      "title": "Vai trò của bạn không có quyền thực hiện",
+      "explanation": "Vai trò hiện tại chỉ có quyền xem mục này."
+    },
+    "unauthorized": {
+      "title": "Phiên đăng nhập đã hết hạn",
+      "explanation": "Vui lòng đăng nhập lại để tiếp tục."
+    },
+    "notFound": {
+      "title": "Không tìm thấy mục",
+      "explanation": "Bản ghi có thể đã bị xóa hoặc thuộc phạm vi khác."
+    },
+    "networkError": {
+      "title": "Sự cố kết nối",
+      "explanation": "Không thể kết nối tới máy chủ. Hãy kiểm tra mạng của bạn."
+    },
+    "validationError": {
+      "title": "Kiểm tra lại thông tin đã nhập",
+      "explanation": "Một hoặc nhiều trường chưa đầy đủ hoặc không hợp lệ."
+    },
+    "rateLimited": {
+      "title": "Quá nhiều yêu cầu",
+      "explanation": "Hãy đợi một lát trước khi thử lại."
+    },
+    "aiConsentRequired": {
+      "title": "Quyền truy cập AI đang tắt",
+      "explanation": "Hãy bật tính năng này trong cài đặt AI trước."
+    },
+    "aiKeyRotationRequired": {
+      "title": "Cần khóa API mới cho nhà cung cấp mới",
+      "explanation": "Hãy nhập khóa API mới khi chuyển nhà cung cấp AI."
+    },
+    "aiCapabilityUnsupported": {
+      "title": "Hồ sơ AI này không hỗ trợ",
+      "explanation": "Nhà cung cấp này không hỗ trợ đọc PDF trực tiếp. Hãy dùng CSV/XLSX."
+    },
+    "generic": {
+      "title": "Cần bạn chú ý",
+      "explanation": "Hiện không thể tải dữ liệu này. Hãy thử làm mới sau giây lát."
+    }
+  },
+  "wealthHub": {
+    "heroLabel": "Tổng quan tài sản",
+    "heroDescription": "Tài khoản, đầu tư, trái phiếu, hạn mức hưu trí và tài sản thực trong một góc nhìn gọn gàng.",
+    "noBalancesYet": "Thêm tài khoản đầu tiên để xem tổng tài sản của bạn.",
+    "manageAccounts": "Quản lý tài khoản",
+    "enableInvestmentsTitle": "Theo dõi đầu tư và tài sản",
+    "enableInvestmentsDescription": "Bật mô-đun Đầu tư & tài sản ròng để quản lý danh mục, trái phiếu, crypto, kim loại quý và bất động sản.",
+    "enableInvestmentsAction": "Bật mô-đun Đầu tư",
+    "tiles": {
+      "accountsDesc": "{{count}} tài khoản đang hoạt động.",
+      "netWorthDesc": "Lịch sử tổng hợp hằng ngày và cơ cấu.",
+      "investmentsDesc": "Danh mục, lô mua và cổ tức.",
+      "bondsDesc": "Trái phiếu chính phủ và lãi tích lũy.",
+      "retirementDesc": "Hạn mức năm và khoản đóng góp.",
+      "cryptoDesc": "Ví theo dõi và vị thế thủ công.",
+      "metalsDesc": "Vàng và bạc vật chất.",
+      "propertyDesc": "Bất động sản, xe cộ và khoản vay.",
+      "taxDesc": "Tổng hợp thuế hằng năm.",
+      "valuationsDesc": "Cập nhật hàng loạt giá cổ phiếu, ETF, tiền mã hóa và kim loại."
+    },
+    "updateValuations": "Cập nhật định giá",
+    "dataConnections": "Kết nối & dữ liệu",
+    "heroCashOnlyLabel": "Chỉ số dư tiền mặt ({{currency}})",
+    "statusComplete": "Định giá đầy đủ tính đến {{day}}",
+    "statusPartial": "Định giá một phần ({{day}}) — thiếu {{count}} giá hoặc tỷ giá",
+    "statusCashOnlyNoSnapshot": "Chỉ tiền mặt {{currency}} — chưa có ảnh chụp tài sản ròng",
+    "statusCashOnlyModuleOff": "Chỉ tiền mặt {{currency}} — bật mô-đun Đầu tư & Tài sản ròng để định giá đầy đủ",
+    "statusNetWorthError": "Không thể tải định giá tài sản ròng — chỉ hiển thị tiền mặt {{currency}}",
+    "statusForeignExcluded": "{{count}} tài khoản ngoại tệ chưa tính vào tổng tiền mặt này",
+    "tileNoValuation": "Chưa định giá",
+    "tilePartialBadge": "Định giá một phần",
+    "day0Title": "Bạn muốn bắt đầu từ đâu?",
+    "day0Subtitle": "Thêm tài khoản, khoản đầu tư hoặc bất động sản đầu tiên — phần còn lại sẽ tự động cập nhật.",
+    "showAllTools": "Hiện tất cả công cụ tài sản ({{count}})",
+    "hideAllTools": "Ẩn bớt công cụ tài sản",
+    "toolsHeading": "Mô-đun tài sản & danh mục"
+  },
+  "cmdk": {
+    "button": "Tìm kiếm",
+    "title": "Bảng lệnh",
+    "description": "Đi tới màn hình bất kỳ, chạy thao tác nhanh hoặc hỏi Treso.",
+    "placeholder": "Tìm màn hình, thao tác, tài khoản hoặc giao dịch…",
+    "empty": "Không có kết quả phù hợp.",
+    "footerHints": "↑↓ chọn · ↵ mở · Esc đóng",
+    "askTreso": "Hỏi Treso trợ giúp",
+    "askTresoWithQuery": "Hỏi Treso: {{query}}",
+    "groups": {
+      "actions": "Thao tác nhanh",
+      "destinations": "Đi tới",
+      "transactions": "Giao dịch"
+    },
+    "actions": {
+      "addExpense": "Thêm chi tiêu",
+      "addIncome": "Thêm thu nhập",
+      "importStatement": "Nhập sao kê ngân hàng",
+      "scanReceipt": "Quét hóa đơn",
+      "toggleThemeMode": "Đổi chế độ sáng / tối",
+      "toggleNavMode": "Đổi điều hướng đơn giản / đầy đủ",
+      "togglePrivacy": "Ẩn số tiền",
+      "showAmounts": "Hiện số tiền"
+    },
+    "txSearching": "Đang tìm giao dịch…",
+    "txSearchError": "Không thể tìm giao dịch lúc này. Hãy kiểm tra kết nối và thử lại.",
+    "txSearchEmpty": "Không có giao dịch nào khớp với “{{query}}”."
+  },
+  "mobileDock": {
+    "quickAdd": "Thêm",
+    "sheetTitle": "Thêm vào két",
+    "sheetDescription": "Ghi giao dịch, quét hóa đơn hoặc nhập sao kê ngân hàng.",
+    "expense": "Chi tiêu",
+    "income": "Thu nhập",
+    "receipt": "Hóa đơn",
+    "import": "Nhập",
+    "transfer": "Chuyển khoản nội bộ"
+  },
+  "treso": {
+    "drawerTitle": "Treso",
+    "modeABadge": "Chế độ cục bộ (không AI)",
+    "modeASubtitle": "Local contextual guide — zero external data sent",
+    "privacyActiveSubtitle": "Privacy Mode — amounts hidden",
+    "openLabel": "Open Treso guide",
+    "openHint": "Guide · ⌘J",
+    "mutedRestore": "Show Treso",
+    "searchPlaceholder": "Search tips (e.g. PPK, CSV, shortcuts)…",
+    "privacyHide": "Ẩn số tiền",
+    "privacyShow": "Hiện số tiền",
+    "privacyToggle": "Toggle amount privacy mask",
+    "dismissTip": "Dismiss tip",
+    "restoreTips": "Restore tips",
+    "noTipsTitle": "No matching tips",
+    "noTipsDescription": "Try another keyword or restore dismissed tips.",
+    "upgradeTitle": "Want to chat with Treso about your numbers?",
+    "upgradeDescription": "Right now I run 100% locally. You can optionally connect your own key (Claude, ChatGPT, Gemini, OpenRouter) or local Ollama with explicit per-purpose consent.",
+    "upgradeCta": "Configure optional AI",
+    "zeroAiFooter": "Chế độ cục bộ (không AI)",
+    "muteCta": "Tắt tiếng Treso",
+    "unmuteCta": "Unmute Treso",
+    "snapHalf": "Half height",
+    "snapFull": "Full height",
+    "privacyAmountHidden": "Đã ẩn số tiền",
+    "openHintShortcut": "Hướng dẫn · {{shortcut}}",
+    "footerHint": "Mọi thay đổi chỉ được lưu sau khi bạn xác nhận",
+    "pendingReviewBadge": "Chờ duyệt ({{count}})",
+    "pendingReviewTitle": "Mục đang chờ bạn phê duyệt",
+    "pendingProposalsLabel": "Thao tác & quy tắc (Treso)",
+    "pendingProposalsHint": "Giao dịch, ngân sách, mục tiêu và quy tắc",
+    "pendingDraftsLabel": "Tài liệu & gợi ý AI",
+    "pendingDraftsHint": "OCR hóa đơn, danh mục và xem trước PDF",
+    "searchPlaceholderGlobal": "Tìm mẹo hướng dẫn (vd. CSV, ngân sách, phím tắt)…",
+    "footerHintMobile": "Chỉ lưu sau khi xác nhận",
+    "pendingReviewSplitBoth": "Thao tác ({{ops}}) · Tài liệu & gợi ý ({{drafts}})",
+    "pendingReviewSplitOps": "Thao tác ({{count}})",
+    "pendingReviewSplitDrafts": "Tài liệu & gợi ý ({{count}})"
+  },
+  "confirm": {
+    "deleting": "Đang xóa…",
+    "archiving": "Đang lưu trữ…",
+    "revoking": "Đang thu hồi…",
+    "processing": "Đang xử lý…",
+    "budgetDeleteTitle": "Xóa ngân sách “{{name}}”?",
+    "budgetDeleteDesc": "Xóa vĩnh viễn ngân sách và cảnh báo ngưỡng. Giao dịch của bạn không bị xóa.",
+    "budgetArchiveInstead": "Lưu trữ thay thế",
+    "ruleDeleteTitle": "Xóa quy tắc phân loại?",
+    "ruleDeleteDesc": "Các giao dịch sau này sẽ không còn tự động phân loại theo “{{name}}”.",
+    "ruleDisableInstead": "Tắt thay thế",
+    "tagDeleteTitle": "Xóa thẻ “{{name}}”?",
+    "tagDeleteDesc": "Xóa thẻ và gỡ khỏi giao dịch mà không xóa giao dịch.",
+    "txVoidTitle": "Hủy hiệu lực giao dịch này?",
+    "txVoidDesc": "{{label}} ({{amount}}) sẽ được loại khỏi số dư và báo cáo nhưng vẫn giữ trong lịch sử kiểm toán.",
+    "txVoidAction": "Hủy hiệu lực giao dịch",
+    "accountArchiveTitle": "Lưu trữ tài khoản “{{name}}”?",
+    "accountArchiveDesc": "Tài khoản lưu trữ sẽ ẩn khỏi tổng số đang hoạt động. Toàn bộ lịch sử được giữ nguyên và có thể khôi phục.",
+    "accountArchiveAction": "Lưu trữ tài khoản",
+    "inboxRejectTitle": "Từ chối mục đến?",
+    "inboxRejectDesc": "“{{label}}” sẽ được đánh dấu từ chối và không ghi sổ.",
+    "inboxRejectAction": "Từ chối mục",
+    "projectPartDetachTitle": "Gỡ giao dịch khỏi dự án?",
+    "projectPartDetachDesc": "“{{label}}” sẽ bị gỡ khỏi dự án, giao dịch gốc trong sổ vẫn giữ nguyên.",
+    "projectPartDeleteTitle": "Xóa hạng mục dự kiến?",
+    "projectPartDeleteDesc": "“{{label}}” sẽ bị xóa vĩnh viễn khỏi chi phí dự kiến của dự án.",
+    "projectPartDetachAction": "Gỡ khỏi dự án",
+    "retirementDeleteTitle": "Xóa khoản đóng hưu trí?",
+    "retirementDeleteDesc": "Xóa khoản đóng {{amount}} ngày {{day}}? Hạn mức năm sẽ được tính lại ngay.",
+    "retirementDeleteAria": "Xóa khoản đóng ngày {{day}}",
+    "energyDeleteTitle": "Xóa bản ghi nhiên liệu / sạc điện?",
+    "energyDeleteDesc": "Xóa bản ghi ngày {{day}} ({{amount}})? Thống kê tiêu thụ sẽ được tính lại.",
+    "energyDeleteAria": "Xóa bản ghi năng lượng ngày {{day}}",
+    "securitySessionRevokeTitle": "Đăng xuất thiết bị này?",
+    "securitySessionRevokeDesc": "Phiên từ xa ({{device}}) sẽ bị đăng xuất ngay lập tức.",
+    "securityCurrentSessionRevokeTitle": "Đăng xuất khỏi thiết bị hiện tại?",
+    "securityCurrentSessionRevokeDesc": "Bạn sắp kết thúc phiên đang hoạt động trên trình duyệt này và quay lại màn hình đăng nhập.",
+    "securityPatRevokeTitle": "Thu hồi mã truy cập “{{name}}”?",
+    "securityPatRevokeDesc": "Các tập lệnh hoặc tích hợp MCP dùng mã này sẽ mất quyền truy cập ngay lập tức.",
+    "securityInboxPatRevokeTitle": "Thu hồi mã hộp thư “{{name}}”?",
+    "securityInboxPatRevokeDesc": "Chuyển tiếp dùng mã này sẽ ngừng gửi mục vào hộp thư tài chính.",
+    "securityPasskeyRemoveTitle": "Gỡ passkey “{{name}}”?",
+    "securityPasskeyRemoveDesc": "Bạn sẽ không thể đăng nhập bằng passkey này cho đến khi đăng ký lại.",
+    "securityTotpDisableTitle": "Tắt xác thực hai bước (2FA)?",
+    "securityTotpDisableDesc": "Tài khoản chỉ còn bảo vệ bằng mật khẩu hoặc passkey mà không có mã 6 chữ số.",
+    "methodArchiveTitle": "Lưu trữ phương thức thanh toán “{{name}}”?",
+    "methodArchiveDesc": "Nhắc nhở hết hạn thẻ sẽ dừng. Lịch sử giao dịch được giữ nguyên.",
+    "methodArchiveLinkedWarning": "Có {{count}} gói đăng ký đang hoạt động dùng phương thức này — hãy cập nhật tại đó.",
+    "methodArchiveViewSubs": "Xem gói đăng ký",
+    "methodArchiveAction": "Lưu trữ phương thức",
+    "contractNoticeTitle": "Đánh dấu thông báo hủy đã gửi?",
+    "contractNoticeDesc": "Xác nhận ngày thực tế bạn đã gửi thông báo hủy cho “{{name}}”.",
+    "contractNoticeDateLabel": "Ngày gửi thông báo",
+    "contractNoticeAction": "Lưu ngày gửi",
+    "contractCancelConfirmTitle": "Xác nhận chấm dứt hợp đồng?",
+    "contractCancelConfirmDesc": "Kiểm tra ngày xác nhận cho “{{name}}”.",
+    "contractCancelConfirmDateLabel": "Ngày xác nhận hủy",
+    "contractCancelConfirmAction": "Xác nhận hủy"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "emergencyVault": {
+    "title": "Cassaforte di emergenza",
+    "description": "Checklist di continuità protetta da riautenticazione e istruzioni essenziali per contatti familiari di fiducia.",
+    "emptyTitle": "La cassaforte di emergenza è vuota",
+    "emptyDescription": "Conserva i riferimenti agli istituti essenziali e i promemoria di revisione periodica protetti da riautenticazione recente.",
+    "reviewInterval": "Revisione periodica ogni {{days}} giorno/i",
+    "reviewNeeded": "Revisione consigliata",
+    "upToDate": "Aggiornata",
+    "reviewReasonsTitle": "Motivi di revisione",
+    "reviewReasons": {
+      "empty_vault": "Nessuna voce di continuità ancora salvata",
+      "review_date_due": "Data di revisione programmata raggiunta",
+      "wealth_changed": "Conti o beni modificati dall'ultimo aggiornamento della cassaforte"
+    },
+    "forbiddenTitle": "Password, PIN, numeri completi di carta, CVV, segreti 2FA, codici di recupero, token API, chiavi private e frasi seed sono severamente vietati.",
+    "limitationNotice": "La validazione dei pattern blocca formati noti di credenziali, numeri di carta, chiavi private, seed e token, ma non può garantire il rilevamento di password arbitrarie scritte come parole comuni. Non inserire mai password o segreti; note grezze e testo degli allegati non vengono mai importati automaticamente.",
+    "addItemTitle": "Aggiungi voce di continuità controllata",
+    "editItemTitle": "Aggiorna voce di continuità",
+    "formHint": "Descrizioni brevi fino a 240 caratteri. Sono accettate solo le ultime 4 cifre e indirizzi crypto pubblici validati sulla rete.",
+    "itemsTitle": "Voci di continuità salvate",
+    "itemsDescription": "Cifrate con la DEK del tuo ambito; mai incluse nei backup ZIP standard.",
+    "inventoryTitle": "Riferimenti a beni e contratti rilevati",
+    "inventoryDescription": "Riferimenti sintetici dai tuoi ambiti visibili (nessuna nota grezza né testo degli allegati).",
+    "inventoryCount": "{{count}} voce/i visibile/i",
+    "actions": "Azioni",
+    "saveBtn": "Salva voce",
+    "updateBtn": "Aggiorna voce",
+    "saving": "Salvataggio...",
+    "editBtn": "Modifica",
+    "cancelEdit": "Annulla",
+    "savedNotice": "Voce di continuità cifrata e salvata.",
+    "updatedNotice": "Voce di continuità aggiornata.",
+    "loadError": "Impossibile caricare le voci della cassaforte di emergenza.",
+    "saveError": "Impossibile salvare la voce nella cassaforte di emergenza.",
+    "visibility": {
+      "private": "Privato (solo io)",
+      "shared": "Condiviso (famiglia)"
+    },
+    "fields": {
+      "section": "Sezione",
+      "visibility": "Ambito",
+      "label": "Istituto o nome voce",
+      "contact": "Canale di contatto",
+      "instruction": "Istruzione di continuità",
+      "last4": "Ultime 4 cifre (opzionale)",
+      "location": "Ubicazione documenti o hardware (opzionale)",
+      "publicAddress": "Indirizzo crypto pubblico (opzionale)",
+      "reviewOn": "Prossima data di revisione (opzionale)"
+    },
+    "placeholders": {
+      "label": "es. Conto corrente banca principale",
+      "contact": "es. Numero assistenza successioni o consulente",
+      "instruction": "es. Presentare i documenti in filiale; nessuna password o PIN",
+      "location": "es. Raccoglitore di casa scaffale 2",
+      "publicAddress": "es. bc1... o 0x... o solana:..."
+    },
+    "sections": {
+      "banks": "Banche",
+      "brokers": "Broker",
+      "bonds": "Titoli di Stato",
+      "crypto": "Crypto",
+      "metals": "Metalli preziosi",
+      "real_estate": "Immobili",
+      "vehicles": "Veicoli",
+      "loans": "Prestiti e passività",
+      "policies": "Assicurazioni e polizze",
+      "business": "Azienda e contabilità",
+      "instructions": "Istruzioni e contatti"
+    },
+    "export": {
+      "title": "Esportazione HTML/PDF stampabile con riautenticazione",
+      "description": "Genera un documento HTML offline autonomo da stampare localmente in PDF, senza risorse esterne, senza cache PWA e con rigoroso isolamento dell'ambito.",
+      "scopeLabel": "Ambito patrimoniale incluso",
+      "views": {
+        "mine": "Il mio patrimonio (solo Privato)",
+        "ours": "Condiviso (solo Famiglia)",
+        "all": "Mio + Condiviso (mai privato del partner)"
+      },
+      "amountsLabel": "Visibilità degli importi",
+      "amounts": {
+        "none": "Nessun importo (predefinito)",
+        "approximate": "Approssimativi (arrotondati alle migliaia)",
+        "full": "Importi completi esatti"
+      },
+      "includeLocations": "Includi ubicazioni fisiche di beni e hardware",
+      "includeAddresses": "Includi indirizzi crypto pubblici",
+      "selectCol": "Includi",
+      "selectionModeLabel": "Modalità di selezione esportazione",
+      "selectionModes": {
+        "explicit": "Solo voci selezionate esplicitamente ({{items}} voce/i cassaforte, {{inventory}} riferimento/i beni)",
+        "allInView": "Tutto ciò che è visibile nell'ambito scelto (conferma esplicita)"
+      },
+      "selectionRequired": "Seleziona almeno una voce della cassaforte o un riferimento a un bene sopra, oppure passa esplicitamente alla modalità di esportazione completa dell'ambito.",
+      "reauthPasswordLabel": "Conferma la tua password per autorizzare questa esportazione monouso",
+      "noAutoDeliveryNotice": "Tresorium non invia mai automaticamente i file della cassaforte di emergenza e non implementa interruttori dead-man's switch. Ogni partner conferma ed esporta la propria parte privata.",
+      "downloadHtmlBtn": "Conferma e scarica HTML stampabile",
+      "exporting": "Autorizzazione ed esportazione...",
+      "downloadedNotice": "File HTML stampabile della cassaforte di emergenza scaricato localmente. Aprilo offline e stampalo in PDF se desideri.",
+      "passwordRequired": "Inserisci la tua password attuale per confermare questa esportazione.",
+      "reauthFailed": "Riautenticazione non riuscita. Verifica la password e riprova.",
+      "failed": "Esportazione della cassaforte di emergenza non riuscita o bloccata.",
+      "outOfScopeBadge": "Fuori dall'ambito di esportazione",
+      "summaryTitle": "Riepilogo esportazione",
+      "summaryIncluded": "Verranno esportate {{total}} voci ({{items}} elementi cassaforte, {{inventory}} voci inventario) nell'ambito: {{scope}}.",
+      "scopeMismatchWarning": "{{excluded}} voci selezionate sono fuori dall'ambito ({{scope}}) e verrebbero omesse. Estendi l'ambito a Tutto o rimuovi tali selezioni prima di esportare.",
+      "expandScopeAction": "Includi tutti gli ambiti",
+      "pruneExcludedAction": "Deseleziona voci fuori ambito",
+      "scopeSyncing": "Sincronizzazione del riepilogo per l'ambito selezionato…",
+      "scopeSyncError": "Impossibile caricare le voci per l'ambito di esportazione selezionato. Riprova."
+    },
+    "bundle": {
+      "recipientLabel": "Destinatario pubblico age offline (opzionale, per pacchetto .zip.age)",
+      "recipientPlaceholder": "age1pq1... o age1...",
+      "separateChannelHint": "Incolla SOLO il destinatario pubblico age (mai AGE-SECRET-KEY-...). Consegna la chiave privata di decifratura tramite un canale fisico o separato e verifica una volta la decifratura offline.",
+      "downloadAgeBtn": "Conferma e scarica pacchetto cifrato .zip.age",
+      "recipientRequired": "Inserisci un destinatario pubblico age valido (age1pq1... o age1...) per creare un pacchetto cifrato.",
+      "downloadedNotice": "Pacchetto cifrato .zip.age della cassaforte di emergenza scaricato. Verifica la decifratura offline con age v1.4.0 ufficiale e controlla gli hash SHA-256 di manifest.json.",
+      "failed": "Esportazione del pacchetto cifrato della cassaforte non riuscita o bloccata."
+    },
+    "statusChecking": "Verifica...",
+    "statusError": "Stato non disponibile",
+    "statusEmpty": "Non ancora configurato",
+    "closeFormBtn": "Nascondi modulo"
+  }
+}

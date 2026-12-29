@@ -1,0 +1,226 @@
+{
+  "budgets-goals-guide": {
+    "title": "Anggaran tenang & dana darurat",
+    "body": "Pantau batas bulanan untuk 3–5 kategori paling berdampak dan padukan dengan target dana darurat agar kemajuan bulanan tetap stabil.",
+    "actionLabel": "Buka Target",
+    "keywords": [
+      "anggaran",
+      "target",
+      "dana darurat",
+      "tabungan"
+    ]
+  },
+  "budgets-rollover-alerts": {
+    "title": "Anggaran bulanan, rollover & peringatan ambang tenang",
+    "body": "Tetapkan batas pada 3–5 kategori terpenting. Aktifkan rollover untuk membawa sisa anggaran ke bulan berikutnya, lalu pilih ambang peringatan sesuai kebutuhan (mis. 80% dan 100%).",
+    "actionLabel": "Kelola kategori",
+    "keywords": [
+      "anggaran",
+      "rollover",
+      "batas",
+      "peringatan",
+      "ambang"
+    ]
+  },
+  "budgets-over-limit-signal": {
+    "title": "Satu atau lebih anggaran mencapai 100%",
+    "body": "Periksa transaksi mana yang membuat kategori melewati batas atau cek apakah pengeluaran proyek sekali jalan sebaiknya dikecualikan dari pengeluaran bulanan biasa.",
+    "actionLabel": "Periksa transaksi",
+    "keywords": [
+      "anggaran",
+      "lewat batas",
+      "peringatan",
+      "berlebih"
+    ]
+  },
+  "goals-envelope-vs-account": {
+    "title": "Amplop virtual vs rekening tabungan khusus",
+    "body": "Gunakan target amplop untuk menyisihkan sebagian saldo rekening yang ada tanpa membuka rekening baru, atau tautkan rekening tabungan khusus agar seluruh saldonya terlacak otomatis.",
+    "actionLabel": "Cek rekening",
+    "keywords": [
+      "target",
+      "amplop",
+      "rekening khusus",
+      "tabungan",
+      "dana darurat"
+    ]
+  },
+  "goals-balance-unknown-signal": {
+    "title": "Progres target membutuhkan saldo awal rekening",
+    "body": "Minimal satu rekening tertaut belum memiliki saldo awal. Tetapkan saldo awalnya di layar Rekening agar progres target dan perkiraan tercapainya terhitung akurat.",
+    "actionLabel": "Buka Rekening",
+    "keywords": [
+      "target",
+      "saldo awal",
+      "belum diketahui",
+      "rekening"
+    ]
+  },
+  "subscriptions-recurring-audit": {
+    "title": "Audit tagihan rutin per kartu pembayaran",
+    "body": "Pantau langganan bulanan dan tahunan beserta kartu yang ditagih. Tresorium juga mendeteksi pola transaksi berulang secara otomatis agar tidak ada yang terlewat.",
+    "actionLabel": "Kelola metode pembayaran",
+    "keywords": [
+      "langganan",
+      "berulang",
+      "kartu",
+      "audit",
+      "bulanan",
+      "tahunan"
+    ]
+  },
+  "subscriptions-upcoming-signal": {
+    "title": "Perpanjangan langganan mendatang terdeteksi",
+    "body": "Periksa perpanjangan yang jatuh tempo dalam 1, 7, atau 30 hari ke depan agar Anda bisa menjeda atau membatalkan paket yang tak lagi dipakai sebelum siklus tagihan berikutnya.",
+    "keywords": [
+      "langganan",
+      "perpanjangan",
+      "mendatang",
+      "peringatan"
+    ]
+  },
+  "methods-last4-safety": {
+    "title": "Hanya 4 digit terakhir & cek dampak kartu hilang",
+    "body": "Simpan hanya label, 4 digit terakhir, dan bulan kedaluwarsa — nomor kartu penuh (PAN), CVV, dan PIN diblokir ketat. Gunakan simulator dampak untuk melihat semua langganan yang terdampak jika kartu hilang atau diganti.",
+    "actionLabel": "Buka Langganan",
+    "keywords": [
+      "metode",
+      "kartu",
+      "last4",
+      "kedaluwarsa",
+      "dampak",
+      "pan"
+    ]
+  },
+  "methods-expired-card-signal": {
+    "title": "Satu kartu pembayaran aktif telah kedaluwarsa",
+    "body": "Tinjau langganan yang tertaut dan perbarui metode pembayarannya agar tagihan rutin tidak gagal mendadak.",
+    "actionLabel": "Tinjau Langganan",
+    "keywords": [
+      "kartu",
+      "kedaluwarsa",
+      "metode pembayaran",
+      "langganan"
+    ]
+  },
+  "forecast-horizon-whatif": {
+    "title": "Proyeksi arus kas & skenario simulasi sementara",
+    "body": "Proyeksi menggabungkan saldo awal, aliran terjadwal, langganan, pinjaman, dan pengeluaran variabel historis selama 1–12 bulan. Penyesuaian simulasi hanya tersimpan di memori dan tidak pernah mengubah buku besar.",
+    "keywords": [
+      "proyeksi",
+      "simulasi",
+      "what-if",
+      "horizon",
+      "arus kas"
+    ]
+  },
+  "forecast-insufficient-history-signal": {
+    "title": "Tambahkan minimal satu bulan penuh riwayat pengeluaran",
+    "body": "Tanpa satu bulan kalender penuh transaksi tercatat, pengeluaran variabel dianggap nol. Impor mutasi CSV terbaru agar dasar proyeksi lebih realistis.",
+    "actionLabel": "Panduan impor CSV",
+    "keywords": [
+      "proyeksi",
+      "riwayat",
+      "dasar",
+      "csv",
+      "impor"
+    ]
+  },
+  "projects-envelope-exclude-typical": {
+    "title": "Memisahkan renovasi & perjalanan dari anggaran bulanan",
+    "body": "Kelompokkan transaksi aktual, pengembalian dana, dan rencana biaya dalam satu amplop proyek. Aktifkan 'Kecualikan dari pengeluaran biasa' agar proyek besar sekali jalan tidak mengacaukan rata-rata bulanan Anda.",
+    "keywords": [
+      "proyek",
+      "renovasi",
+      "perjalanan",
+      "pengeluaran biasa",
+      "amplop"
+    ]
+  },
+  "projects-incomplete-signal": {
+    "title": "Total proyek membutuhkan kurs valas yang belum ada",
+    "body": "Satu atau lebih item mata uang asing dalam proyek ini belum memiliki kurs pada tanggalnya. Segarkan kurs gratis atau catat kurs manual agar total terhitung lengkap.",
+    "actionLabel": "Buka Valuasi",
+    "keywords": [
+      "proyek",
+      "kurs",
+      "valas",
+      "tidak lengkap",
+      "mata uang"
+    ]
+  },
+  "personal-loans-pseudonyms": {
+    "title": "Patungan & catatan utang piutang dengan nama panggilan lokal",
+    "body": "Tandai teman atau keluarga dengan nama panggilan singkat lokal (tanpa email atau nomor telepon). Beralih antara mode standar dan hati-hati untuk mengatur apakah piutang terbuka dihitung ke kekayaan bersih.",
+    "keywords": [
+      "pinjaman pribadi",
+      "utang piutang",
+      "patungan",
+      "piutang",
+      "nama panggilan"
+    ]
+  },
+  "personal-loans-open-signal": {
+    "title": "Mencatat cicilan sebagian atau saling hapus saldo",
+    "body": "Gunakan Selesaikan pada klaim terbuka mana pun untuk mencatat transfer bank, pelunasan tunai, atau saling hapus tanpa mengubah transaksi pengeluaran aslinya.",
+    "keywords": [
+      "pinjaman pribadi",
+      "selesaikan",
+      "pelunasan",
+      "saling hapus"
+    ]
+  },
+  "contracts-notice-windows": {
+    "title": "Jangan pernah lewatkan tenggat pemberitahuan kontrak",
+    "body": "Pantau polis asuransi, sewa, utilitas, dan kontrak telekomunikasi beserta masa pemberitahuannya. Tresorium menghitung batas akhir pembatalan sebelum perpanjangan otomatis berjalan diam-diam.",
+    "keywords": [
+      "kontrak",
+      "pemberitahuan",
+      "tenggat",
+      "perpanjangan otomatis",
+      "asuransi"
+    ]
+  },
+  "contracts-expiring-signal": {
+    "title": "Jendela pemberitahuan kontrak segera tiba",
+    "body": "Tinjau kontrak yang mendekati tenggat pemberitahuan agar Anda sempat bernegosiasi ulang, berganti penyedia, atau membatalkan sebelum diperpanjang otomatis.",
+    "keywords": [
+      "kontrak",
+      "berakhir",
+      "tenggat",
+      "perpanjangan"
+    ]
+  },
+  "inflation-l1-categories": {
+    "title": "Inflasi pribadi Tingkat 1 dari pengeluaran rutin",
+    "body": "Tingkat 1 membandingkan pengeluaran tahunan (YoY) nyata Anda pada kategori rutin dan langganan secara otomatis, memisahkan efek harga dari perubahan jumlah beli.",
+    "keywords": [
+      "inflasi",
+      "inflasi pribadi",
+      "yoy",
+      "kategori",
+      "tingkat 1"
+    ]
+  },
+  "inflation-l2-basket": {
+    "title": "Keranjang produk Tingkat 2 & pelacakan shrinkflation",
+    "body": "Tingkat 2 melacak harga satuan tepat (per kg, liter, atau buah) dari item baris struk yang sudah dikonfirmasi dan menandai shrinkflation saat ukuran kemasan menyusut di harga sama.",
+    "keywords": [
+      "inflasi",
+      "keranjang",
+      "shrinkflation",
+      "item struk",
+      "tingkat 2"
+    ]
+  },
+  "inflation-consent-signal": {
+    "title": "Konfirmasi izin keranjang pribadi untuk membuka Tingkat 2",
+    "body": "Keranjang produk sepenuhnya bersifat pribadi untuk Anda. Berikan izin eksplisit di layar ini untuk mulai menormalkan item struk ke keranjang inflasi pribadi Anda.",
+    "keywords": [
+      "inflasi",
+      "izin",
+      "keranjang",
+      "privasi"
+    ]
+  }
+}

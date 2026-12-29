@@ -1,0 +1,152 @@
+{
+  "projects": {
+    "title": "Projekte & Anlässe",
+    "description": "Verfolge mehrmonatige Renovierungen, Reisen und einmalige Vorhaben über drei Währungen, ohne deinen echten Cashflow zu verzerren.",
+    "emptyTitle": "Noch keine Projekte",
+    "emptyDescription": "Erstelle ein Projekt- oder Reisebudget, um Ausgaben, geplante Meilensteine und Erstattungen in der Projektwährung zu verfolgen.",
+    "activeCount": "{{count}} aktive(s) Projekt(e)",
+    "loadingTitle": "Projekte werden geladen",
+    "loadingDescription": "Projektbudgets und Drei-Währungs-Zuordnungen werden geladen.",
+    "errorTitle": "Projekte konnten nicht geladen werden",
+    "errorDescription": "Beim Laden der Projekte ist ein Fehler aufgetreten. Bitte erneut versuchen.",
+    "createButton": "Neues Projekt",
+    "editButton": "Projekt bearbeiten",
+    "addPlannedButton": "Planposten +",
+    "assignTxButton": "Projekt zuweisen",
+    "openProjectsButton": "Projekte öffnen",
+    "showArchived": "Archivierte zeigen",
+    "statuses": {
+      "planned": "Geplant",
+      "active": "Aktiv",
+      "completed": "Abgeschlossen",
+      "archived": "Archiviert"
+    },
+    "partKinds": {
+      "expense": "Ausgabe",
+      "refund": "Erstattung",
+      "planned_expense": "Geplante Ausgabe",
+      "expected_refund": "Erwartete Erstattung"
+    },
+    "kpi": {
+      "budget": "Budget",
+      "spent": "Ausgegeben",
+      "baseSpent": "In Basiswährung",
+      "received": "Erhaltene Erstattungen",
+      "planned": "Geplante Kosten",
+      "expected": "Erwartete Erstattungen",
+      "remaining": "Restbudget",
+      "estimate": "Prognose Gesamtkosten",
+      "incompleteValue": "Unvollständig (FX fehlt)"
+    },
+    "flags": {
+      "excludedFromTypical": "Von typischen Monatsausgaben ausgenommen",
+      "includedInTypical": "In typischen Monatsausgaben enthalten",
+      "linkedAsset": "Mit Vermögenswert verknüpft"
+    },
+    "provenance": {
+      "trigger": "Woher kommt diese Zahl?",
+      "period": "Analysezeitraum: {{from}} – {{to}}",
+      "asOf": "Bewertet zum: {{day}}",
+      "currency": "Projektwährung: {{currency}}",
+      "version": "Formelversion: {{version}}",
+      "sourcesTitle": "Daten- & FX-Quellen",
+      "assumptionsTitle": "Annahmen",
+      "incompleteTitle": "Unvollständige FX-Daten – keine stillen Nullen",
+      "incompleteDescription": "Für mindestens einen geplanten Fremdwährungsposten fehlt ein Szenario- oder Referenzkurs: {{missing}}"
+    },
+    "overruns": {
+      "title": "Kategorielimits & Überschreitungen",
+      "empty": "Für dieses Projekt sind keine Kategorielimits festgelegt.",
+      "colCategory": "Kategorie",
+      "colLimit": "Limit",
+      "colSpent": "Netto ausgegeben",
+      "colStatus": "Status",
+      "overrunBadge": "Über Limit: {{amount}}",
+      "withinLimitBadge": "Im Limit"
+    },
+    "topExpenses": {
+      "title": "Größte Ausgaben",
+      "empty": "Diesem Projekt wurden noch keine realen Ausgaben zugeordnet.",
+      "colItem": "Posten",
+      "colDate": "Datum",
+      "colOriginal": "Original",
+      "colProject": "Projektwert",
+      "colBase": "Basiswert",
+      "colFx": "FX-Quelle"
+    },
+    "parts": {
+      "title": "Projektbuchungen & Planposten",
+      "empty": "Noch keine verknüpften oder geplanten Einträge.",
+      "colKind": "Typ",
+      "colLabel": "Beschreibung",
+      "colDate": "Datum",
+      "colOriginal": "Original",
+      "colProject": "Projektwert",
+      "colFx": "FX / Szenario",
+      "colActions": "Aktionen",
+      "removeButton": "Entfernen",
+      "scenarioTag": "Szenario: {{source}}",
+      "frozenTag": "Eingefroren: {{source}}",
+      "cachedTag": "Referenzkurs: {{source}}",
+      "filterLabel": "Filter project items",
+      "filterAll": "All",
+      "filterLargest": "Largest expenses",
+      "filterPlanned": "Planned"
+    },
+    "documents": {
+      "title": "Projektdokumente",
+      "empty": "Noch keine Dokumente mit diesem Projekt verknüpft."
+    },
+    "typical": {
+      "title": "Vergleich typischer Monatsausgaben",
+      "description": "Ausgenommene Projekte fließen nicht in den typischen Konsum, die Prognose-Basis oder Standard-FIRE ein – historischer Cashflow, Salden und Jahressummen bleiben unverändert.",
+      "withoutExcluded": "Typische Ausgaben (ohne ausgenommene Projekte)",
+      "withProjects": "Gesamtausgaben (inkl. aller Projekte)",
+      "delta": "Ausgenommene Projektausgaben im Zeitraum"
+    },
+    "form": {
+      "createTitle": "Projektbudget erstellen",
+      "editTitle": "Projektbudget bearbeiten",
+      "nameLabel": "Projektname",
+      "namePlaceholder": "z. B. Prag-Reise oder Badrenovierung",
+      "currencyLabel": "Projektwährung",
+      "budgetLabel": "Gesamtbudget ({{currency}})",
+      "statusLabel": "Status",
+      "startsOnLabel": "Startdatum (optional)",
+      "endsOnLabel": "Enddatum (optional)",
+      "visibilityLabel": "Sichtbarkeit",
+      "visibilityPrivate": "Privat",
+      "visibilityShared": "Gemeinsam",
+      "excludeTypicalLabel": "Von typischen Monatsausgaben ausnehmen",
+      "excludeTypicalHint": "Schließt das Projekt aus Ausgaben-Durchschnitten und Prognose-Basis aus, ohne Cashflow oder Kontostände zu verändern.",
+      "saveButton": "Projekt speichern",
+      "saving": "Wird gespeichert…",
+      "cancelButton": "Abbrechen",
+      "plannedTitle": "Planposten oder erwartete Erstattung hinzufügen",
+      "plannedKindLabel": "Eintragstyp",
+      "plannedLabel": "Beschreibung",
+      "plannedLabelPlaceholder": "z. B. Restzahlung Hotel oder Flugerstattung",
+      "plannedDateLabel": "Erwartetes Datum",
+      "plannedCurrencyLabel": "Währung",
+      "plannedAmountLabel": "Betrag",
+      "scenarioFxLabel": "Szenario-Kurs zu {{currency}} (optional, z. B. 0.04)",
+      "scenarioFxHint": "Gilt nur für künftige Planposten; ändert niemals historische Ausgaben.",
+      "addPlannedSubmit": "Planposten hinzufügen",
+      "quickAssignLabel": "Projekt (optional)",
+      "quickAssignNone": "Kein Projekt"
+    },
+    "errors": {
+      "overAllocation": "Die Zuordnung übersteigt den noch freien Restbetrag der Quellbuchung.",
+      "notFound": "Projekt oder Quelleintrag im sichtbaren Bereich nicht gefunden.",
+      "revisionConflict": "Dieses Projekt wurde in einem anderen Tab geändert. Lade neu und versuche es erneut.",
+      "invalidAmount": "Gib einen gültigen Betrag für {{currency}} ein.",
+      "nameRequired": "Gib einen Projektnamen ein.",
+      "quickAssignFailed": "Buchung gespeichert, aber Projektzuordnung fehlgeschlagen. Ordne sie unter „Projekte“ zu.",
+      "generic": "Aktion fehlgeschlagen. Bitte erneut versuchen."
+    },
+    "fxSources": {
+      "identity": "No FX conversion",
+      "scenarioUser": "Custom rate"
+    }
+  }
+}

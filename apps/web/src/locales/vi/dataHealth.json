@@ -1,0 +1,187 @@
+{
+  "dataHealth": {
+    "title": "Sức khỏe dữ liệu",
+    "description": "Tính liên tục của kỳ sao kê, đối soát số dư, xung đột nhập dữ liệu, tài liệu chưa hoàn chỉnh, cặp chuyển khoản, lô thuế và độ mới định giá.",
+    "emptyTitle": "Không có vấn đề sức khỏe dữ liệu",
+    "emptyDescription": "Mọi tài khoản, sao kê, tài liệu và dữ liệu thị trường đã kiểm tra đều nhất quán trong kỳ đã chọn.",
+    "issueCount": "{{count}} mục cần rà soát",
+    "loadingTitle": "Đang kiểm tra sức khỏe dữ liệu",
+    "loadingDescription": "Đang đánh giá độ phủ sao kê, số dư, lượt nhập, tài liệu và dữ liệu thị trường.",
+    "errorTitle": "Không thể tải sức khỏe dữ liệu",
+    "errorDescription": "Kiểm tra kết nối và thử làm mới chẩn đoán.",
+    "disabledTitle": "Mô-đun Sức khỏe dữ liệu đang tắt",
+    "disabledDescription": "Bật mô-đun Sức khỏe dữ liệu trong Thiết lập không gian để theo dõi độ phủ sao kê, đối soát số dư và khoảng trống định giá.",
+    "enableModuleAction": "Mở thiết lập không gian",
+    "refresh": "Làm mới",
+    "openFullView": "Mở sức khỏe dữ liệu",
+    "noScoreNote": "Chỉ chẩn đoán có thể hành động — không dùng điểm số mơ hồ.",
+    "period": {
+      "from": "Từ",
+      "to": "Đến (không bao gồm)",
+      "range": "{{from}} đến {{to}}"
+    },
+    "summary": {
+      "coverageStatus": "Độ phủ sao kê",
+      "continuityDate": "Dữ liệu liên tục từ",
+      "statementContinuity": "Sao kê liên tục từ {{day}}",
+      "continuityUnknown": "Chưa được thiết lập",
+      "affectedReports": "Báo cáo bị ảnh hưởng",
+      "noAffectedReports": "Không có",
+      "openIssues": "Phát hiện đang mở",
+      "asOf": "Kiểm tra tính đến {{day}}"
+    },
+    "coverageStatus": {
+      "complete": "Đầy đủ",
+      "gapped": "Phát hiện khoảng trống",
+      "unknown": "Chưa xác định"
+    },
+    "openingState": {
+      "known": "Đã biết số dư đầu kỳ",
+      "unknown": "Chưa biết số dư đầu kỳ"
+    },
+    "categories": {
+      "all": "Tất cả",
+      "statements": "Sao kê",
+      "balances": "Số dư",
+      "imports": "Nhập dữ liệu",
+      "documents": "Tài liệu",
+      "transfers": "Chuyển khoản",
+      "lots": "Lô & giá vốn",
+      "market": "Thị trường & báo giá",
+      "modules": "Mô-đun"
+    },
+    "severity": {
+      "error": "Cần xử lý",
+      "warning": "Cảnh báo",
+      "info": "Lưu ý"
+    },
+    "reports": {
+      "accounts": "Tài khoản",
+      "cashflow": "Dòng tiền",
+      "budgets": "Ngân sách",
+      "documents": "Tài liệu",
+      "net_worth": "Tài sản ròng",
+      "tax_pit38": "PIT-38"
+    },
+    "table": {
+      "coverageTitle": "Độ phủ sao kê theo tài khoản",
+      "coverageDescription": "Các khoảng sao kê đã xác nhận và ghi sổ được tự động gộp. Lô nhập đã hoàn tác bị loại trừ.",
+      "noAccounts": "Không có tài khoản đang hoạt động trong chế độ xem này.",
+      "account": "Tài khoản",
+      "status": "Độ phủ",
+      "opening": "Số dư đầu kỳ",
+      "ranges": "Khoảng đã xác nhận",
+      "gaps": "Khoảng trống",
+      "completeSince": "Liên tục từ",
+      "actions": "Thao tác",
+      "noRanges": "Chưa khai báo",
+      "noGaps": "Không có",
+      "importAction": "Nhập sao kê",
+      "accountAction": "Mở tài khoản",
+      "issuesTitle": "Phát hiện cần xử lý",
+      "issuesDescription": "Mỗi phát hiện liên kết trực tiếp đến màn hình hợp lệ nơi có thể giải quyết.",
+      "finding": "Phát hiện",
+      "periodCol": "Kỳ",
+      "reportsCol": "Báo cáo ảnh hưởng",
+      "fixAction": "Xem & sửa",
+      "openSettings": "Mở cài đặt mô-đun",
+      "marketGapsGroupTitle": "{{count}} lỗ hổng định giá thị trường",
+      "marketGapsGroupDesc": "Các giá còn thiếu được gom nhóm để lỗi sổ cái quan trọng luôn ở trên.",
+      "expandGroup": "Mở rộng danh sách",
+      "collapseGroup": "Thu gọn",
+      "fixValuations": "Cập nhật định giá"
+    },
+    "issues": {
+      "STATEMENT_GAP": {
+        "title": "Thiếu kỳ sao kê",
+        "detail": "Khoảng trống giữa các sao kê đã xác nhận ({{from}} đến {{to}}) cho tài khoản {{currency}}."
+      },
+      "STATEMENT_COVERAGE_UNKNOWN": {
+        "title": "Chưa xác nhận kỳ sao kê",
+        "detail": "Tài khoản có giao dịch nhưng chưa có khoảng sao kê nào được xác nhận. Không bao giờ suy đoán khoảng trống từ việc không có chi tiêu."
+      },
+      "BALANCE_UNRECONCILED": {
+        "title": "Số dư cuối kỳ không khớp sao kê",
+        "detail": "Tính đến {{asOfDay}}, số dư sổ cái khác số dư cuối ngày trên sao kê đã xác nhận (chênh lệch {{delta}} {{currency}})."
+      },
+      "OPENING_BALANCE_UNKNOWN": {
+        "title": "Chưa biết số dư đầu kỳ",
+        "detail": "Thiết lập mốc số dư đầu kỳ đã biết (từ {{day}}) để có thể xác minh số dư lũy kế và tài sản ròng."
+      },
+      "IMPORT_PARTIAL_ROLLBACK": {
+        "title": "Lô nhập bị hoàn tác một phần",
+        "detail": "Lô có {{reversedCount}} mục đã hoàn tác và {{blockedCount}} mục bị khóa; độ phủ sao kê của lô này không còn hiệu lực."
+      },
+      "IMPORT_CONFLICT": {
+        "title": "Xung đột nhập dữ liệu chưa xử lý",
+        "detail": "Phát hiện {{count}} dòng xung đột trong quá trình đối soát nhập dữ liệu."
+      },
+      "IMPORT_CONFIRMATION_CONFLICT": {
+        "title": "Xung đột xác nhận hạch toán",
+        "detail": "Giao dịch có {{count}} bản ghi xác nhận xung đột từ {{sources}} nguồn."
+      },
+      "DOCUMENT_INCOMPLETE": {
+        "title": "Tài liệu thiếu thông tin hoặc chưa liên kết",
+        "detail": "Tài liệu ({{docType}}) thiếu siêu dữ liệu bắt buộc hoặc chưa liên kết giao dịch."
+      },
+      "TRANSFER_PROPOSAL_PENDING": {
+        "title": "Đề xuất cặp chuyển khoản chờ duyệt",
+        "detail": "Rà soát và xác nhận hoặc từ chối cặp chuyển khoản nội bộ được đề xuất."
+      },
+      "TRANSFER_PAIR_INCONSISTENT": {
+        "title": "Cặp chuyển khoản không nhất quán",
+        "detail": "Hai vế của cặp chuyển khoản liên kết không nhất quán ({{reason}})."
+      },
+      "LOT_FX_PENDING": {
+        "title": "Lô thuế đang chờ tỷ giá FX",
+        "detail": "Thiếu tỷ giá quy đổi FX chính thức cho {{symbol}} ({{currency}}), chặn kết quả thuế và giá vốn đầy đủ."
+      },
+      "COST_BASIS_GAP": {
+        "title": "Thiếu giá vốn mua vào",
+        "detail": "Lịch sử mua vào hoặc giá vốn chưa đầy đủ cho {{symbol}} ({{reason}})."
+      },
+      "MARKET_GAP": {
+        "title": "Thiếu báo giá thị trường hoặc FX",
+        "detail": "Nguồn {{source}} báo khoảng trống báo giá ({{status}}) cho {{instrument}}."
+      },
+      "BYOK_MARKET_GAP": {
+        "title": "Thiếu báo giá thị trường BYOK",
+        "detail": "Nhà cung cấp báo giá BYOK {{source}} báo {{status}} cho {{instrument}}."
+      },
+      "VALUATION_STALE": {
+        "title": "Định giá cũ so với phiên giao dịch",
+        "detail": "Định giá gần nhất ({{lastDay}}) trước phiên giao dịch dự kiến ({{expectedDay}})."
+      },
+      "VALUATION_GAP": {
+        "title": "Khoảng trống định giá trong lượt tính tài sản ròng",
+        "detail": "Thiếu định giá {{gapKind}} cho {{instrument}} ({{daysAffected}} ngày)."
+      },
+      "SOURCE_MODULE_DISABLED": {
+        "title": "Có thêm chẩn đoán trong mô-đun đang tắt",
+        "detail": "Bật mô-đun trong cài đặt không gian để kiểm tra và xử lý các phát hiện từ nguồn này."
+      }
+    },
+    "inline": {
+      "cleanTitle": "Sức khỏe dữ liệu đầy đủ",
+      "cleanContinuity": "Liên tục từ {{day}}",
+      "issuesTitle": "{{count}} phát hiện sức khỏe dữ liệu",
+      "unknownCoverage": "Chưa xác nhận độ phủ sao kê",
+      "firstAction": "Sửa vấn đề ưu tiên"
+    },
+    "statementPeriod": {
+      "toggleLabel": "Xác nhận kỳ phủ sao kê",
+      "toggleHint": "Chỉ các kỳ đã xác nhận mới dùng để phát hiện khoảng trống sao kê và đối soát số dư cuối kỳ. Tệp CSV không bao giờ tự động xác nhận ngày.",
+      "suggestedBadge": "Gợi ý từ tiêu đề sao kê",
+      "fromDayLabel": "Ngày bắt đầu sao kê",
+      "toDayLabel": "Ngày kết thúc sao kê",
+      "closingBalanceLabel": "Số dư cuối kỳ sao kê (tùy chọn)",
+      "closingBalancePlaceholder": "VD: 1250.00",
+      "confirmedSummary": "Kỳ phủ sao kê đã xác nhận: {{fromDay}} – {{toDay}}"
+    },
+    "topAction": {
+      "badge": "Sửa ưu tiên hàng đầu"
+    },
+    "emptyFilteredTitle": "No issues in this category",
+    "emptyFilteredDescription": "Switch back to all categories to review the remaining items."
+  }
+}

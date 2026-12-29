@@ -1,0 +1,39 @@
+{
+  "title": "Enable Banking（开放银行 PSD2）",
+  "badge": "免费个人模式 · 只读权限",
+  "summary": "在个人 Restricted Mode 下连接您的欧洲银行账户 — Tresorium 仅读取余额与交易历史，零付款权限。",
+  "steps": {
+    "open_panel": {
+      "title": "登录 Enable Banking Control Panel",
+      "body": "创建一个免费的个人 Restricted Mode 应用，专用于连接您自己的银行账户。"
+    },
+    "register_callback": {
+      "title": "将上方 Redirect URL 加入白名单并下载 RSA 私钥",
+      "body": "复制本指南上方显示的固定回调地址并添加到 Enable Banking 允许的重定向 URL 列表，然后生成并下载 RSA 私钥 (PEM) 文件。"
+    },
+    "save_credentials": {
+      "title": "将 Application ID 与 PEM 密钥密封存入保险库",
+      "body": "将两项内容粘贴到 Tresorium 的 Enable Banking 卡片中保存至加密保险库，随后即可在“银行连接”页面绑定银行。"
+    }
+  },
+  "copyBoxes": {
+    "enable_banking_callback": {
+      "label": "固定 Redirect URL"
+    }
+  },
+  "externalLinks": {
+    "signup": "打开 Enable Banking Control Panel"
+  },
+  "caveat": "PSD2 访问严格只读，需要定期续签银行授权（通常每 90–180 天）。生产环境请注册您 Tresorium 实例的公网 HTTPS 域名。",
+  "primaryCtaLabel": "跳转到 Enable Banking 表单",
+  "keywords": [
+    "enable banking",
+    "psd2",
+    "开放银行",
+    "银行",
+    "回调",
+    "重定向",
+    "rsa",
+    "pem"
+  ]
+}

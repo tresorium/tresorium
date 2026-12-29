@@ -1,0 +1,259 @@
+{
+  "csv-import": {
+    "title": "Biztonságos CSV-kivonat importálása",
+    "badge": "Helyi, AI nélkül · Előnézet mentés előtt",
+    "summary": "Importálj banki tranzakciókat duplikálási kockázat nélkül. A Tresorium először teljes előnézetet készít, ellenőrzi a dátumokat és összegeket, és jelzi az ütközéseket, mielőtt bármi bekerülne a főkönyvedbe.",
+    "keywords": [
+      "csv",
+      "import",
+      "kivonat",
+      "bank",
+      "duplikátumok",
+      "ütközések",
+      "hozzárendelés",
+      "oszlopok"
+    ]
+  },
+  "inbox-automation": {
+    "title": "Telefonos Beérkező automatizálás",
+    "badge": "Helyi, AI nélkül · Csak alias + token",
+    "summary": "Továbbítsd az Android vagy iOS fizetési értesítéseidet közvetlenül a Tresorium Beérkező jóváhagyási sorába. A bejövő események a jóváhagyásodra várnak, mielőtt bekerülnének a főkönyvbe.",
+    "keywords": [
+      "beérkező",
+      "macrodroid",
+      "tasker",
+      "apple shortcuts",
+      "parancsok",
+      "alias",
+      "telefon",
+      "automatizálás",
+      "token"
+    ]
+  },
+  "tax-pit38": {
+    "title": "PIT-38 munka-adójelentés (Lengyelország)",
+    "badge": "Lengyelország (PL) · Csak munkaverzió",
+    "summary": "Kövesd végig, hogyan párosítja a Tresorium a lezárt tételeket FIFO módszerrel, hogyan váltja át a devizákat NBP D-1 árfolyammal, és hogyan jelzi a hiányokat a hivatalos bevallás előtt.",
+    "keywords": [
+      "pit-38",
+      "pit38",
+      "adó",
+      "fifo",
+      "nbp",
+      "osztalékok",
+      "wht",
+      "pit-8c"
+    ]
+  },
+  "tax-oki": {
+    "title": "Éves OKI összegzés (Lengyelország)",
+    "badge": "Lengyelország (PL) · Csak privát hatókör",
+    "summary": "Ismerd meg az öt OKI számítási állapotot, miért fontosak a napi értékelések, és hogyan egyeztesd a Tresorium becslését az intézményed hivatalos éves kimutatásával.",
+    "keywords": [
+      "oki",
+      "adó",
+      "éves",
+      "szimuláció",
+      "ideiglenes",
+      "becsült",
+      "végleges",
+      "értékelések"
+    ]
+  },
+  "receipt-lifecycle": {
+    "title": "Blokkok és számlák életciklusa: rögzítés, kapcsolás, garancia",
+    "badge": "Helyi, AI nélkül · Titkosított archívum",
+    "summary": "Kövesd végig a dokumentum útját a fotó vagy PDF rögzítésétől a biztonságos kitakaráson és adatellenőrzésen át a banki tranzakcióhoz kapcsolásig és garanciakövetésig.",
+    "keywords": [
+      "blokk",
+      "számla",
+      "archívum",
+      "rögzítés",
+      "kitakarás",
+      "garancia",
+      "pdf",
+      "kapcsolás"
+    ]
+  },
+  "family-allowances": {
+    "title": "Családi zsebpénz és gyermekperselyek",
+    "badge": "Gondviselők kezelik · Gyermekfiók nélkül",
+    "summary": "Állíts be rendszeres zsebpénzt, százalékos perselyfelosztást (költés, megtakarítás, ajándékozás) és átlátható naplót anélkül, hogy bejelentkezési fiókot hoznál létre a gyermekeknek.",
+    "keywords": [
+      "zsebpénz",
+      "perselyek",
+      "gyerekek",
+      "család",
+      "gondviselők",
+      "előzmény",
+      "felosztás"
+    ]
+  },
+  "household-privacy": {
+    "title": "Háztartási adatvédelem: Saját, Közös és Összes",
+    "badge": "Szigorú tagi elkülönítés",
+    "summary": "Értsd meg pontosan, ki mit lát egy megosztott háztartási munkaterületen, és hogyan egyeztess közös számlákat a privát számláid felfedése nélkül.",
+    "keywords": [
+      "háztartás",
+      "család",
+      "saját",
+      "közös",
+      "összes",
+      "adatvédelem",
+      "láthatóság",
+      "szerepkörök"
+    ]
+  },
+  "business-jdg": {
+    "title": "Egyéni vállalkozás (JDG): ZUS, PIT, VAT és költségek",
+    "badge": "Különálló vállalkozási munkaterület",
+    "summary": "Tarts világos határt a teljes vállalkozási pénzállomány és a havi ZUS, PIT és VAT tartalékok félretétele után valóban szabadon felhasználható pénz között.",
+    "keywords": [
+      "vállalkozás",
+      "jdg",
+      "zus",
+      "pit",
+      "vat",
+      "tartalékok",
+      "költségek",
+      "számlák",
+      "cashflow"
+    ]
+  },
+  "accountant-pack": {
+    "title": "Könyvelői csomag: sima ZIP vs. titkosított .zip.age",
+    "badge": "Újrahitelesítés · Biztonságos átadás",
+    "summary": "Exportálj teljes havi csomagot a számlákból és CSV/PDF összesítőkből, választva a sima ZIP és a végponttól végpontig titkosított .zip.age között.",
+    "keywords": [
+      "könyvelő",
+      "csomag",
+      "zip",
+      "age",
+      "titkosítás",
+      "számlák",
+      "újrahitelesítés",
+      "export"
+    ]
+  },
+  "broker-file-import": {
+    "title": "Bróker előzmények importálása (csak fájl alapú elv)",
+    "badge": "Csak CSV/XLSX fájlok · Bróker API-kulcsok nélkül",
+    "summary": "Importálj értékpapír-ügyleteket, osztalékokat és pénzmozgásokat brókerkivonatokból anélkül, hogy valaha is megosztanál brókerjelszavakat vagy API-kulcsokat.",
+    "keywords": [
+      "bróker",
+      "import",
+      "fájl",
+      "csv",
+      "xlsx",
+      "ibkr",
+      "xtb",
+      "trading 212",
+      "isin",
+      "mic",
+      "portfólió"
+    ]
+  },
+  "emergency-recovery": {
+    "title": "Vészhelyzeti trezor és offline age helyreállítás",
+    "badge": "Offline .zip.age titkosítás · Jelszavak nélkül",
+    "summary": "Készíts titkosított térképet a legfontosabb útmutatásokról szeretteid számára age nyilvános kulcsú titkosítással, amely Tresorium szerverek nélkül, teljesen offline visszafejthető.",
+    "keywords": [
+      "vészhelyzeti",
+      "trezor",
+      "age",
+      "age-keygen",
+      "visszafejtés",
+      "helyreállítás",
+      "offline",
+      "biztonsági mentés"
+    ]
+  },
+  "connection-enable-banking": {
+    "title": "Enable Banking (nyílt bankolás PSD2)",
+    "badge": "Ingyenes személyes mód · Csak olvasható",
+    "summary": "Kapcsold össze európai bankszámláidat személyes Restricted Mode-ban — a Tresorium kizárólag egyenlegeket és előzményeket olvas, fizetési jogosultság nélkül.",
+    "keywords": [
+      "enable banking",
+      "psd2",
+      "nyílt bankolás",
+      "bank",
+      "callback",
+      "átirányítás",
+      "rsa",
+      "pem"
+    ]
+  },
+  "connection-coingecko": {
+    "title": "CoinGecko (kripto piaci árfolyamok)",
+    "badge": "Ingyenes Demo csomag regisztrációval vagy Pro",
+    "summary": "Frissítsd automatikusan a kriptoárfolyamokat saját BYOK kulcsoddal — kulcs nélkül továbbra is frissítheted az árakat kézzel vagy CSV-vel a Tömeges értékelésekben.",
+    "keywords": [
+      "coingecko",
+      "kripto",
+      "bitcoin",
+      "eth",
+      "api",
+      "kulcs",
+      "demo",
+      "pro"
+    ]
+  },
+  "connection-twelvedata": {
+    "title": "Twelve Data (részvények és ETF-ek)",
+    "badge": "Ingyenes Basic csomag főként amerikai tőzsdékre",
+    "summary": "Opcionális kulcs részvény- és ETF-árfolyamok frissítéséhez. A csomagszinteden kívüli értékpapíroknál a Tresorium soha nem találgat árakat — másodpercek alatt frissítheted őket a Tömeges értékelésekben.",
+    "keywords": [
+      "twelvedata",
+      "twelve data",
+      "részvények",
+      "etf",
+      "tőzsde",
+      "mic",
+      "árfolyamok"
+    ]
+  },
+  "connection-metalpriceapi": {
+    "title": "MetalpriceAPI (nemesfémek)",
+    "badge": "NBP arany ingyenes · Kulcs opcionális",
+    "summary": "Az NBP aranyár (PLN/g) API-kulcs nélkül, teljesen ingyen működik. Add hozzá a MetalpriceAPI-t, ha automatikus ezüst-, platina-, palládium- vagy USD/EUR troy unciás aranyárfolyamokat szeretnél.",
+    "keywords": [
+      "metalpriceapi",
+      "nemesfémek",
+      "arany",
+      "ezüst",
+      "platina",
+      "uncia",
+      "nbp"
+    ]
+  },
+  "connection-ai": {
+    "title": "Opcionális AI (saját BYOK kulcs vagy helyi Ollama)",
+    "badge": "Alapból kikapcsolva · Választható hozzájárulások",
+    "summary": "A teljes Tresorium, a helyi Treso parancsok és az útmutatók AI nélkül is működnek. Ha beszélgetős elemzést vagy blokk-OCR-t szeretnél, csatlakoztasd saját felhős kulcsodat vagy a helyi Ollamát.",
+    "keywords": [
+      "ai",
+      "byok",
+      "ollama",
+      "claude",
+      "openai",
+      "gemini",
+      "hozzájárulások",
+      "csevegés"
+    ]
+  },
+  "backup-restore": {
+    "title": "Munkaterület biztonsági mentése és visszaállítása",
+    "badge": "Helyi, AI nélkül · Előnézet írás előtt",
+    "summary": "Tölts le teljes hordozható archívumot (CSV, JSON, mellékletek és SHA-256 jegyzék), vagy futtass próba visszaállítási előnézetet minden tábla tételszámának ellenőrzéséhez adatírás előtt.",
+    "keywords": [
+      "biztonsági mentés",
+      "export",
+      "visszaállítás",
+      "zip",
+      "archívum",
+      "sha256",
+      "jegyzék",
+      "helyreállítás"
+    ]
+  }
+}

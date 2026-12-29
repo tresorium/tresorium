@@ -1,0 +1,51 @@
+{
+  "title": "Paghette di famiglia e barattoli per bambini",
+  "badge": "Gestito dai tutori · Nessun account per bambini",
+  "summary": "Configura paghette ricorrenti, ripartizioni percentuali in barattoli (spendere, risparmiare, donare) e un registro trasparente senza creare credenziali di accesso per i bambini.",
+  "steps": {
+    "create_program": {
+      "title": "Crea un programma paghette",
+      "body": "Inserisci il nome del bambino, la valuta e l'ambito. I tutori gestiscono insieme il registro in una vista chiara."
+    },
+    "cadence_amount": {
+      "title": "Imposta cadenza e importo periodico",
+      "body": "Scegli accrediti settimanali o mensili e un importo fisso per rendere prevedibile l'educazione finanziaria."
+    },
+    "jar_split": {
+      "title": "Configura le percentuali dei barattoli (totale 100%)",
+      "body": "Suddividi ogni accredito tra barattoli come spesa, obiettivo di risparmio e condivisione. Le percentuali devono sommare esattamente a 100%."
+    },
+    "record_entry": {
+      "title": "Registra accrediti, acquisti o trasferimenti",
+      "body": "Ogni accredito, acquisto o spostamento tra barattoli viene annotato nella scheda Cronologia con una traccia trasparente."
+    },
+    "guardians": {
+      "title": "Verifica i permessi dei tutori",
+      "body": "Apri la scheda Tutori per verificare quali membri della famiglia possono registrare movimenti e chi ha solo lettura."
+    }
+  },
+  "copyBoxes": {
+    "jar_split_template": {
+      "label": "Ripartizione classica in 3 barattoli (60 / 30 / 10)",
+      "hint": "Una base semplice per iniziare — adatta le proporzioni all'età di tuo figlio o figlia.",
+      "content": "Barattolo Spesa: 60%\nRisparmio / grande obiettivo: 30%\nCondivisione / regali: 10%"
+    }
+  },
+  "conditionalWarnings": {
+    "guardian_managed_only": {
+      "title": "Gestito esclusivamente dai tutori",
+      "body": "I bambini non ricevono credenziali separate né accesso ai conti degli adulti — guardate insieme i barattoli sul dispositivo di un tutore."
+    }
+  },
+  "caveat": "I barattoli delle paghette fungono da registro familiare dedicato e non modificano mai i saldi reali dei tuoi conti bancari salvo registrazione di un movimento distinto.",
+  "primaryCtaLabel": "Vai ai barattoli delle paghette",
+  "keywords": [
+    "paghette",
+    "barattoli",
+    "bambini",
+    "famiglia",
+    "tutori",
+    "cronologia",
+    "ripartizione"
+  ]
+}

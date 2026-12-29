@@ -1,0 +1,978 @@
+{
+  "aiSettings": {
+    "title": "AI 傳輸與自願同意設定",
+    "subtitle": "AI 預設為關閉狀態。只需 3 個簡單步驟即可連接您自己的 API 金鑰或本機 Ollama，選擇允許 AI 協助的項目，或一鍵全部關閉。",
+    "errorTitle": "無法載入 AI 設定",
+    "errorDescription": "伺服器未回傳您的私人 AI 同意設定，請再試一次。",
+    "viewerReadOnlyBadge": "唯讀檢視者",
+    "viewerReadOnlyNotice": "您的工作區角色為唯讀。檢視者可查閱 AI 隱私揭露資訊，但無法啟用 AI 傳輸或儲存 API 金鑰。",
+    "status": {
+      "disabled": "已停用 · 零對外連線",
+      "cloudByok": "雲端 BYOK 啟用中",
+      "localOperator": "本機維運商引擎啟用中"
+    },
+    "disclosure": {
+      "recipientTitle": "資料接收方／主機",
+      "recipientNone": "無（AI 已停用）",
+      "recipientRemoteHint": "僅向此服務商建立加密的直接 HTTPS 連線。",
+      "recipientLocalHint": "完全由伺服器維運商設定，您的雲端 BYOK 金鑰絕不會傳送至本機引擎。",
+      "recipientDisabledHint": "停用期間不會執行任何 DNS 查詢或對外 AI 請求。",
+      "transmissionTitle": "傳輸範圍",
+      "activePurposesCount": "已同意 {{count}} / 4 項用途",
+      "transmissionZeroByDefault": "除非下方的傳輸模式與特定任務同意皆明確啟用，否則任何資料都不會離開 Tresorium。",
+      "costTitle": "供應商費用政策",
+      "costCloudByok": "雲端 BYOK 使用您自己的 API 金鑰，由您選擇的 AI 供應商依其 Token 費率直接計費。",
+      "costLocalOperator": "本機維運商引擎運行於伺服器維運商建置的基礎架構上，不會產生雲端供應商 API 費用。",
+      "previewDraftLabel": "草稿預覽（未儲存）",
+      "savedActiveLabel": "已儲存的生效設定",
+      "currentlySavedSummary": "目前已儲存：{{status}} · 主機：{{host}} · 授權項：{{count}}"
+    },
+    "consents": {
+      "heading": "分項自願同意權",
+      "description": "每項用途預設皆為關閉，且嚴格限定於您個人的私人帳號。請僅啟用您明確需要的任務。",
+      "lastUpdated": "同意偏好上次更新：{{date}}",
+      "receiptOcr": {
+        "title": "收據與發票 OCR 草稿",
+        "scope": "僅傳送所選且已完成淨化的收據或發票檔案，以擷取商家、日期、總額與品項草稿供您審核。"
+      },
+      "categorySuggestions": {
+        "title": "分類建議",
+        "scope": "僅傳送淨化後的交易對象、標題、金額與您的分類清單以提供分類草稿。卡號與憑證絕不會傳送。"
+      },
+      "bankPdfPreview": {
+        "title": "銀行 PDF 對帳單預覽",
+        "scope": "傳送所選的完整 PDF 對帳單檔案，於手動匯入前產生可編輯的預覽草稿。"
+      },
+      "assistant": {
+        "title": "財務 AI 助理",
+        "scope": "僅傳送您明確輸入的提問與回答問題或建立具時效草稿提案所需的最少範圍指標。"
+      }
+    },
+    "provider": {
+      "heading": "供應商與 BYOK 金鑰保險庫",
+      "description": "在「零對外 AI」、「自備 HTTPS BYOK 供應商」或「維運商設定的本機引擎」之間選擇。",
+      "modeLabel": "傳輸模式",
+      "modes": {
+        "disabled": "已停用 — 零對外 AI 流量",
+        "cloudByok": "雲端 BYOK — 自備 HTTPS 供應商與 API 金鑰",
+        "localOperatorAvailable": "本機維運商引擎 ({{host}})",
+        "localOperatorUnavailable": "本機維運商引擎（伺服器維運商尚未設定）"
+      },
+      "localOperatorNotice": "本機 AI 引擎來源網址嚴格由伺服器維運商設定 (TRESORIUM_LOCAL_AI_ORIGIN)，終端使用者無法自行指定。",
+      "cloudProviderLabel": "雲端供應商格式",
+      "cloudProviders": {
+        "openai": "OpenAI (https://api.openai.com/v1)",
+        "openaiCompatible": "相容 OpenAI 的 HTTPS 主機"
+      },
+      "modelLabel": "遠端模型名稱",
+      "modelPlaceholder": "例如：gpt-4.1-mini",
+      "baseUrlLabel": "遠端 HTTPS 基礎網址",
+      "baseUrlHint": "僅限 HTTPS 與連接埠 443 的公開 DNS 主機名稱；不允許純 IP 位址、網址含憑證或重新導向。",
+      "apiKeyLabel": "您的 API 金鑰",
+      "apiKeyStored": "金鑰已封存 ({{hint}})",
+      "apiKeyNotSet": "尚未儲存金鑰",
+      "apiKeyPlaceholder": "貼上您的供應商 API 金鑰…",
+      "apiKeyReplacePlaceholder": "輸入新金鑰以輪換已封存的金鑰…",
+      "removeKey": "移除金鑰",
+      "removingKey": "移除中…",
+      "apiKeySecurityHint": "您的金鑰會以私人範圍 DEK 經 AES-256-GCM 加密儲存，絕不於 API 回應或匯出檔中回傳，且儲存後立即自瀏覽器記憶體清除。",
+      "localConfiguredTitle": "維運商本機引擎已就緒：{{host}}",
+      "localUnconfiguredTitle": "尚未設定本機維運商引擎",
+      "localNoCloudKeyHint": "呼叫本機維運商引擎時，Tresorium 會自動剝除所有雲端 Authorization 標頭。",
+      "localModelLabel": "本機模型名稱",
+      "localModelPlaceholder": "例如：llama3.2-vision"
+    },
+    "actions": {
+      "save": "儲存 AI 設定",
+      "discardDraft": "放棄草稿"
+    },
+    "revoke": {
+      "heading": "撤銷所有 AI 同意",
+      "description": "一鍵立即關閉全部四項 AI 用途並停用 AI 傳輸。",
+      "wipeKeyLabel": "同時永久刪除我儲存的 BYOK API 金鑰",
+      "guarantee": "立即生效 — 撤銷後絕不允許任何對外 AI 請求。",
+      "button": "撤銷所有 AI 同意",
+      "revoking": "撤銷中…"
+    },
+    "notices": {
+      "saved": "AI 設定與私人同意偏好已儲存。",
+      "keyRemoved": "已永久移除封存的 BYOK API 金鑰。",
+      "consentRevoked": "已撤銷所有 AI 同意並停用 AI 傳輸。"
+    },
+    "errors": {
+      "urlForbidden": "遠端基礎網址必須為連接埠 443 上的有效公開 HTTPS 主機名稱，不可含憑證、IP 字面值或本機位址。",
+      "localUnconfigured": "伺服器維運商尚未在此實例設定本機 AI 引擎。",
+      "cardSecretForbidden": "設定欄位嚴禁輸入卡號 (PAN)、CVV/CVC 或 PIN。",
+      "revisionConflict": "您的設定已在其他分頁變更，請重新整理後再試。",
+      "forbidden": "您的工作區角色無權修改 AI 設定。",
+      "keyTooShort": "BYOK API 金鑰長度至少須為 8 個字元。",
+      "generic": "無法更新 AI 設定，請再試一次。",
+      "keyRotationRequired": "切換至其他 AI 服務商或伺服器時，必須在同一次儲存中提供新的 API 金鑰。",
+      "capabilityUnsupported": "目前選擇的服務商或連線格式不支援此文件類型（例如完整 PDF 銀行對帳單）。"
+    },
+    "steps": {
+      "step1Title": "步驟 1 · 選擇 AI 服務商",
+      "step1Desc": "Tresorium 不需 AI 即可完整運作。您可以選擇自帶金鑰的雲端服務商、本機 Ollama，或維持 AI 關閉。",
+      "step2Title": "步驟 2 · 金鑰、模型與連線",
+      "step2Desc": "輸入您的 API 金鑰並選擇模型。金鑰會安全儲存，之後不會再次顯示。",
+      "step3Title": "步驟 3 · 選擇 AI 可協助的項目",
+      "step3Desc": "每項功能皆有獨立開關。AI 一律先產生草稿供您審核確認。",
+      "step2LocalTitle": "2. 本地引擎狀態（無需雲端金鑰）",
+      "step2LocalDesc": "此模式使用管理員設定的自託管本地引擎，無需外部 API 金鑰。"
+    },
+    "cards": {
+      "disabledTitle": "關閉 AI",
+      "disabledDesc": "零外部連線。Tresorium 完全不連接 AI。",
+      "anthropicTitle": "Anthropic Claude",
+      "anthropicDesc": "優異的財務分析、收據 OCR 及完整 PDF 對帳單預覽。",
+      "openaiTitle": "OpenAI ChatGPT",
+      "openaiDesc": "快速助理、收據辨識與 PDF 銀行對帳單預覽。",
+      "geminiTitle": "Google Gemini",
+      "geminiDesc": "快速且經濟的模型，支援收據 OCR 與原生 PDF 解析。",
+      "openaiCompatibleTitle": "OpenRouter / 自訂伺服器",
+      "openaiCompatibleDesc": "任何相容的 HTTPS 伺服器，例如 OpenRouter、Groq 或 Mistral。",
+      "localOperatorTitle": "本機 Ollama",
+      "localOperatorDesc": "由伺服器管理員設定的私有引擎，免 Token 費用。",
+      "selectedBadge": "已選擇",
+      "pinnedHostBadge": "官方位址：{{host}}",
+      "unavailableBadge": "未設定",
+      "pdfSupportedTag": "收據 + PDF",
+      "imageOnlyTag": "收據（圖片）"
+    },
+    "protocol": {
+      "label": "連線格式",
+      "chatCompletions": "標準對話（OpenRouter / Groq / Mistral）",
+      "responses": "OpenAI Responses（同時支援 PDF 對帳單）",
+      "hint": "OpenRouter 等多數第三方服務商使用標準對話格式。",
+      "suggestedModels": "推薦模型："
+    },
+    "recipientChange": {
+      "title": "您正在變更 AI 資料接收方",
+      "description": "您正在從 {{from}} 切換至 {{to}}。為確保安全，請貼上新服務商的 API 金鑰並確認同意轉移。",
+      "confirmLabel": "我確認使用此新金鑰將所選項目傳送至 {{host}}",
+      "freshKeyRequiredHint": "請於上方貼上適用於 {{host}} 的新 API 金鑰以儲存變更。"
+    },
+    "capabilities": {
+      "bankPdfUnsupportedBadge": "此格式不支援",
+      "bankPdfUnsupportedNote": "此連線格式支援助理、分類建議與收據圖片，但不支援完整 PDF 對帳單。如需 PDF 預覽，請選擇 Anthropic Claude、OpenAI 或 Google Gemini。"
+    },
+    "disabledCardHint": "AI 目前已關閉。可在步驟 1 選擇服務商啟用 AI，或直接儲存維持離線。",
+    "techNote": {
+      "summary": "安全與隱私技術細節",
+      "encryption": "您的 API 金鑰透過私有金庫金鑰以 AES-256-GCM 加密儲存，不會出現在匯出檔或日誌中，並在儲存後立即從瀏覽器記憶體清除。",
+      "network": "雲端請求嚴格透過 443 連接埠 HTTPS 傳送，啟用 DNS 鎖定、TLS/SNI 驗證、封鎖私有 IP 與重新導向，且忽略代理設定。"
+    },
+    "unsavedBannerTitle": "有未儲存的草稿變更",
+    "unsavedBannerDesc": "在您點擊儲存前，目前生效設定不會改變。"
+  },
+  "suggestions": {
+    "title": "AI 建議與審核佇列",
+    "subtitle": "所有 AI 擷取結果在您檢視、編輯並明確核准前皆維持待審核草稿。決定性 M1 規則永遠優先執行且零 AI 呼叫。",
+    "humanInLoopBadge": "AI 草稿 · 須經人工核准",
+    "readOnlyBadge": "唯讀",
+    "errorTitle": "無法載入 AI 建議",
+    "errorDescription": "請重新嘗試載入此工作區的 AI 建議佇列。",
+    "emptyTitle": "目前無符合篩選條件的 AI 草稿",
+    "emptyDescription": "開啟私人 AI 同意後，您可以從收據執行選用的 AI OCR 草稿，或請求分類建議。",
+    "modulePartialNotice": "一項或多項選用模組（收據與發票或 AI 助理）已停用。您仍可檢視草稿，但已停用模組的核准功能將鎖定。",
+    "untitledReceipt": "收據 OCR 草稿",
+    "bankPdfTitle": "銀行 PDF 對帳單預覽（{{count}} 列）",
+    "expiresAt": "到期時間：{{date}}",
+    "optInBanner": {
+      "offTitle": "AI 建議預設關閉（零對外流量）",
+      "offDescription": "Tresorium 無須 AI 即可 100% 完整運作。若要產生草稿，請開啟分項自願同意並設定您的 BYOK 供應商或本機維運商引擎。",
+      "configureCta": "設定 AI 與同意權",
+      "activeLabel": "私人 AI 自願啟用：",
+      "on": "開啟",
+      "off": "關閉",
+      "partialOffTitle": "單據與分類自動建議已關閉",
+      "partialOffDescription": "AI 對話仍處於啟用狀態，但收據 OCR、分類建議與 PDF 對帳單預覽的同意權目前為關閉狀態。若要在此佇列產生草稿，請至「AI 與同意權」開啟所需項目。"
+    },
+    "badges": {
+      "aiDraftRequiresApproval": "AI 建議（草稿 — 須核准）"
+    },
+    "kinds": {
+      "receipt_ocr": "收據 OCR",
+      "category_suggestion": "分類建議",
+      "bank_pdf_preview": "銀行 PDF 預覽"
+    },
+    "kindDescriptions": {
+      "receipt_ocr": "儲存至單據前請編輯商家、日期、總額與明細列，系統絕不會自動關聯或入帳。",
+      "category_suggestion": "僅在無決定性規則符合時產生。核准前請挑選或確認同範圍分類。",
+      "bank_pdf_preview": "自 PDF 銀行對帳單擷取的可編輯預覽列。核准僅確認預覽列，絕不會自動將交易入帳。"
+    },
+    "statuses": {
+      "pending": "待審核",
+      "approved": "已核准",
+      "rejected": "已拒絕",
+      "expired": "已過期"
+    },
+    "providers": {
+      "cloud_byok": "雲端 BYOK",
+      "local_operator": "本機維運商"
+    },
+    "filters": {
+      "statusLabel": "草稿狀態",
+      "allStatuses": "全部狀態",
+      "kindLabel": "建議類型",
+      "allKinds": "全部類型",
+      "documentScoped": "已依單據篩選",
+      "clearDocument": "顯示所有單據"
+    },
+    "receipt": {
+      "vendorLabel": "商家／供應商",
+      "vendorPlaceholder": "例如：藥局、超市",
+      "dayLabel": "收據日期",
+      "totalLabel": "總金額",
+      "currencyLabel": "幣別",
+      "itemsHeading": "擷取的明細品項 ({{count}})",
+      "addItem": "新增品項",
+      "noItems": "未擷取到明細品項。您可以僅核准中繼資料或手動新增品項。",
+      "itemLabel": "品項名稱",
+      "itemAmount": "金額",
+      "itemCategory": "分類",
+      "noCategory": "無分類",
+      "removeItem": "移除品項",
+      "sumMismatchHint": "儲存前，明細品項加總 ({{itemsSum}}) 必須與收據總額一致。",
+      "suggestedHints": "找到 {{count}} 筆相符的已入帳交易候選項目（唯讀提示）。",
+      "suggestedHintsNote": "候選項目絕不會自動關聯 — 請至收據明細頁檢視並手動確認關聯。",
+      "applySplitsLabel": "同時將明細品項套用為關聯交易的分類拆分（不改變帳戶餘額）"
+    },
+    "category": {
+      "rationaleLabel": "模型推論依據",
+      "selectLabel": "核准時要指派的分類"
+    },
+    "bankPdf": {
+      "noAutoPostNote": "核准將確認這些可編輯預覽列以供手動匯入 — 系統絕不自動寫入任何帳本交易。",
+      "emptyRows": "未擷取到對帳單資料列。",
+      "bookedOn": "入帳日期",
+      "amount": "金額",
+      "payee": "交易對象",
+      "memo": "備註／標題",
+      "removeRow": "移除此列",
+      "openImport": "開啟對帳單匯入"
+    },
+    "actions": {
+      "refresh": "重新整理",
+      "openAiSettings": "AI 與同意權",
+      "openSetup": "工作區設定",
+      "openDocument": "開啟單據",
+      "reject": "拒絕草稿",
+      "approveAndSave": "核准並儲存",
+      "saving": "儲存中…",
+      "openAssistantQueue": "Treso 操作佇列",
+      "showAllDrafts": "顯示所有狀態",
+      "addReceiptCta": "新增收據",
+      "openTransactionsCta": "開啟交易"
+    },
+    "notices": {
+      "approved": "AI 草稿已核准並儲存變更。",
+      "bankPdfApproved": "銀行 PDF 預覽列已核准供手動匯入（零筆交易自動入帳）。",
+      "rejected": "已拒絕 AI 草稿，您的資料未做任何變更。"
+    },
+    "errors": {
+      "cardSecretForbidden": "嚴禁輸入卡號 (PAN)、CVV/CVC 與 PIN。",
+      "draftExpired": "此 AI 草稿已過期，若仍需要請重新產生新草稿。",
+      "alreadyDecided": "此 AI 草稿先前已核准或拒絕。",
+      "settlementManaged": "由拆帳結算託管的單據無法透過 AI OCR 草稿修改。",
+      "splitCategoryConflict": "此交易已有拆分列，無法指派單一分類。",
+      "transferCategoryForbidden": "已確認的內部轉帳不可指派分類。",
+      "moduleDisabled": "核准此草稿前，請先於「工作區設定」啟用所需的工作區模組。",
+      "invalidDraft": "草稿數值未通過嚴格驗證（請檢查總額、日期與分類）。",
+      "invalidCategory": "請選擇屬於完全相同範圍的啟用中分類。",
+      "itemLabelRequired": "每筆收據品項皆須填寫名稱。",
+      "invalidAmount": "請輸入符合幣別精度的有效小數金額。",
+      "sumMismatch": "核准前，明細品項總和必須等於收據總額。",
+      "forbidden": "您的工作區角色無權核准或拒絕 AI 草稿。",
+      "generic": "無法處理此 AI 草稿，請確認輸入內容後再試。"
+    },
+    "emptyQueueTitle": "建議佇列為空"
+  },
+  "assistant": {
+    "loadErrorTitle": "無法載入助理工作區",
+    "loadErrorDescription": "請確認網路連線後再試一次。",
+    "retry": "重試",
+    "eyebrow": "唯讀工具 · 一鍵核准提案 · 內建 MCP",
+    "title": "AI 助理與開放技能",
+    "subtitle": "在目前檢視範圍內提出財務問題，所有數據皆由決定性最小貨幣單位計算支援。助理無法直接修改帳戶、交易、預算、規則或目標。",
+    "viewBadge": "目前檢視：{{view}}",
+    "moduleDisabledTitle": "AI 助理模組已關閉",
+    "moduleDisabledDescription": "請於「工作區設定」啟用「AI 助理與 MCP」模組以執行查詢、審核提案或連線外部 MCP 用戶端。停用期間零 AI 請求。",
+    "openSetup": "開啟工作區設定",
+    "optInRequiredTitle": "AI 助理需經您明確自願啟用",
+    "optInRequiredDescription": "在您於「AI 與同意權」設定中選擇供應商（雲端 BYOK 或本機維運商 Ollama）並開啟 AI 助理同意前，所有 AI 呼叫皆嚴格停用，系統未發送任何請求。",
+    "localUnavailableTitle": "此伺服器尚未設定本機 AI 引擎",
+    "localUnavailableDescription": "您的設定檔指向「本機維運商引擎」，但該引擎目前無法使用。Tresorium 絕不會私下回退至雲端 API — 請切換供應商或洽伺服器維運商。",
+    "openAiSettings": "開啟 AI 與同意權設定",
+    "providerBadgeLocal": "本機維運商 · {{model}}",
+    "providerBadgeCloud": "雲端 BYOK · {{model}}",
+    "providerBadgeOff": "AI 已停用",
+    "skillsTitle": "開放 Agent Skills (SKILL.md)",
+    "skillsDescription": "內建於 Tresorium 的透明分析劇本。每項技能皆僅使用白名單內的決定性工具，零外部呼叫。",
+    "skillGeneral": "一般提問",
+    "skillGeneralDescription": "使用此工作區啟用的最多 {{count}} 項決定性唯讀財務工具自由提問。",
+    "skillToolsLabel": "允許的工具",
+    "skillSelectedBadge": "已選取",
+    "skillCatalog": {
+      "subscription-audit": {
+        "title": "訂閱健檢",
+        "description": "依付款方式盤點啟用中的週期性訂閱、量化年化成本，並草擬選用的預算或規則提案。"
+      },
+      "monthly-review": {
+        "title": "月度財務回顧",
+        "description": "彙整每月收入、支出、分類結構、預算進度與對應收據，並可草擬規則或預算提案。"
+      },
+      "lifestyle-creep": {
+        "title": "生活膨脹檢查",
+        "description": "對比近期支出與早期基準、檢查週期性訂閱膨脹與預算壓力，並草擬上限或儲蓄提案。"
+      },
+      "big-purchase": {
+        "title": "大額消費模擬器",
+        "description": "在決定性現金流預測中模擬計畫中的大額支出，並可選擇性提議建立儲蓄目標信封。"
+      },
+      "debt-payoff": {
+        "title": "債務清償規劃師",
+        "description": "跨可見貸款比較決定性雪崩法與雪球法清償時程，並自動滾存釋放的月付金。"
+      },
+      "pl-ike-ikze-year-end": {
+        "title": "波蘭 IKE / IKZE 年終額度檢查",
+        "description": "使用唯讀工具評估波蘭 IKE、IKZE、OIPE、PPE 與 PPK 剩餘年度提撥額度，並檢視 PIT-38 草稿稅負。"
+      },
+      "pl-mortgage-vs-edo": {
+        "title": "波蘭房貸提前還款 vs EDO 公債",
+        "description": "比較決定性房貸提前還款節省的利息與模擬 10 年期抗通膨波蘭 EDO 公債及 19% Belka 稅負影響。"
+      },
+      "vehicle-tco": {
+        "title": "車輛總持有成本 (TCO)",
+        "description": "拆解現金流出、營運費、融資利息、價值變動、經濟 TCO 與每公里成本，分析車輛真實持有代價。"
+      },
+      "rental-performance": {
+        "title": "出租不動產績效檢視",
+        "description": "評估出租物件的淨營業收益、融資後現金流、ROI、現金報酬率、XIRR、本金攤還與價值變動。"
+      },
+      "contribution-rebalance": {
+        "title": "新投入資金再平衡規劃",
+        "description": "在不觸發賣出的前提下，依目標權重、交易單位與券商手續費計算精確的純買入配置。"
+      },
+      "financial-independence": {
+        "title": "財務自由 (FIRE) 模擬器",
+        "description": "模擬財務自由目標資本、覆蓋率、預計達成年份、每月所需額外儲蓄、流動性過渡橋樑與實質財富路徑。"
+      },
+      "pl-oki-year-end": {
+        "title": "波蘭 OKI 年終檢視",
+        "description": "檢視波蘭 OKI 年度儲蓄與投資額度、資產價值稅預估、外國預扣稅、對帳差異與 PIT-38 分隔情形。"
+      },
+      "contract-deadlines": {
+        "title": "合約通知期與續約檢視",
+        "description": "檢視即將到來的合約通知視窗、最終取消期限、續約成本及其對家庭現金流的影響。"
+      },
+      "accountant-checklist": {
+        "title": "會計師發票完整度檢查",
+        "description": "在手動交付會計師前，檢查商業工作區流動性、未繳 ZUS/PIT/VAT 準備金與待確認發票筆數。"
+      },
+      "receipt-intake": {
+        "title": "Receipt intake & companion actions",
+        "description": "Inspect a staged receipt or invoice, match accounts, categories, and assets, and draft optional split, loan, or cost proposals."
+      },
+      "quick-ledger-entry": {
+        "title": "Quick ledger entry & edit",
+        "description": "Look up visible accounts, categories, and recent transactions, then prepare a draft proposal to add or update an entry."
+      },
+      "inbox-triage": {
+        "title": "Inbox notification triage",
+        "description": "Review pending private inbox events, match them with visible accounts and categories, and draft booking proposals for approval."
+      },
+      "wealth-valuation-checkup": {
+        "title": "Wealth valuation checkup",
+        "description": "Inspect FX, gold, portfolio, and asset valuations for staleness and draft free quote refreshes or manual valuation updates."
+      },
+      "household-split-helper": {
+        "title": "Household & shared split helper",
+        "description": "Inspect visible accounts, shared transactions, personal loans, and subscriptions to draft settlements, IOUs, or split subscriptions."
+      },
+      "workspace-setup-coach": {
+        "title": "Workspace setup coach",
+        "description": "Review enabled workspace modules and help workspace owners draft safe proposals to enable or disable optional domain modules."
+      }
+    },
+    "skillStarterPrompts": {
+      "subscription-audit": "依卡片健檢所有週期性訂閱，標出重疊或高成本方案。",
+      "monthly-review": "為我整理本月決定性的支出與預算回顧。",
+      "lifestyle-creep": "比較我近期的支出分類與週期性承諾，找出生活膨脹跡象。",
+      "big-purchase": "在 6 個月現金流預測中模擬一筆即將發生的大額消費，檢查餘額是否維持正數。",
+      "debt-payoff": "在我現有的有效貸款中加上每月額外還款，比較雪崩法與雪球法的清償時程。",
+      "pl-ike-ikze-year-end": "檢查我今年剩餘的波蘭 IKE、IKZE、OIPE、PPE 與 PPK 額度，並摘要 PIT-38 草稿稅負。",
+      "pl-mortgage-vs-edo": "在計入 19% Belka 稅後，比較房貸提前還款省息與 10 年期抗通膨波蘭 EDO 公債的效益。",
+      "vehicle-tco": "我的車輛本期在現金流出、經濟 TCO 與每公里成本上究竟花費多少？",
+      "rental-performance": "在拆開營運費用、貸款利息、資本支出、稅金與價值變動後，我的出租房產是否仍具投資價值？",
+      "contribution-rebalance": "在不賣出持股的前提下，考慮整股單位與手續費，我的下一筆資金應如何依目標配置買入？",
+      "financial-independence": "以我目前的假設何時能達成財務自由？需要準備多少流動性過渡橋樑？",
+      "pl-oki-year-end": "為我整理波蘭 OKI 年終檢視，涵蓋額度、資產價值稅、外國預扣稅與對帳差異。",
+      "contract-deadlines": "接下來有哪些合約通知期與取消截止日？續約將如何影響現金流？",
+      "accountant-checklist": "要交給會計師的商業發票是否都已確認？本期 ZUS、PIT 與 VAT 準備金是否足夠？",
+      "receipt-intake": "Review my latest staged receipt and prepare a matching expense, asset cost, or shared split proposal.",
+      "quick-ledger-entry": "Help me draft a new transaction or update an existing uncategorized entry in my ledger.",
+      "inbox-triage": "Review my pending inbox notifications and draft booking proposals with matching accounts and categories.",
+      "wealth-valuation-checkup": "Check which asset valuations or market quotes are stale and draft a free refresh or manual valuation update.",
+      "household-split-helper": "Review recent shared expenses and subscriptions, and draft a household settlement or personal loan split proposal.",
+      "workspace-setup-coach": "Review which workspace modules are enabled and suggest safe optional modules I might enable or turn off."
+    },
+    "composerTitle": "詢問助理",
+    "composerDescription": "所有加總皆由 Tresorium 以最小貨幣單位決定性計算。交易文字一律視為不受信任資料，防止提示詞注入觸發寫入。",
+    "promptLabel": "您的財務問題",
+    "promptPlaceholder": "例如：我每張卡每月在串流訂閱上花費多少？如果下個月多支出 2,000 PLN，我的 6 個月餘額會如何變化？",
+    "submitButton": "詢問助理",
+    "submittingButton": "正在進行決定性分析…",
+    "clearSkill": "清除技能",
+    "safetyNote": "零直接資料庫寫入 · store=false · 切勿貼上卡號 (PAN)、CVV 或 PIN。",
+    "answerTitle": "助理回覆",
+    "answerMeta": "{{provider}} · {{model}} · 檢視：{{view}}",
+    "answerUntrustedReminder": "核准任何建議變更前，請先核對內容。",
+    "toolCitationsTitle": "已執行的決定性工具 ({{count}})",
+    "toolCitationReadonly": "唯讀",
+    "toolCitationProposal": "草稿提案",
+    "toolCitationError": "已攔截／錯誤",
+    "proposalsCreatedBanner": "下方已草擬 {{count}} 筆待審核提案 — 請檢視後一鍵明確核准。",
+    "proposalsTitle": "待審核提案（一鍵核准）",
+    "proposalsDescription": "助理僅能建立具時效的暫存草稿提案（TTL <= 7 天）。未經您明確核准前，帳本、規則、預算或目標皆不會有任何變更。",
+    "proposalsEmptyTitle": "尚無提案",
+    "proposalsEmptyDescription": "當助理建議新增自動分類規則、預算上限或儲蓄目標時，草稿會出現在此處供您一鍵審核。",
+    "viewerReadOnlyNote": "您的工作區角色為檢視者（唯讀）。僅擁有者與成員可核准或拒絕提案。",
+    "proposalKinds": {
+      "propose_rule": "規則提案",
+      "propose_budget": "預算提案",
+      "propose_goal": "儲蓄目標提案",
+      "propose_transaction": "Transaction proposal",
+      "propose_transaction_update": "Transaction update",
+      "propose_receipt_commit": "Receipt commit",
+      "propose_refresh_free_quotes": "Free quote refresh",
+      "propose_account": "Account proposal",
+      "propose_account_archive": "Archive / restore account",
+      "propose_category": "Category proposal",
+      "propose_tag": "Tag proposal",
+      "propose_subscription": "Subscription proposal",
+      "propose_subscription_update": "Subscription update",
+      "propose_contract": "Contract proposal",
+      "propose_contract_update": "Contract update",
+      "propose_project": "Project proposal",
+      "propose_personal_loan": "Personal loan / split proposal",
+      "propose_household_settlement": "Household settlement share",
+      "propose_inbox_book": "Inbox item booking",
+      "propose_manual_valuation": "Manual valuation",
+      "propose_crypto_holding": "Crypto holding proposal",
+      "propose_metal_holding": "Precious metal holding",
+      "propose_bond_lot": "Treasury bond lot",
+      "propose_portfolio_trade": "Portfolio trade",
+      "propose_property_asset": "Property / vehicle asset",
+      "propose_asset_cost": "Asset cost allocation",
+      "propose_business_cost": "Business cost allocation",
+      "propose_budget_update": "Budget update",
+      "propose_goal_update": "Goal update",
+      "propose_rule_update": "Rule update",
+      "propose_workspace_modules": "Workspace module change"
+    },
+    "proposalStatus": {
+      "pending": "待審核",
+      "approved": "已核准",
+      "rejected": "已拒絕",
+      "expired": "已過期",
+      "applying": "Applying…"
+    },
+    "proposalFields": {
+      "rationale": "建議理由",
+      "scope": "範圍",
+      "scopePrivate": "私人",
+      "scopeShared": "共同",
+      "pattern": "比對樣式",
+      "matchField": "比對欄位",
+      "priority": "優先順序",
+      "categoryId": "分類 ID",
+      "limit": "每月上限",
+      "month": "開始月份",
+      "goalName": "目標名稱",
+      "target": "目標金額",
+      "targetDate": "目標日期",
+      "notes": "備註",
+      "expiresAt": "到期時間：{{time}}",
+      "appliedResource": "已套用資源 ID：{{id}}",
+      "matchFieldValues": {
+        "payee": "收款方",
+        "title": "標題",
+        "both": "收款方與標題"
+      }
+    },
+    "approveButton": "核准並套用",
+    "approvingButton": "套用中…",
+    "rejectButton": "拒絕",
+    "rejectingButton": "拒絕中…",
+    "refreshProposals": "重新整理",
+    "mcpTitle": "內建唯讀 MCP 伺服器",
+    "mcpDescription": "透過 Streamable HTTP 與限權個人存取權杖 (PAT) 連線外部 AI 代理（Claude Desktop、Cursor、OpenAI Agents）。嚴格唯讀 — 絕不暴露任何寫入或提案工具。",
+    "mcpEndpointLabel": "Streamable HTTP 端點",
+    "mcpCopyEndpoint": "複製網址",
+    "mcpCopiedEndpoint": "已複製",
+    "mcpAuthRequirement": "必要標頭：Authorization: Bearer <PAT> 且具 read:finance 權限（拒絕 Cookie 工作階段；每次呼叫皆有稽核紀錄）。",
+    "mcpToolsHeading": "唯讀工具目錄（依工作區啟用模組與國家篩選，最多 {{count}} 項）",
+    "mcpCreatePatButton": "於「安全」管理 read:finance 權杖",
+    "feedback": {
+      "approved": "提案已核准並套用至您的工作區。",
+      "rejected": "提案已拒絕，您的資料未做任何變更。"
+    },
+    "errors": {
+      "cardSecretForbidden": "嚴禁輸入卡號 (PAN)、CVV/CVC 與 PIN。",
+      "moduleDisabled": "請先於「工作區設定」啟用「AI 助理」模組。",
+      "consentRequired": "請先於「AI 與同意權」設定中開啟 AI 助理自願同意。",
+      "localUnavailable": "此伺服器尚未設定本機 AI 維運商引擎。",
+      "proposalExpired": "此提案已過期，無法再套用。",
+      "alreadyDecided": "此提案先前已核准或拒絕。",
+      "forbidden": "您的工作區角色無權執行此操作。",
+      "queryFailed": "無法完成助理查詢，請檢查您的 AI 供應商設定後再試。",
+      "decisionFailed": "無法更新此提案，請重新整理後再試。"
+    },
+    "openLocalTreso": "開啟本地 Treso（無 AI）",
+    "disabledSkillsHint": "啟用 AI 後可用（{{count}} 項技能）",
+    "mcpAdvancedTitle": "進階使用者（MCP）",
+    "mcpExpandToggle": "顯示 MCP 詳情",
+    "mcpCollapseToggle": "隱藏 MCP 詳情",
+    "reviewInQueueBelow": "於下方檢視",
+    "openSuggestionsQueue": "文件與分類草稿",
+    "proposalsHistoryTitle": "提案歷史 ({{count}})",
+    "proposalsHistoryShow": "顯示歷史",
+    "proposalsHistoryHide": "隱藏歷史",
+    "skillOperationalBadge": "Action"
+  },
+  "tresoChat": {
+    "modeBBadge": "AI 對話",
+    "modeBSubtitle": "財務分析師 · 僅存於記憶體的暫時會話",
+    "tabChat": "AI 對話",
+    "tabGuide": "指南",
+    "expandFullView": "開啟完整助理檢視",
+    "clearConversation": "清除對話",
+    "privacyShieldButton": "傳送了什麼？",
+    "privacyShieldTitle": "目前離開 Tresorium 的資料",
+    "privacyShieldRecipient": "目前接收方：{{host}}",
+    "privacyShieldScope": "僅傳送您的問題、記憶體中最多最近 6 輪對話以及回答所需的最小精確數據。卡號與憑證會被嚴格攔截。",
+    "privacyShieldEphemeralNote": "此對話僅保留在記憶體中，永不寫入資料庫或瀏覽器儲存空間；登出、切換工作區/檢視、更換供應商或離線時會立即清除。",
+    "privacyShieldDisableAi": "關閉 AI",
+    "privacyShieldDisablingAi": "正在關閉…",
+    "privacyShieldTechSummary": "技術安全詳情",
+    "privacyShieldTechBody": "請求透過 Tresorium 固定 HTTPS 傳輸發出（DNS/TLS 驗證、禁止重新導向、store=false）。工具僅限唯讀，提案需您明確核准。",
+    "contextScreenLabel": "畫面：{{screen}}",
+    "topicsHeading": "推薦主題",
+    "topicsShowAll": "全部主題（{{count}}）",
+    "topicsShowLess": "收合",
+    "emptyGreetingTitle": "向 Treso 詢問您的財務數字",
+    "emptyGreetingBody": "選擇上方主題或直接以日常語言提問。所有金額皆來自目前檢視的精確帳本計算。",
+    "composerPlaceholder": "詢問支出、訂閱、限額或現金流預測…",
+    "sendButton": "傳送",
+    "citationsSummary": "已檢查精確工具（{{count}}）",
+    "inFlightError": "Treso 仍在處理上一則訊息，請稍候再試。",
+    "offlineClearedNotice": "連線中斷 — 為保護隱私，已從記憶體清除對話。",
+    "providerPills": {
+      "anthropic": "Claude · 雲端",
+      "openai": "GPT · 雲端",
+      "gemini": "Gemini · 雲端",
+      "openai_compatible": "自訂伺服器 · 雲端",
+      "local_operator": "Ollama · 本機"
+    },
+    "thinkingStages": {
+      "stage1": "正在檢查您的交易紀錄…",
+      "stage2": "正在比對預算與分類…",
+      "stage3": "正在準備摘要…"
+    },
+    "receiptAttachedUserMessage": "Attached receipt: {{filename}}",
+    "receiptStagedAssistantMessage": "Receipt staged safely. Review the fields below and confirm how to save it.",
+    "receiptWithPromptPlaceholder": "Optional note for Treso about this receipt (or press Send to review)…",
+    "multiProposalHeading": "變更提案 ({{count}})",
+    "multiProposalReview": "檢視",
+    "multiProposalCollapse": "收合",
+    "multiProposalMaskedItem": "提案 #{{index}}（金額已隱藏）",
+    "multiProposalStatusPending": "待決定",
+    "multiProposalStatusApproved": "已核准",
+    "multiProposalStatusRejected": "已拒絕",
+    "multiProposalStatusExpired": "已過期",
+    "privacyShieldAttachmentsNote": "附加的收據會在本地加密儲存；僅在啟用 OCR 同意且關閉僅限本地模式時，圖片才會傳送給 AI 提供者。",
+    "privacyShieldRevokeDetail": "點擊關閉全部 AI 功能會立即撤銷所有 AI 同意（對話、收據 OCR、分類建議與 PDF 預覽）。您也可在 AI 設定中刪除 API 金鑰。",
+    "privacyShieldMaskNote": "隱藏金額僅保護螢幕顯示，不會變更您的 AI 資料處理同意。",
+    "partialProposalFailure": "已儲存 {{saved}} 筆提案 · 有 {{failed}} 筆無法準備完成。請檢查缺少的資訊或再試一次。",
+    "allProposalsFailed": "無法準備 {{failed}} 筆提案 — 未儲存任何變更。"
+  },
+  "tresoProposal": {
+    "affectedCount": "符合目前範圍內的 {{count}} 筆可見交易",
+    "approveAction": "核准",
+    "editAction": "編輯",
+    "rejectAction": "拒絕",
+    "approvedTitle": "已核准並套用 — 檢視已更新",
+    "rejectedTitle": "已略過，未作任何變更",
+    "editingHintBanner": "已依 Treso 建議預填。儲存後將取代待處理提案。",
+    "categoryLabel": "分類"
+  },
+  "tresoAction": {
+    "deterministicImpactLabel": "Exact change preview",
+    "cautionBanner": "High-impact action — verify amounts, accounts, and scope carefully before confirming.",
+    "confirmAction": "Confirm",
+    "reviewInApp": "Open view",
+    "conflictBanner": "This record was modified elsewhere while you were reviewing it. Refresh to load the latest version before trying again.",
+    "cooldownBanner": "Free quotes were refreshed recently. Wait {{seconds}} seconds and try again.",
+    "diffField": "Field",
+    "diffBefore": "Before",
+    "diffAfter": "After",
+    "pickAccount": "Select account",
+    "transactionKindLabel": "Entry type",
+    "fromAccountLabel": "From account",
+    "toAccountLabel": "To account",
+    "counterAmountLabel": "Destination amount",
+    "refreshHint": "Refreshes free NBP/ECB exchange rates, NBP gold price, and local Polish retail bond valuations.",
+    "refreshSummary": "Updated {{fx}} FX rates and {{bonds}} bond series.",
+    "txKinds": {
+      "expense": "Expense",
+      "income": "Income",
+      "transfer": "Transfer"
+    },
+    "receipt": {
+      "thumbnailAlt": "Staged receipt preview",
+      "ocrBadgeActive": "OCR extracted",
+      "ocrBadgeLocal": "Local staging",
+      "ocrFallbackNotice": "Automatic reading was unavailable — enter the amount manually or link this file to an existing bank transaction.",
+      "commitModeLabel": "How to save this receipt",
+      "modes": {
+        "create_transaction": "Expense + Archive",
+        "link_existing": "Link to transaction",
+        "archive_only": "Archive only"
+      },
+      "linkTransactionLabel": "Matching transaction",
+      "linkTransactionPlaceholder": "Choose a transaction to link",
+      "noCandidatesHint": "No recent unlinked transactions found in this scope — create a new expense or archive only.",
+      "docTypeLabel": "Document type",
+      "docTypes": {
+        "receipt": "Receipt",
+        "invoice": "Invoice",
+        "bill": "Bill"
+      },
+      "warrantyMonthsLabel": "Warranty (months)",
+      "warrantyPlaceholder": "e.g. 24"
+    },
+    "validation": {
+      "accountRequired": "Select an account matching the chosen scope.",
+      "counterAccountRequired": "Select a different destination account in the same scope.",
+      "amountRequired": "Enter a valid positive amount.",
+      "counterAmountRequired": "Enter a valid positive destination amount.",
+      "dateRequired": "Select a valid date.",
+      "categoryRequired": "Select a category matching the chosen scope.",
+      "patternRequired": "Enter a matching pattern.",
+      "nameRequired": "Enter a name.",
+      "linkTransactionRequired": "Choose a transaction to link this receipt to.",
+      "warrantyInvalid": "Enter a warranty duration between 0 and 240 months.",
+      "moduleRequired": "Keep at least one module to enable or disable.",
+      "splitAmountInvalid": "訂閱金額與已設定的費用分攤不相容。"
+    },
+    "errors": {
+      "scopeMismatch": "Selected account or category does not match the chosen scope. Pick a matching item and confirm again."
+    },
+    "modifiedBadge": "核准前已修改",
+    "fieldModifiedTag": "已編輯",
+    "invalidDraftSummary": "請修正標示欄位以重新計算精確影響並確認。",
+    "applyingBanner": "正在套用此操作。若連線中斷，請稍後重新整理狀態。",
+    "applyingRefreshAction": "重新整理狀態",
+    "fields": {
+      "name": "Name",
+      "kind": "Type",
+      "currency": "Currency",
+      "openingBalance": "Opening balance",
+      "color": "Color",
+      "cadence": "Cadence",
+      "nextDueOn": "Next due date",
+      "status": "Status",
+      "paymentMethod": "Payment method",
+      "noneSelected": "None",
+      "provider": "Provider",
+      "decision": "Decision",
+      "endsOn": "End date",
+      "renewalAmount": "Renewal amount",
+      "noticePeriod": "Notice period",
+      "noticeUnit": "Unit",
+      "autoRenew": "Auto-renew",
+      "budget": "Budget",
+      "party": "Person / counterparty",
+      "dueOn": "Due date",
+      "label": "Label",
+      "includeReceipt": "Include attached receipt",
+      "price": "Unit price",
+      "valuationDay": "Valuation date",
+      "quantityAtoms": "Quantity (base units)",
+      "costBasis": "Acquisition cost",
+      "form": "Form",
+      "units": "Units",
+      "weight": "Gross weight",
+      "weightUnit": "Weight unit",
+      "series": "Bond series",
+      "portfolio": "Portfolio",
+      "postCashMovement": "Post settlement cash movement",
+      "asset": "Asset",
+      "netAmount": "Net amount",
+      "vatAmount": "VAT amount",
+      "costCenter": "Cost center",
+      "period": "Period",
+      "rollover": "Carry over unused balance",
+      "fundingMode": "Funding mode",
+      "ruleEnabled": "Rule active",
+      "enableModules": "Modules to enable",
+      "disableModules": "Modules to disable",
+      "autoAddedParents": "Also enables required: {{modules}}",
+      "subscriptionSplitTitle": "定期費用分攤",
+      "dueOffsetBadge": "到期 +{{days}}天",
+      "autoAccrueOn": "自動計提",
+      "autoAccrueOff": "手動計提",
+      "splitDisabled": "分攤已停用",
+      "ownShareBadge": "你的份額：{{amount}}",
+      "shareToHousehold": "同時發布到家庭共享結算",
+      "shareToHouseholdWarning": "警告：確認後會將此私人交易發布到所有成員可見的共享家庭帳本。",
+      "shareLabelPlaceholder": "選填的共享結算標籤",
+      "forcePostNew": "強制以新交易入帳（略過配對）",
+      "matchTransactionDisclosure": "將連結至現有配對交易，而非建立新交易。",
+      "unlinkTransaction": "清除連結"
+    },
+    "archiveActions": {
+      "archive": "Archive account",
+      "restore": "Restore account"
+    },
+    "accountKinds": {
+      "checking": "Checking",
+      "savings": "Savings",
+      "cash": "Cash",
+      "credit": "Credit card",
+      "payment": "Payment wallet",
+      "subaccount": "Sub-account"
+    },
+    "cadences": {
+      "weekly": "Weekly",
+      "monthly": "Monthly",
+      "quarterly": "Quarterly",
+      "yearly": "Yearly",
+      "custom": "Custom"
+    },
+    "subscriptionStatuses": {
+      "active": "Active",
+      "paused": "Paused",
+      "cancelled": "Cancelled"
+    },
+    "contractKinds": {
+      "life_insurance": "Life insurance",
+      "home_insurance": "Home insurance",
+      "auto_insurance": "Auto insurance",
+      "telecom": "Internet & telecom",
+      "utilities": "Utilities",
+      "lease": "Lease / rental",
+      "loyalty": "Membership",
+      "other": "Other"
+    },
+    "contractDecisions": {
+      "undecided": "Undecided",
+      "keep": "Keep",
+      "cancel": "Cancel",
+      "renewed": "Renewed"
+    },
+    "noticeUnits": {
+      "days": "Days",
+      "months": "Months",
+      "manual": "Manual date"
+    },
+    "projectStatuses": {
+      "planned": "Planned",
+      "active": "Active",
+      "completed": "Completed"
+    },
+    "loanKinds": {
+      "expense": "Shared expense",
+      "lent": "Lent",
+      "borrowed": "Borrowed"
+    },
+    "inboxActions": {
+      "book": "Book to ledger",
+      "dismiss": "Dismiss without booking"
+    },
+    "inboxDismissNote": "Marks the inbox notification dismissed with zero ledger entries.",
+    "metalForms": {
+      "coin": "Coin",
+      "bar": "Bar",
+      "other": "Other"
+    },
+    "propertyKinds": {
+      "real_estate": "Real estate",
+      "vehicle": "Vehicle"
+    },
+    "assetCostKinds": {
+      "fuel": "Fuel",
+      "charging": "EV charging",
+      "insurance": "Insurance",
+      "service": "Service",
+      "tires": "Tires",
+      "parking_tolls": "Parking & tolls",
+      "inspection": "Inspection",
+      "wash_other": "Wash & other",
+      "financing_fee": "Financing fee",
+      "utilities": "Utilities",
+      "admin_hoa": "HOA / admin",
+      "property_tax": "Property tax",
+      "maintenance": "Maintenance",
+      "renovation": "Renovation",
+      "capex": "Capital expenditure",
+      "other": "Other"
+    },
+    "goalFundingModes": {
+      "envelope": "Virtual envelope",
+      "dedicated_account": "Dedicated account"
+    },
+    "visibility": {
+      "private": "私人",
+      "shared": "共享"
+    }
+  },
+  "tresoWorkbench": {
+    "tabWorkbench": "Actions",
+    "commandPlaceholder": "48.20 Coffee · +5000 salary · spending…",
+    "commandSubmit": "Run local command",
+    "attachReceipt": "Attach receipt or PDF",
+    "scopeToggleLabel": "Switch scope between Mine and Ours",
+    "noAiToggle": "僅本地（無 AI）",
+    "stagingReceiptStatus": "Encrypting and preparing receipt…",
+    "receiptsDisabledNotice": "The Receipts & invoices module is turned off for this workspace. Enable it in Workspace setup to attach and archive receipts.",
+    "quickActionsHeading": "Quick actions & instant reports",
+    "zeroLlmBadge": "本地模式（無 AI）",
+    "localDraftRationale": "Prepared locally in Mode A — review fields and confirm to save.",
+    "transferTemplate": "transfer 100 ",
+    "defaultGoalName": "Savings goal",
+    "quickActions": {
+      "new_expense": "+ Expense",
+      "new_income": "+ Income",
+      "new_transfer": "+ Transfer",
+      "attach_receipt": "Receipt / PDF",
+      "new_budget": "+ Budget",
+      "new_goal": "+ Goal",
+      "refresh_free_quotes": "Refresh free quotes",
+      "report_spending": "Spending",
+      "report_budgets": "Budgets",
+      "report_forecast": "Forecast"
+    },
+    "reports": {
+      "get_spending_breakdown": "Spending summary",
+      "get_budget_status": "Budget progress",
+      "run_cashflow_forecast": "Cashflow forecast",
+      "get_subscriptions_by_card": "Recurring subscriptions",
+      "get_data_health": "Data health",
+      "generic": "Instant report"
+    },
+    "reportLabels": {
+      "expenses": "Expenses",
+      "income": "Income",
+      "net": "Net",
+      "noBudgets": "No active budgets in this view yet.",
+      "closingBalance": "Projected closing",
+      "lowestBalance": "Lowest point",
+      "forecastNegativeWarning": "Projected balance dips below zero during this horizon.",
+      "readySummary": "Report calculated locally from your ledger.",
+      "uncategorizedCategory": "未分類"
+    },
+    "ambiguous": {
+      "defaultHint": "I could not match that phrase locally. Pick one of the quick actions below or connect optional AI for natural language.",
+      "accountNotFound": "No matching active account found in this currency and scope. Create an account or pick a quick action below.",
+      "transferAccountsNotFound": "Could not match two accounts in the same scope for this transfer. Try the transfer quick action below.",
+      "crossCurrencyTransfer": "Cross-currency transfers need the destination amount — open the transfer card below to fill both currencies.",
+      "categoryNotFound": "Could not match that category in this scope. Pick a quick action below.",
+      "ambiguousAccount": "此範圍內有多個符合的帳戶，請輸入更完整的帳戶名稱或手動選擇。",
+      "ambiguousTransferAccounts": "此轉帳符合多組帳戶，請輸入更精確的帳戶名稱。",
+      "ambiguousCategory": "此範圍內有多個符合的分類，請輸入更完整的分類名稱。"
+    },
+    "errors": {
+      "fileTooLarge": "File exceeds the 20 MB limit. Choose a smaller image or PDF.",
+      "unsupportedFile": "Unsupported file format. Attach a JPEG, PNG, WebP image, or PDF document.",
+      "generic": "Could not complete this local action. Please check your input and try again."
+    },
+    "targetVisibilityToggle": "新項目將儲存為：{{scope}}（點擊切換）",
+    "targetVisibilityReadonly": "新項目將儲存為：{{scope}}",
+    "localOnlyReceiptBadge": "僅限本機（0 AI OCR）",
+    "scopeMissing": {
+      "noAccountInScope": "所選範圍（{{scope}}）中沒有啟用中的帳戶，系統不會自動切換範圍。",
+      "noTransferAccountsInScope": "在 {{scope}} 範圍內至少需要 2 個啟用中的帳戶才能建立轉帳草稿。",
+      "noCategoryInScope": "所選範圍（{{scope}}）中沒有啟用中的支出分類，系統不會自動切換範圍。",
+      "switchScopeCta": "切換至範圍：{{scope}}",
+      "openAccountsCta": "新增帳戶",
+      "openRulesCta": "新增分類"
+    },
+    "quickForm": {
+      "title_new_expense": "新增支出",
+      "title_new_income": "新增收入",
+      "title_new_transfer": "新增轉帳",
+      "title_new_budget": "新增預算",
+      "title_new_goal": "新增儲蓄目標",
+      "hint": "請輸入實際金額 — 只有在點擊「準備提案」後才會建立提案。",
+      "amountLabel": "金額 ({{currency}})",
+      "amountPlaceholder": "例如 45.50",
+      "counterAmountLabel": "目標金額 ({{currency}})",
+      "limitLabel": "每月上限 ({{currency}})",
+      "targetLabel": "目標金額 ({{currency}})",
+      "accountLabel": "帳戶",
+      "fromAccountLabel": "轉出帳戶",
+      "toAccountLabel": "轉入帳戶",
+      "categoryLabel": "分類",
+      "payeeLabel": "商戶或備註（選填）",
+      "payeePlaceholder": "例如 超市、咖啡、房租",
+      "goalNameLabel": "目標名稱",
+      "goalNamePlaceholder": "例如 緊急預備金",
+      "dateLabel": "日期",
+      "submitAction": "準備提案",
+      "cancelAction": "取消",
+      "privacyBlockedHint": "隱私模式啟用中，請先顯示表單再輸入金額。"
+    },
+    "securityScreenHelpHint": "您目前位於安全性頁面 — 此處優先顯示本地指南。",
+    "commandPlaceholderMasked": "輸入指令（例如：支出、預算、報表）…",
+    "showQuickActions": "顯示快捷操作",
+    "hideQuickActions": "隱藏快捷操作",
+    "receiptsDisabledMemberNotice": "The Receipts & invoices module is turned off for this workspace. Ask a workspace owner to enable it in Workspace setup.",
+    "enableReceiptsQuickProposal": "Prepare proposal to enable Receipts",
+    "enableReceiptsProposalTitle": "Enable Receipts & invoices module",
+    "enableReceiptsProposalRationale": "Owner requested enabling the Receipts & invoices module to attach and archive receipts in Treso.",
+    "enableReceiptsProposalChatMessage": "I prepared a workspace module proposal below. Confirm it to enable Receipts & invoices."
+  },
+  "tresoPrivacy": {
+    "maskedNotice": "隱私模式已隱藏目前畫面中的金額。",
+    "revealAction": "顯示金額",
+    "hideAction": "重新隱藏",
+    "confirmBlockedHint": "請先顯示此卡片中的金額，確認無誤後再核准。",
+    "receiptThumbnailHidden": "隱私模式下已隱藏憑證預覽",
+    "chatMaskedPlaceholder": "隱私模式下已隱藏訊息內容",
+    "chatRevealAction": "顯示對話",
+    "chatHideAction": "隱藏對話",
+    "attachmentHidden": "附件已隱藏",
+    "amountPlaceholderNeutral": "輸入金額"
+  },
+  "tresoGuide": {
+    "stripHeading": "此頁面指南",
+    "openTopic": "開啟指南",
+    "collapseStrip": "收合指南列",
+    "expandStrip": "顯示此頁面指南",
+    "focusedTopicBadge": "已選主題",
+    "howItWorksButton": "如何運作？",
+    "interactiveBadge": "逐步指南",
+    "loopbackCallbackWarning": "此網址指向本機開發環境 (localhost/127.0.0.1)。正式環境請使用您 Tresorium 實例的公開 HTTPS 網址。",
+    "copyFailedManualHint": "自動複製遭到封鎖 — 請選取上方文字並手動複製 (Ctrl/Cmd+C)。",
+    "copyTemplateLabel": "可複製範本",
+    "copyButton": "複製",
+    "stepsHeadingCount": "{{count}} 個設定步驟",
+    "variantsHeading": "選擇方案",
+    "statusMeaningsHeading": "狀態說明",
+    "sectionActiveSignals": "目前生效提示",
+    "sectionForScreen": "此頁面專用",
+    "sectionInteractiveGuides": "逐步指南",
+    "sectionRelated": "相關主題",
+    "sectionGeneral": "一般",
+    "openInteractiveGuide": "開啟指南",
+    "hiddenTipsHeading": "已隱藏提示 ({{count}})",
+    "restoreSingleTip": "還原",
+    "restoreScreenTips": "還原此頁面提示",
+    "dragHandleLabel": "展開或收合 Treso 面板",
+    "moduleDisabledTitle": "此模組目前已關閉",
+    "moduleDisabledBody": "關閉選用模組只會隱藏畫面，不會刪除任何資料。您隨時可在工作區設定重新啟用。",
+    "readOnlyFallbackNote": "您的角色為檢視者（唯讀）。指南僅顯示安全檢視提示，不含寫入操作。"
+  }
+}

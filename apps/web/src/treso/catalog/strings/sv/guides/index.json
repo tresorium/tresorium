@@ -1,0 +1,260 @@
+{
+  "csv-import": {
+    "title": "Trygg CSV-import av kontoutdrag",
+    "badge": "Lokalt utan AI · Förhandsgranskning före sparning",
+    "summary": "Importera banktransaktioner utan risk för dubbletter. Tresorium bygger först en komplett förhandsgranskning, kontrollerar datum och belopp och lyfter fram konflikter innan något hamnar i huvudboken.",
+    "keywords": [
+      "csv",
+      "import",
+      "kontoutdrag",
+      "bank",
+      "dubbletter",
+      "konflikter",
+      "mappning",
+      "kolumner"
+    ]
+  },
+  "inbox-automation": {
+    "title": "Automatisering av Ekonomisk inkorg från mobilen",
+    "badge": "Lokalt utan AI · Endast alias + token",
+    "summary": "Vidarebefordra betalningsnotiser från Android eller iOS direkt till granskningskön i din Ekonomiska inkorg. Inkommande händelser väntar på ditt godkännande innan de bokförs.",
+    "keywords": [
+      "inkorg",
+      "macrodroid",
+      "tasker",
+      "apple shortcuts",
+      "shortcuts",
+      "alias",
+      "mobil",
+      "automatisering",
+      "token"
+    ]
+  },
+  "tax-pit38": {
+    "title": "Arbetsunderlag för PIT-38 (Polen)",
+    "badge": "Polen (PL) · Endast arbetsutkast",
+    "summary": "Gå igenom hur Tresorium parar ihop avslutade poster via FIFO, räknar om valutor med NBP D-1-kurser och flaggar luckor innan du lämnar in din officiella deklaration.",
+    "keywords": [
+      "pit-38",
+      "pit38",
+      "skatt",
+      "fifo",
+      "nbp",
+      "utdelningar",
+      "wht",
+      "pit-8c"
+    ]
+  },
+  "tax-oki": {
+    "title": "Årlig OKI-sammanställning (Polen)",
+    "badge": "Polen (PL) · Endast privat omfång",
+    "summary": "Förstå de fem statusarna i OKI-beräkningen, varför dagliga värderingar är viktiga och hur du stämmer av Tresoriums uppskattning mot institutets officiella årsbesked.",
+    "keywords": [
+      "oki",
+      "skatt",
+      "årlig",
+      "simulering",
+      "preliminär",
+      "uppskattad",
+      "avstämd",
+      "värderingar"
+    ]
+  },
+  "receipt-lifecycle": {
+    "title": "Kvittots & fakturans livscykel: skanna, koppla, garanti",
+    "badge": "Lokalt utan AI · Krypterat arkiv",
+    "summary": "Följ ett dokument från foto eller PDF-inläsning via trygg maskering och fältkontroll till koppling mot en banktransaktion och garantibevakning.",
+    "keywords": [
+      "kvitto",
+      "faktura",
+      "arkiv",
+      "skanning",
+      "maskering",
+      "garanti",
+      "pdf",
+      "länk"
+    ]
+  },
+  "family-allowances": {
+    "title": "Vecko- & månadspeng och barnens sparbössor",
+    "badge": "Vårdnadshavarstyrt · Inga barnkonton",
+    "summary": "Skapa återkommande vecko- eller månadspeng, procentuell fördelning i burkar (spendera, spara, ge) och en tydlig historik utan att skapa inloggningskonton för barn.",
+    "keywords": [
+      "veckopeng",
+      "månadspeng",
+      "burkar",
+      "sparbössor",
+      "barn",
+      "familj",
+      "vårdnadshavare",
+      "historik"
+    ]
+  },
+  "household-privacy": {
+    "title": "Hushållsintegritet: Mitt, Vårt och Alla",
+    "badge": "Strikt isolering per medlem",
+    "summary": "Se exakt vem som kan se vad i en delad hushållsarbetsyta och hur ni samordnar gemensamma utgifter utan att avslöja privata konton.",
+    "keywords": [
+      "hushåll",
+      "familj",
+      "mitt",
+      "vårt",
+      "alla",
+      "integritet",
+      "synlighet",
+      "roller"
+    ]
+  },
+  "business-jdg": {
+    "title": "Enskild firma (JDG): ZUS, PIT, VAT & kostnader",
+    "badge": "Egen Företagsarbetsyta",
+    "summary": "Håll en tydlig gräns mellan total företagskassa och fritt tillgängliga pengar efter att du avsatt månatliga reserver för ZUS, PIT och VAT.",
+    "keywords": [
+      "företag",
+      "jdg",
+      "zus",
+      "pit",
+      "vat",
+      "reserver",
+      "kostnader",
+      "fakturor",
+      "kassaflöde"
+    ]
+  },
+  "accountant-pack": {
+    "title": "Bokföringspaket: vanlig ZIP mot krypterad .zip.age",
+    "badge": "Ny inloggning · Trygg leverans",
+    "summary": "Exportera ett komplett månatligt paket med fakturor och CSV/PDF-sammanställningar och välj mellan vanlig ZIP och totalsträckskrypterad .zip.age.",
+    "keywords": [
+      "redovisning",
+      "bokföringspaket",
+      "zip",
+      "age",
+      "kryptering",
+      "fakturor",
+      "ny inloggning",
+      "export"
+    ]
+  },
+  "broker-file-import": {
+    "title": "Import av mäklarhistorik (endast filer)",
+    "badge": "Endast CSV/XLSX-filer · Noll mäklar-API-nycklar",
+    "summary": "Importera aktieaffärer, utdelningar och kassaflöden från mäklarutdrag utan att någonsin dela mäklarlösenord eller API-nycklar.",
+    "keywords": [
+      "mäklare",
+      "import",
+      "fil",
+      "csv",
+      "xlsx",
+      "ibkr",
+      "xtb",
+      "trading212",
+      "isin",
+      "mic",
+      "portfölj"
+    ]
+  },
+  "emergency-recovery": {
+    "title": "Nödvalv & offlineåterställning med age",
+    "badge": "Offlinekryptering .zip.age · Noll lösenord",
+    "summary": "Förbered en krypterad karta med viktiga instruktioner för närstående med publiknyckelkryptering via age som kan dekrypteras helt offline utan Tresoriums servrar.",
+    "keywords": [
+      "nödvalv",
+      "valv",
+      "age",
+      "age-keygen",
+      "dekryptera",
+      "återställning",
+      "offline",
+      "säkerhetskopia"
+    ]
+  },
+  "connection-enable-banking": {
+    "title": "Enable Banking (Open Banking / PSD2)",
+    "badge": "Gratis personligt läge · Skrivskyddat",
+    "summary": "Anslut dina europeiska bankkonton i personligt Restricted Mode — Tresorium läser enbart saldon och historik utan några betalningsbehörigheter.",
+    "keywords": [
+      "enable banking",
+      "psd2",
+      "open banking",
+      "bank",
+      "återanrop",
+      "redirect",
+      "rsa",
+      "pem"
+    ]
+  },
+  "connection-coingecko": {
+    "title": "CoinGecko (kryptokurser)",
+    "badge": "Gratis Demo-plan vid registrering eller Pro",
+    "summary": "Uppdatera kryptopriser automatiskt med din egen BYOK-nyckel — utan nyckel kan du fortfarande uppdatera priser manuellt eller via CSV i Massvärderingar.",
+    "keywords": [
+      "coingecko",
+      "krypto",
+      "bitcoin",
+      "eth",
+      "api",
+      "nyckel",
+      "demo",
+      "pro"
+    ]
+  },
+  "connection-twelvedata": {
+    "title": "Twelve Data (aktier & ETF:er)",
+    "badge": "Gratis Basic-plan främst för USA-börser",
+    "summary": "Valfri nyckel för att uppdatera aktie- och ETF-kurser. För värdepapper utanför din plan gissar Tresorium aldrig priser — uppdatera dem på sekunder i Massvärderingar.",
+    "keywords": [
+      "twelvedata",
+      "twelve data",
+      "aktier",
+      "etf",
+      "börs",
+      "mic",
+      "kurser"
+    ]
+  },
+  "connection-metalpriceapi": {
+    "title": "MetalpriceAPI (ädelmetaller)",
+    "badge": "NBP-guld gratis · Valfri nyckel",
+    "summary": "NBP-guldfixing i PLN/g fungerar helt gratis utan API-nyckel. Lägg till MetalpriceAPI om du vill ha automatiska kurser för silver, platina, palladium eller guld i USD/EUR per troy ounce.",
+    "keywords": [
+      "metalpriceapi",
+      "ädelmetaller",
+      "guld",
+      "silver",
+      "platina",
+      "uns",
+      "nbp"
+    ]
+  },
+  "connection-ai": {
+    "title": "Valfri AI (egen BYOK-nyckel eller lokal Ollama)",
+    "badge": "Avstängt som standard · Frivilliga samtycken",
+    "summary": "Hela Tresorium, lokala Treso-kommandon och guider fungerar helt utan AI. Om du vill ha AI-chatt eller kvitto-OCR ansluter du din egen molnnyckel eller lokal Ollama.",
+    "keywords": [
+      "ai",
+      "byok",
+      "ollama",
+      "claude",
+      "openai",
+      "gemini",
+      "samtycke",
+      "chatt"
+    ]
+  },
+  "backup-restore": {
+    "title": "Säkerhetskopia av arbetsytan & trygg återställning",
+    "badge": "Lokalt utan AI · Förhandsgranskning först",
+    "summary": "Ladda ned ett komplett portabelt arkiv (CSV, JSON, bilagor och SHA-256-manifest) eller kör en provåterställning för att granska varje tabellantal innan några poster skrivs.",
+    "keywords": [
+      "säkerhetskopia",
+      "backup",
+      "export",
+      "återställning",
+      "zip",
+      "arkiv",
+      "sha256",
+      "manifest"
+    ]
+  }
+}

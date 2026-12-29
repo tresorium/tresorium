@@ -1,0 +1,187 @@
+{
+  "dataHealth": {
+    "title": "Adatminőség",
+    "description": "Kivonat-lefedettség folytonossága, egyeztetett egyenlegek, importütközések, hiányos dokumentumok, átvezetési párok, csomagok és értékelési frissesség.",
+    "emptyTitle": "Nincs adatminőségi probléma",
+    "emptyDescription": "Minden ellenőrzött számla, kivonat, dokumentum és piaci adat konzisztens a kiválasztott időszakra.",
+    "issueCount": "{{count}} átnézendő tétel",
+    "loadingTitle": "Adatminőség ellenőrzése",
+    "loadingDescription": "Kivonat-lefedettség, egyenlegek, importok, dokumentumok és piaci adatok kiértékelése.",
+    "errorTitle": "Nem sikerült betölteni az adatminőséget",
+    "errorDescription": "Ellenőrizd a kapcsolatod és próbáld frissíteni a diagnosztikát.",
+    "disabledTitle": "Az Adatminőség modul ki van kapcsolva",
+    "disabledDescription": "Kapcsold be az Adatminőség modult a Munkaterület beállításaiban a kivonat-lefedettség, egyenleg-egyeztetés és értékelési hiányok követéséhez.",
+    "enableModuleAction": "Munkaterület beállításai",
+    "refresh": "Frissítés",
+    "openFullView": "Adatminőség megnyitása",
+    "noScoreNote": "Csak cselekvésre alkalmas diagnosztika — semmi átláthatatlan pontszám.",
+    "period": {
+      "from": "Tól",
+      "to": "Ig (kizárva)",
+      "range": "{{from}} – {{to}}"
+    },
+    "summary": {
+      "coverageStatus": "Kivonat-lefedettség",
+      "continuityDate": "Folyamatos adatok ettől",
+      "statementContinuity": "Folyamatos kivonatok ettől: {{day}}",
+      "continuityUnknown": "Még nincs megállapítva",
+      "affectedReports": "Érintett jelentések",
+      "noAffectedReports": "Nincs",
+      "openIssues": "Nyitott találatok",
+      "asOf": "Ellenőrizve: {{day}}"
+    },
+    "coverageStatus": {
+      "complete": "Teljes",
+      "gapped": "Hiányok észlelve",
+      "unknown": "Ismeretlen"
+    },
+    "openingState": {
+      "known": "Ismert nyitó egyenleg",
+      "unknown": "Ismeretlen nyitó egyenleg"
+    },
+    "categories": {
+      "all": "Összes",
+      "statements": "Kivonatok",
+      "balances": "Egyenlegek",
+      "imports": "Importok",
+      "documents": "Dokumentumok",
+      "transfers": "Átvezetések",
+      "lots": "Csomagok és bekerülés",
+      "market": "Piac és jegyzések",
+      "modules": "Modulok"
+    },
+    "severity": {
+      "error": "Beavatkozás szükséges",
+      "warning": "Figyelmeztetés",
+      "info": "Tájékoztatás"
+    },
+    "reports": {
+      "accounts": "Számlák",
+      "cashflow": "Cashflow",
+      "budgets": "Költségvetés",
+      "documents": "Dokumentumok",
+      "net_worth": "Nettó vagyon",
+      "tax_pit38": "PIT-38"
+    },
+    "table": {
+      "coverageTitle": "Számlák kivonat-lefedettsége",
+      "coverageDescription": "A jóváhagyott, lekönyvelt kivonat-időszakok automatikusan összevonódnak. A visszagörgetett kötegek kimaradnak.",
+      "noAccounts": "Nincs aktív számla ebben a nézetben.",
+      "account": "Számla",
+      "status": "Lefedettség",
+      "opening": "Nyitó egyenleg",
+      "ranges": "Igazolt időszakok",
+      "gaps": "Hiányok",
+      "completeSince": "Folyamatos ettől",
+      "actions": "Művelet",
+      "noRanges": "Nincs megadva",
+      "noGaps": "Nincs",
+      "importAction": "Kivonat import",
+      "accountAction": "Számla megnyitása",
+      "issuesTitle": "Kezelendő találatok",
+      "issuesDescription": "Minden találat közvetlenül a megoldásához tartozó engedélyezett képernyőre mutat.",
+      "finding": "Találat",
+      "periodCol": "Időszak",
+      "reportsCol": "Érintett jelentések",
+      "fixAction": "Átnézés és javítás",
+      "openSettings": "Modulbeállítások",
+      "marketGapsGroupTitle": "{{count}} hiányzó piaci értékelés",
+      "marketGapsGroupDesc": "A hiányzó árfolyamok csoportosítva vannak, hogy a kritikus hibák elöl maradjanak.",
+      "expandGroup": "Lista kibontása",
+      "collapseGroup": "Összecsukás",
+      "fixValuations": "Értékelések pótlása"
+    },
+    "issues": {
+      "STATEMENT_GAP": {
+        "title": "Hiányzó kivonat-időszak",
+        "detail": "Rés az igazolt kivonatok között ({{from}} – {{to}}) a(z) {{currency}} számlán."
+      },
+      "STATEMENT_COVERAGE_UNKNOWN": {
+        "title": "Kivonat-időszak nincs megerősítve",
+        "detail": "A számlán van forgalom, de nincs igazolt kivonat-tartomány. A réseket soha nem költési szünetből találjuk ki."
+      },
+      "BALANCE_UNRECONCILED": {
+        "title": "A záró egyenleg nem egyezik a kivonattal",
+        "detail": "{{asOfDay}} napon a főkönyvi egyenleg eltér az igazolt kivonat nap végi egyenlegétől (eltérés: {{delta}} {{currency}})."
+      },
+      "OPENING_BALANCE_UNKNOWN": {
+        "title": "A nyitó egyenleg ismeretlen",
+        "detail": "Állíts be ismert nyitó egyenleget ({{day}} naptól), hogy a futó egyenlegek és a nettó vagyon ellenőrizhetők legyenek."
+      },
+      "IMPORT_PARTIAL_ROLLBACK": {
+        "title": "Részben visszavont importköteg",
+        "detail": "A kötegben {{reversedCount}} visszavont és {{blockedCount}} zárolt tétel volt; a kivonat-lefedettsége érvénytelen."
+      },
+      "IMPORT_CONFLICT": {
+        "title": "Feloldatlan importütközés",
+        "detail": "{{count}} ütköző sor észlelve az import-egyeztetés során."
+      },
+      "IMPORT_CONFIRMATION_CONFLICT": {
+        "title": "Ütköző könyvelési visszaigazolások",
+        "detail": "A tranzakciónak {{count}} ütköző visszaigazolása van {{sources}} forrásból."
+      },
+      "DOCUMENT_INCOMPLETE": {
+        "title": "Hiányos vagy nem kapcsolt dokumentum",
+        "detail": "A dokumentumból ({{docType}}) hiányoznak a kötelező metaadatok vagy a kapcsolt tranzakció."
+      },
+      "TRANSFER_PROPOSAL_PENDING": {
+        "title": "Függő átvezetési pár javaslat",
+        "detail": "Ellenőrizd és hagyd jóvá vagy utasítsd el a javasolt belső átvezetési párt."
+      },
+      "TRANSFER_PAIR_INCONSISTENT": {
+        "title": "Inkonzisztens átvezetési pár",
+        "detail": "A kapcsolt átvezetési pár oldalai között ellentmondás van ({{reason}})."
+      },
+      "LOT_FX_PENDING": {
+        "title": "Függő FX árfolyam adócsomagon",
+        "detail": "A(z) {{symbol}} ({{currency}}) hiányzó hivatalos FX átváltása blokkolja a teljes adó- és bekerülési számítást."
+      },
+      "COST_BASIS_GAP": {
+        "title": "Hiányzó beszerzési bekerülési érték",
+        "detail": "A beszerzési előzmény vagy bekerülési érték hiányos ennél: {{symbol}} ({{reason}})."
+      },
+      "MARKET_GAP": {
+        "title": "Hiányzó piaci vagy FX jegyzés",
+        "detail": "A(z) {{source}} ({{status}}) jegyzési hiányt jelentett erre: {{instrument}}."
+      },
+      "BYOK_MARKET_GAP": {
+        "title": "Hiányzó BYOK piaci jegyzés",
+        "detail": "A(z) {{source}} BYOK jegyzésszolgáltató {{status}} állapotot jelentett erre: {{instrument}}."
+      },
+      "VALUATION_STALE": {
+        "title": "Elavult értékelés a kereskedési naphoz képest",
+        "detail": "A legutóbbi értékelés ({{lastDay}}) megelőzi a várt kereskedési napot ({{expectedDay}})."
+      },
+      "VALUATION_GAP": {
+        "title": "Értékelési rés a nettó vagyon futtatásában",
+        "detail": "Hiányzó {{gapKind}} árazás erre: {{instrument}} ({{daysAffected}} nap)."
+      },
+      "SOURCE_MODULE_DISABLED": {
+        "title": "További diagnosztika kikapcsolt modulban",
+        "detail": "Kapcsold be a modult a munkaterület beállításaiban az ebből a forrásból származó találatok megtekintéséhez és javításához."
+      }
+    },
+    "inline": {
+      "cleanTitle": "Az adatminőség teljesnek tűnik",
+      "cleanContinuity": "Folyamatos ettől: {{day}}",
+      "issuesTitle": "{{count}} adatminőségi találat",
+      "unknownCoverage": "A kivonat-lefedettség még nincs megerősítve",
+      "firstAction": "Legfőbb hiba javítása"
+    },
+    "statementPeriod": {
+      "toggleLabel": "Kivonat-lefedettségi időszak megerősítése",
+      "toggleHint": "Csak az igazolt időszakok használhatók kivonatrések észlelésére és záró egyenleg egyeztetésére. A CSV fájlok soha nem erősítik meg automatikusan a dátumokat.",
+      "suggestedBadge": "Kivonat fejlécéből javasolva",
+      "fromDayLabel": "Kivonat kezdő dátuma",
+      "toDayLabel": "Kivonat záró dátuma",
+      "closingBalanceLabel": "Kivonat záró egyenlege (opcionális)",
+      "closingBalancePlaceholder": "pl. 1250.00",
+      "confirmedSummary": "Igazolt kivonat-lefedettség: {{fromDay}} – {{toDay}}"
+    },
+    "topAction": {
+      "badge": "Elsődleges javítás"
+    },
+    "emptyFilteredTitle": "No issues in this category",
+    "emptyFilteredDescription": "Switch back to all categories to review the remaining items."
+  }
+}

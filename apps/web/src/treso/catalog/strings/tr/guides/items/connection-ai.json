@@ -1,0 +1,41 @@
+{
+  "title": "İsteğe Bağlı Yapay Zeka (Kendi BYOK anahtarınız veya yerel Ollama)",
+  "badge": "Varsayılan kapalı · İsteğe bağlı izinler",
+  "summary": "Tresorium'un tamamı, yerel Treso komutları ve rehberler yapay zeka olmadan çalışır. Sohbet tabanlı analiz veya fiş OCR isterseniz kendi bulut sağlayıcı anahtarınızı ya da yerel Ollama'yı bağlayın.",
+  "steps": {
+    "choose_mode": {
+      "title": "Bulut BYOK veya yerel Ollama seçin",
+      "body": "Kendi API anahtarınız (Claude, OpenAI, Gemini, OpenRouter) ile sunucu yöneticinizin yapılandırdığı yerel Ollama sunucusu arasında karar verin."
+    },
+    "save_provider": {
+      "title": "Yapılandırmayı «AI ve izinler» ayarlarında kaydedin",
+      "body": "API anahtarınızı çalışma alanı kasanızda mühürleyin ya da yerel Ollama'yı seçin ve etkin alıcı sunucuyu doğrulayın."
+    },
+    "enable_consents": {
+      "title": "Yalnızca istediğiniz izinleri etkinleştirin",
+      "body": "Treso sohbeti, fiş OCR ve kategori önerilerini bağımsız olarak açıp kapatın — istediğiniz an tek tıkla yapay zekasız yerel moda dönebilirsiniz."
+    }
+  },
+  "copyBoxes": {
+    "ai_checklist": {
+      "label": "Yapay zeka gizlilik korumaları",
+      "content": "• Sohbet konuşmaları yalnızca tarayıcı belleğinde tutulur\n• Kart numaraları (PAN), CVV ve PIN her iki uçta da engellenir\n• Yapay zeka araçları açık Onayla tıklamanız olmadan defter kayıtlarını asla değiştirmez"
+    }
+  },
+  "externalLinks": {
+    "signup": "AI sağlayıcı konsolunu aç (Anthropic)"
+  },
+  "caveat": "Yapay zeka etkinken bile her yazma eylemi kesin farkları gösteren bir önizleme öneri kartından geçer ve açık onayınızı gerektirir.",
+  "primaryCtaLabel": "AI ve izin ayarlarını aç",
+  "keywords": [
+    "ai",
+    "yapay zeka",
+    "byok",
+    "ollama",
+    "claude",
+    "openai",
+    "gemini",
+    "izinler",
+    "sohbet"
+  ]
+}

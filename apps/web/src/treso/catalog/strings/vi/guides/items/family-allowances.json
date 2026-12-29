@@ -1,0 +1,51 @@
+{
+  "title": "Tiền tiêu vặt gia đình & Các hũ của bé",
+  "badge": "Người giám hộ quản lý · Không cần tài khoản trẻ em",
+  "summary": "Thiết lập lịch phát tiền tiêu vặt định kỳ, tỷ lệ chia hũ (chi tiêu, tiết kiệm, sẻ chia) và sổ theo dõi minh bạch mà không cần tạo tài khoản đăng nhập cho trẻ.",
+  "steps": {
+    "create_program": {
+      "title": "Tạo chương trình tiền tiêu vặt",
+      "body": "Nhập tên của trẻ, loại tiền tệ và phạm vi hiển thị. Người giám hộ cùng quản lý sổ trong một giao diện gọn nhẹ."
+    },
+    "cadence_amount": {
+      "title": "Đặt chu kỳ và số tiền định kỳ",
+      "body": "Chọn lịch phát theo tuần hoặc theo tháng với mức cố định đều đặn để trẻ dễ làm quen với việc lập kế hoạch."
+    },
+    "jar_split": {
+      "title": "Cấu hình tỷ lệ chia hũ (tổng 100%)",
+      "body": "Phân bổ mỗi lần phát tiền vào các hũ như chi tiêu, mục tiêu tiết kiệm và sẻ chia. Tổng tỷ lệ các hũ phải bằng đúng 100%."
+    },
+    "record_entry": {
+      "title": "Ghi nhận lần phát tiền, chi tiêu hoặc chuyển hũ",
+      "body": "Mỗi lần phát tiền, mua đồ hoặc chuyển giữa các hũ đều được ghi rõ trong thẻ Lịch sử với dấu vết minh bạch."
+    },
+    "guardians": {
+      "title": "Kiểm tra quyền của người giám hộ",
+      "body": "Mở thẻ Người giám hộ để xem thành viên nào trong gia đình có quyền ghi nhận phát sinh và ai chỉ có quyền xem."
+    }
+  },
+  "copyBoxes": {
+    "jar_split_template": {
+      "label": "Tỷ lệ 3 hũ kinh điển (60 / 30 / 10)",
+      "hint": "Gợi ý khởi đầu đơn giản — bạn có thể điều chỉnh tỷ lệ phù hợp với độ tuổi của con.",
+      "content": "Hũ chi tiêu: 60%\nHũ tiết kiệm / mục tiêu lớn: 30%\nHũ sẻ chia / quà tặng: 10%"
+    }
+  },
+  "conditionalWarnings": {
+    "guardian_managed_only": {
+      "title": "Hoàn toàn do người giám hộ quản lý",
+      "body": "Trẻ em không được cấp tài khoản đăng nhập riêng hay quyền truy cập tài khoản người lớn — hãy cùng con xem các hũ ngay trên thiết bị của người giám hộ."
+    }
+  },
+  "caveat": "Các hũ tiền tiêu vặt đóng vai trò là sổ theo dõi riêng của gia đình và không làm thay đổi số dư tài khoản ngân hàng thật trừ khi bạn tự ghi một giao dịch riêng.",
+  "primaryCtaLabel": "Đi tới các hũ tiền tiêu vặt",
+  "keywords": [
+    "tiền tiêu vặt",
+    "hũ",
+    "trẻ em",
+    "gia đình",
+    "người giám hộ",
+    "lịch sử",
+    "chia tỷ lệ"
+  ]
+}

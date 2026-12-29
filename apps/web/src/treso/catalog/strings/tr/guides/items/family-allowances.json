@@ -1,0 +1,51 @@
+{
+  "title": "Aile Harçlıkları ve Çocuk Kumbaraları",
+  "badge": "Veli yönetimli · Çocuk hesabı yok",
+  "summary": "Çocuklar için giriş hesabı oluşturmadan düzenli harçlıklar, yüzdelik kumbara dağılımları (harcama, birikim, paylaşım) ve şeffaf bir defter kurun.",
+  "steps": {
+    "create_program": {
+      "title": "Bir harçlık programı oluşturun",
+      "body": "Çocuğun adını, para birimini ve kapsamı girin. Veliler defteri tek bir sakin görünümde birlikte yönetir."
+    },
+    "cadence_amount": {
+      "title": "Periyodu ve düzenli tutarı belirleyin",
+      "body": "Bütçelemeyi öngörülebilir kılmak için haftalık veya aylık ödemeler ve sabit bir temel tutar seçin."
+    },
+    "jar_split": {
+      "title": "Kumbara yüzdelerini yapılandırın (toplam %100)",
+      "body": "Her ödemeyi harcama, birikim hedefi ve paylaşım gibi kumbaralara bölün. Kumbara yüzdelerinin toplamı tam %100 olmalıdır."
+    },
+    "record_entry": {
+      "title": "Ödemeleri, harcamaları veya aktarımları kaydedin",
+      "body": "Her ödeme, harcama veya kumbaralar arası aktarım net bir denetim iziyle Geçmiş sekmesinde kaydedilir."
+    },
+    "guardians": {
+      "title": "Veli izinlerini gözden geçirin",
+      "body": "Hangi hane üyelerinin kayıt girebileceğini ve hangilerinin yalnızca görüntüleyebileceğini doğrulamak için Veliler sekmesini açın."
+    }
+  },
+  "copyBoxes": {
+    "jar_split_template": {
+      "label": "Klasik 3 kumbara dağılımı (60 / 30 / 10)",
+      "hint": "Basit bir başlangıç dağılımı — oranları çocuğunuzun yaşına göre uyarlayın.",
+      "content": "Harcama kumbarası: %60\nBirikim / büyük hedef: %30\nPaylaşım / hediyeler: %10"
+    }
+  },
+  "conditionalWarnings": {
+    "guardian_managed_only": {
+      "title": "Yalnızca veliler tarafından yönetilir",
+      "body": "Çocuklara ayrı giriş bilgisi veya yetişkin hesaplarına erişim verilmez — kumbaraları bir velinin cihazında birlikte inceleyin."
+    }
+  },
+  "caveat": "Harçlık kumbaraları ayrı bir aile defteri gibi çalışır ve siz ayrıca bir işlem kaydetmedikçe gerçek banka hesabı bakiyelerinizi asla değiştirmez.",
+  "primaryCtaLabel": "Harçlık kumbaralarına git",
+  "keywords": [
+    "harçlıklar",
+    "kumbaralar",
+    "çocuklar",
+    "aile",
+    "veliler",
+    "geçmiş",
+    "dağılım"
+  ]
+}

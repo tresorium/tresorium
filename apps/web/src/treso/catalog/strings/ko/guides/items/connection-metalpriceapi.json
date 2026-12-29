@@ -1,0 +1,39 @@
+{
+  "title": "MetalpriceAPI (귀금속)",
+  "badge": "NBP 금 시세 무료 · 키 선택",
+  "summary": "PLN/g 기준 NBP 금 고시가는 API 키 없이 완전히 무료로 작동합니다. 은, 백금, 팔라듐 또는 USD/EUR 트로이 온스 금 시세를 자동 갱신하려면 MetalpriceAPI를 추가하세요.",
+  "steps": {
+    "check_free_nbp": {
+      "title": "무료 NBP 금 고시가로 충분한지 확인",
+      "body": "PLN 기준 실물 금만 추적한다면 외부 계정 없이 공식 NBP 피드만으로 바로 사용할 수 있습니다."
+    },
+    "copy_key": {
+      "title": "MetalpriceAPI 계정 생성 및 키 복사",
+      "body": "MetalpriceAPI에 로그인해 메인 계정 대시보드에서 API 키를 복사하세요."
+    },
+    "test_units": {
+      "title": "연결 테스트 및 중량 단위 확인",
+      "body": "Tresorium에 키를 붙여넣어 연결을 테스트하고 트로이 온스(t oz)와 그램(PLN/g) 단위를 다시 한번 확인하세요."
+    }
+  },
+  "copyBoxes": {
+    "metalpriceapi_checklist": {
+      "label": "귀금속 시세 단위",
+      "content": "• NBP 금 (무료): 1그램당 PLN\n• MetalpriceAPI: 1트로이 온스(31.1035 g)당 USD / EUR\n• 수동 시세 입력과 CSV는 키 없이 언제든 작동"
+    }
+  },
+  "externalLinks": {
+    "signup": "MetalpriceAPI 가입하기"
+  },
+  "caveat": "무료 MetalpriceAPI 플랜에는 월간 호출 한도가 있으므로 평가액을 갱신하고 싶을 때만 새로고침하세요.",
+  "primaryCtaLabel": "MetalpriceAPI 양식으로 이동",
+  "keywords": [
+    "metalpriceapi",
+    "귀금속",
+    "금",
+    "은",
+    "백금",
+    "온스",
+    "nbp"
+  ]
+}

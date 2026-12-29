@@ -1,0 +1,1191 @@
+{
+  "brand": {
+    "name": "Tresorium",
+    "subtitle": "个人财务与财富操作系统"
+  },
+  "common": {
+    "cancel": "取消",
+    "close": "关闭",
+    "save": "保存",
+    "saving": "保存中…",
+    "retry": "重试",
+    "signOut": "退出登录",
+    "skipToContent": "跳至主内容",
+    "navigation": "主导航",
+    "toggleMenu": "切换导航菜单",
+    "switchLanguage": "切换界面语言",
+    "optIn": "可选启用",
+    "active": "已启用",
+    "enabledCount": "已启用 {{count}} 项",
+    "delete": "删除",
+    "loading": "加载中…"
+  },
+  "nav": {
+    "dashboard": "概览",
+    "cashflow": "现金流与桑基图",
+    "budgets": "预算",
+    "goals": "目标",
+    "investments": "投资",
+    "netWorth": "净资产",
+    "crypto": "加密资产",
+    "metals": "贵金属",
+    "property": "房产与负债",
+    "retirement": "养老金限额",
+    "bonds": "国债",
+    "taxReport": "税务报告 (PIT-38)",
+    "capture": "收据与采集",
+    "archive": "档案与保修",
+    "subscriptions": "订阅",
+    "methods": "银行卡与支付",
+    "forecast": "预测",
+    "household": "家庭",
+    "settlements": "结算",
+    "transactions": "快速记账",
+    "import": "导入账单",
+    "banks": "银行连接",
+    "accounts": "账户",
+    "rules": "分类与规则",
+    "export": "完整数据备份",
+    "onboarding": "工作区设置",
+    "assistant": "AI 助手与 MCP",
+    "suggestions": "AI 建议",
+    "aiSettings": "AI 与授权",
+    "security": "安全与权限",
+    "workspacesSwitch": "切换与退出工作区",
+    "activeModulesTitle": "已启用模块",
+    "groups": {
+      "daily": "日常",
+      "planning": "规划",
+      "wealth": "财富",
+      "system": "系统"
+    },
+    "start": "首页",
+    "transactionsShort": "交易",
+    "wealthHub": "资产",
+    "moreGroup": "更多",
+    "modeSimple": "简洁模式",
+    "modeFull": "完整模式",
+    "modeSwitchLabel": "切换导航模式",
+    "businessIncome": "收入",
+    "businessCosts": "成本与税务",
+    "businessDocuments": "单据",
+    "businessAccountant": "给会计",
+    "connections": "连接与数据源",
+    "valuations": "批量估值"
+  },
+  "viewSwitcher": {
+    "label": "范围视图",
+    "mine": "个人",
+    "ours": "共同",
+    "all": "全部",
+    "hintMine": "仅显示您自己的私有账户、交易、预算和报表",
+    "hintOurs": "仅显示家庭共享账户、交易、预算和报表",
+    "hintAll": "所有对您可见的数据：家庭共享记录及您的私有记录"
+  },
+  "appearance": {
+    "button": "外观",
+    "title": "主题与外观",
+    "description": "预览并保存您的视觉主题、色彩模式和导航布局。",
+    "themeLabel": "视觉主题",
+    "modeLabel": "色彩模式",
+    "layoutLabel": "导航布局",
+    "save": "保存外观",
+    "saving": "保存中…",
+    "saveError": "无法保存外观偏好设置。",
+    "themes": {
+      "emerald": "翡翠新锐",
+      "cobalt": "钴蓝琉璃",
+      "swiss": "瑞士私行",
+      "nordic": "北欧静谧",
+      "terminal": "金融终端",
+      "organic": "自然手作"
+    },
+    "modes": {
+      "light": "浅色",
+      "dark": "深色",
+      "system": "跟随系统"
+    },
+    "layouts": {
+      "sidebar": "侧边栏",
+      "top-nav": "顶部导航"
+    },
+    "motionLabel": "动画",
+    "motion": {
+      "full": "完整",
+      "reduced": "精简",
+      "off": "关闭"
+    }
+  },
+  "countries": {
+    "PL": "波兰 (PL)",
+    "DE": "德国 (DE)",
+    "GB": "英国 (GB)",
+    "US": "美国 (US)",
+    "FR": "法国 (FR)",
+    "CZ": "捷克 (CZ)",
+    "CH": "瑞士 (CH)",
+    "NL": "荷兰 (NL)",
+    "SE": "瑞典 (SE)",
+    "CA": "加拿大 (CA)"
+  },
+  "modules": {
+    "budgets": {
+      "title": "预算",
+      "description": "按月设置分类预算信封、限额与阈值提醒。"
+    },
+    "goals": {
+      "title": "储蓄目标",
+      "description": "应急备用金与专项储蓄目标。"
+    },
+    "subscriptions_cards": {
+      "title": "订阅与银行卡",
+      "description": "周期性账单、银行卡到期提醒与现金流预测。"
+    },
+    "receipts_invoices": {
+      "title": "收据与发票",
+      "description": "加密收据保险库、保修凭证与 VAT 发票。"
+    },
+    "investments_net_worth": {
+      "title": "投资与净资产",
+      "description": "投资组合、国债、贵金属与合并净资产。"
+    },
+    "household": {
+      "title": "家庭与分摊",
+      "description": "共享预算与公平的伴侣费用结算。"
+    },
+    "country_packs": {
+      "title": "国家地区包",
+      "description": "本地银行账单解析器、官方汇率与税收优惠账户。"
+    },
+    "ai_assistant": {
+      "title": "AI 助手",
+      "description": "可选启用的本地或自带密钥 (BYOK) 财务副驾驶（默认关闭）。"
+    },
+    "data_health": {
+      "title": "数据健康",
+      "description": "诊断缺失分类、汇率缺口及账本规范性。"
+    },
+    "inbox": {
+      "title": "财务收件箱",
+      "description": "在正式入账前集中审核待处理草稿与新项目。"
+    },
+    "projects": {
+      "title": "项目与活动",
+      "description": "面向装修、旅行与专项活动的跨期预算。"
+    },
+    "personal_loans": {
+      "title": "私人借贷",
+      "description": "记录与亲友之间的私人借款及欠条。"
+    },
+    "contracts": {
+      "title": "合同与续签",
+      "description": "跟踪合同到期日、解约通知期与续签提醒。"
+    },
+    "asset_costs": {
+      "title": "资产持有成本",
+      "description": "追踪房产与车辆的总持有成本 (TCO)（需启用“投资与净资产”）。"
+    },
+    "personal_inflation": {
+      "title": "个人通胀",
+      "description": "衡量家庭实际支出通胀并与官方 CPI 对比。"
+    },
+    "portfolio_planning": {
+      "title": "组合规划",
+      "description": "目标资产配置、偏离度监测与增量再平衡（需启用“投资与净资产”）。"
+    },
+    "broker_sync": {
+      "title": "券商同步",
+      "description": "可选启用的只读券商数据同步（需启用“投资与净资产”）。"
+    },
+    "emergency_vault": {
+      "title": "应急档案",
+      "description": "需二次身份验证的财务延续清单与定期复核提醒。"
+    },
+    "family_allowances": {
+      "title": "家庭零花钱",
+      "description": "子女零花钱与定期发放计划（需启用“家庭与分摊”）。"
+    },
+    "business": {
+      "title": "企业财务",
+      "description": "仅在企业工作区中可用的现金流与税务筹备工具。"
+    }
+  },
+  "offline": {
+    "badge": "离线模式",
+    "title": "当前处于离线状态",
+    "description": "离线时财务数据将保持隐藏，且绝不会存储在此设备上。请重新连接网络以验证会话并继续操作。",
+    "privacyNote": "纯在线工作区 · 本地零财务数据持久化",
+    "retry": "重新连接",
+    "retrying": "正在检查连接…"
+  },
+  "security": {
+    "patScopes": {
+      "legend": "权限范围",
+      "readFinance": "只读财务数据（AI 助手与 MCP）",
+      "readTransactions": "读取交易记录",
+      "writeTransactions": "写入交易记录",
+      "readAccounts": "读取账户",
+      "writeAccounts": "写入账户",
+      "readBudgets": "读取预算",
+      "readReports": "读取报表",
+      "readDocuments": "读取文档",
+      "readReceipts": "读取收据",
+      "writeReceipts": "写入收据"
+    },
+    "never": "从未",
+    "copy": "复制",
+    "copyAll": "全部复制",
+    "copied": "已复制",
+    "header": {
+      "subtitle": "身份与安全控制",
+      "protectedBadge": "受保护登录"
+    },
+    "auth": {
+      "heroTitle": "为家庭财务提供私密、安心的安全保护。",
+      "heroDescription": "使用密码、通行密钥（Passkey）或两步验证登录。",
+      "bulletPasskey": "使用设备通行密钥快速、防钓鱼登录",
+      "bulletTwoFactor": "可选身份验证器应用（2FA）和一次性恢复码",
+      "bulletPrivacy": "严格的工作区隔离与加密凭据存储",
+      "techArchitecture": "采用 Argon2id、WebAuthn 通行密钥、加密 TOTP 与 PostgreSQL RLS 保护。",
+      "backToSignIn": "返回登录",
+      "twoFactorTitle": "两步验证",
+      "twoFactorDescription": "输入验证器验证码或一次性恢复码以完成登录。",
+      "totpModeTab": "验证器代码",
+      "recoveryModeTab": "恢复码",
+      "totpCodeLabel": "6 位验证码",
+      "verifyTotpAction": "验证代码",
+      "recoveryCodeLabel": "一次性恢复码",
+      "verifyRecoveryAction": "验证恢复码",
+      "signInTab": "登录",
+      "signUpTab": "创建账户",
+      "emailLabel": "电子邮箱",
+      "emailPlaceholder": "you@example.com",
+      "passwordLabel": "密码",
+      "passwordPlaceholder": "输入密码",
+      "signInPasswordAction": "使用密码登录",
+      "orSeparator": "或",
+      "signInPasskeyAction": "使用通行密钥登录",
+      "fullNameLabel": "姓名",
+      "fullNamePlaceholder": "张明",
+      "newPasswordLabel": "密码（至少 8 位）",
+      "newPasswordPlaceholder": "强密码短语",
+      "createAccountAction": "创建账户",
+      "signInHeading": "登录 Tresorium",
+      "signUpHeading": "创建 Tresorium 账户",
+      "heroTitleSignUp": "30 秒开启您的私人家庭财务金库。",
+      "heroDescriptionSignUp": "使用强密码创建账户。您可以随时在安全设置中添加通行密钥或双重验证。",
+      "authTabsLabel": "登录或创建账户",
+      "twoFactorTabsLabel": "两步验证方式",
+      "showPassword": "显示密码",
+      "hidePassword": "隐藏密码",
+      "signingIn": "正在登录…",
+      "signingInPasskey": "正在等待通行密钥…",
+      "creatingAccount": "正在创建账户…",
+      "verifyingCode": "正在验证…",
+      "validation": {
+        "emailRequired": "请输入有效的电子邮箱。",
+        "passwordRequired": "请输入密码。",
+        "nameRequired": "请输入姓名。",
+        "passwordTooShort": "密码至少需要 8 个字符。",
+        "codeRequired": "请输入验证码。",
+        "termsRequired": "请先接受服务条款再创建账号。",
+        "turnstileRequired": "继续前请先完成安全验证。",
+        "passwordMismatch": "两次输入的密码不一致。"
+      },
+      "forgotPasswordLink": "忘记密码？",
+      "termsAcceptPrefix": "我接受",
+      "termsLinkLabel": "服务条款",
+      "termsAndSeparator": "和",
+      "privacyLinkLabel": "隐私政策",
+      "updatesOptInLabel": "通过电子邮件接收不定期产品更新（可选）",
+      "verification": {
+        "title": "请查收邮件",
+        "description": "我们已向 {{email}} 发送验证链接。请在 24 小时内打开链接以激活账号。",
+        "resendAction": "重新发送验证邮件",
+        "resending": "正在发送…",
+        "resentStatus": "验证邮件已重新发送，请查收收件箱。"
+      },
+      "forgot": {
+        "title": "重置密码",
+        "description": "输入您的账号邮箱，我们将发送密码重置链接。",
+        "submitAction": "发送重置链接",
+        "submitting": "正在发送…",
+        "sentStatus": "如果该邮箱已注册，我们已发送密码重置链接。"
+      },
+      "reset": {
+        "title": "设置新密码",
+        "description": "请设置强密码。所有活跃会话都将被退出登录。",
+        "newPasswordLabel": "新密码（至少 8 个字符）",
+        "confirmPasswordLabel": "确认新密码",
+        "submitAction": "更新密码",
+        "submitting": "正在更新…",
+        "successStatus": "密码已更新，请使用新密码登录。"
+      }
+    },
+    "session": {
+      "checking": "正在检查会话…",
+      "authenticated": "已认证",
+      "totpEnabled": "2FA 已启用",
+      "totpOff": "2FA 未启用",
+      "title": "安全与登录",
+      "signedInAs": "当前登录：{{email}}",
+      "accountIdDetails": "账户标识符"
+    },
+    "reauth": {
+      "title": "请确认密码以修改安全设置",
+      "description": "敏感凭据变更需要重新验证身份。",
+      "passwordPlaceholder": "当前密码",
+      "passwordAria": "用于验证的当前密码",
+      "confirmAction": "确认身份"
+    },
+    "passkeys": {
+      "title": "通行密钥",
+      "description": "使用 Face ID、Touch ID、Windows Hello 或安全密钥快速登录。",
+      "label": "通行密钥名称",
+      "defaultDeviceName": "主设备",
+      "defaultName": "Tresorium 通行密钥",
+      "placeholder": "设备名称（如 Laptop Touch ID）",
+      "registerAction": "添加通行密钥",
+      "registeredCount": "已注册通行密钥（{{count}}）",
+      "empty": "尚未注册通行密钥。",
+      "synced": "已同步通行密钥",
+      "deviceBound": "仅限此设备",
+      "removeAction": "移除"
+    },
+    "totp": {
+      "title": "身份验证器应用与恢复码",
+      "description": "添加 6 位动态验证并妥善保存备用恢复码。",
+      "enablePasswordLabel": "确认当前密码以开启 2FA",
+      "enableAction": "开启 2FA",
+      "setupKeyTitle": "设置密钥",
+      "recoveryCodesSaveTitle": "一次性恢复码（请妥善保存）",
+      "confirmCodeLabel": "输入验证器应用中的 6 位代码",
+      "confirmAction": "确认启用 2FA",
+      "activeRecoveryCodes": "有效恢复码",
+      "managePasswordLabel": "确认当前密码以修改 2FA",
+      "regenerateAction": "重新生成恢复码",
+      "disableAction": "关闭 2FA"
+    },
+    "sessions": {
+      "title": "活跃设备与会话",
+      "description": "查看已登录的浏览器并远程退出任意设备。",
+      "refreshAria": "刷新活跃会话",
+      "refresh": "刷新",
+      "activeCount": "活跃会话（{{count}}）",
+      "empty": "未找到活跃设备会话。",
+      "browserFallback": "浏览器会话",
+      "currentDevice": "当前设备",
+      "ipAndActive": "IP: {{ip}} · 活跃 {{activeAt}}",
+      "unknownIp": "未知",
+      "expiresAt": "到期 {{expiresAt}}",
+      "revokeAction": "退出设备",
+      "technicalDetails": "Technical details"
+    },
+    "pat": {
+      "title": "个人访问令牌",
+      "description": "用于脚本、备份或只读集成的受限令牌。",
+      "createdTitle": "请立即复制令牌 — 仅显示一次",
+      "createdMeta": "{{name}} · 到期 {{expiresAt}}",
+      "dismissAria": "关闭令牌提示",
+      "nameLabel": "令牌名称",
+      "namePlaceholder": "备份脚本 / 只读同步",
+      "expirationLabel": "有效期",
+      "daysOption": "{{count}} 天",
+      "createAction": "创建访问令牌",
+      "activeCount": "有效令牌（{{count}}）",
+      "empty": "暂无有效访问令牌。",
+      "expiresAndUsed": "到期 {{expiresAt}} · 上次使用 {{lastUsedAt}}",
+      "revokeAction": "吊销"
+    },
+    "status": {
+      "accountCreated": "账户已创建，个人工作区已就绪。",
+      "twoFactorRequired": "密码已验证，请完成两步验证。",
+      "signedIn": "登录成功。",
+      "signedInPasskey": "已使用通行密钥登录。",
+      "twoFactorVerified": "两步验证已完成。",
+      "signedInRecovery": "已使用一次性恢复码登录。",
+      "signedOut": "已退出登录。",
+      "reauthSuccess": "身份已确认。",
+      "passkeyRegistered": "已添加通行密钥。",
+      "passkeyRemoved": "已移除通行密钥。",
+      "totpPendingConfirm": "请保存恢复码并输入 6 位代码以启用 2FA。",
+      "totpEnabled": "两步验证已启用。",
+      "recoveryRegenerated": "已生成新的恢复码。",
+      "totpDisabled": "两步验证已关闭。",
+      "currentSessionRevoked": "当前设备会话已退出。",
+      "sessionRevoked": "设备会话已退出。",
+      "patCreated": "访问令牌已创建，请立即复制。",
+      "patRevoked": "访问令牌已吊销。"
+    },
+    "errors": {
+      "signUpFailed": "无法创建账户。",
+      "invalidCredentials": "邮箱或密码无效。",
+      "signInFailed": "登录失败。",
+      "passkeyFailed": "通行密钥登录失败。",
+      "invalidTotp": "验证器代码无效。",
+      "invalidRecovery": "恢复码无效或已使用。",
+      "signOutFailed": "退出登录失败。",
+      "csrfUnavailable": "无法获取安全令牌，请刷新页面重试。",
+      "reauthFailed": "密码验证失败。",
+      "passkeyRegisterFailed": "无法添加通行密钥。",
+      "passkeyDeleteFailed": "无法移除通行密钥。",
+      "totpInitFailed": "无法启动 2FA 设置。",
+      "totpMissingUri": "未能生成 2FA 设置密钥。",
+      "recoveryRegenFailed": "无法重新生成恢复码。",
+      "totpDisableFailed": "无法关闭 2FA。",
+      "sessionRevokeFailed": "无法退出该设备会话。",
+      "patScopeRequired": "请至少选择一项权限范围。",
+      "patCreateFailed": "无法创建访问令牌。",
+      "patRevokeFailed": "无法吊销访问令牌。",
+      "emailNotVerified": "请先验证您的电子邮箱再登录。",
+      "registrationCapReached": "当前注册名额已满。",
+      "registrationClosed": "新账号注册当前已暂停。",
+      "turnstileFailed": "安全验证失败，请重试。",
+      "resendVerificationFailed": "无法重新发送验证邮件。",
+      "passwordResetRequestFailed": "无法发送密码重置邮件。",
+      "passwordResetFailed": "无法重置密码，链接可能已过期。",
+      "invalidResetToken": "此密码重置链接无效或已过期。"
+    },
+    "accountStatus": {
+      "title": "账号与存储状态",
+      "statusActive": "正常",
+      "statusExpiringSoon": "即将到期",
+      "statusExpired": "只读宽限期",
+      "statusSuspended": "已暂停",
+      "activeUntil": "有效期至 {{date}}",
+      "expiredOn": "已于 {{date}} 到期",
+      "graceUntil": "只读访问截止 {{date}}",
+      "exportAlwaysAvailable": "您随时可以下载完整的便携式 ZIP 导出备份。",
+      "exportZipAction": "下载 ZIP 导出",
+      "storageLabel": "文档存储空间",
+      "storageUsage": "{{used}} MB / {{limit}} MB",
+      "bannerExpiringSoon": "您的账号访问权限将于 {{date}} 到期。完整 ZIP 导出始终可用。",
+      "bannerGrace": "当前为只读模式。您的数据在 {{date}} 前仍可查看并导出为 ZIP。",
+      "bannerGraceNoDate": "当前为只读模式。您的数据仍可查看并导出为 ZIP。",
+      "bannerSuspended": "工作区写入已暂停。您仍可查看记录并下载完整 ZIP 导出。",
+      "bannerManageLink": "账号状态"
+    },
+    "deleteAccount": {
+      "title": "删除账号",
+      "description": "永久删除您的账号、拥有的工作区、私人数据及加密文档。",
+      "openAction": "删除账号",
+      "dialogTitle": "永久删除您的账号？",
+      "dialogDescription": "此操作会立即删除您拥有的工作区、私人记录和已存文档。安全审计记录将保留匿名化状态。",
+      "exportReminder": "删除账号前，建议先下载完整的 ZIP 备份。",
+      "exportAction": "下载 ZIP 备份",
+      "activeWorkspaceExportNote": "此 ZIP 仅导出当前活动的工作区（{{workspace}}）。",
+      "otherWorkspacesNote": "删除前请切换到其他工作区并分别导出：{{workspaces}}。",
+      "personalWorkspaceFallback": "个人工作区",
+      "householdWorkspaceFallback": "家庭工作区",
+      "businessWorkspaceFallback": "企业工作区",
+      "passwordLabel": "请输入当前密码以确认",
+      "passwordPlaceholder": "当前密码",
+      "confirmAction": "删除账号",
+      "deleting": "正在删除…",
+      "errors": {
+        "ownershipTransferRequired": "删除账号前，请先将仍有其他活跃成员的共享家庭工作区所有权转移给他人。",
+        "reauthRequired": "请输入当前密码以确认删除账号。",
+        "deleteFailed": "无法删除您的账号。"
+      }
+    },
+    "blikPreferences": {
+      "title": "用于结算提醒的 BLIK 手机号",
+      "description": "在个人借贷中手动起草结算提醒时可选附带的手机号。",
+      "label": "你的 BLIK 手机号（可选）",
+      "placeholder": "+48 501 234 567",
+      "saveAction": "保存 BLIK 号码",
+      "clearAction": "清除",
+      "privacyNote": "仅保存在你的私密用户偏好设置中——不与其他成员共享，不关联至交易对方，且不包含在财务导出内。",
+      "savedNotice": "已保存 BLIK 手机号。",
+      "clearedNotice": "已移除 BLIK 手机号。",
+      "cardSecretError": "严禁输入银行卡号、CVV 安全码或 PIN。",
+      "invalidError": "请输入 9 至 15 位数字，开头可选“+”（例如 +48501234567）。",
+      "saveError": "无法保存你的 BLIK 手机号，请重试。"
+    }
+  },
+  "onboarding": {
+    "badge": "30 秒快速配置",
+    "title": "配置您的 Tresorium 工作区",
+    "subtitle": "选择语言、地区、功能模块与外观主题。后续可随时调整且不会丢失任何数据。",
+    "languageLabel": "界面语言",
+    "languageEn": "English",
+    "languagePl": "Polski",
+    "regionSection": "地区与货币",
+    "countryLabel": "国家/地区",
+    "countryPlaceholder": "选择国家/地区",
+    "countryPackAvailable": "包含 {{pack}} 国家地区包",
+    "timezoneLabel": "时区",
+    "timezonePlaceholder": "选择时区",
+    "currencyLabel": "基准货币",
+    "currencyPlaceholder": "选择货币",
+    "presetSection": "工作区模式",
+    "presets": {
+      "simple": {
+        "title": "极简",
+        "description": "预算管理，并在可用时自动启用本地国家地区包。"
+      },
+      "standard": {
+        "title": "标准",
+        "description": "预算、目标、订阅、银行卡、收据及国家地区包。"
+      },
+      "full": {
+        "title": "完整",
+        "description": "全部核心财务、财富与家庭模块（AI 仍保持默认关闭，需主动开启）。"
+      },
+      "custom": {
+        "title": "自定义选择",
+        "description": "按需精确勾选当前希望启用的功能模块。"
+      }
+    },
+    "customModulesTitle": "选择已启用模块",
+    "customModulesHint": "禁用模块仅会隐藏对应工作区工具，绝不会删除历史数据。",
+    "workspaceKinds": {
+      "personal": "个人",
+      "household": "家庭",
+      "business": "企业"
+    },
+    "moduleDependencies": {
+      "requires": "依赖：{{modules}}",
+      "usedBy": "被以下模块依赖：{{modules}}",
+      "workspaceKindOnly": "仅限{{kind}}工作区",
+      "disableConfirmTitle": "同时禁用“{{module}}”及其依赖模块？",
+      "disableConfirmDescription": "关闭“{{module}}”也将同时关闭以下依赖模块：{{dependents}}。现有历史数据将被完整保留。",
+      "disableConfirmAction": "禁用所列全部模块"
+    },
+    "appearanceSection": "视觉主题与布局",
+    "submit": "完成配置并进入概览",
+    "submitting": "正在保存工作区…",
+    "errorTitle": "无法保存偏好设置",
+    "errorFallback": "请检查您的选项后重试。",
+    "stepIndicator": "Step {{current}} of {{total}}",
+    "nextStep": "Next",
+    "prevStep": "Back",
+    "finishQuick": "使用默认设置完成",
+    "steps": {
+      "language": "Language",
+      "region": "Country & currency",
+      "goals": "Your goals",
+      "appearance": "Appearance"
+    },
+    "tresoStep1": "Hi! I'm Treso. Pick the language that feels most natural to you.",
+    "tresoStep2": "选择国家/地区和基础货币，并确认您的时区。",
+    "tresoStep3": "What do you want to organize first? I'll enable only the tools you need.",
+    "tresoStep4": "Pick the mood of your financial studio — tap any theme to preview it live.",
+    "timezoneAutoSummary": "Auto-detected time zone: {{tz}}",
+    "timezoneChangeToggle": "Change time zone",
+    "goalsSectionTitle": "What would you like to track?",
+    "goalsSectionHint": "Pick any combination of goals or choose a preset below.",
+    "advancedPresetsToggle": "Presets & manual module switches",
+    "lifeGoals": {
+      "everyday": {
+        "title": "Everyday spending & budget",
+        "desc": "Monthly category limits and cashflow pulse."
+      },
+      "savings": {
+        "title": "Cushion & savings goals",
+        "desc": "Build an emergency fund or save for a milestone."
+      },
+      "bills": {
+        "title": "Bills, contracts & receipts",
+        "desc": "Reminders for subscriptions, warranties, and renewals."
+      },
+      "wealth": {
+        "title": "Wealth, investing & retirement",
+        "desc": "Portfolios, bonds, metals, property, and retirement limits."
+      },
+      "household": {
+        "title": "Shared household finances",
+        "desc": "Shared budgets and calm household settlements."
+      },
+      "local": {
+        "title": "Local country pack",
+        "desc": "Official FX rates, local bank parsers, and tax limits."
+      }
+    },
+    "revisitBadge": "工作区设置",
+    "revisitTitle": "编辑工作区配置",
+    "saveSettings": "保存设置",
+    "allLanguagesLabel": "全部 22 种语言",
+    "showAllLanguages": "显示全部 {{count}} 种语言",
+    "showPopularLanguages": "显示常用语言",
+    "timezoneDeviceSummary": "从本设备检测到：{{tz}}",
+    "timezoneCountrySummary": "按所选国家/地区推荐：{{tz}}",
+    "timezoneSavedSummary": "已保存的时区：{{tz}}",
+    "timezoneManualSummary": "已选时区：{{tz}}",
+    "countryPackNames": {
+      "PL": "波兰（NBP 汇率、PIT-38、IKE/IKZE）"
+    },
+    "previewSampleLabel": "示例金库余额",
+    "previewLiquidBadge": "现金与账户",
+    "previewGoalBadge": "应急储备",
+    "layoutDesktopHint": "侧边栏和顶部导航布局适用于平板和桌面宽屏。"
+  },
+  "accounts": {
+    "title": "账户",
+    "subtitle": "以精确最小货币单位追踪支票、储蓄、现金、信用、支付及嵌套子账户余额。",
+    "addAccount": "新建账户",
+    "showArchived": "显示已归档",
+    "asOfDate": "截至 {{day}}",
+    "activeCount": "活跃 {{count}} 个",
+    "summaryTitle": "按币种汇总余额",
+    "loadingTitle": "正在加载账户…",
+    "loadingDescription": "正在获取可见工作区账户及精确余额。",
+    "errorTitle": "无法加载账户",
+    "errorDescription": "服务器未返回您的账户列表，请重试。",
+    "emptyTitle": "暂无账户",
+    "emptyDescription": "创建您的第一个支票、储蓄、现金或支付账户并设置期初余额，即可开始记账。",
+    "createFirst": "创建首个账户",
+    "kinds": {
+      "checking": "活期/支票",
+      "savings": "储蓄",
+      "cash": "现金",
+      "credit": "信用",
+      "payment": "支付工具",
+      "subaccount": "子账户"
+    },
+    "scopes": {
+      "shared": "共享",
+      "private": "私有"
+    },
+    "archivedBadge": "已归档",
+    "openingInfo": "{{day}} 期初 {{amount}}",
+    "parentInfo": "{{parent}} 的子账户",
+    "edit": "编辑",
+    "archive": "归档",
+    "unarchive": "恢复",
+    "archiveHistoryHint": "归档会将账户从活跃视图中隐藏，同时完整保留其全部账本历史。",
+    "dialog": {
+      "createTitle": "新建账户",
+      "createDescription": "设置账户类型、币种、可见范围以及指定日期的期初余额。",
+      "editTitle": "编辑账户",
+      "editDescription": "更新账户基本信息或期初余额。可见范围在创建后不可更改。",
+      "nameLabel": "账户名称",
+      "namePlaceholder": "例如：主活期账户",
+      "kindLabel": "账户类型",
+      "currencyLabel": "币种",
+      "scopeLabel": "可见范围",
+      "scopeImmutableHint": "可见范围在创建后无法修改。",
+      "parentLabel": "父账户（可选）",
+      "parentNone": "无（顶级账户）",
+      "openingBalanceLabel": "期初余额",
+      "openingBalanceHint": "请使用小数点格式（{{currency}} 最多支持 {{scale}} 位小数）。",
+      "openingDateLabel": "期初余额日期",
+      "submitCreate": "创建账户",
+      "submitEdit": "保存修改",
+      "submitting": "保存中…",
+      "errors": {
+        "nameRequired": "请输入账户名称（1–120 个字符）。",
+        "invalidAmount": "请输入有效的 {{currency}} 金额（最多 {{scale}} 位小数）。",
+        "overflow": "金额超出账本支持的最大整数范围。",
+        "dateRequired": "请选择有效的期初余额日期。",
+        "revisionConflict": "此账户已在别处被修改，请刷新后重试。",
+        "currencyConflict": "该账户已有已入账交易，无法更改币种。",
+        "forbidden": "您的工作区角色无权修改账户。",
+        "generic": "无法保存账户，请检查字段后重试。"
+      }
+    }
+  },
+  "quickEntry": {
+    "title": "快速记账与账本",
+    "subtitle": "几秒内以精确最小单位记录收支，支持多分类拆分，或作废而不丢失审计轨迹。",
+    "expense": "支出",
+    "income": "收入",
+    "amountLabel": "金额",
+    "amountPlaceholder": "0.00",
+    "accountLabel": "账户",
+    "dateLabel": "日期",
+    "categoryLabel": "分类",
+    "uncategorized": "未分类",
+    "addCategory": "新建分类",
+    "newCategoryPlaceholder": "分类名称",
+    "createCategory": "添加",
+    "payeeLabel": "交易对方（可选）",
+    "payeePlaceholder": "例如：面包店、超市",
+    "noteLabel": "备注（可选）",
+    "notePlaceholder": "简短说明",
+    "taxDeductibleLabel": "税前扣除比例 (%)",
+    "costCenterLabel": "成本中心",
+    "submit": "保存记录",
+    "submitting": "保存中…",
+    "savedToast": "交易已入账。",
+    "noAccountsTitle": "请先创建账户",
+    "noAccountsDescription": "至少添加一个活跃账户后才能开始记账。",
+    "goToAccounts": "前往账户",
+    "loadingTitle": "正在加载账本…",
+    "loadingDescription": "正在获取活跃账户、分类和近期交易记录。",
+    "errorTitle": "无法加载账本",
+    "errorDescription": "服务器未返回您的账本数据，请重试。",
+    "listTitle": "近期交易",
+    "filteredTitle": "筛选后的交易",
+    "activeFiltersLabel": "当前分析筛选条件",
+    "filterRangeBadge": "期间：[{{from}}, {{to}})",
+    "filterViewBadge": "视图：{{view}}",
+    "filterCategoryBadge": "分类：{{category}}",
+    "filterUncategorizedBadge": "仅未分类",
+    "filterDirectionInflow": "仅流入 (+)",
+    "filterDirectionOutflow": "仅流出 (−)",
+    "clearFilters": "清除筛选",
+    "showVoided": "显示已作废",
+    "emptyTitle": "暂无交易记录",
+    "emptyDescription": "使用上方快速表单记录您的第一笔交易。",
+    "loadMore": "加载更多",
+    "loadingMore": "加载中…",
+    "splitButton": "拆分",
+    "tagsButton": "标签",
+    "voidButton": "作废",
+    "voidedBadge": "已作废",
+    "splitBadge": "已拆分 ({{count}})",
+    "baseConverted": "折算基准币种：{{amount}}",
+    "changeCategoryLabel": "更改分类",
+    "learnBanner": {
+      "titleCreate": "为“{{match}}”创建自动分类规则？",
+      "titleUpdate": "更新“{{match}}”的自动分类规则？",
+      "categoryArrow": "分配至 {{category}}",
+      "hitsSummary": "匹配 {{total}} 笔交易（其中 {{uncategorized}} 笔未分类）。现有历史交易不会被覆盖。",
+      "saveButton": "保存规则",
+      "updateButton": "更新规则",
+      "saving": "正在保存规则…",
+      "savedToast": "规则已保存，将应用于后续新交易。",
+      "updatedToast": "现有规则已更新，将应用于后续新交易。",
+      "unchangedToast": "该规则已处于生效状态。",
+      "dismiss": "忽略"
+    },
+    "tagsDialog": {
+      "title": "交易标签",
+      "description": "在此交易的可见范围内添加或移除标签。",
+      "empty": "当前范围内暂无标签。请前往“分类与规则”创建标签。",
+      "submit": "保存标签",
+      "submitting": "保存中…"
+    },
+    "splitDialog": {
+      "title": "拆分交易",
+      "description": "将交易总额精确分配到多个分类中。货币尾差按最大余数法自动分配。",
+      "totalLabel": "目标总额",
+      "allocatedLabel": "已分配",
+      "remainingLabel": "剩余",
+      "balanced": "已配平",
+      "categoryLabel": "分类",
+      "toggleSign": "切换拆分正负号",
+      "amountLabel": "金额",
+      "noteLabel": "备注",
+      "notePlaceholder": "可选备注",
+      "addRow": "添加拆分行",
+      "removeRow": "移除此行",
+      "submit": "保存拆分",
+      "submitting": "保存中…",
+      "privacyHiddenNotice": "隐私模式已开启——拆分金额已隐藏，以避免泄露交易金额。",
+      "revealToEdit": "显示金额以编辑拆分"
+    },
+    "errors": {
+      "accountRequired": "请选择一个活跃账户。",
+      "amountRequired": "请输入有效的非零 {{currency}} 金额（最多 {{scale}} 位小数）。",
+      "dateRequired": "请选择有效的记账日期。",
+      "categoryNameRequired": "请输入分类名称（1–80 个字符）。",
+      "splitPartsInvalid": "每条拆分行都必须包含分类和有效的小数金额。",
+      "splitSumMismatch": "所有拆分行之和必须严格等于交易总额。",
+      "revisionConflict": "此交易已在别处被修改，请刷新后重试。",
+      "voidedConflict": "已作废的交易不可修改。",
+      "missingFx": "该日期尚无可用的官方汇率。",
+      "overflow": "金额超出账本支持的最大整数范围。",
+      "forbidden": "您的工作区角色无权记账或修改交易。",
+      "generic": "无法保存交易，请重试。",
+      "transferTargetRequired": "请在同一范围内选择不同的目标账户。"
+    },
+    "transfer": "转账",
+    "transferFromAccount": "转出账户",
+    "transferToAccount": "转入账户",
+    "transferNoTargetAccount": "在此范围内添加第二个活跃账户即可记录内部转账。",
+    "transferTargetAmountLabel": "到账金额 ({{currency}})",
+    "transferDefaultTitle": "内部转账",
+    "saveExpense": "保存支出",
+    "saveIncome": "保存收入",
+    "saveTransfer": "保存转账",
+    "addAccountAndReturn": "添加账户并返回记账",
+    "filterQueryBadge": "搜索：“{{query}}”",
+    "filterAccountBadge": "账户：{{account}}"
+  },
+  "dashboard": {
+    "greeting": "工作区概览",
+    "loadingTitle": "正在加载工作区…",
+    "loadingDescription": "正在获取您的偏好设置、主题和已启用模块。",
+    "errorTitle": "无法加载工作区偏好设置",
+    "errorDescription": "服务器未返回您的工作区设置，请尝试刷新。"
+  },
+  "cashflow": {
+    "loadingTitle": "正在加载现金流分析…",
+    "loadingDescription": "正在计算精确最小单位流量、分类层级和余额。"
+  },
+  "import": {
+    "loadingTitle": "正在加载导入向导…",
+    "loadingDescription": "正在获取您的活跃账户、已保存映射模板和银行解析器。"
+  },
+  "banks": {
+    "loadingTitle": "正在加载银行连接…",
+    "loadingDescription": "正在读取可见银行连接和 Enable Banking 配置状态。"
+  },
+  "rules": {
+    "loadingTitle": "正在加载分类与规则…",
+    "loadingDescription": "正在获取您的工作区分类、标签和自动分类规则。"
+  },
+  "export": {
+    "loadingTitle": "正在加载导出工具…",
+    "loadingDescription": "正在准备归档导出控制项与 OpenAPI 3.0.3 元数据。"
+  },
+  "budgets": {
+    "loadingTitle": "正在加载预算…",
+    "loadingDescription": "正在计算分类支出、结转额度与当前阈值提醒。",
+    "disabledTitle": "预算模块已禁用",
+    "disabledDescription": "请在工作区设置中启用“预算”模块以查看和管理支出信封。禁用不会清除历史预算数据。",
+    "enableModuleAction": "打开工作区设置"
+  },
+  "goals": {
+    "loadingTitle": "正在加载储蓄目标…",
+    "loadingDescription": "正在计算基准币种进度、所需月储蓄额及近 3 个月达成预计时间。"
+  },
+  "subscriptions": {
+    "loadingTitle": "正在加载订阅…",
+    "loadingDescription": "正在获取当前范围内的订阅、系统建议和提醒。"
+  },
+  "methods": {
+    "loadingTitle": "正在加载支付方式…",
+    "loadingDescription": "正在获取当前范围内可见的银行卡和支付方式。"
+  },
+  "forecast": {
+    "loadingTitle": "正在加载预测…",
+    "loadingDescription": "正在计算余额走势与变动支出基准。"
+  },
+  "capture": {
+    "loadingTitle": "正在加载收据采集…",
+    "loadingDescription": "正在准备相机拍摄与上传前临时脱敏工具。"
+  },
+  "receipt": {
+    "loadingTitle": "正在加载文档详情…",
+    "loadingDescription": "正在获取元数据、排序后的交易匹配建议、关联项与收据明细行。"
+  },
+  "archive": {
+    "loadingTitle": "正在加载文档档案…",
+    "loadingDescription": "正在查询可见文档、全文匹配结果与保修提醒。"
+  },
+  "household": {
+    "loadingTitle": "正在加载工作区与成员…",
+    "loadingDescription": "正在获取您的活跃工作区、家庭成员和待处理邀请。"
+  },
+  "settlements": {
+    "loadingTitle": "正在加载共享结算…",
+    "loadingDescription": "正在打开此工作区的加密家庭结算快照。"
+  },
+  "aiSettings": {
+    "loadingTitle": "正在加载 AI 设置…",
+    "loadingDescription": "正在获取您的私有启用授权状态与模型提供商状态。"
+  },
+  "suggestions": {
+    "loadingTitle": "正在加载 AI 草稿…",
+    "loadingDescription": "正在获取待处理建议、授权状态和可见分类。"
+  },
+  "assistant": {
+    "loadingTitle": "正在加载 AI 助手…",
+    "loadingDescription": "正在准备透明的 Agent Skills、待确认提案和只读 MCP 详情。"
+  },
+  "portfolio": {
+    "loadingTitle": "正在加载投资组合",
+    "loadingDescription": "正在读取券商账户、当前持仓与交易流水…"
+  },
+  "crypto": {
+    "loadingTitle": "正在加载加密资产持仓…",
+    "loadingDescription": "正在获取观察钱包地址、手动持仓和现货估值。"
+  },
+  "metals": {
+    "loadingTitle": "正在加载贵金属",
+    "loadingDescription": "正在准备精确克重估值与行情图表。"
+  },
+  "property": {
+    "loadingTitle": "正在加载资产与贷款…",
+    "loadingDescription": "正在计算精确贷款余额与还款模拟。"
+  },
+  "netWorth": {
+    "loadingTitle": "正在加载净资产历史",
+    "loadingDescription": "正在获取已发布的每日估值记录。"
+  },
+  "retirement": {
+    "loadingTitle": "正在加载养老金限额",
+    "loadingDescription": "正在核算税收优惠账户限额与缴款情况。"
+  },
+  "bonds": {
+    "loadingTitle": "正在加载国债",
+    "loadingDescription": "正在对持有系列及宏观定盘利率进行估值。"
+  },
+  "taxReport": {
+    "loadingTitle": "正在计算 PIT-38",
+    "loadingDesc": "正在汇总普通 FIFO 成本匹配、境外股息及免税排除项。"
+  },
+  "techNote": {
+    "legalSource": "法律依据与详情",
+    "securityDetails": "安全技术详情",
+    "details": "技术详情"
+  },
+  "pickers": {
+    "transactionSearchPlaceholder": "搜索交易…",
+    "transactionUntitled": "交易",
+    "transactionSelected": "已选交易",
+    "clearSelection": "清除选择",
+    "noTransactionsFound": "未找到匹配的交易",
+    "splitSelectLabel": "选择拆分项（可选）",
+    "splitSelectTransactionFirst": "请先选择一笔交易",
+    "splitNoneAvailable": "整笔交易（无拆分）",
+    "splitWholeTransaction": "整笔交易（可选拆分）",
+    "splitCategoryFallback": "拆分项",
+    "memberSearchPlaceholder": "选择家庭成员…",
+    "householdMember": "家庭成员",
+    "noMembersFound": "未找到匹配的成员",
+    "selectedCategory": "已选分类",
+    "unknownAccount": "账户",
+    "untitledDocument": "文档",
+    "untitledAsset": "资产",
+    "untitledSubscription": "订阅",
+    "unknownParty": "借款"
+  },
+  "issues": {
+    "actions": {
+      "addSalary": "添加薪资",
+      "openSetup": "打开设置",
+      "signIn": "登录"
+    },
+    "missingPayroll": {
+      "title": "计算 PPK 需要税前月薪",
+      "explanation": "若您参与 PPK，请添加税前月薪；否则可隐藏 PPK。"
+    },
+    "missingLimit": {
+      "title": "年度限额尚未公布",
+      "explanation": "该年度的官方标准限额尚未发布。"
+    },
+    "limitExceeded": {
+      "title": "已超过年度缴费限额",
+      "explanation": "已记录的缴费超过该账户的法定年度上限。"
+    },
+    "moduleDisabled": {
+      "title": "此模块已关闭",
+      "explanation": "您随时可在工作区设置中重新开启，不会丢失数据。"
+    },
+    "conflict": {
+      "title": "数据已在其他视图中更新",
+      "explanation": "保存前请刷新并查看最新数值。"
+    },
+    "inconsistent": {
+      "title": "记录需要核对",
+      "explanation": "两条关联记录尚未完全一致。"
+    },
+    "forbidden": {
+      "title": "当前角色无此操作权限",
+      "explanation": "您的当前角色仅具备只读权限。"
+    },
+    "unauthorized": {
+      "title": "登录会话已过期",
+      "explanation": "请重新登录以继续。"
+    },
+    "notFound": {
+      "title": "未找到该项目",
+      "explanation": "该记录可能已被删除或属于其他可见范围。"
+    },
+    "networkError": {
+      "title": "网络连接问题",
+      "explanation": "无法连接服务器，请检查网络后重试。"
+    },
+    "validationError": {
+      "title": "请检查输入内容",
+      "explanation": "部分字段不完整或超出允许范围。"
+    },
+    "rateLimited": {
+      "title": "请求过于频繁",
+      "explanation": "请稍等片刻再试。"
+    },
+    "aiConsentRequired": {
+      "title": "AI 访问已关闭",
+      "explanation": "请先在 AI 设置中启用此功能。"
+    },
+    "aiKeyRotationRequired": {
+      "title": "切换服务商需要新的 API 密钥",
+      "explanation": "更改 AI 服务商时请输入新的 API 密钥。"
+    },
+    "aiCapabilityUnsupported": {
+      "title": "当前 AI 配置不支持此功能",
+      "explanation": "该服务商不支持原生 PDF 解析，请改用 CSV/XLSX 导入。"
+    },
+    "generic": {
+      "title": "需要您的关注",
+      "explanation": "暂时无法加载或处理此数据，请稍后刷新重试。"
+    }
+  },
+  "wealthHub": {
+    "heroLabel": "资产总览",
+    "heroDescription": "在一个清爽视图中掌握现金账户、投资组合、债券、退休额度与实物资产。",
+    "noBalancesYet": "添加首个账户即可查看您的总资产。",
+    "manageAccounts": "管理账户",
+    "enableInvestmentsTitle": "追踪投资、债券与退休额度",
+    "enableInvestmentsDescription": "随时开启「投资与净资产」模块以管理证券组合、国债、加密资产、贵金属与房产。",
+    "enableInvestmentsAction": "启用投资模块",
+    "tiles": {
+      "accountsDesc": "{{count}} 个活跃账户。",
+      "netWorthDesc": "每日净资产走势与资产构成。",
+      "investmentsDesc": "券商组合、持仓批次与分红。",
+      "bondsDesc": "储蓄国债与累计利息。",
+      "retirementDesc": "年度法定额度与缴存记录。",
+      "cryptoDesc": "观察钱包与手动持仓。",
+      "metalsDesc": "实物黄金与白银。",
+      "propertyDesc": "房产、车辆与负债。",
+      "taxDesc": "年度资本利得税务汇总。",
+      "valuationsDesc": "批量更新股票、ETF、加密资产与贵金属价格。"
+    },
+    "updateValuations": "更新估值",
+    "dataConnections": "连接与数据源",
+    "heroCashOnlyLabel": "仅账户现金余额 ({{currency}})",
+    "statusComplete": "截至 {{day}} 的完整估值",
+    "statusPartial": "部分估值 ({{day}}) — 缺少 {{count}} 项价格或汇率",
+    "statusCashOnlyNoSnapshot": "仅含 {{currency}} 现金 — 尚无净资产快照",
+    "statusCashOnlyModuleOff": "仅含 {{currency}} 现金 — 启用“投资与净资产”模块以获取完整估值",
+    "statusNetWorthError": "净资产估值暂不可用 — 仅显示 {{currency}} 现金",
+    "statusForeignExcluded": "{{count}} 个外币账户未计入本币现金合计",
+    "tileNoValuation": "暂无估值",
+    "tilePartialBadge": "部分估值",
+    "day0Title": "您想从哪里开始？",
+    "day0Subtitle": "添加首个账户、投资或房产后，其余资产视图将自动完善。",
+    "showAllTools": "显示全部资产工具（{{count}}）",
+    "hideAllTools": "隐藏更多资产工具",
+    "toolsHeading": "财富与资产模块"
+  },
+  "cmdk": {
+    "button": "搜索",
+    "title": "命令面板",
+    "description": "快速跳转页面、执行操作、搜索交易或向 Treso 提问。",
+    "placeholder": "搜索页面、操作、账户或交易…",
+    "empty": "未找到匹配项。",
+    "footerHints": "↑↓ 选择 · ↵ 打开 · Esc 关闭",
+    "askTreso": "向 Treso 求助",
+    "askTresoWithQuery": "询问 Treso：{{query}}",
+    "groups": {
+      "actions": "快捷操作",
+      "destinations": "前往",
+      "transactions": "交易"
+    },
+    "actions": {
+      "addExpense": "记一笔支出",
+      "addIncome": "记一笔收入",
+      "importStatement": "导入对账单",
+      "scanReceipt": "扫描小票",
+      "toggleThemeMode": "切换浅色 / 深色模式",
+      "toggleNavMode": "切换简洁 / 完整导航",
+      "togglePrivacy": "隐藏金额（隐私模式）",
+      "showAmounts": "显示金额"
+    },
+    "txSearching": "正在搜索交易…",
+    "txSearchError": "暂时无法搜索交易，请检查网络连接后重试。",
+    "txSearchEmpty": "未找到与“{{query}}”匹配的交易。"
+  },
+  "mobileDock": {
+    "quickAdd": "记账",
+    "sheetTitle": "添加到金库",
+    "sheetDescription": "记录收支、扫描小票或导入银行对账单。",
+    "expense": "支出",
+    "income": "收入",
+    "receipt": "小票",
+    "import": "导入",
+    "transfer": "内部转账"
+  },
+  "treso": {
+    "drawerTitle": "Treso",
+    "modeABadge": "本地模式（无 AI）",
+    "modeASubtitle": "Local contextual guide — zero external data sent",
+    "privacyActiveSubtitle": "Privacy Mode — amounts hidden",
+    "openLabel": "Open Treso guide",
+    "openHint": "Guide · ⌘J",
+    "mutedRestore": "Show Treso",
+    "searchPlaceholder": "Search tips (e.g. PPK, CSV, shortcuts)…",
+    "privacyHide": "隐藏金额",
+    "privacyShow": "显示金额",
+    "privacyToggle": "Toggle amount privacy mask",
+    "dismissTip": "Dismiss tip",
+    "restoreTips": "Restore tips",
+    "noTipsTitle": "No matching tips",
+    "noTipsDescription": "Try another keyword or restore dismissed tips.",
+    "upgradeTitle": "Want to chat with Treso about your numbers?",
+    "upgradeDescription": "Right now I run 100% locally. You can optionally connect your own key (Claude, ChatGPT, Gemini, OpenRouter) or local Ollama with explicit per-purpose consent.",
+    "upgradeCta": "Configure optional AI",
+    "zeroAiFooter": "本地模式（无 AI）",
+    "muteCta": "静音 Treso",
+    "unmuteCta": "Unmute Treso",
+    "snapHalf": "Half height",
+    "snapFull": "Full height",
+    "privacyAmountHidden": "金额已隐藏",
+    "openHintShortcut": "指南 · {{shortcut}}",
+    "footerHint": "每项更改仅在您确认后才会保存",
+    "pendingReviewBadge": "待审批 ({{count}})",
+    "pendingReviewTitle": "等待您确认的项目",
+    "pendingProposalsLabel": "操作与规则 (Treso)",
+    "pendingProposalsHint": "交易、预算、目标与规则",
+    "pendingDraftsLabel": "文档与 AI 建议",
+    "pendingDraftsHint": "收据 OCR、分类建议与 PDF 预览",
+    "searchPlaceholderGlobal": "搜索提示（如 CSV、预算、快捷键）…",
+    "footerHintMobile": "仅在确认后保存",
+    "pendingReviewSplitBoth": "操作 ({{ops}}) · 文档与建议 ({{drafts}})",
+    "pendingReviewSplitOps": "操作 ({{count}})",
+    "pendingReviewSplitDrafts": "文档与建议 ({{count}})"
+  },
+  "confirm": {
+    "deleting": "正在删除…",
+    "archiving": "正在归档…",
+    "revoking": "正在撤销…",
+    "processing": "正在处理…",
+    "budgetDeleteTitle": "删除预算“{{name}}”？",
+    "budgetDeleteDesc": "这将永久删除该预算及其阈值提醒，但不会删除您的交易记录。",
+    "budgetArchiveInstead": "改为归档",
+    "ruleDeleteTitle": "删除分类规则？",
+    "ruleDeleteDesc": "未来的交易将不再由“{{name}}”自动分类，已有记录不受影响。",
+    "ruleDisableInstead": "改为停用",
+    "tagDeleteTitle": "删除标签“{{name}}”？",
+    "tagDeleteDesc": "将删除该标签并从交易中移除，交易本身会保留。",
+    "txVoidTitle": "作废此交易？",
+    "txVoidDesc": "{{label}}（{{amount}}）将不再计入余额、预算和报表，但仍保留在审计历史中。",
+    "txVoidAction": "作废交易",
+    "accountArchiveTitle": "归档账户“{{name}}”？",
+    "accountArchiveDesc": "归档账户会从活跃总额中隐藏，但保留完整历史并可随时恢复。",
+    "accountArchiveAction": "归档账户",
+    "inboxRejectTitle": "拒绝此入站条目？",
+    "inboxRejectDesc": "“{{label}}”将标记为已拒绝且不会入账。",
+    "inboxRejectAction": "拒绝条目",
+    "projectPartDetachTitle": "从项目中解除交易关联？",
+    "projectPartDetachDesc": "“{{label}}”将从该项目支出中移除，原交易在账本中保持不变。",
+    "projectPartDeleteTitle": "删除项目计划项？",
+    "projectPartDeleteDesc": "“{{label}}”将从该项目计划成本中永久移除。",
+    "projectPartDetachAction": "从项目解除关联",
+    "retirementDeleteTitle": "删除养老金缴款记录？",
+    "retirementDeleteDesc": "删除 {{day}} 的 {{amount}} 缴款？年度额度使用率将立即重算。",
+    "retirementDeleteAria": "删除 {{day}} 的缴款记录",
+    "energyDeleteTitle": "删除加油/充电记录？",
+    "energyDeleteDesc": "删除 {{day}} 的记录（{{amount}}）？能耗与费用统计将立即重算。",
+    "energyDeleteAria": "删除 {{day}} 的能源记录",
+    "securitySessionRevokeTitle": "登出此设备？",
+    "securitySessionRevokeDesc": "远程会话（{{device}}）将立即退出，需要重新登录。",
+    "securityCurrentSessionRevokeTitle": "退出当前设备？",
+    "securityCurrentSessionRevokeDesc": "您将撤销此浏览器的当前会话并立即返回登录页。",
+    "securityPatRevokeTitle": "撤销访问令牌“{{name}}”？",
+    "securityPatRevokeDesc": "使用此令牌的脚本、备份或 MCP 集成将立即失去访问权限。",
+    "securityInboxPatRevokeTitle": "撤销收件箱令牌“{{name}}”？",
+    "securityInboxPatRevokeDesc": "使用此令牌的转发服务将停止投递条目。",
+    "securityPasskeyRemoveTitle": "移除通行密钥“{{name}}”？",
+    "securityPasskeyRemoveDesc": "移除后需重新注册才能使用该通行密钥登录。",
+    "securityTotpDisableTitle": "关闭双重验证（2FA）？",
+    "securityTotpDisableDesc": "您的账户将仅依赖密码或通行密钥，不再需要 6 位动态验证码。",
+    "methodArchiveTitle": "归档支付方式“{{name}}”？",
+    "methodArchiveDesc": "此卡片的到期提醒将停止，历史交易会保留。",
+    "methodArchiveLinkedWarning": "有 {{count}} 项活跃订阅关联此方式——请记得更新这些订阅的付款方式。",
+    "methodArchiveViewSubs": "查看订阅",
+    "methodArchiveAction": "归档方式",
+    "contractNoticeTitle": "标记解约通知已发送？",
+    "contractNoticeDesc": "请确认发送“{{name}}”解约通知的实际日期。",
+    "contractNoticeDateLabel": "通知发送日期",
+    "contractNoticeAction": "记录已发送",
+    "contractCancelConfirmTitle": "确认合同已取消？",
+    "contractCancelConfirmDesc": "请确认“{{name}}”的解约确认日期。",
+    "contractCancelConfirmDateLabel": "解约确认日期",
+    "contractCancelConfirmAction": "确认解约"
+  }
+}

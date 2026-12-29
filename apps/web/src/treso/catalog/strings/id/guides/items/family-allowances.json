@@ -1,0 +1,51 @@
+{
+  "title": "Uang Saku Keluarga & Toples Anak",
+  "badge": "Dikelola wali · Tanpa akun anak",
+  "summary": "Atur uang saku berkala, pembagian persentase toples (belanja, tabungan, berbagi), dan catatan transparan tanpa membuat akun login untuk anak.",
+  "steps": {
+    "create_program": {
+      "title": "Buat program uang saku",
+      "body": "Masukkan nama anak, mata uang, dan cakupannya. Para wali mengelola catatannya bersama dalam satu tampilan yang tenang."
+    },
+    "cadence_amount": {
+      "title": "Atur jadwal dan nominal berkala",
+      "body": "Pilih pemberian mingguan atau bulanan serta nominal dasar yang konsisten agar perencanaan mudah diprediksi."
+    },
+    "jar_split": {
+      "title": "Konfigurasi persentase toples (total 100%)",
+      "body": "Bagi setiap pemberian ke beberapa toples seperti belanja, target tabungan, dan berbagi. Total persentase toples harus tepat 100%."
+    },
+    "record_entry": {
+      "title": "Catat pemberian, pengeluaran, atau pemindahan",
+      "body": "Setiap pemberian, pembelian, atau pemindahan antar toples tercatat di tab Riwayat dengan jejak audit yang jelas."
+    },
+    "guardians": {
+      "title": "Tinjau izin wali",
+      "body": "Buka tab Wali untuk memeriksa anggota rumah tangga mana yang dapat mencatat entri dan mana yang hanya melihat."
+    }
+  },
+  "copyBoxes": {
+    "jar_split_template": {
+      "label": "Pembagian 3 toples klasik (60 / 30 / 10)",
+      "hint": "Komposisi awal sederhana — sesuaikan proporsinya dengan usia anak Anda.",
+      "content": "Toples belanja: 60%\nTabungan / target besar: 30%\nBerbagi / hadiah: 10%"
+    }
+  },
+  "conditionalWarnings": {
+    "guardian_managed_only": {
+      "title": "Dikelola sepenuhnya oleh wali",
+      "body": "Anak tidak mendapatkan kredensial login terpisah atau akses ke rekening orang dewasa — tinjau toples bersama melalui perangkat wali."
+    }
+  },
+  "caveat": "Toples uang saku berfungsi sebagai buku catatan keluarga terpisah dan tidak mengubah saldo rekening bank nyata Anda kecuali Anda mencatat transaksi terpisah.",
+  "primaryCtaLabel": "Ke toples uang saku",
+  "keywords": [
+    "uang saku",
+    "toples",
+    "anak",
+    "keluarga",
+    "wali",
+    "riwayat",
+    "pembagian"
+  ]
+}

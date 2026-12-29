@@ -1,0 +1,259 @@
+{
+  "csv-import": {
+    "title": "Safe CSV Statement Import",
+    "badge": "Local without AI · Preview before saving",
+    "summary": "Import bank transactions without duplicate risk. Tresorium builds a complete preview first, checks dates and amounts, and surfaces conflicts before anything touches your ledger.",
+    "keywords": [
+      "csv",
+      "import",
+      "statement",
+      "bank",
+      "duplicates",
+      "conflicts",
+      "mapping",
+      "columns"
+    ]
+  },
+  "inbox-automation": {
+    "title": "Phone Inbox Automation",
+    "badge": "Local without AI · Alias + token only",
+    "summary": "Forward payment alerts from Android or iOS straight into your Tresorium Inbox review queue. Incoming events wait for your confirmation before entering the ledger.",
+    "keywords": [
+      "inbox",
+      "macrodroid",
+      "tasker",
+      "apple shortcuts",
+      "shortcuts",
+      "alias",
+      "phone",
+      "automation",
+      "token"
+    ]
+  },
+  "tax-pit38": {
+    "title": "PIT-38 Working Tax Report (Poland)",
+    "badge": "Poland (PL) · Working draft only",
+    "summary": "Walk through how Tresorium pairs closed lots via FIFO, converts currencies using NBP D-1 rates, and flags gaps before you file your official return.",
+    "keywords": [
+      "pit-38",
+      "pit38",
+      "tax",
+      "fifo",
+      "nbp",
+      "dividends",
+      "wht",
+      "pit-8c"
+    ]
+  },
+  "tax-oki": {
+    "title": "Annual OKI Summary (Poland)",
+    "badge": "Poland (PL) · Private scope only",
+    "summary": "Understand the five OKI calculation statuses, why daily valuations matter, and how to reconcile Tresorium's estimate against your institution's official annual statement.",
+    "keywords": [
+      "oki",
+      "tax",
+      "annual",
+      "simulation",
+      "provisional",
+      "estimated",
+      "final",
+      "valuations"
+    ]
+  },
+  "receipt-lifecycle": {
+    "title": "Receipt & Invoice Lifecycle: Capture, Link, Warranty",
+    "badge": "Local without AI · Encrypted Archive",
+    "summary": "Follow a document from photo or PDF capture through safe redaction and field verification to linking with a bank transaction and warranty tracking.",
+    "keywords": [
+      "receipt",
+      "invoice",
+      "archive",
+      "capture",
+      "redaction",
+      "warranty",
+      "pdf",
+      "link"
+    ]
+  },
+  "family-allowances": {
+    "title": "Family Allowances & Kids' Jars",
+    "badge": "Guardian-managed · No child accounts",
+    "summary": "Set up recurring allowances, percentage jar splits (spend, save, give), and a transparent ledger without creating login accounts for children.",
+    "keywords": [
+      "allowances",
+      "jars",
+      "kids",
+      "family",
+      "guardians",
+      "history",
+      "split"
+    ]
+  },
+  "household-privacy": {
+    "title": "Household Privacy: Mine, Ours, and All",
+    "badge": "Strict member isolation",
+    "summary": "Understand exactly who sees what in a shared household workspace and how to coordinate shared bills without exposing private accounts.",
+    "keywords": [
+      "household",
+      "family",
+      "mine",
+      "ours",
+      "all",
+      "privacy",
+      "visibility",
+      "roles"
+    ]
+  },
+  "business-jdg": {
+    "title": "Sole Proprietorship (JDG): ZUS, PIT, VAT & Costs",
+    "badge": "Dedicated business workspace",
+    "summary": "Keep a clear boundary between total business cash and truly available funds after setting aside monthly ZUS, PIT, and VAT reserves.",
+    "keywords": [
+      "business",
+      "jdg",
+      "zus",
+      "pit",
+      "vat",
+      "reserves",
+      "costs",
+      "invoices",
+      "cashflow"
+    ]
+  },
+  "accountant-pack": {
+    "title": "Accountant Pack: Standard ZIP vs Encrypted .zip.age",
+    "badge": "Re-authentication · Safe delivery",
+    "summary": "Export a complete monthly bundle of invoices and CSV/PDF summaries, choosing between plain ZIP and end-to-end encrypted .zip.age.",
+    "keywords": [
+      "accountant",
+      "pack",
+      "zip",
+      "age",
+      "encryption",
+      "invoices",
+      "reauthentication",
+      "export"
+    ]
+  },
+  "broker-file-import": {
+    "title": "Broker History Import (File-Only Policy)",
+    "badge": "CSV/XLSX files only · Zero broker API keys",
+    "summary": "Import equity trades, dividends, and cash movements from broker statements without ever sharing brokerage passwords or API keys.",
+    "keywords": [
+      "broker",
+      "import",
+      "file",
+      "csv",
+      "xlsx",
+      "ibkr",
+      "xtb",
+      "trading212",
+      "isin",
+      "mic",
+      "portfolio"
+    ]
+  },
+  "emergency-recovery": {
+    "title": "Emergency Vault & Offline age Recovery",
+    "badge": "Offline .zip.age encryption · Zero passwords",
+    "summary": "Prepare an encrypted map of essential instructions for loved ones using age public-key encryption that decrypts completely offline without Tresorium servers.",
+    "keywords": [
+      "emergency",
+      "vault",
+      "age",
+      "age-keygen",
+      "decrypt",
+      "recovery",
+      "offline",
+      "backup"
+    ]
+  },
+  "connection-enable-banking": {
+    "title": "Enable Banking (Open Banking PSD2)",
+    "badge": "Free personal mode · Read-only",
+    "summary": "Connect your European bank accounts in personal Restricted Mode — Tresorium reads balances and history only, with zero payment permissions.",
+    "keywords": [
+      "enable banking",
+      "psd2",
+      "open banking",
+      "bank",
+      "callback",
+      "redirect",
+      "rsa",
+      "pem"
+    ]
+  },
+  "connection-coingecko": {
+    "title": "CoinGecko (Crypto market quotes)",
+    "badge": "Free Demo plan on signup or Pro",
+    "summary": "Refresh crypto prices automatically with your own BYOK key — without a key you can still update prices manually or via CSV in Batch valuations.",
+    "keywords": [
+      "coingecko",
+      "crypto",
+      "bitcoin",
+      "eth",
+      "api",
+      "key",
+      "demo",
+      "pro"
+    ]
+  },
+  "connection-twelvedata": {
+    "title": "Twelve Data (Stocks & ETFs)",
+    "badge": "Free Basic tier mainly for US exchanges",
+    "summary": "Optional key for refreshing equity and ETF quotes. For symbols outside your plan tier, Tresorium never guesses prices — update them in seconds via Batch valuations.",
+    "keywords": [
+      "twelvedata",
+      "twelve data",
+      "stocks",
+      "etf",
+      "exchange",
+      "mic",
+      "quotes"
+    ]
+  },
+  "connection-metalpriceapi": {
+    "title": "MetalpriceAPI (Precious metals)",
+    "badge": "NBP Gold free · Key optional",
+    "summary": "NBP gold fixing in PLN/g works completely free with zero API key. Add MetalpriceAPI if you want automated silver, platinum, palladium, or USD/EUR troy-ounce gold quotes.",
+    "keywords": [
+      "metalpriceapi",
+      "metals",
+      "gold",
+      "silver",
+      "platinum",
+      "ounce",
+      "nbp"
+    ]
+  },
+  "connection-ai": {
+    "title": "Optional AI (Own BYOK key or local Ollama)",
+    "badge": "Off by default · Opt-in consents",
+    "summary": "All of Tresorium, local Treso commands, and guides work without AI. If you want conversational analysis or receipt OCR, connect your own cloud provider key or local Ollama.",
+    "keywords": [
+      "ai",
+      "byok",
+      "ollama",
+      "claude",
+      "openai",
+      "gemini",
+      "consents",
+      "chat"
+    ]
+  },
+  "backup-restore": {
+    "title": "Workspace backup & safe restore",
+    "badge": "Local without AI · Dry-run preview first",
+    "summary": "Download a complete portable archive (CSV, JSON, attachments, and SHA-256 manifest) or run a dry-run restore preview to verify every table count before writing any records.",
+    "keywords": [
+      "backup",
+      "export",
+      "restore",
+      "zip",
+      "archive",
+      "sha256",
+      "manifest",
+      "recovery"
+    ]
+  }
+}

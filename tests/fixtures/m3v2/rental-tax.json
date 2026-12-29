@@ -1,0 +1,121 @@
+{
+  "country": "PL",
+  "currency": "PLN",
+  "verifiedOn": "2026-12-21",
+  "sources": [
+    {
+      "title": "Ministerstwo Finansów — Dochody z najmu (ryczałt ewidencjonowany)",
+      "url": "https://www.podatki.gov.pl/podatki-osobiste/pit/informacje-podstawowe/co-jest-opodatkowane/dochody-z-najmu/",
+      "publishedOn": "2025-12-15",
+      "updatedOn": "2026-12-04"
+    },
+    {
+      "title": "Ustawa z dnia 5 listopada 2026 r. (Dz.U. 2026 poz. 1585)",
+      "url": "https://eli.gov.pl/api/acts/DU/2026/1585",
+      "promulgatedOn": "2026-11-30",
+      "effectiveFrom": "2027-01-01"
+    }
+  ],
+  "rules": [
+    {
+      "version": "pl-rental-ryczalt-2026.1",
+      "years": [2023, 2024, 2025, 2026],
+      "standardThresholdMinor": "10000000",
+      "jointThresholdMinor": "20000000",
+      "baseRateBps": "850",
+      "excessRateBps": "1250",
+      "relatedExcessRateBps": "1250"
+    },
+    {
+      "version": "pl-rental-ryczalt-2027.1",
+      "years": [2027],
+      "standardThresholdMinor": "10000000",
+      "jointThresholdMinor": "20000000",
+      "baseRateBps": "850",
+      "excessRateBps": "1250",
+      "relatedExcessRateBps": "1500"
+    }
+  ],
+  "cases": [
+    {
+      "name": "two_properties_60k_each_individual_2026",
+      "year": 2026,
+      "jointElection": false,
+      "rows": [
+        { "propertyRef": "A", "day": "2026-03-01", "minor": "6000000", "related": false },
+        { "propertyRef": "B", "day": "2026-09-01", "minor": "6000000", "related": false }
+      ],
+      "expectedComplete": true,
+      "expectedTax": "1100000",
+      "expectedByProperty": { "A": "550000", "B": "550000" },
+      "expectedMissing": []
+    },
+    {
+      "name": "two_properties_60k_each_spousal_2026",
+      "year": 2026,
+      "jointElection": true,
+      "rows": [
+        { "propertyRef": "A", "day": "2026-03-01", "minor": "6000000", "related": false },
+        { "propertyRef": "B", "day": "2026-09-01", "minor": "6000000", "related": false }
+      ],
+      "expectedComplete": true,
+      "expectedTax": "1020000",
+      "expectedByProperty": { "A": "510000", "B": "510000" },
+      "expectedMissing": []
+    },
+    {
+      "name": "related_party_only_120k_2027",
+      "year": 2027,
+      "jointElection": false,
+      "rows": [
+        { "propertyRef": "A", "day": "2027-02-01", "minor": "6000000", "related": true },
+        { "propertyRef": "B", "day": "2027-07-01", "minor": "6000000", "related": true }
+      ],
+      "expectedComplete": true,
+      "expectedTax": "1150000",
+      "expectedByProperty": { "A": "575000", "B": "575000" },
+      "expectedMissing": []
+    },
+    {
+      "name": "mixed_related_unrelated_excess_unverified_2027",
+      "year": 2027,
+      "jointElection": false,
+      "rows": [
+        { "propertyRef": "A", "day": "2027-02-01", "minor": "6000000", "related": false },
+        { "propertyRef": "B", "day": "2027-07-01", "minor": "6000000", "related": true }
+      ],
+      "expectedComplete": false,
+      "expectedTax": null,
+      "expectedByProperty": null,
+      "expectedMissing": ["unverified_mixed_related_excess_split"]
+    },
+    {
+      "name": "cash_basis_excludes_prior_and_next_year_rows",
+      "year": 2026,
+      "jointElection": false,
+      "rows": [
+        { "propertyRef": "A", "day": "2025-12-31", "minor": "5000000", "related": false },
+        { "propertyRef": "A", "day": "2026-06-15", "minor": "4000000", "related": false },
+        { "propertyRef": "B", "day": "2027-01-01", "minor": "5000000", "related": false }
+      ],
+      "expectedComplete": true,
+      "expectedTax": "340000",
+      "expectedByProperty": { "A": "340000" },
+      "expectedMissing": []
+    },
+    {
+      "name": "largest_remainder_three_way_tie_deterministic",
+      "year": 2026,
+      "jointElection": false,
+      "rows": [
+        { "propertyRef": "C", "day": "2026-03-01", "minor": "10000", "related": false },
+        { "propertyRef": "A", "day": "2026-01-01", "minor": "10000", "related": false },
+        { "propertyRef": "B", "day": "2026-02-01", "minor": "10000", "related": false }
+      ],
+      "expectedComplete": true,
+      "expectedTax": "2550",
+      "expectedByProperty": { "A": "850", "B": "850", "C": "850" },
+      "expectedMissing": []
+    }
+  ]
+}

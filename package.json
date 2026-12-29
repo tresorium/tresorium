@@ -1,0 +1,28 @@
+{
+  "name": "tresorium",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "packageManager": "pnpm@12.29.0",
+  "engines": {
+    "node": ">=26.15.0 <27",
+    "pnpm": ">=12.29.0 <13"
+  },
+  "scripts": {
+    "build": "pnpm -r --workspace-concurrency=2 build",
+    "typecheck": "pnpm -r --workspace-concurrency=1 typecheck && node --max-old-space-size=4096 ./node_modules/typescript/bin/tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test --pass-with-no-tests",
+    "test:rls": "vitest run tests/rls",
+    "verify": "pnpm typecheck && pnpm build && pnpm test && pnpm test:e2e"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@types/node": "26.6.12",
+    "typescript": "6.0.3",
+    "vite": "8.4.2",
+    "vitest": "5.1.2",
+    "yaml": "2.9.1"
+  }
+}

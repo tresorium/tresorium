@@ -1,0 +1,56 @@
+{
+  "title": "Sicherer CSV-Kontoauszugsimport",
+  "badge": "Lokal ohne KI · Vorschau vor dem Speichern",
+  "summary": "Importiere Bankumsätze ohne Duplikatrisiko. Tresorium erstellt zuerst eine vollständige Vorschau, prüft Daten und Beträge und zeigt Konflikte an, bevor etwas dein Hauptbuch berührt.",
+  "steps": {
+    "select_file": {
+      "title": "Zielkonto und CSV-Datei auswählen",
+      "body": "Wähle genau ein Konto im gewünschten Bereich (Privat oder Gemeinsam) und lade den aus deiner Bank exportierten CSV-Auszug (UTF-8 oder Windows-1250) hoch."
+    },
+    "mapping": {
+      "title": "Spaltenzuordnung und Trennzeichen prüfen",
+      "body": "Bestätige, dass die Spalten für Datum, Betrag, Währung und Empfänger zu deinem Auszug passen. Unten findest du ein minimales Beispiellayout."
+    },
+    "preview": {
+      "title": "Importvorschau starten",
+      "body": "Klicke auf Vorschau — noch wird nichts ins Hauptbuch geschrieben. Prüfe neue Zeilen, mögliche Duplikate und eventuell fehlerhaft formatierte Einträge."
+    },
+    "conflicts": {
+      "title": "Konflikte und fehlerhafte Zeilen klären",
+      "body": "Wähle bei jedem markierten Duplikat Überspringen oder Trotzdem importieren. Korrigiere ungültige Daten oder Beträge in deiner Datei oder lasse fehlerhafte Zeilen ausgeschlossen."
+    },
+    "verify": {
+      "title": "Stapel übernehmen und Kontostand prüfen",
+      "body": "Vergleiche nach dem Speichern den berechneten Saldo mit deinem Kontoauszug. Falls ältere Historie fehlt, hinterlege unter Konten einen Anfangssaldo."
+    }
+  },
+  "copyBoxes": {
+    "csv_sample": {
+      "label": "Minimales CSV-Beispiellayout",
+      "hint": "Nutze diese Kopfzeile, wenn du vor dem Hochladen eine eigene Tabelle vorbereitest.",
+      "content": "date,amount,currency,payee,title\n2026-12-10,-42.50,PLN,Bäckerei,Brot\n2026-12-11,4500.00,PLN,Arbeitgeber,Gehalt"
+    }
+  },
+  "conditionalWarnings": {
+    "conflicts": {
+      "title": "Mögliche Duplikate in der Vorschau erkannt",
+      "body": "Einige Zeilen passen zu Buchungen, die bereits im Hauptbuch stehen. Prüfe Konflikte vor dem Übernehmen, damit Ausgaben nicht doppelt gezählt werden."
+    },
+    "invalid_rows": {
+      "title": "Einige Zeilen enthalten Formatfehler",
+      "body": "Prüfe Dezimaltrennzeichen, YYYY-MM-DD-Daten und Währungen in den markierten Zeilen — fehlerhafte Einträge werden niemals stillschweigend importiert."
+    }
+  },
+  "caveat": "Der CSV-Import ändert niemals bestehende Buchungen ohne deine Zustimmung und schreibt immer strikt in den Bereich des gewählten Kontos.",
+  "primaryCtaLabel": "Zur Importvorschau springen",
+  "keywords": [
+    "csv",
+    "import",
+    "kontoauszug",
+    "bank",
+    "duplikate",
+    "konflikte",
+    "zuordnung",
+    "spalten"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "title": "Ciclo di vita scontrini e fatture: acquisizione, collegamento, garanzia",
+  "badge": "Locale senza IA · Archivio cifrato",
+  "summary": "Segui un documento dalla foto o PDF, attraverso oscuramento sicuro e verifica dei campi, fino al collegamento con un movimento bancario e al tracciamento della garanzia.",
+  "steps": {
+    "choose_file": {
+      "title": "Carica la foto di uno scontrino o una fattura PDF",
+      "body": "Allega un'immagine JPEG, PNG, WebP nitida o un documento PDF fino a 20 MB. I file vengono cifrati all'interno del caveau del tuo spazio."
+    },
+    "redact_scope": {
+      "title": "Scegli l'ambito Miei/Nostri e oscura le aree sensibili",
+      "body": "Sulle immagini copri le cifre finali della carta o gli indirizzi personali prima di salvare e ricontrolla l'ambito di visibilità."
+    },
+    "verify_fields": {
+      "title": "Controlla esercente, data, totale e righe articoli",
+      "body": "Verifica l'importo totale e le eventuali righe di dettaglio. Se la somma delle righe diverge dal totale del documento, Tresorium evidenzia subito lo scostamento."
+    },
+    "link_transactions": {
+      "title": "Collega a un movimento esistente o crea una spesa",
+      "body": "Se il movimento bancario esiste già, collega lo scontrino invece di duplicare la spesa — oppure salvalo semplicemente come Solo archivio."
+    },
+    "warranty": {
+      "title": "Aggiungi durata garanzia e tag",
+      "body": "Per elettronica, elettrodomestici o servizi registra i mesi di garanzia così la prova d'acquisto resta a una sola ricerca di distanza."
+    }
+  },
+  "copyBoxes": {
+    "receipt_checklist": {
+      "label": "Checklist documenti in archivio",
+      "content": "1. Ambito di visibilità corretto (Miei / Nostri)\n2. Aree sensibili oscurate sulle foto\n3. Data e importo totale verificati\n4. Collegato al movimento bancario (nessun duplicato)\n5. Durata garanzia aggiunta per i beni durevoli"
+    }
+  },
+  "conditionalWarnings": {
+    "pdf_no_redaction": {
+      "title": "I file PDF non supportano l'oscuramento dei pixel",
+      "body": "A differenza delle immagini, i PDF vengono salvati integri. Verifica prima del caricamento che il documento non contenga informazioni sensibili superflue."
+    },
+    "items_mismatch": {
+      "title": "La somma delle righe differisce dal totale del documento",
+      "body": "Controlla sconti, cauzioni o refusi nelle righe dello scontrino così la suddivisione per categorie resta esatta."
+    }
+  },
+  "caveat": "La preparazione degli scontrini funziona di default al 100% in locale senza inviare file a nessuna IA esterna finché non attivi esplicitamente il consenso OCR.",
+  "primaryCtaLabel": "Vai ai collegamenti del documento",
+  "keywords": [
+    "scontrino",
+    "fattura",
+    "archivio",
+    "acquisizione",
+    "oscuramento",
+    "garanzia",
+    "pdf",
+    "collegamento"
+  ]
+}

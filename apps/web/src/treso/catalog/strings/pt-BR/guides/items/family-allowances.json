@@ -1,0 +1,51 @@
+{
+  "title": "Mesadas familiares e potes das crianças",
+  "badge": "Gerenciado por responsáveis · Sem contas infantis",
+  "summary": "Configure mesadas recorrentes, divisão percentual em potes (gastar, poupar, doar) e um histórico transparente sem criar contas de login para crianças.",
+  "steps": {
+    "create_program": {
+      "title": "Crie um programa de mesada",
+      "body": "Informe o nome da criança, a moeda e o escopo. Os responsáveis gerenciam o histórico juntos em uma visão simples e organizada."
+    },
+    "cadence_amount": {
+      "title": "Defina frequência e valor recorrente",
+      "body": "Escolha repasses semanais ou mensais e um valor base constante para tornar o orçamento previsível."
+    },
+    "jar_split": {
+      "title": "Configure os percentuais dos potes (soma de 100%)",
+      "body": "Divida cada repasse entre potes como gastos, meta de poupança e doação. Os percentuais dos potes devem somar exatamente 100%."
+    },
+    "record_entry": {
+      "title": "Registre repasses, gastos ou transferências",
+      "body": "Cada repasse, compra ou transferência entre potes fica registrado na aba Histórico com rastreabilidade completa."
+    },
+    "guardians": {
+      "title": "Revise as permissões dos responsáveis",
+      "body": "Abra a aba Responsáveis para conferir quais membros do domicílio podem registrar lançamentos e quais têm acesso somente leitura."
+    }
+  },
+  "copyBoxes": {
+    "jar_split_template": {
+      "label": "Divisão clássica em 3 potes (60 / 30 / 10)",
+      "hint": "Um modelo inicial simples — ajuste as proporções conforme a idade da criança.",
+      "content": "Pote gastar: 60%\nPote poupar / meta maior: 30%\nPote doar / presentes: 10%"
+    }
+  },
+  "conditionalWarnings": {
+    "guardian_managed_only": {
+      "title": "Gerenciado exclusivamente pelos responsáveis",
+      "body": "As crianças não recebem credenciais de login nem acesso às contas dos adultos — acompanhem os potes juntos no dispositivo de um responsável."
+    }
+  },
+  "caveat": "Os potes de mesada funcionam como um livro familiar dedicado e nunca alteram o saldo real das suas contas bancárias, a menos que você registre uma transação separada.",
+  "primaryCtaLabel": "Ir para potes de mesada",
+  "keywords": [
+    "mesadas",
+    "potes",
+    "crianças",
+    "família",
+    "responsáveis",
+    "histórico",
+    "divisão"
+  ]
+}

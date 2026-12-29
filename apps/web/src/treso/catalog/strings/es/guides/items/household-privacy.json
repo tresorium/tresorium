@@ -1,0 +1,65 @@
+{
+  "title": "Privacidad del hogar: Mío, Nuestro y Todo",
+  "badge": "Aislamiento estricto por miembro",
+  "summary": "Entiende exactamente quién ve qué en un espacio familiar compartido y cómo coordinar gastos comunes sin exponer cuentas privadas.",
+  "steps": {
+    "check_role": {
+      "title": "Revisa los roles de los miembros del hogar",
+      "body": "Los Propietarios gestionan la configuración del espacio, los Miembros editan los elementos compartidos además de su ámbito privado Mío, y los Lectores tienen acceso de solo lectura a los datos compartidos."
+    },
+    "pick_view": {
+      "title": "Comprende el selector de vista superior",
+      "body": "Alterna abajo entre Mío, Nuestro y Todo para comprobar el límite exacto de visibilidad de cada vista."
+    },
+    "check_target_visibility": {
+      "title": "Comprueba siempre el ámbito destino al crear registros",
+      "body": "En la vista Todo, los formularios muestran explícitamente si los nuevos registros se guardan en Mío o en Nuestro — Tresorium nunca cambia de ámbito en silencio."
+    },
+    "preview_settlement": {
+      "title": "Las liquidaciones nunca exponen cuentas privadas",
+      "body": "Las liquidaciones del hogar solo leen movimientos compartidos o importes marcados explícitamente para repartir."
+    },
+    "republish_or_revoke": {
+      "title": "Revoca invitaciones o sal del espacio en cualquier momento",
+      "body": "Revocar el acceso corta inmediatamente la visibilidad del espacio compartido manteniendo intactos tus límites privados."
+    }
+  },
+  "copyBoxes": {
+    "privacy_checklist": {
+      "label": "3 reglas inquebrantables de privacidad familiar",
+      "content": "• Mío = estrictamente tus cuentas, movimientos y documentos privados\n• Nuestro = cuentas, presupuestos y recibos compartidos del hogar\n• Todo = tu Mío + Nuestro (NUNCA muestra datos privados de otro miembro)"
+    }
+  },
+  "variants": {
+    "mine": {
+      "label": "Vista: Mío",
+      "body": "Muestra estrictamente tus cuentas, movimientos, documentos y carteras privadas. Ningún otro miembro del hogar puede acceder a este ámbito."
+    },
+    "ours": {
+      "label": "Vista: Nuestro",
+      "body": "Muestra cuentas, presupuestos, recibos y facturas compartidas del hogar visibles para los miembros autorizados."
+    },
+    "all": {
+      "label": "Vista: Todo",
+      "body": "Combina tu propio ámbito Mío con Nuestro para tu resumen global personal — nunca expone las finanzas privadas de otra persona."
+    }
+  },
+  "conditionalWarnings": {
+    "all_never_exposes_others": {
+      "title": "La vista Todo nunca expone las finanzas privadas de nadie más",
+      "body": "Cada miembro que consulta Todo ve únicamente sus propios datos Mío combinados con los datos compartidos de Nuestro."
+    }
+  },
+  "caveat": "El aislamiento entre privado y compartido se aplica en el servidor en cada consulta API, incluidas acciones rápidas y el chat de Treso.",
+  "primaryCtaLabel": "Ir a la tarjeta de privacidad del hogar",
+  "keywords": [
+    "hogar",
+    "familia",
+    "mío",
+    "nuestro",
+    "todo",
+    "privacidad",
+    "visibilidad",
+    "roles"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Twelve Data (Stocks & ETFs)",
+  "badge": "Free Basic tier mainly for US exchanges",
+  "summary": "Optional key for refreshing equity and ETF quotes. For symbols outside your plan tier, Tresorium never guesses prices — update them in seconds via Batch valuations.",
+  "steps": {
+    "create_account": {
+      "title": "Create a Twelve Data account",
+      "body": "Register on Twelve Data — the free Basic plan provides a daily quota primarily covering US exchanges."
+    },
+    "copy_key": {
+      "title": "Copy your primary key from API Keys",
+      "body": "Open your Twelve Data dashboard, navigate to API Keys, and copy your personal key."
+    },
+    "test_or_manual": {
+      "title": "Select tier, test, or use Batch valuations",
+      "body": "Paste your key into the Twelve Data card, pick your tier, and test. Instruments outside your API plan can always be updated manually or via CSV."
+    }
+  },
+  "copyBoxes": {
+    "twelvedata_checklist": {
+      "label": "Tip for stocks & ETFs",
+      "content": "• Assign the exchange MIC code on each instrument in Investments\n• Free Basic covers mainly US markets\n• European exchanges (GPW / XETRA) update easily via Batch valuations"
+    }
+  },
+  "externalLinks": {
+    "signup": "Open Twelve Data signup"
+  },
+  "caveat": "The free Basic tier covers primarily US exchanges with daily request limits. European ETFs and Warsaw listings (XETR/XWAR) require a paid plan or batch manual valuation.",
+  "primaryCtaLabel": "Jump to Twelve Data form",
+  "keywords": [
+    "twelvedata",
+    "twelve data",
+    "stocks",
+    "etf",
+    "exchange",
+    "mic",
+    "quotes"
+  ]
+}

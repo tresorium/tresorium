@@ -1,0 +1,1191 @@
+{
+  "brand": {
+    "name": "Tresorium",
+    "subtitle": "OS pre osobné financie a majetok"
+  },
+  "common": {
+    "cancel": "Zrušiť",
+    "close": "Zavrieť",
+    "save": "Uložiť",
+    "saving": "Ukladám…",
+    "retry": "Skúsiť znova",
+    "signOut": "Odhlásiť sa",
+    "skipToContent": "Prejsť na hlavný obsah",
+    "navigation": "Hlavná navigácia",
+    "toggleMenu": "Prepnúť navigačné menu",
+    "switchLanguage": "Zmeniť jazyk rozhrania",
+    "optIn": "Voliteľné",
+    "active": "Aktívne",
+    "enabledCount": "{{count}} aktívnych",
+    "delete": "Odstrániť",
+    "loading": "Načítava sa…"
+  },
+  "nav": {
+    "dashboard": "Prehľad",
+    "cashflow": "Peňažný tok a Sankey",
+    "budgets": "Rozpočty",
+    "goals": "Ciele",
+    "investments": "Investície",
+    "netWorth": "Čisté imanie",
+    "crypto": "Kryptomeny",
+    "metals": "Drahé kovy",
+    "property": "Nehnuteľnosti a dlhy",
+    "retirement": "Dôchodkové limity",
+    "bonds": "Štátne dlhopisy",
+    "taxReport": "Daňový report (PIT-38)",
+    "capture": "Doklady a nahrávanie",
+    "archive": "Archív a záruky",
+    "subscriptions": "Predplatné",
+    "methods": "Karty a metódy",
+    "forecast": "Prognóza",
+    "household": "Domácnosť",
+    "settlements": "Vyrovnania",
+    "transactions": "Rýchly zápis",
+    "import": "Import výpisov",
+    "banks": "Bankové prepojenia",
+    "accounts": "Účty",
+    "rules": "Kategórie a pravidlá",
+    "export": "Úplná záloha dát",
+    "onboarding": "Nastavenie priestoru",
+    "assistant": "AI asistent a MCP",
+    "suggestions": "AI návrhy",
+    "aiSettings": "AI a súhlas",
+    "security": "Zabezpečenie a prístup",
+    "workspacesSwitch": "Priestory a odchod",
+    "activeModulesTitle": "Aktívne moduly",
+    "groups": {
+      "daily": "Denné",
+      "planning": "Plánovanie",
+      "wealth": "Majetok",
+      "system": "Systém"
+    },
+    "start": "Štart",
+    "transactionsShort": "Transakcie",
+    "wealthHub": "Majetok",
+    "moreGroup": "Viac",
+    "modeSimple": "Jednoduchý režim",
+    "modeFull": "Plný režim",
+    "modeSwitchLabel": "Prepnúť režim navigácie",
+    "businessIncome": "Príjmy",
+    "businessCosts": "Náklady a dane",
+    "businessDocuments": "Dokumenty",
+    "businessAccountant": "Pre účtovníka",
+    "connections": "Prepojenia a dáta",
+    "valuations": "Ocenenia"
+  },
+  "viewSwitcher": {
+    "label": "Zobrazenie rozsahu",
+    "mine": "Moje",
+    "ours": "Naše",
+    "all": "Všetko",
+    "hintMine": "Len vaše vlastné súkromné účty, transakcie, rozpočty a reporty",
+    "hintOurs": "Len zdieľané účty, transakcie, rozpočty a reporty domácnosti",
+    "hintAll": "Všetky vám viditeľné údaje: zdieľané záznamy domácnosti aj vaše vlastné súkromné záznamy"
+  },
+  "appearance": {
+    "button": "Vzhľad",
+    "title": "Motív a vzhľad",
+    "description": "Zobrazte si náhľad a uložte vizuálny motív, farebný režim a rozloženie navigácie.",
+    "themeLabel": "Vizuálny motív",
+    "modeLabel": "Farebný režim",
+    "layoutLabel": "Rozloženie navigácie",
+    "save": "Uložiť vzhľad",
+    "saving": "Ukladám…",
+    "saveError": "Nepodarilo sa uložiť predvoľby vzhľadu.",
+    "themes": {
+      "emerald": "Smaragdové Neo",
+      "cobalt": "Kobaltové sklo",
+      "swiss": "Švajčiarska súkromná banka",
+      "nordic": "Severský pokoj",
+      "terminal": "Fintech Pro",
+      "organic": "Organické remeslo"
+    },
+    "modes": {
+      "light": "Svetlý",
+      "dark": "Tmavý",
+      "system": "Systémový"
+    },
+    "layouts": {
+      "sidebar": "Bočný panel",
+      "top-nav": "Horná lišta"
+    },
+    "motionLabel": "Animácie",
+    "motion": {
+      "full": "Plné",
+      "reduced": "Obmedzené",
+      "off": "Vypnuté"
+    }
+  },
+  "countries": {
+    "PL": "Poľsko (PL)",
+    "DE": "Nemecko (DE)",
+    "GB": "Spojené kráľovstvo (GB)",
+    "US": "Spojené štáty (US)",
+    "FR": "Francúzsko (FR)",
+    "CZ": "Česko (CZ)",
+    "CH": "Švajčiarsko (CH)",
+    "NL": "Holandsko (NL)",
+    "SE": "Švédsko (SE)",
+    "CA": "Kanada (CA)"
+  },
+  "modules": {
+    "budgets": {
+      "title": "Rozpočty",
+      "description": "Mesačné kategóriové obálky, limity a upozornenia na prahové hodnoty."
+    },
+    "goals": {
+      "title": "Sporiace ciele",
+      "description": "Finančná rezerva a vyhradené ciele sporenia."
+    },
+    "subscriptions_cards": {
+      "title": "Predplatné a karty",
+      "description": "Opakované platby, sledovanie exspirácie kariet a prognóza peňažného toku."
+    },
+    "receipts_invoices": {
+      "title": "Doklady a faktúry",
+      "description": "Šifrovaný trezor dokladov, záruky a faktúry s VAT."
+    },
+    "investments_net_worth": {
+      "title": "Investície a čisté imanie",
+      "description": "Portfóliá, dlhopisy, investičné kovy a konsolidované čisté imanie."
+    },
+    "household": {
+      "title": "Domácnosť a rozdelenie",
+      "description": "Zdieľané rozpočty a férové partnerské vyrovnania."
+    },
+    "country_packs": {
+      "title": "Krajinské balíky",
+      "description": "Lokálne bankové parsery, oficiálne FX kurzy a daňové obaly."
+    },
+    "ai_assistant": {
+      "title": "AI asistent",
+      "description": "Voliteľný lokálny alebo BYOK finančný kopilot (predvolene vypnutý)."
+    },
+    "data_health": {
+      "title": "Kvalita dát",
+      "description": "Diagnostika chýbajúcich kategórií, FX medzier a hygieny účtovnej knihy."
+    },
+    "inbox": {
+      "title": "Finančná schránka",
+      "description": "Prichádzajúce koncepty a čakajúce položky na kontrolu pred zaúčtovaním."
+    },
+    "projects": {
+      "title": "Projekty a udalosti",
+      "description": "Viacobdobné rozpočty na rekonštrukcie, cestovanie a špeciálne projekty."
+    },
+    "personal_loans": {
+      "title": "Súkromné pôžičky",
+      "description": "Súkromné pôžičky a vyrovnania s rodinou alebo priateľmi."
+    },
+    "contracts": {
+      "title": "Zmluvy a obnovenia",
+      "description": "Zmluvné termíny, výpovedné lehoty a pripomienky obnovenia."
+    },
+    "asset_costs": {
+      "title": "Náklady na vlastníctvo aktív",
+      "description": "Celkové náklady na vlastníctvo (TCO) pre nehnuteľnosti a vozidlá (vyžaduje Investície a čisté imanie)."
+    },
+    "personal_inflation": {
+      "title": "Osobná inflácia",
+      "description": "Inflácia výdavkov domácnosti v porovnaní s oficiálnym indexom CPI."
+    },
+    "portfolio_planning": {
+      "title": "Plánovanie portfólia",
+      "description": "Cieľové alokácie, kontrola odchýlok a rebalansovanie príspevkami (vyžaduje Investície a čisté imanie)."
+    },
+    "broker_sync": {
+      "title": "Synchronizácia brokera",
+      "description": "Voliteľná synchronizácia brokera iba na čítanie (vyžaduje Investície a čisté imanie)."
+    },
+    "emergency_vault": {
+      "title": "Núdzový trezor",
+      "description": "Kontrolný zoznam kontinuity chránený opätovným overením a pravidelné pripomienky kontroly."
+    },
+    "family_allowances": {
+      "title": "Rodinné vreckové",
+      "description": "Vreckové pre deti a harmonogramy príspevkov (vyžaduje Domácnosť a rozdelenie)."
+    },
+    "business": {
+      "title": "Podnikanie",
+      "description": "Nástroje na peňažný tok a daňovú prípravu dostupné len v podnikateľskom pracovnom priestore."
+    }
+  },
+  "offline": {
+    "badge": "Režim offline",
+    "title": "Ste offline",
+    "description": "Finančné údaje zostávajú v režime offline skryté a nikdy sa neukladajú na toto zariadenie. Pripojte sa k sieti, aby ste overili reláciu a pokračovali.",
+    "privacyNote": "Len online pracovný priestor · Nulové lokálne ukladanie finančných dát",
+    "retry": "Skúsiť pripojenie znova",
+    "retrying": "Kontrolujem pripojenie…"
+  },
+  "security": {
+    "patScopes": {
+      "legend": "Oprávnenia",
+      "readFinance": "Financie iba na čítanie (Asistent a MCP)",
+      "readTransactions": "Čítanie transakcií",
+      "writeTransactions": "Zápis transakcií",
+      "readAccounts": "Čítanie účtov",
+      "writeAccounts": "Zápis účtov",
+      "readBudgets": "Čítanie rozpočtov",
+      "readReports": "Čítanie reportov",
+      "readDocuments": "Čítanie dokumentov",
+      "readReceipts": "Čítanie dokladov",
+      "writeReceipts": "Zápis dokladov"
+    },
+    "never": "Nikdy",
+    "copy": "Kopírovať",
+    "copyAll": "Kopírovať všetko",
+    "copied": "Skopírované",
+    "header": {
+      "subtitle": "Identita a zabezpečenie",
+      "protectedBadge": "Chránené prihlásenie"
+    },
+    "auth": {
+      "heroTitle": "Súkromné a pokojné zabezpečenie vašich financií.",
+      "heroDescription": "Prihláste sa heslom, kľúčom passkey alebo dvojstupňovým overením.",
+      "bulletPasskey": "Rýchle prihlásenie kľúčom passkey odolné proti phishingu",
+      "bulletTwoFactor": "Overovacia aplikácia (2FA) a jednorazové záložné kódy",
+      "bulletPrivacy": "Prísne oddelenie priestorov a šifrované prihlasovacie údaje",
+      "techArchitecture": "Chránené pomocou Argon2id, WebAuthn, šifrovaného TOTP a PostgreSQL RLS.",
+      "backToSignIn": "Späť na prihlásenie",
+      "twoFactorTitle": "Dvojstupňové overenie",
+      "twoFactorDescription": "Zadajte kód z aplikácie alebo jednorazový záložný kód.",
+      "totpModeTab": "Kód z aplikácie",
+      "recoveryModeTab": "Záložný kód",
+      "totpCodeLabel": "6-miestny kód",
+      "verifyTotpAction": "Overiť kód",
+      "recoveryCodeLabel": "Jednorazový záložný kód",
+      "verifyRecoveryAction": "Overiť záložný kód",
+      "signInTab": "Prihlásiť sa",
+      "signUpTab": "Vytvoriť účet",
+      "emailLabel": "E-mailová adresa",
+      "emailPlaceholder": "vy@priklad.sk",
+      "passwordLabel": "Heslo",
+      "passwordPlaceholder": "Zadajte heslo",
+      "signInPasswordAction": "Prihlásiť sa heslom",
+      "orSeparator": "alebo",
+      "signInPasskeyAction": "Prihlásiť sa cez passkey",
+      "fullNameLabel": "Celé meno",
+      "fullNamePlaceholder": "Ján Kováč",
+      "newPasswordLabel": "Heslo (minimálne 8 znakov)",
+      "newPasswordPlaceholder": "Silné heslo",
+      "createAccountAction": "Vytvoriť účet",
+      "signInHeading": "Prihlásenie do Tresorium",
+      "signUpHeading": "Vytvoriť účet Tresorium",
+      "heroTitleSignUp": "Založte si súkromný finančný trezor za 30 sekúnd.",
+      "heroDescriptionSignUp": "Vytvorte účet so silným heslom. Passkey alebo 2FA môžete kedykoľvek pridať v Zabezpečení.",
+      "authTabsLabel": "Prihlásenie alebo registrácia",
+      "twoFactorTabsLabel": "Metóda dvojstupňového overenia",
+      "showPassword": "Zobraziť heslo",
+      "hidePassword": "Skryť heslo",
+      "signingIn": "Prihlasovanie…",
+      "signingInPasskey": "Čakanie na passkey…",
+      "creatingAccount": "Vytváranie účtu…",
+      "verifyingCode": "Overovanie…",
+      "validation": {
+        "emailRequired": "Zadajte platnú e-mailovú adresu.",
+        "passwordRequired": "Zadajte heslo.",
+        "nameRequired": "Zadajte svoje meno.",
+        "passwordTooShort": "Heslo musí mať aspoň 8 znakov.",
+        "codeRequired": "Zadajte overovací kód.",
+        "termsRequired": "Na vytvorenie účtu prijmite Podmienky služby.",
+        "turnstileRequired": "Pred pokračovaním dokončite overenie.",
+        "passwordMismatch": "Heslá sa nezhodujú."
+      },
+      "forgotPasswordLink": "Zabudli ste heslo?",
+      "termsAcceptPrefix": "Prijímam",
+      "termsLinkLabel": "Podmienky služby",
+      "termsAndSeparator": "a",
+      "privacyLinkLabel": "Zásady ochrany súkromia",
+      "updatesOptInLabel": "Zasielať občasné novinky o produkte e-mailom (voliteľné)",
+      "verification": {
+        "title": "Skontrolujte si e-mailovú schránku",
+        "description": "Na adresu {{email}} sme poslali overovací odkaz. Otvorte ho do 24 hodín pre aktiváciu účtu.",
+        "resendAction": "Znova odoslať overovací e-mail",
+        "resending": "Odosielanie…",
+        "resentStatus": "Overovací e-mail bol znova odoslaný. Skontrolujte si schránku."
+      },
+      "forgot": {
+        "title": "Obnovenie hesla",
+        "description": "Zadajte e-mail svojho účtu a pošleme vám odkaz na nastavenie nového hesla.",
+        "submitAction": "Odoslať odkaz na obnovenie",
+        "submitting": "Odosielanie…",
+        "sentStatus": "Ak účet s týmto e-mailom existuje, poslali sme odkaz na obnovenie hesla."
+      },
+      "reset": {
+        "title": "Nastaviť nové heslo",
+        "description": "Zvoľte silné nové heslo. Všetky aktívne relácie budú odhlásené.",
+        "newPasswordLabel": "Nové heslo (minimálne 8 znakov)",
+        "confirmPasswordLabel": "Potvrdiť nové heslo",
+        "submitAction": "Aktualizovať heslo",
+        "submitting": "Ukladanie…",
+        "successStatus": "Heslo bolo aktualizované. Prihláste sa novým heslom."
+      }
+    },
+    "session": {
+      "checking": "Kontrola relácie…",
+      "authenticated": "Prihlásený",
+      "totpEnabled": "2FA zapnuté",
+      "totpOff": "2FA vypnuté",
+      "title": "Zabezpečenie a prihlásenie",
+      "signedInAs": "Prihlásený ako {{email}}",
+      "accountIdDetails": "Identifikátor účtu"
+    },
+    "reauth": {
+      "title": "Pre zmenu zabezpečenia potvrďte heslo",
+      "description": "Citlivé zmeny vyžadujú nedávne overenie.",
+      "passwordPlaceholder": "Aktuálne heslo",
+      "passwordAria": "Aktuálne heslo na overenie",
+      "confirmAction": "Potvrdiť totožnosť"
+    },
+    "passkeys": {
+      "title": "Kľúče passkey",
+      "description": "Prihlasujte sa rýchlo cez Face ID, Touch ID, Windows Hello alebo bezpečnostný kľúč.",
+      "label": "Názov passkey",
+      "defaultDeviceName": "Hlavné zariadenie",
+      "defaultName": "Tresorium passkey",
+      "placeholder": "Názov zariadenia (napr. Laptop Touch ID)",
+      "registerAction": "Pridať passkey",
+      "registeredCount": "Registrované kľúče ({{count}})",
+      "empty": "Zatiaľ nie sú pridané žiadne kľúče passkey.",
+      "synced": "Synchronizovaný kľúč",
+      "deviceBound": "Iba toto zariadenie",
+      "removeAction": "Odstrániť"
+    },
+    "totp": {
+      "title": "Overovacia aplikácia a záložné kódy",
+      "description": "Pridajte 6-miestne overenie a bezpečne uložte záložné kódy.",
+      "enablePasswordLabel": "Potvrďte súčasné heslo pre zapnutie 2FA",
+      "enableAction": "Zapnúť 2FA",
+      "setupKeyTitle": "Kľúč nastavenia",
+      "recoveryCodesSaveTitle": "Jednorazové záložné kódy (bezpečne uložte)",
+      "confirmCodeLabel": "Zadajte 6-miestny kód z aplikácie",
+      "confirmAction": "Potvrdiť 2FA",
+      "activeRecoveryCodes": "Aktívne záložné kódy",
+      "managePasswordLabel": "Potvrďte heslo pre úpravy 2FA",
+      "regenerateAction": "Vygenerovať nové kódy",
+      "disableAction": "Vypnúť 2FA"
+    },
+    "sessions": {
+      "title": "Aktívne zariadenia a relácie",
+      "description": "Skontrolujte prihlásené prehliadače a na diaľku odhláste zariadenia.",
+      "refreshAria": "Obnoviť aktívne relácie",
+      "refresh": "Obnoviť",
+      "activeCount": "Aktívne relácie ({{count}})",
+      "empty": "Žiadne aktívne relácie sa nenašli.",
+      "browserFallback": "Relácia prehliadača",
+      "currentDevice": "Toto zariadenie",
+      "ipAndActive": "IP: {{ip}} · Aktívna {{activeAt}}",
+      "unknownIp": "neznáma",
+      "expiresAt": "Vyprší {{expiresAt}}",
+      "revokeAction": "Odhlásiť zariadenie",
+      "technicalDetails": "Technical details"
+    },
+    "pat": {
+      "title": "Osobné prístupové tokeny",
+      "description": "Obmedzené tokeny pre skripty, zálohy a integrácie.",
+      "createdTitle": "Skopírujte token teraz — zobrazí sa len raz",
+      "createdMeta": "{{name}} · vyprší {{expiresAt}}",
+      "dismissAria": "Zavrieť zobrazenie tokenu",
+      "nameLabel": "Názov tokenu",
+      "namePlaceholder": "Zálohovací skript / Synchronizácia na čítanie",
+      "expirationLabel": "Platnosť",
+      "daysOption": "{{count}} dní",
+      "createAction": "Vytvoriť token",
+      "activeCount": "Aktívne tokeny ({{count}})",
+      "empty": "Zatiaľ žiadne aktívne tokeny.",
+      "expiresAndUsed": "Vyprší {{expiresAt}} · Naposledy použitý {{lastUsedAt}}",
+      "revokeAction": "Zrušiť"
+    },
+    "status": {
+      "accountCreated": "Účet bol vytvorený a osobný priestor je pripravený.",
+      "twoFactorRequired": "Heslo prijaté. Dokončite dvojstupňové overenie.",
+      "signedIn": "Úspešne prihlásené.",
+      "signedInPasskey": "Prihlásené pomocou passkey.",
+      "twoFactorVerified": "Dvojstupňové overenie dokončené.",
+      "signedInRecovery": "Prihlásené jednorazovým záložným kódom.",
+      "signedOut": "Odhlásené.",
+      "reauthSuccess": "Totožnosť potvrdená.",
+      "passkeyRegistered": "Kľúč passkey pridaný.",
+      "passkeyRemoved": "Kľúč passkey odstránený.",
+      "totpPendingConfirm": "Uložte záložné kódy a zadajte 6-miestny kód.",
+      "totpEnabled": "Dvojstupňové overenie 2FA je aktívne.",
+      "recoveryRegenerated": "Vygenerované nové záložné kódy.",
+      "totpDisabled": "Dvojstupňové overenie 2FA vypnuté.",
+      "currentSessionRevoked": "Aktuálna relácia bola odhlásená.",
+      "sessionRevoked": "Relácia zariadenia bola odhlásená.",
+      "patCreated": "Token vytvorený. Skopírujte ho teraz.",
+      "patRevoked": "Token zrušený."
+    },
+    "errors": {
+      "signUpFailed": "Účet sa nepodarilo vytvoriť.",
+      "invalidCredentials": "Neplatný e-mail alebo heslo.",
+      "signInFailed": "Prihlásenie zlyhalo.",
+      "passkeyFailed": "Prihlásenie cez passkey zlyhalo.",
+      "invalidTotp": "Neplatný kód z aplikácie.",
+      "invalidRecovery": "Záložný kód je neplatný alebo už použitý.",
+      "signOutFailed": "Odhlásenie zlyhalo.",
+      "csrfUnavailable": "Bezpečnostný token nie je dostupný. Obnovte stránku.",
+      "reauthFailed": "Overenie hesla zlyhalo.",
+      "passkeyRegisterFailed": "Kľúč passkey sa nepodarilo pridať.",
+      "passkeyDeleteFailed": "Kľúč passkey sa nepodarilo odstrániť.",
+      "totpInitFailed": "Nastavenie 2FA zlyhalo.",
+      "totpMissingUri": "Kľúč pre 2FA nebol vygenerovaný.",
+      "recoveryRegenFailed": "Nové kódy sa nepodarilo vygenerovať.",
+      "totpDisableFailed": "2FA sa nepodarilo vypnúť.",
+      "sessionRevokeFailed": "Reláciu sa nepodarilo ukončiť.",
+      "patScopeRequired": "Vyberte aspoň jedno oprávnenie.",
+      "patCreateFailed": "Token sa nepodarilo vytvoriť.",
+      "patRevokeFailed": "Token sa nepodarilo zrušiť.",
+      "emailNotVerified": "Pred prihlásením najprv overte svoju e-mailovú adresu.",
+      "registrationCapReached": "Kapacita registrácií je momentálne naplnená.",
+      "registrationClosed": "Registrácia nových účtov je momentálne uzavretá.",
+      "turnstileFailed": "Overenie zlyhalo. Skúste to znova.",
+      "resendVerificationFailed": "Overovací e-mail sa nepodarilo znova odoslať.",
+      "passwordResetRequestFailed": "E-mail na obnovenie hesla sa nepodarilo odoslať.",
+      "passwordResetFailed": "Heslo sa nepodarilo obnoviť. Platnosť odkazu mohla vypršať.",
+      "invalidResetToken": "Odkaz na obnovenie hesla je neplatný alebo vypršal."
+    },
+    "accountStatus": {
+      "title": "Stav účtu a úložiska",
+      "statusActive": "Aktívny",
+      "statusExpiringSoon": "Čoskoro vyprší",
+      "statusExpired": "Len na čítanie",
+      "statusSuspended": "Pozastavený",
+      "activeUntil": "Aktívny do {{date}}",
+      "expiredOn": "Vypršalo {{date}}",
+      "graceUntil": "Prístup len na čítanie do {{date}}",
+      "exportAlwaysAvailable": "Úplný prenosný export ZIP zostáva vždy k dispozícii.",
+      "exportZipAction": "Stiahnuť export ZIP",
+      "storageLabel": "Úložisko dokumentov",
+      "storageUsage": "{{used}} MB / {{limit}} MB",
+      "bannerExpiringSoon": "Prístup k účtu vyprší {{date}}. Úplný export ZIP je vždy k dispozícii.",
+      "bannerGrace": "Režim len na čítanie. Vaše údaje zostávajú čitateľné a exportovateľné ako ZIP do {{date}}.",
+      "bannerGraceNoDate": "Režim len na čítanie. Vaše údaje zostávajú čitateľné a exportovateľné ako ZIP.",
+      "bannerSuspended": "Zápis v priestore je pozastavený. Stále môžete údaje prezerať a stiahnuť úplný ZIP export.",
+      "bannerManageLink": "Stav účtu"
+    },
+    "deleteAccount": {
+      "title": "Zmazať účet",
+      "description": "Natrvalo odstráňte svoj účet, vlastnené priestory, súkromné údaje a šifrované dokumenty.",
+      "openAction": "Zmazať účet",
+      "dialogTitle": "Natrvalo zmazať účet?",
+      "dialogDescription": "Týmto okamžite odstránite vlastnené priestory, súkromné záznamy a uložené dokumenty. Záznamy bezpečnostného auditu zostanú pseudonymizované.",
+      "exportReminder": "Pred zmazaním účtu si stiahnite záložný archív ZIP.",
+      "exportAction": "Stiahnuť zálohu ZIP",
+      "activeWorkspaceExportNote": "Tento súbor ZIP exportuje iba aktuálne aktívny pracovný priestor ({{workspace}}).",
+      "otherWorkspacesNote": "Pred odstránením účtu sa prepnite do ostatných pracovných priestorov a exportujte ich osobitne: {{workspaces}}.",
+      "personalWorkspaceFallback": "Osobný priestor",
+      "householdWorkspaceFallback": "Rodinný priestor",
+      "businessWorkspaceFallback": "Firemný priestor",
+      "passwordLabel": "Na pokračovanie potvrďte súčasné heslo",
+      "passwordPlaceholder": "Súčasné heslo",
+      "confirmAction": "Zmazať účet",
+      "deleting": "Mazanie…",
+      "errors": {
+        "ownershipTransferRequired": "Pred zmazaním účtu odovzdajte vlastníctvo zdieľaných domácich priestorov s ďalšími aktívnymi členmi.",
+        "reauthRequired": "Na potvrdenie zmazania účtu zadajte súčasné heslo.",
+        "deleteFailed": "Účet sa nepodarilo zmazať."
+      }
+    },
+    "blikPreferences": {
+      "title": "Telefónne číslo BLIK pre pripomienky vyrovnania",
+      "description": "Voliteľné číslo dopĺňané pri ručnej príprave pripomienok v module Osobné pôžičky.",
+      "label": "Vaše telefónne číslo BLIK (voliteľné)",
+      "placeholder": "+48 501 234 567",
+      "saveAction": "Uložiť číslo BLIK",
+      "clearAction": "Vymazať",
+      "privacyNote": "Uložené výhradne vo vašich súkromných nastaveniach — nezdieľa sa s ostatnými členmi, neukladá sa k protistranám a je vylúčené z finančných exportov.",
+      "savedNotice": "Telefónne číslo BLIK bolo uložené.",
+      "clearedNotice": "Telefónne číslo BLIK bolo odstránené.",
+      "cardSecretError": "Čísla platobných kariet, CVV a PIN sú zakázané.",
+      "invalidError": "Zadajte 9 až 15 číslic s voliteľným '+' na začiatku (napr. +48501234567).",
+      "saveError": "Telefónne číslo BLIK sa nepodarilo uložiť. Skúste to znova."
+    }
+  },
+  "onboarding": {
+    "badge": "Nastavenie za 30 sekúnd",
+    "title": "Nastavte si pracovný priestor Tresorium",
+    "subtitle": "Vyberte jazyk, región, moduly a vzhľad. Všetko môžete kedykoľvek zmeniť bez straty údajov.",
+    "languageLabel": "Jazyk rozhrania",
+    "languageEn": "English",
+    "languagePl": "Polski",
+    "regionSection": "Región a mena",
+    "countryLabel": "Krajina",
+    "countryPlaceholder": "Vyberte krajinu",
+    "countryPackAvailable": "Zahŕňa krajinský balík {{pack}}",
+    "timezoneLabel": "Časové pásmo",
+    "timezonePlaceholder": "Vyberte časové pásmo",
+    "currencyLabel": "Základná mena",
+    "currencyPlaceholder": "Vyberte menu",
+    "presetSection": "Rozsah pracovného priestoru",
+    "presets": {
+      "simple": {
+        "title": "Jednoduchý",
+        "description": "Rozpočty plus váš lokálny krajinský balík, ak je dostupný."
+      },
+      "standard": {
+        "title": "Štandardný",
+        "description": "Rozpočty, ciele, predplatné, karty, doklady a krajinský balík."
+      },
+      "full": {
+        "title": "Plný",
+        "description": "Všetky hlavné finančné, majetkové a domáce moduly (AI zostáva voliteľná)."
+      },
+      "custom": {
+        "title": "Vlastný výber",
+        "description": "Vyberte si presne tie moduly, ktoré chcete mať teraz aktívne."
+      }
+    },
+    "customModulesTitle": "Vyberte aktívne moduly",
+    "customModulesHint": "Vypnutie modulu iba skryje jeho nástroje v priestore a nikdy nezmaže údaje.",
+    "workspaceKinds": {
+      "personal": "Osobný",
+      "household": "Domácnosť",
+      "business": "Podnikanie"
+    },
+    "moduleDependencies": {
+      "requires": "Vyžaduje: {{modules}}",
+      "usedBy": "Vyžadované modulmi: {{modules}}",
+      "workspaceKindOnly": "Len pre priestor typu {{kind}}",
+      "disableConfirmTitle": "Vypnúť modul {{module}} a závislé moduly?",
+      "disableConfirmDescription": "Vypnutím modulu {{module}} sa vypnú aj tieto závislé moduly: {{dependents}}. Existujúce údaje zostanú zachované.",
+      "disableConfirmAction": "Vypnúť všetky uvedené"
+    },
+    "appearanceSection": "Vizuálny motív a rozloženie",
+    "submit": "Dokončiť nastavenie a otvoriť prehľad",
+    "submitting": "Ukladám pracovný priestor…",
+    "errorTitle": "Nepodarilo sa uložiť predvoľby",
+    "errorFallback": "Skontrolujte svoje voľby a skúste to znova.",
+    "stepIndicator": "Step {{current}} of {{total}}",
+    "nextStep": "Next",
+    "prevStep": "Back",
+    "finishQuick": "Dokončiť s predvolenými",
+    "steps": {
+      "language": "Language",
+      "region": "Country & currency",
+      "goals": "Your goals",
+      "appearance": "Appearance"
+    },
+    "tresoStep1": "Hi! I'm Treso. Pick the language that feels most natural to you.",
+    "tresoStep2": "Vyberte krajinu a základnú menu a overte časové pásmo.",
+    "tresoStep3": "What do you want to organize first? I'll enable only the tools you need.",
+    "tresoStep4": "Pick the mood of your financial studio — tap any theme to preview it live.",
+    "timezoneAutoSummary": "Auto-detected time zone: {{tz}}",
+    "timezoneChangeToggle": "Change time zone",
+    "goalsSectionTitle": "What would you like to track?",
+    "goalsSectionHint": "Pick any combination of goals or choose a preset below.",
+    "advancedPresetsToggle": "Presets & manual module switches",
+    "lifeGoals": {
+      "everyday": {
+        "title": "Everyday spending & budget",
+        "desc": "Monthly category limits and cashflow pulse."
+      },
+      "savings": {
+        "title": "Cushion & savings goals",
+        "desc": "Build an emergency fund or save for a milestone."
+      },
+      "bills": {
+        "title": "Bills, contracts & receipts",
+        "desc": "Reminders for subscriptions, warranties, and renewals."
+      },
+      "wealth": {
+        "title": "Wealth, investing & retirement",
+        "desc": "Portfolios, bonds, metals, property, and retirement limits."
+      },
+      "household": {
+        "title": "Shared household finances",
+        "desc": "Shared budgets and calm household settlements."
+      },
+      "local": {
+        "title": "Local country pack",
+        "desc": "Official FX rates, local bank parsers, and tax limits."
+      }
+    },
+    "revisitBadge": "Nastavenia priestoru",
+    "revisitTitle": "Upraviť nastavenie priestoru",
+    "saveSettings": "Uložiť nastavenia",
+    "allLanguagesLabel": "Všetkých 22 jazykov",
+    "showAllLanguages": "Zobraziť všetkých {{count}} jazykov",
+    "showPopularLanguages": "Zobraziť obľúbené jazyky",
+    "timezoneDeviceSummary": "Rozpoznané z tohto zariadenia: {{tz}}",
+    "timezoneCountrySummary": "Navrhnuté pre zvolenú krajinu: {{tz}}",
+    "timezoneSavedSummary": "Uložené časové pásmo: {{tz}}",
+    "timezoneManualSummary": "Vybrané časové pásmo: {{tz}}",
+    "countryPackNames": {
+      "PL": "Poľsko (kurzy NBP, PIT-38, IKE/IKZE)"
+    },
+    "previewSampleLabel": "Ukážkový zostatok trezoru",
+    "previewLiquidBadge": "Hotovosť a účty",
+    "previewGoalBadge": "Finančná rezerva",
+    "layoutDesktopHint": "Rozloženie bočného a horného panela platí na širších obrazovkách."
+  },
+  "accounts": {
+    "title": "Účty",
+    "subtitle": "Sledujte bežné, sporiace, hotovostné, kreditné, platobné účty a vnorené podúčty s presnými zostatkami v najmenších jednotkách meny.",
+    "addAccount": "Nový účet",
+    "showArchived": "Zobraziť archivované",
+    "asOfDate": "K {{day}}",
+    "activeCount": "{{count}} aktívnych",
+    "summaryTitle": "Celkový zostatok podľa meny",
+    "loadingTitle": "Načítavam účty…",
+    "loadingDescription": "Načítavam viditeľné účty pracovného priestoru a presné zostatky.",
+    "errorTitle": "Nepodarilo sa načítať účty",
+    "errorDescription": "Server nevrátil zoznam vašich účtov. Skúste to znova.",
+    "emptyTitle": "Zatiaľ žiadne účty",
+    "emptyDescription": "Vytvorte svoj prvý bežný, sporiaci, hotovostný alebo platobný účet s počiatočným zostatkom a začnite viesť evidenciu.",
+    "createFirst": "Vytvoriť prvý účet",
+    "kinds": {
+      "checking": "Bežný",
+      "savings": "Sporiaci",
+      "cash": "Hotovosť",
+      "credit": "Kreditný",
+      "payment": "Platobný",
+      "subaccount": "Podúčet"
+    },
+    "scopes": {
+      "shared": "Zdieľaný",
+      "private": "Súkromný"
+    },
+    "archivedBadge": "Archivovaný",
+    "openingInfo": "Počiatočný zostatok {{amount}} k {{day}}",
+    "parentInfo": "Podúčet účtu {{parent}}",
+    "edit": "Upraviť",
+    "archive": "Archivovať",
+    "unarchive": "Obnoviť",
+    "archiveHistoryHint": "Archivácia skryje účet z aktívnych prehľadov, pričom zachová celú jeho históriu transakcií.",
+    "dialog": {
+      "createTitle": "Vytvoriť účet",
+      "createDescription": "Nastavte typ účtu, menu, rozsah a počiatočný zostatok ku konkrétnemu dátumu.",
+      "editTitle": "Upraviť účet",
+      "editDescription": "Aktualizujte údaje účtu alebo počiatočný zostatok. Rozsah zostáva po vytvorení pevný.",
+      "nameLabel": "Názov účtu",
+      "namePlaceholder": "napr. Hlavný bežný účet",
+      "kindLabel": "Typ účtu",
+      "currencyLabel": "Mena",
+      "scopeLabel": "Rozsah",
+      "scopeImmutableHint": "Rozsah nemožno po vytvorení zmeniť.",
+      "parentLabel": "Nadradený účet (voliteľné)",
+      "parentNone": "Žiadny (hlavný účet)",
+      "openingBalanceLabel": "Počiatočný zostatok",
+      "openingBalanceHint": "Použite desatinnú bodku (presnosť: {{scale}} desatinné miesta pre {{currency}}).",
+      "openingDateLabel": "Dátum počiatočného zostatku",
+      "submitCreate": "Vytvoriť účet",
+      "submitEdit": "Uložiť zmeny",
+      "submitting": "Ukladám…",
+      "errors": {
+        "nameRequired": "Zadajte názov účtu (1–120 znakov).",
+        "invalidAmount": "Zadajte platnú desatinnú sumu pre {{currency}} (max. {{scale}} desatinné miesta).",
+        "overflow": "Suma presahuje maximálny podporovaný celočíselný rozsah evidencie.",
+        "dateRequired": "Vyberte platný dátum počiatočného zostatku.",
+        "revisionConflict": "Tento účet bol medzitým upravený inde. Obnovte stránku a skúste znova.",
+        "currencyConflict": "Menu nemožno zmeniť, ak na účte už existujú zaúčtované transakcie.",
+        "forbidden": "Vaša rola v pracovnom priestore neumožňuje upravovať účty.",
+        "generic": "Nepodarilo sa uložiť účet. Skontrolujte polia a skúste znova."
+      }
+    }
+  },
+  "quickEntry": {
+    "title": "Rýchly zápis a transakcie",
+    "subtitle": "Zaúčtujte výdavok alebo príjem za pár sekúnd v presných najmenších jednotkách, rozdeľte ho medzi kategórie alebo stornujte bez straty histórie.",
+    "expense": "Výdavok",
+    "income": "Príjem",
+    "amountLabel": "Suma",
+    "amountPlaceholder": "0.00",
+    "accountLabel": "Účet",
+    "dateLabel": "Dátum",
+    "categoryLabel": "Kategória",
+    "uncategorized": "Bez kategórie",
+    "addCategory": "Nová kategória",
+    "newCategoryPlaceholder": "Názov kategórie",
+    "createCategory": "Pridať",
+    "payeeLabel": "Príjemca (voliteľné)",
+    "payeePlaceholder": "napr. Pekáreň, Potraviny",
+    "noteLabel": "Poznámka (voliteľné)",
+    "notePlaceholder": "Krátky popis",
+    "taxDeductibleLabel": "Daňovo uznateľné (%)",
+    "costCenterLabel": "Nákladové stredisko",
+    "submit": "Uložiť záznam",
+    "submitting": "Ukladám…",
+    "savedToast": "Transakcia bola zaznamenaná.",
+    "noAccountsTitle": "Najprv vytvorte účet",
+    "noAccountsDescription": "Pridajte aspoň jeden aktívny účet, aby ste mohli začať zapisovať transakcie.",
+    "goToAccounts": "Otvoriť účty",
+    "loadingTitle": "Načítavam transakcie…",
+    "loadingDescription": "Načítavam aktívne účty, kategórie a posledné záznamy.",
+    "errorTitle": "Nepodarilo sa načítať transakcie",
+    "errorDescription": "Server nevrátil údaje účtovnej knihy. Skúste to znova.",
+    "listTitle": "Posledné transakcie",
+    "filteredTitle": "Filtrované transakcie",
+    "activeFiltersLabel": "Aktívne analytické filtre",
+    "filterRangeBadge": "Obdobie: [{{from}}, {{to}})",
+    "filterViewBadge": "Zobrazenie: {{view}}",
+    "filterCategoryBadge": "Kategória: {{category}}",
+    "filterUncategorizedBadge": "Len bez kategórie",
+    "filterDirectionInflow": "Len príjmy (+)",
+    "filterDirectionOutflow": "Len výdavky (−)",
+    "clearFilters": "Vymazať filtre",
+    "showVoided": "Zobraziť stornované",
+    "emptyTitle": "Zatiaľ žiadne transakcie",
+    "emptyDescription": "Použite rýchly formulár vyššie na zapísanie prvej transakcie.",
+    "loadMore": "Načítať ďalšie",
+    "loadingMore": "Načítavam…",
+    "splitButton": "Rozdeliť",
+    "tagsButton": "Štítky",
+    "voidButton": "Stornovať",
+    "voidedBadge": "Stornované",
+    "splitBadge": "Rozdelené ({{count}})",
+    "baseConverted": "Základná: {{amount}}",
+    "changeCategoryLabel": "Zmeniť kategóriu",
+    "learnBanner": {
+      "titleCreate": "Vytvoriť automatické pravidlo pre „{{match}}“?",
+      "titleUpdate": "Aktualizovať pravidlo pre „{{match}}“?",
+      "categoryArrow": "Priradiť do {{category}}",
+      "hitsSummary": "Zodpovedá {{total}} transakciám ({{uncategorized}} bez kategórie). Existujúce transakcie sa neprepíšu.",
+      "saveButton": "Uložiť pravidlo",
+      "updateButton": "Aktualizovať pravidlo",
+      "saving": "Ukladám pravidlo…",
+      "savedToast": "Pravidlo uložené pre budúce transakcie.",
+      "updatedToast": "Existujúce pravidlo bolo aktualizované pre budúce transakcie.",
+      "unchangedToast": "Pravidlo je už aktívne.",
+      "dismiss": "Zavrieť"
+    },
+    "tagsDialog": {
+      "title": "Štítky transakcie",
+      "description": "Pridajte alebo odoberte štítky v rozsahu tejto transakcie.",
+      "empty": "V tomto rozsahu zatiaľ neexistujú žiadne štítky. Vytvorte ich v sekcii Kategórie a pravidlá.",
+      "submit": "Uložiť štítky",
+      "submitting": "Ukladám…"
+    },
+    "splitDialog": {
+      "title": "Rozdeliť transakciu",
+      "description": "Rozdeľte presnú celkovú sumu medzi kategórie. Zostatkové centy sa rozdelia metódou najväčšieho zvyšku.",
+      "totalLabel": "Cieľ",
+      "allocatedLabel": "Priradené",
+      "remainingLabel": "Zostáva",
+      "balanced": "Vyrovnané",
+      "categoryLabel": "Kategória",
+      "toggleSign": "Prepnúť znamienko časti",
+      "amountLabel": "Suma",
+      "noteLabel": "Poznámka",
+      "notePlaceholder": "Voliteľná poznámka",
+      "addRow": "Pridať riadok rozdelenia",
+      "removeRow": "Odstrániť riadok",
+      "submit": "Uložiť rozdelenie",
+      "submitting": "Ukladám…",
+      "privacyHiddenNotice": "Režim súkromia je aktívny — sumy rozdelenia sú skryté, aby sa neprezradila hodnota transakcie.",
+      "revealToEdit": "Zobraziť sumy na úpravu rozdelenia"
+    },
+    "errors": {
+      "accountRequired": "Vyberte aktívny účet.",
+      "amountRequired": "Zadajte platnú nenulovú sumu pre {{currency}} (max. {{scale}} desatinné miesta).",
+      "dateRequired": "Vyberte platný dátum zaúčtovania.",
+      "categoryNameRequired": "Zadajte názov kategórie (1–80 znakov).",
+      "splitPartsInvalid": "Každý riadok rozdelenia potrebuje kategóriu a platnú desatinnú sumu.",
+      "splitSumMismatch": "Riadky rozdelenia musia presne dávať celkovú sumu transakcie.",
+      "revisionConflict": "Táto transakcia bola medzitým upravená inde. Obnovte stránku a skúste znova.",
+      "voidedConflict": "Stornované transakcie nemožno upravovať.",
+      "missingFx": "Pre tento dátum zatiaľ nie je dostupný oficiálny FX kurz.",
+      "overflow": "Suma presahuje maximálny podporovaný celočíselný rozsah evidencie.",
+      "forbidden": "Vaša rola v pracovnom priestore neumožňuje zapisovať alebo upravovať transakcie.",
+      "generic": "Nepodarilo sa uložiť transakciu. Skúste to znova.",
+      "transferTargetRequired": "Vyberte iný cieľový účet v rovnakom rozsahu."
+    },
+    "transfer": "Prevod",
+    "transferFromAccount": "Z účtu",
+    "transferToAccount": "Na účet",
+    "transferNoTargetAccount": "Pridajte druhý aktívny účet v tomto rozsahu na zaznamenanie interného prevodu.",
+    "transferTargetAmountLabel": "Prijatá suma ({{currency}})",
+    "transferDefaultTitle": "Vlastný prevod",
+    "saveExpense": "Uložiť výdavok",
+    "saveIncome": "Uložiť príjem",
+    "saveTransfer": "Uložiť prevod",
+    "addAccountAndReturn": "Pridať účet a zapísať položku",
+    "filterQueryBadge": "Hľadanie: „{{query}}“",
+    "filterAccountBadge": "Účet: {{account}}"
+  },
+  "dashboard": {
+    "greeting": "Prehľad pracovného priestoru",
+    "loadingTitle": "Načítavam pracovný priestor…",
+    "loadingDescription": "Načítavam predvoľby, motív a aktívne moduly.",
+    "errorTitle": "Nepodarilo sa načítať predvoľby priestoru",
+    "errorDescription": "Server nevrátil nastavenia vášho pracovného priestoru. Skúste obnoviť stránku."
+  },
+  "cashflow": {
+    "loadingTitle": "Načítavam analýzu peňažného toku…",
+    "loadingDescription": "Počítam presné toky v najmenších jednotkách, hierarchiu kategórií a zostatky."
+  },
+  "import": {
+    "loadingTitle": "Načítavam sprievodcu importom…",
+    "loadingDescription": "Načítavam aktívne účty, uložené šablóny mapovania a bankové parsery."
+  },
+  "banks": {
+    "loadingTitle": "Načítavam bankové prepojenia…",
+    "loadingDescription": "Načítavam viditeľné bankové prepojenia a stav konfigurácie Enable Banking."
+  },
+  "rules": {
+    "loadingTitle": "Načítavam kategórie a pravidlá…",
+    "loadingDescription": "Načítavam kategórie, štítky a kategorizačné pravidlá pracovného priestoru."
+  },
+  "export": {
+    "loadingTitle": "Načítavam nástroje exportu…",
+    "loadingDescription": "Pripravujem ovládanie exportu archívu a metadáta OpenAPI 3.0.3."
+  },
+  "budgets": {
+    "loadingTitle": "Načítavam rozpočty…",
+    "loadingDescription": "Počítam čerpanie kategórií, prenosy zostatkov a aktívne upozornenia na limity.",
+    "disabledTitle": "Modul Rozpočty je vypnutý",
+    "disabledDescription": "Zapnite modul Rozpočty v Nastavení priestoru, aby ste mohli zobrazovať a spravovať výdavkové obálky. Historické údaje rozpočtov sa pri vypnutí nikdy nemažú.",
+    "enableModuleAction": "Otvoriť nastavenie priestoru"
+  },
+  "goals": {
+    "loadingTitle": "Načítavam ciele…",
+    "loadingDescription": "Počítam pokrok v základnej mene, potrebné mesačné sporenie a odhad splnenia podľa 3-mesačného tempa."
+  },
+  "subscriptions": {
+    "loadingTitle": "Načítavam predplatné…",
+    "loadingDescription": "Načítavam predplatné, návrhy a upozornenia vo vašom aktívnom rozsahu."
+  },
+  "methods": {
+    "loadingTitle": "Načítavam platobné metódy…",
+    "loadingDescription": "Načítavam karty a platobné metódy viditeľné vo vašom aktívnom rozsahu."
+  },
+  "forecast": {
+    "loadingTitle": "Načítavam prognózu…",
+    "loadingDescription": "Počítam vývoj zostatku a základňu variabilných výdavkov."
+  },
+  "capture": {
+    "loadingTitle": "Načítavam snímanie dokladov…",
+    "loadingDescription": "Pripravujem snímanie kamerou a nástroje na dočasné začiernenie pred nahratím."
+  },
+  "receipt": {
+    "loadingTitle": "Načítavam detaily dokumentu…",
+    "loadingDescription": "Načítavam metadáta, zoradené návrhy transakcií, prepojenia a položky dokladu."
+  },
+  "archive": {
+    "loadingTitle": "Načítavam archív dokumentov…",
+    "loadingDescription": "Vyhľadávam viditeľné dokumenty, fulltextové zhody a pripomienky záruk."
+  },
+  "household": {
+    "loadingTitle": "Načítavam priestory a členov…",
+    "loadingDescription": "Načítavam aktívne pracovné priestory, členov domácnosti a čakajúce pozvánky."
+  },
+  "settlements": {
+    "loadingTitle": "Načítavam zdieľané vyrovnania…",
+    "loadingDescription": "Otváram šifrované snímky vyrovnaní domácnosti pre tento pracovný priestor."
+  },
+  "aiSettings": {
+    "loadingTitle": "Načítavam nastavenia AI…",
+    "loadingDescription": "Načítavam stav vášho súkromného súhlasu a stav poskytovateľa."
+  },
+  "suggestions": {
+    "loadingTitle": "Načítavam návrhy AI…",
+    "loadingDescription": "Načítavam čakajúce návrhy, stav súhlasu a viditeľné kategórie."
+  },
+  "assistant": {
+    "loadingTitle": "Načítavam AI asistenta…",
+    "loadingDescription": "Pripravujem transparentné zručnosti agenta, čakajúce návrhy a detaily MCP iba na čítanie."
+  },
+  "portfolio": {
+    "loadingTitle": "Načítavam portfóliá",
+    "loadingDescription": "Načítavam maklérske účty, otvorené pozície a evidenciu obchodov…"
+  },
+  "crypto": {
+    "loadingTitle": "Načítavam kryptomeny…",
+    "loadingDescription": "Načítavam adresy na sledovanie, manuálne pozície a spotové ocenenia."
+  },
+  "metals": {
+    "loadingTitle": "Načítavam drahé kovy",
+    "loadingDescription": "Pripravujem presné hmotnostné ocenenie a trhový graf."
+  },
+  "property": {
+    "loadingTitle": "Načítavam aktíva a úvery…",
+    "loadingDescription": "Počítam presné zostatky úverov a simulácie splácania."
+  },
+  "netWorth": {
+    "loadingTitle": "Načítavam históriu čistého imania",
+    "loadingDescription": "Načítavam publikované denné riadky ocenenia."
+  },
+  "retirement": {
+    "loadingTitle": "Načítavam dôchodkové limity",
+    "loadingDescription": "Vyhodnocujem limity daňových obalov a príspevky."
+  },
+  "bonds": {
+    "loadingTitle": "Načítavam dlhopisy",
+    "loadingDescription": "Oceňujem držané série a makroekonomické fixácie."
+  },
+  "taxReport": {
+    "loadingTitle": "Počítam PIT-38",
+    "loadingDesc": "Agregujem bežné FIFO párovania, zahraničné dividendy a výnimky."
+  },
+  "techNote": {
+    "legalSource": "Právny základ a detaily",
+    "securityDetails": "Technické detaily zabezpečenia",
+    "details": "Technické detaily"
+  },
+  "pickers": {
+    "transactionSearchPlaceholder": "Hľadať transakciu…",
+    "transactionUntitled": "Transakcia",
+    "transactionSelected": "Vybraná transakcia",
+    "clearSelection": "Vymazať výber",
+    "noTransactionsFound": "Žiadne zodpovedajúce transakcie",
+    "splitSelectLabel": "Vybrať rozdelenie (voliteľné)",
+    "splitSelectTransactionFirst": "Najprv vyberte transakciu",
+    "splitNoneAvailable": "Celá transakcia (bez rozdelenia)",
+    "splitWholeTransaction": "Celá transakcia (voliteľné rozdelenie)",
+    "splitCategoryFallback": "Rozdelenie",
+    "memberSearchPlaceholder": "Vybrať člena domácnosti…",
+    "householdMember": "Člen domácnosti",
+    "noMembersFound": "Žiadni zodpovedajúci členovia",
+    "selectedCategory": "Vybraná kategória",
+    "unknownAccount": "Účet",
+    "untitledDocument": "Dokument",
+    "untitledAsset": "Majetok",
+    "untitledSubscription": "Predplatné",
+    "unknownParty": "Pôžička"
+  },
+  "issues": {
+    "actions": {
+      "addSalary": "Pridať mzdu",
+      "openSetup": "Otvoriť nastavenia",
+      "signIn": "Prihlásiť sa"
+    },
+    "missingPayroll": {
+      "title": "Na výpočet PPK je potrebná hrubá mzda",
+      "explanation": "Zadajte hrubú mesačnú mzdu, ak používate PPK, alebo PPK skryte."
+    },
+    "missingLimit": {
+      "title": "Ročný limit ešte nebol vyhlásený",
+      "explanation": "Oficiálne zákonné limity pre tento rok ešte nie sú zverejnené."
+    },
+    "limitExceeded": {
+      "title": "Ročný limit bol prekročený",
+      "explanation": "Zapísané príspevky prekračujú zákonný ročný limit."
+    },
+    "moduleDisabled": {
+      "title": "Táto sekcia je vypnutá",
+      "explanation": "Môžete ju kedykoľvek zapnúť v nastaveniach bez straty údajov."
+    },
+    "conflict": {
+      "title": "Údaje sa zmenili v inom okne",
+      "explanation": "Obnovte zobrazenie a pred uložením skontrolujte nové hodnoty."
+    },
+    "inconsistent": {
+      "title": "Záznamy vyžadujú kontrolu",
+      "explanation": "Dve prepojené položky sa zatiaľ nezhodujú."
+    },
+    "forbidden": {
+      "title": "Akcia nie je pre vašu rolu povolená",
+      "explanation": "Vaša rola má k tejto položke iba prístup na čítanie."
+    },
+    "unauthorized": {
+      "title": "Relácia vypršala",
+      "explanation": "Pre pokračovanie sa prosím znova prihláste."
+    },
+    "notFound": {
+      "title": "Položka sa nenašla",
+      "explanation": "Záznam bol možno odstránený alebo patrí do iného rozsahu."
+    },
+    "networkError": {
+      "title": "Problém s pripojením",
+      "explanation": "Nepodarilo sa spojiť so serverom. Skontrolujte pripojenie."
+    },
+    "validationError": {
+      "title": "Skontrolujte zadané údaje",
+      "explanation": "Jedno alebo viac polí je neúplných alebo mimo rozsahu."
+    },
+    "rateLimited": {
+      "title": "Príliš veľa požiadaviek",
+      "explanation": "Chvíľu počkajte a skúste to znova."
+    },
+    "aiConsentRequired": {
+      "title": "Prístup k AI je vypnutý",
+      "explanation": "Najprv túto funkciu povoľte v nastaveniach AI."
+    },
+    "aiKeyRotationRequired": {
+      "title": "Pre nového poskytovateľa je potrebný nový API kľúč",
+      "explanation": "Pri zmene poskytovateľa zadajte nový API kľúč."
+    },
+    "aiCapabilityUnsupported": {
+      "title": "Tento AI profil funkciu nepodporuje",
+      "explanation": "Tento poskytovateľ nepodporuje natívne čítanie PDF. Použite CSV/XLSX."
+    },
+    "generic": {
+      "title": "Vyžaduje vašu pozornosť",
+      "explanation": "Údaje sa teraz nepodarilo načítať. Skúste o chvíľu obnoviť stránku."
+    }
+  },
+  "wealthHub": {
+    "heroLabel": "Prehľad vášho majetku",
+    "heroDescription": "Účty, investície, dlhopisy, dôchodkové limity a nehnuteľnosti na jednom mieste.",
+    "noBalancesYet": "Pridajte prvý účet pre zobrazenie celkového majetku.",
+    "manageAccounts": "Spravovať účty",
+    "enableInvestmentsTitle": "Sledujte investície a majetok",
+    "enableInvestmentsDescription": "Zapnite modul Investície a čistý majetok pre portfóliá, dlhopisy, krypto, kovy a nehnuteľnosti.",
+    "enableInvestmentsAction": "Zapnúť modul Investície",
+    "tiles": {
+      "accountsDesc": "Aktívne účty: {{count}}.",
+      "netWorthDesc": "Denná konsolidovaná história a zloženie.",
+      "investmentsDesc": "Portfóliá, dávky a dividendy.",
+      "bondsDesc": "Štátne dlhopisy a úroky.",
+      "retirementDesc": "Ročné limity a príspevky.",
+      "cryptoDesc": "Sledované peňaženky a manuálne pozície.",
+      "metalsDesc": "Fyzické zlato a striebro.",
+      "propertyDesc": "Nehnuteľnosti, vozidlá a dlhy.",
+      "taxDesc": "Ročný daňový prehľad.",
+      "valuationsDesc": "Hromadná aktualizácia cien akcií, ETF, krypta a kovov."
+    },
+    "updateValuations": "Aktualizovať ocenenia",
+    "dataConnections": "Prepojenia a dáta",
+    "heroCashOnlyLabel": "Len hotovosť na účtoch ({{currency}})",
+    "statusComplete": "Úplné ocenenie ku dňu {{day}}",
+    "statusPartial": "Čiastočné ocenenie ({{day}}) — chýba {{count}} cien alebo kurzov",
+    "statusCashOnlyNoSnapshot": "Len hotovosť v {{currency}} — zatiaľ bez snímky čistého majetku",
+    "statusCashOnlyModuleOff": "Len hotovosť v {{currency}} — zapnite Investície a čistý majetok pre úplné ocenenie",
+    "statusNetWorthError": "Ocenenie čistého majetku nedostupné — zobrazená len hotovosť v {{currency}}",
+    "statusForeignExcluded": "{{count}} účtov v cudzej mene nie je zahrnutých v tomto súčte hotovosti",
+    "tileNoValuation": "Bez ocenenia",
+    "tilePartialBadge": "Čiastočné ocenenie",
+    "day0Title": "Čím chcete začať?",
+    "day0Subtitle": "Pridajte prvý účet, investíciu alebo nehnuteľnosť — zvyšok prehľadu sa doplní automaticky.",
+    "showAllTools": "Zobraziť všetky nástroje majetku ({{count}})",
+    "hideAllTools": "Skryť ďalšie nástroje majetku",
+    "toolsHeading": "Moduly majetku a aktív"
+  },
+  "cmdk": {
+    "button": "Hľadať",
+    "title": "Paleta príkazov",
+    "description": "Prejdite na obrazovku, spustite akciu alebo sa opýtajte Tresa.",
+    "placeholder": "Hľadať obrazovky, akcie, účty alebo transakcie…",
+    "empty": "Žiadne zodpovedajúce výsledky.",
+    "footerHints": "↑↓ vybrať · ↵ otvoriť · Esc zavrieť",
+    "askTreso": "Opýtať sa Tresa",
+    "askTresoWithQuery": "Opýtať sa Tresa: {{query}}",
+    "groups": {
+      "actions": "Rýchle akcie",
+      "destinations": "Prejsť na",
+      "transactions": "Transakcie"
+    },
+    "actions": {
+      "addExpense": "Pridať výdavok",
+      "addIncome": "Pridať príjem",
+      "importStatement": "Importovať výpis",
+      "scanReceipt": "Skenovať bloček",
+      "toggleThemeMode": "Prepnúť svetlý / tmavý režim",
+      "toggleNavMode": "Prepnúť jednoduchý / plný režim",
+      "togglePrivacy": "Skryť sumy",
+      "showAmounts": "Zobraziť sumy"
+    },
+    "txSearching": "Vyhľadávanie transakcií…",
+    "txSearchError": "Transakcie teraz nie je možné vyhľadať. Skontrolujte pripojenie.",
+    "txSearchEmpty": "Pre „{{query}}“ sa nenašli žiadne transakcie."
+  },
+  "mobileDock": {
+    "quickAdd": "Pridať",
+    "sheetTitle": "Pridať do trezoru",
+    "sheetDescription": "Zapíšte transakciu, naskenujte bloček alebo nahrajte výpis.",
+    "expense": "Výdavok",
+    "income": "Príjem",
+    "receipt": "Bloček",
+    "import": "Import",
+    "transfer": "Vlastný prevod"
+  },
+  "treso": {
+    "drawerTitle": "Treso",
+    "modeABadge": "Lokálny režim (bez AI)",
+    "modeASubtitle": "Lokálne akcie, bločky a sprievodca — bez odosielania dát",
+    "privacyActiveSubtitle": "Privacy Mode — amounts hidden",
+    "openLabel": "Open Treso guide",
+    "openHint": "Guide · ⌘J",
+    "mutedRestore": "Show Treso",
+    "searchPlaceholder": "Search tips (e.g. PPK, CSV, shortcuts)…",
+    "privacyHide": "Skryť sumy",
+    "privacyShow": "Zobraziť sumy",
+    "privacyToggle": "Toggle amount privacy mask",
+    "dismissTip": "Dismiss tip",
+    "restoreTips": "Restore tips",
+    "noTipsTitle": "No matching tips",
+    "noTipsDescription": "Try another keyword or restore dismissed tips.",
+    "upgradeTitle": "Want to chat with Treso about your numbers?",
+    "upgradeDescription": "Right now I run 100% locally. You can optionally connect your own key (Claude, ChatGPT, Gemini, OpenRouter) or local Ollama with explicit per-purpose consent.",
+    "upgradeCta": "Configure optional AI",
+    "zeroAiFooter": "Lokálny režim (bez AI)",
+    "muteCta": "Stíšiť Treso",
+    "unmuteCta": "Unmute Treso",
+    "snapHalf": "Half height",
+    "snapFull": "Full height",
+    "privacyAmountHidden": "Suma skrytá",
+    "openHintShortcut": "Sprievodca · {{shortcut}}",
+    "footerHint": "Každá zmena sa uloží až po vašom potvrdení",
+    "pendingReviewBadge": "Na schválenie ({{count}})",
+    "pendingReviewTitle": "Položky čakajúce na vaše schválenie",
+    "pendingProposalsLabel": "Operácie a pravidlá (Treso)",
+    "pendingProposalsHint": "Transakcie, rozpočty, ciele a pravidlá",
+    "pendingDraftsLabel": "Dokumenty a návrhy AI",
+    "pendingDraftsHint": "OCR bločkov, kategórie a PDF výpisy",
+    "searchPlaceholderGlobal": "Hľadať tipy (napr. CSV, rozpočet, skratky)…",
+    "footerHintMobile": "Uloží sa až po potvrdení",
+    "pendingReviewSplitBoth": "Operácie ({{ops}}) · Dokumenty a návrhy ({{drafts}})",
+    "pendingReviewSplitOps": "Operácie ({{count}})",
+    "pendingReviewSplitDrafts": "Dokumenty a návrhy ({{count}})"
+  },
+  "confirm": {
+    "deleting": "Odstraňovanie…",
+    "archiving": "Archivácia…",
+    "revoking": "Odvolávanie…",
+    "processing": "Spracovanie…",
+    "budgetDeleteTitle": "Odstrániť rozpočet „{{name}}“?",
+    "budgetDeleteDesc": "Trvalo odstráni rozpočet a jeho upozornenia. Transakcie zostanú zachované.",
+    "budgetArchiveInstead": "Radšej archivovať",
+    "ruleDeleteTitle": "Odstrániť pravidlo kategorizácie?",
+    "ruleDeleteDesc": "Budúce transakcie už nebudú automaticky triedené pravidlom „{{name}}“.",
+    "ruleDisableInstead": "Radšej vypnúť",
+    "tagDeleteTitle": "Odstrániť štítok „{{name}}“?",
+    "tagDeleteDesc": "Štítok sa odstráni a odpojí od transakcií, samotné transakcie zostanú.",
+    "txVoidTitle": "Zneplatniť túto transakciu?",
+    "txVoidDesc": "{{label}} ({{amount}}) sa vylúči zo zostatkov a prehľadov, no zostane v histórii auditu.",
+    "txVoidAction": "Zneplatniť transakciu",
+    "accountArchiveTitle": "Archivovať účet „{{name}}“?",
+    "accountArchiveDesc": "Archivovaný účet je skrytý z aktívnych súčtov. História zostáva a účet môžete kedykoľvek obnoviť.",
+    "accountArchiveAction": "Archivovať účet",
+    "inboxRejectTitle": "Odmietnuť prichádzajúcu položku?",
+    "inboxRejectDesc": "„{{label}}“ bude označená ako odmietnutá a nebude zaúčtovaná.",
+    "inboxRejectAction": "Odmietnuť položku",
+    "projectPartDetachTitle": "Odpojiť transakciu od projektu?",
+    "projectPartDetachDesc": "„{{label}}“ zmizne z projektu, transakcia v denníku zostane nezmenená.",
+    "projectPartDeleteTitle": "Odstrániť plánovanú položku projektu?",
+    "projectPartDeleteDesc": "„{{label}}“ sa natrvalo odstráni z plánovaných nákladov projektu.",
+    "projectPartDetachAction": "Odpojiť od projektu",
+    "retirementDeleteTitle": "Odstrániť dôchodkový príspevok?",
+    "retirementDeleteDesc": "Odstrániť príspevok {{amount}} zo dňa {{day}}? Ročný limit sa ihneď prepočíta.",
+    "retirementDeleteAria": "Odstrániť príspevok zo dňa {{day}}",
+    "energyDeleteTitle": "Odstrániť záznam tankovania / nabíjania?",
+    "energyDeleteDesc": "Odstrániť záznam zo dňa {{day}} ({{amount}})? Štatistiky spotreby sa prepočítajú.",
+    "energyDeleteAria": "Odstrániť záznam energie zo dňa {{day}}",
+    "securitySessionRevokeTitle": "Odhlásiť toto zariadenie?",
+    "securitySessionRevokeDesc": "Vzdialená relácia ({{device}}) bude okamžite odhlásená.",
+    "securityCurrentSessionRevokeTitle": "Odhlásiť toto aktuálne zariadenie?",
+    "securityCurrentSessionRevokeDesc": "Ukončíte aktívnu reláciu v tomto prehliadači a vrátite sa na prihlásenie.",
+    "securityPatRevokeTitle": "Odvolať prístupový token „{{name}}“?",
+    "securityPatRevokeDesc": "Skripty a integrácie MCP s týmto tokenom okamžite stratia prístup.",
+    "securityInboxPatRevokeTitle": "Odvolať token schránky „{{name}}“?",
+    "securityInboxPatRevokeDesc": "Preposielanie s týmto tokenom prestane doručovať položky.",
+    "securityPasskeyRemoveTitle": "Odstrániť passkey „{{name}}“?",
+    "securityPasskeyRemoveDesc": "Týmto passkey sa už neprihlásite, kým ho znova nepridáte.",
+    "securityTotpDisableTitle": "Vypnúť dvojstupňové overenie (2FA)?",
+    "securityTotpDisableDesc": "Účet bude chránený len heslom alebo passkey bez 6-miestnych kódov.",
+    "methodArchiveTitle": "Archivovať platobnú metódu „{{name}}“?",
+    "methodArchiveDesc": "Pripomienky vypršania karty sa vypnú. História zostáva zachovaná.",
+    "methodArchiveLinkedWarning": "Aktívne predplatné používajúce túto metódu: {{count}} — nezabudnite ju tam aktualizovať.",
+    "methodArchiveViewSubs": "Zobraziť predplatné",
+    "methodArchiveAction": "Archivovať metódu",
+    "contractNoticeTitle": "Označiť výpoveď ako odoslanú?",
+    "contractNoticeDesc": "Overte skutočný dátum odoslania výpovede pre „{{name}}“.",
+    "contractNoticeDateLabel": "Dátum odoslania výpovede",
+    "contractNoticeAction": "Uložiť dátum odoslania",
+    "contractCancelConfirmTitle": "Potvrdiť zrušenie zmluvy?",
+    "contractCancelConfirmDesc": "Overte dátum potvrdenia pre „{{name}}“.",
+    "contractCancelConfirmDateLabel": "Dátum potvrdenia zrušenia",
+    "contractCancelConfirmAction": "Potvrdiť zrušenie"
+  }
+}

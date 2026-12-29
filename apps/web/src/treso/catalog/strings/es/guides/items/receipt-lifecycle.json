@@ -1,0 +1,55 @@
+{
+  "title": "Ciclo de recibos y facturas: captura, vínculo, garantía",
+  "badge": "Local sin IA · Archivo cifrado",
+  "summary": "Acompaña un documento desde la foto o el PDF, pasando por el tachado seguro y la revisión de campos, hasta vincularlo con un movimiento bancario y controlar su garantía.",
+  "steps": {
+    "choose_file": {
+      "title": "Sube una foto de recibo o factura PDF",
+      "body": "Adjunta una imagen JPEG, PNG, WebP nítida o un documento PDF de hasta 20 MB. Los archivos se cifran dentro de la bóveda de tu espacio."
+    },
+    "redact_scope": {
+      "title": "Elige el ámbito Mío/Nuestro y oculta zonas sensibles",
+      "body": "En imágenes, tapa terminaciones de tarjeta o direcciones personales antes de guardar y comprueba el ámbito de visibilidad."
+    },
+    "verify_fields": {
+      "title": "Revisa comercio, fecha, total y líneas de artículos",
+      "body": "Verifica el importe total y las líneas opcionales. Si la suma de líneas no coincide con el total del documento, Tresorium resalta la diferencia."
+    },
+    "link_transactions": {
+      "title": "Vincula a un movimiento existente o crea un gasto",
+      "body": "Si el movimiento bancario ya existe, enlaza el recibo en lugar de duplicar el gasto — o guárdalo simplemente como Solo archivo."
+    },
+    "warranty": {
+      "title": "Añade periodo de garantía y etiquetas",
+      "body": "En electrónica, electrodomésticos o servicios, anota los meses de garantía para tener el comprobante de compra a una búsqueda de distancia."
+    }
+  },
+  "copyBoxes": {
+    "receipt_checklist": {
+      "label": "Lista de control de documentos archivados",
+      "content": "1. Ámbito de visibilidad correcto (Mío / Nuestro)\n2. Zonas sensibles ocultas en las fotos\n3. Fecha e importe total verificados\n4. Vinculado al movimiento bancario (sin duplicado)\n5. Duración de garantía añadida en bienes duraderos"
+    }
+  },
+  "conditionalWarnings": {
+    "pdf_no_redaction": {
+      "title": "Los archivos PDF no admiten tachado de píxeles",
+      "body": "A diferencia de las fotos, los PDF se guardan íntegros. Comprueba antes de subirlo que el documento no incluya datos sensibles innecesarios."
+    },
+    "items_mismatch": {
+      "title": "La suma de líneas difiere del total del documento",
+      "body": "Revisa descuentos, fianzas o errores en las líneas del recibo para que el desglose por categorías cuadre al céntimo."
+    }
+  },
+  "caveat": "La preparación de recibos funciona por defecto al 100 % en local sin enviar archivos a ninguna IA externa salvo que actives explícitamente el consentimiento de OCR.",
+  "primaryCtaLabel": "Ir a enlaces del documento",
+  "keywords": [
+    "recibo",
+    "factura",
+    "archivo",
+    "captura",
+    "tachado",
+    "garantía",
+    "pdf",
+    "vínculo"
+  ]
+}

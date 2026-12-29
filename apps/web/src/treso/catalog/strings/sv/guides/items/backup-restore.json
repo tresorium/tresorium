@@ -1,0 +1,55 @@
+{
+  "title": "Säkerhetskopia av arbetsytan & trygg återställning",
+  "badge": "Lokalt utan AI · Förhandsgranskning först",
+  "summary": "Ladda ned ett komplett portabelt arkiv (CSV, JSON, bilagor och SHA-256-manifest) eller kör en provåterställning för att granska varje tabellantal innan några poster skrivs.",
+  "steps": {
+    "choose_archive_type": {
+      "title": "Välj rätt typ av arkiv för uppgiften",
+      "body": "Full säkerhetskopia här exporterar och återställer hela din Tresorium-arbetsyta. För redovisning (/business/accountant) exporterar månatliga företagsfakturor och sammanställningar till din redovisningskonsult, medan Nödvalv (/emergency-vault) skapar ett age-krypterat återställningspaket för närstående."
+    },
+    "download_zip_verify": {
+      "title": "Ladda ned hela ZIP-arkivet och kontrollera manifestet",
+      "body": "Klicka på Ladda ned komplett arkiv (.zip) — som standard omfattar arkivet all data du har åtkomst till i arbetsytan (omfånget Alla), oavsett aktiv flik Mitt / Vårt, tillsammans med ett SHA-256-manifest."
+    },
+    "store_offline": {
+      "title": "Förvara arkivet säkert (innehåller dekrypterade dokument)",
+      "body": "ZIP-säkerhetskopian innehåller dekrypterade kvitton och dokument, så lagra den på krypterat media. Inloggningshemligheter, egna BYOK-API-nycklar och kommersiella marknadsdata som inte får vidaredistribueras utesluts ur exporten."
+    },
+    "preview_restore": {
+      "title": "Kör alltid en förhandsgranskning av återställningen först",
+      "body": "Under Återställ längre ned väljer du din ZIP-fil och målomfång (privat / delat) och klickar på Förhandsgranska återställningsplan för att verifiera SHA-256-kontrollsumma, postantal och eventuella utelämnade kommersiella marknadsflöden innan du verkställer."
+    },
+    "reauth_commit": {
+      "title": "Bekräfta lösenord och verkställ återställningen",
+      "body": "Återställning kräver rollen Ägare i arbetsytan och ny lösenordsbekräftelse. Verkställ återställningen först när du har granskat siffrorna i förhandsgranskningen."
+    }
+  },
+  "copyBoxes": {
+    "backup_restore_checklist": {
+      "label": "Checklista för säkerhetskopia & återställning",
+      "content": "• Full säkerhetskopia (/export): komplett portabel CSV + JSON + bilagor + SHA-256-manifest\n• Bokföringspaket (/business/accountant): månatliga företagsfakturor & sammanställning För redovisning\n• Nödvalv (/emergency-vault): age-krypterat återställningspaket för betrodda familjemedlemmar\n• Kör alltid en förhandsgranskning av återställningsplanen och ha Ägarens lösenord redo för bekräftelse"
+    }
+  },
+  "conditionalWarnings": {
+    "archive_vs_packs": {
+      "title": "Full säkerhetskopia ≠ Bokföringspaket ≠ Nödvalv",
+      "body": "Använd den här vyn för kompletta portabla säkerhetskopior och återställning av arbetsytan. Använd För redovisning för överlämning till redovisningskonsult och Nödvalv för krypterad familjeåterställning. Leverantörers API-nycklar och kommersiella kursflöden utesluts medvetet."
+    },
+    "scope_all_default": {
+      "title": "Säkerhetskopian omfattar all åtkomlig data i arbetsytan",
+      "body": "Även när omfångsväljaren står på Mitt eller Vårt exporterar den fullständiga ZIP-filen alla omfång du har åtkomst till. Andra hushållsmedlemmars privata data förblir strikt isolerade."
+    }
+  },
+  "caveat": "Återställningen skriver aldrig några poster förrän du aktivt verkställer efter att ha granskat planen och bekräftat Ägarens lösenord.",
+  "primaryCtaLabel": "Gå till avsnittet Återställ",
+  "keywords": [
+    "säkerhetskopia",
+    "backup",
+    "export",
+    "återställning",
+    "zip",
+    "arkiv",
+    "sha256",
+    "manifest"
+  ]
+}

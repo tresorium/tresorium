@@ -1,0 +1,55 @@
+{
+  "title": "Werkruimteback-up & veilig herstellen",
+  "badge": "Lokaal zonder AI · Eerst proefvoorbeeld",
+  "summary": "Download een volledig draagbaar archief (CSV, JSON, bijlagen en SHA-256-manifest) of draai eerst een proefherstel om elk tabelaantal te controleren voordat er gegevens worden weggeschreven.",
+  "steps": {
+    "choose_archive_type": {
+      "title": "Kies het juiste archief voor jouw doel",
+      "body": "Met Volledige back-up hier exporteer en herstel je je hele Tresorium-werkruimte. Het Boekhoudpakket (/business/accountant) exporteert maandelijkse zakelijke facturen en overzichten voor je boekhouder, terwijl Noodkluis (/emergency-vault) een met age versleuteld herstelpakket voor naasten maakt."
+    },
+    "download_zip_verify": {
+      "title": "Download het volledige ZIP-archief en controleer het manifest",
+      "body": "Klik op Volledig archief downloaden (.zip) — standaard bevat het archief alle gegevens waartoe je toegang hebt in de werkruimte (bereik Alles), ongeacht je actieve weergave Privé / Samen, inclusief een SHA-256-manifest."
+    },
+    "store_offline": {
+      "title": "Bewaar het archief veilig (ontsleutelde documenten binnenin)",
+      "body": "De back-up-ZIP bevat ontsleutelde bonnen en documenten; bewaar het bestand dus op versleutelde opslag. Inloggeheimen, BYOK-API-sleutels van aanbieders en niet-herdistribueerbare commerciële marktdata worden niet mee geëxporteerd."
+    },
+    "preview_restore": {
+      "title": "Draai eerst een proefvoorbeeld van het herstelplan",
+      "body": "Selecteer in de sectie Herstellen hieronder je ZIP-bestand en doelbereiken (privé / gedeeld) en klik op Herstelplan bekijken om de SHA-256-controlesom, recordaantallen en eventueel weggelaten commerciële marktdata te controleren vóór uitvoering."
+    },
+    "reauth_commit": {
+      "title": "Herauthenticeer en voer het herstel uit",
+      "body": "Gegevens herstellen vereist de rol Eigenaar van de werkruimte en verse herauthenticatie met je wachtwoord. Bevestig het herstel pas nadat je de aantallen in het voorbeeld hebt gecontroleerd."
+    }
+  },
+  "copyBoxes": {
+    "backup_restore_checklist": {
+      "label": "Checklist back-up & herstellen",
+      "content": "• Volledige back-up (/export): compleet draagbaar pakket met CSV + JSON + bijlagen + SHA-256-manifest\n• Boekhoudpakket (/business/accountant): maandelijkse zakelijke facturen & overzicht voor je boekhouder\n• Noodkluis (/emergency-vault): met age versleuteld herstelpakket voor vertrouwde familieleden\n• Draai altijd eerst Herstelplan bekijken en houd je Eigenaar-wachtwoord gereed voor herauthenticatie"
+    }
+  },
+  "conditionalWarnings": {
+    "archive_vs_packs": {
+      "title": "Volledige back-up ≠ Boekhoudpakket ≠ Noodkluis",
+      "body": "Gebruik dit scherm voor volledige draagbare back-ups en werkruimteherstel. Gebruik Voor boekhouder voor aanlevering aan je boekhouder en Noodkluis voor versleuteld gezinsherstel. API-sleutels van aanbieders en commerciële marktdata worden bewust uitgesloten."
+    },
+    "scope_all_default": {
+      "title": "Back-up bevat alle toegankelijke werkruimtegegevens",
+      "body": "Zelfs wanneer je weergavekeuze op Privé of Samen staat, exporteert de volledige back-up-ZIP alle bereiken waartoe je toegang hebt. Privégegevens van andere huishoudleden blijven strikt afgeschermd."
+    }
+  },
+  "caveat": "Herstellen schrijft nooit gegevens weg voordat je het plan hebt bekeken, expliciet bevestigt en herauthenticatie met het Eigenaar-wachtwoord afrondt.",
+  "primaryCtaLabel": "Naar sectie Herstellen",
+  "keywords": [
+    "back-up",
+    "exporteren",
+    "herstellen",
+    "zip",
+    "archief",
+    "sha256",
+    "manifest",
+    "herstel"
+  ]
+}

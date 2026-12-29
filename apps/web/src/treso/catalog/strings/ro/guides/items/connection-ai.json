@@ -1,0 +1,40 @@
+{
+  "title": "AI opțional (Cheie BYOK proprie sau Ollama local)",
+  "badge": "Oprit implicit · Consimțăminte opționale",
+  "summary": "Întregul Tresorium, comenzile locale Treso și ghidurile funcționează fără AI. Dacă vrei analiză conversațională sau OCR pentru bonuri, conectează propria cheie cloud sau Ollama local.",
+  "steps": {
+    "choose_mode": {
+      "title": "Alege cheia BYOK în cloud sau Ollama local",
+      "body": "Decide între propria cheie API (Claude, OpenAI, Gemini, OpenRouter) sau un server Ollama local configurat de operator."
+    },
+    "save_provider": {
+      "title": "Salvează configurația în „AI și consimțământ”",
+      "body": "Sigilează cheia API în seiful spațiului de lucru sau selectează Ollama local și verifică gazda destinatară activă."
+    },
+    "enable_consents": {
+      "title": "Activează doar consimțămintele dorite",
+      "body": "Comută independent chatul Treso, OCR pentru bonuri și sugestiile de categorii — poți reveni oricând cu un clic la modul strict local."
+    }
+  },
+  "copyBoxes": {
+    "ai_checklist": {
+      "label": "Garanții de confidențialitate AI",
+      "content": "• Conversațiile de chat există strict în memoria browserului\n• Numerele de card (PAN), CVV și PIN sunt blocate la ambele capete\n• Instrumentele AI nu modifică niciodată registrul fără confirmarea ta explicită"
+    }
+  },
+  "externalLinks": {
+    "signup": "Deschide consola furnizorului AI (Anthropic)"
+  },
+  "caveat": "Chiar și cu AI activat, fiecare acțiune de scriere trece printr-un card de previzualizare a propunerii cu diferențe exacte și necesită confirmarea ta explicită.",
+  "primaryCtaLabel": "Deschide setările AI și consimțământ",
+  "keywords": [
+    "ai",
+    "byok",
+    "ollama",
+    "claude",
+    "openai",
+    "gemini",
+    "consimțământ",
+    "chat"
+  ]
+}

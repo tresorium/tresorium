@@ -1,0 +1,187 @@
+{
+  "dataHealth": {
+    "title": "Datenqualität",
+    "description": "Lückenlose Kontoauszüge, abgeglichene Salden, Importkonflikte, unvollständige Dokumente, Umbuchungspaare, Lots und Kursaktualität.",
+    "emptyTitle": "Keine Probleme bei der Datenqualität",
+    "emptyDescription": "Alle geprüften Konten, Auszüge, Dokumente und Marktdaten wirken für den gewählten Zeitraum konsistent.",
+    "issueCount": "{{count}} Punkt(e) zu prüfen",
+    "loadingTitle": "Datenqualität wird geprüft",
+    "loadingDescription": "Auszugsabdeckung, Salden, Importe, Dokumente und Marktdaten werden ausgewertet.",
+    "errorTitle": "Datenqualität konnte nicht geladen werden",
+    "errorDescription": "Prüfe deine Verbindung und aktualisiere die Diagnose.",
+    "disabledTitle": "Modul „Datenqualität“ ist aus",
+    "disabledDescription": "Aktiviere „Datenqualität“ in der Bereichs-Einrichtung, um Auszugslücken, Saldenabgleich und Bewertungsdaten zu überwachen.",
+    "enableModuleAction": "Einrichtung öffnen",
+    "refresh": "Aktualisieren",
+    "openFullView": "Datenqualität öffnen",
+    "noScoreNote": "Nur konkrete Diagnosen – keine intransparente Punktzahl.",
+    "period": {
+      "from": "Von",
+      "to": "Bis (exkl.)",
+      "range": "{{from}} bis {{to}}"
+    },
+    "summary": {
+      "coverageStatus": "Auszugsabdeckung",
+      "continuityDate": "Lückenlos seit",
+      "statementContinuity": "Auszüge lückenlos seit {{day}}",
+      "continuityUnknown": "Noch nicht ermittelt",
+      "affectedReports": "Betroffene Berichte",
+      "noAffectedReports": "Keine",
+      "openIssues": "Offene Hinweise",
+      "asOf": "Geprüft am {{day}}"
+    },
+    "coverageStatus": {
+      "complete": "Vollständig",
+      "gapped": "Lücken erkannt",
+      "unknown": "Unbekannt"
+    },
+    "openingState": {
+      "known": "Eröffnungssaldo bekannt",
+      "unknown": "Eröffnungssaldo unbekannt"
+    },
+    "categories": {
+      "all": "Alle",
+      "statements": "Auszüge",
+      "balances": "Salden",
+      "imports": "Importe",
+      "documents": "Dokumente",
+      "transfers": "Umbuchungen",
+      "lots": "Lots & Einstand",
+      "market": "Markt & Kurse",
+      "modules": "Module"
+    },
+    "severity": {
+      "error": "Handlungsbedarf",
+      "warning": "Warnung",
+      "info": "Hinweis"
+    },
+    "reports": {
+      "accounts": "Konten",
+      "cashflow": "Cashflow",
+      "budgets": "Budgets",
+      "documents": "Dokumente",
+      "net_worth": "Nettovermögen",
+      "tax_pit38": "PIT-38"
+    },
+    "table": {
+      "coverageTitle": "Auszugsabdeckung je Konto",
+      "coverageDescription": "Bestätigte Auszugszeiträume werden automatisch zusammengeführt. Rückgängig gemachte Stapel sind ausgenommen.",
+      "noAccounts": "Keine aktiven Konten in dieser Ansicht.",
+      "account": "Konto",
+      "status": "Abdeckung",
+      "opening": "Eröffnungssaldo",
+      "ranges": "Bestätigte Zeiträume",
+      "gaps": "Lücken",
+      "completeSince": "Lückenlos seit",
+      "actions": "Aktion",
+      "noRanges": "Nicht angegeben",
+      "noGaps": "Keine",
+      "importAction": "Auszug importieren",
+      "accountAction": "Konto öffnen",
+      "issuesTitle": "Konkrete Befunde",
+      "issuesDescription": "Jeder Befund führt direkt zur passenden Ansicht zur Behebung.",
+      "finding": "Befund",
+      "periodCol": "Zeitraum",
+      "reportsCol": "Betroffene Berichte",
+      "fixAction": "Prüfen & lösen",
+      "openSettings": "Moduleinstellungen",
+      "marketGapsGroupTitle": "{{count}} fehlende Marktbewertungen",
+      "marketGapsGroupDesc": "Fehlende Kurse gruppiert, damit kritische Buchungsfehler oben bleiben.",
+      "expandGroup": "Liste öffnen",
+      "collapseGroup": "Einklappen",
+      "fixValuations": "Bewertungen pflegen"
+    },
+    "issues": {
+      "STATEMENT_GAP": {
+        "title": "Fehlender Auszugszeitraum",
+        "detail": "Lücke zwischen bestätigten Auszügen ({{from}} bis {{to}}) für Konto in {{currency}}."
+      },
+      "STATEMENT_COVERAGE_UNKNOWN": {
+        "title": "Auszugszeitraum nicht bestätigt",
+        "detail": "Das Konto hat Buchungen ohne bestätigten Auszugszeitraum. Lücken werden nie aus Buchungspausen geraten."
+      },
+      "BALANCE_UNRECONCILED": {
+        "title": "Endsaldo weicht vom Auszug ab",
+        "detail": "Zum {{asOfDay}} weicht der Journalsaldo vom bestätigten Tagesendsaldo des Auszugs ab (Differenz {{delta}} {{currency}})."
+      },
+      "OPENING_BALANCE_UNKNOWN": {
+        "title": "Eröffnungssaldo unbekannt",
+        "detail": "Lege einen bekannten Eröffnungssaldo fest (ab {{day}}), damit laufende Salden und Nettovermögen prüfbar sind."
+      },
+      "IMPORT_PARTIAL_ROLLBACK": {
+        "title": "Teilweise rückgängig gemachter Import",
+        "detail": "Stapel hatte {{reversedCount}} rückgängig gemachte und {{blockedCount}} gesperrte Einträge; die Auszugsabdeckung wurde ungültig."
+      },
+      "IMPORT_CONFLICT": {
+        "title": "Ungelöster Importkonflikt",
+        "detail": "{{count}} widersprüchliche Zeile(n) beim Importabgleich erkannt."
+      },
+      "IMPORT_CONFIRMATION_CONFLICT": {
+        "title": "Widersprüchliche Buchungsbestätigungen",
+        "detail": "Buchung hat {{count}} widersprüchliche Bestätigungseinträge aus {{sources}} Quelle(n)."
+      },
+      "DOCUMENT_INCOMPLETE": {
+        "title": "Unvollständiges oder unverknüpftes Dokument",
+        "detail": "Dokument ({{docType}}) fehlen Pflicht-Metadaten oder eine verknüpfte Buchung."
+      },
+      "TRANSFER_PROPOSAL_PENDING": {
+        "title": "Offener Umbuchungsvorschlag",
+        "detail": "Prüfe und bestätige oder lehne das vorgeschlagene interne Umbuchungspaar ab."
+      },
+      "TRANSFER_PAIR_INCONSISTENT": {
+        "title": "Inkonsistentes Umbuchungspaar",
+        "detail": "Verknüpfte Umbuchungsseiten weisen eine Unstimmigkeit auf ({{reason}})."
+      },
+      "LOT_FX_PENDING": {
+        "title": "Ausstehender FX-Kurs für Steuer-Lot",
+        "detail": "Fehlender offizieller Wechselkurs für {{symbol}} ({{currency}}) blockiert vollständige Steuer- und Einstandswerte."
+      },
+      "COST_BASIS_GAP": {
+        "title": "Fehlende Anschaffungskosten",
+        "detail": "Anschaffungshistorie oder Einstandskurs für {{symbol}} ist unvollständig ({{reason}})."
+      },
+      "MARKET_GAP": {
+        "title": "Fehlender Markt- oder FX-Kurs",
+        "detail": "Kurslücke gemeldet von {{source}} ({{status}}) für {{instrument}}."
+      },
+      "BYOK_MARKET_GAP": {
+        "title": "Fehlender BYOK-Marktkurs",
+        "detail": "BYOK-Kursanbieter {{source}} meldete {{status}} für {{instrument}}."
+      },
+      "VALUATION_STALE": {
+        "title": "Veraltete Bewertung ggü. Handelstag",
+        "detail": "Letzte Bewertung ({{lastDay}}) liegt vor dem erwarteten Handelstag ({{expectedDay}})."
+      },
+      "VALUATION_GAP": {
+        "title": "Bewertungslücke im Nettovermögen",
+        "detail": "Fehlende {{gapKind}}-Bewertung für {{instrument}} ({{daysAffected}} Tag(e))."
+      },
+      "SOURCE_MODULE_DISABLED": {
+        "title": "Weitere Hinweise in deaktiviertem Modul",
+        "detail": "Aktiviere das Modul in den Bereichseinstellungen, um Befunde dieser Quelle zu prüfen und zu lösen."
+      }
+    },
+    "inline": {
+      "cleanTitle": "Datenqualität vollständig",
+      "cleanContinuity": "Lückenlos seit {{day}}",
+      "issuesTitle": "{{count}} Hinweis(e) zur Datenqualität",
+      "unknownCoverage": "Auszugsabdeckung noch nicht bestätigt",
+      "firstAction": "Top-Problem lösen"
+    },
+    "statementPeriod": {
+      "toggleLabel": "Auszugszeitraum bestätigen",
+      "toggleHint": "Nur bestätigte Zeiträume werden für Lückenprüfung und Endsaldoabgleich genutzt. CSV-Dateien bestätigen Daten nie automatisch.",
+      "suggestedBadge": "Aus Auszugskopf vorgeschlagen",
+      "fromDayLabel": "Auszug Startdatum",
+      "toDayLabel": "Auszug Enddatum",
+      "closingBalanceLabel": "Endsaldo des Auszugs (optional)",
+      "closingBalancePlaceholder": "z. B. 1250.00",
+      "confirmedSummary": "Bestätigte Auszugsabdeckung: {{fromDay}} – {{toDay}}"
+    },
+    "topAction": {
+      "badge": "Prioritäre Korrektur"
+    },
+    "emptyFilteredTitle": "No issues in this category",
+    "emptyFilteredDescription": "Switch back to all categories to review the remaining items."
+  }
+}

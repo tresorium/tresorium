@@ -1,0 +1,255 @@
+{
+  "export-backup-guide": {
+    "title": "Sao lưu toàn bộ két dữ liệu di động bất cứ lúc nào",
+    "body": "Xuất trọn bộ sổ cái, chứng từ và lược đồ OpenAPI về máy mà không lo lệ thuộc nền tảng. Hãy cất giữ một bản sao ngoại tuyến cùng bộ khôi phục của bạn.",
+    "actionLabel": "Hướng dẫn sao lưu & khôi phục",
+    "keywords": [
+      "xuất dữ liệu",
+      "sao lưu",
+      "lưu trữ",
+      "openapi",
+      "zip",
+      "bản sao"
+    ]
+  },
+  "connections-test-failed-help": {
+    "title": "Kiểm tra kết nối thất bại — rà lại gói dịch vụ & khóa API",
+    "body": "Phần lớn lỗi đến từ việc chọn nhầm gói (vd. CoinGecko Demo so với Pro) hoặc dính khoảng trắng thừa khi dán khóa. Mở hướng dẫn thiết lập ngay trên thẻ nhà cung cấp.",
+    "actionLabel": "Hướng dẫn Enable Banking",
+    "keywords": [
+      "lỗi",
+      "kiểm tra",
+      "kết nối",
+      "api",
+      "khóa",
+      "coingecko",
+      "twelvedata"
+    ]
+  },
+  "security-passkeys-2fa": {
+    "title": "Passkeys, 2FA, phiên đăng nhập & mã PAT tối thiểu quyền",
+    "body": "Thêm Passkeys hoặc ứng dụng xác thực TOTP 2FA, rà soát các phiên đang hoạt động và giới hạn quyền Personal Access Token (PAT) đúng với tính năng cần dùng.",
+    "actionLabel": "Hướng dẫn bí danh & Hộp thư đến",
+    "keywords": [
+      "bảo mật",
+      "passkey",
+      "2fa",
+      "totp",
+      "phiên đăng nhập",
+      "pat",
+      "token",
+      "bí danh"
+    ]
+  },
+  "security-2fa-off-help": {
+    "title": "Bật 2FA (TOTP) hoặc đăng ký Passkeys",
+    "body": "Tài khoản của bạn hiện chỉ bảo vệ bằng mật khẩu. Bổ sung yếu tố xác thực thứ hai hoặc Passkeys sẽ tăng cường đáng kể độ an toàn cho két tài chính của bạn.",
+    "keywords": [
+      "2fa",
+      "totp",
+      "passkey",
+      "mật khẩu",
+      "bảo mật"
+    ]
+  },
+  "emergency-age-bundle": {
+    "title": "Bộ khôi phục .zip.age mã hóa ngoại tuyến cho người thân",
+    "body": "Chuẩn bị bản đồ tài khoản, hợp đồng bảo hiểm và đầu mối liên hệ được mã hóa bằng khóa công khai age của người nhận — giải mã hoàn toàn ngoại tuyến mà không cần máy chủ.",
+    "actionLabel": "Hướng dẫn khôi phục bằng age",
+    "keywords": [
+      "khẩn cấp",
+      "kho dự phòng",
+      "age",
+      "khôi phục",
+      "người thân",
+      "ngoại tuyến"
+    ]
+  },
+  "emergency-no-secrets-rule": {
+    "title": "Không lưu mật khẩu, PIN hay cụm từ ví vào Kho dự phòng khẩn cấp",
+    "body": "Tuyệt đối không lưu khóa riêng age, mật khẩu ngân hàng hay cụm từ khôi phục 12/24 từ tại đây — chỉ ghi chú nơi chúng được cất giữ an toàn.",
+    "actionLabel": "Đi tới gói khẩn cấp",
+    "keywords": [
+      "khẩn cấp",
+      "bí mật",
+      "cụm từ khôi phục",
+      "mật khẩu",
+      "khóa riêng",
+      "bảo mật"
+    ]
+  },
+  "emergency-review-due-help": {
+    "title": "Đã đến lúc rà soát định kỳ Kho dự phòng khẩn cấp",
+    "body": "Đã khá lâu kể từ lần kiểm tra gần nhất. Hãy cập nhật danh sách tổ chức tài chính, người nhận khóa age và diễn tập nhanh giải mã ngoại tuyến.",
+    "actionLabel": "Hướng dẫn giải mã ngoại tuyến",
+    "keywords": [
+      "rà soát",
+      "khẩn cấp",
+      "kho dự phòng",
+      "diễn tập",
+      "age"
+    ]
+  },
+  "data-health-fix-priority": {
+    "title": "Nên sửa gì trước trong Sức khỏe dữ liệu",
+    "body": "Hãy ưu tiên các mục đỏ gồm thiếu sao kê, thiếu số dư đầu kỳ và xung đột nhập liệu — chúng ảnh hưởng trực tiếp tới số dư và báo cáo thuế. Khoảng trống báo giá thị trường được tách nhóm riêng bên dưới để không che khuất lỗi sổ cái cốt lõi.",
+    "actionLabel": "Đi tới danh sách vấn đề",
+    "keywords": [
+      "sức khỏe dữ liệu",
+      "khoảng trống",
+      "sao kê",
+      "số dư đầu kỳ",
+      "xung đột"
+    ]
+  },
+  "data-health-critical-signal": {
+    "title": "Các lỗi toàn vẹn nghiêm trọng ảnh hưởng độ đầy đủ báo cáo",
+    "body": "Nhấn liên kết Sửa trực tiếp trên từng mục nghiêm trọng để vá khoảng trống sao kê hoặc đối chiếu số dư trước khi dựa vào tổng số thuế năm hay tài sản ròng.",
+    "actionLabel": "Rà soát các lỗi ưu tiên",
+    "keywords": [
+      "sức khỏe dữ liệu",
+      "nghiêm trọng",
+      "lỗi",
+      "khắc phục"
+    ]
+  },
+  "ai-settings-byok-local": {
+    "title": "AI tự chọn 100%: đám mây BYOK hoặc Ollama cục bộ",
+    "body": "Tresorium luôn chạy hoàn toàn nội bộ cho đến khi bạn chọn nhà cung cấp và cấp chấp thuận theo từng tính năng. Khóa API đám mây được mã hóa trong két không gian làm việc và bạn có thể thu hồi mọi chấp thuận chỉ bằng một nhấp chuột.",
+    "actionLabel": "Hướng dẫn thiết lập AI",
+    "keywords": [
+      "ai",
+      "cài đặt",
+      "byok",
+      "ollama",
+      "chấp thuận",
+      "riêng tư"
+    ]
+  },
+  "ai-settings-local-unavailable-signal": {
+    "title": "Động cơ AI cục bộ hiện không kết nối được trên máy chủ này",
+    "body": "Tresorium không bao giờ tự động chuyển âm thầm sang API đám mây. Hãy chuyển sang nhà cung cấp BYOK đám mây hoặc nhờ quản trị viên máy chủ cấu hình điểm cuối Ollama cục bộ.",
+    "keywords": [
+      "ollama",
+      "cục bộ",
+      "không khả dụng",
+      "cài đặt ai"
+    ]
+  },
+  "assistant-proposals-workflow": {
+    "title": "Công cụ chỉ đọc, đề xuất trực tiếp & phiên trò chuyện tạm thời",
+    "body": "Mọi con số đều đến từ công cụ chỉ đọc xác định theo đúng phạm vi đang xem. Lịch sử trò chuyện chỉ nằm trong bộ nhớ trình duyệt, còn các đề xuất giao dịch, ngân sách, quy tắc hay mục tiêu sẽ chờ phía dưới để bạn kiểm tra và xác nhận chỉ bằng một cú nhấp.",
+    "actionLabel": "Đi tới danh sách đề xuất",
+    "keywords": [
+      "trợ lý",
+      "treso",
+      "đề xuất",
+      "kỹ năng",
+      "trò chuyện",
+      "mcp"
+    ]
+  },
+  "assistant-disabled-mode-a-signal": {
+    "title": "Dùng Treso nội bộ mà không cần bật AI",
+    "body": "Mở ngăn Treso bất cứ lúc nào để xem nhanh báo cáo chi tiêu/ngân sách, thêm giao dịch, đính kèm biên lai cục bộ và đọc hướng dẫn theo ngữ cảnh hoàn toàn không gọi AI.",
+    "actionLabel": "Hướng dẫn thiết lập AI",
+    "keywords": [
+      "trợ lý",
+      "cục bộ",
+      "không dùng ai",
+      "treso"
+    ]
+  },
+  "suggestions-vs-assistant-queue": {
+    "title": "Bản nháp AI tài liệu & danh mục so với đề xuất Treso",
+    "body": "Hàng đợi này gom các bản nháp AI tùy chọn cho OCR biên lai, giao dịch chưa phân loại và xem trước sao kê PDF — các quy tắc xác định luôn chạy trước. Đề xuất thao tác từ trò chuyện hoặc lệnh nhanh nằm tại /assistant.",
+    "actionLabel": "Mở thao tác Treso",
+    "keywords": [
+      "gợi ý",
+      "bản nháp",
+      "ocr",
+      "danh mục",
+      "hàng đợi",
+      "phê duyệt"
+    ]
+  },
+  "suggestions-pending-signal": {
+    "title": "Có bản nháp AI đang chờ bạn phê duyệt",
+    "body": "Chỉnh sửa trực tiếp nhà cung cấp, số tiền hoặc danh mục trước khi duyệt. Không có thay đổi nào ghi vào sổ cái hay chứng từ cho đến khi bạn nhấn Duyệt & lưu.",
+    "actionLabel": "Kiểm tra bản nháp",
+    "keywords": [
+      "gợi ý",
+      "chờ duyệt",
+      "kiểm tra",
+      "phê duyệt"
+    ]
+  },
+  "export-restore-verify": {
+    "title": "Luôn xem trước kế hoạch khôi phục trước khi ghi dữ liệu",
+    "body": "Chọn tệp sao lưu ZIP và phạm vi đích để tạo bản xem trước khôi phục chỉ đọc kèm mã băm SHA-256 và số bản ghi từng bảng. Bước ghi dữ liệu yêu cầu xác thực lại mật khẩu của Chủ sở hữu.",
+    "actionLabel": "Hướng dẫn sao lưu & khôi phục",
+    "keywords": [
+      "xuất dữ liệu",
+      "khôi phục",
+      "xem trước",
+      "mã băm",
+      "xác thực lại"
+    ]
+  },
+  "export-scope-warning-signal": {
+    "title": "Sao lưu toàn bộ sẽ xuất mọi phạm vi bạn có quyền truy cập",
+    "body": "Ngay cả khi góc nhìn hiện tại đang lọc theo Của tôi hay Chung, tệp ZIP sao lưu di động vẫn bao gồm toàn bộ dữ liệu bạn được phép xem trong không gian làm việc này.",
+    "actionLabel": "Hướng dẫn sao lưu & khôi phục",
+    "keywords": [
+      "xuất dữ liệu",
+      "phạm vi",
+      "tất cả",
+      "sao lưu",
+      "riêng tư"
+    ]
+  },
+  "onboarding-step-1-locale": {
+    "title": "Bước 1: Ngôn ngữ, quốc gia & đồng tiền cơ sở",
+    "body": "Chọn ngôn ngữ giao diện, quốc gia (quyết định gói quốc gia được kích hoạt), múi giờ và đồng tiền cơ sở của không gian làm việc. Bạn có thể quay lại màn hình này bất cứ lúc nào.",
+    "keywords": [
+      "thiết lập",
+      "ngôn ngữ",
+      "quốc gia",
+      "tiền tệ",
+      "múi giờ"
+    ]
+  },
+  "onboarding-step-2-goals": {
+    "title": "Bước 2: Chọn mục tiêu cuộc sống hoặc gói cấu hình gọn nhẹ",
+    "body": "Bắt đầu với chế độ Đơn giản hoặc Tiêu chuẩn để thanh điều hướng luôn thoáng gọn — chỉ bật những tính năng bạn thực sự dùng hôm nay.",
+    "keywords": [
+      "thiết lập",
+      "cấu hình mẫu",
+      "mục tiêu",
+      "đơn giản",
+      "tiêu chuẩn"
+    ]
+  },
+  "onboarding-step-3-modules": {
+    "title": "Bước 3: Bật tắt mô-đun tùy chọn an toàn",
+    "body": "Bật một mô-đun sẽ hiển thị thêm màn hình và tiện ích tương ứng; tắt đi chỉ ẩn gọn giao diện mà không bao giờ xóa dữ liệu lịch sử của bạn.",
+    "keywords": [
+      "thiết lập",
+      "mô-đun",
+      "cấu hình",
+      "bật",
+      "tắt"
+    ]
+  },
+  "onboarding-step-4-appearance": {
+    "title": "Bước 4: Giao diện, bố cục & bộ quy tắc mẫu tùy chọn",
+    "body": "Xem trước trực tiếp chế độ sáng/tối và thanh điều hướng bên trái hay phía trên trước khi lưu. Bạn cũng có thể áp dụng bộ quy tắc danh mục khởi đầu để tự động phân loại ngay từ ngày đầu.",
+    "keywords": [
+      "thiết lập",
+      "giao diện",
+      "hiển thị",
+      "bố cục",
+      "bộ quy tắc"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "title": "Argent de poche familial et bocaux enfants",
+  "badge": "Géré par les parents · Sans compte enfant",
+  "summary": "Configurez un argent de poche récurrent, une répartition en bocaux (dépenser, épargner, donner) et un suivi transparent sans créer d'identifiants de connexion pour les enfants.",
+  "steps": {
+    "create_program": {
+      "title": "Créez un programme d'argent de poche",
+      "body": "Indiquez le prénom de l'enfant, la devise et le périmètre. Les responsables gèrent le suivi ensemble dans une vue claire."
+    },
+    "cadence_amount": {
+      "title": "Définissez la fréquence et le montant régulier",
+      "body": "Choisissez des versements hebdomadaires ou mensuels et un montant fixe pour rendre l'apprentissage prévisible."
+    },
+    "jar_split": {
+      "title": "Configurez les pourcentages des bocaux (total 100 %)",
+      "body": "Répartissez chaque versement entre plusieurs bocaux : dépenses, objectif d'épargne et partage. Le total doit atteindre exactement 100 %."
+    },
+    "record_entry": {
+      "title": "Enregistrez versements, achats ou transferts",
+      "body": "Chaque versement, achat ou transfert entre bocaux est consigné dans l'onglet Historique avec une trace limpide."
+    },
+    "guardians": {
+      "title": "Vérifiez les permissions des responsables",
+      "body": "Ouvrez l'onglet Responsables pour contrôler quels membres du foyer peuvent saisir des mouvements ou consulter seulement."
+    }
+  },
+  "copyBoxes": {
+    "jar_split_template": {
+      "label": "Répartition classique en 3 bocaux (60 / 30 / 10)",
+      "hint": "Une base simple pour débuter — ajustez les proportions selon l'âge de votre enfant.",
+      "content": "Bocal Dépenses : 60 %\nÉpargne / grand objectif : 30 %\nPartage / cadeaux : 10 %"
+    }
+  },
+  "conditionalWarnings": {
+    "guardian_managed_only": {
+      "title": "Géré uniquement par les responsables",
+      "body": "Les enfants ne disposent ni d'identifiants séparés ni d'accès aux comptes des adultes — consultez les bocaux ensemble sur l'appareil d'un parent."
+    }
+  },
+  "caveat": "Les bocaux d'argent de poche constituent un registre familial dédié et ne modifient jamais le solde réel de vos comptes bancaires sans opération distincte.",
+  "primaryCtaLabel": "Aller aux bocaux d'argent de poche",
+  "keywords": [
+    "argent de poche",
+    "bocaux",
+    "enfants",
+    "famille",
+    "responsables",
+    "historique",
+    "répartition"
+  ]
+}

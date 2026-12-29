@@ -1,0 +1,320 @@
+{
+  "capture": {
+    "title": "Captură foto și preluare sigură a documentelor",
+    "subtitle": "Fotografiază un bon sau încarcă JPEG, PNG, WebP ori PDF (maxim 20 MiB). Imaginile sunt orientate automat și recodate în WebP cu metadatele EXIF, GPS și ale camerei eliminate.",
+    "badgeExifStrip": "EXIF și GPS eliminate",
+    "badgeMaxSize": "Max 20 MiB · 30 MP",
+    "disabledTitle": "Modulul Bonuri și facturi este dezactivat",
+    "disabledDescription": "Activează modulul Bonuri și facturi în Configurare spațiu pentru a captura sau încărca bonuri și facturi.",
+    "enableModuleAction": "Deschide configurarea spațiului",
+    "privacyWarning": {
+      "title": "Verifică datele sensibile înainte de încărcare (fără OCR sau AI automat)",
+      "body": "Fără OCR, Tresorium nu poate garanta detectarea numerelor de card (PAN), a codurilor CVV/CVC sau a altor texte sensibile din pixelii imaginii sau din PDF-urile scanate. Acoperă cu negru zonele sensibile mai jos sau elimină fișierul înainte de încărcare.",
+      "noAutoAi": "AI nu este activat niciodată automat pentru scanarea sau inspectarea documentelor fără consimțământul tău explicit."
+    },
+    "stage": {
+      "title": "Capturează sau alege un fișier",
+      "description": "Atașament JPEG, PNG, WebP cu un singur cadru sau PDF neîncrezut. Fișierele SVG, WebP/APNG animate și extensiile falsificate sunt blocate.",
+      "emptyTitle": "Niciun fișier selectat",
+      "emptyHint": "Folosește camera din spate sau alege un fișier JPEG, PNG, WebP ori PDF de până la 20 MiB. Desenează casete negre de cenzurare peste zonele sensibile ale imaginilor înainte de încărcare.",
+      "ephemeralMemoryNote": "Previzualizările trăiesc strict în memoria RAM efemeră și sunt șterse imediat la renunțare, încărcare, închidere, schimbarea spațiului, deconectare sau mod offline."
+    },
+    "actions": {
+      "takePhoto": "Fă o fotografie",
+      "chooseFile": "Alege fișier",
+      "discard": "Renunță la fișier",
+      "verifyAndUpload": "Curăță și verifică fișierul",
+      "verifying": "Se curăță…",
+      "verifyAndUploadPrivate": "Încarcă ca Privat",
+      "verifyAndUploadShared": "Încarcă ca Partajat"
+    },
+    "redaction": {
+      "hint": "Trage peste imaginea de mai jos pentru a acoperi permanent cu casete negre numerele de card, adresele sau datele personale înainte de încărcare.",
+      "canvasAria": "Pânză de cenzurare a imaginii înainte de încărcare",
+      "countBadge": "{{count}} cenzurare/cenzurări",
+      "undo": "Anulează",
+      "clear": "Șterge tot"
+    },
+    "pdf": {
+      "untrustedNotice": "Atașament neîncrezut doar pentru descărcare: Tresorium nu afișează niciodată PDF-uri în pagină, nu execută scripturi PDF și nu parsează PDF-uri ca extrase bancare. Renunță la fișier dacă conține numere sensibile de card."
+    },
+    "metadata": {
+      "title": "Detalii document",
+      "description": "Alege tipul documentului și metadatele opționale de factură/chitanță. Secretele de card sunt blocate strict.",
+      "docTypeLabel": "Tip document",
+      "scopeLabel": "Domeniu",
+      "notesLabel": "Note (opțional)",
+      "notesPlaceholder": "Descriere scurtă (nu introduce niciodată numere complete de card sau CVV)"
+    },
+    "docTypes": {
+      "receipt": "Bon (gospodărie)",
+      "invoice": "Factură (B2B / VAT)",
+      "bill": "Factură utilități"
+    },
+    "scopes": {
+      "shared": "Partajat (gospodărie)",
+      "private": "Privat (al meu)",
+      "privateHint": "Vizibil doar pentru tine",
+      "sharedHint": "Vizibil pentru gospodărie"
+    },
+    "b2b": {
+      "heading": "Câmpuri B2B / VAT opționale",
+      "hint": "Stocate în coloane opționale; rămân goale pentru bonurile gospodăriei.",
+      "taxIdLabel": "Cod fiscal contraparte (NIP / VAT)",
+      "taxIdPlaceholder": "ex. RO12345678",
+      "netLabel": "Sumă netă ({{currency}})",
+      "vatLabel": "Sumă VAT ({{currency}})",
+      "vatRateLabel": "Cotă VAT (%)"
+    },
+    "result": {
+      "title": "Document curățat și verificat",
+      "mime": "MIME rezultat",
+      "size": "Dimensiune curățată",
+      "dimensions": "Dimensiuni orientate",
+      "exif": "Metadate",
+      "exifStrippedYes": "EXIF / GPS / ICC eliminate",
+      "pdfUntrusted": "PDF neîncrezut (doar descărcare)",
+      "sha256": "SHA-256",
+      "memoryCleared": "Previzualizarea originală și bufferul fișierului au fost șterse din memoria browserului.",
+      "openDetails": "Deschide detaliile bonului"
+    },
+    "errors": {
+      "noFile": "Selectează sau capturează mai întâi un fișier.",
+      "empty": "Fișierul selectat este gol.",
+      "tooLarge": "Fișierul depășește limita maximă de 20 MiB.",
+      "unsupportedType": "Tip de fișier neacceptat. Sunt permise doar JPEG, PNG, WebP cu un singur cadru și PDF (SVG și GIF sunt blocate).",
+      "spoofedType": "Extensia sau tipul MIME al fișierului nu corespunde semnăturii binare reale.",
+      "animatedNotAllowed": "Imaginile PNG animate (APNG) și WebP animate nu sunt permise. Încarcă o imagine cu un singur cadru.",
+      "pixelLimitExceeded": "Imaginea depășește limita de siguranță de 30 megapixeli (30 MP).",
+      "decodeTimeout": "Decodarea imaginii a depășit limita de timp de siguranță.",
+      "decodeFailed": "Imaginea nu a putut fi decodată în siguranță și ar putea fi coruptă.",
+      "invalidPdf": "Fișierul PDF pare malformat sau trunchiat.",
+      "cardSecretForbidden": "Numerele complete de card (PAN), CVV/CVC și PIN sunt strict interzise în numele fișierelor, codurile fiscale și note.",
+      "invalidB2bAmount": "Introdu o sumă monetară validă compatibilă cu precizia monedei.",
+      "invalidVatRate": "Introdu o cotă VAT validă între 0 și 100% (până la 2 zecimale).",
+      "moduleDisabled": "Activează mai întâi modulul Bonuri și facturi în Configurare spațiu.",
+      "forbidden": "Rolul sau jetonul tău nu are permisiunea de a încărca bonuri (necesită write:receipts).",
+      "generic": "Verificarea documentului a eșuat. Încearcă din nou."
+    },
+    "privacyShortNote": "Procesat local pe serverul tău; metadatele EXIF/GPS sunt eliminate."
+  },
+  "receipt": {
+    "untitled": "Document fără titlu",
+    "subtitle": "Asociază acest bon sau această factură cu tranzacții înregistrate, editează alocările N:M și împarte pozițiile pe categorii fără a redebita soldurile conturilor.",
+    "backToCapture": "Înapoi la captură",
+    "readOnlyBadge": "Doar-citire",
+    "moduleDisabledReadonly": "Modulul Bonuri și facturi este dezactivat momentan. Poți inspecta și descărca documentele existente, dar editarea este blocată.",
+    "errorTitle": "Nu s-a putut încărca documentul",
+    "errorDescription": "Acest document a fost poate șters sau aparține unui domeniu la care nu ai acces.",
+    "actions": {
+      "download": "Descarcă fișierul verificat",
+      "downloading": "Se verifică și se descarcă…",
+      "saveMetadata": "Salvează metadatele",
+      "runAiOcr": "Generează schiță OCR AI",
+      "runningAiOcr": "Se creează schița AI…",
+      "viewSuggestions": "Sugestii AI",
+      "openAiSettings": "Deschide AI și consimțământ"
+    },
+    "metadata": {
+      "title": "Metadate și garanții",
+      "description": "Editează comerciantul, data, totalul, garanțiile și notele. Indexul de căutare full-text se actualizează imediat la salvare.",
+      "vendorLabel": "Comerciant / Furnizor",
+      "vendorPlaceholder": "ex. Supermarket, Magazin electronice",
+      "dateLabel": "Data documentului",
+      "totalLabel": "Total document",
+      "currencyLabel": "Monedă",
+      "warrantyHeading": "Date de garanție comercială și legală",
+      "warrantyUntilLabel": "Garanție producător până la",
+      "statutoryWarrantyLabel": "Garanție legală până la"
+    },
+    "matching": {
+      "title": "Asociere și legături cu tranzacții",
+      "description": "Candidații se potrivesc după suma și moneda exactă, ordonați după apropierea datei. Nimic nu este legat până nu confirmi explicit.",
+      "suggestionsHeading": "Candidați ordonați de potrivire",
+      "noAutoLinkBadge": "Zero asociere automată",
+      "noCandidates": "Nu s-au găsit tranzacții înregistrate potrivite în intervalul ±7 zile pentru această sumă și monedă.",
+      "unnamedTx": "Tranzacție fără titlu",
+      "sameDay": "Aceeași zi",
+      "dayDistance": "±{{days}}z",
+      "remainingHint": "Nealocat: {{amount}}",
+      "confirmLink": "Confirmă legătura",
+      "linkedBadge": "Legat",
+      "createNewTx": "Tranzacție nouă"
+    },
+    "createTx": {
+      "title": "Creează și leagă o nouă cheltuială",
+      "expenseAmountLabel": "Suma cheltuielii",
+      "submit": "Înregistrează și leagă tranzacția"
+    },
+    "links": {
+      "heading": "Tranzacții legate (alocare N:M)",
+      "allocatedTotal": "Alocat: {{amount}}",
+      "empty": "Încă nu există tranzacții legate. Confirmă o sugestie ordonată, alege o tranzacție existentă sau creează una nouă.",
+      "allocatedLabel": "Sumă alocată",
+      "remove": "Elimină legătura",
+      "addExistingLabel": "Selectează tranzacție din același domeniu",
+      "addExistingPlaceholder": "Selectează tranzacția de legat…",
+      "addButton": "Adaugă legătură",
+      "saveAtomic": "Salvează legăturile atomic",
+      "noRedebitNote": "Editarea sau înlocuirea legăturilor rulează într-o singură tranzacție atomică în baza de date și nu modifică niciodată soldurile conturilor."
+    },
+    "items": {
+      "title": "Poziții manuale de pe bon și împărțiri",
+      "description": "Introdu manual articolele, reducerile și categoriile. Suma netă totală este validată strict înainte de aplicarea împărțirilor pe tranzacția legată.",
+      "netSumBadge": "Net articole: {{amount}}",
+      "balancedBadge": "Potrivire exactă",
+      "mismatchBadge": "Diferență: {{delta}}",
+      "empty": "Încă nu există poziții. Adaugă articole mai jos pentru a urmări cumpărăturile detaliate, reducerile și împărțirile pe categorii.",
+      "colLabel": "Denumire articol",
+      "labelPlaceholder": "ex. Pâine artizanală",
+      "colQty": "Cant.",
+      "colGross": "Brut",
+      "colDiscount": "Reducere",
+      "notesPlaceholder": "Notă opțională articol",
+      "removeRow": "Elimină articolul",
+      "addRow": "Adaugă articol",
+      "saveItems": "Salvează articolele",
+      "applySplits": "Aplică articolele ca împărțire pe tranzacție",
+      "splitInvariantNote": "Aplicarea articolelor de pe bon actualizează împărțirile pe categorii prin M1-11 split() fără a redebita sau modifica soldurile conturilor.",
+      "moreFields": "Reducere / activ / note",
+      "hideMoreFields": "Ascunde câmpurile extra"
+    },
+    "toasts": {
+      "metadataSaved": "Metadatele documentului și indexul de căutare au fost salvate.",
+      "linksSaved": "Legăturile cu tranzacțiile au fost actualizate atomic.",
+      "transactionCreated": "Tranzacția nouă a fost înregistrată și legată.",
+      "itemsSaved": "Articolele de pe bon au fost salvate.",
+      "splitsApplied": "S-au aplicat {{count}} linii de împărțire tranzacției legate.",
+      "aiDraftCreated": "Schița OCR AI a fost creată — verific-o și aprob-o în Sugestii AI înainte ca vreo modificare să fie salvată."
+    },
+    "errors": {
+      "itemsSumMismatch": "Suma articolelor de pe bon nu corespunde totalului documentului sau tranzacției legate (422).",
+      "itemsEmpty": "Adaugă cel puțin un articol înainte de a aplica împărțirile.",
+      "notLinked": "Leagă acest document de o tranzacție înregistrată înainte de a aplica împărțirile.",
+      "multipleLinks": "Documentul este legat de mai multe tranzacții; folosește o legătură completă 1:1 înainte de a aplica împărțirile articolelor.",
+      "categoryRequired": "Atribuie o categorie fiecărui articol de pe bon înainte de a aplica împărțirile.",
+      "exceedsTransaction": "Legăturile alocate ar depăși suma totală a tranzacției.",
+      "exceedsDocument": "Legăturile alocate ar depăși suma totală a documentului.",
+      "scopeMismatch": "Documentul, contul, categoria și tranzacția trebuie să aparțină exact aceluiași domeniu.",
+      "currencyMismatch": "Moneda documentului trebuie să corespundă monedei tranzacției legate sau a contului.",
+      "transferForbidden": "Tranzacțiile de transfer intern nu pot fi legate de bonuri sau facturi.",
+      "cardSecretForbidden": "Numerele complete de card (PAN), CVV/CVC și PIN sunt strict interzise.",
+      "moduleDisabled": "Activează modulul Bonuri și facturi în Configurare spațiu pentru a face modificări.",
+      "accountRequired": "Selectează un cont activ din domeniul acestui document.",
+      "itemLabelRequired": "Fiecare articol de pe bon trebuie să aibă o denumire nevidă.",
+      "invalidAmount": "Introdu o sumă zecimală validă compatibilă cu precizia monedei.",
+      "downloadFailed": "Nu s-a putut verifica și descărca documentul criptat.",
+      "forbidden": "Rolul tău în spațiul de lucru nu permite modificarea bonurilor.",
+      "aiConsentRequired": "OCR AI pentru bonuri este dezactivat. Activează mai întâi consimțământul OCR și un furnizor în setările AI și consimțământ.",
+      "aiLocalUnavailable": "Motorul AI local al operatorului este indisponibil sau incompatibil cu Responses OCR strict.",
+      "aiExtractionInvalid": "Răspunsul AI a eșuat validarea strictă de schemă sau siguranță. Nu s-a salvat nicio modificare.",
+      "itemInBasketError": "Acest articol de pe bon este utilizat în coșul tău de inflație personală. Elimină-l din coș înainte de a șterge linia.",
+      "resourceInUse": "Acest articol de pe bon este utilizat momentan și nu poate fi eliminat.",
+      "generic": "Operațiunea a eșuat. Verifică datele introduse și încearcă din nou."
+    },
+    "unsavedBadge": "Modificări nesalvate",
+    "backToArchive": "Înapoi la Arhivă",
+    "tabs": {
+      "summary": "Rezumat și legături",
+      "items": "Poziții ({{count}})",
+      "metadata": "Metadate și garanție"
+    },
+    "summaryKpi": {
+      "total": "Total document",
+      "date": "Data emiterii",
+      "links": "Tranzacții asociate",
+      "items": "Articole",
+      "unset": "Nesetat",
+      "itemsSum": "Suma pozițiilor:"
+    },
+    "dirtyNavDialog": {
+      "title": "Renunți la modificările nesalvate?",
+      "description": "Ai modificări nesalvate în acest document. Dacă părăsești pagina acum, editările nesalvate se vor pierde.",
+      "stay": "Rămâi pe pagină",
+      "discard": "Renunță și continuă"
+    }
+  },
+  "archive": {
+    "title": "Arhivă de documente și garanții",
+    "subtitle": "Căutare full-text printre comercianții vizibili, articolele de pe bonuri, note și coduri fiscale. Documentele private și contoarele lor nu sunt expuse niciodată altor membri.",
+    "readOnlyBadge": "Doar-citire",
+    "moduleDisabledReadonly": "Modulul Bonuri și facturi este dezactivat momentan. Poți în continuare să cauți, să inspectezi și să descarci documentele existente, însă acțiunile pe alerte sunt blocate.",
+    "enableModuleAction": "Deschide configurarea spațiului",
+    "errorTitle": "Nu s-a putut încărca arhiva de documente",
+    "errorDescription": "Serverul nu a returnat rezultatele arhivei. Încearcă din nou.",
+    "actions": {
+      "captureNew": "Capturează sau încarcă",
+      "openDocument": "Deschide detaliile",
+      "download": "Descarcă"
+    },
+    "alerts": {
+      "title": "Mementouri de garanție comercială și legală",
+      "description": "Mementouri automate cu 30 de zile și 7 zile înainte pentru datele de garanție a producătorului și garanție legală. Fiecare legătură deschide vizualizarea autorizată a documentului.",
+      "checkNow": "Verifică alertele de garanție",
+      "showAcknowledged": "Arată confirmate",
+      "hideAcknowledged": "Ascunde confirmate",
+      "loading": "Se încarcă alertele de garanție…",
+      "empty": "Niciun memento activ de garanție la 30 sau 7 zile în această vizualizare.",
+      "windowBadge": "Fereastră {{days}}z",
+      "acknowledgedBadge": "Confirmat",
+      "acknowledge": "Confirmă",
+      "acknowledgedToast": "Mementoul de garanție a fost confirmat.",
+      "evaluatedToast": "Mementourile de garanție au fost actualizate ({{count}} noi).",
+      "compactEmptyTitle": "Nicio alertă de garanție apropiată",
+      "expandToggle": "Arată detalii",
+      "collapseToggle": "Ascunde"
+    },
+    "warranty": {
+      "kind": {
+        "warranty": "Garanție",
+        "statutory": "Garanție legală"
+      },
+      "today": "Expiră astăzi",
+      "inDays": "În {{count}}z",
+      "expiredDaysAgo": "Expirată acum {{count}}z",
+      "warrantyDateBadge": "Garanție {{date}} ({{remaining}})",
+      "statutoryDateBadge": "Legală {{date}} ({{remaining}})"
+    },
+    "search": {
+      "title": "Caută în arhivă",
+      "description": "Caută nume de comercianți, poziții manuale de pe bonuri, note, nume de fișiere și coduri fiscale strict în vizualizarea domeniului activ.",
+      "label": "Caută documente",
+      "placeholder": "Caută comerciant, articol, notă sau cod fiscal…",
+      "submit": "Caută",
+      "clear": "Curăță"
+    },
+    "filters": {
+      "docTypeLabel": "Tip document",
+      "docTypeAll": "Toate tipurile",
+      "warrantyLabel": "Stare garanție",
+      "warrantyAll": "Toate stările de garanție",
+      "warrantyActive": "Activă ({{count}})",
+      "warrantyExpiring30": "Expiră în 30z ({{count}})",
+      "warrantyExpiring7": "Expiră în 7z ({{count}})",
+      "warrantyExpired": "Expirată ({{count}})",
+      "fromLabel": "Data documentului de la",
+      "toLabel": "Data documentului până la",
+      "reset": "Resetează filtrele"
+    },
+    "results": {
+      "heading": "Documente ({{count}})",
+      "queryActive": "Potriviri pentru „{{query}}”",
+      "emptyTitle": "Încă nu există documente în această vizualizare",
+      "emptyDescription": "Capturează sau încarcă un bon ori o factură pentru a construi arhiva ta criptată cu căutare.",
+      "noMatchTitle": "Niciun document potrivit",
+      "noMatchDescription": "Ajustează termenii de căutare, tipul documentului, filtrul de garanție sau intervalul de date.",
+      "dateLabel": "Dată: {{date}}",
+      "taxIdLabel": "Cod fiscal: {{taxId}}",
+      "itemsCount": "{{count}} articol(e)",
+      "activeAlertsBadge": "{{count}} alertă/alerte",
+      "limitNotice": "Se afișează primele {{shown}} din {{total}} documente. Rafinează căutarea sau datele."
+    },
+    "errors": {
+      "invalidDateRange": "Data de sfârșit trebuie să fie egală cu sau după data de început.",
+      "moduleDisabled": "Activează Bonuri și facturi în Configurare spațiu pentru a actualiza alertele de garanție.",
+      "forbidden": "Rolul tău în spațiul de lucru nu permite actualizarea alertelor de garanție.",
+      "downloadFailed": "Nu s-a putut verifica și descărca documentul criptat.",
+      "generic": "Operațiunea arhivei a eșuat. Încearcă din nou."
+    }
+  }
+}

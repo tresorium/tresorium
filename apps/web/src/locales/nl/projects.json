@@ -1,0 +1,152 @@
+{
+  "projects": {
+    "title": "Projecten & evenementen",
+    "description": "Volg meermaandse verbouwingen, reizen en eenmalige projecten over drie valuta's zonder je echte grootboekkasstroom te vertekenen.",
+    "emptyTitle": "Nog geen projecten",
+    "emptyDescription": "Maak een project- of reisbudget aan om uitgaven, geplande mijlpalen en terugbetalingen in de projectvaluta bij te houden.",
+    "activeCount": "{{count}} actief/actieve project(en)",
+    "loadingTitle": "Projecten laden",
+    "loadingDescription": "Je projectbudgetten en drievalutatoewijzingen lezen.",
+    "errorTitle": "Kan projecten niet laden",
+    "errorDescription": "Er ging iets mis bij het laden van projecten. Probeer het opnieuw.",
+    "createButton": "Nieuw project",
+    "editButton": "Project bewerken",
+    "addPlannedButton": "Geplande post toevoegen",
+    "assignTxButton": "Aan project toewijzen",
+    "openProjectsButton": "Projecten openen",
+    "showArchived": "Gearchiveerde tonen",
+    "statuses": {
+      "planned": "Gepland",
+      "active": "Actief",
+      "completed": "Afgerond",
+      "archived": "Gearchiveerd"
+    },
+    "partKinds": {
+      "expense": "Uitgave",
+      "refund": "Terugbetaling",
+      "planned_expense": "Geplande uitgave",
+      "expected_refund": "Verwachte terugbetaling"
+    },
+    "kpi": {
+      "budget": "Budget",
+      "spent": "Besteed",
+      "baseSpent": "Besteed in basisvaluta",
+      "received": "Ontvangen terugbetalingen",
+      "planned": "Geplande kosten",
+      "expected": "Verwachte terugbetalingen",
+      "remaining": "Resterend budget",
+      "estimate": "Verwachte eindkosten",
+      "incompleteValue": "Onvolledig (ontbrekende FX)"
+    },
+    "flags": {
+      "excludedFromTypical": "Uitgesloten van typische maanduitgaven",
+      "includedInTypical": "Opgenomen in typische maanduitgaven",
+      "linkedAsset": "Gekoppeld aan een activum"
+    },
+    "provenance": {
+      "trigger": "Waar komt dit getal vandaan?",
+      "period": "Analyseperiode: {{from}} – {{to}}",
+      "asOf": "Gewaardeerd per: {{day}}",
+      "currency": "Projectvaluta: {{currency}}",
+      "version": "Formuleversie: {{version}}",
+      "sourcesTitle": "Gegevens- & FX-bronnen",
+      "assumptionsTitle": "Aannames",
+      "incompleteTitle": "Onvolledige FX-gegevens — geen stille nullen",
+      "incompleteDescription": "Een of meer geplande posten in vreemde valuta missen een scenario- of fixingkoers: {{missing}}"
+    },
+    "overruns": {
+      "title": "Categorielimieten & overschrijdingen",
+      "empty": "Geen limieten per categorie ingesteld voor dit project.",
+      "colCategory": "Categorie",
+      "colLimit": "Limiet",
+      "colSpent": "Netto besteed",
+      "colStatus": "Status",
+      "overrunBadge": "{{amount}} over limiet",
+      "withinLimitBadge": "Binnen limiet"
+    },
+    "topExpenses": {
+      "title": "Grootste uitgavenposten",
+      "empty": "Nog geen daadwerkelijke uitgaven aan dit project toegewezen.",
+      "colItem": "Post",
+      "colDate": "Datum",
+      "colOriginal": "Origineel",
+      "colProject": "Projectwaarde",
+      "colBase": "Basiswaarde",
+      "colFx": "FX-bron"
+    },
+    "parts": {
+      "title": "Projectboekingen & geplande mijlpalen",
+      "empty": "Nog geen posten gekoppeld of gepland.",
+      "colKind": "Type",
+      "colLabel": "Omschrijving",
+      "colDate": "Datum",
+      "colOriginal": "Origineel",
+      "colProject": "Projectwaarde",
+      "colFx": "FX / Scenario",
+      "colActions": "Acties",
+      "removeButton": "Verwijderen",
+      "scenarioTag": "Scenario: {{source}}",
+      "frozenTag": "Vastgelegd: {{source}}",
+      "cachedTag": "Opgeslagen fixing: {{source}}",
+      "filterLabel": "Filter project items",
+      "filterAll": "All",
+      "filterLargest": "Largest expenses",
+      "filterPlanned": "Planned"
+    },
+    "documents": {
+      "title": "Projectdocumenten",
+      "empty": "Nog geen documenten aan dit project gekoppeld."
+    },
+    "typical": {
+      "title": "Vergelijking typische maanduitgaven",
+      "description": "Uitgesloten projecten worden weggelaten uit typisch verbruik, prognosebasislijn en standaard FIRE — terwijl historische kasstroom, saldi en jaartotalen ongewijzigd blijven.",
+      "withoutExcluded": "Typische uitgaven (zonder uitgesloten projecten)",
+      "withProjects": "Totale uitgaven (met alle projecten)",
+      "delta": "Uitgesloten projectuitgaven in periode"
+    },
+    "form": {
+      "createTitle": "Projectbudget aanmaken",
+      "editTitle": "Projectbudget bewerken",
+      "nameLabel": "Projectnaam",
+      "namePlaceholder": "bijv. Reis Praag of Badkamerverbouwing",
+      "currencyLabel": "Projectvaluta",
+      "budgetLabel": "Totaalbudget ({{currency}})",
+      "statusLabel": "Status",
+      "startsOnLabel": "Startdatum (optioneel)",
+      "endsOnLabel": "Einddatum (optioneel)",
+      "visibilityLabel": "Bereik",
+      "visibilityPrivate": "Privé",
+      "visibilityShared": "Gedeeld",
+      "excludeTypicalLabel": "Uitsluiten van typische maanduitgaven",
+      "excludeTypicalHint": "Sluit dit project uit van gemiddelde uitgaven en prognosebasislijn zonder historische kasstroom of rekeningsaldi te wijzigen.",
+      "saveButton": "Project opslaan",
+      "saving": "Opslaan…",
+      "cancelButton": "Annuleren",
+      "plannedTitle": "Geplande post of verwachte terugbetaling toevoegen",
+      "plannedKindLabel": "Type boeking",
+      "plannedLabel": "Omschrijving",
+      "plannedLabelPlaceholder": "bijv. Restant hotel of terugbetaling aanbetaling vlucht",
+      "plannedDateLabel": "Verwachte datum",
+      "plannedCurrencyLabel": "Valuta",
+      "plannedAmountLabel": "Bedrag",
+      "scenarioFxLabel": "Scenariokoers naar {{currency}} (optioneel, bijv. 0.04)",
+      "scenarioFxHint": "Geldt alleen voor toekomstige geplande posten; wijzigt nooit historische uitgaven.",
+      "addPlannedSubmit": "Geplande post toevoegen",
+      "quickAssignLabel": "Project (optioneel)",
+      "quickAssignNone": "Geen project"
+    },
+    "errors": {
+      "overAllocation": "Toewijzing overschrijdt het resterende niet-toegewezen bedrag van de brontransactie.",
+      "notFound": "Project of bronitem niet gevonden binnen je zichtbare bereik.",
+      "revisionConflict": "Dit project is op een ander tabblad gewijzigd. Vernieuw en probeer het opnieuw.",
+      "invalidAmount": "Voer een geldig bedrag in voor {{currency}}.",
+      "nameRequired": "Voer een projectnaam in.",
+      "quickAssignFailed": "Transactie is opgeslagen, maar toewijzen aan het project is mislukt. Wijs deze toe vanuit Projecten.",
+      "generic": "Actie mislukt. Probeer het opnieuw."
+    },
+    "fxSources": {
+      "identity": "No FX conversion",
+      "scenarioUser": "Custom rate"
+    }
+  }
+}

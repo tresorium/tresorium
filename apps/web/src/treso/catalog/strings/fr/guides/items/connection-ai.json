@@ -1,0 +1,40 @@
+{
+  "title": "Assistant IA et Treso (Mode B)",
+  "badge": "Clé API personnelle ou Ollama local",
+  "summary": "Chat Treso optionnel, OCR de reçus et suggestions de catégories avec votre clé (Claude, OpenAI, Gemini, OpenRouter) ou Ollama local.",
+  "steps": {
+    "choose_mode": {
+      "title": "Choisissez votre fournisseur IA ou Ollama local",
+      "body": "Générez une clé API chez votre fournisseur préféré (Anthropic Claude, OpenAI, Google AI Studio, OpenRouter) ou configurez Ollama local."
+    },
+    "save_provider": {
+      "title": "Enregistrez la clé dans « IA et consentement »",
+      "body": "Ouvrez les paramètres IA, sélectionnez votre fournisseur et scellez la clé en privé dans le coffre."
+    },
+    "enable_consents": {
+      "title": "Activez uniquement les consentements souhaités",
+      "body": "Autorisez séparément le chat Treso, l'OCR de reçus et les suggestions — vous pouvez revenir au mode local en un clic."
+    }
+  },
+  "copyBoxes": {
+    "ai_checklist": {
+      "label": "Garde-fous de confidentialité IA",
+      "content": "• Les conversations restent strictement dans la mémoire du navigateur\n• Tout numéro de carte (PAN), CVV ou PIN est bloqué des deux côtés\n• Les outils IA ne modifient jamais le grand livre sans votre clic explicite sur Confirmer"
+    }
+  },
+  "externalLinks": {
+    "signup": "Ouvrir la console du fournisseur IA"
+  },
+  "caveat": "L'IA est désactivée par défaut. Chaque fonction demande un consentement distinct, et les échanges Treso restent uniquement dans la mémoire du navigateur.",
+  "primaryCtaLabel": "Ouvrir les paramètres IA",
+  "keywords": [
+    "ia",
+    "byok",
+    "ollama",
+    "claude",
+    "openai",
+    "gemini",
+    "consentements",
+    "chat"
+  ]
+}

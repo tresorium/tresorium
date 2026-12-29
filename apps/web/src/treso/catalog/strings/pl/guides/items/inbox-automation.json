@@ -1,0 +1,79 @@
+{
+  "title": "Automatyzacja Skrzynki z telefonu",
+  "badge": "Lokalnie bez AI · Tylko alias + token",
+  "summary": "Przesyłaj powiadomienia płatności z Androida lub iOS prosto do kolejki Skrzynki w Tresorium. Wpisy zawsze czekają na Twoją akceptację zanim trafią do księgi.",
+  "steps": {
+    "enable_module": {
+      "title": "Sprawdź, czy moduł Skrzynka jest włączony",
+      "body": "Upewnij się w Konfiguracji przestrzeni, że Skrzynka odbiorcza jest aktywna dla wybranej przestrzeni roboczej."
+    },
+    "create_alias": {
+      "title": "Utwórz alias konta w Bezpieczeństwie",
+      "body": "Na ekranie Bezpieczeństwo dodaj krótki, czytelny alias (np. karta-osobista) i powiąż go z kontem — telefon nigdy nie wysyła numeru IBAN ani identyfikatora konta."
+    },
+    "create_token": {
+      "title": "Wygeneruj token urządzenia z minimalnym zakresem",
+      "body": "Utwórz osobny Personal Access Token wyłącznie z uprawnieniem zapisu do Skrzynki. Skopiuj go raz prosto do aplikacji automatyzującej na telefonie."
+    },
+    "configure_device": {
+      "title": "Skonfiguruj żądanie HTTP POST na telefonie",
+      "body": "Skorzystaj z poniższych szablonów nagłówków oraz treści JSON (z unikalnym kluczem idempotencji dla każdego zdarzenia) i wybierz wariant dla swojej aplikacji."
+    },
+    "test_event": {
+      "title": "Wyślij zdarzenie testowe i zatwierdź w Skrzynce",
+      "body": "Wyślij testową płatność (np. 1,00 PLN), otwórz Skrzynkę w Tresorium i potwierdź albo odrzuć zdarzenie — duplikaty o tym samym kluczu idempotencji są automatycznie ignorowane."
+    }
+  },
+  "copyBoxes": {
+    "inbox_json_template": {
+      "label": "Szablon treści JSON (bez sekretów)",
+      "hint": "Kwota ujemna oznacza wydatek w groszach (np. -4299 = -42,99 PLN). Zmień alias na utworzony w Bezpieczeństwie."
+    },
+    "inbox_headers_template": {
+      "label": "Szablon nagłówków HTTP",
+      "hint": "Zastąp <device-inbox-token> swoim tokenem PAT tylko wewnątrz aplikacji na telefonie — nigdy nie wklejaj prawdziwego tokena do notatek ani czatu."
+    }
+  },
+  "variants": {
+    "macrodroid": {
+      "label": "MacroDroid (Android)",
+      "body": "Wyzwalacz: Powiadomienie z aplikacji bankowej. Akcja: HTTP Request (POST) z typem application/json, nagłówkiem Authorization Bearer i Idempotency-Key opartym o znacznik czasu oraz kwotę."
+    },
+    "tasker": {
+      "label": "Tasker (Android)",
+      "body": "Profil: Event → UI → Notification (aplikacja banku). Zadanie: HTTP Request POST z ciałem JSON z powyższego szablonu i zmiennymi lokalnymi dla kwoty oraz sprzedawcy."
+    },
+    "apple_shortcuts": {
+      "label": "Skróty Apple (iOS)",
+      "body": "Automatyzacja: Transakcja Apple Pay (Wallet). Akcja: Pobierz zawartość adresu URL metodą POST, dodaj nagłówki Authorization oraz Idempotency-Key i przekaż kwotę z obiektu Transakcja."
+    },
+    "custom": {
+      "label": "Własny skrypt / webhook",
+      "body": "Wyślij HTTPS POST na adres /api/v1/inbox swojej instancji Tresorium z nagłówkiem Idempotency-Key. Unikalny klucz chroni przed zdublowaniem wpisu przy ponowieniu sieciowym."
+    }
+  },
+  "conditionalWarnings": {
+    "no_sensitive_payload": {
+      "title": "Nigdy nie przesyłaj pełnych danych karty ani kodów SMS",
+      "body": "W treści JSON wysyłaj wyłącznie kwotę, walutę, datę, sprzedawcę i alias. Numery kart (PAN), CVV/CVC, kody BLIK i kody 3DS są kategorycznie zabronione."
+    },
+    "no_aliases": {
+      "title": "Brak skonfigurowanych aliasów kont",
+      "body": "Nie masz jeszcze żadnego aliasu w Bezpieczeństwie. Utwórz przynajmniej jeden alias przed pierwszym wysłaniem zdarzenia z telefonu."
+    }
+  },
+  "caveat": "Każde zdarzenie ze Skrzynki trafia najpierw do przeglądu — Tresorium nigdy nie księguje zewnętrznych powiadomień bez Twojej kontroli lub jawnej reguły.",
+  "primaryCtaLabel": "Przejdź do aliasów w Bezpieczeństwie",
+  "keywords": [
+    "skrzynka",
+    "inbox",
+    "macrodroid",
+    "tasker",
+    "skróty apple",
+    "shortcuts",
+    "alias",
+    "telefon",
+    "automatyzacja",
+    "token"
+  ]
+}

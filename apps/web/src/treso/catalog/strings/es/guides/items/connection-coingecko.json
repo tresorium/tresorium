@@ -1,0 +1,40 @@
+{
+  "title": "CoinGecko",
+  "badge": "Plan Demo o Pro",
+  "summary": "Precios automáticos de criptomonedas para carteras observadas y posiciones manuales.",
+  "steps": {
+    "open_dashboard": {
+      "title": "Abre CoinGecko Developer Dashboard",
+      "body": "Inicia sesión en CoinGecko y elige el plan Demo API (registro gratuito) o un plan Pro de pago."
+    },
+    "generate_key": {
+      "title": "Genera una nueva clave API",
+      "body": "En la pestaña API Keys, crea una nueva clave y copia el token generado."
+    },
+    "select_tier_test": {
+      "title": "Elige Demo o Pro y prueba",
+      "body": "Pega la clave en Tresorium, selecciona el nivel Demo o Pro de tu plan, ejecuta la prueba y séllala en la bóveda."
+    }
+  },
+  "copyBoxes": {
+    "coingecko_checklist": {
+      "label": "Comprobación rápida antes de probar",
+      "content": "• Selecciona el nivel correcto: Demo API frente a Pro API\n• Comprueba que no haya espacios al principio ni al final al pegar\n• Las Valoraciones en bloque manuales y CSV funcionan siempre sin clave"
+    }
+  },
+  "externalLinks": {
+    "signup": "Abrir CoinGecko Developer Dashboard"
+  },
+  "caveat": "Elige el nivel acorde a tu clave: Demo (api.coingecko.com) o Pro de pago (pro-api.coingecko.com). Los saldos on-chain siguen actualizándose sin clave.",
+  "primaryCtaLabel": "Ir al formulario de clave",
+  "keywords": [
+    "coingecko",
+    "cripto",
+    "bitcoin",
+    "eth",
+    "api",
+    "clave",
+    "demo",
+    "pro"
+  ]
+}

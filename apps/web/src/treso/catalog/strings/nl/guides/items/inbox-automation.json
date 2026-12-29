@@ -1,0 +1,78 @@
+{
+  "title": "Telefoonautomatisering voor de Inbox",
+  "badge": "Lokaal zonder AI · Alleen alias + token",
+  "summary": "Stuur betaalmeldingen vanaf Android of iOS rechtstreeks door naar de wachtrij van je Financiële inbox in Tresorium. Binnenkomende meldingen wachten eerst op jouw bevestiging voordat ze in het grootboek komen.",
+  "steps": {
+    "enable_module": {
+      "title": "Controleer of de Inbox-module aanstaat",
+      "body": "Kijk bij Werkruimte instellen of de module Financiële inbox is ingeschakeld voor de doelwerkruimte."
+    },
+    "create_alias": {
+      "title": "Maak een rekeningalias aan bij Beveiliging & toegang",
+      "body": "Voeg op het scherm Beveiliging & toegang een korte leesbare alias toe (bijv. prive-kaart) gekoppeld aan een rekening — je telefoon verstuurt nooit echte IBAN's of interne ID's."
+    },
+    "create_token": {
+      "title": "Genereer een apparaattoken met minimale rechten",
+      "body": "Maak een apart Personal Access Token aan dat strikt beperkt is tot schrijfacties naar de Inbox en kopieer het direct één keer naar je automatiseringsapp op je telefoon."
+    },
+    "configure_device": {
+      "title": "Stel het HTTP POST-verzoek in op je telefoon",
+      "body": "Gebruik onderstaande sjablonen voor headers en JSON-body (met een unieke idempotency-sleutel per melding) en kies de variant voor jouw automatiseringsapp."
+    },
+    "test_event": {
+      "title": "Stuur een testmelding en keur haar goed in de Inbox",
+      "body": "Verstuur een kleine testmelding, open de Financiële inbox in Tresorium en keur haar goed of wijs haar af — herhaalde pogingen met dezelfde idempotency-sleutel worden veilig ontdubbeld."
+    }
+  },
+  "copyBoxes": {
+    "inbox_json_template": {
+      "label": "JSON-sjabloon voor payload (geen geheimen)",
+      "hint": "Negatieve subeenheden staan voor een uitgave (bijv. -4299 = -42,99). Vervang accountAlias door de alias die je bij Beveiliging & toegang hebt aangemaakt."
+    },
+    "inbox_headers_template": {
+      "label": "Sjabloon voor HTTP-headers",
+      "hint": "Vervang <device-inbox-token> uitsluitend in je telefoonapp door je PAT — plak nooit actieve tokens in notities of chat."
+    }
+  },
+  "variants": {
+    "macrodroid": {
+      "label": "MacroDroid (Android)",
+      "body": "Trigger: melding ontvangen van je bankapp. Actie: HTTP Request (POST) met application/json, Authorization Bearer-header en een Idempotency-Key op basis van tijdstempel + bedrag."
+    },
+    "tasker": {
+      "label": "Tasker (Android)",
+      "body": "Profiel: Event → UI → Notification (bankapp). Taak: HTTP Request POST met de JSON-payload hierboven en lokale variabelen voor bedrag en winkelier."
+    },
+    "apple_shortcuts": {
+      "label": "Apple Shortcuts (iOS)",
+      "body": "Automatisering: Apple Pay-transactie (Wallet). Actie: Haal inhoud van URL op met POST, stel Authorization- en Idempotency-Key-headers in en geef het transactiebedrag en de winkelier mee."
+    },
+    "custom": {
+      "label": "Eigen script / webhook",
+      "body": "Stuur een HTTPS POST-verzoek naar /api/v1/inbox op je Tresorium-instantie met een unieke Idempotency-Key-header zodat herhaalde netwerkpogingen nooit duplicaten aanmaken."
+    }
+  },
+  "conditionalWarnings": {
+    "no_sensitive_payload": {
+      "title": "Verstuur nooit volledige kaartnummers of sms-codes",
+      "body": "Neem alleen bedrag, valuta, tijdstempel, winkelier en alias op in je JSON-body. Kaartnummers (PAN), CVV/CVC en eenmalige beveiligingscodes zijn strikt verboden."
+    },
+    "no_aliases": {
+      "title": "Nog geen rekeningaliassen ingesteld",
+      "body": "Je hebt nog geen inbox-alias aangemaakt bij Beveiliging & toegang. Voeg minstens één alias toe voordat je meldingen vanaf je telefoon verstuurt."
+    }
+  },
+  "caveat": "Elke inboxmelding belandt eerst in de beoordelingsrij — Tresorium boekt externe meldingen nooit zonder jouw goedkeuring of een expliciete regel.",
+  "primaryCtaLabel": "Naar aliassen bij Beveiliging & toegang",
+  "keywords": [
+    "inbox",
+    "macrodroid",
+    "tasker",
+    "apple shortcuts",
+    "shortcuts",
+    "alias",
+    "telefoon",
+    "automatisering",
+    "token"
+  ]
+}

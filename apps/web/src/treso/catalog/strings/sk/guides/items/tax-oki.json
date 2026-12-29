@@ -1,0 +1,67 @@
+{
+  "title": "Ročný súhrn OKI (Poľsko)",
+  "badge": "Poľsko (PL) · Len súkromný rozsah",
+  "summary": "Pochopte päť stavov výpočtu OKI, prečo záleží na denných oceneniach a ako odsúhlasiť odhad Tresoria s oficiálnym ročným výpisom vašej inštitúcie.",
+  "steps": {
+    "account_classification": {
+      "title": "Overte klasifikáciu účtov OKI",
+      "body": "Označte iba oprávnené účty vo vašom súkromnom rozsahu — zdieľané údaje domácnosti sa nikdy nemiešajú do výpočtov OKI."
+    },
+    "daily_valuations": {
+      "title": "Uzavrite medzery v denných oceneniach",
+      "body": "Zdaniteľný základ vychádza z priemernej dennej hodnoty aktív. Chýbajúce ceny počas časti roka vyvolajú upozornenie na medzeru v ocenení."
+    },
+    "denominator_compare": {
+      "title": "Skontrolujte predbežné menovatele",
+      "body": "Počas prebiehajúceho roka alebo pred uzavretím zákonných parametrov zostáva menovateľ predbežný a konečná suma sa môže ešte zmeniť."
+    },
+    "statements": {
+      "title": "Odsúhlaste s ročným výpisom poskytovateľa",
+      "body": "Zadajte oficiálnu ročnú sumu z výpisu inštitúcie, aby Tresorium okamžite zvýraznilo prípadný rozdiel odsúhlasenia."
+    },
+    "forecast_payment": {
+      "title": "Naplánujte si daňovú hotovostnú rezervu",
+      "body": "Použite stavový štítok na plánovanie hotovostnej rezervy a pamätajte, že simulačný ani odhadovaný stav nenahrádzajú oficiálne daňové dokumenty."
+    }
+  },
+  "copyBoxes": {
+    "oki_checklist": {
+      "label": "Ročný kontrolný zoznam OKI",
+      "content": "1. Zahrnuté iba účty zo súkromného rozsahu\n2. Žiadne medzery v denných oceneniach pozícií\n3. Skontrolovaný stav: simulácia / neúplné / predbežné / odhadované / finálne\n4. Odsúhlasené s oficiálnym výpisom inštitúcie"
+    }
+  },
+  "conditionalWarnings": {
+    "simulation": {
+      "title": "Stav: Simulácia",
+      "body": "Orientačný výpočet spustený pre náhľadový scenár alebo pred nadobudnutím účinnosti finálnych zákonných parametrov."
+    },
+    "incomplete": {
+      "title": "Stav: Neúplné (medzery v dátach)",
+      "body": "Chýbajúce denné ocenenia, snímky FX alebo operácie bránia úplnému odhadu — najprv aktualizujte Hromadné ocenenia."
+    },
+    "provisional": {
+      "title": "Stav: Predbežné (otvorený rok)",
+      "body": "Kalendárny menovateľ alebo zákonná sadzba ešte nie sú pre celý daňový rok definitívne uzavreté."
+    },
+    "estimated": {
+      "title": "Stav: Odhadované",
+      "body": "Lokálne údaje sú úplné, ale suma ešte nebola odsúhlasená s oficiálnym ročným výpisom poskytovateľa."
+    },
+    "final": {
+      "title": "Stav: Finálne (odsúhlasené)",
+      "body": "Pokrytie ocenení je úplné a výsledok je odsúhlasený s oficiálnym ročným výpisom."
+    }
+  },
+  "caveat": "Výpočty OKI zostávajú prísne vo vašom súkromnom rozsahu a slúžia na sledovanie a odsúhlasenie, nie ako náhrada oficiálnych daňových podaní.",
+  "primaryCtaLabel": "Prejsť na ročný súhrn OKI",
+  "keywords": [
+    "oki",
+    "daň",
+    "ročný",
+    "simulácia",
+    "predbežné",
+    "odhadované",
+    "finálne",
+    "ocenenia"
+  ]
+}

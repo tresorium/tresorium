@@ -1,0 +1,51 @@
+{
+  "title": "Balíček pro účetní: standardní ZIP vs. šifrovaný .zip.age",
+  "badge": "Opětovné ověření · Bezpečné doručení",
+  "summary": "Exportujte kompletní měsíční balíček faktur a přehledů CSV/PDF a zvolte mezi obyčejným souborem ZIP a end-to-end šifrovaným .zip.age.",
+  "steps": {
+    "select_period": {
+      "title": "Vyberte fakturační měsíc nebo čtvrtletí",
+      "body": "Zvolte přesné účetní období k předání — Tresorium automaticky shromáždí odpovídající faktury a souhrnné přehledy."
+    },
+    "verify_invoices": {
+      "title": "Ověřte úplnost faktur a součtů",
+      "body": "Zkontrolujte, zda jsou za vybrané období přiloženy všechny vydané i přijaté faktury se správnými daty a částkami."
+    },
+    "choose_encryption": {
+      "title": "Zvolte obyčejný ZIP nebo šifrovaný .zip.age",
+      "body": "Pro zasílání e-mailem nebo přes zprávy vždy vyberte .zip.age zašifrovaný veřejným klíčem age vaší účetní. Obyčejný ZIP použijte jen pro přímé nahrání do šifrovaného účetního portálu."
+    },
+    "reauthenticate": {
+      "title": "Před stažením se znovu ověřte",
+      "body": "Vygenerování balíčku vyžaduje čerstvé potvrzení heslem nebo pomocí Passkeys, aby byly firemní doklady chráněny i v odemčené relaci."
+    },
+    "deliver_safely": {
+      "title": "Doručte balíček bezpečným kanálem",
+      "body": "Odešlete stažený archiv účetní a nikdy neposílejte klíče ani hesla ve stejné zprávě jako samotný soubor."
+    }
+  },
+  "copyBoxes": {
+    "accountant_checklist": {
+      "label": "Porovnání ZIP vs. .zip.age",
+      "content": "• ZIP — pouze pro přímé nahrání do HTTPS portálu účetní\n• .zip.age — end-to-end šifrování veřejným klíčem age příjemce (bezpečné i běžným e-mailem)"
+    }
+  },
+  "conditionalWarnings": {
+    "zip_vs_age": {
+      "title": "Kdy zvolit ZIP a kdy šifrovaný .zip.age",
+      "body": "Standardní ZIP není šifrovaný — nahrávejte jej pouze do důvěryhodného účetního portálu přes HTTPS. Pro e-mailové přílohy zvolte .zip.age šifrovaný veřejným klíčem age vaší účetní."
+    }
+  },
+  "caveat": "Balíčky se generují na vyžádání z aktuálních záznamů Podnikatelského prostoru — před odesláním zkontrolujte souhrnné součty.",
+  "primaryCtaLabel": "Přejít na výběr období balíčku",
+  "keywords": [
+    "účetní",
+    "balíček",
+    "zip",
+    "age",
+    "šifrování",
+    "faktury",
+    "ověření",
+    "export"
+  ]
+}

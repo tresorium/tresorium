@@ -1,0 +1,51 @@
+{
+  "title": "Paczka dla księgowej: ZIP czy szyfrowane .zip.age",
+  "badge": "Re-autentykacja · Bezpieczne przekazanie",
+  "summary": "Przygotuj kompletne zestawienie miesiąca z fakturami i podsumowaniem CSV/PDF oraz wybierz między zwykłym ZIP a szyfrowanym archiwum .zip.age.",
+  "steps": {
+    "select_period": {
+      "title": "Wybierz miesiąc lub kwartał rozliczeniowy",
+      "body": "Ustaw dokładny okres rozliczeniowy, który chcesz przekazać do biura rachunkowego — Tresorium zbierze powiązane faktury i wpisy z tego zakresu."
+    },
+    "verify_invoices": {
+      "title": "Sprawdź kompletność dokumentów i podsumowania",
+      "body": "Upewnij się, że wszystkie faktury sprzedażowe i kosztowe za wybrany okres są podpięte oraz mają poprawne daty i kwoty."
+    },
+    "choose_encryption": {
+      "title": "Wybierz format: zwykły ZIP lub szyfrowane .zip.age",
+      "body": "Użyj .zip.age, jeśli przesyłasz paczkę e-mailem lub komunikatorem i masz publiczny klucz age księgowej. Zwykły ZIP stosuj wyłącznie przy bezpośrednim uploadzie na szyfrowany portal biura."
+    },
+    "reauthenticate": {
+      "title": "Potwierdź tożsamość przed pobraniem",
+      "body": "Eksport paczki wymaga świeżej re-autentykacji (hasłem lub kluczem Passkey), aby chronić dokumenty firmowe przy otwartej sesji."
+    },
+    "deliver_safely": {
+      "title": "Przekaż paczkę bezpiecznym kanałem",
+      "body": "Po pobraniu wyślij archiwum do księgowości. Nigdy nie wysyłaj klucza prywatnego ani hasła w tej samej wiadomości co plik."
+    }
+  },
+  "copyBoxes": {
+    "accountant_checklist": {
+      "label": "Porównanie ZIP vs .zip.age",
+      "content": "• ZIP — tylko do przesłania przez szyfrowany portal biura rachunkowego\n• .zip.age — szyfrowanie end-to-end kluczem publicznym age odbiorcy (bezpieczne także przez zwykły e-mail)"
+    }
+  },
+  "conditionalWarnings": {
+    "zip_vs_age": {
+      "title": "Kiedy wybrać ZIP, a kiedy szyfrowane .zip.age?",
+      "body": "Zwykły plik ZIP jest niezaszyfrowany — wgrywaj go wyłącznie do zaufanego portalu księgowego po HTTPS. Jeśli wysyłasz załącznik e-mailem, wybierz .zip.age zaszyfrowane kluczem publicznym age biura."
+    }
+  },
+  "caveat": "Tresorium generuje paczkę na żądanie z bieżących danych przestrzeni firmowej — sprawdź podsumowanie przed wysyłką do księgowości.",
+  "primaryCtaLabel": "Przejdź do wyboru okresu paczki",
+  "keywords": [
+    "księgowa",
+    "paczka",
+    "zip",
+    "age",
+    "szyfrowanie",
+    "faktury",
+    "reautentykacja",
+    "eksport"
+  ]
+}

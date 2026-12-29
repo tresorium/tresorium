@@ -1,0 +1,58 @@
+{
+  "title": "Cassaforte di emergenza e ripristino offline con age",
+  "badge": "Cifratura .zip.age offline · Zero password",
+  "summary": "Prepara una mappa cifrata di istruzioni essenziali per i tuoi cari con cifratura a chiave pubblica age, decifrabile completamente offline senza i server Tresorium.",
+  "steps": {
+    "add_instructions": {
+      "title": "Documenta conti, contatti e posizioni (niente password!)",
+      "body": "Elenca banche, assicurazioni e consulenti presso cui hai beni e dove si trovano i documenti cartacei — senza scrivere password né codici PIN."
+    },
+    "recipient_keygen": {
+      "title": "La persona fidata genera una coppia di chiavi age",
+      "body": "Esegui age-keygen offline per generare la coppia di chiavi. Conserva il file della chiave privata rigorosamente fuori da Tresorium (ad esempio in una cassaforte fisica)."
+    },
+    "verify_public_key": {
+      "title": "Incolla solo la chiave pubblica (age1…) in Tresorium",
+      "body": "Aggiungi ai destinatari della Cassaforte di emergenza esclusivamente la chiave pubblica che inizia con age1… — non incollare mai la chiave privata."
+    },
+    "export_bundle": {
+      "title": "Esporta il pacchetto cifrato .zip.age",
+      "body": "Conferma la riautenticazione, scarica l'archivio cifrato .zip.age e consegnalo al tuo contatto di fiducia oppure conservalo offline."
+    },
+    "offline_drill": {
+      "title": "Esegui una prova di decifratura offline",
+      "body": "Ogni 6–12 mesi testa la decifratura del pacchetto con il comando qui sotto per avere la certezza che il recupero funzioni senza intoppi in caso di emergenza."
+    }
+  },
+  "copyBoxes": {
+    "age_keygen_cmd": {
+      "label": "Genera una coppia di chiavi age (esegui in locale)",
+      "hint": "Conserva emergency-recipient.key al sicuro offline. Incolla in Tresorium solo la chiave pubblica stampata (age1…)."
+    },
+    "age_decrypt_cmd": {
+      "label": "Decifra il pacchetto di ripristino offline",
+      "hint": "Funziona interamente offline senza alcuna dipendenza dai server Tresorium."
+    }
+  },
+  "conditionalWarnings": {
+    "never_store_secrets": {
+      "title": "NON salvare MAI qui chiavi private, PIN o seed phrase cripto",
+      "body": "La Cassaforte di emergenza è una mappa di istruzioni (cosa esiste e chi contattare), non un gestore password. Non inserire mai chiavi private age, password bancarie, codici CVV o seed phrase da 12/24 parole."
+    }
+  },
+  "externalLinks": {
+    "age_docs": "Documentazione ufficiale della cifratura age"
+  },
+  "caveat": "Rivedere le istruzioni ogni 6–12 mesi e provare la decifratura almeno una volta garantisce che il kit di ripristino funzioni quando serve davvero.",
+  "primaryCtaLabel": "Vai all'esportazione del pacchetto di emergenza",
+  "keywords": [
+    "emergenza",
+    "cassaforte",
+    "age",
+    "age-keygen",
+    "decifra",
+    "ripristino",
+    "offline",
+    "backup"
+  ]
+}

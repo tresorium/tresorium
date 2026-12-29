@@ -1,0 +1,40 @@
+{
+  "title": "Opcjonalne AI (własny klucz BYOK lub lokalny Ollama)",
+  "badge": "Domyślnie wyłączone · Zgody opt-in",
+  "summary": "Całe Tresorium, lokalne komendy Treso i poradniki działają bez AI. Jeśli chcesz włączyć rozmowę analityczną lub OCR paragonów, podepnij własnego dostawcę chmurowego albo lokalny Ollama.",
+  "steps": {
+    "choose_mode": {
+      "title": "Wybierz chmurowy BYOK albo lokalny silnik Ollama",
+      "body": "Zdecyduj, czy wolisz własny klucz API (Claude, OpenAI, Gemini, OpenRouter), czy lokalny serwer Ollama skonfigurowany przez operatora."
+    },
+    "save_provider": {
+      "title": "Zapisz konfigurację w ekranie AI i zgody",
+      "body": "Wklej klucz API (szyfrowany w sejfie przestrzeni) albo wybierz silnik lokalny i sprawdź aktywnego odbiorcę połączeń."
+    },
+    "enable_consents": {
+      "title": "Włącz oddzielnie tylko wybrane zgody",
+      "body": "Niezależnie zdecyduj o czacie Treso, OCR paragonów i sugestiach kategorii. Jednym kliknięciem możesz wrócić do trybu całkowicie lokalnego."
+    }
+  },
+  "copyBoxes": {
+    "ai_checklist": {
+      "label": "Zasady prywatności trybu AI",
+      "content": "• Rozmowa czatu żyje wyłącznie w pamięci przeglądarki\n• Numery kart (PAN), CVV i PIN są blokowane po obu stronach\n• Narzędzia AI nigdy nie zmieniają danych bez Twojego kliknięcia Potwierdź"
+    }
+  },
+  "externalLinks": {
+    "signup": "Otwórz konsolę dostawcy AI (Anthropic)"
+  },
+  "caveat": "Nawet po włączeniu AI każdy zapis w księdze przechodzi przez kartę propozycji z dokładnym podglądem zmian i wymaga Twojego wyraźnego potwierdzenia.",
+  "primaryCtaLabel": "Przejdź do ustawień AI i zgód",
+  "keywords": [
+    "ai",
+    "byok",
+    "ollama",
+    "claude",
+    "openai",
+    "gemini",
+    "zgody",
+    "czat"
+  ]
+}

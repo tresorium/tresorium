@@ -1,0 +1,39 @@
+{
+  "title": "Enable Banking (Açık Bankacılık PSD2)",
+  "badge": "Ücretsiz kişisel mod · Salt okunur",
+  "summary": "Avrupa banka hesaplarınızı kişisel Restricted Mode içinde bağlayın — Tresorium ödeme yetkisi olmadan yalnızca bakiyeleri ve işlem geçmişini okur.",
+  "steps": {
+    "open_panel": {
+      "title": "Enable Banking Control Panel'de oturum açın",
+      "body": "Kendi banka hesaplarınızı bağlamak için tasarlanmış ücretsiz bir kişisel Restricted Mode uygulaması oluşturun."
+    },
+    "register_callback": {
+      "title": "Yukarıdaki Redirect URL'yi izinli listeye ekleyin ve RSA anahtarını indirin",
+      "body": "Bu rehberde yukarıda gösterilen sabit callback URL'sini kopyalayın, Enable Banking'de izin verilen yönlendirme URL'lerine ekleyin, ardından özel RSA anahtarı (PEM) dosyasını oluşturup indirin."
+    },
+    "save_credentials": {
+      "title": "Application ID ve PEM anahtarını kasada mühürleyin",
+      "body": "Her iki değeri Tresorium'daki Enable Banking kartına yapıştırın, şifreli kasaya kaydedin ve Banka bağlantıları ekranından bankalarınızı bağlayın."
+    }
+  },
+  "copyBoxes": {
+    "enable_banking_callback": {
+      "label": "Sabit Redirect URL"
+    }
+  },
+  "externalLinks": {
+    "signup": "Enable Banking Control Panel'i aç"
+  },
+  "caveat": "PSD2 erişimi kesinlikle salt okunurdur ve düzenli banka onayı yenilemesi gerektirir (genellikle 90–180 günde bir). Üretim ortamında Tresorium örneğinizin herkese açık HTTPS alan adını kaydedin.",
+  "primaryCtaLabel": "Enable Banking formuna git",
+  "keywords": [
+    "enable banking",
+    "psd2",
+    "açık bankacılık",
+    "banka",
+    "callback",
+    "yönlendirme",
+    "rsa",
+    "pem"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "title": "Enable Banking (Open banking via PSD2)",
+  "badge": "Gratis persoonlijke modus · Alleen-lezen",
+  "summary": "Koppel je Europese bankrekeningen in persoonlijke Restricted Mode — Tresorium leest uitsluitend saldi en transactiehistorie, zonder enige betaalrechten.",
+  "steps": {
+    "open_panel": {
+      "title": "Log in bij het Enable Banking Control Panel",
+      "body": "Maak een gratis persoonlijke applicatie in Restricted Mode aan, speciaal bedoeld om je eigen bankrekeningen te koppelen."
+    },
+    "register_callback": {
+      "title": "Voeg de Redirect URL hierboven toe en download de RSA-sleutel",
+      "body": "Kopieer de vaste callback-URL hierboven in deze gids, voeg hem toe aan de toegestane redirect-URL's in Enable Banking en genereer en download daarna het RSA-privésleutelbestand (PEM)."
+    },
+    "save_credentials": {
+      "title": "Verzegel Application ID en PEM-sleutel in de kluis",
+      "body": "Plak beide waarden in de Enable Banking-kaart in Tresorium, sla ze op in de versleutelde kluis en koppel daarna je banken op het scherm Bankkoppelingen."
+    }
+  },
+  "copyBoxes": {
+    "enable_banking_callback": {
+      "label": "Vaste Redirect URL"
+    }
+  },
+  "externalLinks": {
+    "signup": "Enable Banking Control Panel openen"
+  },
+  "caveat": "PSD2-toegang is strikt alleen-lezen en vereist periodieke verlenging van je banktoestemming (doorgaans elke 90–180 dagen). Registreer in productie het publieke HTTPS-domein van je Tresorium-instantie.",
+  "primaryCtaLabel": "Naar Enable Banking-formulier",
+  "keywords": [
+    "enable banking",
+    "psd2",
+    "open banking",
+    "bank",
+    "bankkoppeling",
+    "rekening",
+    "callback",
+    "redirect",
+    "rsa",
+    "pem"
+  ]
+}

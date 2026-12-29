@@ -1,0 +1,58 @@
+{
+  "title": "Núdzový trezor a offline obnovenie cez age",
+  "badge": "Offline šifrovanie .zip.age · Bez hesiel",
+  "summary": "Pripravte šifrovanú mapu kľúčových inštrukcií pre blízkych pomocou verejného šifrovania age, ktoré sa dešifruje úplne offline bez serverov Tresorium.",
+  "steps": {
+    "add_instructions": {
+      "title": "Spíšte účty, kontakty a miesta (žiadne heslá!)",
+      "body": "Uveďte, ktoré banky, poisťovne a poradcovia spravujú váš majetok a kde sú uložené papierové dokumenty — bez zapisovania hesiel alebo PINov."
+    },
+    "recipient_keygen": {
+      "title": "Dôveryhodný príjemca si vygeneruje pár kľúčov age",
+      "body": "Spustite age-keygen offline a vytvorte pár kľúčov. Súbor so súkromným kľúčom uchovávajte prísne mimo Tresorium (napríklad vo fyzickom trezore)."
+    },
+    "verify_public_key": {
+      "title": "Do Tresorium vložte iba verejný kľúč (age1…)",
+      "body": "Medzi príjemcov Núdzového trezoru pridajte iba verejný kľúč začínajúci reťazcom age1… — nikdy nevkladajte súkromný kľúč."
+    },
+    "export_bundle": {
+      "title": "Exportujte šifrovaný balík .zip.age",
+      "body": "Potvrďte opätovné overenie, stiahnite šifrovaný archív .zip.age a odovzdajte ho dôveryhodnej osobe alebo ho uložte offline."
+    },
+    "offline_drill": {
+      "title": "Vykonajte skúšku offline dešifrovania",
+      "body": "Každých 6–12 mesiacov si vyskúšajte dešifrovať balík pomocou príkazu nižšie, aby ste mali istotu, že obnova v núdzovej situácii prebehne hladko."
+    }
+  },
+  "copyBoxes": {
+    "age_keygen_cmd": {
+      "label": "Vygenerovanie páru kľúčov age (spustite lokálne)",
+      "hint": "Súbor emergency-recipient.key bezpečne uložte offline. Do Tresorium vložte iba vypísaný verejný kľúč (age1…)."
+    },
+    "age_decrypt_cmd": {
+      "label": "Offline dešifrovanie balíka obnovenia",
+      "hint": "Funguje úplne offline s nulovou závislosťou od serverov Tresorium."
+    }
+  },
+  "conditionalWarnings": {
+    "never_store_secrets": {
+      "title": "NIKDY sem neukladajte súkromné kľúče, PINy ani krypto seed frázy",
+      "body": "Núdzový trezor je mapa inštrukcií (čo existuje a koho kontaktovať), nie správca hesiel. Nikdy nevkladajte súkromné kľúče age, bankové heslá, kódy CVV ani 12/24-slovné seed frázy."
+    }
+  },
+  "externalLinks": {
+    "age_docs": "Oficiálna dokumentácia šifrovania age"
+  },
+  "caveat": "Kontrola inštrukcií každých 6–12 mesiacov a jedna skúška dešifrovania vám dajú istotu, že balík obnovenia bude fungovať, keď na tom bude záležať.",
+  "primaryCtaLabel": "Prejsť na export núdzového balíka",
+  "keywords": [
+    "núdzový",
+    "trezor",
+    "age",
+    "age-keygen",
+    "dešifrovať",
+    "obnovenie",
+    "offline",
+    "záloha"
+  ]
+}

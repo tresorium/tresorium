@@ -1,0 +1,54 @@
+{
+  "title": "券商交易歷史匯入（純檔案原則）",
+  "badge": "僅限 CSV/XLSX 檔案 · 零券商 API 金鑰",
+  "summary": "完全不必分享券商密碼或 API 金鑰，直接從券商對帳單檔案匯入股票交易、股息與現金異動。",
+  "steps": {
+    "choose_portfolio": {
+      "title": "選擇目標投資組合與範圍",
+      "body": "上傳前請先選準對應投資組合，避免應稅券商帳戶與免稅退休帳戶混雜。"
+    },
+    "upload_file": {
+      "title": "從券商匯出對帳單並上傳",
+      "body": "直接從券商網站（如 IBKR、XTB、Trading 212）下載 CSV 或 XLSX 格式的交易歷史並拖放至 Tresorium。"
+    },
+    "resolve_instruments": {
+      "title": "核對配對標的（ISIN、代號、MIC）",
+      "body": "確認每檔有價證券的交易所 MIC 與掛牌幣別，以利估值與稅務批次精確計算。"
+    },
+    "check_cash_fees": {
+      "title": "檢查手續費、股息與預扣稅",
+      "body": "送出前確認手續費、換匯紀錄與股息 WHT 皆正確無誤。"
+    },
+    "verify_lots": {
+      "title": "送出並核對目前持股",
+      "body": "將「持股」分頁中的最終股數與券商報表核對 — 時間重疊的匯入會自動安全略過重複項。"
+    }
+  },
+  "copyBoxes": {
+    "broker_checklist": {
+      "label": "券商檔案匯入查核清單",
+      "content": "1. 選對目標投資組合（應稅帳戶 vs 退休帳戶）\n2. 直接自券商匯出 CSV/XLSX 對帳單\n3. 確認 ISIN、MIC 與掛牌幣別\n4. 最終持股股數與券商報表相符"
+    }
+  },
+  "conditionalWarnings": {
+    "file_only_policy": {
+      "title": "刻意採用純檔案原則（不收券商 API 金鑰）",
+      "body": "Tresorium 刻意絕不要求提供券商 API 金鑰、Flex 密鑰或交易登入資訊。純檔案匯入徹底消除憑證外洩風險。"
+    }
+  },
+  "caveat": "檔案匯入可安全重複執行 — 切勿將券商密碼或交易 API 權杖交給外部服務。",
+  "primaryCtaLabel": "前往券商檔案匯入",
+  "keywords": [
+    "券商",
+    "匯入",
+    "檔案",
+    "csv",
+    "xlsx",
+    "ibkr",
+    "xtb",
+    "trading212",
+    "isin",
+    "mic",
+    "投資組合"
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "dataHealth": {
+    "title": "Sănătatea datelor",
+    "description": "Continuitatea acoperirii extraselor, solduri reconciliate, conflicte de import, documente incomplete, perechi de transfer, loturi și prospețimea evaluărilor.",
+    "emptyTitle": "Nicio problemă de sănătate a datelor",
+    "emptyDescription": "Toate conturile, extrasele, documentele și datele de piață verificate par consistente pentru perioada selectată.",
+    "issueCount": "{{count}} element(e) de revizuit",
+    "loadingTitle": "Se verifică sănătatea datelor",
+    "loadingDescription": "Se evaluează acoperirea extraselor, soldurile, importurile, documentele și datele de piață.",
+    "errorTitle": "Nu s-a putut încărca sănătatea datelor",
+    "errorDescription": "Verifică conexiunea și încearcă să reîmprospătezi diagnosticul.",
+    "disabledTitle": "Modulul Sănătatea datelor este dezactivat",
+    "disabledDescription": "Activează modulul Sănătatea datelor în Configurare spațiu pentru a urmări acoperirea extraselor, reconcilierea soldurilor și golurile de evaluare.",
+    "enableModuleAction": "Deschide configurarea spațiului",
+    "refresh": "Actualizează",
+    "openFullView": "Deschide sănătatea datelor",
+    "noScoreNote": "Doar diagnostice acționabile — fără scoruri numerice opace.",
+    "period": {
+      "from": "De la",
+      "to": "Până la (exclusiv)",
+      "range": "{{from}} până la {{to}}"
+    },
+    "summary": {
+      "coverageStatus": "Acoperire extrase",
+      "continuityDate": "Date continue din",
+      "statementContinuity": "Extrase continue din {{day}}",
+      "continuityUnknown": "Încă nestabilită",
+      "affectedReports": "Rapoarte afectate",
+      "noAffectedReports": "Niciunul",
+      "openIssues": "Constatări deschise",
+      "asOf": "Verificat la {{day}}"
+    },
+    "coverageStatus": {
+      "complete": "Completă",
+      "gapped": "Goluri detectate",
+      "unknown": "Necunoscută"
+    },
+    "openingState": {
+      "known": "Sold inițial cunoscut",
+      "unknown": "Sold inițial necunoscut"
+    },
+    "categories": {
+      "all": "Toate",
+      "statements": "Extrase",
+      "balances": "Solduri",
+      "imports": "Importuri",
+      "documents": "Documente",
+      "transfers": "Transferuri",
+      "lots": "Loturi și bază de cost",
+      "market": "Piață și cotații",
+      "modules": "Module"
+    },
+    "severity": {
+      "error": "Acțiune necesară",
+      "warning": "Avertisment",
+      "info": "Informare"
+    },
+    "reports": {
+      "accounts": "Conturi",
+      "cashflow": "Flux de numerar",
+      "budgets": "Bugete",
+      "documents": "Documente",
+      "net_worth": "Avere netă",
+      "tax_pit38": "PIT-38"
+    },
+    "table": {
+      "coverageTitle": "Acoperire extrase pe cont",
+      "coverageDescription": "Intervalele confirmate de extrase înregistrate se unifică automat. Loturile anulate prin revenire sunt excluse.",
+      "noAccounts": "Niciun cont activ în această vizualizare.",
+      "account": "Cont",
+      "status": "Acoperire",
+      "opening": "Sold inițial",
+      "ranges": "Intervale confirmate",
+      "gaps": "Goluri",
+      "completeSince": "Continuu din",
+      "actions": "Acțiune",
+      "noRanges": "Nedeclarat",
+      "noGaps": "Niciunul",
+      "importAction": "Importă extras",
+      "accountAction": "Deschide contul",
+      "issuesTitle": "Constatări acționabile",
+      "issuesDescription": "Fiecare constatare trimite direct la ecranul autorizat unde poate fi rezolvată.",
+      "finding": "Constatare",
+      "periodCol": "Perioadă",
+      "reportsCol": "Rapoarte afectate",
+      "fixAction": "Verifică și rezolvă",
+      "openSettings": "Deschide setările modulului",
+      "marketGapsGroupTitle": "{{count}} lipsuri de evaluare piață",
+      "marketGapsGroupDesc": "Cotațiile lipsă sunt grupate ca erorile critice să rămână sus.",
+      "expandGroup": "Extinde lista",
+      "collapseGroup": "Restrânge",
+      "fixValuations": "Actualizează evaluări"
+    },
+    "issues": {
+      "STATEMENT_GAP": {
+        "title": "Perioadă lipsă de extras",
+        "detail": "Gol între extrase confirmate ({{from}} până la {{to}}) pentru contul în {{currency}}."
+      },
+      "STATEMENT_COVERAGE_UNKNOWN": {
+        "title": "Perioada extrasului nu este confirmată",
+        "detail": "Contul are activitate fără niciun interval de extras confirmat. Golurile nu sunt niciodată ghicite din lipsa cheltuielilor."
+      },
+      "BALANCE_UNRECONCILED": {
+        "title": "Soldul final nu corespunde extrasului",
+        "detail": "La data de {{asOfDay}}, soldul din registru diferă de soldul final confirmat al extrasului (diferență {{delta}} {{currency}})."
+      },
+      "OPENING_BALANCE_UNKNOWN": {
+        "title": "Soldul inițial este necunoscut",
+        "detail": "Stabilește o ancoră cunoscută de sold inițial (din {{day}}) pentru ca soldurile curente și averea netă să poată fi verificate."
+      },
+      "IMPORT_PARTIAL_ROLLBACK": {
+        "title": "Lot de import parțial anulat",
+        "detail": "Lotul a avut {{reversedCount}} element(e) anulate și {{blockedCount}} blocate; acoperirea sa de extras este invalidată."
+      },
+      "IMPORT_CONFLICT": {
+        "title": "Conflict de import nerezolvat",
+        "detail": "S-au detectat {{count}} rând(uri) în conflict în timpul reconcilierii importului."
+      },
+      "IMPORT_CONFIRMATION_CONFLICT": {
+        "title": "Confirmări de contabilizare contradictorii",
+        "detail": "Tranzacția are {{count}} înregistrare/înregistrări de confirmare contradictorii din {{sources}} sursă/surse."
+      },
+      "DOCUMENT_INCOMPLETE": {
+        "title": "Document incomplet sau nelegat",
+        "detail": "Documentului ({{docType}}) îi lipsesc metadate obligatorii sau o tranzacție legată."
+      },
+      "TRANSFER_PROPOSAL_PENDING": {
+        "title": "Propunere de pereche de transfer în așteptare",
+        "detail": "Verifică și confirmă sau respinge perechea de transfer intern propusă."
+      },
+      "TRANSFER_PAIR_INCONSISTENT": {
+        "title": "Pereche de transfer inconsistentă",
+        "detail": "Cele două capete ale perechii de transfer legate prezintă o inconsistență ({{reason}})."
+      },
+      "LOT_FX_PENDING": {
+        "title": "Curs FX în așteptare pe lot fiscal",
+        "detail": "Lipsa conversiei FX oficiale pentru {{symbol}} ({{currency}}) blochează raportarea completă a impozitelor și a bazei de cost."
+      },
+      "COST_BASIS_GAP": {
+        "title": "Lipsește baza de cost de achiziție",
+        "detail": "Istoricul de achiziție sau baza de cost este incompletă pentru {{symbol}} ({{reason}})."
+      },
+      "MARKET_GAP": {
+        "title": "Lipsește cotația de piață sau cursul FX",
+        "detail": "Gol de cotație raportat de {{source}} ({{status}}) pentru {{instrument}}."
+      },
+      "BYOK_MARKET_GAP": {
+        "title": "Lipsește cotația de piață BYOK",
+        "detail": "Furnizorul de cotații BYOK {{source}} a raportat {{status}} pentru {{instrument}}."
+      },
+      "VALUATION_STALE": {
+        "title": "Evaluare învechită față de ședința de tranzacționare",
+        "detail": "Ultima evaluare ({{lastDay}}) precedă ședința de tranzacționare așteptată ({{expectedDay}})."
+      },
+      "VALUATION_GAP": {
+        "title": "Gol de evaluare în calculul averii nete",
+        "detail": "Lipsește cotația {{gapKind}} pentru {{instrument}} ({{daysAffected}} zi/zile)."
+      },
+      "SOURCE_MODULE_DISABLED": {
+        "title": "Diagnostice suplimentare într-un modul dezactivat",
+        "detail": "Activează modulul în setările spațiului pentru a inspecta și rezolva constatările din această sursă."
+      }
+    },
+    "inline": {
+      "cleanTitle": "Sănătatea datelor pare completă",
+      "cleanContinuity": "Continuu din {{day}}",
+      "issuesTitle": "{{count}} constatare/constatări privind sănătatea datelor",
+      "unknownCoverage": "Acoperirea extraselor nu este încă confirmată",
+      "firstAction": "Rezolvă prima problemă"
+    },
+    "statementPeriod": {
+      "toggleLabel": "Confirmă perioada de acoperire a extrasului",
+      "toggleHint": "Doar perioadele confirmate sunt folosite pentru a detecta golurile de extrase și a reconcilia soldurile finale. Fișierele CSV nu confirmă niciodată datele automat.",
+      "suggestedBadge": "Sugerată din antetul extrasului",
+      "fromDayLabel": "Data de început a extrasului",
+      "toDayLabel": "Data de sfârșit a extrasului",
+      "closingBalanceLabel": "Sold final din extras (opțional)",
+      "closingBalancePlaceholder": "ex. 1250.00",
+      "confirmedSummary": "Acoperire extras confirmată: {{fromDay}} – {{toDay}}"
+    },
+    "topAction": {
+      "badge": "Corecție prioritară"
+    },
+    "emptyFilteredTitle": "No issues in this category",
+    "emptyFilteredDescription": "Switch back to all categories to review the remaining items."
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "export-backup-guide": {
+    "title": "İstediğiniz an taşınabilir tam kasa yedeği",
+    "body": "Tüm defterinizi, belgelerinizi ve OpenAPI şemasını sağlayıcı bağımlılığı olmadan yerel olarak dışa aktarın. Kurtarma kitinizin yanında çevrimdışı bir kopya saklayın.",
+    "actionLabel": "Yedekleme ve geri yükleme rehberi",
+    "keywords": [
+      "dışa aktar",
+      "yedek",
+      "arşiv",
+      "openapi",
+      "zip",
+      "kopya"
+    ]
+  },
+  "connections-test-failed-help": {
+    "title": "Bağlantı testi başarısız — plan seviyesini ve anahtarı kontrol edin",
+    "body": "Çoğu hata yanlış plan seçimi (örn. CoinGecko Demo yerine Pro) veya anahtardaki fazladan boşluklardan kaynaklanır. Sağlayıcı kartındaki kurulum rehberini açın.",
+    "actionLabel": "Enable Banking rehberi",
+    "keywords": [
+      "hata",
+      "test",
+      "bağlantı",
+      "api",
+      "anahtar",
+      "coingecko",
+      "twelvedata"
+    ]
+  },
+  "security-passkeys-2fa": {
+    "title": "Passkeys, 2FA, oturumlar ve en az yetkili PAT'ler",
+    "body": "Bir Passkey veya TOTP 2FA kimlik doğrulayıcı ekleyin, etkin oturumları denetleyin ve Kişisel Erişim Belirteçlerini (PAT) yalnızca ihtiyaç duyulan özellik kapsamıyla sınırlandırın.",
+    "actionLabel": "Takma ad ve Gelen Kutusu kurulum rehberi",
+    "keywords": [
+      "güvenlik",
+      "passkey",
+      "2fa",
+      "totp",
+      "oturumlar",
+      "pat",
+      "belirteç",
+      "takma adlar"
+    ]
+  },
+  "security-2fa-off-help": {
+    "title": "2FA (TOTP) etkinleştirin veya bir Passkey kaydedin",
+    "body": "Hesabınız şu anda yalnızca parolaya dayanıyor. İkinci bir doğrulama faktörü veya Passkey eklemek finansal kasanıza erişimi önemli ölçüde güçlendirir.",
+    "keywords": [
+      "2fa",
+      "totp",
+      "passkey",
+      "parola",
+      "güvenlik"
+    ]
+  },
+  "emergency-age-bundle": {
+    "title": "Sevdikleriniz için çevrimdışı şifreli .zip.age kurtarma kiti",
+    "body": "Alıcınızın herkese açık age anahtarıyla şifrelenmiş hesap, poliçe ve iletişim haritası hazırlayın — hiçbir sunucu bağımlılığı olmadan tamamen çevrimdışı çözülebilir.",
+    "actionLabel": "age kurtarma adım adım rehberi",
+    "keywords": [
+      "acil durum",
+      "kasa",
+      "age",
+      "kurtarma",
+      "sevdikleriniz",
+      "çevrimdışı"
+    ]
+  },
+  "emergency-no-secrets-rule": {
+    "title": "Parolaları, PIN'leri ve kripto tohum ifadelerini Acil durum kasası dışında tutun",
+    "body": "Özel age anahtarlarını, banka parolalarını veya 12/24 kelimelik kurtarma ifadelerini asla burada saklamayın — yalnızca nerede güvenle tutulduklarını kaydedin.",
+    "actionLabel": "Acil durum paketine git",
+    "keywords": [
+      "acil durum",
+      "sırlar",
+      "tohum",
+      "parola",
+      "özel anahtar",
+      "güvenlik"
+    ]
+  },
+  "emergency-review-due-help": {
+    "title": "Düzenli Acil durum kasası gözden geçirme zamanı",
+    "body": "Son kontrolünüzün üzerinden epey zaman geçti. Kurumları ve age alıcılarını gözden geçirin ve hızlı bir çevrimdışı şifre çözme tatbikatı yapın.",
+    "actionLabel": "Çevrimdışı şifre çözme rehberi",
+    "keywords": [
+      "gözden geçirme",
+      "acil durum",
+      "kasa",
+      "tatbikat",
+      "age"
+    ]
+  },
+  "data-health-fix-priority": {
+    "title": "Veri sağlığında önce neyi düzeltmelisiniz?",
+    "body": "Kırmızı ekstre boşlukları, açılış bakiyeleri ve içe aktarma çakışmalarıyla başlayın — bunlar bakiyeleri ve vergi raporlarını doğrudan etkiler. Piyasa fiyatı boşlukları temel defter sorunlarını gölgelememek için aşağıda ayrı gruplanır.",
+    "actionLabel": "Sorun listesine git",
+    "keywords": [
+      "veri sağlığı",
+      "boşluklar",
+      "ekstreler",
+      "açılış bakiyesi",
+      "çakışmalar"
+    ]
+  },
+  "data-health-critical-signal": {
+    "title": "Kritik bütünlük sorunları rapor eksiksizliğini etkiliyor",
+    "body": "Yıllık vergi veya net varlık toplamlarına güvenmeden önce ekstre boşluklarını kapatmak ya da bakiyeleri mutabık kılmak için her kritik öğedeki doğrudan Düzelt bağlantısını izleyin.",
+    "actionLabel": "Öncelikli sorunları incele",
+    "keywords": [
+      "veri sağlığı",
+      "kritik",
+      "hata",
+      "düzelt"
+    ]
+  },
+  "ai-settings-byok-local": {
+    "title": "%100 isteğe bağlı AI: bulut BYOK veya yerel Ollama",
+    "body": "Siz bir sağlayıcı seçip özellik bazlı izin verene kadar Tresorium kesinlikle yerel kalır. Bulut API anahtarları çalışma alanı kasanızda şifrelenir ve tüm izinleri tek tıkla iptal edebilirsiniz.",
+    "actionLabel": "AI kurulum rehberi",
+    "keywords": [
+      "ai",
+      "ayarlar",
+      "byok",
+      "ollama",
+      "izin",
+      "gizlilik"
+    ]
+  },
+  "ai-settings-local-unavailable-signal": {
+    "title": "Bu sunucuda yerel AI motoruna ulaşılamıyor",
+    "body": "Tresorium asla sessizce bulut API'lerine geçmez. Bir BYOK bulut sağlayıcısına geçin veya sunucu yöneticinizden yerel Ollama uç noktasını yapılandırmasını isteyin.",
+    "keywords": [
+      "ollama",
+      "yerel",
+      "erişilemiyor",
+      "ai ayarları"
+    ]
+  },
+  "assistant-proposals-workflow": {
+    "title": "Salt okunur araçlar, satır içi öneriler ve geçici sohbet",
+    "body": "Her rakam etkin görünümünüzdeki deterministik salt okunur araçlardan gelir. Sohbet turları yalnızca tarayıcı belleğinde yaşar; önerilen işlemler, bütçeler, kurallar veya hedefler ise açık incelemeniz ve tek tık onayınız için aşağıda bekler.",
+    "actionLabel": "Önerilere git",
+    "keywords": [
+      "asistan",
+      "treso",
+      "öneriler",
+      "yetenekler",
+      "sohbet",
+      "mcp"
+    ]
+  },
+  "assistant-disabled-mode-a-signal": {
+    "title": "AI açmadan yerel Treso'yu kullanın",
+    "body": "Hiçbir AI çağrısı yapmadan anlık harcama/bütçe raporları çalıştırmak, işlem eklemek, yerel fiş iliştirmek ve bağlamsal rehberleri okumak için Treso çekmecesini istediğiniz zaman açın.",
+    "actionLabel": "AI kurulum rehberi",
+    "keywords": [
+      "asistan",
+      "yerel",
+      "yapay zekasız",
+      "treso"
+    ]
+  },
+  "suggestions-vs-assistant-queue": {
+    "title": "Belge ve kategori AI taslakları ile Treso önerileri farkı",
+    "body": "Bu kuyruk fiş OCR, kategorisiz işlemler ve banka PDF önizlemeleri için isteğe bağlı AI taslaklarını toplar — deterministik kurallar her zaman önce çalışır. Sohbet veya hızlı komutlardan gelen işlem önerileri /assistant ekranında yer alır.",
+    "actionLabel": "Treso işlemlerini aç",
+    "keywords": [
+      "öneriler",
+      "taslaklar",
+      "ocr",
+      "kategoriler",
+      "kuyruk",
+      "onay"
+    ]
+  },
+  "suggestions-pending-signal": {
+    "title": "İncelemenizi bekleyen AI taslakları var",
+    "body": "Onaylamadan önce satıcıyı, tutarı veya kategoriyi satır içinde düzenleyin. Siz «Onayla ve kaydet» düğmesine tıklayana kadar defterinizde veya belgelerinizde hiçbir şey değişmez.",
+    "actionLabel": "Taslakları incele",
+    "keywords": [
+      "öneriler",
+      "bekleyen",
+      "inceleme",
+      "onayla"
+    ]
+  },
+  "export-restore-verify": {
+    "title": "Uygulamadan önce her zaman geri yükleme planını önizleyin",
+    "body": "SHA-256 özeti ve tablo bazında kayıt sayıları içeren salt okunur bir geri yükleme önizlemesi oluşturmak için ZIP yedeğinizi ve hedef kapsamları seçin. Uygulamak için Alan Sahibi parolasıyla yeniden kimlik doğrulama gerekir.",
+    "actionLabel": "Yedekleme ve geri yükleme rehberi",
+    "keywords": [
+      "dışa aktar",
+      "geri yükle",
+      "önizleme",
+      "özet",
+      "yeniden doğrulama"
+    ]
+  },
+  "export-scope-warning-signal": {
+    "title": "Tam yedek erişebildiğiniz tüm kapsamları dışa aktarır",
+    "body": "Etkin görünümünüz Benim veya Bizim olarak filtrelenmiş olsa bile taşınabilir ZIP dışa aktarımı bu çalışma alanında erişebildiğiniz tüm verileri içerir.",
+    "actionLabel": "Yedekleme ve geri yükleme rehberi",
+    "keywords": [
+      "dışa aktar",
+      "kapsam",
+      "tümü",
+      "yedek",
+      "gizlilik"
+    ]
+  },
+  "onboarding-step-1-locale": {
+    "title": "Adım 1: Dil, ülke ve temel para birimi",
+    "body": "Çalışma alanı dilinizi, ülkenizi (etkin ülke paketlerini belirler), saat diliminizi ve temel para biriminizi seçin. Bu ekrana istediğiniz zaman dönebilirsiniz.",
+    "keywords": [
+      "kurulum",
+      "dil",
+      "ülke",
+      "para birimi",
+      "saat dilimi"
+    ]
+  },
+  "onboarding-step-2-goals": {
+    "title": "Adım 2: Yaşam hedefleri veya sakin bir ön ayar seçin",
+    "body": "Gezinmeyi sade tutmak için Basit veya Standart ile başlayın — yalnızca bugün aktif olarak kullandığınız özellikleri açarsınız.",
+    "keywords": [
+      "kurulum",
+      "ön ayar",
+      "hedefler",
+      "basit",
+      "standart"
+    ]
+  },
+  "onboarding-step-3-modules": {
+    "title": "Adım 3: İsteğe bağlı modülleri güvenle açıp kapatın",
+    "body": "Bir modülü etkinleştirmek ekranını ve bileşenlerini ekler; kapatmak ise geçmiş kayıtlarınızı asla silmeden temizce gizler.",
+    "keywords": [
+      "kurulum",
+      "modüller",
+      "yapılandırma",
+      "etkinleştir",
+      "kapat"
+    ]
+  },
+  "onboarding-step-4-appearance": {
+    "title": "Adım 4: Tema, yerleşim ve isteğe bağlı kural paketi",
+    "body": "Kaydetmeden önce açık/koyu renk modlarını ve kenar çubuğu ile üst gezinme yerleşimini canlı önizleyin. İlk günden hızlı kategorileme için başlangıç kural paketi de uygulayabilirsiniz.",
+    "keywords": [
+      "kurulum",
+      "tema",
+      "görünüm",
+      "yerleşim",
+      "kural paketi"
+    ]
+  }
+}

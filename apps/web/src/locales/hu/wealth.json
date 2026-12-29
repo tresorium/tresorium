@@ -1,0 +1,901 @@
+{
+  "crypto": {
+    "title": "Kriptoegyenlegek",
+    "watchOnlyBadge": "Csak figyelhető",
+    "subtitle": "Nyilvános címek figyelése, kézi pozíciók, tőzsdei CSV importok és egyenleg-egyeztetés.",
+    "includeArchived": "Archiváltak",
+    "disabledTitle": "A Befektetések modul ki van kapcsolva",
+    "disabledDescription": "Kapcsold be a Befektetések és nettó vagyon modult a Munkaterület beállításaiban a kriptoegyenlegek követéséhez.",
+    "enableModuleAction": "Munkaterület beállításai",
+    "errorTitle": "Nem sikerült betölteni a kriptoadatokat",
+    "errorDescription": "Ellenőrizd a kapcsolatod és próbáld újratölteni.",
+    "securityNoticeTitle": "Csak nyilvános címek — soha ne illessz be privát kulcsot vagy seed kifejezést",
+    "securityNoticeBody": "Nyilvános cím hozzáadása egyenleglekérdezéskor felfedi azt a beállított blokklánc RPC/Esplora szolgáltató felé. A privát kulcsok (WIF, hex, xprv, Solana kulcspárok), keystore fájlok és 12–24 szavas seed kifejezések szigorúan elutasításra kerülnek.",
+    "actions": {
+      "addAddress": "Nyilvános cím",
+      "addManual": "Kézi pozíció",
+      "importCsv": "Tőzsdei CSV import",
+      "refreshBalance": "Egyenleg frissítése",
+      "archive": "Archiválás",
+      "retry": "Újra",
+      "cancel": "Mégse",
+      "save": "Mentés",
+      "updateValuations": "Értékelések frissítése",
+      "openConnections": "Adatforrások"
+    },
+    "toasts": {
+      "addressAdded": "Csak figyelhető nyilvános cím mentve.",
+      "balanceRefreshed": "Megfigyelt egyenleg-pillanatkép rögzítve.",
+      "addressArchived": "Cím archiválva; a megfigyelési előzmények megmaradtak.",
+      "manualAdded": "Kézi kriptopozíció mentve.",
+      "csvImported": "{{imported}} sor importálva ({{duplicates}} duplikátum kihagyva).",
+      "reconciled": "Egyeztetési döntés rögzítve."
+    },
+    "addresses": {
+      "title": "Megfigyelt nyilvános címek",
+      "description": "Csak olvasható natív azonnali egyenlegek közvetlenül nyilvános lánc-csomópontokról lekérdezve.",
+      "emptyTitle": "Még nincs csak figyelhető cím",
+      "emptyDescription": "Adj hozzá Bitcoin, EVM vagy Solana nyilvános címet a szolgáltatói tájékoztató elfogadása után.",
+      "archived": "Archivált",
+      "neverObserved": "Még nincs lekérdezve",
+      "observedAt": "Megfigyelve: {{time}}",
+      "historyCount": "Előzmények ({{count}})",
+      "showEmpty": "Figyelt cím hozzáadása",
+      "hideEmpty": "Elrejtés"
+    },
+    "manual": {
+      "title": "Kézi pozíciók és tőzsdei CSV",
+      "description": "Saját rögzítésű állományok, elkülönítve a megfigyelt csomóponti pillanatképektől.",
+      "emptyTitle": "Még nincs kézi pozíció",
+      "emptyDescription": "Adj hozzá kézi kriptocsomagot, vagy importálj tőzsdei CSV kivonatot.",
+      "costBasis": "Bekerülési érték",
+      "source": {
+        "manual": "Kézi",
+        "exchange_csv": "Tőzsdei CSV"
+      }
+    },
+    "reconciliation": {
+      "title": "Egyenleg-egyeztetés",
+      "description": "A kézi főkönyvi pozíciók és a láncon megfigyelt egyenlegek eltérhetnek új átutalások vagy díjak miatt.",
+      "conflictCount": "{{count}} eltérés",
+      "manualVsObserved": "Kézi: {{manual}} {{symbol}} · Megfigyelt: {{observed}} {{symbol}} · Eltérés: {{delta}} {{symbol}}",
+      "preferObserved": "Megfigyelt választása",
+      "preferManual": "Kézi választása",
+      "status": {
+        "aligned": "Egyező",
+        "conflict": "Eltérés",
+        "resolved": "Feloldva",
+        "pending_observation": "Megfigyelésre vár",
+        "manual_only": "Csak kézi bejegyzés"
+      },
+      "manualOnlyDetail": "Nincs figyelt on-chain cím — kézi egyenleg: {{manual}} {{symbol}}"
+    },
+    "prices": {
+      "title": "CoinGecko azonnali ár és előzmény",
+      "description": "Gyorsítótárazott értékelések a követett eszközeidhez.",
+      "points": "{{count}} árpont",
+      "spotAt": "Jegyzés: {{time}} · {{source}}",
+      "dayCol": "Nap",
+      "timestampCol": "Jegyzés ideje",
+      "priceCol": "Ár",
+      "noHistory": "Még nincs történelmi árpont.",
+      "stale": "Elavult gyorsítótár",
+      "entitlementMissing": "Az árfrissítéshez jogosultság szükséges",
+      "sources": {
+        "manual_entry": "Manual entry"
+      }
+    },
+    "addressDialog": {
+      "title": "Csak figyelhető nyilvános cím hozzáadása",
+      "description": "Kizárólag nyilvános fogadó címet adj meg. Soha ne illessz be kulcsot vagy helyreállítási seedet.",
+      "secretWarning": "Biztonsági ellenőrzés: WIF kulcsok, 64-hex privát kulcsok, xprv, keystore-ok és 12–24 szavas seed kifejezések minden RPC kérés előtt blokkolva vannak.",
+      "labelPlaceholder": "pl. Hardvertárca hideg BTC",
+      "addressPlaceholder": "bc1q..., 0x... vagy Solana cím",
+      "disclosureCheckbox": "Megértettem, hogy az egyenleg lekérdezése felfedi a nyilvános címet a külső RPC/Esplora szolgáltató felé.",
+      "fetchInitial": "Aktuális on-chain egyenleg azonnali lekérése"
+    },
+    "manualDialog": {
+      "title": "Kézi kriptopozíció hozzáadása",
+      "description": "Állomány rögzítése a megfigyelt RPC pillanatképek módosítása nélkül."
+    },
+    "csvDialog": {
+      "title": "Tőzsdei CSV importálása",
+      "description": "Azonnali vételek, eladások, befizetések, kivétek és díjak determinisztikus feldolgozása.",
+      "useTemplate": "Minta CSV betöltése"
+    },
+    "fields": {
+      "chain": "Hálózat",
+      "visibility": "Láthatóság",
+      "label": "Megnevezés",
+      "address": "Nyilvános cím",
+      "symbol": "Eszköz szimbólum",
+      "tradeKind": "Irány",
+      "quantity": "Mennyiség",
+      "acquiredAt": "Időbélyeg",
+      "costBasis": "Bekerülési érték",
+      "currency": "Pénznem",
+      "externalId": "Külső ID (opcionális)",
+      "notes": "Megjegyzés (opcionális)",
+      "csvText": "CSV tartalom"
+    },
+    "errors": {
+      "secretForbidden": "Privát kulcsok, seed kifejezések és keystore fájlok megadása szigorúan tilos.",
+      "cardSecretForbidden": "Kártyatitkok megadása tilos.",
+      "disclosureRequired": "Előbb fogadd el a nyilvános cím RPC/Esplora szolgáltató felé történő felfedését.",
+      "invalidAddress": "Adj meg érvényes nyilvános címet a kiválasztott hálózathoz.",
+      "unsupportedChain": "Nem támogatott blokklánc-hálózat.",
+      "duplicateAddress": "Ez a nyilvános cím már regisztrálva van ebben a hatókörben.",
+      "chainMismatch": "Az RPC csomópont a várttól eltérő lánc-azonosítót jelentett.",
+      "duplicateExternalId": "Már létezik pozíció ezzel a külső azonosítóval.",
+      "coingeckoMismatch": "A CoinGecko eszköz-azonosítónak egyeznie kell a hálózat natív érméjével.",
+      "invalidCsv": "Nem sikerült feldolgozni a tőzsdei CSV sorokat.",
+      "invalidQuantity": "Ellenőrizd a mennyiség, ár és dátum formátumát.",
+      "moduleDisabled": "Előbb kapcsold be a Befektetések és nettó vagyon modult a Munkaterület beállításaiban.",
+      "forbidden": "A munkaterületi szerepköröd nem engedi ezt a műveletet.",
+      "generic": "Nem sikerült teljesíteni a kriptokérést. Próbáld újra."
+    },
+    "summary": {
+      "holdingsValue": "Kriptó állomány értéke",
+      "observedValue": "Figyelt tárcák értéke",
+      "manualValue": "Kézi állomány értéke",
+      "observedAlso": "Figyelt tárcák: {{amount}}",
+      "noValuationYet": "Még nincs piaci értékelés",
+      "valuedCount": "{{valued}} értékelt pozíció",
+      "positionsCount": "Követett tételek",
+      "positionsSub": "{{manual}} kézi · {{addresses}} figyelt",
+      "observedAlsoLabel": "Figyelt tárcák:",
+      "closedManualPositions": "Minden kézi pozíció lezárva",
+      "partialValuation": "Részleges értékelés: {{valued}} / {{open}} nyitott eszköz"
+    },
+    "chains": {
+      "other": "Other network"
+    },
+    "tradeKinds": {
+      "buy": "Buy",
+      "sell": "Sell",
+      "deposit": "Deposit",
+      "withdrawal": "Withdrawal",
+      "fee": "Fee"
+    }
+  },
+  "metals": {
+    "title": "Fizikai nemesfémek",
+    "subtitle": "Érmék, tömbök, pontos színfém tömeg, visszavásárlási árréses értékelés és hivatalos NBP rögzítés.",
+    "refresh": "Árak frissítése",
+    "refreshing": "Frissítés…",
+    "addLot": "Új nemesfém tétel",
+    "disabled": {
+      "title": "A Befektetések és nettó vagyon modul ki van kapcsolva",
+      "description": "Kapcsold be a Befektetések és nettó vagyon modult a Munkaterület beállításaiban fizikai arany, ezüst, platina és palládium követéséhez.",
+      "action": "Munkaterület beállításai"
+    },
+    "controls": {
+      "unitLabel": "Megjelenített egység",
+      "unitGrams": "Gramm (g)",
+      "unitOunces": "Trójai uncia (t oz)",
+      "currencyLabel": "Pénznem",
+      "metalLabel": "Grafikon fém",
+      "includeArchived": "Archiváltak"
+    },
+    "metalNames": {
+      "XAU": "Arany (XAU)",
+      "XAG": "Ezüst (XAG)",
+      "XPT": "Platina (XPT)",
+      "XPD": "Palládium (XPD)"
+    },
+    "forms": {
+      "coin": "Érme",
+      "bar": "Tömb",
+      "other": "Egyéb"
+    },
+    "visibility": {
+      "shared": "Közös",
+      "private": "Privát"
+    },
+    "summary": {
+      "costLabel": "Beszerzési költség",
+      "spotLabel": "Piaci (spot) érték",
+      "buybackLabel": "Visszavásárlási érték (árrés után)",
+      "spreadCostLabel": "Kereskedői árrés költsége",
+      "spotGainLabel": "spot vs. költség",
+      "buybackGainLabel": "visszavásárlás vs. költség",
+      "lotsCount": "{{valued}} / {{total}} tétel értékelve",
+      "pureMassLabel": "Színfém tömeg",
+      "fxOrQuoteMissing": "Árjegyzésre vagy FX árfolyamra vár",
+      "byMetalTitle": "Állomány fémenként"
+    },
+    "chart": {
+      "title": "Nemzetközi spot ár és előzmény",
+      "description": "A megjelenített egység ({{unit}}) és pénznem ({{currency}}) csak az árakat váltja át; a tárolt színfém tömeg soha nem változik.",
+      "spotNow": "Spot: {{price}}",
+      "delayedNotice": "Adatkésés: ~{{seconds}} mp ({{tier}} · {{source}})",
+      "delayLive": "Adatforrás: {{tier}} · {{source}}",
+      "stale": "Elavult gyorsítótár",
+      "entitlementMissing": "Az élő frissítéshez árjegyzési jogosultság szükséges; gyorsítótárazott vagy kézi adatok láthatók.",
+      "pollHint": "Automatikus frissítés {{seconds}} mp-enként aktív lapnál.",
+      "tradingViewNotice": "Interaktív grafikon: TradingView Lightweight Charts™ (Apache-2.0, Copyright TradingView, Inc.).",
+      "tradingViewLinkLabel": "TradingView",
+      "noHistory": "Még nincs gyorsítótárazott árelőzmény a választott fémhez.",
+      "tableCaption": "Akadálymentes árelőzmény-táblázat a grafikon sorozatával",
+      "colDay": "Nap",
+      "colQuotedAt": "Jegyzés ideje",
+      "colPricePerUnit": "Ár ({{currency}} / {{unit}})",
+      "colSource": "Forrás",
+      "scopeLabel": "Árfolyamsor hatóköre"
+    },
+    "nbp": {
+      "title": "Hivatalos NBP arany referenciaár (PLN/g)",
+      "badge": "goldPL:XAU · Rögzítés",
+      "description": "Különálló hivatalos Narodowy Bank Polski színarany (1000‰) grammár-rögzítés, soha nem keverve a nemzetközi XAU spot forrásokkal.",
+      "noQuote": "Még nincs gyorsítótárazott hivatalos NBP aranyárfolyam.",
+      "rateLabel": "Hivatalos rögzített ár",
+      "effectiveDayLabel": "Érvényességi nap: {{day}}",
+      "separationNote": "Csak referencia — a fenti nemzetközi spot állományok továbbra is {{instrument}} alapon maradnak.",
+      "colDay": "Érvényességi nap",
+      "colRate": "NBP árfolyam (PLN/g)"
+    },
+    "lots": {
+      "title": "Fizikai nemesfém tételek",
+      "description": "Pontos racionális bruttó tömeg, finomság (‰) és színfém tömeg, egység- és pénznemváltáson át megőrizve.",
+      "emptyTitle": "Még nincs rögzített nemesfém tétel",
+      "emptyDescription": "Adj hozzá érmét, tömböt vagy egyéb fizikai nemesfém tételt a színfém tömeg és visszavásárlási érték követéséhez.",
+      "viewerNotice": "A Megtekintő hozzáférés csak olvasható. Tételek hozzáadásához vagy frissítéséhez kérj meg egy tulajdonost vagy szerkesztőt.",
+      "pureLabel": "Színfém tömeg",
+      "grossLabel": "Bruttó × finomság",
+      "spreadLabel": "Visszavásárlási árrés",
+      "acquiredLabel": "Beszerzés",
+      "costLabel": "Költség",
+      "spotLabel": "Spot",
+      "buybackLabel": "Visszavásárlás",
+      "archivedBadge": "Archivált",
+      "edit": "Szerkesztés",
+      "archive": "Archiválás",
+      "archiveConfirmTitle": "Nemesfém tétel archiválása?",
+      "archiveConfirmDescription": "Az archiválás eltávolítja a(z) {{name}} tételt az aktív összesítőkből, miközben megőrzi az előzményeit.",
+      "archiveConfirmAction": "Tétel archiválása"
+    },
+    "dialog": {
+      "createTitle": "Fizikai nemesfém tétel hozzáadása",
+      "createDescription": "Rögzítsd az érme vagy tömb tömegét, ezrelékes (‰) finomságát, beszerzési költségét és a kereskedői árrést.",
+      "editTitle": "Nemesfém tétel szerkesztése",
+      "editDescription": "Frissítsd a rögzített tömeget, finomságot, beszerzési költséget vagy kereskedői árrést.",
+      "unitMassNote": "A színfém tömeg pontos racionális számként számítódik ki a bruttó tömegből és finomságból."
+    },
+    "fields": {
+      "visibility": "Láthatóság",
+      "metalCode": "Fém",
+      "form": "Forma",
+      "name": "Tétel neve",
+      "namePlaceholder": "pl. Britannia 1 oz aranyérme",
+      "units": "Darabszám",
+      "grossWeight": "Bruttó tömeg / db",
+      "grossUnit": "Beviteli tömegegység",
+      "purityPerMille": "Finomság (‰)",
+      "acquiredOn": "Beszerzés dátuma",
+      "costAmount": "Teljes beszerzési költség",
+      "costCurrency": "Költség pénzneme",
+      "spreadPercent": "Visszavásárlási árrés (%)",
+      "notes": "Megjegyzés (opcionális)"
+    },
+    "errors": {
+      "moduleDisabled": "Előbb kapcsold be a Befektetések és nettó vagyon modult a Munkaterület beállításaiban.",
+      "forbidden": "A munkaterületi szerepköröd nem engedi a nemesfém tételek módosítását.",
+      "notFound": "Ez a nemesfém tétel nem található az aktív hatókörben.",
+      "cardSecretForbidden": "Kártyatitkok megadása szigorúan tilos.",
+      "invalidLot": "Ellenőrizd a tömeget, finomságot (0 < ‰ ≤ 1000), költséget és árrést (0–100%).",
+      "generic": "Nem sikerült betölteni vagy frissíteni a nemesfém adatokat. Próbáld újra."
+    },
+    "actions": {
+      "updateValuations": "Értékelések frissítése",
+      "openConnections": "Adatforrások"
+    }
+  },
+  "property": {
+    "title": "Ingatlanok, járművek és hitelek",
+    "subtitle": "Ingatlan- és járműértékelések, pontos törlesztési tervek és adósságtörlesztési tervezés.",
+    "errorTitle": "Nem sikerült betölteni az ingatlan- és hiteladatokat",
+    "moduleDisabledTitle": "A Befektetések és nettó vagyon modul ki van kapcsolva",
+    "moduleDisabledDescription": "Kapcsold be a modult a Munkaterület beállításaiban ingatlanok, hitelek és törlesztési tervek követéséhez.",
+    "openSetup": "Munkaterület beállításai",
+    "refresh": "Frissítés",
+    "addProperty": "Új eszköz",
+    "editProperty": "Eszköz szerkesztése",
+    "propertyDialogDesc": "Kövesd a beszerzést, opcionális eladási bevételt és eszközadatokat.",
+    "addAppraisal": "Értékbecslés",
+    "addLoan": "Új hitel",
+    "editLoan": "Hitel szerkesztése",
+    "loanDialogDesc": "Pontos racionális törlesztésszámítás; kamat- vagy módváltáskor az előretekintő részletek újraszámolódnak.",
+    "recordPayment": "Befizetés rögzítése",
+    "kpiAssets": "Eszközök értéke",
+    "kpiAssetsSub": "{{active}} aktív · {{disposed}} eladott",
+    "kpiDebt": "Fennálló tartozás",
+    "kpiDebtSub": "{{active}} aktív · {{closed}} lezárt",
+    "kpiEquity": "Nettó ingatlantőke",
+    "fxMissingNote": "{{count}} tételnél hiányzik az alappénznemre váltó FX árfolyam",
+    "assetsTitle": "Ingatlanok és járművek",
+    "assetsDescription": "Beszerzési/eladási dátumok és időszakos értékbecslési idővonal.",
+    "assetsEmptyTitle": "Még nincs ingatlan vagy jármű",
+    "assetsEmptyDescription": "Adj hozzá ingatlant vagy járművet értékbecslések és kapcsolódó hitelek rögzítéséhez.",
+    "disposedBadge": "Eladva: {{day}}",
+    "acquiredMeta": "Beszerzés: {{day}} · Költség: {{cost}}",
+    "proceedsMeta": "Bevétel: {{amount}}",
+    "gainLossLabel": "Eredmény: {{amount}}",
+    "equityLabel": "Saját tőke: {{amount}}",
+    "appraisalTimelineTitle": "Értékbecslési előzmények",
+    "loansTitle": "Hitelek és jelzálogok",
+    "loansDescription": "A tényleges könyvelt törlesztések szigorúan elválasztva maradnak az előrejelzett ütemtervektől.",
+    "loansEmptyTitle": "Még nincs rögzített hitel",
+    "loansEmptyDescription": "Adj hozzá jelzálog-, autó- vagy személyi kölcsönt a törlesztések és előtörlesztések követéséhez.",
+    "closedBadge": "Kifizetve",
+    "loanMeta": "{{rate}} / év · Részlet: {{payment}} · {{remaining}}/{{term}} hó hátra",
+    "principalMeta": "Eredeti: {{amount}}",
+    "actualTab": "Tényleges ({{count}})",
+    "forecastTab": "Előrejelzés ({{months}} hó)",
+    "actualSummary": "Befizetve: {{total}} (kamat: {{interest}})",
+    "forecastSummary": "Előrejelzett hátralévő kamat: {{interest}}",
+    "actualEmpty": "Még nincs rögzített tényleges törlesztőrészlet.",
+    "forecastEmpty": "Nincs további ütemezett törlesztőrészlet.",
+    "plannerTitle": "Adósságtörlesztési tervező",
+    "plannerDescription": "Hasonlítsd össze a lavina és hógolyó stratégiát a felszabaduló törlesztők automatikus átgörgetésével.",
+    "extraMonthlyLabel": "Extra havi keret ({{currency}})",
+    "simulate": "Szimuláció",
+    "simulating": "Szimuláció…",
+    "plannerEmpty": "Adj hozzá pozitív egyenlegű aktív hitelt a törlesztési stratégiák szimulálásához.",
+    "baselineCard": "Csak minimumok",
+    "monthsCount": "{{months}} hónap",
+    "totalInterestLabel": "Kamat: {{amount}}",
+    "debtFreeDateLabel": "Tartozásmentes: {{date}}",
+    "recommendedBadge": "Legkisebb kamat",
+    "savedSummary": "Megtakarítás: {{interest}} · {{months}} hóval gyorsabb",
+    "visPrivate": "Privát",
+    "visShared": "Közös",
+    "noneProperty": "Nincs",
+    "colDate": "Dátum",
+    "colMethod": "Módszer",
+    "colValue": "Érték",
+    "colNotes": "Megjegyzés",
+    "colOpening": "Nyitó",
+    "colPrincipal": "Tőke",
+    "colInterest": "Kamat",
+    "colExtra": "Extra",
+    "colTotal": "Összesen",
+    "colOutstanding": "Tartozás",
+    "colLoan": "Hitel",
+    "colBalance": "Egyenleg",
+    "colRate": "Kamat",
+    "colPayoffMonth": "Hónap",
+    "colDebtFreeDate": "Tartozásmentes",
+    "assetKinds": {
+      "real_estate": "Ingatlan",
+      "vehicle": "Jármű"
+    },
+    "methods": {
+      "manual": "Kézi",
+      "appraisal": "Értékbecslés",
+      "market_index": "Piaci index",
+      "purchase": "Vásárlás",
+      "disposal": "Eladás"
+    },
+    "loanKinds": {
+      "mortgage": "Jelzálog",
+      "auto": "Autóhitel",
+      "personal": "Személyi",
+      "credit_card": "Hitelkártya",
+      "student": "Diákhitel",
+      "other": "Egyéb"
+    },
+    "modes": {
+      "shorten": "Futamidő rövidítése",
+      "reduce": "Törlesztő csökkentése"
+    },
+    "strategies": {
+      "avalanche": "Lavina (legmagasabb kamat)",
+      "snowball": "Hógolyó (legkisebb tartozás)"
+    },
+    "fields": {
+      "visibility": "Láthatóság",
+      "currency": "Pénznem",
+      "kind": "Típus",
+      "name": "Név",
+      "lender": "Hitelező (opcionális)",
+      "acquiredOn": "Beszerzés dátuma",
+      "acquisitionCost": "Beszerzési költség",
+      "disposedOn": "Eladás dátuma",
+      "disposalProceeds": "Eladási bevétel",
+      "notes": "Megjegyzés",
+      "prepaymentMode": "Előtörlesztés hatása",
+      "principal": "Tőkeösszeg",
+      "ratePct": "Éves kamat (%)",
+      "termMonths": "Futamidő (hónap)",
+      "remainingMonths": "Hátralévő (hónap)",
+      "linkedProperty": "Kapcsolt eszköz",
+      "startedOn": "Kezdő dátum",
+      "extraPrepayment": "Extra előtörlesztés",
+      "extraOnly": "Csak előtörlesztés (havi esedékességen kívül)",
+      "paymentOverride": "Törlesztő felülírása (opcionális)"
+    },
+    "errors": {
+      "moduleDisabled": "Előbb kapcsold be a Befektetések és nettó vagyon modult a Munkaterület beállításaiban.",
+      "forbidden": "A szerepköröd nem engedi az eszközök vagy hitelek módosítását.",
+      "notFound": "Az eszköz vagy hitel nem található az aktív hatókörben.",
+      "cardSecretForbidden": "Kártyatitkok megadása szigorúan tilos.",
+      "conflict": "Ez a művelet ütközik az eszköz vagy hitel jelenlegi állapotával.",
+      "invalidInput": "Ellenőrizd a dátumokat, összegeket, kamatokat és futamidő mezőket.",
+      "generic": "Nem sikerült betölteni vagy frissíteni az ingatlan- és hiteladatokat."
+    },
+    "plannerToggle": "Szimulátor megnyitása",
+    "acquiredDayPrefix": "Megszerezve {{day}} · Költség",
+    "proceedsPrefix": "Eladási bevétel",
+    "gainLossPrefix": "Nyereség/veszteség",
+    "equityPrefix": "Saját tőke"
+  },
+  "netWorth": {
+    "title": "Nettó vagyon előzmények",
+    "subtitle": "Napi több-eszközös vagyon-rekonstrukció előretekintési torzítás és tárca-visszadátumozás nélkül.",
+    "recompute": "Előzmények újraszámolása",
+    "recomputing": "Számítás…",
+    "openSetup": "Munkaterület beállításai",
+    "disabledTitle": "A Befektetések és nettó vagyon modul ki van kapcsolva",
+    "disabledDescription": "Kapcsold be a modult a Munkaterület beállításaiban a napi nettó vagyon előzmények megtekintéséhez.",
+    "errorTitle": "Nem sikerült betölteni a nettó vagyon előzményeket",
+    "emptyTitle": "Még nincs nettó vagyon előzmény",
+    "emptyDescription": "Futtass újraszámolást a napi eszközök, kötelezettségek és nettó vagyon rekonstruálásához.",
+    "kpi": {
+      "total": "Nettó vagyon",
+      "assets": "Összes eszköz",
+      "liabilities": "Kötelezettségek",
+      "status": "Teljesség",
+      "change": "Változás az időszakban: {{delta}}",
+      "generation": "Generáció #{{gen}}",
+      "twr": "Idősúlyozott hozam (TWR)",
+      "xirr": "Pénzsúlyozott hozam (XIRR)",
+      "twrSub": "{{count}} alidőszak",
+      "xirrSub": "{{flows}} külső pénzmozgás, {{transfers}} átvezetés kizárva",
+      "unavailable": "Nem elérhető",
+      "changeIncludesContributions": "Időszaki változás (befizetésekkel): {{delta}}"
+    },
+    "perfWarn": {
+      "EMPTY_PERIODS": "Legalább 2 nap szükséges",
+      "MISSING_BOUNDARY_VALUATION": "Hiányzó határértékelés",
+      "NON_POSITIVE_START": "Nem pozitív nyitó egyenleg",
+      "INSUFFICIENT_FLOWS": "Ellentétes irányú pénzmozgások szükségesek",
+      "NO_SIGN_CHANGE": "Nincs előjelváltás a pénzmozgásokban",
+      "MULTIPLE_SIGN_CHANGES": "Több megoldás — elemezd kézzel",
+      "UNRESOLVED_BRACKET": "Megoldói határokon kívül",
+      "UNRESOLVED_CONVERGENCE": "Nem konvergált"
+    },
+    "status": {
+      "complete": "Teljes",
+      "gaps": "{{count}} hiányzó árjegyzés"
+    },
+    "chart": {
+      "title": "Nettó vagyon alakulása",
+      "attribution": "Grafikon: TradingView",
+      "partialNotice": "A grafikon részleges értékeléseken alapul: {{instruments}} eszköznek hiányzik az árfolyama ({{gaps}} hiány).",
+      "insufficientHistory": "A trendvonalhoz legalább 2 napi pillanatkép szükséges.",
+      "includesContributionsNote": "A nettó vagyon változása a piaci mozgásokat és a befizetéseket/kivonásokat is tartalmazza."
+    },
+    "breakdown": {
+      "title": "Eszköz- és kötelezettség-bontás",
+      "cash": "Készpénz és betétek",
+      "broker": "Bróker értékpapírok",
+      "wallet": "Megfigyelt tárcák",
+      "walletUnobserved": "Még nincs megfigyelve",
+      "manualCrypto": "Kézi kriptó",
+      "metals": "Nemesfémek",
+      "property": "Ingatlan és jármű",
+      "bonds": "Kötvények",
+      "receivables": "Magánkövetelések",
+      "loans": "Hitelek",
+      "payables": "Magántartozások",
+      "unvalued": "Nincs értékelve",
+      "partial": "Részleges értékelés"
+    },
+    "gaps": {
+      "title": "Értékelési hiányok",
+      "description": "{{count}} hiányzó piaci jegyzés észlelve, nulla behelyettesítése nélkül.",
+      "noneDescription": "Minden értékelt eszköz rendelkezik friss árfolyammal a választott időszakban.",
+      "groupedDescription": "{{instruments}} eszköznél összesen {{count}} napi árfolyam hiányzik.",
+      "fixInValuations": "Értékelések frissítése",
+      "lastKnown": "Utolsó ismert: {{day}}",
+      "daysMissing": "{{count}} nap hiányzik"
+    },
+    "table": {
+      "title": "Napi pillanatképek",
+      "day": "Nap"
+    },
+    "errors": {
+      "moduleDisabled": "Előbb kapcsold be a Befektetések és nettó vagyon modult a Munkaterület beállításaiban.",
+      "forbidden": "A szerepköröd nem engedi a nettó vagyon újraszámolását.",
+      "staleEpoch": "A munkaterületi tagság módosult számítás közben. Próbáld újra.",
+      "staleRevision": "Az alapadatok módosultak számítás közben. Próbáld újra.",
+      "generic": "Nem sikerült betölteni vagy újraszámolni a nettó vagyon előzményeket."
+    },
+    "tabs": {
+      "overview": "Áttekintés és grafikon",
+      "daily": "Napi bontás",
+      "fire": "FIRE szimulátor",
+      "diagnostics": "Diagnosztika"
+    },
+    "ranges": {
+      "1M": "1H",
+      "6M": "6H",
+      "1Y": "1É",
+      "3Y": "3É",
+      "ALL": "Mind"
+    }
+  },
+  "connections": {
+    "title": "Kapcsolatok és adatforrások",
+    "subtitle": "Frissítsd egy kattintással az ingyenes hivatalos árfolyamokat, vagy csatlakoztass saját BYOK API-kulcsokat — a munkaterület széfjében titkosítva.",
+    "byokBadge": "Saját kulcsok (BYOK)",
+    "refreshPage": "Állapot frissítése",
+    "loadingTitle": "Adatforrások betöltése",
+    "loadingDescription": "Hivatalos források és szolgáltatói állapot ellenőrzése…",
+    "errorTitle": "Nem sikerült betölteni az adatforrásokat",
+    "errorDescription": "Ellenőrizd a Tresorium-kapcsolatot, és próbáld újra.",
+    "readOnlyBannerTitle": "Csak olvasható kapcsolatállapot",
+    "readOnlyBannerMember": "API-kulcsokat csak a munkaterület tulajdonosa menthet, tesztelhet és törölhet. Az ingyenes hivatalos forrásokat továbbra is frissítheted.",
+    "readOnlyBannerViewer": "Megtekintői jogosultságod van — látod a szolgáltatók állapotát, de kulcsokhoz és frissítéshez nem férsz hozzá.",
+    "free": {
+      "title": "Ingyenes hivatalos források (API-kulcs nélkül)",
+      "description": "Minden munkaterületen azonnal működnek — külső regisztráció nélkül.",
+      "badge": "API-kulcs nélkül",
+      "refreshButton": "Ingyenes árfolyamok frissítése",
+      "refreshing": "Frissítés…",
+      "viewerDisabledHint": "Az árfolyamok frissítéséhez tag vagy tulajdonos szerepkör szükséges.",
+      "fxTitle": "NBP / EKB devizaárfolyamok",
+      "fxLatest": "Legutóbbi árfolyam: {{date}}",
+      "fxCurrencies": "Devizák: {{currencies}}",
+      "fxNone": "Nincs idegen deviza az aktív számlákon",
+      "goldTitle": "NBP aranyár (PLN/g)",
+      "goldLatest": "{{price}} PLN/g ({{date}})",
+      "goldPending": "Frissítésre kész az NBP-től",
+      "walletsTitle": "On-chain kriptotárcák",
+      "walletsCount": "Aktív megfigyelt címek: {{count}}",
+      "bondsTitle": "Lengyel állampapírok",
+      "bondsCount": "Helyben számítva (EDO/COI/TOS/ROR/DOR): {{count}}",
+      "refreshedOk": "Ingyenes források frissítve (deviza: {{fxCount}}, tárcák: {{walletsCount}}).",
+      "refreshedPartial": "Ingyenes források részben frissítve (deviza: {{fxCount}}, tárcák: {{walletsCount}}). A gyorsítótárazott értékek megmaradtak.",
+      "cooldownError": "Az ingyenes frissítés átmenetileg korlátozott. Próbáld újra {{seconds}} mp múlva."
+    },
+    "byok": {
+      "sectionTitle": "Opcionális saját API-kulcsok (BYOK)",
+      "sectionDescription": "Csak azokat a forrásokat kösd be, amelyekre szükséged van. Minden kulcs a munkaterület DEK kulcsával titkosítva tárolódik, és soha nem kerül vissza nyílt szövegként."
+    },
+    "status": {
+      "connected": "Csatlakoztatva",
+      "envConnected": "Szerverkörnyezet",
+      "notConfigured": "Nincs beállítva",
+      "keyHint": "Kulcs: {{hint}}",
+      "tierLabel": "Csomag: {{tier}}",
+      "lastTestedOk": "Utolsó teszt: OK ({{date}})",
+      "lastTestedError": "Utolsó teszt: hiba ({{date}})"
+    },
+    "tiers": {
+      "demo": "Demo (api.coingecko.com)",
+      "coingeckoPro": "Pro (pro-api.coingecko.com)",
+      "free": "Basic / Ingyenes",
+      "paid": "Fizetős",
+      "pro": "Pro"
+    },
+    "actions": {
+      "connectWithTreso": "Beállítási útmutató ({{minutes}} perc)",
+      "rotateKey": "Kulcs cseréje",
+      "saveKey": "Titkosítás és mentés",
+      "testKey": "Kapcsolat tesztelése",
+      "testing": "Tesztelés…",
+      "deleteKey": "Kulcs eltávolítása",
+      "deleting": "Eltávolítás…",
+      "openBanks": "Banki kapcsolatok megnyitása",
+      "openAiSettings": "AI beállítások megnyitása",
+      "openValuations": "Tömeges értékelés",
+      "copyCallbackUrl": "Átirányítási URL másolása",
+      "copied": "Másolva",
+      "configure": "Beállítás",
+      "copiedNotice": "Vágólapra másolva.",
+      "copyFailedNotice": "Sikertelen másolás — másold kézzel."
+    },
+    "form": {
+      "apiKeyLabel": "Saját API-kulcs",
+      "apiKeyPlaceholder": "Illeszd be az API-kulcsot…",
+      "tierSelectLabel": "API-csomag szintje",
+      "missingApiKey": "Mentés előtt illessz be egy API-kulcsot.",
+      "envManagedNote": "Ez a szolgáltató szerveroldali környezeti változót használ. A munkaterületi kulcs mentése felülírja ezt a titkosított széfben.",
+      "enableAppIdLabel": "Enable Banking Application ID",
+      "enableAppIdPlaceholder": "Illeszd be az alkalmazásazonosítót…",
+      "enablePrivateKeyLabel": "RSA privát kulcs (PEM)",
+      "enablePrivateKeyPlaceholder": "-----BEGIN PRIVATE KEY-----",
+      "enableRedirectLabel": "Fix visszahívási URL (Redirect URL)",
+      "enableMissingFields": "Add meg az Application ID-t és az RSA privát kulcsot (PEM) is."
+    },
+    "notices": {
+      "keySaved": "A(z) {{provider}} kulcs titkosítva mentve a széfbe.",
+      "keyDeleted": "A(z) {{provider}} kulcs eltávolítva. A korábban gyorsítótárazott árfolyamok megmaradtak.",
+      "bankConfigSaved": "Az Enable Banking adatok titkosítva mentve a széfbe.",
+      "bankConfigDeleted": "Az Enable Banking beállítás eltávolítva a széfből.",
+      "testOk": "{{provider}} csatlakoztatva ({{latencyMs}} ms · {{instrument}}: {{price}} {{currency}}).",
+      "testOkUnsaved": "{{provider}} kulcs ellenőrizve ({{latencyMs}} ms · {{instrument}}: {{price}} {{currency}}). A tároláshoz kattints a „Titkosítás és mentés” gombra.",
+      "testRateLimited": "Elérted a tesztkorlátot ennél: {{provider}}. Várj {{seconds}} mp-et, majd próbáld újra."
+    },
+    "deleteDialog": {
+      "title": "Eltávolítod a(z) {{provider}} adatait?",
+      "marketDescription": "A kulcs véglegesen törlődik a munkaterület széfjéből. A korábban mentett historikus árfolyamok megmaradnak.",
+      "bankDescription": "Az Enable Banking eltávolítása csak aktív banki kapcsolatok és függő engedélyezések nélkül engedélyezett.",
+      "confirm": "Eltávolítás a széfből"
+    },
+    "techNote": {
+      "summary": "Hogyan védi a Tresorium az API-kulcsokat és az árfolyam-gyorsítótárat?",
+      "encryptionBody": "Minden kulcs borítéktitkosítással (AES-256-GCM) záródik a munkaterület megosztott DEK kulcsával, mielőtt kényszerített RLS-sel védett PostgreSQL-be kerülne. Nyílt szövegű kulcs soha nem jut vissza a böngészőbe vagy naplókba, és a nem mentett vázlatok kilépéskor vagy váltáskor törlődnek.",
+      "isolationBody": "A BYOK kulcsoddal lekért árfolyamok kizárólag a munkaterületed és hatóköröd (privát vs közös) elszigetelt gyorsítótárába kerülnek — soha nem osztódnak meg más fiókokkal és nem kerülnek ZIP exportba."
+    },
+    "errors": {
+      "notConfigured": "Nincs mentett API-kulcs ehhez a szolgáltatóhoz. Teszt előtt illessz be kulcsot.",
+      "rateLimited": "A szolgáltató vagy a védelmi korlát átmenetileg korlátozta a kéréseket. Várj kicsit és próbáld újra.",
+      "invalidApiKey": "A szolgáltató elutasította az API-kulcsot (HTTP 401). Ellenőrizd a kulcsot és a kiválasztott csomagot.",
+      "entitlementDenied": "Ez a kulcs nem jogosít a kért csomagra vagy piacra (pl. nem amerikai tőzsdék Basic csomagban, vagy Demo kulcs Pro-ként tesztelve).",
+      "timeout": "A szolgáltató nem válaszolt időben. Próbáld újra rövidesen.",
+      "providerError": "A szolgáltató technikai hibát adott vissza tesztelés közben. Próbáld később.",
+      "invalidTier": "A kiválasztott csomagszint nem érvényes ehhez a szolgáltatóhoz.",
+      "credentialIntegrity": "A tárolt széfadatok integritásellenőrzése sikertelen. Mentsd el újra a kulcsot.",
+      "bankConfigInUse": "Az Enable Banking nem módosítható és nem törölhető aktív banki kapcsolatok, függő engedélyezések vagy visszavonási feladatok mellett.",
+      "bankConfigChanged": "Az Enable Banking beállítása közben megváltozott. Frissítsd az oldalt és próbáld újra.",
+      "invalidRsaKey": "Adj meg érvényes PEM formátumú RSA privát kulcsot (PKCS#1 vagy PKCS#8).",
+      "invalidRedirectUrl": "A Redirect URL-nek érvényes HTTPS-címnek kell lennie.",
+      "forbidden": "Ehhez a művelethez munkaterület-tulajdonosi jogosultság kell.",
+      "generic": "A művelet sikertelen. Próbáld újra."
+    },
+    "providers": {
+      "enable_banking": {
+        "name": "Enable Banking (PSD2)",
+        "shortDescription": "Európai banki egyenlegek és tranzakciók közvetlen, csak olvasható lekérése nyílt bankolással (csak AIS).",
+        "planLabel": "Személyes (Restricted Mode)",
+        "caveat": "A PSD2-hozzájárulás érvényessége bankfüggő és időszakos megújítást igényel. A Restricted Mode kizárólag saját személyes számláidat olvassa.",
+        "signupLabel": "Enable Banking panel megnyitása"
+      },
+      "coingecko": {
+        "name": "CoinGecko",
+        "shortDescription": "Automatikus kriptovaluta-árfolyamok megfigyelt tárcákhoz és kézi pozíciókhoz.",
+        "planLabel": "Demo vagy Pro csomag",
+        "caveat": "Válaszd a kulcsodhoz illő szintet: Demo (api.coingecko.com) vagy fizetős Pro (pro-api.coingecko.com). Az on-chain egyenlegek kulcs nélkül is frissülnek.",
+        "signupLabel": "CoinGecko Developer Dashboard megnyitása"
+      },
+      "twelvedata": {
+        "name": "Twelve Data",
+        "shortDescription": "Automatikus részvény- és ETF-árfolyamok brókerportfóliókhoz.",
+        "planLabel": "Basic (US) vagy fizetős csomag",
+        "caveat": "Az ingyenes Basic csomag napi kerettel főként amerikai tőzsdéket fed le. Európai ETF-ekhez és Varsóhoz (XETR/XWAR) fizetős csomag vagy tömeges kézi értékelés kell.",
+        "signupLabel": "Regisztráció a Twelve Data oldalán"
+      },
+      "metalpriceapi": {
+        "name": "MetalpriceAPI",
+        "shortDescription": "Globális spot árak ezüst (XAG), platina (XPT), palládium (XPD) és troy unciás arany számára.",
+        "planLabel": "Ingyenes keret vagy fizetős csomag",
+        "caveat": "A hivatalos NBP aranyár (PLN/g) már kulcs nélkül is működik. A MetalpriceAPI opcionális ezüsthöz, platinához, palládiumhoz vagy USD/EUR unciás árakhoz.",
+        "signupLabel": "Regisztráció a MetalpriceAPI oldalán"
+      },
+      "ai_byok": {
+        "name": "AI asszisztens és Treso (B mód)",
+        "shortDescription": "Opcionális Treso chat, blokk-OCR és kategória-javaslatok saját kulccsal (Claude, OpenAI, Gemini, OpenRouter) vagy helyi Ollamával.",
+        "planLabel": "Saját API-kulcs vagy helyi Ollama",
+        "caveat": "Az AI alapértelmezetten ki van kapcsolva (AI nélkül mód). Minden funkció külön beleegyezést igényel, és a beszélgetések csak a böngésző memóriájában élnek.",
+        "signupLabel": "AI szolgáltatói konzol megnyitása",
+        "activeStatus": "Aktív (BYOK)",
+        "localStatus": "Helyi (Ollama)",
+        "disabledStatus": "Kikapcsolva (AI nélkül mód)",
+        "unknownStatus": "AI állapot nem elérhető"
+      }
+    },
+    "guide": {
+      "subtitle": "Lépésről lépésre · AI nélkül mód (nulla adat az AI-nak)",
+      "backToTreso": "Vissza Tresóhoz",
+      "estimatedTime": "Kb. {{minutes}} perc",
+      "stepsHeading": "3 beállítási lépés",
+      "copyCallbackHeading": "Fix Redirect URL",
+      "copyCallbackHint": "Másold ki ezt az URL-t, és add hozzá az engedélyezett átirányítási címekhez az Enable Banking Control Panelben.",
+      "caveatHeading": "Érdemes tudni",
+      "focusFormButton": "Ugrás a kulcs űrlapra",
+      "openAiSettingsButton": "AI beállítások megnyitása",
+      "statusTesting": "Szolgáltatói kapcsolat tesztelése…",
+      "statusOk": "Remek! A szolgáltatói kulcs hibátlanul válaszolt.",
+      "statusError": "A teszt hibát jelzett — ellenőrizd a kártya üzenetét vagy a választott csomagot.",
+      "zeroAiNotice": "Ez az útmutató 100%-ban helyben fut (AI nélkül mód). Semmilyen kulcs vagy pénzügyi adat nem kerül AI-chatbe.",
+      "enable_banking": {
+        "step1": {
+          "title": "Jelentkezz be az Enable Banking Control Panelbe",
+          "body": "Hozz létre személyes alkalmazást Restricted Mode-ban — saját bankszámláid összekötéséhez."
+        },
+        "step2": {
+          "title": "Add meg a Redirect URL-t és töltsd le az RSA kulcsot",
+          "body": "Illeszd be a fenti callback URL-t az app beállításaiba, majd generáld és töltsd le a privát RSA kulcs (PEM) fájlt."
+        },
+        "step3": {
+          "title": "Titkosítsd az Application ID-t és PEM kulcsot a széfben",
+          "body": "Illeszd be mindkét adatot a Tresoriumba és mentsd el — ezután csatlakoztathatod bankjaidat a „Banki kapcsolatok” képernyőn."
+        }
+      },
+      "coingecko": {
+        "step1": {
+          "title": "Nyisd meg a CoinGecko Developer Dashboardot",
+          "body": "Lépj be a CoinGeckóra, és válaszd a Demo API (ingyenes regisztráció) vagy a fizetős Pro csomagot."
+        },
+        "step2": {
+          "title": "Generálj új API-kulcsot",
+          "body": "Az API Keys fülön hozz létre új kulcsot és másold ki a generált tokent."
+        },
+        "step3": {
+          "title": "Válaszd ki a Demo vagy Pro szintet és tesztelj",
+          "body": "Illeszd be a kulcsot a Tresoriumba, igazítsd a Demo/Pro szintet a csomagodhoz, teszteld és mentsd a széfbe."
+        }
+      },
+      "twelvedata": {
+        "step1": {
+          "title": "Hozz létre Twelve Data fiókot",
+          "body": "Regisztrálj a Twelve Data oldalon — a Basic csomag ingyenes napi keretet ad főként amerikai tőzsdékre."
+        },
+        "step2": {
+          "title": "Másold ki a kulcsod az API Keys részből",
+          "body": "Nyisd meg a fiók irányítópultját, lépj az API Keys menübe, és másold ki a fő kulcsodat."
+        },
+        "step3": {
+          "title": "Teszteld a kapcsolatot és mentsd a széfbe",
+          "body": "Illeszd be a kulcsot a Twelve Data kártyára, válassz szintet (Basic / Fizetős / Pro), tesztelj és mentsd el."
+        }
+      },
+      "metalpriceapi": {
+        "step1": {
+          "title": "Hozz létre MetalpriceAPI fiókot",
+          "body": "Regisztrálj, ha automatikus árakat szeretnél ezüstre, platinára, palládiumra vagy USD/EUR troy unciás aranyra."
+        },
+        "step2": {
+          "title": "Másold ki az API-kulcsot az irányítópultról",
+          "body": "Bejelentkezés után keresd meg az API-kulcsodat a MetalpriceAPI fő panelén és másold ki."
+        },
+        "step3": {
+          "title": "Illeszd be, teszteld és mentsd a Tresoriumban",
+          "body": "Illeszd be a kulcsot a MetalpriceAPI kártyára, teszteld a kapcsolatot és mentsd a széfbe."
+        }
+      },
+      "ai_byok": {
+        "step1": {
+          "title": "Válassz AI szolgáltatót vagy helyi Ollamát",
+          "body": "Generálj API-kulcsot a választott szolgáltatónál (Anthropic Claude, OpenAI, Google AI Studio, OpenRouter), vagy állíts be helyi Ollamát."
+        },
+        "step2": {
+          "title": "Mentsd el a kulcsot az „AI és hozzájárulás” menüben",
+          "body": "Nyisd meg az AI beállításokat, válaszd ki a szolgáltatót, és zárd a kulcsot privát módon a széfbe."
+        },
+        "step3": {
+          "title": "Csak a kívánt engedélyeket kapcsold be",
+          "body": "Külön dönts a Treso chatről, blokk-OCR-ről és javaslatokról — bármikor egy kattintással visszatérhetsz AI nélkül módba."
+        }
+      }
+    }
+  },
+  "valuations": {
+    "title": "Tömeges értékelések",
+    "subtitle": "Frissítsd egyszerre részvényeid, ETF-jeid, kriptóid és nemesfémeid árát — API-kulcs nélkül. A privát és közös pozíciók szigorúan elkülönülnek.",
+    "readOnlyBadge": "Csak olvasható",
+    "readOnlyTitle": "Megtekintői mód — csak olvasható értékelések",
+    "readOnlyDescription": "Megtekintheted az aktív pozíciókat és legutóbbi árakat, de mentéshez és frissítéshez tag vagy tulajdonos jogosultság kell.",
+    "loadingTitle": "Értékelések betöltése",
+    "loadingDescription": "Aktív pozíciók, hatókör szerint elszigetelt utolsó árak és forrásállapot betöltése…",
+    "errorTitle": "Nem sikerült betölteni az értékeléseket",
+    "errorDescription": "Ellenőrizd a Tresorium-kapcsolatot, és próbáld újra.",
+    "valuationDayLabel": "Értékelés dátuma",
+    "currencyVsBase": "Jegyzés: {{listing}} (alap: {{base}})",
+    "missingMicHint": "Hiányzó tőzsdei MIC — add meg a MIC kódot az eszközön a Befektetéseknél árbevitel előtt.",
+    "fixMicAction": "Szerkesztés a Befektetéseknél",
+    "staleDays": "{{days}} napos",
+    "staleNever": "Még nincs ár",
+    "inputLabel": "Új ár ehhez: {{name}} ({{currency}}, {{unit}})",
+    "outlierConfirmLabel": "Az ár {{percent}}-kal tér el a legutóbbitól — megerősítem, hogy szándékos",
+    "autoAvailableBadge": "Auto-frissítés elérhető",
+    "manualOnlyBadge": "Kézi megadás",
+    "actions": {
+      "refreshFree": "Ingyenes források frissítése",
+      "refreshByok": "Frissítés saját API-kulccsal",
+      "refreshingByok": "BYOK frissítés…",
+      "importCsv": "Árfolyam CSV importálása",
+      "openConnections": "Kapcsolatok és kulcsok",
+      "clearDrafts": "Vázlatok törlése",
+      "saveBatch": "Összes értékelés mentése"
+    },
+    "summary": {
+      "holdingsCount": "{{count}} pozíció",
+      "staleCount": "{{count}} frissítendő",
+      "skippedCount": "{{count}} nem leképezett kihagyva",
+      "pendingEdits": "{{count}} szerkesztve"
+    },
+    "filters": {
+      "label": "Szűrés eszközosztály szerint",
+      "all": "Mind",
+      "equity": "Részvények és ETF",
+      "crypto": "Kripto",
+      "metal": "Fémek",
+      "emptyFiltered": "Egyetlen pozíció sem felel meg az aktív szűrőnek.",
+      "clearFilter": "Szűrő törlése"
+    },
+    "list": {
+      "title": "Aktív értékelt pozíciók",
+      "description": "A változatlan sorokat hagyd üresen. A kézi árak felülírják az automatikusakat a választott napon, és azonnal újraszámolják a nettó vagyont."
+    },
+    "columns": {
+      "asset": "Eszköz és hatókör",
+      "holding": "Nyitott pozíció",
+      "lastPrice": "Utolsó ár",
+      "newPrice": "Új ár",
+      "status": "Forrásmód"
+    },
+    "units": {
+      "perUnit": "egységenként / db",
+      "troyOz": "troy unciánként (t oz)",
+      "nbpGram": "PLN / g (NBP fixing)"
+    },
+    "saveBar": {
+      "idleHint": "Adj meg fent legalább egy új árat a tömeges mentéshez.",
+      "readySummary": "{{count}} értékelés készen áll mentésre erre a napra: {{day}}."
+    },
+    "empty": {
+      "title": "Még nincsenek árazott pozíciók",
+      "description": "Amint részvényt, ETF-et, kriptót vagy fizikai fémet adsz hozzá, itt másodpercek alatt frissítheted minden árát API-kulcs nélkül.",
+      "openInvestments": "Befektetések megnyitása"
+    },
+    "sources": {
+      "none": "Nincs ár",
+      "manualEntry": "Kézi bevitel",
+      "manualCsv": "CSV árfolyamok",
+      "nbpGold": "NBP Arany",
+      "twelvedata": "Twelve Data",
+      "coingecko": "CoinGecko",
+      "metalpriceapi": "MetalpriceAPI",
+      "marketFeed": "Piaci forrás"
+    },
+    "byokStatus": {
+      "refreshed": "Frissítve",
+      "skippedNoKey": "Nincs kulcs",
+      "entitlementLimited": "API csomagon kívül — add meg kézzel",
+      "rateLimited": "Korlát elérve",
+      "missingMic": "Hiányzó MIC",
+      "deadlineExceeded": "Időtúllépés",
+      "failed": "Sikertelen frissítés"
+    },
+    "notices": {
+      "batchSaved": "{{saved}} értékelés mentve erre a napra: {{day}} (változatlan: {{unchanged}}). A nettó vagyon történet újraszámolva.",
+      "byokRefreshedOk": "{{refreshed}} pozíció frissítve a BYOK kulcsaiddal.",
+      "byokRefreshedPartial": "{{refreshed}} pozíció frissítve (csomagon kívül: {{limited}}, hiba vagy korlát: {{failed}}). A többi sort kézzel töltheted ki.",
+      "byokCooldownError": "A BYOK frissítés átmenetileg korlátozott. Próbáld újra {{seconds}} mp múlva.",
+      "csvImported": "{{imported}} CSV árfolyam importálva (változatlan: {{unchanged}})."
+    },
+    "csvDialog": {
+      "title": "CSV árfolyamok importálása",
+      "description": "Illessz be záróár-sorokat (day, instrument, currency, price, basis) a munkaterületed elszigetelt tárolójába.",
+      "visibilityLabel": "Cél hatókör",
+      "csvLabel": "CSV tartalom",
+      "fillSample": "Minta kitöltése",
+      "placeholder": "day,instrument,currency,price,basis",
+      "emptyError": "Importálás előtt illessz be legalább egy CSV árfolyamsort.",
+      "submit": "Árfolyamok importálása"
+    },
+    "errors": {
+      "invalidDate": "Válassz érvényes értékelési dátumot.",
+      "futureDate": "Az értékelési dátum nem lehet a jövőben.",
+      "invalidDecimal": "Adj meg érvényes tizedes számot (pl. 412,50 vagy 412.50).",
+      "nonPositive": "Az árnak nullánál nagyobbnak kell lennie.",
+      "invalidRows": "Mentés előtt javítsd az érvénytelen árakat.",
+      "duplicateEntries": "Duplikált tételek azonos hatókör, eszköz, MIC és deviza mellett.",
+      "confirmOutliersFirst": "Mentés előtt erősíts meg minden 50% feletti árugrást.",
+      "noEntries": "Mentés előtt adj meg legalább egy árat.",
+      "invalidBatchSize": "Egy csomagban legfeljebb 200 értékelés menthető.",
+      "instrumentNotHeld": "Egy vagy több kért eszköz nem aktív pozíció a látható hatóköreidben.",
+      "missingMic": "Rendelj érvényes tőzsdei MIC kódot ehhez a részvényhez/ETF-hez mentés vagy frissítés előtt.",
+      "invalidCurrency": "A deviza nem egyezik az eszköz jegyzési devizájával.",
+      "moduleDisabled": "Kapcsold be a Befektetések és vagyon modult a CSV importáláshoz.",
+      "forbidden": "A szerepköröd nem engedélyezi értékelések mentését vagy frissítését.",
+      "rateLimited": "Túl sok frissítési kérés. Várj kicsit, majd próbáld újra.",
+      "writerUnavailable": "A nyilvános piaci áríró átmenetileg nem érhető el.",
+      "generic": "Az értékelési művelet nem sikerült. Próbáld újra."
+    },
+    "inputLabelWithScope": "Price for {{name}} ({{scope}}, {{currency}} / {{unit}})"
+  }
+}

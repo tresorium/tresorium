@@ -1,0 +1,238 @@
+{
+  "generatedWith": "Python 3.14 decimal.Decimal(prec=80) & fractions.Fraction independent verification",
+  "twrCases": [
+    {
+      "id": "twr_brief_canonical",
+      "description": "100 -> 110 (+10%), deposit 90, 200 -> 220 (+10%) => 21.00% (2100 bps)",
+      "periods": [
+        { "start": "100", "end": "110" },
+        { "start": "200", "end": "220" }
+      ],
+      "expectedRatio": { "n": "21", "d": "100" },
+      "expectedBps": "2100",
+      "expectedWarning": null
+    },
+    {
+      "id": "twr_multi_year_with_withdrawal",
+      "description": "Four periods with partial withdrawal and negative sub-period: 1.2 * 0.9 * 1.2 * 1.2 - 1 = 347/625",
+      "periods": [
+        { "start": "10000", "end": "12000" },
+        { "start": "9000", "end": "8100" },
+        { "start": "13100", "end": "15720" },
+        { "start": "13720", "end": "16464" }
+      ],
+      "expectedRatio": { "n": "347", "d": "625" },
+      "expectedBps": "5552",
+      "expectedWarning": null
+    },
+    {
+      "id": "twr_negative_total",
+      "description": "Negative cumulative return across deposit: 0.8 * 0.75 - 1 = -2/5 (-4000 bps)",
+      "periods": [
+        { "start": "50000", "end": "40000" },
+        { "start": "60000", "end": "45000" }
+      ],
+      "expectedRatio": { "n": "-2", "d": "5" },
+      "expectedBps": "-4000",
+      "expectedWarning": null
+    },
+    {
+      "id": "twr_zero_start",
+      "description": "Zero starting value produces null + NON_POSITIVE_START",
+      "periods": [
+        { "start": "0", "end": "100" }
+      ],
+      "expectedRatio": null,
+      "expectedBps": null,
+      "expectedWarning": "NON_POSITIVE_START"
+    },
+    {
+      "id": "twr_missing_boundary",
+      "description": "Missing boundary valuation produces null + MISSING_BOUNDARY_VALUATION",
+      "periods": [
+        { "start": "100", "end": null }
+      ],
+      "expectedRatio": null,
+      "expectedBps": null,
+      "expectedWarning": "MISSING_BOUNDARY_VALUATION"
+    },
+    {
+      "id": "twr_wealth_days_internal_transfer_neutral",
+      "description": "Daily wealth series with external deposit +90 and neutral internal transfer -50/+50",
+      "wealthDays": [
+        { "day": "2025-01-01", "totalMinor": "100", "isComplete": true },
+        { "day": "2025-01-02", "totalMinor": "200", "isComplete": true },
+        { "day": "2025-01-03", "totalMinor": "210", "isComplete": true },
+        { "day": "2025-01-04", "totalMinor": "220", "isComplete": true }
+      ],
+      "externalFlows": [
+        { "day": "2025-01-02", "minor": "90", "isTransfer": false },
+        { "day": "2025-01-03", "minor": "-50", "isTransfer": true },
+        { "day": "2025-01-03", "minor": "50", "isTransfer": true }
+      ],
+      "expectedRatio": { "n": "21", "d": "100" },
+      "expectedBps": "2100",
+      "expectedWarning": null
+    }
+  ],
+  "xirrCases": [
+    {
+      "id": "xirr_brief_365d_10pct",
+      "description": "-10000 and +11000 after exactly 365 days => 1000 bps",
+      "flows": [
+        { "day": "2025-01-01", "minor": "-10000" },
+        { "day": "2026-01-01", "minor": "11000" }
+      ],
+      "expectedBps": "1000",
+      "expectedApproxRate": "0.100000000000",
+      "expectedWarning": null
+    },
+    {
+      "id": "xirr_leap_year_366d",
+      "description": "-10000 and +11000 across 2024 leap year (366 days) => 997 bps",
+      "flows": [
+        { "day": "2024-01-01", "minor": "-10000" },
+        { "day": "2025-01-01", "minor": "11000" }
+      ],
+      "expectedBps": "997",
+      "expectedApproxRate": "0.099713585934",
+      "expectedWarning": null
+    },
+    {
+      "id": "xirr_irregular_multi_deposit",
+      "description": "Irregular multi-year deposits including leap day 2024-02-29",
+      "flows": [
+        { "day": "2023-01-15", "minor": "-500000" },
+        { "day": "2023-05-03", "minor": "-250000" },
+        { "day": "2023-11-20", "minor": "-150000" },
+        { "day": "2024-02-29", "minor": "-300000" },
+        { "day": "2024-09-10", "minor": "-100000" },
+        { "day": "2025-07-01", "minor": "1685000" }
+      ],
+      "expectedBps": "1431",
+      "expectedApproxRate": "0.143100597256",
+      "expectedWarning": null
+    },
+    {
+      "id": "xirr_multi_deposit_and_withdrawals_single_change",
+      "description": "Multiple deposits followed by mid-withdrawal and final liquidation (single sign change)",
+      "flows": [
+        { "day": "2023-03-01", "minor": "-100000" },
+        { "day": "2023-08-15", "minor": "-120000" },
+        { "day": "2024-01-10", "minor": "-80000" },
+        { "day": "2024-06-01", "minor": "50000" },
+        { "day": "2025-03-01", "minor": "315000" }
+      ],
+      "expectedBps": "1407",
+      "expectedApproxRate": "0.140673826045",
+      "expectedWarning": null
+    },
+    {
+      "id": "xirr_high_return_bracket_doubling_single",
+      "description": "400.00% XIRR requiring right-bound doubling beyond 1",
+      "flows": [
+        { "day": "2025-01-01", "minor": "-10000" },
+        { "day": "2026-01-01", "minor": "50000" }
+      ],
+      "expectedBps": "40000",
+      "expectedApproxRate": "4.000000000000",
+      "expectedWarning": null
+    },
+    {
+      "id": "xirr_high_return_bracket_doubling_multi",
+      "description": "671.04% annualized XIRR across 3 irregular dates requiring multiple doublings",
+      "flows": [
+        { "day": "2025-01-01", "minor": "-10000" },
+        { "day": "2025-04-01", "minor": "-5000" },
+        { "day": "2025-10-01", "minor": "60000" }
+      ],
+      "expectedBps": "67104",
+      "expectedApproxRate": "6.710440488312",
+      "expectedWarning": null
+    },
+    {
+      "id": "xirr_deep_negative_80pct",
+      "description": "Deep negative annualized loss (-83.89%) testing B < 1 inversion path",
+      "flows": [
+        { "day": "2024-01-01", "minor": "-100000" },
+        { "day": "2024-07-01", "minor": "-20000" },
+        { "day": "2025-01-01", "minor": "24000" }
+      ],
+      "expectedBps": "-8389",
+      "expectedApproxRate": "-0.838876482662",
+      "expectedWarning": null
+    },
+    {
+      "id": "xirr_same_day_merge_and_zero_cancel",
+      "description": "Out-of-order same-day flows merge and intermediate +30000/-30000 cancels to zero",
+      "flows": [
+        { "day": "2025-01-01", "minor": "125000" },
+        { "day": "2024-06-15", "minor": "30000" },
+        { "day": "2024-01-01", "minor": "-50000" },
+        { "day": "2024-06-15", "minor": "-30000" },
+        { "day": "2024-01-01", "minor": "-50000" }
+      ],
+      "expectedBps": "2492",
+      "expectedApproxRate": "0.249238129980",
+      "expectedWarning": null
+    },
+    {
+      "id": "xirr_financing_borrow_repay",
+      "description": "Positive inflow followed by repayments (financing schedule, 1 sign change)",
+      "flows": [
+        { "day": "2024-01-01", "minor": "100000" },
+        { "day": "2024-07-01", "minor": "-54000" },
+        { "day": "2025-01-01", "minor": "-54000" }
+      ],
+      "expectedBps": "1085",
+      "expectedApproxRate": "0.108457831780",
+      "expectedWarning": null
+    },
+    {
+      "id": "xirr_zero_return_breakeven",
+      "description": "Exact breakeven across multiple deposits => 0 bps",
+      "flows": [
+        { "day": "2023-01-01", "minor": "-40000" },
+        { "day": "2024-02-29", "minor": "-60000" },
+        { "day": "2025-12-31", "minor": "100000" }
+      ],
+      "expectedBps": "0",
+      "expectedApproxRate": "0.000000000000",
+      "expectedWarning": null
+    },
+    {
+      "id": "xirr_no_sign_change_null",
+      "description": "All negative cash flows => null + NO_SIGN_CHANGE",
+      "flows": [
+        { "day": "2025-01-01", "minor": "-10000" },
+        { "day": "2025-06-01", "minor": "-20000" }
+      ],
+      "expectedBps": null,
+      "expectedApproxRate": null,
+      "expectedWarning": "NO_SIGN_CHANGE"
+    },
+    {
+      "id": "xirr_multiple_sign_changes_null",
+      "description": "Two sign changes (two mathematical roots 10% and 20%) => null + MULTIPLE_SIGN_CHANGES",
+      "flows": [
+        { "day": "2024-01-01", "minor": "-10000" },
+        { "day": "2024-06-01", "minor": "23000" },
+        { "day": "2025-01-01", "minor": "-13200" }
+      ],
+      "expectedBps": null,
+      "expectedApproxRate": null,
+      "expectedWarning": "MULTIPLE_SIGN_CHANGES"
+    },
+    {
+      "id": "xirr_extreme_1_day_unresolved",
+      "description": "10% gain in 1 day exceeds 2^20 annualized bound => null + UNRESOLVED_BRACKET",
+      "flows": [
+        { "day": "2025-01-01", "minor": "-10000" },
+        { "day": "2025-01-02", "minor": "11000" }
+      ],
+      "expectedBps": null,
+      "expectedApproxRate": null,
+      "expectedWarning": "UNRESOLVED_BRACKET"
+    }
+  ]
+}

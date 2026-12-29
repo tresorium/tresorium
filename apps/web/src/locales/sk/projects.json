@@ -1,0 +1,152 @@
+{
+  "projects": {
+    "title": "Projekty a udalosti",
+    "description": "Sledujte viacmesačné rekonštrukcie, cesty a jednorazové iniciatívy v troch menách bez skreslenia vášho reálneho peňažného toku.",
+    "emptyTitle": "Zatiaľ žiadne projekty",
+    "emptyDescription": "Vytvorte rozpočet projektu alebo cesty na sledovanie výdavkov, plánovaných míľnikov a refundácií v jeho zúčtovacej mene.",
+    "activeCount": "{{count}} aktívnych projektov",
+    "loadingTitle": "Načítavam projekty",
+    "loadingDescription": "Načítavam vaše projektové rozpočty a trojmenové alokácie.",
+    "errorTitle": "Nepodarilo sa načítať projekty",
+    "errorDescription": "Pri načítavaní projektov sa vyskytla chyba. Skúste to znova.",
+    "createButton": "Nový projekt",
+    "editButton": "Upraviť projekt",
+    "addPlannedButton": "Pridať plánovanú položku",
+    "assignTxButton": "Priradiť k projektu",
+    "openProjectsButton": "Otvoriť projekty",
+    "showArchived": "Zobraziť archivované",
+    "statuses": {
+      "planned": "Plánovaný",
+      "active": "Aktívny",
+      "completed": "Dokončený",
+      "archived": "Archivovaný"
+    },
+    "partKinds": {
+      "expense": "Výdavok",
+      "refund": "Vrátenie platby",
+      "planned_expense": "Plánovaný výdavok",
+      "expected_refund": "Očakávaná refundácia"
+    },
+    "kpi": {
+      "budget": "Rozpočet",
+      "spent": "Minuté",
+      "baseSpent": "Minuté v základnej mene",
+      "received": "Prijaté refundácie",
+      "planned": "Plánované náklady",
+      "expected": "Očakávané refundácie",
+      "remaining": "Zostávajúci rozpočet",
+      "estimate": "Odh. konečné náklady",
+      "incompleteValue": "Neúplné (chýba FX)"
+    },
+    "flags": {
+      "excludedFromTypical": "Vylúčené z bežných mesačných výdavkov",
+      "includedInTypical": "Zahrnuté v bežných mesačných výdavkoch",
+      "linkedAsset": "Prepojené s aktívom"
+    },
+    "provenance": {
+      "trigger": "Odkiaľ pochádza toto číslo?",
+      "period": "Obdobie analýzy: {{from}} – {{to}}",
+      "asOf": "Ocenené k: {{day}}",
+      "currency": "Mena projektu: {{currency}}",
+      "version": "Verzia vzorca: {{version}}",
+      "sourcesTitle": "Zdroje dát a FX",
+      "assumptionsTitle": "Predpoklady",
+      "incompleteTitle": "Neúplné FX dáta — žiadne tiché nuly",
+      "incompleteDescription": "Jednej alebo viacerým plánovaným cudzomenovým položkám chýba scenárový alebo fixingový FX kurz: {{missing}}"
+    },
+    "overruns": {
+      "title": "Limity kategórií a prekročenia",
+      "empty": "Pre tento projekt nie sú nastavené žiadne limity podľa kategórií.",
+      "colCategory": "Kategória",
+      "colLimit": "Limit",
+      "colSpent": "Čisté výdavky",
+      "colStatus": "Stav",
+      "overrunBadge": "Prekročené o {{amount}}",
+      "withinLimitBadge": "V limite"
+    },
+    "topExpenses": {
+      "title": "Najväčšie výdavkové položky",
+      "empty": "K tomuto projektu zatiaľ nie sú priradené žiadne skutočné výdavky.",
+      "colItem": "Položka",
+      "colDate": "Dátum",
+      "colOriginal": "Pôvodná",
+      "colProject": "Hodnota v projekte",
+      "colBase": "Hodnota v zákl. mene",
+      "colFx": "Zdroj FX"
+    },
+    "parts": {
+      "title": "Projektové záznamy a plánované míľniky",
+      "empty": "Zatiaľ nie sú prepojené ani naplánované žiadne záznamy.",
+      "colKind": "Typ",
+      "colLabel": "Popis",
+      "colDate": "Dátum",
+      "colOriginal": "Pôvodná",
+      "colProject": "Hodnota v projekte",
+      "colFx": "FX / Scenár",
+      "colActions": "Akcie",
+      "removeButton": "Odstrániť",
+      "scenarioTag": "Scenár: {{source}}",
+      "frozenTag": "Zmrazené: {{source}}",
+      "cachedTag": "Fixing z cache: {{source}}",
+      "filterLabel": "Filter project items",
+      "filterAll": "All",
+      "filterLargest": "Largest expenses",
+      "filterPlanned": "Planned"
+    },
+    "documents": {
+      "title": "Dokumenty projektu",
+      "empty": "K tomuto projektu zatiaľ nie sú pripojené žiadne dokumenty."
+    },
+    "typical": {
+      "title": "Porovnanie bežných mesačných výdavkov",
+      "description": "Projekty označené ako vylúčené sa vynechávajú z bežnej spotreby, základne prognózy a predvoleného FIRE — zatiaľ čo historický peňažný tok, zostatky a ročné súčty zostávajú nezmenené.",
+      "withoutExcluded": "Bežné výdavky (bez vylúčených projektov)",
+      "withProjects": "Celkové výdavky (so všetkými projektmi)",
+      "delta": "Výdavky vylúčených projektov v období"
+    },
+    "form": {
+      "createTitle": "Vytvoriť rozpočet projektu",
+      "editTitle": "Upraviť rozpočet projektu",
+      "nameLabel": "Názov projektu",
+      "namePlaceholder": "napr. Výlet do Prahy alebo Rekonštrukcia kúpeľne",
+      "currencyLabel": "Mena projektu",
+      "budgetLabel": "Celkový rozpočet ({{currency}})",
+      "statusLabel": "Stav",
+      "startsOnLabel": "Dátum začiatku (voliteľné)",
+      "endsOnLabel": "Dátum ukončenia (voliteľné)",
+      "visibilityLabel": "Rozsah",
+      "visibilityPrivate": "Súkromný",
+      "visibilityShared": "Zdieľaný",
+      "excludeTypicalLabel": "Vylúčiť z bežných mesačných výdavkov",
+      "excludeTypicalHint": "Vylúči tento projekt z priemerov bežných výdavkov a základne prognózy bez zmeny historického peňažného toku alebo zostatkov účtov.",
+      "saveButton": "Uložiť projekt",
+      "saving": "Ukladám…",
+      "cancelButton": "Zrušiť",
+      "plannedTitle": "Pridať plánovanú položku alebo očakávanú refundáciu",
+      "plannedKindLabel": "Typ záznamu",
+      "plannedLabel": "Popis",
+      "plannedLabelPlaceholder": "napr. Doplatok hotela alebo vrátenie zálohy za letenky",
+      "plannedDateLabel": "Očakávaný dátum",
+      "plannedCurrencyLabel": "Mena",
+      "plannedAmountLabel": "Suma",
+      "scenarioFxLabel": "Scenárový FX kurz do {{currency}} (voliteľné, napr. 0.04)",
+      "scenarioFxHint": "Platí iba pre budúce plánované položky; nikdy nemení historické výdavky.",
+      "addPlannedSubmit": "Pridať plánovaný záznam",
+      "quickAssignLabel": "Projekt (voliteľné)",
+      "quickAssignNone": "Žiadny projekt"
+    },
+    "errors": {
+      "overAllocation": "Alokácia presahuje zostávajúcu nepriradenú sumu zdrojovej transakcie.",
+      "notFound": "Projekt alebo zdrojová položka sa vo vašom viditeľnom rozsahu nenašli.",
+      "revisionConflict": "Tento projekt bol zmenený na inej karte. Obnovte stránku a skúste znova.",
+      "invalidAmount": "Zadajte platnú sumu pre {{currency}}.",
+      "nameRequired": "Zadajte názov projektu.",
+      "quickAssignFailed": "Transakcia bola uložená, ale jej priradenie k projektu zlyhalo. Priraďte ju v sekcii Projekty.",
+      "generic": "Akcia zlyhala. Skúste to znova."
+    },
+    "fxSources": {
+      "identity": "No FX conversion",
+      "scenarioUser": "Custom rate"
+    }
+  }
+}

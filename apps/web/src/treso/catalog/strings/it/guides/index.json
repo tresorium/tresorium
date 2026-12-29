@@ -1,0 +1,259 @@
+{
+  "csv-import": {
+    "title": "Importazione sicura di estratti conto CSV",
+    "badge": "Locale senza IA · Anteprima prima di salvare",
+    "summary": "Importa i movimenti bancari senza rischio di duplicati. Tresorium crea prima un'anteprima completa, verifica date e importi e segnala i conflitti prima di toccare il libro mastro.",
+    "keywords": [
+      "csv",
+      "importa",
+      "estratto",
+      "banca",
+      "duplicati",
+      "conflitti",
+      "mappatura",
+      "colonne"
+    ]
+  },
+  "inbox-automation": {
+    "title": "Automazione Posta in arrivo dal telefono",
+    "badge": "Locale senza IA · Solo alias + token",
+    "summary": "Inoltra gli avvisi di pagamento da Android o iOS direttamente nella coda di revisione della Posta in arrivo di Tresorium. Gli eventi in ingresso attendono la tua conferma prima di entrare nel libro mastro.",
+    "keywords": [
+      "posta in arrivo",
+      "macrodroid",
+      "tasker",
+      "apple shortcuts",
+      "shortcuts",
+      "alias",
+      "telefono",
+      "automazione",
+      "token"
+    ]
+  },
+  "tax-pit38": {
+    "title": "Prospetto fiscale di lavoro PIT-38 (Polonia)",
+    "badge": "Polonia (PL) · Solo bozza di lavoro",
+    "summary": "Scopri come Tresorium abbina i lotti chiusi con metodo FIFO, converte le valute ai tassi NBP D-1 e segnala eventuali lacune prima di inviare la dichiarazione ufficiale.",
+    "keywords": [
+      "pit-38",
+      "pit38",
+      "tasse",
+      "fifo",
+      "nbp",
+      "dividendi",
+      "wht",
+      "pit-8c"
+    ]
+  },
+  "tax-oki": {
+    "title": "Riepilogo annuale OKI (Polonia)",
+    "badge": "Polonia (PL) · Solo ambito privato",
+    "summary": "Comprendi i cinque stati di calcolo OKI, perché contano le valutazioni giornaliere e come riconciliare la stima di Tresorium con il rendiconto annuale ufficiale del tuo istituto.",
+    "keywords": [
+      "oki",
+      "tasse",
+      "annuale",
+      "simulazione",
+      "provvisorio",
+      "stimato",
+      "finale",
+      "valutazioni"
+    ]
+  },
+  "receipt-lifecycle": {
+    "title": "Ciclo di vita scontrini e fatture: acquisizione, collegamento, garanzia",
+    "badge": "Locale senza IA · Archivio cifrato",
+    "summary": "Segui un documento dalla foto o PDF, attraverso oscuramento sicuro e verifica dei campi, fino al collegamento con un movimento bancario e al tracciamento della garanzia.",
+    "keywords": [
+      "scontrino",
+      "fattura",
+      "archivio",
+      "acquisizione",
+      "oscuramento",
+      "garanzia",
+      "pdf",
+      "collegamento"
+    ]
+  },
+  "family-allowances": {
+    "title": "Paghette di famiglia e barattoli per bambini",
+    "badge": "Gestito dai tutori · Nessun account per bambini",
+    "summary": "Configura paghette ricorrenti, ripartizioni percentuali in barattoli (spendere, risparmiare, donare) e un registro trasparente senza creare credenziali di accesso per i bambini.",
+    "keywords": [
+      "paghette",
+      "barattoli",
+      "bambini",
+      "famiglia",
+      "tutori",
+      "cronologia",
+      "ripartizione"
+    ]
+  },
+  "household-privacy": {
+    "title": "Privacy familiare: Miei, Nostri e Tutti",
+    "badge": "Isolamento rigoroso tra membri",
+    "summary": "Scopri con precisione chi vede cosa in uno spazio familiare condiviso e come coordinare le spese comuni senza esporre i conti privati.",
+    "keywords": [
+      "famiglia",
+      "nucleo",
+      "miei",
+      "nostri",
+      "tutti",
+      "privacy",
+      "visibilità",
+      "ruoli"
+    ]
+  },
+  "business-jdg": {
+    "title": "Ditta individuale in Polonia (JDG): ZUS, PIT, VAT e costi",
+    "badge": "Spazio aziendale dedicato",
+    "summary": "Mantieni un confine chiaro tra la cassa aziendale totale e i fondi realmente disponibili dopo aver accantonato le riserve mensili per ZUS, PIT e VAT.",
+    "keywords": [
+      "azienda",
+      "jdg",
+      "zus",
+      "pit",
+      "vat",
+      "riserve",
+      "costi",
+      "fatture",
+      "liquidità"
+    ]
+  },
+  "accountant-pack": {
+    "title": "Pacchetto commercialista: ZIP standard vs .zip.age cifrato",
+    "badge": "Riautenticazione · Invio sicuro",
+    "summary": "Esporta un pacchetto mensile completo di fatture e riepiloghi CSV/PDF, scegliendo tra ZIP semplice e .zip.age cifrato end-to-end.",
+    "keywords": [
+      "commercialista",
+      "pacchetto",
+      "zip",
+      "age",
+      "cifratura",
+      "fatture",
+      "riautenticazione",
+      "esporta"
+    ]
+  },
+  "broker-file-import": {
+    "title": "Importazione storico broker (solo file)",
+    "badge": "Solo file CSV/XLSX · Zero chiavi API broker",
+    "summary": "Importa compravendite azionarie, dividendi e movimenti di cassa dagli estratti del tuo broker senza mai condividere password o chiavi API di intermediazione.",
+    "keywords": [
+      "broker",
+      "importa",
+      "file",
+      "csv",
+      "xlsx",
+      "ibkr",
+      "xtb",
+      "trading212",
+      "isin",
+      "mic",
+      "portafoglio"
+    ]
+  },
+  "emergency-recovery": {
+    "title": "Cassaforte di emergenza e ripristino offline con age",
+    "badge": "Cifratura .zip.age offline · Zero password",
+    "summary": "Prepara una mappa cifrata di istruzioni essenziali per i tuoi cari con cifratura a chiave pubblica age, decifrabile completamente offline senza i server Tresorium.",
+    "keywords": [
+      "emergenza",
+      "cassaforte",
+      "age",
+      "age-keygen",
+      "decifra",
+      "ripristino",
+      "offline",
+      "backup"
+    ]
+  },
+  "connection-enable-banking": {
+    "title": "Enable Banking (PSD2)",
+    "badge": "Personale (Restricted Mode)",
+    "summary": "Lettura diretta di saldi e movimenti delle banche europee tramite open banking (solo AIS).",
+    "keywords": [
+      "enable banking",
+      "psd2",
+      "open banking",
+      "banca",
+      "callback",
+      "reindirizzamento",
+      "rsa",
+      "pem"
+    ]
+  },
+  "connection-coingecko": {
+    "title": "CoinGecko",
+    "badge": "Piano Demo o Pro",
+    "summary": "Quotazioni automatiche delle criptovalute per wallet osservati e posizioni manuali.",
+    "keywords": [
+      "coingecko",
+      "cripto",
+      "bitcoin",
+      "eth",
+      "api",
+      "chiave",
+      "demo",
+      "pro"
+    ]
+  },
+  "connection-twelvedata": {
+    "title": "Twelve Data",
+    "badge": "Piano Basic (US) o a pagamento",
+    "summary": "Quotazioni automatiche di azioni ed ETF per i tuoi portafogli titoli.",
+    "keywords": [
+      "twelvedata",
+      "twelve data",
+      "azioni",
+      "etf",
+      "borsa",
+      "mic",
+      "quotazioni"
+    ]
+  },
+  "connection-metalpriceapi": {
+    "title": "MetalpriceAPI",
+    "badge": "Quota gratuita o piano a pagamento",
+    "summary": "Prezzi spot globali per argento (XAG), platino (XPT), palladio (XPD) e oro per oncia troy.",
+    "keywords": [
+      "metalpriceapi",
+      "metalli",
+      "oro",
+      "argento",
+      "platino",
+      "oncia",
+      "nbp"
+    ]
+  },
+  "connection-ai": {
+    "title": "Assistente IA e Treso (Modalità B)",
+    "badge": "Chiave API personale o Ollama locale",
+    "summary": "Chat opzionale con Treso, OCR scontrini e suggerimenti categoria con la tua chiave (Claude, OpenAI, Gemini, OpenRouter) o Ollama locale.",
+    "keywords": [
+      "ia",
+      "byok",
+      "ollama",
+      "claude",
+      "openai",
+      "gemini",
+      "consensi",
+      "chat"
+    ]
+  },
+  "backup-restore": {
+    "title": "Backup e ripristino sicuro",
+    "badge": "Locale senza IA · Anteprima prima di scrivere",
+    "summary": "Scarica un archivio portatile completo (CSV, JSON, allegati e manifest SHA-256) oppure esegui prima un'anteprima di ripristino a secco per verificare i conteggi di ogni tabella prima di scrivere dati.",
+    "keywords": [
+      "backup",
+      "esporta",
+      "ripristino",
+      "zip",
+      "archivio",
+      "sha256",
+      "manifest",
+      "recupero"
+    ]
+  }
+}

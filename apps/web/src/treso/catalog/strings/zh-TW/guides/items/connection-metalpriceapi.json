@@ -1,0 +1,39 @@
+{
+  "title": "MetalpriceAPI（貴金屬）",
+  "badge": "NBP 黃金免費 · 金鑰選用",
+  "summary": "PLN/g 計價的 NBP 黃金定盤價免 API 金鑰完全免費可用。如需自動取得白銀、鉑金、鈀金或 USD/EUR 金衡盎司黃金報價，可選配 MetalpriceAPI。",
+  "steps": {
+    "check_free_nbp": {
+      "title": "先確認免費的 NBP 黃金定盤價是否足夠",
+      "body": "如果您僅追蹤以 PLN 計價的實體黃金，官方 NBP 資料源已可免外部帳號直接使用。"
+    },
+    "copy_key": {
+      "title": "建立 MetalpriceAPI 帳號並複製金鑰",
+      "body": "登入 MetalpriceAPI，從主帳號儀表板複製您的 API 金鑰。"
+    },
+    "test_units": {
+      "title": "測試連線並核對重量單位",
+      "body": "將金鑰貼入 Tresorium 測試連線，並再次核對金衡盎司 (t oz) 與公克 (PLN/g) 單位。"
+    }
+  },
+  "copyBoxes": {
+    "metalpriceapi_checklist": {
+      "label": "貴金屬計價單位",
+      "content": "• NBP 黃金（免費）：每公克 PLN\n• MetalpriceAPI：每金衡盎司 (31.1035 g) USD / EUR\n• 免金鑰也隨時可使用手動報價與 CSV 更新"
+    }
+  },
+  "externalLinks": {
+    "signup": "註冊 MetalpriceAPI"
+  },
+  "caveat": "MetalpriceAPI 免費方案設有每月請求額度 — 僅於需要更新估值時重新整理即可。",
+  "primaryCtaLabel": "前往 MetalpriceAPI 表單",
+  "keywords": [
+    "metalpriceapi",
+    "貴金屬",
+    "黃金",
+    "白銀",
+    "鉑金",
+    "盎司",
+    "nbp"
+  ]
+}

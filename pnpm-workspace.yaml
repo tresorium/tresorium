@@ -1,0 +1,12 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+
+allowBuilds:
+  argon2: false
+  re2: true
+
+minimumReleaseAgeExclude:
+  - argon2@0.45.3
+
+strictPeerDependencies: true

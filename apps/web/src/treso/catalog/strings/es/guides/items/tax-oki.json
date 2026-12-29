@@ -1,0 +1,67 @@
+{
+  "title": "Resumen anual OKI (Polonia)",
+  "badge": "Polonia (PL) · Solo ámbito privado",
+  "summary": "Comprende los cinco estados del cálculo OKI, por qué importan las valoraciones diarias y cómo conciliar la estimación de Tresorium con el extracto anual oficial de tu entidad.",
+  "steps": {
+    "account_classification": {
+      "title": "Verifica la clasificación de cuentas OKI",
+      "body": "Marca únicamente las cuentas elegibles dentro de tu ámbito privado — los datos compartidos del hogar nunca se mezclan en los cálculos OKI."
+    },
+    "daily_valuations": {
+      "title": "Cierra las lagunas de valoraciones diarias",
+      "body": "La base imponible depende del valor medio diario de los activos. Si faltan cotizaciones durante parte del año, se activa una alerta de laguna de valoración."
+    },
+    "denominator_compare": {
+      "title": "Revisa los denominadores provisionales",
+      "body": "A mitad de año o antes de que se confirmen los parámetros oficiales, el denominador sigue siendo provisional y el importe final aún puede cambiar."
+    },
+    "statements": {
+      "title": "Concilia con el extracto anual de tu proveedor",
+      "body": "Introduce la cifra anual oficial de tu entidad para que Tresorium resalte al instante cualquier diferencia de conciliación."
+    },
+    "forecast_payment": {
+      "title": "Planifica tu reserva de liquidez fiscal",
+      "body": "Apóyate en la etiqueta de estado para prever tu tesorería recordando que los estados de simulación o estimación no sustituyen a los documentos fiscales oficiales."
+    }
+  },
+  "copyBoxes": {
+    "oki_checklist": {
+      "label": "Lista de control anual OKI",
+      "content": "1. Solo cuentas del ámbito privado incluidas\n2. Sin lagunas de valoración en posiciones cotizadas\n3. Estado verificado: simulación / incompleto / provisional / estimado / final\n4. Conciliado con el extracto oficial de la entidad"
+    }
+  },
+  "conditionalWarnings": {
+    "simulation": {
+      "title": "Estado: Simulación",
+      "body": "Cálculo ilustrativo ejecutado como escenario de prueba o antes de que entren en vigor los parámetros legales definitivos."
+    },
+    "incomplete": {
+      "title": "Estado: Incompleto (faltan datos)",
+      "body": "Faltan valoraciones diarias, instantáneas de divisas u operaciones para una estimación completa — actualiza primero Valoraciones en bloque."
+    },
+    "provisional": {
+      "title": "Estado: Provisional (año abierto)",
+      "body": "El denominador del calendario o el tipo legal aún no es definitivo para el ejercicio fiscal completo."
+    },
+    "estimated": {
+      "title": "Estado: Estimado",
+      "body": "Los datos locales están completos, pero la cifra todavía no se ha conciliado con el extracto anual oficial de tu proveedor."
+    },
+    "final": {
+      "title": "Estado: Final (conciliado)",
+      "body": "Existe cobertura completa de valoraciones y está conciliada con el extracto anual oficial."
+    }
+  },
+  "caveat": "Los cálculos OKI permanecen estrictamente en tu ámbito privado y sirven para seguimiento y conciliación sin sustituir las declaraciones oficiales.",
+  "primaryCtaLabel": "Ir al resumen anual OKI",
+  "keywords": [
+    "oki",
+    "impuestos",
+    "anual",
+    "simulación",
+    "provisional",
+    "estimado",
+    "final",
+    "valoraciones"
+  ]
+}

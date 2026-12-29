@@ -1,0 +1,60 @@
+{
+  "title": "Autónomo en Polonia (JDG): ZUS, PIT, VAT y gastos",
+  "badge": "Espacio empresarial dedicado",
+  "summary": "Mantén una frontera clara entre el saldo total de tu actividad y el efectivo realmente disponible tras apartar las reservas mensuales de ZUS, PIT y VAT.",
+  "steps": {
+    "workspace_month": {
+      "title": "Confirma que estás en un espacio de Negocio",
+      "body": "Las herramientas empresariales funcionan estrictamente dentro de un espacio de Negocio independiente para que facturas y reservas fiscales no se mezclen con el presupuesto familiar."
+    },
+    "profile_or_manual": {
+      "title": "Configura tu perfil fiscal o reservas manuales",
+      "body": "Define tu régimen tributario, estado de VAT y cotizaciones por defecto en Perfil — o introduce manualmente tus objetivos mensuales de reserva."
+    },
+    "invoices_costs": {
+      "title": "Registra facturas de ingresos y confirma gastos",
+      "body": "Adjunta las facturas de compra en la pestaña Gastos y márcalas como confirmadas — los borradores sin confirmar aparecen aparte."
+    },
+    "check_reserves": {
+      "title": "Revisa el efectivo libre tras reservas fiscales",
+      "body": "La vista Reservas descuenta las obligaciones pendientes de ZUS, PIT y VAT del efectivo del negocio para mostrar qué saldo puedes usar con tranquilidad."
+    },
+    "record_payment": {
+      "title": "Marca los pagos fiscales abonados y exporta para tu contable",
+      "body": "Cuando hayas enviado las transferencias, marca las reservas como pagadas y genera el paquete mensual en la pestaña Para contable."
+    }
+  },
+  "copyBoxes": {
+    "jdg_checklist": {
+      "label": "Ritmo mensual del negocio",
+      "content": "1. Registrar todas las facturas de ingresos y compras del mes\n2. Confirmar facturas en la pestaña Gastos\n3. Revisar reservas ZUS / PIT / VAT y efectivo libre\n4. Marcar las transferencias legales abonadas\n5. Exportar el Paquete contable"
+    }
+  },
+  "conditionalWarnings": {
+    "workspace_required": {
+      "title": "Se requiere un espacio de Negocio dedicado",
+      "body": "Actualmente estás en un espacio personal o familiar. Cambia a un espacio de Negocio o crea uno para usar las herramientas de JDG."
+    },
+    "unpaid_reserves": {
+      "title": "Tienes reservas de ZUS / PIT / VAT pendientes de pago",
+      "body": "Mantén apartados los fondos reservados para impuestos antes de transferir beneficios sobrantes a tu cuenta personal."
+    },
+    "unconfirmed_invoices": {
+      "title": "Hay facturas pendientes de confirmación",
+      "body": "Confirma las facturas de compra pendientes en la pestaña Gastos antes de generar el paquete contable mensual."
+    }
+  },
+  "caveat": "Las estimaciones de reservas protegen tu liquidez — las declaraciones oficiales deben validarse siempre con tu contable.",
+  "primaryCtaLabel": "Ir a reservas de negocio",
+  "keywords": [
+    "negocio",
+    "jdg",
+    "zus",
+    "pit",
+    "vat",
+    "reservas",
+    "gastos",
+    "facturas",
+    "liquidez"
+  ]
+}

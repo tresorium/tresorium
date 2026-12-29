@@ -1,0 +1,187 @@
+{
+  "dataHealth": {
+    "title": "Salute dei dati",
+    "description": "Continuità copertura estratti, saldi riconciliati, conflitti di importazione, documenti incompleti, coppie di giroconti, lotti e aggiornamento valutazioni.",
+    "emptyTitle": "Nessun problema di salute dei dati",
+    "emptyDescription": "Tutti i conti, gli estratti, i documenti e i dati di mercato controllati risultano coerenti per il periodo selezionato.",
+    "issueCount": "{{count}} voce/i da verificare",
+    "loadingTitle": "Verifica salute dei dati",
+    "loadingDescription": "Valutazione di copertura estratti, saldi, importazioni, documenti e dati di mercato.",
+    "errorTitle": "Impossibile caricare la salute dei dati",
+    "errorDescription": "Verifica la connessione e prova ad aggiornare la diagnostica.",
+    "disabledTitle": "Il modulo Salute dei dati è disattivato",
+    "disabledDescription": "Attiva il modulo Salute dei dati in Configurazione per monitorare copertura estratti, riconciliazione saldi e lacune di valutazione.",
+    "enableModuleAction": "Apri configurazione",
+    "refresh": "Aggiorna",
+    "openFullView": "Apri salute dati",
+    "noScoreNote": "Solo diagnostica operativa — nessun punteggio numerico opaco.",
+    "period": {
+      "from": "Da",
+      "to": "A (escluso)",
+      "range": "Dal {{from}} al {{to}}"
+    },
+    "summary": {
+      "coverageStatus": "Copertura estratti",
+      "continuityDate": "Dati continui dal",
+      "statementContinuity": "Estratti continui dal {{day}}",
+      "continuityUnknown": "Non ancora stabilita",
+      "affectedReports": "Report interessati",
+      "noAffectedReports": "Nessuno",
+      "openIssues": "Segnalazioni aperte",
+      "asOf": "Verificato al {{day}}"
+    },
+    "coverageStatus": {
+      "complete": "Completa",
+      "gapped": "Lacune rilevate",
+      "unknown": "Sconosciuta"
+    },
+    "openingState": {
+      "known": "Saldo iniziale noto",
+      "unknown": "Saldo iniziale sconosciuto"
+    },
+    "categories": {
+      "all": "Tutti",
+      "statements": "Estratti",
+      "balances": "Saldi",
+      "imports": "Importazioni",
+      "documents": "Documenti",
+      "transfers": "Giroconti",
+      "lots": "Lotti e costo fiscale",
+      "market": "Mercato e quotazioni",
+      "modules": "Moduli"
+    },
+    "severity": {
+      "error": "Azione richiesta",
+      "warning": "Avviso",
+      "info": "Nota"
+    },
+    "reports": {
+      "accounts": "Conti",
+      "cashflow": "Flussi",
+      "budgets": "Budget",
+      "documents": "Documenti",
+      "net_worth": "Patrimonio netto",
+      "tax_pit38": "PIT-38"
+    },
+    "table": {
+      "coverageTitle": "Copertura estratti per conto",
+      "coverageDescription": "Gli intervalli confermati degli estratti registrati vengono uniti automaticamente. I lotti annullati sono esclusi.",
+      "noAccounts": "Nessun conto attivo in questa vista.",
+      "account": "Conto",
+      "status": "Copertura",
+      "opening": "Saldo iniziale",
+      "ranges": "Intervalli confermati",
+      "gaps": "Lacune",
+      "completeSince": "Continuo dal",
+      "actions": "Azione",
+      "noRanges": "Non dichiarato",
+      "noGaps": "Nessuna",
+      "importAction": "Importa estratto",
+      "accountAction": "Apri conto",
+      "issuesTitle": "Segnalazioni operative",
+      "issuesDescription": "Ogni segnalazione rimanda direttamente alla schermata autorizzata in cui può essere risolta.",
+      "finding": "Segnalazione",
+      "periodCol": "Periodo",
+      "reportsCol": "Report interessati",
+      "fixAction": "Verifica e risolvi",
+      "openSettings": "Apri impostazioni moduli",
+      "marketGapsGroupTitle": "{{count}} valutazioni di mercato mancanti",
+      "marketGapsGroupDesc": "Quotazioni mancanti raggruppate per mantenere in evidenza gli errori critici.",
+      "expandGroup": "Espandi lista",
+      "collapseGroup": "Comprimi",
+      "fixValuations": "Aggiorna valutazioni"
+    },
+    "issues": {
+      "STATEMENT_GAP": {
+        "title": "Periodo di estratto mancante",
+        "detail": "Lacuna tra estratti confermati ({{from}} – {{to}}) per il conto in {{currency}}."
+      },
+      "STATEMENT_COVERAGE_UNKNOWN": {
+        "title": "Periodo estratto non confermato",
+        "detail": "Il conto ha movimenti ma nessun intervallo di estratto confermato. Le lacune non vengono mai dedotte dall'assenza di spese."
+      },
+      "BALANCE_UNRECONCILED": {
+        "title": "Il saldo finale non coincide con l'estratto",
+        "detail": "Al {{asOfDay}}, il saldo del registro differisce dal saldo di fine giornata confermato dell'estratto (differenza {{delta}} {{currency}})."
+      },
+      "OPENING_BALANCE_UNKNOWN": {
+        "title": "Saldo iniziale sconosciuto",
+        "detail": "Imposta un saldo iniziale noto di riferimento (dal {{day}}) per poter verificare saldi progressivi e patrimonio netto."
+      },
+      "IMPORT_PARTIAL_ROLLBACK": {
+        "title": "Lotto di importazione annullato parzialmente",
+        "detail": "Il lotto ha {{reversedCount}} voce/i annullata/e e {{blockedCount}} bloccata/e; la relativa copertura estratti è invalidata."
+      },
+      "IMPORT_CONFLICT": {
+        "title": "Conflitto di importazione irrisolto",
+        "detail": "{{count}} riga/he in conflitto rilevata/e durante la riconciliazione dell'importazione."
+      },
+      "IMPORT_CONFIRMATION_CONFLICT": {
+        "title": "Conferme contabili in conflitto",
+        "detail": "Il movimento presenta {{count}} conferme in conflitto provenienti da {{sources}} fonte/i."
+      },
+      "DOCUMENT_INCOMPLETE": {
+        "title": "Documento incompleto o non collegato",
+        "detail": "Al documento ({{docType}}) mancano metadati obbligatori o un movimento collegato."
+      },
+      "TRANSFER_PROPOSAL_PENDING": {
+        "title": "Proposta di coppia giroconto in sospeso",
+        "detail": "Verifica e conferma o rifiuta la coppia di giroconti interni proposta."
+      },
+      "TRANSFER_PAIR_INCONSISTENT": {
+        "title": "Coppia giroconto incoerente",
+        "detail": "I due lati collegati del giroconto presentano un'incoerenza ({{reason}})."
+      },
+      "LOT_FX_PENDING": {
+        "title": "Tasso FX in attesa su lotto fiscale",
+        "detail": "La mancanza della conversione FX ufficiale per {{symbol}} ({{currency}}) blocca il calcolo completo di imposte e costo fiscale."
+      },
+      "COST_BASIS_GAP": {
+        "title": "Costo fiscale di acquisto mancante",
+        "detail": "Lo storico di acquisto o il costo fiscale è incompleto per {{symbol}} ({{reason}})."
+      },
+      "MARKET_GAP": {
+        "title": "Quotazione di mercato o FX mancante",
+        "detail": "Lacuna di quotazione segnalata da {{source}} ({{status}}) per {{instrument}}."
+      },
+      "BYOK_MARKET_GAP": {
+        "title": "Quotazione di mercato BYOK mancante",
+        "detail": "Il provider di quotazioni BYOK {{source}} ha restituito {{status}} per {{instrument}}."
+      },
+      "VALUATION_STALE": {
+        "title": "Valutazione obsoleta rispetto alla seduta di borsa",
+        "detail": "L'ultima valutazione ({{lastDay}}) precede la seduta di mercato attesa ({{expectedDay}})."
+      },
+      "VALUATION_GAP": {
+        "title": "Lacuna di valutazione nel calcolo patrimonio",
+        "detail": "Prezzo {{gapKind}} mancante per {{instrument}} ({{daysAffected}} giorno/i)."
+      },
+      "SOURCE_MODULE_DISABLED": {
+        "title": "Diagnostica aggiuntiva in modulo disattivato",
+        "detail": "Attiva il modulo nelle impostazioni dello spazio per ispezionare e risolvere le segnalazioni di questa fonte."
+      }
+    },
+    "inline": {
+      "cleanTitle": "La salute dei dati è completa",
+      "cleanContinuity": "Continua dal {{day}}",
+      "issuesTitle": "{{count}} segnalazione/i salute dati",
+      "unknownCoverage": "Copertura estratti non ancora confermata",
+      "firstAction": "Risolvi priorità"
+    },
+    "statementPeriod": {
+      "toggleLabel": "Conferma periodo di copertura dell'estratto",
+      "toggleHint": "Solo i periodi confermati sono usati per rilevare lacune negli estratti e riconciliare i saldi finali. I file CSV non confermano mai le date automaticamente.",
+      "suggestedBadge": "Suggerito dall'intestazione estratto",
+      "fromDayLabel": "Data inizio estratto",
+      "toDayLabel": "Data fine estratto",
+      "closingBalanceLabel": "Saldo finale estratto (opzionale)",
+      "closingBalancePlaceholder": "es. 1250.00",
+      "confirmedSummary": "Copertura estratto confermata: {{fromDay}} – {{toDay}}"
+    },
+    "topAction": {
+      "badge": "Correzione prioritaria"
+    },
+    "emptyFilteredTitle": "No issues in this category",
+    "emptyFilteredDescription": "Switch back to all categories to review the remaining items."
+  }
+}

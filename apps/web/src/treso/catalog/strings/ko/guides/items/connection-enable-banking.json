@@ -1,0 +1,39 @@
+{
+  "title": "Enable Banking (오픈뱅킹 PSD2)",
+  "badge": "무료 개인 모드 · 읽기 전용",
+  "summary": "개인용 Restricted Mode로 유럽 은행 계좌를 연결하세요 — Tresorium은 잔액과 거래 내역만 읽으며 결제 권한은 전혀 갖지 않습니다.",
+  "steps": {
+    "open_panel": {
+      "title": "Enable Banking Control Panel 로그인",
+      "body": "본인 은행 계좌 연결 전용의 무료 개인 Restricted Mode 애플리케이션을 생성하세요."
+    },
+    "register_callback": {
+      "title": "위 Redirect URL을 허용 목록에 추가하고 RSA 키 다운로드",
+      "body": "이 가이드 상단에 표시된 고정 콜백 URL을 복사해 Enable Banking 허용 리디렉션 URL에 등록한 뒤, RSA 개인 키(PEM) 파일을 생성·다운로드하세요."
+    },
+    "save_credentials": {
+      "title": "Application ID와 PEM 키를 금고에 암호화 저장",
+      "body": "두 값을 Tresorium의 Enable Banking 카드에 붙여넣고 암호화 금고에 저장한 다음, '은행 연결' 화면에서 은행을 연결하세요."
+    }
+  },
+  "copyBoxes": {
+    "enable_banking_callback": {
+      "label": "고정 Redirect URL"
+    }
+  },
+  "externalLinks": {
+    "signup": "Enable Banking Control Panel 열기"
+  },
+  "caveat": "PSD2 접근은 엄격히 읽기 전용이며 주기적인 은행 동의 갱신(보통 90~180일마다)이 필요합니다. 운영 환경에서는 Tresorium 인스턴스의 공개 HTTPS 도메인을 등록하세요.",
+  "primaryCtaLabel": "Enable Banking 양식으로 이동",
+  "keywords": [
+    "enable banking",
+    "psd2",
+    "오픈뱅킹",
+    "은행",
+    "콜백",
+    "리디렉션",
+    "rsa",
+    "pem"
+  ]
+}

@@ -1,0 +1,1191 @@
+{
+  "brand": {
+    "name": "Tresorium",
+    "subtitle": "Kişisel Finans ve Servet OS"
+  },
+  "common": {
+    "cancel": "İptal",
+    "close": "Kapat",
+    "save": "Kaydet",
+    "saving": "Kaydediliyor…",
+    "retry": "Tekrar dene",
+    "signOut": "Çıkış yap",
+    "skipToContent": "Ana içeriğe geç",
+    "navigation": "Ana gezinme",
+    "toggleMenu": "Gezinme menüsünü aç/kapat",
+    "switchLanguage": "Arayüz dilini değiştir",
+    "optIn": "İsteğe bağlı",
+    "active": "Etkin",
+    "enabledCount": "{{count}} etkin",
+    "delete": "Sil",
+    "loading": "Yükleniyor…"
+  },
+  "nav": {
+    "dashboard": "Özet",
+    "cashflow": "Nakit akışı ve Sankey",
+    "budgets": "Bütçeler",
+    "goals": "Hedefler",
+    "investments": "Yatırımlar",
+    "netWorth": "Net varlık",
+    "crypto": "Kripto bakiyeleri",
+    "metals": "Değerli metaller",
+    "property": "Gayrimenkul ve borçlar",
+    "retirement": "Emeklilik limitleri",
+    "bonds": "Devlet tahvilleri",
+    "taxReport": "Vergi raporu (PIT-38)",
+    "capture": "Fiş tarama",
+    "archive": "Arşiv ve garantiler",
+    "subscriptions": "Abonelikler",
+    "methods": "Kartlar ve yöntemler",
+    "forecast": "Tahmin",
+    "household": "Hane",
+    "settlements": "Hesaplaşmalar",
+    "transactions": "Hızlı giriş",
+    "import": "Ekstre içe aktar",
+    "banks": "Banka bağlantıları",
+    "accounts": "Hesaplar",
+    "rules": "Kategoriler ve kurallar",
+    "export": "Tam veri yedeği",
+    "onboarding": "Alan kurulumu",
+    "assistant": "AI asistan ve MCP",
+    "suggestions": "AI önerileri",
+    "aiSettings": "AI ve izinler",
+    "security": "Güvenlik ve erişim",
+    "workspacesSwitch": "Alanlar ve ayrılma",
+    "activeModulesTitle": "Etkin modüller",
+    "groups": {
+      "daily": "Günlük",
+      "planning": "Planlama",
+      "wealth": "Varlık",
+      "system": "Sistem"
+    },
+    "start": "Başlangıç",
+    "transactionsShort": "İşlemler",
+    "wealthHub": "Varlıklar",
+    "moreGroup": "Diğer",
+    "modeSimple": "Basit mod",
+    "modeFull": "Tam mod",
+    "modeSwitchLabel": "Gezinme modunu değiştir",
+    "businessIncome": "Gelirler",
+    "businessCosts": "Gider ve vergi",
+    "businessDocuments": "Belgeler",
+    "businessAccountant": "Muhasebeci için",
+    "connections": "Bağlantılar ve veri",
+    "valuations": "Değerlemeler"
+  },
+  "viewSwitcher": {
+    "label": "Kapsam görünümü",
+    "mine": "Benim",
+    "ours": "Bizim",
+    "all": "Tümü",
+    "hintMine": "Yalnızca kendi özel hesaplarınız, işlemleriniz, bütçeleriniz ve raporlarınız",
+    "hintOurs": "Yalnızca ortak hane hesapları, işlemleri, bütçeleri ve raporları",
+    "hintAll": "Size açık tüm veriler: ortak hane kayıtları ile kendi özel kayıtlarınız"
+  },
+  "appearance": {
+    "button": "Görünüm",
+    "title": "Tema ve görünüm",
+    "description": "Görsel temanızı, renk modunuzu ve gezinme düzeninizi önizleyip kaydedin.",
+    "themeLabel": "Görsel tema",
+    "modeLabel": "Renk modu",
+    "layoutLabel": "Gezinme düzeni",
+    "save": "Görünümü kaydet",
+    "saving": "Kaydediliyor…",
+    "saveError": "Görünüm tercihleri kaydedilemedi.",
+    "themes": {
+      "emerald": "Emerald Neo",
+      "cobalt": "Cobalt Glass",
+      "swiss": "Swiss Private Bank",
+      "nordic": "Nordic Quiet",
+      "terminal": "Fintech Pro",
+      "organic": "Organic Craft"
+    },
+    "modes": {
+      "light": "Açık",
+      "dark": "Koyu",
+      "system": "Sistem"
+    },
+    "layouts": {
+      "sidebar": "Kenar çubuğu",
+      "top-nav": "Üst menü"
+    },
+    "motionLabel": "Animasyonlar",
+    "motion": {
+      "full": "Tam",
+      "reduced": "Azaltılmış",
+      "off": "Kapalı"
+    }
+  },
+  "countries": {
+    "PL": "Polonya (PL)",
+    "DE": "Almanya (DE)",
+    "GB": "Birleşik Krallık (GB)",
+    "US": "Amerika Birleşik Devletleri (US)",
+    "FR": "Fransa (FR)",
+    "CZ": "Çekya (CZ)",
+    "CH": "İsviçre (CH)",
+    "NL": "Hollanda (NL)",
+    "SE": "İsveç (SE)",
+    "CA": "Kanada (CA)"
+  },
+  "modules": {
+    "budgets": {
+      "title": "Bütçeler",
+      "description": "Aylık kategori zarfları, harcama üst sınırları ve eşik uyarıları."
+    },
+    "goals": {
+      "title": "Tasarruf hedefleri",
+      "description": "Acil durum fonu ve amaca özel birikim hedefleri."
+    },
+    "subscriptions_cards": {
+      "title": "Abonelikler ve kartlar",
+      "description": "Düzenli ödemeler, kart son kullanma takibi ve nakit akışı tahmini."
+    },
+    "receipts_invoices": {
+      "title": "Fiş ve faturalar",
+      "description": "Şifreli fiş kasası, garanti belgeleri ve VAT faturaları."
+    },
+    "investments_net_worth": {
+      "title": "Yatırımlar ve net varlık",
+      "description": "Portföyler, tahviller, değerli madenler ve konsolide net varlık."
+    },
+    "household": {
+      "title": "Hane ve paylaşım",
+      "description": "Ortak bütçeler ve adil eş/ortak hesaplaşmaları."
+    },
+    "country_packs": {
+      "title": "Ülke paketleri",
+      "description": "Yerel banka ayrıştırıcıları, resmi döviz kurları ve vergi avantajlı hesaplar."
+    },
+    "ai_assistant": {
+      "title": "AI asistan",
+      "description": "İsteğe bağlı yerel veya BYOK finans yardımcı pilotu (varsayılan kapalı)."
+    },
+    "data_health": {
+      "title": "Veri sağlığı",
+      "description": "Eksik kategoriler, kur boşlukları ve defter tutarlılığı kontrolleri."
+    },
+    "inbox": {
+      "title": "Finansal gelen kutusu",
+      "description": "Deftere işlenmeden önce incelenen taslaklar ve bekleyen kayıtlar."
+    },
+    "projects": {
+      "title": "Projeler ve etkinlikler",
+      "description": "Tadilat, seyahat ve özel projeler için çok dönemli bütçeler."
+    },
+    "personal_loans": {
+      "title": "Bireysel borçlar",
+      "description": "Aile ve arkadaşlarla özel borç-alacak takibi."
+    },
+    "contracts": {
+      "title": "Sözleşmeler ve yenilemeler",
+      "description": "Sözleşme bitiş tarihleri, ihbar süreleri ve yenileme hatırlatmaları."
+    },
+    "asset_costs": {
+      "title": "Varlık sahip olma maliyetleri",
+      "description": "Gayrimenkul ve araçlar için toplam sahip olma maliyeti (Yatırımlar ve net varlık gerekir)."
+    },
+    "personal_inflation": {
+      "title": "Kişisel enflasyon",
+      "description": "Resmi TÜFE ile karşılaştırılan hane harcama enflasyonu."
+    },
+    "portfolio_planning": {
+      "title": "Portföy planlama",
+      "description": "Hedef dağılımlar, sapma kontrolleri ve yeni katkıyla yeniden dengeleme (Yatırımlar ve net varlık gerekir)."
+    },
+    "broker_sync": {
+      "title": "Aracı kurum eşitleme",
+      "description": "İsteğe bağlı salt okunur aracı kurum senkronizasyonu (Yatırımlar ve net varlık gerekir)."
+    },
+    "emergency_vault": {
+      "title": "Acil durum kasası",
+      "description": "Yeniden kimlik doğrulama korumalı süreklilik listesi ve düzenli gözden geçirme hatırlatmaları."
+    },
+    "family_allowances": {
+      "title": "Aile harçlıkları",
+      "description": "Çocuk harçlıkları ve kumbara planları (Hane ve paylaşım gerekir)."
+    },
+    "business": {
+      "title": "İşletme",
+      "description": "Yalnızca işletme çalışma alanında sunulan nakit akışı ve vergi hazırlık araçları."
+    }
+  },
+  "offline": {
+    "badge": "Çevrimdışı mod",
+    "title": "Çevrimdışısınız",
+    "description": "Çevrimdışıyken finansal veriler gizli tutulur ve bu cihazda hiçbir zaman saklanmaz. Oturumunuzu doğrulayıp devam etmek için ağa yeniden bağlanın.",
+    "privacyNote": "Yalnızca çevrimiçi çalışma alanı · Yerelde finansal veri saklanmaz",
+    "retry": "Bağlantıyı yeniden dene",
+    "retrying": "Bağlantı kontrol ediliyor…"
+  },
+  "security": {
+    "patScopes": {
+      "legend": "Yetki kapsamları",
+      "readFinance": "Salt okunur finans (Asistan ve MCP)",
+      "readTransactions": "İşlemleri oku",
+      "writeTransactions": "İşlem yaz",
+      "readAccounts": "Hesapları oku",
+      "writeAccounts": "Hesap yaz",
+      "readBudgets": "Bütçeleri oku",
+      "readReports": "Raporları oku",
+      "readDocuments": "Belgeleri oku",
+      "readReceipts": "Fişleri oku",
+      "writeReceipts": "Fiş yaz"
+    },
+    "never": "Hiçbir zaman",
+    "copy": "Kopyala",
+    "copyAll": "Tümünü kopyala",
+    "copied": "Kopyalandı",
+    "header": {
+      "subtitle": "Kimlik ve güvenlik",
+      "protectedBadge": "Korumalı giriş"
+    },
+    "auth": {
+      "heroTitle": "Hane finansınız için gizli ve sakin güvenlik.",
+      "heroDescription": "Parola, geçiş anahtarı (passkey) veya iki adımlı doğrulama ile giriş yapın.",
+      "bulletPasskey": "Oltalama korumalı geçiş anahtarlarıyla hızlı giriş",
+      "bulletTwoFactor": "Kimlik doğrulayıcı uygulama (2FA) ve tek kullanımlık kodlar",
+      "bulletPrivacy": "Sıkı çalışma alanı yalıtımı ve şifreli saklama",
+      "techArchitecture": "Argon2id, WebAuthn, şifreli TOTP ve PostgreSQL RLS ile korunur.",
+      "backToSignIn": "Girişe dön",
+      "twoFactorTitle": "İki adımlı doğrulama",
+      "twoFactorDescription": "Doğrulayıcı kodunuzu veya tek kullanımlık kurtarma kodunuzu girin.",
+      "totpModeTab": "Doğrulayıcı kodu",
+      "recoveryModeTab": "Kurtarma kodu",
+      "totpCodeLabel": "6 haneli kod",
+      "verifyTotpAction": "Kodu doğrula",
+      "recoveryCodeLabel": "Tek kullanımlık kurtarma kodu",
+      "verifyRecoveryAction": "Kodu doğrula",
+      "signInTab": "Giriş yap",
+      "signUpTab": "Hesap oluştur",
+      "emailLabel": "E-posta adresi",
+      "emailPlaceholder": "siz@ornek.com",
+      "passwordLabel": "Parola",
+      "passwordPlaceholder": "Parolanızı girin",
+      "signInPasswordAction": "Parola ile giriş yap",
+      "orSeparator": "veya",
+      "signInPasskeyAction": "Geçiş anahtarıyla giriş yap",
+      "fullNameLabel": "Ad soyad",
+      "fullNamePlaceholder": "Ayşe Yılmaz",
+      "newPasswordLabel": "Parola (en az 8 karakter)",
+      "newPasswordPlaceholder": "Güçlü parola",
+      "createAccountAction": "Hesap oluştur",
+      "signInHeading": "Tresorium'a giriş yap",
+      "signUpHeading": "Tresorium hesabı oluştur",
+      "heroTitleSignUp": "Özel hane finans kasanı 30 saniyede kur.",
+      "heroDescriptionSignUp": "Güçlü bir parola ile hesap oluştur. Passkey veya 2FA'yı istediğin zaman Güvenlik bölümünden ekleyebilirsin.",
+      "authTabsLabel": "Giriş yap veya hesap oluştur",
+      "twoFactorTabsLabel": "İki adımlı doğrulama yöntemi",
+      "showPassword": "Parolayı göster",
+      "hidePassword": "Parolayı gizle",
+      "signingIn": "Giriş yapılıyor…",
+      "signingInPasskey": "Passkey bekleniyor…",
+      "creatingAccount": "Hesap oluşturuluyor…",
+      "verifyingCode": "Doğrulanıyor…",
+      "validation": {
+        "emailRequired": "Geçerli bir e-posta adresi gir.",
+        "passwordRequired": "Parolanı gir.",
+        "nameRequired": "Adını gir.",
+        "passwordTooShort": "Parola en az 8 karakter olmalı.",
+        "codeRequired": "Doğrulama kodunu gir.",
+        "termsRequired": "Hesap oluşturmak için Hizmet Şartlarını kabul edin.",
+        "turnstileRequired": "Devam etmeden önce doğrulama adımını tamamlayın.",
+        "passwordMismatch": "Şifreler eşleşmiyor."
+      },
+      "forgotPasswordLink": "Şifrenizi mi unuttunuz?",
+      "termsAcceptPrefix": "Şunları kabul ediyorum:",
+      "termsLinkLabel": "Hizmet Şartları",
+      "termsAndSeparator": "ve",
+      "privacyLinkLabel": "Gizlilik Politikası",
+      "updatesOptInLabel": "E-posta ile zaman zaman ürün güncellemeleri al (isteğe bağlı)",
+      "verification": {
+        "title": "Gelen kutunuzu kontrol edin",
+        "description": "{{email}} adresine bir doğrulama bağlantısı gönderdik. Hesabınızı etkinleştirmek için 24 saat içinde bağlantıyı açın.",
+        "resendAction": "Doğrulama e-postasını yeniden gönder",
+        "resending": "Gönderiliyor…",
+        "resentStatus": "Doğrulama e-postası yeniden gönderildi. Gelen kutunuzu kontrol edin."
+      },
+      "forgot": {
+        "title": "Şifreyi sıfırla",
+        "description": "Hesap e-posta adresinizi girin, size şifre sıfırlama bağlantısı gönderelim.",
+        "submitAction": "Sıfırlama bağlantısı gönder",
+        "submitting": "Gönderiliyor…",
+        "sentStatus": "Bu e-postaya bağlı bir hesap varsa şifre sıfırlama bağlantısı gönderildi."
+      },
+      "reset": {
+        "title": "Yeni şifre belirle",
+        "description": "Güçlü bir yeni şifre seçin. Tüm aktif oturumlar kapatılacaktır.",
+        "newPasswordLabel": "Yeni şifre (en az 8 karakter)",
+        "confirmPasswordLabel": "Yeni şifreyi onayla",
+        "submitAction": "Şifreyi güncelle",
+        "submitting": "Güncelleniyor…",
+        "successStatus": "Şifre güncellendi. Yeni şifrenizle giriş yapın."
+      }
+    },
+    "session": {
+      "checking": "Oturum kontrol ediliyor…",
+      "authenticated": "Doğrulandı",
+      "totpEnabled": "2FA açık",
+      "totpOff": "2FA kapalı",
+      "title": "Güvenlik ve giriş",
+      "signedInAs": "{{email}} olarak giriş yapıldı",
+      "accountIdDetails": "Hesap kimliği"
+    },
+    "reauth": {
+      "title": "Güvenlik ayarlarını değiştirmek için parolanızı onaylayın",
+      "description": "Hassas değişiklikler güncel kimlik doğrulaması gerektirir.",
+      "passwordPlaceholder": "Mevcut parola",
+      "passwordAria": "Doğrulama için mevcut parola",
+      "confirmAction": "Kimliği onayla"
+    },
+    "passkeys": {
+      "title": "Geçiş anahtarları",
+      "description": "Face ID, Touch ID, Windows Hello veya güvenlik anahtarıyla hızlı giriş.",
+      "label": "Geçiş anahtarı adı",
+      "defaultDeviceName": "Ana cihaz",
+      "defaultName": "Tresorium geçiş anahtarı",
+      "placeholder": "Cihaz adı (örn. Laptop Touch ID)",
+      "registerAction": "Geçiş anahtarı ekle",
+      "registeredCount": "Kayıtlı geçiş anahtarları ({{count}})",
+      "empty": "Henüz geçiş anahtarı eklenmedi.",
+      "synced": "Eşitlenmiş anahtar",
+      "deviceBound": "Yalnızca bu cihaz",
+      "removeAction": "Kaldır"
+    },
+    "totp": {
+      "title": "Doğrulayıcı uygulama ve kurtarma kodları",
+      "description": "6 haneli doğrulama ekleyin ve yedek kodları güvenle saklayın.",
+      "enablePasswordLabel": "2FA'yı açmak için mevcut parolanızı onaylayın",
+      "enableAction": "2FA'yı aç",
+      "setupKeyTitle": "Kurulum anahtarı",
+      "recoveryCodesSaveTitle": "Tek kullanımlık kurtarma kodları (güvenle saklayın)",
+      "confirmCodeLabel": "Uygulamadaki 6 haneli kodu girin",
+      "confirmAction": "2FA kurulumunu onayla",
+      "activeRecoveryCodes": "Aktif kurtarma kodları",
+      "managePasswordLabel": "2FA değişiklikleri için mevcut parolanızı onaylayın",
+      "regenerateAction": "Yeni kodlar oluştur",
+      "disableAction": "2FA'yı kapat"
+    },
+    "sessions": {
+      "title": "Aktif cihazlar ve oturumlar",
+      "description": "Giriş yapılmış tarayıcıları inceleyin ve cihazları uzaktan kapatın.",
+      "refreshAria": "Aktif oturumları yenile",
+      "refresh": "Yenile",
+      "activeCount": "Aktif oturumlar ({{count}})",
+      "empty": "Aktif oturum bulunamadı.",
+      "browserFallback": "Tarayıcı oturumu",
+      "currentDevice": "Bu cihaz",
+      "ipAndActive": "IP: {{ip}} · Aktif {{activeAt}}",
+      "unknownIp": "bilinmiyor",
+      "expiresAt": "Bitiş {{expiresAt}}",
+      "revokeAction": "Cihazdan çık",
+      "technicalDetails": "Technical details"
+    },
+    "pat": {
+      "title": "Kişisel erişim belirteçleri",
+      "description": "Komut dosyaları, yedekler ve entegrasyonlar için sınırlı belirteçler.",
+      "createdTitle": "Belirteci şimdi kopyalayın — yalnızca bir kez gösterilir",
+      "createdMeta": "{{name}} · bitiş {{expiresAt}}",
+      "dismissAria": "Belirteç uyarısını kapat",
+      "nameLabel": "Belirteç adı",
+      "namePlaceholder": "Yedekleme / Salt okunur eşitleme",
+      "expirationLabel": "Geçerlilik",
+      "daysOption": "{{count}} gün",
+      "createAction": "Belirteç oluştur",
+      "activeCount": "Aktif belirteçler ({{count}})",
+      "empty": "Henüz aktif belirteç yok.",
+      "expiresAndUsed": "Bitiş {{expiresAt}} · Son kullanım {{lastUsedAt}}",
+      "revokeAction": "İptal et"
+    },
+    "status": {
+      "accountCreated": "Hesap oluşturuldu ve kişisel alan hazır.",
+      "twoFactorRequired": "Parola kabul edildi. İki adımlı doğrulamayı tamamlayın.",
+      "signedIn": "Giriş başarılı.",
+      "signedInPasskey": "Geçiş anahtarıyla giriş yapıldı.",
+      "twoFactorVerified": "İki adımlı doğrulama tamamlandı.",
+      "signedInRecovery": "Tek kullanımlık kurtarma koduyla giriş yapıldı.",
+      "signedOut": "Çıkış yapıldı.",
+      "reauthSuccess": "Kimlik doğrulandı.",
+      "passkeyRegistered": "Geçiş anahtarı eklendi.",
+      "passkeyRemoved": "Geçiş anahtarı kaldırıldı.",
+      "totpPendingConfirm": "Kurtarma kodlarını kaydedin ve 6 haneli kodu girin.",
+      "totpEnabled": "2FA artık aktif.",
+      "recoveryRegenerated": "Yeni kurtarma kodları oluşturuldu.",
+      "totpDisabled": "2FA kapatıldı.",
+      "currentSessionRevoked": "Mevcut oturum kapatıldı.",
+      "sessionRevoked": "Cihaz oturumu kapatıldı.",
+      "patCreated": "Erişim belirteci oluşturuldu. Şimdi kopyalayın.",
+      "patRevoked": "Erişim belirteci iptal edildi."
+    },
+    "errors": {
+      "signUpFailed": "Hesap oluşturulamadı.",
+      "invalidCredentials": "Geçersiz e-posta veya parola.",
+      "signInFailed": "Giriş başarısız.",
+      "passkeyFailed": "Geçiş anahtarı girişi başarısız.",
+      "invalidTotp": "Geçersiz doğrulayıcı kodu.",
+      "invalidRecovery": "Kurtarma kodu geçersiz veya kullanılmış.",
+      "signOutFailed": "Çıkış başarısız.",
+      "csrfUnavailable": "Güvenlik belirteci alınamadı. Sayfayı yenileyin.",
+      "reauthFailed": "Parola doğrulaması başarısız.",
+      "passkeyRegisterFailed": "Geçiş anahtarı eklenemedi.",
+      "passkeyDeleteFailed": "Geçiş anahtarı kaldırılamadı.",
+      "totpInitFailed": "2FA kurulumu başlatılamadı.",
+      "totpMissingUri": "2FA kurulum anahtarı oluşturulamadı.",
+      "recoveryRegenFailed": "Yeni kodlar oluşturulamadı.",
+      "totpDisableFailed": "2FA kapatılamadı.",
+      "sessionRevokeFailed": "Oturum kapatılamadı.",
+      "patScopeRequired": "En az bir izin seçin.",
+      "patCreateFailed": "Belirteç oluşturulamadı.",
+      "patRevokeFailed": "Belirteç iptal edilemedi.",
+      "emailNotVerified": "Giriş yapmak için önce e-posta adresinizi doğrulayın.",
+      "registrationCapReached": "Kayıt kapasitesi şu anda dolu.",
+      "registrationClosed": "Yeni hesap kaydı şu anda kapalı.",
+      "turnstileFailed": "Doğrulama başarısız oldu. Tekrar deneyin.",
+      "resendVerificationFailed": "Doğrulama e-postası yeniden gönderilemedi.",
+      "passwordResetRequestFailed": "Şifre sıfırlama e-postası gönderilemedi.",
+      "passwordResetFailed": "Şifreniz sıfırlanamadı. Bağlantının süresi dolmuş olabilir.",
+      "invalidResetToken": "Bu şifre sıfırlama bağlantısı geçersiz veya süresi dolmuş."
+    },
+    "accountStatus": {
+      "title": "Hesap ve depolama durumu",
+      "statusActive": "Aktif",
+      "statusExpiringSoon": "Yakında sona eriyor",
+      "statusExpired": "Salt okunur",
+      "statusSuspended": "Askıya alındı",
+      "activeUntil": "{{date}} tarihine kadar aktif",
+      "expiredOn": "{{date}} tarihinde sona erdi",
+      "graceUntil": "{{date}} tarihine kadar salt okunur erişim",
+      "exportAlwaysAvailable": "Tam taşınabilir ZIP dışa aktarımı her zaman kullanılabilir.",
+      "exportZipAction": "ZIP dışa aktarımını indir",
+      "storageLabel": "Belge depolama",
+      "storageUsage": "{{used}} MB / {{limit}} MB",
+      "bannerExpiringSoon": "Hesap erişiminiz {{date}} tarihinde sona eriyor. Tam ZIP dışa aktarımı her zaman kullanılabilir.",
+      "bannerGrace": "Salt okunur mod etkin. Verileriniz {{date}} tarihine kadar okunabilir ve ZIP olarak dışa aktarılabilir.",
+      "bannerGraceNoDate": "Salt okunur mod etkin. Verileriniz okunabilir ve ZIP olarak dışa aktarılabilir.",
+      "bannerSuspended": "Çalışma alanı yazma işlemleri duraklatıldı. Kayıtlarınızı inceleyebilir ve tam ZIP dışa aktarımı indirebilirsiniz.",
+      "bannerManageLink": "Hesap durumu"
+    },
+    "deleteAccount": {
+      "title": "Hesabı sil",
+      "description": "Hesabınızı, sahip olduğunuz çalışma alanlarını, özel verilerinizi ve şifreli belgelerinizi kalıcı olarak kaldırın.",
+      "openAction": "Hesabı sil",
+      "dialogTitle": "Hesabınız kalıcı olarak silinsin mi?",
+      "dialogDescription": "Bu işlem sahip olduğunuz çalışma alanlarını, özel kayıtları ve belgeleri anında siler. Güvenlik denetim kayıtları takma adla saklanır.",
+      "exportReminder": "Hesabınızı silmeden önce taşınabilir bir ZIP yedeği indirin.",
+      "exportAction": "ZIP yedeğini indir",
+      "activeWorkspaceExportNote": "Bu ZIP arşivi yalnızca şu anda etkin olan çalışma alanını ({{workspace}}) dışa aktarır.",
+      "otherWorkspacesNote": "Silmeden önce diğer çalışma alanlarınıza geçip her birini ayrı ayrı dışa aktarın: {{workspaces}}.",
+      "personalWorkspaceFallback": "Kişisel çalışma alanı",
+      "householdWorkspaceFallback": "Aile çalışma alanı",
+      "businessWorkspaceFallback": "İşletme çalışma alanı",
+      "passwordLabel": "Devam etmek için mevcut şifrenizi doğrulayın",
+      "passwordPlaceholder": "Mevcut şifre",
+      "confirmAction": "Hesabı sil",
+      "deleting": "Siliniyor…",
+      "errors": {
+        "ownershipTransferRequired": "Hesabınızı silmeden önce diğer aktif üyeleri bulunan paylaşılan hane alanlarının sahipliğini devredin.",
+        "reauthRequired": "Hesap silme işlemini onaylamak için mevcut şifrenizi girin.",
+        "deleteFailed": "Hesabınız silinemedi."
+      }
+    },
+    "blikPreferences": {
+      "title": "Hesaplaşma hatırlatıcıları için BLIK telefonu",
+      "description": "Kişisel borçlarda manuel hatırlatıcı hazırlarken isteğe bağlı olarak eklenen telefon numarası.",
+      "label": "BLIK telefon numaranız (isteğe bağlı)",
+      "placeholder": "+48 501 234 567",
+      "saveAction": "BLIK numarasını kaydet",
+      "clearAction": "Temizle",
+      "privacyNote": "Yalnızca özel kullanıcı tercihlerinizde saklanır — diğer üyelerle paylaşılmaz, karşı taraflara kaydedilmez ve finansal dışa aktarımlardan hariç tutulur.",
+      "savedNotice": "BLIK telefon numarası kaydedildi.",
+      "clearedNotice": "BLIK telefon numarası kaldırıldı.",
+      "cardSecretError": "Kart numaraları, CVV ve PIN girişi kesinlikle yasaktır.",
+      "invalidError": "Başında isteğe bağlı '+' bulunan 9 ila 15 rakam girin (örn. +48501234567).",
+      "saveError": "BLIK telefon numaranız kaydedilemedi. Lütfen tekrar deneyin."
+    }
+  },
+  "onboarding": {
+    "badge": "30 saniyede kurulum",
+    "title": "Tresorium çalışma alanınızı kurun",
+    "subtitle": "Dilinizi, bölgenizi, modüllerinizi ve görünümünüzü seçin. Veri kaybetmeden hepsini sonradan değiştirebilirsiniz.",
+    "languageLabel": "Arayüz dili",
+    "languageEn": "English",
+    "languagePl": "Polski",
+    "regionSection": "Bölge ve para birimi",
+    "countryLabel": "Ülke",
+    "countryPlaceholder": "Ülke seçin",
+    "countryPackAvailable": "{{pack}} ülke paketini içerir",
+    "timezoneLabel": "Saat dilimi",
+    "timezonePlaceholder": "Saat dilimi seçin",
+    "currencyLabel": "Temel para birimi",
+    "currencyPlaceholder": "Para birimi seçin",
+    "presetSection": "Çalışma alanı kapsamı",
+    "presets": {
+      "simple": {
+        "title": "Sade",
+        "description": "Bütçeler ve uygunsa yerel ülke paketiniz."
+      },
+      "standard": {
+        "title": "Standart",
+        "description": "Bütçeler, hedefler, abonelikler, kartlar, fişler ve ülke paketi."
+      },
+      "full": {
+        "title": "Tam",
+        "description": "Tüm temel finans, varlık ve hane modülleri (AI isteğe bağlı kalır)."
+      },
+      "custom": {
+        "title": "Özel seçim",
+        "description": "Şu anda etkin olmasını istediğiniz modülleri tek tek seçin."
+      }
+    },
+    "customModulesTitle": "Etkin modülleri seçin",
+    "customModulesHint": "Bir modülü kapatmak yalnızca araçlarını gizler; verileri asla silmez.",
+    "workspaceKinds": {
+      "personal": "Bireysel",
+      "household": "Hane",
+      "business": "İşletme"
+    },
+    "moduleDependencies": {
+      "requires": "Gerektirir: {{modules}}",
+      "usedBy": "Kullanan modüller: {{modules}}",
+      "workspaceKindOnly": "Yalnızca {{kind}} çalışma alanında",
+      "disableConfirmTitle": "{{module}} ve bağlı modüller kapatılsın mı?",
+      "disableConfirmDescription": "{{module}} kapatıldığında şu bağlı modüller de kapatılır: {{dependents}}. Mevcut verileriniz korunur.",
+      "disableConfirmAction": "Listelenenlerin tümünü kapat"
+    },
+    "appearanceSection": "Görsel tema ve düzen",
+    "submit": "Kurulumu bitir ve özeti aç",
+    "submitting": "Çalışma alanı kaydediliyor…",
+    "errorTitle": "Tercihler kaydedilemedi",
+    "errorFallback": "Lütfen seçimlerinizi kontrol edip tekrar deneyin.",
+    "stepIndicator": "Step {{current}} of {{total}}",
+    "nextStep": "Next",
+    "prevStep": "Back",
+    "finishQuick": "Varsayılanlarla tamamla",
+    "steps": {
+      "language": "Language",
+      "region": "Country & currency",
+      "goals": "Your goals",
+      "appearance": "Appearance"
+    },
+    "tresoStep1": "Hi! I'm Treso. Pick the language that feels most natural to you.",
+    "tresoStep2": "Ülke ve ana para birimini seç, ardından saat dilimini doğrula.",
+    "tresoStep3": "What do you want to organize first? I'll enable only the tools you need.",
+    "tresoStep4": "Pick the mood of your financial studio — tap any theme to preview it live.",
+    "timezoneAutoSummary": "Auto-detected time zone: {{tz}}",
+    "timezoneChangeToggle": "Change time zone",
+    "goalsSectionTitle": "What would you like to track?",
+    "goalsSectionHint": "Pick any combination of goals or choose a preset below.",
+    "advancedPresetsToggle": "Presets & manual module switches",
+    "lifeGoals": {
+      "everyday": {
+        "title": "Everyday spending & budget",
+        "desc": "Monthly category limits and cashflow pulse."
+      },
+      "savings": {
+        "title": "Cushion & savings goals",
+        "desc": "Build an emergency fund or save for a milestone."
+      },
+      "bills": {
+        "title": "Bills, contracts & receipts",
+        "desc": "Reminders for subscriptions, warranties, and renewals."
+      },
+      "wealth": {
+        "title": "Wealth, investing & retirement",
+        "desc": "Portfolios, bonds, metals, property, and retirement limits."
+      },
+      "household": {
+        "title": "Shared household finances",
+        "desc": "Shared budgets and calm household settlements."
+      },
+      "local": {
+        "title": "Local country pack",
+        "desc": "Official FX rates, local bank parsers, and tax limits."
+      }
+    },
+    "revisitBadge": "Çalışma alanı ayarları",
+    "revisitTitle": "Çalışma alanı kurulumunu düzenle",
+    "saveSettings": "Ayarları kaydet",
+    "allLanguagesLabel": "Tüm 22 dil",
+    "showAllLanguages": "Tüm {{count}} dili göster",
+    "showPopularLanguages": "Popüler dilleri göster",
+    "timezoneDeviceSummary": "Bu cihazdan algılandı: {{tz}}",
+    "timezoneCountrySummary": "Seçilen ülke için önerilen: {{tz}}",
+    "timezoneSavedSummary": "Kayıtlı saat dilimi: {{tz}}",
+    "timezoneManualSummary": "Seçilen saat dilimi: {{tz}}",
+    "countryPackNames": {
+      "PL": "Polonya (NBP kurları, PIT-38, IKE/IKZE)"
+    },
+    "previewSampleLabel": "Örnek kasa bakiyesi",
+    "previewLiquidBadge": "Nakit ve hesaplar",
+    "previewGoalBadge": "Acil durum fonu",
+    "layoutDesktopHint": "Kenar çubuğu ve üst menü düzeni tablet ve masaüstü ekranlarda geçerlidir."
+  },
+  "accounts": {
+    "title": "Hesaplar",
+    "subtitle": "Vadesiz, vadeli, nakit, kredi, ödeme hesaplarını ve alt hesapları kuruş hassasiyetinde takip edin.",
+    "addAccount": "Yeni hesap",
+    "showArchived": "Arşivlenenleri göster",
+    "asOfDate": "{{day}} itibarıyla",
+    "activeCount": "{{count}} etkin",
+    "summaryTitle": "Para birimine göre toplam bakiye",
+    "loadingTitle": "Hesaplar yükleniyor…",
+    "loadingDescription": "Görünür çalışma alanı hesapları ve kesin bakiyeler getiriliyor.",
+    "errorTitle": "Hesaplar yüklenemedi",
+    "errorDescription": "Sunucu hesap listenizi döndürmedi. Lütfen tekrar deneyin.",
+    "emptyTitle": "Henüz hesap yok",
+    "emptyDescription": "Defterinizi takip etmeye başlamak için açılış bakiyesiyle ilk vadesiz, birikim, nakit veya ödeme hesabınızı oluşturun.",
+    "createFirst": "İlk hesabı oluştur",
+    "kinds": {
+      "checking": "Vadesiz",
+      "savings": "Birikim",
+      "cash": "Nakit",
+      "credit": "Kredi",
+      "payment": "Ödeme",
+      "subaccount": "Alt hesap"
+    },
+    "scopes": {
+      "shared": "Ortak",
+      "private": "Özel"
+    },
+    "archivedBadge": "Arşivli",
+    "openingInfo": "{{day}} açılış: {{amount}}",
+    "parentInfo": "{{parent}} alt hesabı",
+    "edit": "Düzenle",
+    "archive": "Arşivle",
+    "unarchive": "Geri yükle",
+    "archiveHistoryHint": "Arşivleme, hesabın tüm kayıt geçmişini korurken onu etkin görünümlerden gizler.",
+    "dialog": {
+      "createTitle": "Hesap oluştur",
+      "createDescription": "Hesap türünü, para birimini, kapsamını ve belirli bir tarihteki açılış bakiyesini belirleyin.",
+      "editTitle": "Hesabı düzenle",
+      "editDescription": "Hesap bilgilerini veya açılış bakiyesini güncelleyin. Kapsam oluşturulduktan sonra değişmez.",
+      "nameLabel": "Hesap adı",
+      "namePlaceholder": "örn. Ana vadesiz hesap",
+      "kindLabel": "Hesap türü",
+      "currencyLabel": "Para birimi",
+      "scopeLabel": "Kapsam",
+      "scopeImmutableHint": "Kapsam oluşturulduktan sonra değiştirilemez.",
+      "parentLabel": "Üst hesap (isteğe bağlı)",
+      "parentNone": "Yok (ana hesap)",
+      "openingBalanceLabel": "Açılış bakiyesi",
+      "openingBalanceHint": "Ondalık ayırıcı olarak nokta kullanın ({{currency}} için {{scale}} ondalık basamak).",
+      "openingDateLabel": "Açılış bakiyesi tarihi",
+      "submitCreate": "Hesap oluştur",
+      "submitEdit": "Değişiklikleri kaydet",
+      "submitting": "Kaydediliyor…",
+      "errors": {
+        "nameRequired": "Geçerli bir hesap adı girin (1–120 karakter).",
+        "invalidAmount": "{{currency}} için geçerli bir ondalık tutar girin (en fazla {{scale}} basamak).",
+        "overflow": "Tutar desteklenen en yüksek defter tam sayı aralığını aşıyor.",
+        "dateRequired": "Geçerli bir açılış bakiyesi tarihi seçin.",
+        "revisionConflict": "Bu hesap başka bir yerde güncellendi. Sayfayı yenileyip tekrar deneyin.",
+        "currencyConflict": "Bu hesapta işlenmiş işlemler varken para birimi değiştirilemez.",
+        "forbidden": "Çalışma alanı rolünüz hesapları düzenlemeye izin vermiyor.",
+        "generic": "Hesap kaydedilemedi. Alanları kontrol edip tekrar deneyin."
+      }
+    }
+  },
+  "quickEntry": {
+    "title": "Hızlı giriş ve kayıt defteri",
+    "subtitle": "Saniyeler içinde kuruş hassasiyetinde gider veya gelir kaydedin, kategorilere bölün ya da geçmişi koruyarak iptal edin.",
+    "expense": "Gider",
+    "income": "Gelir",
+    "amountLabel": "Tutar",
+    "amountPlaceholder": "0.00",
+    "accountLabel": "Hesap",
+    "dateLabel": "Tarih",
+    "categoryLabel": "Kategori",
+    "uncategorized": "Kategorisiz",
+    "addCategory": "Yeni kategori",
+    "newCategoryPlaceholder": "Kategori adı",
+    "createCategory": "Ekle",
+    "payeeLabel": "Alıcı / İşyeri (isteğe bağlı)",
+    "payeePlaceholder": "örn. Fırın, Market",
+    "noteLabel": "Not (isteğe bağlı)",
+    "notePlaceholder": "Kısa açıklama",
+    "taxDeductibleLabel": "Vergiden düşülebilir (%)",
+    "costCenterLabel": "Maliyet merkezi",
+    "submit": "Kaydı ekle",
+    "submitting": "Kaydediliyor…",
+    "savedToast": "İşlem kaydedildi.",
+    "noAccountsTitle": "Önce bir hesap oluşturun",
+    "noAccountsDescription": "İşlem kaydetmeye başlamak için en az bir etkin hesap ekleyin.",
+    "goToAccounts": "Hesapları aç",
+    "loadingTitle": "Kayıt defteri yükleniyor…",
+    "loadingDescription": "Etkin hesaplarınız, kategorileriniz ve son kayıtlarınız getiriliyor.",
+    "errorTitle": "Kayıt defteri yüklenemedi",
+    "errorDescription": "Sunucu defter verilerinizi döndürmedi. Lütfen tekrar deneyin.",
+    "listTitle": "Son işlemler",
+    "filteredTitle": "Filtrelenmiş işlemler",
+    "activeFiltersLabel": "Etkin analiz filtreleri",
+    "filterRangeBadge": "Dönem: [{{from}}, {{to}})",
+    "filterViewBadge": "Görünüm: {{view}}",
+    "filterCategoryBadge": "Kategori: {{category}}",
+    "filterUncategorizedBadge": "Yalnızca kategorisiz",
+    "filterDirectionInflow": "Yalnızca girişler (+)",
+    "filterDirectionOutflow": "Yalnızca çıkışlar (−)",
+    "clearFilters": "Filtreleri temizle",
+    "showVoided": "İptal edilenleri göster",
+    "emptyTitle": "Henüz işlem yok",
+    "emptyDescription": "İlk işleminizi kaydetmek için yukarıdaki hızlı giriş formunu kullanın.",
+    "loadMore": "Daha fazla yükle",
+    "loadingMore": "Yükleniyor…",
+    "splitButton": "Böl",
+    "tagsButton": "Etiketler",
+    "voidButton": "İptal et",
+    "voidedBadge": "İptal edildi",
+    "splitBadge": "Bölünmüş ({{count}})",
+    "baseConverted": "Temel: {{amount}}",
+    "changeCategoryLabel": "Kategoriyi değiştir",
+    "learnBanner": {
+      "titleCreate": "\"{{match}}\" için otomatik kural oluşturulsun mu?",
+      "titleUpdate": "\"{{match}}\" kuralı güncellensin mi?",
+      "categoryArrow": "{{category}} kategorisine ata",
+      "hitsSummary": "{{total}} işlemle eşleşiyor ({{uncategorized}} kategorisiz). Mevcut işlemlerin üzerine yazılmaz.",
+      "saveButton": "Kuralı kaydet",
+      "updateButton": "Kuralı güncelle",
+      "saving": "Kural kaydediliyor…",
+      "savedToast": "Kural gelecekteki işlemler için kaydedildi.",
+      "updatedToast": "Mevcut kural gelecekteki işlemler için güncellendi.",
+      "unchangedToast": "Kural zaten etkin.",
+      "dismiss": "Kapat"
+    },
+    "tagsDialog": {
+      "title": "İşlem etiketleri",
+      "description": "Bu işlemin kapsamındaki etiketleri ekleyin veya kaldırın.",
+      "empty": "Bu kapsamda henüz etiket yok. Kategoriler ve kurallar bölümünden etiket oluşturabilirsiniz.",
+      "submit": "Etiketleri kaydet",
+      "submitting": "Kaydediliyor…"
+    },
+    "splitDialog": {
+      "title": "İşlemi böl",
+      "description": "Toplam tutarı kategoriler arasında tam olarak paylaştırın. Kuruş artıkları en büyük artık yöntemiyle dağıtılır.",
+      "totalLabel": "Hedef",
+      "allocatedLabel": "Dağıtılan",
+      "remainingLabel": "Kalan",
+      "balanced": "Dengeli",
+      "categoryLabel": "Kategori",
+      "toggleSign": "İşareti değiştir",
+      "amountLabel": "Tutar",
+      "noteLabel": "Not",
+      "notePlaceholder": "İsteğe bağlı not",
+      "addRow": "Satır ekle",
+      "removeRow": "Satırı kaldır",
+      "submit": "Bölmeyi kaydet",
+      "submitting": "Kaydediliyor…",
+      "privacyHiddenNotice": "Gizlilik Modu etkin — işlem tutarını göstermemek için bölünmüş tutarlar gizlendi.",
+      "revealToEdit": "Bölmeyi düzenlemek için tutarları göster"
+    },
+    "errors": {
+      "accountRequired": "Etkin bir hesap seçin.",
+      "amountRequired": "{{currency}} için sıfırdan farklı geçerli bir tutar girin (en fazla {{scale}} ondalık).",
+      "dateRequired": "Geçerli bir işlem tarihi seçin.",
+      "categoryNameRequired": "Bir kategori adı girin (1–80 karakter).",
+      "splitPartsInvalid": "Her bölme satırı bir kategori ve geçerli ondalık tutar gerektirir.",
+      "splitSumMismatch": "Bölme satırlarının toplamı işlem tutarına tam olarak eşit olmalıdır.",
+      "revisionConflict": "Bu işlem başka bir yerde değiştirildi. Yenileyip tekrar deneyin.",
+      "voidedConflict": "İptal edilmiş işlemler düzenlenemez.",
+      "missingFx": "Bu tarih için henüz resmi döviz kuru mevcut değil.",
+      "overflow": "Tutar desteklenen en yüksek defter tam sayı aralığını aşıyor.",
+      "forbidden": "Çalışma alanı rolünüz işlem eklemeye veya düzenlemeye izin vermiyor.",
+      "generic": "İşlem kaydedilemedi. Lütfen tekrar deneyin.",
+      "transferTargetRequired": "Aynı kapsamda farklı bir hedef hesap seçin."
+    },
+    "transfer": "Transfer",
+    "transferFromAccount": "Gönderen hesap",
+    "transferToAccount": "Alıcı hesap",
+    "transferNoTargetAccount": "Dahili transfer kaydetmek için bu kapsamda ikinci bir aktif hesap ekleyin.",
+    "transferTargetAmountLabel": "Alınan tutar ({{currency}})",
+    "transferDefaultTitle": "Dahili transfer",
+    "saveExpense": "Gideri kaydet",
+    "saveIncome": "Geliri kaydet",
+    "saveTransfer": "Transferi kaydet",
+    "addAccountAndReturn": "Hesap ekle ve kayda dön",
+    "filterQueryBadge": "Arama: \"{{query}}\"",
+    "filterAccountBadge": "Hesap: {{account}}"
+  },
+  "dashboard": {
+    "greeting": "Çalışma alanı özeti",
+    "loadingTitle": "Çalışma alanı yükleniyor…",
+    "loadingDescription": "Tercihleriniz, temanız ve etkin modülleriniz getiriliyor.",
+    "errorTitle": "Çalışma alanı tercihleri yüklenemedi",
+    "errorDescription": "Sunucu çalışma alanı ayarlarınızı döndürmedi. Sayfayı yenilemeyi deneyin."
+  },
+  "cashflow": {
+    "loadingTitle": "Nakit akışı analizi yükleniyor…",
+    "loadingDescription": "Kesin alt birim akışları, kategori hiyerarşisi ve bakiyeler hesaplanıyor."
+  },
+  "import": {
+    "loadingTitle": "İçe aktarma sihirbazı yükleniyor…",
+    "loadingDescription": "Etkin hesaplarınız, kayıtlı eşleme şablonlarınız ve banka ayrıştırıcıları getiriliyor."
+  },
+  "banks": {
+    "loadingTitle": "Banka bağlantıları yükleniyor…",
+    "loadingDescription": "Görünür banka bağlantıları ve Enable Banking yapılandırma durumu okunuyor."
+  },
+  "rules": {
+    "loadingTitle": "Kategoriler ve kurallar yükleniyor…",
+    "loadingDescription": "Çalışma alanı kategorileriniz, etiketleriniz ve kategorileme kurallarınız getiriliyor."
+  },
+  "export": {
+    "loadingTitle": "Dışa aktarma araçları yükleniyor…",
+    "loadingDescription": "Arşiv dışa aktarma denetimleri ve OpenAPI 3.0.3 üst verileri hazırlanıyor."
+  },
+  "budgets": {
+    "loadingTitle": "Bütçeler yükleniyor…",
+    "loadingDescription": "Kategori harcamaları, devreden bakiyeler ve etkin eşik uyarıları hesaplanıyor.",
+    "disabledTitle": "Bütçeler modülü kapalı",
+    "disabledDescription": "Harcama zarflarını görmek ve yönetmek için Alan kurulumundan Bütçeler modülünü etkinleştirin. Kapatıldığında geçmiş bütçe verileri silinmez.",
+    "enableModuleAction": "Alan kurulumunu aç"
+  },
+  "goals": {
+    "loadingTitle": "Hedefler yükleniyor…",
+    "loadingDescription": "Temel para birimi ilerlemesi, gereken aylık birikim ve 3 aylık hız tahmini hesaplanıyor."
+  },
+  "subscriptions": {
+    "loadingTitle": "Abonelikler yükleniyor…",
+    "loadingDescription": "Etkin kapsamdaki abonelikler, öneriler ve uyarılar getiriliyor."
+  },
+  "methods": {
+    "loadingTitle": "Ödeme yöntemleri yükleniyor…",
+    "loadingDescription": "Etkin kapsamda görünür kartlar ve ödeme yöntemleri getiriliyor."
+  },
+  "forecast": {
+    "loadingTitle": "Tahmin yükleniyor…",
+    "loadingDescription": "Bakiye seyri ve değişken harcama tabanı hesaplanıyor."
+  },
+  "capture": {
+    "loadingTitle": "Fiş tarama yükleniyor…",
+    "loadingDescription": "Kamera yakalama ve yükleme öncesi geçici sansürleme araçları hazırlanıyor."
+  },
+  "receipt": {
+    "loadingTitle": "Belge ayrıntıları yükleniyor…",
+    "loadingDescription": "Üst veriler, sıralı işlem eşleşmeleri, bağlantılar ve fiş kalemleri getiriliyor."
+  },
+  "archive": {
+    "loadingTitle": "Belge arşivi yükleniyor…",
+    "loadingDescription": "Görünür belgeler, tam metin eşleşmeleri ve garanti hatırlatmaları sorgulanıyor."
+  },
+  "household": {
+    "loadingTitle": "Çalışma alanları ve üyeler yükleniyor…",
+    "loadingDescription": "Etkin çalışma alanlarınız, hane üyeleriniz ve bekleyen davetler getiriliyor."
+  },
+  "settlements": {
+    "loadingTitle": "Ortak hesaplaşmalar yükleniyor…",
+    "loadingDescription": "Bu çalışma alanı için şifreli hane hesaplaşma özetleri açılıyor."
+  },
+  "aiSettings": {
+    "loadingTitle": "AI ayarları yükleniyor…",
+    "loadingDescription": "Özel isteğe bağlı onay durumunuz ve sağlayıcı durumu getiriliyor."
+  },
+  "suggestions": {
+    "loadingTitle": "AI taslakları yükleniyor…",
+    "loadingDescription": "Bekleyen öneriler, onay durumu ve görünür kategoriler getiriliyor."
+  },
+  "assistant": {
+    "loadingTitle": "AI asistan yükleniyor…",
+    "loadingDescription": "Şeffaf Agent Skills araçları, bekleyen teklifler ve salt okunur MCP bilgileri hazırlanıyor."
+  },
+  "portfolio": {
+    "loadingTitle": "Portföyler yükleniyor",
+    "loadingDescription": "Aracı kurum hesapları, açık pozisyonlar ve işlem defteri okunuyor..."
+  },
+  "crypto": {
+    "loadingTitle": "Kripto varlıklar yükleniyor…",
+    "loadingDescription": "Salt izleme adresleri, manuel pozisyonlar ve anlık değerlemeler getiriliyor."
+  },
+  "metals": {
+    "loadingTitle": "Değerli metaller yükleniyor",
+    "loadingDescription": "Kesin ağırlık değerlemesi ve piyasa grafiği hazırlanıyor."
+  },
+  "property": {
+    "loadingTitle": "Varlıklar ve krediler yükleniyor…",
+    "loadingDescription": "Kesin kredi bakiyeleri ve erken ödeme simülasyonları hesaplanıyor."
+  },
+  "netWorth": {
+    "loadingTitle": "Net varlık geçmişi yükleniyor",
+    "loadingDescription": "Yayımlanmış günlük değerleme satırları getiriliyor."
+  },
+  "retirement": {
+    "loadingTitle": "Emeklilik limitleri yükleniyor",
+    "loadingDescription": "Vergi avantajlı hesap limitleri ve katkılar değerlendiriliyor."
+  },
+  "bonds": {
+    "loadingTitle": "Tahviller yükleniyor",
+    "loadingDescription": "Eldeki seriler ve makro sabitleme oranları değerleniyor."
+  },
+  "taxReport": {
+    "loadingTitle": "PIT-38 hesaplanıyor",
+    "loadingDesc": "Standart FIFO eşleşmeleri, yabancı temettüler ve istisnalar toplanıyor."
+  },
+  "techNote": {
+    "legalSource": "Yasal dayanak ve ayrıntılar",
+    "securityDetails": "Teknik güvenlik ayrıntıları",
+    "details": "Teknik ayrıntılar"
+  },
+  "pickers": {
+    "transactionSearchPlaceholder": "İşlem ara…",
+    "transactionUntitled": "İşlem",
+    "transactionSelected": "Seçili işlem",
+    "clearSelection": "Seçimi temizle",
+    "noTransactionsFound": "Eşleşen işlem bulunamadı",
+    "splitSelectLabel": "Bölüm seçin (isteğe bağlı)",
+    "splitSelectTransactionFirst": "Önce bir işlem seçin",
+    "splitNoneAvailable": "Tüm işlem (bölüm yok)",
+    "splitWholeTransaction": "Tüm işlem (isteğe bağlı bölüm)",
+    "splitCategoryFallback": "Bölüm",
+    "memberSearchPlaceholder": "Hane üyesi seçin…",
+    "householdMember": "Hane üyesi",
+    "noMembersFound": "Eşleşen üye bulunamadı",
+    "selectedCategory": "Seçili kategori",
+    "unknownAccount": "Hesap",
+    "untitledDocument": "Belge",
+    "untitledAsset": "Varlık",
+    "untitledSubscription": "Abonelik",
+    "unknownParty": "Kredi"
+  },
+  "issues": {
+    "actions": {
+      "addSalary": "Maaş ekle",
+      "openSetup": "Kurulumu aç",
+      "signIn": "Giriş yap"
+    },
+    "missingPayroll": {
+      "title": "PPK hesabı için brüt maaş gerekli",
+      "explanation": "PPK kullanıyorsanız aylık brüt maaşınızı ekleyin veya PPK'yı gizleyin."
+    },
+    "missingLimit": {
+      "title": "Yıllık limit henüz açıklanmadı",
+      "explanation": "Bu yıl için resmi yasal limitler henüz yayımlanmadı."
+    },
+    "limitExceeded": {
+      "title": "Yıllık katkı limiti aşıldı",
+      "explanation": "Kayıtlı katkılar yasal yıllık sınırı aşıyor."
+    },
+    "moduleDisabled": {
+      "title": "Bu bölüm kapalı",
+      "explanation": "Veri kaybetmeden istediğiniz zaman ayarlardan açabilirsiniz."
+    },
+    "conflict": {
+      "title": "Veriler başka bir görünümde değişti",
+      "explanation": "Kaydetmeden önce yenileyin ve son değerleri kontrol edin."
+    },
+    "inconsistent": {
+      "title": "Kayıtlar kontrol gerektiriyor",
+      "explanation": "Bağlantılı iki kayıt henüz eşleşmiyor."
+    },
+    "forbidden": {
+      "title": "Rolünüz bu işleme izin vermiyor",
+      "explanation": "Mevcut rolünüz yalnızca okuma yetkisine sahip."
+    },
+    "unauthorized": {
+      "title": "Oturum süresi doldu",
+      "explanation": "Devam etmek için lütfen tekrar giriş yapın."
+    },
+    "notFound": {
+      "title": "Öğe bulunamadı",
+      "explanation": "Kayıt silinmiş veya farklı bir kapsama ait olabilir."
+    },
+    "networkError": {
+      "title": "Bağlantı sorunu",
+      "explanation": "Sunucuya ulaşılamadı. Bağlantınızı kontrol edin."
+    },
+    "validationError": {
+      "title": "Girilen bilgileri kontrol edin",
+      "explanation": "Bir veya daha fazla alan eksik veya geçersiz."
+    },
+    "rateLimited": {
+      "title": "Çok fazla istek",
+      "explanation": "Tekrar denemeden önce biraz bekleyin."
+    },
+    "aiConsentRequired": {
+      "title": "Yapay zeka erişimi kapalı",
+      "explanation": "Kullanmak için önce yapay zeka ayarlarından etkinleştirin."
+    },
+    "aiKeyRotationRequired": {
+      "title": "Yeni sağlayıcı için yeni API anahtarı gerekli",
+      "explanation": "Sağlayıcı değiştirirken yeni bir API anahtarı girin."
+    },
+    "aiCapabilityUnsupported": {
+      "title": "Bu yapay zeka profili desteklemiyor",
+      "explanation": "Bu sağlayıcı yerel PDF okumayı desteklemiyor. CSV/XLSX kullanın."
+    },
+    "generic": {
+      "title": "İlginiz gerekiyor",
+      "explanation": "Bu veriler şu anda yüklenemedi. Birazdan tekrar deneyin."
+    }
+  },
+  "wealthHub": {
+    "heroLabel": "Varlık genel görünümü",
+    "heroDescription": "Hesaplar, yatırımlar, tahviller, emeklilik limitleri ve fiziksel varlıklar tek sakin görünümde.",
+    "noBalancesYet": "Toplam varlığınızı görmek için ilk hesabınızı ekleyin.",
+    "manageAccounts": "Hesapları yönet",
+    "enableInvestmentsTitle": "Yatırımları ve varlıkları takip et",
+    "enableInvestmentsDescription": "Portföyler, tahviller, kripto, değerli metaller ve mülkler için Yatırımlar ve net varlık modülünü açın.",
+    "enableInvestmentsAction": "Yatırımlar modülünü etkinleştir",
+    "tiles": {
+      "accountsDesc": "{{count}} aktif hesap.",
+      "netWorthDesc": "Günlük konsolide geçmiş ve dağılım.",
+      "investmentsDesc": "Portföyler, lotlar ve temettüler.",
+      "bondsDesc": "Devlet tahvilleri ve faiz.",
+      "retirementDesc": "Yıllık yasal limitler ve katkılar.",
+      "cryptoDesc": "İzlenen cüzdanlar ve manuel pozisyonlar.",
+      "metalsDesc": "Fiziksel altın ve gümüş.",
+      "propertyDesc": "Gayrimenkul, araç ve borçlar.",
+      "taxDesc": "Yıllık vergi özeti.",
+      "valuationsDesc": "Hisse, ETF, kripto ve metal fiyatlarını topluca güncelleyin."
+    },
+    "updateValuations": "Değerlemeleri güncelle",
+    "dataConnections": "Bağlantılar ve veri",
+    "heroCashOnlyLabel": "Yalnızca nakit bakiyeler ({{currency}})",
+    "statusComplete": "{{day}} itibarıyla tam değerleme",
+    "statusPartial": "Kısmi değerleme ({{day}}) — {{count}} fiyat veya kur eksik",
+    "statusCashOnlyNoSnapshot": "Yalnızca {{currency}} nakit — henüz net varlık görüntüsü yok",
+    "statusCashOnlyModuleOff": "Yalnızca {{currency}} nakit — tam değerleme için Yatırımlar ve Net Varlık modülünü açın",
+    "statusNetWorthError": "Net varlık değerlemesi alınamadı — yalnızca {{currency}} nakit gösteriliyor",
+    "statusForeignExcluded": "{{count}} döviz hesabı bu nakit toplamına dahil değil",
+    "tileNoValuation": "Değerleme yok",
+    "tilePartialBadge": "Kısmi değerleme",
+    "day0Title": "Nereden başlamak istersin?",
+    "day0Subtitle": "İlk hesabını, yatırımını veya mülkünü ekle — varlık merkezi otomatik dolar.",
+    "showAllTools": "Tüm varlık araçlarını göster ({{count}})",
+    "hideAllTools": "Ek varlık araçlarını gizle",
+    "toolsHeading": "Varlık ve portföy modülleri"
+  },
+  "cmdk": {
+    "button": "Ara",
+    "title": "Komut paleti",
+    "description": "Herhangi bir ekrana gidin, hızlı işlem yapın veya Treso’ya sorun.",
+    "placeholder": "Ekran, işlem, hesap veya hareket ara…",
+    "empty": "Eşleşen sonuç yok.",
+    "footerHints": "↑↓ seç · ↵ aç · Esc kapat",
+    "askTreso": "Treso’ya sor",
+    "askTresoWithQuery": "Treso’ya sor: {{query}}",
+    "groups": {
+      "actions": "Hızlı işlemler",
+      "destinations": "Git",
+      "transactions": "İşlemler"
+    },
+    "actions": {
+      "addExpense": "Gider ekle",
+      "addIncome": "Gelir ekle",
+      "importStatement": "Ekstre içe aktar",
+      "scanReceipt": "Fiş tara",
+      "toggleThemeMode": "Açık / koyu tema değiştir",
+      "toggleNavMode": "Basit / tam mod değiştir",
+      "togglePrivacy": "Tutarları gizle",
+      "showAmounts": "Tutarları göster"
+    },
+    "txSearching": "İşlemler aranıyor…",
+    "txSearchError": "Şu anda işlemler aranamadı. Bağlantını kontrol edip tekrar dene.",
+    "txSearchEmpty": "\"{{query}}\" ile eşleşen işlem bulunamadı."
+  },
+  "mobileDock": {
+    "quickAdd": "Ekle",
+    "sheetTitle": "Kasaya ekle",
+    "sheetDescription": "İşlem kaydedin, fiş tarayın veya banka ekstresi içe aktarın.",
+    "expense": "Gider",
+    "income": "Gelir",
+    "receipt": "Fiş",
+    "import": "İçe aktar",
+    "transfer": "Kendi transferim"
+  },
+  "treso": {
+    "drawerTitle": "Treso",
+    "modeABadge": "Yerel mod (AI olmadan)",
+    "modeASubtitle": "Local contextual guide — zero external data sent",
+    "privacyActiveSubtitle": "Privacy Mode — amounts hidden",
+    "openLabel": "Open Treso guide",
+    "openHint": "Guide · ⌘J",
+    "mutedRestore": "Show Treso",
+    "searchPlaceholder": "Search tips (e.g. PPK, CSV, shortcuts)…",
+    "privacyHide": "Tutarları gizle",
+    "privacyShow": "Tutarları göster",
+    "privacyToggle": "Toggle amount privacy mask",
+    "dismissTip": "Dismiss tip",
+    "restoreTips": "Restore tips",
+    "noTipsTitle": "No matching tips",
+    "noTipsDescription": "Try another keyword or restore dismissed tips.",
+    "upgradeTitle": "Want to chat with Treso about your numbers?",
+    "upgradeDescription": "Right now I run 100% locally. You can optionally connect your own key (Claude, ChatGPT, Gemini, OpenRouter) or local Ollama with explicit per-purpose consent.",
+    "upgradeCta": "Configure optional AI",
+    "zeroAiFooter": "Yerel mod (AI olmadan)",
+    "muteCta": "Treso'yu sessize al",
+    "unmuteCta": "Unmute Treso",
+    "snapHalf": "Half height",
+    "snapFull": "Full height",
+    "privacyAmountHidden": "Tutar gizlendi",
+    "openHintShortcut": "Rehber · {{shortcut}}",
+    "footerHint": "Her değişiklik yalnızca onayınızdan sonra kaydedilir",
+    "pendingReviewBadge": "Onay bekleyen ({{count}})",
+    "pendingReviewTitle": "Onayınızı bekleyen öğeler",
+    "pendingProposalsLabel": "İşlemler ve kurallar (Treso)",
+    "pendingProposalsHint": "İşlemler, bütçeler, hedefler ve kurallar",
+    "pendingDraftsLabel": "Belgeler ve AI önerileri",
+    "pendingDraftsHint": "Fiş OCR, kategoriler ve PDF önizlemeleri",
+    "searchPlaceholderGlobal": "İpuçlarında ara (örn. CSV, bütçe, kısayollar)…",
+    "footerHintMobile": "Yalnızca onaydan sonra kaydedilir",
+    "pendingReviewSplitBoth": "İşlemler ({{ops}}) · Belgeler ve öneriler ({{drafts}})",
+    "pendingReviewSplitOps": "İşlemler ({{count}})",
+    "pendingReviewSplitDrafts": "Belgeler ve öneriler ({{count}})"
+  },
+  "confirm": {
+    "deleting": "Siliniyor…",
+    "archiving": "Arşivleniyor…",
+    "revoking": "İptal ediliyor…",
+    "processing": "İşleniyor…",
+    "budgetDeleteTitle": "\"{{name}}\" bütçesi silinsin mi?",
+    "budgetDeleteDesc": "Bütçeyi ve uyarılarını kalıcı olarak kaldırır. İşlemlerin silinmez.",
+    "budgetArchiveInstead": "Bunun yerine arşivle",
+    "ruleDeleteTitle": "Kategorizasyon kuralı silinsin mi?",
+    "ruleDeleteDesc": "Gelecekteki işlemler artık \"{{name}}\" ile otomatik sınıflandırılmaz.",
+    "ruleDisableInstead": "Bunun yerine devre dışı bırak",
+    "tagDeleteTitle": "\"{{name}}\" etiketi silinsin mi?",
+    "tagDeleteDesc": "Etiket kaldırılır ve işlemlerden ayrılır; işlemler korunur.",
+    "txVoidTitle": "Bu işlem geçersiz kılınsın mı?",
+    "txVoidDesc": "{{label}} ({{amount}}) bakiye ve raporlardan hariç tutulur ancak denetim geçmişinde kalır.",
+    "txVoidAction": "İşlemi geçersiz kıl",
+    "accountArchiveTitle": "\"{{name}}\" hesabı arşivlensin mi?",
+    "accountArchiveDesc": "Arşivlenen hesaplar aktif toplamlardan gizlenir. Geçmiş korunur ve istediğin zaman geri yükleyebilirsin.",
+    "accountArchiveAction": "Hesabı arşivle",
+    "inboxRejectTitle": "Gelen öğe reddedilsin mi?",
+    "inboxRejectDesc": "\"{{label}}\" reddedildi olarak işaretlenir ve deftere kaydedilmez.",
+    "inboxRejectAction": "Öğeyi reddet",
+    "projectPartDetachTitle": "İşlem projeden ayrılsın mı?",
+    "projectPartDetachDesc": "\"{{label}}\" projeden kaldırılır, işlem defterde korunur.",
+    "projectPartDeleteTitle": "Planlanan proje kalemi silinsin mi?",
+    "projectPartDeleteDesc": "\"{{label}}\" planlanan maliyetlerden kalıcı olarak silinir.",
+    "projectPartDetachAction": "Projeden ayır",
+    "retirementDeleteTitle": "Emeklilik katkısı silinsin mi?",
+    "retirementDeleteDesc": "{{day}} tarihli {{amount}} katkısı silinsin mi? Yıllık limit hemen yeniden hesaplanır.",
+    "retirementDeleteAria": "{{day}} katkısını sil",
+    "energyDeleteTitle": "Yakıt / şarj kaydı silinsin mi?",
+    "energyDeleteDesc": "{{day}} kaydı ({{amount}}) silinsin mi? Tüketim istatistikleri yeniden hesaplanır.",
+    "energyDeleteAria": "{{day}} enerji kaydını sil",
+    "securitySessionRevokeTitle": "Bu cihazın oturumu kapatılsın mı?",
+    "securitySessionRevokeDesc": "Uzak oturum ({{device}}) hemen kapatılacak.",
+    "securityCurrentSessionRevokeTitle": "Mevcut cihazdan çıkış yapılsın mı?",
+    "securityCurrentSessionRevokeDesc": "Bu tarayıcıdaki aktif oturumun sonlandırılacak ve giriş ekranına döneceksin.",
+    "securityPatRevokeTitle": "\"{{name}}\" erişim belirteci iptal edilsin mi?",
+    "securityPatRevokeDesc": "Bu belirteci kullanan betikler ve MCP entegrasyonları erişimi hemen kaybeder.",
+    "securityInboxPatRevokeTitle": "\"{{name}}\" gelen kutusu belirteci iptal edilsin mi?",
+    "securityInboxPatRevokeDesc": "Bu belirteçle yönlendirme duracaktır.",
+    "securityPasskeyRemoveTitle": "\"{{name}}\" passkey kaldırılsın mı?",
+    "securityPasskeyRemoveDesc": "Tekrar kaydedene kadar bu passkey ile giriş yapamazsın.",
+    "securityTotpDisableTitle": "İki adımlı doğrulama (2FA) kapatılsın mı?",
+    "securityTotpDisableDesc": "Hesabın 6 haneli kodlar olmadan yalnızca parola veya passkey ile korunur.",
+    "methodArchiveTitle": "\"{{name}}\" ödeme yöntemi arşivlensin mi?",
+    "methodArchiveDesc": "Kart son kullanma hatırlatmaları durur. Geçmiş işlemler korunur.",
+    "methodArchiveLinkedWarning": "{{count}} aktif abonelik bu yöntemi kullanıyor — ödeme yöntemini güncellemeyi unutma.",
+    "methodArchiveViewSubs": "Abonelikleri gör",
+    "methodArchiveAction": "Yöntemi arşivle",
+    "contractNoticeTitle": "Fesih bildirimi gönderildi olarak işaretlensin mi?",
+    "contractNoticeDesc": "\"{{name}}\" için fesih bildirimini gönderdiğin gerçek tarihi doğrula.",
+    "contractNoticeDateLabel": "Bildirim gönderim tarihi",
+    "contractNoticeAction": "Gönderimi kaydet",
+    "contractCancelConfirmTitle": "Sözleşme iptali onaylansın mı?",
+    "contractCancelConfirmDesc": "\"{{name}}\" için onay tarihini doğrula.",
+    "contractCancelConfirmDateLabel": "İptal onay tarihi",
+    "contractCancelConfirmAction": "İptali onayla"
+  }
+}

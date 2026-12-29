@@ -1,0 +1,41 @@
+{
+  "title": "CoinGecko (cotações de criptomoedas)",
+  "badge": "Plano Demo gratuito ou Pro",
+  "summary": "Atualize preços de criptomoedas automaticamente com sua própria chave BYOK — sem chave você ainda pode atualizar preços manualmente ou via CSV em Avaliações em lote.",
+  "steps": {
+    "open_dashboard": {
+      "title": "Abra o CoinGecko Developer Dashboard",
+      "body": "Entre na CoinGecko e escolha o plano gratuito Demo API ou um plano Pro pago."
+    },
+    "generate_key": {
+      "title": "Gere uma nova chave de API",
+      "body": "Abra a aba API Keys, crie uma nova chave e copie-a diretamente para o Tresorium."
+    },
+    "select_tier_test": {
+      "title": "Combine o nível Demo ou Pro e teste",
+      "body": "Selecione o nível compatível com o seu plano CoinGecko, execute o teste de conexão e sele a chave no cofre do espaço."
+    }
+  },
+  "copyBoxes": {
+    "coingecko_checklist": {
+      "label": "Checagem rápida antes do teste",
+      "content": "• Combine o nível do plano: Demo API vs. Pro API\n• Confira se não há espaços extras antes ou depois ao colar\n• Avaliações em lote manuais e CSV funcionam sempre sem chave"
+    }
+  },
+  "externalLinks": {
+    "signup": "Abrir CoinGecko Developer Dashboard"
+  },
+  "caveat": "Sua chave de API fica selada no cofre do espaço e é usada apenas para cotações públicas — nunca para acesso a corretoras ou carteiras.",
+  "primaryCtaLabel": "Ir para o formulário CoinGecko",
+  "keywords": [
+    "coingecko",
+    "cripto",
+    "criptomoedas",
+    "bitcoin",
+    "eth",
+    "api",
+    "chave",
+    "demo",
+    "pro"
+  ]
+}

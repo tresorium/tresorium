@@ -1,0 +1,51 @@
+{
+  "title": "Családi zsebpénz és gyermekperselyek",
+  "badge": "Gondviselők kezelik · Gyermekfiók nélkül",
+  "summary": "Állíts be rendszeres zsebpénzt, százalékos perselyfelosztást (költés, megtakarítás, ajándékozás) és átlátható naplót anélkül, hogy bejelentkezési fiókot hoznál létre a gyermekeknek.",
+  "steps": {
+    "create_program": {
+      "title": "Hozz létre egy zsebpénzprogramot",
+      "body": "Add meg a gyermek becenevét, a pénznemet és a hatókört. A gondviselők egyetlen nyugodt nézetben, közösen kezelik a naplót."
+    },
+    "cadence_amount": {
+      "title": "Állítsd be a gyakoriságot és a rendszeres összeget",
+      "body": "Válassz heti vagy havi jóváírásokat és állandó alapösszeget, hogy a tervezés kiszámítható legyen."
+    },
+    "jar_split": {
+      "title": "Állítsd be a perselyszázalékokat (összesen 100%)",
+      "body": "Oszd szét minden jóváírást olyan perselyek között, mint a költés, megtakarítási cél és megosztás. A perselyek százalékainak pontosan 100%-ot kell kiadniuk."
+    },
+    "record_entry": {
+      "title": "Rögzíts jóváírásokat, költéseket vagy áthelyezéseket",
+      "body": "Minden jóváírás, vásárlás és perselyek közötti áthelyezés átlátható előzményként jelenik meg az Előzmények fülön."
+    },
+    "guardians": {
+      "title": "Ellenőrizd a gondviselői jogosultságokat",
+      "body": "Nyisd meg a Gondviselők fület, hogy lásd, mely háztartási tagok rögzíthetnek tételeket, és kik rendelkeznek csak olvasási joggal."
+    }
+  },
+  "copyBoxes": {
+    "jar_split_template": {
+      "label": "Klasszikus 3 perselyes felosztás (60 / 30 / 10)",
+      "hint": "Egyszerű kiindulási arány — igazítsd a gyermeked életkorához.",
+      "content": "Költési persely: 60%\nMegtakarítás / nagy cél: 30%\nAjándékozás / adomány: 10%"
+    }
+  },
+  "conditionalWarnings": {
+    "guardian_managed_only": {
+      "title": "Kizárólag gondviselők által kezelt",
+      "body": "A gyermekek nem kapnak külön bejelentkezési adatokat vagy hozzáférést a felnőtt számlákhoz — a perselyeket közösen, egy gondviselő eszközén nézzétek át."
+    }
+  },
+  "caveat": "A zsebpénzperselyek külön családi naplóként működnek, és soha nem módosítják a valódi bankszámla-egyenlegeidet, amíg nem rögzítesz külön banki tranzakciót.",
+  "primaryCtaLabel": "Ugrás a zsebpénzperselyekhez",
+  "keywords": [
+    "zsebpénz",
+    "perselyek",
+    "gyerekek",
+    "család",
+    "gondviselők",
+    "előzmény",
+    "felosztás"
+  ]
+}

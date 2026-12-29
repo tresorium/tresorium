@@ -1,0 +1,187 @@
+{
+  "dataHealth": {
+    "title": "数据健康",
+    "description": "核查对账单覆盖连续性、余额对账、导入冲突、未完善文档、内部转账配对、持仓批次与估值时效性。",
+    "emptyTitle": "数据健康无异常",
+    "emptyDescription": "所选期间内，所有已核查的账户、对账单、文档与行情数据均保持一致。",
+    "issueCount": "{{count}} 项待复核",
+    "loadingTitle": "正在检查数据健康",
+    "loadingDescription": "正在评估对账单覆盖范围、余额、导入记录、文档及行情数据。",
+    "errorTitle": "无法加载数据健康",
+    "errorDescription": "请检查网络连接并尝试刷新诊断结果。",
+    "disabledTitle": "数据健康模块已关闭",
+    "disabledDescription": "请在工作区设置中启用“数据健康”模块，以追踪对账单覆盖、余额核对与估值缺口。",
+    "enableModuleAction": "打开工作区设置",
+    "refresh": "刷新",
+    "openFullView": "打开数据健康",
+    "noScoreNote": "仅提供可执行的明确诊断项，不编造不透明的数字评分。",
+    "period": {
+      "from": "起始",
+      "to": "结束（不含）",
+      "range": "{{from}} 至 {{to}}"
+    },
+    "summary": {
+      "coverageStatus": "对账单覆盖",
+      "continuityDate": "数据连续起始日",
+      "statementContinuity": "对账单自 {{day}} 起保持连续",
+      "continuityUnknown": "尚未建立",
+      "affectedReports": "受影响报表",
+      "noAffectedReports": "无",
+      "openIssues": "待处理发现",
+      "asOf": "核查截至 {{day}}"
+    },
+    "coverageStatus": {
+      "complete": "完整",
+      "gapped": "存在缺口",
+      "unknown": "未知"
+    },
+    "openingState": {
+      "known": "期初余额已知",
+      "unknown": "期初余额未知"
+    },
+    "categories": {
+      "all": "全部",
+      "statements": "对账单",
+      "balances": "余额",
+      "imports": "导入",
+      "documents": "文档",
+      "transfers": "转账",
+      "lots": "批次与成本",
+      "market": "行情与汇率",
+      "modules": "模块"
+    },
+    "severity": {
+      "error": "需要处理",
+      "warning": "警告",
+      "info": "提示"
+    },
+    "reports": {
+      "accounts": "账户",
+      "cashflow": "现金流",
+      "budgets": "预算",
+      "documents": "文档",
+      "net_worth": "净资产",
+      "tax_pit38": "PIT-38"
+    },
+    "table": {
+      "coverageTitle": "账户对账单覆盖情况",
+      "coverageDescription": "已确认并提交的对账单区间将自动合并，已回滚批次不计入。",
+      "noAccounts": "当前视图下无活跃账户。",
+      "account": "账户",
+      "status": "覆盖状态",
+      "opening": "期初余额",
+      "ranges": "已确认区间",
+      "gaps": "缺口",
+      "completeSince": "连续起始日",
+      "actions": "操作",
+      "noRanges": "未声明",
+      "noGaps": "无",
+      "importAction": "导入账单",
+      "accountAction": "打开账户",
+      "issuesTitle": "可执行诊断项",
+      "issuesDescription": "每一条诊断均直接链接至对应权限页面以便快速修复。",
+      "finding": "诊断详情",
+      "periodCol": "期间",
+      "reportsCol": "受影响报表",
+      "fixAction": "查看并修复",
+      "openSettings": "打开模块设置",
+      "marketGapsGroupTitle": "{{count}} 项市场估值缺失",
+      "marketGapsGroupDesc": "已合并缺失行情，确保关键账本问题置顶显示。",
+      "expandGroup": "展开列表",
+      "collapseGroup": "收起",
+      "fixValuations": "更新估值"
+    },
+    "issues": {
+      "STATEMENT_GAP": {
+        "title": "对账单期间缺失",
+        "detail": "{{currency}} 账户在已确认对账单之间存在缺口（{{from}} 至 {{to}}）。"
+      },
+      "STATEMENT_COVERAGE_UNKNOWN": {
+        "title": "对账单期间尚未确认",
+        "detail": "该账户有交易活动但尚未确认任何对账单区间。系统绝不根据无支出天数臆测缺口。"
+      },
+      "BALANCE_UNRECONCILED": {
+        "title": "期末余额与对账单不符",
+        "detail": "截至 {{asOfDay}}，账本余额与已确认对账单日终余额存在差异（差额 {{delta}} {{currency}}）。"
+      },
+      "OPENING_BALANCE_UNKNOWN": {
+        "title": "期初余额未知",
+        "detail": "请设置明确的期初余额基准点（自 {{day}} 起），以便核验流水余额与净资产。"
+      },
+      "IMPORT_PARTIAL_ROLLBACK": {
+        "title": "导入批次部分回滚",
+        "detail": "该批次包含 {{reversedCount}} 条已撤销与 {{blockedCount}} 条已锁定条目，其对账单覆盖记录已失效。"
+      },
+      "IMPORT_CONFLICT": {
+        "title": "未解决的导入冲突",
+        "detail": "导入对账过程中检测到 {{count}} 行冲突记录。"
+      },
+      "IMPORT_CONFIRMATION_CONFLICT": {
+        "title": "入账确认冲突",
+        "detail": "该交易在 {{sources}} 个来源中存在 {{count}} 条冲突的确认记录。"
+      },
+      "DOCUMENT_INCOMPLETE": {
+        "title": "文档信息不全或未关联",
+        "detail": "文档 ({{docType}}) 缺少必填元数据或尚未关联交易。"
+      },
+      "TRANSFER_PROPOSAL_PENDING": {
+        "title": "待确认的内部转账配对",
+        "detail": "请审核并确认或拒绝系统提议的内部转账配对。"
+      },
+      "TRANSFER_PAIR_INCONSISTENT": {
+        "title": "内部转账配对不一致",
+        "detail": "已关联转账配对的两端存在不一致 ({{reason}})。"
+      },
+      "LOT_FX_PENDING": {
+        "title": "持仓税务批次缺少汇率",
+        "detail": "{{symbol}} ({{currency}}) 缺少官方汇率折算，阻碍完整税务与成本基础计算。"
+      },
+      "COST_BASIS_GAP": {
+        "title": "缺少购入成本基础",
+        "detail": "{{symbol}} 的购入历史或成本基础不完整 ({{reason}})。"
+      },
+      "MARKET_GAP": {
+        "title": "缺失行情或汇率报价",
+        "detail": "数据源 {{source}} 报告 {{instrument}} 存在报价缺口 ({{status}})。"
+      },
+      "BYOK_MARKET_GAP": {
+        "title": "缺失 BYOK 行情报价",
+        "detail": "BYOK 行情源 {{source}} 报告 {{instrument}} 状态为 {{status}}。"
+      },
+      "VALUATION_STALE": {
+        "title": "估值滞后于最新交易日",
+        "detail": "最新估值日期 ({{lastDay}}) 早于预期交易日 ({{expectedDay}})。"
+      },
+      "VALUATION_GAP": {
+        "title": "净资产计算存在估值缺口",
+        "detail": "{{instrument}} 缺失 {{gapKind}} 定价（影响 {{daysAffected}} 天）。"
+      },
+      "SOURCE_MODULE_DISABLED": {
+        "title": "已禁用模块中存在额外诊断项",
+        "detail": "请在工作区设置中启用对应模块以查看并解决该来源的诊断问题。"
+      }
+    },
+    "inline": {
+      "cleanTitle": "数据健康状态完整",
+      "cleanContinuity": "自 {{day}} 起连续",
+      "issuesTitle": "{{count}} 项数据健康提示",
+      "unknownCoverage": "对账单覆盖范围尚未确认",
+      "firstAction": "修复首要问题"
+    },
+    "statementPeriod": {
+      "toggleLabel": "确认对账单覆盖期间",
+      "toggleHint": "仅已确认的期间会用于检测对账单缺口与核对期末余额。CSV 文件绝不会自动确认日期。",
+      "suggestedBadge": "根据对账单表头建议",
+      "fromDayLabel": "对账单起始日期",
+      "toDayLabel": "对账单结束日期",
+      "closingBalanceLabel": "对账单期末余额（可选）",
+      "closingBalancePlaceholder": "例如：1250.00",
+      "confirmedSummary": "已确认对账单覆盖：{{fromDay}} – {{toDay}}"
+    },
+    "topAction": {
+      "badge": "优先修复"
+    },
+    "emptyFilteredTitle": "No issues in this category",
+    "emptyFilteredDescription": "Switch back to all categories to review the remaining items."
+  }
+}

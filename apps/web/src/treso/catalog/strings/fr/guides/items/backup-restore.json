@@ -1,0 +1,55 @@
+{
+  "title": "Sauvegarde et restauration sécurisée",
+  "badge": "Local sans IA · Aperçu avant écriture",
+  "summary": "Téléchargez une archive complète portable (CSV, JSON, pièces jointes et manifeste SHA-256) ou lancez d'abord un aperçu de restauration à blanc pour vérifier chaque table avant toute écriture.",
+  "steps": {
+    "choose_archive_type": {
+      "title": "Choisissez l'archive adaptée à votre besoin",
+      "body": "La sauvegarde d'application ici exporte et restaure l'ensemble de votre espace Tresorium. Le Dossier comptable (/business/accountant) exporte les factures mensuelles pour votre comptable, tandis que le Coffre d'urgence (/emergency-vault) prépare un kit chiffré age pour vos proches."
+    },
+    "download_zip_verify": {
+      "title": "Téléchargez l'archive ZIP complète et vérifiez le manifeste",
+      "body": "Cliquez sur Télécharger la sauvegarde — par défaut, l'archive inclut toutes les données accessibles dans l'espace (périmètre Tout), quelle que soit votre vue active Moi / Nous, accompagnées d'un manifeste SHA-256."
+    },
+    "store_offline": {
+      "title": "Conservez l'archive en lieu sûr (documents déchiffrés inclus)",
+      "body": "Le ZIP de sauvegarde contient les reçus et documents déchiffrés : stockez-le sur un support chiffré. Les secrets de connexion, clés API BYOK et flux de marché commerciaux non redistribuables sont exclus des exports."
+    },
+    "preview_restore": {
+      "title": "Exécutez d'abord un aperçu de restauration à blanc",
+      "body": "Dans la section Restauration ci-dessous, sélectionnez votre fichier ZIP et les périmètres cibles (privé / partagé), puis cliquez sur Prévisualiser le plan de restauration pour vérifier l'empreinte SHA-256, les compteurs et les flux commerciaux omis avant de valider."
+    },
+    "reauth_commit": {
+      "title": "Réauthentifiez-vous et validez la restauration",
+      "body": "La restauration requiert le rôle Propriétaire ainsi qu'une nouvelle saisie de votre mot de passe. Confirmez uniquement après avoir vérifié les compteurs de l'aperçu."
+    }
+  },
+  "copyBoxes": {
+    "backup_restore_checklist": {
+      "label": "Liste de contrôle sauvegarde et restauration",
+      "content": "• Sauvegarde complète (/export) : archive portable CSV + JSON + pièces jointes + manifeste SHA-256\n• Dossier comptable (/business/accountant) : factures professionnelles mensuelles et récapitulatif pour le comptable\n• Coffre d'urgence (/emergency-vault) : kit de secours chiffré age pour vos proches de confiance\n• Lancez toujours l'aperçu de restauration et gardez votre mot de passe Propriétaire à portée de main"
+    }
+  },
+  "conditionalWarnings": {
+    "archive_vs_packs": {
+      "title": "Sauvegarde complète ≠ Dossier comptable ≠ Coffre d'urgence",
+      "body": "Utilisez cet écran pour vos sauvegardes portables complètes et restaurations d'espace. Utilisez le Dossier comptable pour la comptabilité et le Coffre d'urgence pour la transmission chiffrée aux proches. Les clés API fournisseurs et flux commerciaux sont exclus par conception."
+    },
+    "scope_all_default": {
+      "title": "La sauvegarde inclut toutes les données accessibles de l'espace",
+      "body": "Même lorsque le sélecteur de vue est réglé sur Moi ou Nous, l'archive ZIP complète exporte tous les périmètres qui vous sont accessibles. Les données privées des autres membres du foyer restent strictement isolées."
+    }
+  },
+  "caveat": "La restauration n'écrit aucune donnée tant que vous n'avez pas explicitement confirmé après l'aperçu et la réauthentification par mot de passe Propriétaire.",
+  "primaryCtaLabel": "Aller à la section Restauration",
+  "keywords": [
+    "sauvegarde",
+    "export",
+    "restauration",
+    "zip",
+    "archive",
+    "sha256",
+    "manifeste",
+    "récupération"
+  ]
+}

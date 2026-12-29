@@ -1,0 +1,152 @@
+{
+  "projects": {
+    "title": "Projeler ve etkinlikler",
+    "description": "Gerçek defter nakit akışınızı bozmadan çok aylık tadilatları, seyahatleri ve tek seferlik girişimleri üç para biriminde takip edin.",
+    "emptyTitle": "Henüz proje yok",
+    "emptyDescription": "Giderleri, planlı aşamaları ve iadeleri kendi mutabakat para biriminde izlemek için bir proje veya seyahat bütçesi oluşturun.",
+    "activeCount": "{{count}} etkin proje",
+    "loadingTitle": "Projeler yükleniyor",
+    "loadingDescription": "Proje bütçeleriniz ve üç para birimli dağılımlarınız okunuyor.",
+    "errorTitle": "Projeler yüklenemedi",
+    "errorDescription": "Projeler yüklenirken bir sorun oluştu. Tekrar deneyin.",
+    "createButton": "Yeni proje",
+    "editButton": "Projeyi düzenle",
+    "addPlannedButton": "Planlı kalem ekle",
+    "assignTxButton": "Projeye ata",
+    "openProjectsButton": "Projeleri aç",
+    "showArchived": "Arşivlenenleri göster",
+    "statuses": {
+      "planned": "Planlandı",
+      "active": "Etkin",
+      "completed": "Tamamlandı",
+      "archived": "Arşivli"
+    },
+    "partKinds": {
+      "expense": "Gider",
+      "refund": "İade",
+      "planned_expense": "Planlı gider",
+      "expected_refund": "Beklenen iade"
+    },
+    "kpi": {
+      "budget": "Bütçe",
+      "spent": "Harcanan",
+      "baseSpent": "Temel para biriminde harcanan",
+      "received": "Alınan iadeler",
+      "planned": "Planlı maliyetler",
+      "expected": "Beklenen iadeler",
+      "remaining": "Kalan bütçe",
+      "estimate": "Öngörülen nihai maliyet",
+      "incompleteValue": "Eksik (kur bulunamadı)"
+    },
+    "flags": {
+      "excludedFromTypical": "Olağan aylık harcamadan hariç",
+      "includedInTypical": "Olağan aylık harcamaya dahil",
+      "linkedAsset": "Bir varlığa bağlı"
+    },
+    "provenance": {
+      "trigger": "Bu rakam nereden geliyor?",
+      "period": "Analiz dönemi: {{from}} – {{to}}",
+      "asOf": "Değerleme tarihi: {{day}}",
+      "currency": "Proje para birimi: {{currency}}",
+      "version": "Formül sürümü: {{version}}",
+      "sourcesTitle": "Veri ve kur kaynakları",
+      "assumptionsTitle": "Varsayımlar",
+      "incompleteTitle": "Eksik kur verisi — sessiz sıfırlama yapılmaz",
+      "incompleteDescription": "Bir veya daha fazla planlı döviz kalemi için senaryo ya da sabitleme kuru eksik: {{missing}}"
+    },
+    "overruns": {
+      "title": "Kategori limitleri ve aşımlar",
+      "empty": "Bu proje için kategori bazlı limit tanımlanmadı.",
+      "colCategory": "Kategori",
+      "colLimit": "Limit",
+      "colSpent": "Net harcanan",
+      "colStatus": "Durum",
+      "overrunBadge": "{{amount}} aşım",
+      "withinLimitBadge": "Limit dahilinde"
+    },
+    "topExpenses": {
+      "title": "En büyük gider kalemleri",
+      "empty": "Bu projeye henüz gerçekleşmiş gider atanmadı.",
+      "colItem": "Kalem",
+      "colDate": "Tarih",
+      "colOriginal": "Orijinal",
+      "colProject": "Proje değeri",
+      "colBase": "Temel değer",
+      "colFx": "Kur kaynağı"
+    },
+    "parts": {
+      "title": "Proje kayıtları ve planlı aşamalar",
+      "empty": "Henüz bağlı veya planlı kayıt yok.",
+      "colKind": "Tür",
+      "colLabel": "Açıklama",
+      "colDate": "Tarih",
+      "colOriginal": "Orijinal",
+      "colProject": "Proje değeri",
+      "colFx": "Kur / Senaryo",
+      "colActions": "İşlemler",
+      "removeButton": "Kaldır",
+      "scenarioTag": "Senaryo: {{source}}",
+      "frozenTag": "Dondurulmuş: {{source}}",
+      "cachedTag": "Önbellek kuru: {{source}}",
+      "filterLabel": "Filter project items",
+      "filterAll": "All",
+      "filterLargest": "Largest expenses",
+      "filterPlanned": "Planned"
+    },
+    "documents": {
+      "title": "Proje belgeleri",
+      "empty": "Bu projeye henüz belge eklenmedi."
+    },
+    "typical": {
+      "title": "Olağan aylık harcama karşılaştırması",
+      "description": "Hariç tutulan projeler olağan tüketim, tahmin tabanı ve varsayılan FIRE hesabından çıkarılır; geçmiş nakit akışı, bakiyeler ve yıllık toplamlar değişmez.",
+      "withoutExcluded": "Olağan harcama (hariç tutulan projeler olmadan)",
+      "withProjects": "Toplam harcama (tüm projelerle)",
+      "delta": "Dönemdeki hariç tutulan proje harcaması"
+    },
+    "form": {
+      "createTitle": "Proje bütçesi oluştur",
+      "editTitle": "Proje bütçesini düzenle",
+      "nameLabel": "Proje adı",
+      "namePlaceholder": "örn. Prag gezisi veya Banyo tadilatı",
+      "currencyLabel": "Proje para birimi",
+      "budgetLabel": "Toplam bütçe ({{currency}})",
+      "statusLabel": "Durum",
+      "startsOnLabel": "Başlangıç tarihi (isteğe bağlı)",
+      "endsOnLabel": "Bitiş tarihi (isteğe bağlı)",
+      "visibilityLabel": "Kapsam",
+      "visibilityPrivate": "Özel",
+      "visibilityShared": "Ortak",
+      "excludeTypicalLabel": "Olağan aylık harcamadan hariç tut",
+      "excludeTypicalHint": "Geçmiş nakit akışını veya hesap bakiyelerini değiştirmeden bu projeyi olağan harcama ortalamalarından ve tahmin tabanından çıkarır.",
+      "saveButton": "Projeyi kaydet",
+      "saving": "Kaydediliyor…",
+      "cancelButton": "İptal",
+      "plannedTitle": "Planlı kalem veya beklenen iade ekle",
+      "plannedKindLabel": "Kayıt türü",
+      "plannedLabel": "Açıklama",
+      "plannedLabelPlaceholder": "örn. Otel kalan ödemesi veya uçuş depozito iadesi",
+      "plannedDateLabel": "Beklenen tarih",
+      "plannedCurrencyLabel": "Para birimi",
+      "plannedAmountLabel": "Tutar",
+      "scenarioFxLabel": "{{currency}} için senaryo kuru (isteğe bağlı, örn. 0.04)",
+      "scenarioFxHint": "Yalnızca gelecekteki planlı kalemler için geçerlidir; geçmiş giderleri asla değiştirmez.",
+      "addPlannedSubmit": "Planlı kayıt ekle",
+      "quickAssignLabel": "Proje (isteğe bağlı)",
+      "quickAssignNone": "Proje yok"
+    },
+    "errors": {
+      "overAllocation": "Tahsisat, kaynak işlemin kalan tahsis edilmemiş tutarını aşıyor.",
+      "notFound": "Proje veya kaynak kayıt görünür kapsamınızda bulunamadı.",
+      "revisionConflict": "Bu proje başka bir sekmede değiştirildi. Yenileyip tekrar deneyin.",
+      "invalidAmount": "{{currency}} için geçerli bir tutar girin.",
+      "nameRequired": "Bir proje adı girin.",
+      "quickAssignFailed": "İşlem kaydedildi ancak projeye atanamadı. Projeler sayfasından atayabilirsiniz.",
+      "generic": "İşlem başarısız oldu. Lütfen tekrar deneyin."
+    },
+    "fxSources": {
+      "identity": "No FX conversion",
+      "scenarioUser": "Custom rate"
+    }
+  }
+}

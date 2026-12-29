@@ -1,0 +1,65 @@
+{
+  "title": "Haushalts-Privatsphäre: Privat, Gemeinsam und Alle",
+  "badge": "Strikte Mitgliedertrennung",
+  "summary": "Verstehe genau, wer in einem gemeinsamen Haushalts-Arbeitsbereich was sieht und wie ihr gemeinsame Ausgaben abstimmt, ohne private Konten offenzulegen.",
+  "steps": {
+    "check_role": {
+      "title": "Haushaltsrollen der Mitglieder prüfen",
+      "body": "Eigentümer verwalten die Bereichseinrichtung, Mitglieder bearbeiten gemeinsame Einträge neben ihrem eigenen Privat-Bereich und Betrachter haben Lesezugriff auf gemeinsame Daten."
+    },
+    "pick_view": {
+      "title": "Den Ansichtsumschalter oben verstehen",
+      "body": "Wechsle unten zwischen Privat, Gemeinsam und Alle, um die genaue Sichtbarkeitsgrenze jeder Ansicht zu sehen."
+    },
+    "check_target_visibility": {
+      "title": "Beim Erstellen immer den Zielbereich prüfen",
+      "body": "In der Ansicht Alle zeigen Formulare ausdrücklich an, ob neue Einträge unter Privat oder Gemeinsam gespeichert werden — Tresorium wechselt den Bereich niemals stillschweigend."
+    },
+    "preview_settlement": {
+      "title": "Ausgleiche legen niemals private Konten offen",
+      "body": "Haushaltsausgleiche berücksichtigen ausschließlich gemeinsame Buchungen oder Beträge, die du ausdrücklich zum Teilen freigegeben hast."
+    },
+    "republish_or_revoke": {
+      "title": "Einladungen widerrufen oder Bereich jederzeit verlassen",
+      "body": "Ein Widerruf beendet den Zugriff auf gemeinsame Daten sofort, während private Grenzen vollständig unberührt bleiben."
+    }
+  },
+  "copyBoxes": {
+    "privacy_checklist": {
+      "label": "3 eiserne Regeln der Haushalts-Privatsphäre",
+      "content": "• Privat = strikt deine persönlichen Konten, Buchungen und Dokumente\n• Gemeinsam = gemeinsame Haushaltskonten, Budgets und Belege\n• Alle = dein Privat + Gemeinsam (zeigt NIEMALS private Daten anderer Mitglieder)"
+    }
+  },
+  "variants": {
+    "mine": {
+      "label": "Ansicht: Privat",
+      "body": "Zeigt ausschließlich deine privaten Konten, Buchungen, Dokumente und Depots. Kein anderes Haushaltsmitglied hat Zugriff auf diesen Bereich."
+    },
+    "ours": {
+      "label": "Ansicht: Gemeinsam",
+      "body": "Zeigt gemeinsame Haushaltskonten, Budgets, Rechnungen und Belege, die für berechtigte Haushaltsmitglieder sichtbar sind."
+    },
+    "all": {
+      "label": "Ansicht: Alle",
+      "body": "Kombiniert deinen eigenen Privat-Bereich mit Gemeinsam für deinen persönlichen Gesamtüberblick — legt niemals private Finanzen anderer Personen offen."
+    }
+  },
+  "conditionalWarnings": {
+    "all_never_exposes_others": {
+      "title": "Die Ansicht Alle zeigt niemals private Finanzen anderer",
+      "body": "Jedes Mitglied sieht in Alle ausschließlich die eigenen Privat-Daten kombiniert mit den gemeinsamen Daten."
+    }
+  },
+  "caveat": "Die Trennung zwischen privat und gemeinsam wird serverseitig bei jeder API-Abfrage durchgesetzt — auch bei Schnellaktionen und im Treso-Chat.",
+  "primaryCtaLabel": "Zur Haushalts-Privatsphäre-Karte",
+  "keywords": [
+    "haushalt",
+    "familie",
+    "privat",
+    "gemeinsam",
+    "alle",
+    "datenschutz",
+    "sichtbarkeit",
+    "rollen"
+  ]
+}

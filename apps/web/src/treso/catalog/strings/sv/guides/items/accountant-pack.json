@@ -1,0 +1,51 @@
+{
+  "title": "Bokföringspaket: vanlig ZIP mot krypterad .zip.age",
+  "badge": "Ny inloggning · Trygg leverans",
+  "summary": "Exportera ett komplett månatligt paket med fakturor och CSV/PDF-sammanställningar och välj mellan vanlig ZIP och totalsträckskrypterad .zip.age.",
+  "steps": {
+    "select_period": {
+      "title": "Välj redovisningsmånad eller kvartal",
+      "body": "Välj exakt vilken redovisningsperiod som ska överlämnas — Tresorium samlar automatiskt matchande fakturor och sammanställningar."
+    },
+    "verify_invoices": {
+      "title": "Kontrollera att alla fakturor och belopp stämmer",
+      "body": "Säkerställ att varje kund- och leverantörsfaktura för den valda perioden finns bifogad med rätt datum och belopp."
+    },
+    "choose_encryption": {
+      "title": "Välj vanlig ZIP eller krypterad .zip.age",
+      "body": "Välj .zip.age krypterat med redovisningskonsultens publika age-nyckel varje gång filen skickas via e-post eller meddelanden. Använd vanlig ZIP enbart vid direkt uppladdning i en krypterad redovisningsportal."
+    },
+    "reauthenticate": {
+      "title": "Bekräfta din identitet före nedladdning",
+      "body": "Att skapa paketet kräver ny bekräftelse med lösenord eller Passkey för att skydda företagsdokument i upplåsta sessioner."
+    },
+    "deliver_safely": {
+      "title": "Leverera via en säker kanal",
+      "body": "Skicka det nedladdade arkivet till din redovisningskonsult och skicka aldrig nycklar eller lösenord i samma meddelande som filen."
+    }
+  },
+  "copyBoxes": {
+    "accountant_checklist": {
+      "label": "Jämförelse: ZIP mot .zip.age",
+      "content": "• ZIP — endast för direkt uppladdning i din redovisningskonsults HTTPS-portal\n• .zip.age — krypterad hela vägen med mottagarens publika age-nyckel (säker även via vanlig e-post)"
+    }
+  },
+  "conditionalWarnings": {
+    "zip_vs_age": {
+      "title": "När du ska välja ZIP respektive krypterad .zip.age",
+      "body": "Vanlig ZIP är okrypterad — ladda bara upp den direkt i en betrodd HTTPS-portal. För e-postbilagor ska du alltid välja .zip.age krypterad med redovisningskonsultens publika age-nyckel."
+    }
+  },
+  "caveat": "Paket skapas vid behov utifrån aktuella poster i din Företagsarbetsyta — kontrollera sammanställningens summor innan du skickar.",
+  "primaryCtaLabel": "Gå till periodväljaren",
+  "keywords": [
+    "redovisning",
+    "bokföringspaket",
+    "zip",
+    "age",
+    "kryptering",
+    "fakturor",
+    "ny inloggning",
+    "export"
+  ]
+}

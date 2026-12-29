@@ -1,0 +1,405 @@
+{
+  "wealth-overview-exclusive": {
+    "title": "Centrul Avere — păstrează evaluările și totalurile aliniate",
+    "body": "Ecranul Avere reunește investițiile, obligațiunile, metalele, cripto și imobilele într-un singur loc. Actualizează gratuit cursurile FX și aurul în Evaluări ca fiecare clasă de active să se convertească exact în moneda de bază a spațiului.",
+    "actionLabel": "Deschide Evaluări și cotații",
+    "keywords": [
+      "avere",
+      "centrul avere",
+      "evaluări",
+      "cotații",
+      "monedă de bază",
+      "clase de active"
+    ]
+  },
+  "ret-ppk-calm": {
+    "title": "Cum funcționează plafonul PPK?",
+    "body": "PPK se calculează procentual din salariul brut lunar (până la 4% angajat + 4% angajator). Dacă nu participi la PPK, apasă simplu Ascunde pe cardul său — datele tale rămân neatinse.",
+    "actionLabel": "Verifică limitele de pensie",
+    "keywords": [
+      "ppk",
+      "salariu",
+      "stat de plată",
+      "brut",
+      "plafon"
+    ]
+  },
+  "ret-wrappers-guide": {
+    "title": "IKE, IKZE, PPK, PPE și OIPE pe înțelesul tuturor",
+    "body": "IKE și OIPE scutesc câștigurile de pensie de impozitul pe câștiguri de capital, iar IKZE reduce impozitul curent pe venit. Folosește selectorul de sus pentru a afișa doar regimurile pe care le deții.",
+    "keywords": [
+      "ike",
+      "ikze",
+      "ppk",
+      "ppe",
+      "oipe",
+      "pensie",
+      "taxe"
+    ]
+  },
+  "wealth-hub-guide": {
+    "title": "Toată averea ta într-un singur centru calm",
+    "body": "Ecranul Avere adună conturile de numerar, portofoliile, obligațiunile, metalele, cripto și proprietățile. Poți activa sau dezactiva modulele de investiții oricând din Configurare fără să pierzi istoricul.",
+    "actionLabel": "Gestionează conturile",
+    "keywords": [
+      "avere",
+      "investiții",
+      "obligațiuni",
+      "metale",
+      "imobile"
+    ]
+  },
+  "valuations-batch-guide": {
+    "title": "Actualizează evaluările fără cheie API",
+    "body": "Folosește Evaluări în bloc pentru a introduce prețurile curente la acțiuni, ETF-uri, cripto și metale dintr-o dată — pozițiile private și partajate rămân separate, salturile >50% cer confirmare, iar averea netă se recalculează imediat.",
+    "actionLabel": "Deschide Evaluări în bloc",
+    "keywords": [
+      "evaluări",
+      "prețuri",
+      "manual",
+      "bloc",
+      "etf",
+      "acțiuni",
+      "cripto",
+      "metale",
+      "csv",
+      "avere"
+    ]
+  },
+  "valuations-missing-prices": {
+    "title": "Unele poziții nu au încă evaluare",
+    "body": "Cel puțin o poziție nu are încă preț de piață. Deschide Evaluări în bloc pentru a introduce prețurile curente sau a actualiza sursele oficiale gratuite.",
+    "actionLabel": "Deschide Evaluări în bloc",
+    "keywords": [
+      "evaluări",
+      "preț",
+      "lipsă",
+      "avere"
+    ]
+  },
+  "valuations-stale-prices": {
+    "title": "Actualizează cotațiile învechite",
+    "body": "Unele cotații sunt mai vechi decât pragul recomandat. Rulează actualizarea gratuită NBP/BCE sau introdu prețuri noi în Evaluări în bloc.",
+    "actionLabel": "Deschide Conexiuni și date",
+    "keywords": [
+      "învechite",
+      "cotații",
+      "actualizare",
+      "evaluări"
+    ]
+  },
+  "tax-pit38-guide": {
+    "title": "Cum este construit raportul de lucru PIT-38",
+    "body": "Tresorium potrivește loturile închise prin FIFO cu cursurile oficiale NBP din ziua lucrătoare anterioară (D-1). Verifică întotdeauna completitudinea înainte de depunerea oficială.",
+    "actionLabel": "Ghid pas cu pas PIT-38",
+    "keywords": [
+      "pit-38",
+      "pit38",
+      "taxe",
+      "fifo",
+      "dividende"
+    ]
+  },
+  "tax-oki-guide": {
+    "title": "Cum funcționează rezumatul anual OKI",
+    "body": "Estimările OKI rămân strict în domeniul privat și semnalează lipsurile de evaluare sau diferențele de reconciliere fără a amesteca date partajate.",
+    "actionLabel": "Ghid OKI (5 stări)",
+    "keywords": [
+      "oki",
+      "taxe",
+      "anual",
+      "simulare"
+    ]
+  },
+  "investments-holdings-guide": {
+    "title": "Poziții deschise și coduri MIC ale burselor",
+    "body": "Asigură-te că fiecare acțiune sau ETF are codul MIC corect al bursei și moneda de listare, astfel încât evaluările în bloc și conversiile FX să rămână exacte.",
+    "actionLabel": "Deschide Evaluări în bloc",
+    "keywords": [
+      "poziții",
+      "investiții",
+      "portofoliu",
+      "mic",
+      "etf",
+      "acțiuni"
+    ]
+  },
+  "investments-trades-fifo": {
+    "title": "Istoricul tranzacțiilor stă la baza loturilor FIFO exacte",
+    "body": "Înregistrările complete de cumpărare, vânzare și comisioane îi permit lui Tresorium să calculeze baza de cost FIFO exactă atât în moneda tranzacției, cât și în moneda de bază.",
+    "actionLabel": "Mergi la registrul portofoliului",
+    "keywords": [
+      "tranzacții",
+      "fifo",
+      "loturi",
+      "cost de achiziție",
+      "comisioane"
+    ]
+  },
+  "investments-dividends-wht": {
+    "title": "Înregistrează dividendele brute împreună cu WHT",
+    "body": "Pentru plățile din străinătate, notează atât dividendul brut, cât și impozitul reținut la sursă (WHT), ca rezumatul veniturilor portofoliului să rămână complet și exact.",
+    "actionLabel": "Mergi la registrul portofoliului",
+    "keywords": [
+      "dividende",
+      "wht",
+      "reținere la sursă",
+      "brut",
+      "net"
+    ]
+  },
+  "investments-planning-rebalance": {
+    "title": "Alocare țintă fără vânzări forțate",
+    "body": "Setează ponderile țintă și vezi spre ce instrumente să direcționezi contribuțiile noi pentru o reechilibrare treptată, fără să declanșezi câștiguri de capital inutile.",
+    "keywords": [
+      "alocare",
+      "reechilibrare",
+      "planificare",
+      "portofoliu",
+      "ponderi"
+    ]
+  },
+  "investments-broker-file-only": {
+    "title": "Import de la broker exclusiv din fișiere — fără chei API",
+    "body": "Încarcă extrase CSV/XLSX exportate de la brokerul tău. Tresorium nu cere intenționat parole de brokeraj sau chei secrete API.",
+    "actionLabel": "Ghid import fișiere broker",
+    "keywords": [
+      "broker",
+      "import",
+      "fișier",
+      "csv",
+      "xlsx",
+      "ibkr",
+      "xtb",
+      "doar fișiere"
+    ]
+  },
+  "investments-fx-missing-help": {
+    "title": "Lipsesc cursuri FX pentru unele poziții",
+    "body": "Actualizează cursurile gratuite NBP/BCE sau actualizează evaluările ca totalurile portofoliului în moneda de bază să nu aibă goluri.",
+    "actionLabel": "Deschide Evaluări în bloc",
+    "keywords": [
+      "fx",
+      "cursuri",
+      "valută",
+      "nbp",
+      "investiții"
+    ]
+  },
+  "tax-pit38-rules-mismatch": {
+    "title": "Atenție: anul fiscal diferă de setul de reguli PIT-38",
+    "body": "Tratează acest rezultat strict ca o ciornă orientativă și verifică regulile legale în vigoare înainte de a depune declarația.",
+    "actionLabel": "Ghid pas cu pas PIT-38",
+    "keywords": [
+      "pit-38",
+      "reguli",
+      "avertisment",
+      "ciornă",
+      "taxe"
+    ]
+  },
+  "tax-oki-provisional-help": {
+    "title": "Numitorul OKI este momentan provizoriu",
+    "body": "Până la încheierea anului fiscal și definitivarea parametrilor oficiali, valoarea OKI rămâne provizorie și se mai poate modifica.",
+    "actionLabel": "Vezi toate cele 5 stări OKI",
+    "keywords": [
+      "oki",
+      "provizoriu",
+      "numitor",
+      "stare",
+      "taxe"
+    ]
+  },
+  "net-worth-overview-twr": {
+    "title": "Istoric zilnic al averii nete, randamente TWR și XIRR",
+    "body": "Instantaneele zilnice combină numerarul, brokerii, obligațiunile, metalele, cripto și capitalul propriu imobiliar minus datoriile. TWR izolează performanța portofoliului de depunerile de numerar, iar XIRR măsoară randamentul ponderat cu banii.",
+    "keywords": [
+      "avere netă",
+      "twr",
+      "xirr",
+      "istoric",
+      "zilnic"
+    ]
+  },
+  "net-worth-fire-tab": {
+    "title": "Simulator de independență financiară (FIRE)",
+    "body": "Modelează capitalul țintă, rata sigură de retragere, conturile de pensie și puntea de lichiditate necesară până la vârsta de pensionare — totul calculat determinist în moneda ta reală de bază.",
+    "keywords": [
+      "fire",
+      "independență financiară",
+      "retragere",
+      "punte",
+      "pensie"
+    ]
+  },
+  "net-worth-diagnostics-tab": {
+    "title": "Rezolvarea golurilor din evaluările istorice",
+    "body": "Diagnosticul indică exact zilele cu cursuri FX, cotații sau solduri inițiale lipsă. Completează evaluările lipsă sau pornește o recalculare pentru a face istoricul 100% complet.",
+    "actionLabel": "Deschide Sănătatea datelor",
+    "keywords": [
+      "avere netă",
+      "diagnostic",
+      "goluri",
+      "completare",
+      "incomplet"
+    ]
+  },
+  "net-worth-incomplete-signal": {
+    "title": "Unele zile din istoricul averii nete au evaluări lipsă",
+    "body": "Treci la Diagnostic sau deschide Evaluări în bloc pentru a completa prețurile și cursurile FX lipsă pentru acele date.",
+    "actionLabel": "Deschide Evaluări în bloc",
+    "keywords": [
+      "avere netă",
+      "incomplet",
+      "evaluări",
+      "goluri"
+    ]
+  },
+  "bonds-polish-treasury-guide": {
+    "title": "Obligațiuni de stat poloneze și simulator de răscumpărare anticipată",
+    "body": "Urmărește seriile OTS, ROR, DOR, TOS, COI, EDO, ROS și ROD cu valori nominale exacte, indexare CPI/NBP și regulile impozitului Belka. Folosește simulatorul ca să compari păstrarea până la scadență cu comisioanele de răscumpărare anticipată.",
+    "keywords": [
+      "obligațiuni",
+      "edo",
+      "coi",
+      "tos",
+      "titluri de stat",
+      "răscumpărare anticipată"
+    ]
+  },
+  "bonds-maturing-signal": {
+    "title": "Un lot de obligațiuni ajunge la scadență în 90 de zile",
+    "body": "Verifică din timp dacă vrei să preschimbi seria scadentă într-o emisiune nouă sau să transferi suma înapoi în numerar.",
+    "keywords": [
+      "obligațiuni",
+      "scadență",
+      "preschimbare",
+      "răscumpărare"
+    ]
+  },
+  "crypto-public-addresses-only": {
+    "title": "Adrese publice doar-monitorizare și loturi CSV de pe burse",
+    "body": "Urmărește soldurile on-chain prin adrese publice sau importă loturi CSV de pe burse. Frazele seed, cheile private și cheile secrete API de tranzacționare sunt strict interzise și blocate.",
+    "actionLabel": "Ghid API CoinGecko",
+    "keywords": [
+      "cripto",
+      "portofel",
+      "adresă publică",
+      "csv",
+      "coingecko"
+    ]
+  },
+  "crypto-reconciliation-signal": {
+    "title": "Rezolvă conflictul de reconciliere al soldului cripto",
+    "body": "Soldul observat on-chain diferă de loturile manuale sau CSV. Alege explicit ce sold guvernează evaluările ori înregistrează transferul sau comisionul lipsă.",
+    "keywords": [
+      "cripto",
+      "reconciliere",
+      "conflict",
+      "sold"
+    ]
+  },
+  "metals-purity-spread-nbp": {
+    "title": "Metale prețioase: masă pură, marjă de răscumpărare și aur NBP",
+    "body": "Înregistrează monedele și lingourile cu greutatea brută, puritatea (ex. 999.9‰) și marja dealerului. Cotația zilnică NBP pentru aur funcționează gratuit fără cheie API; adaugă opțional MetalpriceAPI pentru argint, platină sau paladiu.",
+    "actionLabel": "Ghid MetalpriceAPI",
+    "keywords": [
+      "metale",
+      "aur",
+      "argint",
+      "nbp",
+      "puritate",
+      "marjă",
+      "uncie"
+    ]
+  },
+  "metals-no-lots-signal": {
+    "title": "Adaugă primul lot de monede sau lingouri",
+    "body": "Introdu greutatea în grame sau uncii troy, puritatea și costul de achiziție pentru a vedea atât valoarea spot, cât și valoarea realistă de răscumpărare după marjă.",
+    "keywords": [
+      "metale",
+      "lot",
+      "monedă",
+      "lingou",
+      "aur"
+    ]
+  },
+  "property-equity-loans": {
+    "title": "Imobile, vehicule, evaluări și capital propriu",
+    "body": "Urmărește evaluările de piață ale proprietăților și vehiculelor alături de creditele asociate pentru a calcula capitalul propriu net real. Extinde orice card de activ pentru costuri din registru, TCO sau randament din chirii.",
+    "keywords": [
+      "imobile",
+      "proprietăți",
+      "vehicul",
+      "capital propriu",
+      "evaluare",
+      "credite"
+    ]
+  },
+  "property-loan-actual-vs-forecast": {
+    "title": "Rate reale din registru vs. grafic prognozat de rambursare",
+    "body": "Ratele reale reflectă plățile de credit înregistrate în istoric, iar fila Prognoză simulează economiile viitoare de dobândă din rambursări anticipate lunare (avalanșă vs. bulgăre de zăpadă).",
+    "keywords": [
+      "credit",
+      "ipotecă",
+      "real",
+      "prognoză",
+      "rambursare anticipată",
+      "avalanșă",
+      "bulgăre de zăpadă"
+    ]
+  },
+  "property-vehicle-tco-tab": {
+    "title": "TCO vehicul și jurnal de carburant / încărcare EV",
+    "body": "TCO-ul vehiculului separă ieșirile de numerar, costurile de operare, dobânda finanțării și deprecierea în TCO economic și cost pe kilometru. Notează kilometrajul și alimentările sau încărcările EV pentru cifre și mai precise.",
+    "keywords": [
+      "vehicul",
+      "tco",
+      "mașină",
+      "carburant",
+      "ev",
+      "kilometraj",
+      "cost pe km"
+    ]
+  },
+  "property-rental-tab": {
+    "title": "Performanță închiriere: NOI, flux de numerar, ROI și XIRR",
+    "body": "Analiza închirierii separă venitul operațional net (NOI), costurile de finanțare, cheltuielile de capital, taxele și variațiile valorii de piață, ca să vezi randamentul real cash-on-cash și cel total.",
+    "keywords": [
+      "închiriere",
+      "chirie",
+      "noi",
+      "roi",
+      "flux de numerar",
+      "imobil",
+      "randament"
+    ]
+  },
+  "retirement-neutral-overview": {
+    "title": "Economisire pentru pensie și pachete de țară",
+    "body": "Plafoanele legale de pensie se activează doar pentru țările cu pachet dedicat. În celelalte regiuni poți urmări economiile pe termen lung prin Obiective, Investiții și Avere netă.",
+    "keywords": [
+      "pensie",
+      "țară",
+      "economii"
+    ]
+  },
+  "bonds-neutral-overview": {
+    "title": "Obligațiuni și cataloage naționale",
+    "body": "Seriile naționale de titluri de stat se activează doar pentru pachetele de țară suportate. În alte țări, urmărește obligațiunile în Investiții și Evaluări.",
+    "keywords": [
+      "obligațiuni",
+      "investiții",
+      "evaluări"
+    ]
+  },
+  "tax-report-neutral-overview": {
+    "title": "Rapoartele fiscale depind de țara spațiului",
+    "body": "Fișele fiscale specifice țării se activează strict pentru pachetele suportate. Indiferent de țară, poți exporta oricând registrul de tranzacții și dividende.",
+    "keywords": [
+      "taxe",
+      "țară",
+      "export"
+    ]
+  }
+}

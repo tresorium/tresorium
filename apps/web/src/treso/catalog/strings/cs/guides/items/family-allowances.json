@@ -1,0 +1,51 @@
+{
+  "title": "Rodinné kapesné a dětské pokladničky",
+  "badge": "Spravují opatrovníci · Bez dětských účtů",
+  "summary": "Nastavte pravidelné kapesné, procentní rozdělení pokladniček (utrácení, spoření, darování) a přehlednou evidenci bez nutnosti zakládat dětem přihlašovací účty.",
+  "steps": {
+    "create_program": {
+      "title": "Vytvořte program kapesného",
+      "body": "Zadejte jméno dítěte, měnu a rozsah. Opatrovníci spravují evidenci společně v jednom klidném přehledu."
+    },
+    "cadence_amount": {
+      "title": "Nastavte frekvenci a pravidelnou částku",
+      "body": "Zvolte týdenní nebo měsíční výplaty a stálou základní částku, aby bylo hospodaření předvídatelné."
+    },
+    "jar_split": {
+      "title": "Nastavte procenta pokladniček (součet 100 %)",
+      "body": "Rozdělte každou výplatu mezi pokladničky, například pro utrácení, spořicí cíl a sdílení. Součet procent všech pokladniček musí být přesně 100 %."
+    },
+    "record_entry": {
+      "title": "Zapisujte výplaty, nákupy i přesuny",
+      "body": "Každá výplata, útrata nebo přesun mezi pokladničkami se ukládá na kartě Historie s jasným záznamem."
+    },
+    "guardians": {
+      "title": "Zkontrolujte oprávnění opatrovníků",
+      "body": "Otevřete kartu Opatrovníci a ověřte, kteří členové domácnosti mohou zapisovat záznamy a kteří mají přístup pouze pro čtení."
+    }
+  },
+  "copyBoxes": {
+    "jar_split_template": {
+      "label": "Klasické rozdělení do 3 pokladniček (60 / 30 / 10)",
+      "hint": "Jednoduché výchozí rozdělení — poměry upravte podle věku dítěte.",
+      "content": "Pokladnička na utrácení: 60 %\nSpoření / velký cíl: 30 %\nDarování / dárky: 10 %"
+    }
+  },
+  "conditionalWarnings": {
+    "guardian_managed_only": {
+      "title": "Spravováno výhradně opatrovníky",
+      "body": "Děti nedostávají samostatné přihlašovací údaje ani přístup k účtům dospělých — pokladničky si prohlížejte společně na zařízení opatrovníka."
+    }
+  },
+  "caveat": "Pokladničky kapesného fungují jako samostatná rodinná evidence a nikdy nemění skutečné zůstatky na vašich bankovních účtech, dokud nezapíšete samostatnou transakci.",
+  "primaryCtaLabel": "Přejít na pokladničky kapesného",
+  "keywords": [
+    "kapesné",
+    "pokladničky",
+    "děti",
+    "rodina",
+    "opatrovníci",
+    "historie",
+    "rozdělení"
+  ]
+}

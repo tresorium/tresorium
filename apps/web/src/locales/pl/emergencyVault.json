@@ -1,0 +1,126 @@
+{
+  "emergencyVault": {
+    "title": "Teczka awaryjna",
+    "description": "Chroniona ponownym uwierzytelnieniem lista ciągłości i kluczowe wskazówki dla zaufanych bliskich.",
+    "emptyTitle": "Teczka awaryjna jest pusta",
+    "emptyDescription": "Zapisz najważniejsze dane instytucji i przypomnienia o przeglądzie za barierą świeżej reautoryzacji.",
+    "reviewInterval": "Okresowy przegląd co {{days}} dni",
+    "reviewNeeded": "Wymaga przeglądu",
+    "upToDate": "Aktualna",
+    "reviewReasonsTitle": "Powody przeglądu",
+    "reviewReasons": {
+      "empty_vault": "Brak zapisanych pozycji w teczce",
+      "review_date_due": "Nadszedł zaplanowany termin przeglądu",
+      "wealth_changed": "Konta lub aktywa zmieniły się od ostatniej aktualizacji"
+    },
+    "forbiddenTitle": "Hasła, kody PIN, pełne numery kart, CVV, sekrety 2FA, kody odzyskiwania, tokeny API, klucze prywatne i frazy seed są bezwzględnie zakazane.",
+    "limitationNotice": "Walidacja wzorców blokuje znane formaty poświadczeń, numerów kart, kluczy prywatnych, seedów i tokenów, ale nie daje pełnej gwarancji wykrycia dowolnego hasła wpisanego zwykłymi słowami. Nigdy nie wpisuj haseł ani sekretów; surowe notatki i tekst załączników nie są automatycznie pobierane.",
+    "addItemTitle": "Dodaj kontrolowaną pozycję",
+    "editItemTitle": "Edytuj pozycję teczki",
+    "formHint": "Krótkie opisy do 240 znaków. Dozwolone są wyłącznie 4 ostatnie cyfry oraz publiczne adresy krypto po walidacji sieci.",
+    "itemsTitle": "Zapisane pozycje ciągłości",
+    "itemsDescription": "Zaszyfrowane kluczem DEK zakresu; nigdy nie trafiają do zwykłego eksportu ZIP.",
+    "inventoryTitle": "Wykryte referencje majątku i umów",
+    "inventoryDescription": "Zestawienie z Twoich widocznych zakresów (bez surowych notatek i treści załączników).",
+    "inventoryCount": "Widoczne pozycje: {{count}}",
+    "actions": "Akcje",
+    "saveBtn": "Zapisz pozycję",
+    "updateBtn": "Zaktualizuj pozycję",
+    "saving": "Zapisywanie...",
+    "editBtn": "Edytuj",
+    "cancelEdit": "Anuluj",
+    "savedNotice": "Pozycja teczki została zaszyfrowana i zapisana.",
+    "updatedNotice": "Pozycja teczki została zaktualizowana.",
+    "loadError": "Nie udało się pobrać pozycji Teczki awaryjnej.",
+    "saveError": "Nie udało się zapisać pozycji Teczki awaryjnej.",
+    "visibility": {
+      "private": "Prywatna (tylko ja)",
+      "shared": "Wspólna (gospodarstwo)"
+    },
+    "fields": {
+      "section": "Sekcja",
+      "visibility": "Zakres",
+      "label": "Instytucja lub nazwa pozycji",
+      "contact": "Kanał kontaktu",
+      "instruction": "Instrukcja postępowania",
+      "last4": "Ostatnie 4 cyfry (opcjonalnie)",
+      "location": "Miejsce dokumentów lub sprzętu (opcjonalnie)",
+      "publicAddress": "Publiczny adres krypto (opcjonalnie)",
+      "reviewOn": "Data kolejnego przeglądu (opcjonalnie)"
+    },
+    "placeholders": {
+      "label": "np. Główne konto bankowe",
+      "contact": "np. Infolinia banku lub doradca",
+      "instruction": "np. Zgłoś się w oddziale z dokumentami; bez haseł i PIN-ów",
+      "location": "np. Segregator domowy półka 2",
+      "publicAddress": "np. bc1... lub 0x... lub solana:..."
+    },
+    "sections": {
+      "banks": "Banki",
+      "brokers": "Brokerzy",
+      "bonds": "Obligacje skarbowe",
+      "crypto": "Krypto",
+      "metals": "Metale szlachetne",
+      "real_estate": "Nieruchomości",
+      "vehicles": "Pojazdy",
+      "loans": "Kredyty i zobowiązania",
+      "policies": "Polisy i umowy",
+      "business": "Firma i księgowość",
+      "instructions": "Instrukcje i kontakty"
+    },
+    "export": {
+      "title": "Wydruk HTML/PDF po ponownej autoryzacji",
+      "description": "Generuje samodzielny plik HTML do lokalnego wydruku PDF bez zewnętrznych zasobów, bez cache PWA i z zachowaniem granic prywatności.",
+      "scopeLabel": "Zakres majątku w eksporcie",
+      "views": {
+        "mine": "Mój majątek (wyłącznie prywatne)",
+        "ours": "Majątek wspólny (wyłącznie shared)",
+        "all": "Mój i wspólny (nigdy prywatne partnera)"
+      },
+      "amountsLabel": "Poziom kwot",
+      "amounts": {
+        "none": "Bez kwot (domyślnie)",
+        "approximate": "Orientacyjne (zaokrąglone do tysięcy)",
+        "full": "Pełne dokładne wartości"
+      },
+      "includeLocations": "Dołącz fizyczne lokalizacje kosztowności i sprzętu",
+      "includeAddresses": "Dołącz publiczne adresy krypto",
+      "selectCol": "Dołącz",
+      "selectionModeLabel": "Zakres wybranych pozycji",
+      "selectionModes": {
+        "explicit": "Tylko zaznaczone pozycje ({{items}} pozycji teczki, {{inventory}} referencji aktywów)",
+        "allInView": "Wszystko widoczne w wybranym zakresie (jawne potwierdzenie)"
+      },
+      "selectionRequired": "Zaznacz co najmniej jedną pozycję teczki lub referencję aktywów powyżej albo jawnie wybierz eksport całego zakresu.",
+      "reauthPasswordLabel": "Potwierdź hasło, aby autoryzować ten jednorazowy eksport",
+      "noAutoDeliveryNotice": "Tresorium nigdy nie wysyła teczki automatycznie i nie udostępnia dostępu po śmierci. Każdy partner zatwierdza i eksportuje własną część.",
+      "downloadHtmlBtn": "Potwierdź i pobierz HTML do wydruku",
+      "exporting": "Autoryzacja i generowanie...",
+      "downloadedNotice": "Pobrano lokalny plik HTML Teczki awaryjnej. Otwórz go offline i zapisz jako PDF przez drukowanie.",
+      "passwordRequired": "Wpisz aktualne hasło, aby potwierdzić eksport.",
+      "reauthFailed": "Ponowna autoryzacja nie powiodła się. Sprawdź hasło i spróbuj ponownie.",
+      "failed": "Eksport Teczki awaryjnej nie powiódł się lub został zablokowany.",
+      "outOfScopeBadge": "Poza zakresem eksportu",
+      "summaryTitle": "Podsumowanie eksportu",
+      "summaryIncluded": "Do eksportu trafi {{total}} pozycji ({{items}} wpisów teczki, {{inventory}} pozycji inwentarza) w zakresie: {{scope}}.",
+      "scopeMismatchWarning": "{{excluded}} zaznaczonych pozycji leży poza wybranym zakresem ({{scope}}) i zostałoby pominiętych. Rozszerz zakres na „Wszystkie” lub odznacz pozycje spoza zakresu przed eksportem.",
+      "expandScopeAction": "Rozszerz zakres na Wszystkie",
+      "pruneExcludedAction": "Odznacz pozycje spoza zakresu",
+      "scopeSyncing": "Synchronizacja podsumowania dla wybranego zakresu…",
+      "scopeSyncError": "Nie udało się pobrać pozycji dla wybranego zakresu eksportu. Spróbuj ponownie."
+    },
+    "bundle": {
+      "recipientLabel": "Publiczny klucz odbiorcy age (opcjonalnie, dla pakietu .zip.age)",
+      "recipientPlaceholder": "age1pq1... lub age1...",
+      "separateChannelHint": "Wklej WYŁĄCZNIE publiczny klucz odbiorcy age (nigdy AGE-SECRET-KEY-...). Prywatny klucz do odszyfrowania przekaż osobnym kanałem (fizycznie lub poza aplikacją) i wykonaj testowe odszyfrowanie offline.",
+      "downloadAgeBtn": "Potwierdź i pobierz zaszyfrowany pakiet .zip.age",
+      "recipientRequired": "Wpisz poprawny publiczny klucz odbiorcy age (age1pq1... lub age1...), aby utworzyć zaszyfrowany pakiet.",
+      "downloadedNotice": "Pobrano zaszyfrowany pakiet .zip.age Teczki awaryjnej. Sprawdź odszyfrowanie offline oficjalnym age v1.4.0 oraz sumy SHA-256 w manifest.json.",
+      "failed": "Eksport zaszyfrowanego pakietu Teczki awaryjnej nie powiódł się lub został zablokowany."
+    },
+    "statusChecking": "Sprawdzanie...",
+    "statusError": "Status niedostępny",
+    "statusEmpty": "Jeszcze nieskonfigurowana",
+    "closeFormBtn": "Ukryj formularz"
+  }
+}

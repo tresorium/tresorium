@@ -1,0 +1,55 @@
+{
+  "title": "Siklus Struk & Faktur: Tangkap, Tautkan, Garansi",
+  "badge": "Lokal tanpa AI · Arsip Terenkripsi",
+  "summary": "Ikuti alur dokumen mulai dari foto atau unggahan PDF, penyensoran aman, dan verifikasi data hingga penautan ke transaksi bank serta pelacakan garansi.",
+  "steps": {
+    "choose_file": {
+      "title": "Unggah foto struk atau faktur PDF",
+      "body": "Lampirkan gambar JPEG, PNG, WebP yang jelas atau dokumen PDF hingga 20 MB. Berkas dienkripsi di dalam brankas ruang kerja Anda."
+    },
+    "redact_scope": {
+      "title": "Pilih cakupan Milik saya/Bersama dan sensor bagian sensitif",
+      "body": "Pada gambar, tutupi ekor nomor kartu atau alamat pribadi sebelum menyimpan, lalu periksa ulang cakupan visibilitasnya."
+    },
+    "verify_fields": {
+      "title": "Periksa penjual, tanggal, total, dan item baris",
+      "body": "Pastikan jumlah total dan item baris opsional sudah benar. Jika jumlah item berbeda dari total dokumen, Tresorium menyoroti selisihnya."
+    },
+    "link_transactions": {
+      "title": "Tautkan ke transaksi yang ada atau buat pengeluaran baru",
+      "body": "Jika transaksi bank sudah ada, tautkan struk agar pengeluaran tidak ganda — atau simpan sebagai Arsip saja."
+    },
+    "warranty": {
+      "title": "Tambahkan masa garansi dan tag",
+      "body": "Untuk elektronik, peralatan rumah tangga, atau layanan, catat durasi garansi dalam bulan agar bukti pembelian mudah dicari."
+    }
+  },
+  "copyBoxes": {
+    "receipt_checklist": {
+      "label": "Daftar periksa dokumen arsip",
+      "content": "1. Cakupan visibilitas tepat (Milik saya / Bersama)\n2. Bagian sensitif pada foto sudah disensor\n3. Tanggal dan jumlah total terverifikasi\n4. Tertaut ke transaksi bank (tanpa duplikat)\n5. Durasi garansi dicatat untuk barang tahan lama"
+    }
+  },
+  "conditionalWarnings": {
+    "pdf_no_redaction": {
+      "title": "Berkas PDF tidak mendukung penyensoran piksel",
+      "body": "Berbeda dari gambar, PDF disimpan utuh apa adanya. Pastikan dokumen tidak memuat informasi sensitif yang tidak perlu sebelum diunggah."
+    },
+    "items_mismatch": {
+      "title": "Jumlah item baris berbeda dari total dokumen",
+      "body": "Periksa diskon, uang jaminan kemasan, atau salah ketik pada item struk agar pembagian kategori tetap tepat."
+    }
+  },
+  "caveat": "Penyiapan struk bawaan berjalan 100% lokal tanpa mengirim berkas ke AI eksternal kecuali Anda mengaktifkan izin OCR secara eksplisit.",
+  "primaryCtaLabel": "Ke tautan dokumen",
+  "keywords": [
+    "struk",
+    "faktur",
+    "arsip",
+    "tangkap",
+    "sensor",
+    "garansi",
+    "pdf",
+    "tautan"
+  ]
+}

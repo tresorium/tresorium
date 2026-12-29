@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" role="img" aria-label="Tresorium">
+  <defs>
+    <linearGradient id="tresorium-emerald-bg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="52%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="tresorium-emerald-sheen" x1="12" y1="8" x2="48" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#tresorium-emerald-bg)"/>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#tresorium-emerald-sheen)"/>
+  <!-- Geometric vault arch + precision T monogram -->
+  <path d="M19 20.5H45V27H35.5V46.5H28.5V27H19V20.5Z" fill="#042F2E"/>
+  <rect x="28.5" y="15.5" width="7" height="3" rx="1.5" fill="#A7F3D0"/>
+</svg>

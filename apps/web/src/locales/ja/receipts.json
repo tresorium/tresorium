@@ -1,0 +1,320 @@
+{
+  "capture": {
+    "title": "カメラ撮影・安全なドキュメント取り込み",
+    "subtitle": "レシート・領収書の写真撮影、またはJPEG・PNG・WebP・PDF（最大20 MiB）のアップロードに対応しています。画像は自動で向き補正され、EXIF・GPS・カメラ情報を削除したWebPへ再エンコードされます。",
+    "badgeExifStrip": "EXIF・GPS除去済み",
+    "badgeMaxSize": "最大 20 MiB · 30 MP",
+    "disabledTitle": "「レシート・請求書」モジュールが無効です",
+    "disabledDescription": "レシートや請求書を撮影・アップロードするには、ワークスペース設定で「レシート・請求書」モジュールを有効にしてください。",
+    "enableModuleAction": "ワークスペース設定を開く",
+    "privacyWarning": {
+      "title": "アップロード前に機密情報を確認してください（自動OCR・AIなし）",
+      "body": "OCRを行わない状態では、画像ピクセル内やスキャンPDF内のカード番号（PAN）、CVV/CVC、その他の機密テキストを確実に検出できません。アップロード前に下の黒塗りツールで隠すか、ファイルを破棄してください。",
+      "noAutoAi": "明示的な同意がない限り、ドキュメントのスキャンや解析にAIが自動有効化されることは一切ありません。"
+    },
+    "stage": {
+      "title": "撮影またはファイル選択",
+      "description": "単一フレームのJPEG・PNG・WebP、または非信頼PDF添付ファイルに対応します。SVG、アニメーションWebP/APNG、拡張子偽装ファイルはブロックされます。",
+      "emptyTitle": "ファイルが未選択です",
+      "emptyHint": "背面カメラで撮影するか、20 MiB以下のJPEG・PNG・WebP・PDFファイルを選択してください。アップロード前に画像上の機密部分を黒枠で塗りつぶせます。",
+      "ephemeralMemoryNote": "プレビューは揮発性RAM上にのみ保持され、破棄・アップロード・閉じる・ワークスペース切替・ログアウト・オフライン時に即座に消去されます。"
+    },
+    "actions": {
+      "takePhoto": "写真を撮る",
+      "chooseFile": "ファイルを選択",
+      "discard": "ファイルを破棄",
+      "verifyAndUpload": "サニタイズして検証",
+      "verifying": "サニタイズ中…",
+      "verifyAndUploadPrivate": "非公開として保存",
+      "verifyAndUploadShared": "共有として保存"
+    },
+    "redaction": {
+      "hint": "下の画像をドラッグして、アップロード前にカード番号・住所・個人情報を黒枠で恒久的に塗りつぶせます。",
+      "canvasAria": "アップロード前の画像黒塗りキャンバス",
+      "countBadge": "黒塗り {{count}}箇所",
+      "undo": "元に戻す",
+      "clear": "すべて消去"
+    },
+    "pdf": {
+      "untrustedNotice": "ダウンロード専用の非信頼添付ファイルです：TresoriumはPDFのインライン表示、PDFスクリプト実行、銀行明細としてのPDF解析を一切行いません。カード番号等の機密情報が含まれる場合はファイルを破棄してください。"
+    },
+    "metadata": {
+      "title": "ドキュメント詳細",
+      "description": "ドキュメント種別および任意の請求書・領収書メタデータを選択します。カード機密情報は厳格にブロックされます。",
+      "docTypeLabel": "ドキュメント種別",
+      "scopeLabel": "公開範囲",
+      "notesLabel": "メモ（任意）",
+      "notesPlaceholder": "簡単な説明（カード番号全桁やCVVは絶対に入力しないでください）"
+    },
+    "docTypes": {
+      "receipt": "レシート・領収書（家計）",
+      "invoice": "請求書 (B2B / VAT)",
+      "bill": "請求明細・公共料金"
+    },
+    "scopes": {
+      "shared": "共有（世帯）",
+      "private": "個人（自分のみ）",
+      "privateHint": "自分のみ閲覧可能",
+      "sharedHint": "家族メンバーと共有"
+    },
+    "b2b": {
+      "heading": "任意のB2B / VAT項目",
+      "hint": "NULL許容カラムに保存され、通常の家計レシートでは空のままになります。",
+      "taxIdLabel": "取引先の納税者番号 (NIP / VAT)",
+      "taxIdPlaceholder": "例：PL5261040828",
+      "netLabel": "税抜金額 ({{currency}})",
+      "vatLabel": "VAT金額 ({{currency}})",
+      "vatRateLabel": "VAT税率 (%)"
+    },
+    "result": {
+      "title": "ドキュメントをサニタイズ・検証しました",
+      "mime": "出力MIME",
+      "size": "サニタイズ後サイズ",
+      "dimensions": "補正後解像度",
+      "exif": "メタデータ",
+      "exifStrippedYes": "EXIF / GPS / ICC 除去済み",
+      "pdfUntrusted": "非信頼PDF（ダウンロード専用）",
+      "sha256": "SHA-256",
+      "memoryCleared": "元のプレビューとファイルバッファはブラウザメモリから完全消去されました。",
+      "openDetails": "レシート詳細を開く"
+    },
+    "errors": {
+      "noFile": "先にファイルを選択または撮影してください。",
+      "empty": "選択されたファイルは空です。",
+      "tooLarge": "ファイルサイズが上限の20 MiBを超えています。",
+      "unsupportedType": "非対応のファイル形式です。単一フレームのJPEG、PNG、WebP、PDFのみ許可されます（SVGとGIFはブロックされます）。",
+      "spoofedType": "ファイル拡張子またはMIMEタイプが実際のバイナリ署名と一致しません。",
+      "animatedNotAllowed": "アニメーションPNG (APNG) およびアニメーションWebPは許可されていません。単一フレーム画像をアップロードしてください。",
+      "pixelLimitExceeded": "画像が30メガピクセル (30 MP) の安全上限を超えています。",
+      "decodeTimeout": "画像のデコードが安全制限時間を超過しました。",
+      "decodeFailed": "画像を安全にデコードできませんでした。破損している可能性があります。",
+      "invalidPdf": "PDFファイルが破損しているか途中で途切れています。",
+      "cardSecretForbidden": "ファイル名、納税者番号、メモにカード番号全桁（PAN）、CVV/CVC、PINを含めることは厳禁です。",
+      "invalidB2bAmount": "通貨の小数桁数に適合する有効な金額を入力してください。",
+      "invalidVatRate": "0〜100%の有効なVAT税率を入力してください（小数第2位まで）。",
+      "moduleDisabled": "先にワークスペース設定で「レシート・請求書」モジュールを有効にしてください。",
+      "forbidden": "現在の権限またはトークンにはレシートをアップロードする権限がありません（write:receipts が必要です）。",
+      "generic": "ドキュメントの検証に失敗しました。もう一度お試しください。"
+    },
+    "privacyShortNote": "サーバー上でローカル処理され、EXIF/GPS情報は保存前に削除されます。"
+  },
+  "receipt": {
+    "untitled": "無題のドキュメント",
+    "subtitle": "このレシート・請求書を記帳済み取引に照合し、N:Mの紐付け配分を編集したり、口座残高を再引落しせずにカテゴリ別明細を分割したりできます。",
+    "backToCapture": "撮影画面に戻る",
+    "readOnlyBadge": "読み取り専用",
+    "moduleDisabledReadonly": "「レシート・請求書」モジュールは現在無効です。既存ドキュメントの閲覧・ダウンロードは可能ですが、編集はロックされています。",
+    "errorTitle": "ドキュメントを読み込めませんでした",
+    "errorDescription": "このドキュメントは削除されたか、アクセス権限のない公開範囲に属しています。",
+    "actions": {
+      "download": "検証済みファイルをダウンロード",
+      "downloading": "検証・ダウンロード中…",
+      "saveMetadata": "メタデータを保存",
+      "runAiOcr": "AI OCR下書きを実行",
+      "runningAiOcr": "AI下書きを作成中…",
+      "viewSuggestions": "AI提案を見る",
+      "openAiSettings": "AI・同意設定を開く"
+    },
+    "metadata": {
+      "title": "メタデータ・保証期間",
+      "description": "店舗名、日付、合計金額、保証期間、メモを編集します。保存すると全文検索インデックスが即座に更新されます。",
+      "vendorLabel": "店舗 / 取引先",
+      "vendorPlaceholder": "例：スーパーマーケット、家電量販店",
+      "dateLabel": "書類日付",
+      "totalLabel": "書類合計額",
+      "currencyLabel": "通貨",
+      "warrantyHeading": "メーカー保証・法定保証期限",
+      "warrantyUntilLabel": "メーカー保証期限",
+      "statutoryWarrantyLabel": "法定保証期限"
+    },
+    "matching": {
+      "title": "取引照合・紐付け",
+      "description": "金額と通貨が完全一致する候補を日付の近い順に表示します。明示的に確定するまで自動で紐付けられることはありません。",
+      "suggestionsHeading": "一致候補ランキング",
+      "noAutoLinkBadge": "自動紐付けなし",
+      "noCandidates": "この金額・通貨に一致する前後7日以内の記帳済み取引は見つかりませんでした。",
+      "unnamedTx": "無題の取引",
+      "sameDay": "同日",
+      "dayDistance": "±{{days}}日",
+      "remainingHint": "未配分: {{amount}}",
+      "confirmLink": "紐付けを確定",
+      "linkedBadge": "紐付け済み",
+      "createNewTx": "新規取引を作成"
+    },
+    "createTx": {
+      "title": "新規支出取引を作成して紐付け",
+      "expenseAmountLabel": "支出金額",
+      "submit": "記帳して紐付け"
+    },
+    "links": {
+      "heading": "紐付け済み取引（N:M配分）",
+      "allocatedTotal": "配分済み: {{amount}}",
+      "empty": "紐付け済みの取引はまだありません。候補から確定するか、既存の取引を選択、または新規作成してください。",
+      "allocatedLabel": "配分金額",
+      "remove": "紐付けを解除",
+      "addExistingLabel": "同一公開範囲の取引を選択",
+      "addExistingPlaceholder": "紐付ける取引を選択…",
+      "addButton": "紐付けを追加",
+      "saveAtomic": "紐付けを一括保存",
+      "noRedebitNote": "紐付けの編集・置換は単一のアトミックなデータベーストランザクションで実行され、口座残高を変更することはありません。"
+    },
+    "items": {
+      "title": "手動レシート明細・カテゴリ分割",
+      "description": "品目・割引・カテゴリを手動入力します。紐付け取引へ分割適用する前に、純額合計の完全一致が厳格に検証されます。",
+      "netSumBadge": "明細純額合計: {{amount}}",
+      "balancedBadge": "完全一致",
+      "mismatchBadge": "差額: {{delta}}",
+      "empty": "明細行がまだありません。下から品目を追加して購入内訳、割引、カテゴリ分割を記録しましょう。",
+      "colLabel": "品目名",
+      "labelPlaceholder": "例：オーガニックパン",
+      "colQty": "数量",
+      "colGross": "税込額",
+      "colDiscount": "割引",
+      "notesPlaceholder": "任意の品目メモ",
+      "removeRow": "明細行を削除",
+      "addRow": "明細行を追加",
+      "saveItems": "明細を保存",
+      "applySplits": "明細を取引分割へ適用",
+      "splitInvariantNote": "レシート明細を適用するとM1-11 split()により取引カテゴリ分割が更新され、口座残高の再引落しや変更は行われません。",
+      "moreFields": "割引・資産・メモ",
+      "hideMoreFields": "追加項目を隠す"
+    },
+    "toasts": {
+      "metadataSaved": "ドキュメントのメタデータと検索インデックスを保存しました。",
+      "linksSaved": "取引の紐付けを一括更新しました。",
+      "transactionCreated": "新規取引を記帳し紐付けました。",
+      "itemsSaved": "レシート明細行を保存しました。",
+      "splitsApplied": "{{count}}件の分割行を紐付け取引に適用しました。",
+      "aiDraftCreated": "AI OCR下書きを作成しました — 変更を保存する前に「AI提案」で確認・承認してください。"
+    },
+    "errors": {
+      "itemsSumMismatch": "レシート明細の合計が書類合計または紐付け取引金額と一致しません (422)。",
+      "itemsEmpty": "分割を適用する前に明細行を1件以上追加してください。",
+      "notLinked": "分割を適用する前にこのドキュメントを記帳済み取引に紐付けてください。",
+      "multipleLinks": "ドキュメントが複数の取引に紐付いています。レシート明細分割を適用するには1:1の全額紐付けにしてください。",
+      "categoryRequired": "分割を適用する前にすべてのレシート明細行へカテゴリを割り当ててください。",
+      "exceedsTransaction": "配分合計が取引の総額を超えています。",
+      "exceedsDocument": "配分合計がドキュメントの総額を超えています。",
+      "scopeMismatch": "ドキュメント、口座、カテゴリ、取引はすべて同一の公開範囲に属している必要があります。",
+      "currencyMismatch": "ドキュメントの通貨は紐付け先の取引または口座の通貨と一致する必要があります。",
+      "transferForbidden": "内部振替取引はレシートや請求書に紐付けられません。",
+      "cardSecretForbidden": "カード番号全桁（PAN）、CVV/CVC、PINの入力は厳禁です。",
+      "moduleDisabled": "変更を行うにはワークスペース設定で「レシート・請求書」モジュールを有効にしてください。",
+      "accountRequired": "このドキュメントの公開範囲内にある有効な口座を選択してください。",
+      "itemLabelRequired": "すべてのレシート明細行に品目名を入力してください。",
+      "invalidAmount": "通貨の小数桁数に適合する有効な金額を入力してください。",
+      "downloadFailed": "暗号化ドキュメントの検証・ダウンロードに失敗しました。",
+      "forbidden": "現在のワークスペース権限ではレシートを編集できません。",
+      "aiConsentRequired": "AIレシートOCRは無効です。先に「AI・同意設定」でレシートOCRの同意とプロバイダーを有効にしてください。",
+      "aiLocalUnavailable": "ローカルAIエンジンが利用不可、または厳格なResponses OCRに非対応です。",
+      "aiExtractionInvalid": "AI応答が厳格なスキーマまたは安全性検証に失敗したため、変更は一切保存されませんでした。",
+      "itemInBasketError": "このレシート明細は個人インフレバスケットで使用中です。明細を削除する前にバスケットから外してください。",
+      "resourceInUse": "このレシート明細は現在使用中のため削除できません。",
+      "generic": "操作に失敗しました。入力内容を確認してもう一度お試しください。"
+    },
+    "unsavedBadge": "未保存の変更",
+    "backToArchive": "アーカイブへ戻る",
+    "tabs": {
+      "summary": "概要と紐付け",
+      "items": "明細（{{count}}）",
+      "metadata": "メタデータと保証"
+    },
+    "summaryKpi": {
+      "total": "書類合計",
+      "date": "発行日",
+      "links": "紐付け取引",
+      "items": "明細数",
+      "unset": "未設定",
+      "itemsSum": "明細合計："
+    },
+    "dirtyNavDialog": {
+      "title": "未保存の変更を破棄しますか？",
+      "description": "この書類には未保存の変更があります。このまま移動すると未保存の編集内容は失われます。",
+      "stay": "このページにとどまる",
+      "discard": "破棄して移動"
+    }
+  },
+  "archive": {
+    "title": "ドキュメントアーカイブ・保証書",
+    "subtitle": "表示可能な店舗名、レシート明細、メモ、納税者番号を横断全文検索できます。個人ドキュメントや件数が他のメンバーに公開されることはありません。",
+    "readOnlyBadge": "読み取り専用",
+    "moduleDisabledReadonly": "「レシート・請求書」モジュールは現在無効です。既存ドキュメントの検索・閲覧・ダウンロードは可能ですが、アラート操作はロックされています。",
+    "enableModuleAction": "ワークスペース設定を開く",
+    "errorTitle": "ドキュメントアーカイブを読み込めませんでした",
+    "errorDescription": "サーバーからアーカイブ検索結果を取得できませんでした。もう一度お試しください。",
+    "actions": {
+      "captureNew": "撮影・アップロード",
+      "openDocument": "詳細を開く",
+      "download": "ダウンロード"
+    },
+    "alerts": {
+      "title": "メーカー保証・法定保証リマインダー",
+      "description": "メーカー保証および法定保証期限の30日前・7日前に自動通知します。各リンクから権限確認済みのドキュメント詳細を開けます。",
+      "checkNow": "保証アラートを確認",
+      "showAcknowledged": "確認済みを表示",
+      "hideAcknowledged": "確認済みを隠す",
+      "loading": "保証アラートを読み込み中…",
+      "empty": "この表示範囲に有効な30日前・7日前保証リマインダーはありません。",
+      "windowBadge": "{{days}}日前",
+      "acknowledgedBadge": "確認済み",
+      "acknowledge": "確認済みにする",
+      "acknowledgedToast": "保証リマインダーを確認済みにしました。",
+      "evaluatedToast": "保証リマインダーを更新しました（新規{{count}}件）。",
+      "compactEmptyTitle": "間近の保証期限アラートはありません",
+      "expandToggle": "詳細を表示",
+      "collapseToggle": "隠す"
+    },
+    "warranty": {
+      "kind": {
+        "warranty": "メーカー保証",
+        "statutory": "法定保証"
+      },
+      "today": "本日満了",
+      "inDays": "あと{{count}}日",
+      "expiredDaysAgo": "{{count}}日前に満了",
+      "warrantyDateBadge": "保証 {{date}}（{{remaining}}）",
+      "statutoryDateBadge": "法定保証 {{date}}（{{remaining}}）"
+    },
+    "search": {
+      "title": "アーカイブを検索",
+      "description": "現在の公開範囲ビュー内で、店舗名、手動レシート明細、メモ、ファイル名、納税者番号を検索します。",
+      "label": "ドキュメント検索",
+      "placeholder": "店舗名、品目、メモ、納税者番号で検索…",
+      "submit": "検索",
+      "clear": "クリア"
+    },
+    "filters": {
+      "docTypeLabel": "ドキュメント種別",
+      "docTypeAll": "すべての種別",
+      "warrantyLabel": "保証状態",
+      "warrantyAll": "すべての保証状態",
+      "warrantyActive": "有効 ({{count}})",
+      "warrantyExpiring30": "30日以内に満了 ({{count}})",
+      "warrantyExpiring7": "7日以内に満了 ({{count}})",
+      "warrantyExpired": "満了済み ({{count}})",
+      "fromLabel": "書類日付（開始）",
+      "toLabel": "書類日付（終了）",
+      "reset": "フィルターをリセット"
+    },
+    "results": {
+      "heading": "ドキュメント ({{count}})",
+      "queryActive": "「{{query}}」に一致",
+      "emptyTitle": "この表示範囲にドキュメントがまだありません",
+      "emptyDescription": "レシート、請求書、領収書を撮影またはアップロードして、検索可能な暗号化アーカイブを構築しましょう。",
+      "noMatchTitle": "一致するドキュメントがありません",
+      "noMatchDescription": "検索語句、ドキュメント種別、保証フィルター、または日付範囲を調整してください。",
+      "dateLabel": "日付: {{date}}",
+      "taxIdLabel": "納税者番号: {{taxId}}",
+      "itemsCount": "明細 {{count}}件",
+      "activeAlertsBadge": "アラート {{count}}件",
+      "limitNotice": "全 {{total}} 件中、最初の {{shown}} 件を表示中。検索や日付で絞り込んでください。"
+    },
+    "errors": {
+      "invalidDateRange": "終了日は開始日以降の日付を指定してください。",
+      "moduleDisabled": "保証アラートを更新するにはワークスペース設定で「レシート・請求書」を有効にしてください。",
+      "forbidden": "現在のワークスペース権限では保証アラートを更新できません。",
+      "downloadFailed": "暗号化ドキュメントの検証・ダウンロードに失敗しました。",
+      "generic": "アーカイブ操作に失敗しました。もう一度お試しください。"
+    }
+  }
+}

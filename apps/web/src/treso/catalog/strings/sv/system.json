@@ -1,0 +1,255 @@
+{
+  "export-backup-guide": {
+    "title": "Portabel full säkerhetskopia när som helst",
+    "body": "Exportera hela huvudboken, dokumenten och OpenAPI-schemat lokalt utan inlåsning. Förvara en offlinekopia tillsammans med ditt återställningspaket.",
+    "actionLabel": "Guide för säkerhetskopia & återställning",
+    "keywords": [
+      "export",
+      "säkerhetskopia",
+      "arkiv",
+      "openapi",
+      "zip",
+      "kopia"
+    ]
+  },
+  "connections-test-failed-help": {
+    "title": "Anslutningstestet misslyckades — kontrollera plan & nyckel",
+    "body": "De flesta fel beror på fel vald plannivå (t.ex. CoinGecko Demo mot Pro) eller extra mellanslag i nyckeln. Öppna installationsguiden på leverantörskortet.",
+    "actionLabel": "Guide för Enable Banking",
+    "keywords": [
+      "fel",
+      "test",
+      "koppling",
+      "api",
+      "nyckel",
+      "coingecko",
+      "twelvedata"
+    ]
+  },
+  "security-passkeys-2fa": {
+    "title": "Passkeys, 2FA, sessioner & begränsade PAT-token",
+    "body": "Lägg till en Passkey eller TOTP 2FA-autentiserare, granska aktiva sessioner och begränsa personliga åtkomsttoken strikt till den funktion som behöver dem.",
+    "actionLabel": "Guide för alias & Inkorg",
+    "keywords": [
+      "säkerhet",
+      "passkey",
+      "2fa",
+      "totp",
+      "sessioner",
+      "pat",
+      "token",
+      "alias"
+    ]
+  },
+  "security-2fa-off-help": {
+    "title": "Aktivera 2FA (TOTP) eller registrera en Passkey",
+    "body": "Ditt konto skyddas just nu enbart av lösenord. En andra faktor eller Passkey stärker skyddet kring ditt ekonomiska valv avsevärt.",
+    "keywords": [
+      "2fa",
+      "totp",
+      "passkey",
+      "lösenord",
+      "säkerhet"
+    ]
+  },
+  "emergency-age-bundle": {
+    "title": "Offlinekrypterat .zip.age-återställningspaket för närstående",
+    "body": "Förbered en karta över konton, försäkringar och kontakter krypterad med mottagarens publika age-nyckel — helt dekrypterbar offline utan serverberoende.",
+    "actionLabel": "Genomgång av age-återställning",
+    "keywords": [
+      "nödvalv",
+      "valv",
+      "age",
+      "återställning",
+      "närstående",
+      "offline"
+    ]
+  },
+  "emergency-no-secrets-rule": {
+    "title": "Håll lösenord, PIN-koder och kryptofraser borta från Nödvalv",
+    "body": "Spara aldrig privata age-nycklar, banklösenord eller 12/24-ords återställningsfraser här — skriv bara var de förvaras säkert.",
+    "actionLabel": "Gå till nödpaketet",
+    "keywords": [
+      "nödvalv",
+      "hemligheter",
+      "seed",
+      "lösenord",
+      "privat nyckel",
+      "säkerhet"
+    ]
+  },
+  "emergency-review-due-help": {
+    "title": "Dags för regelbunden genomgång av Nödvalv",
+    "body": "Det var ett tag sedan senaste kontrollen. Gå igenom institut, age-mottagare och kör en snabb dekrypteringsövning offline.",
+    "actionLabel": "Guide för offlinedekryptering",
+    "keywords": [
+      "genomgång",
+      "nödvalv",
+      "valv",
+      "övning",
+      "age"
+    ]
+  },
+  "data-health-fix-priority": {
+    "title": "Vad du bör åtgärda först i Datahälsa",
+    "body": "Börja med röda utdragsluckor, ingående saldon och importkonflikter — de påverkar saldon och skatterapporter direkt. Saknade marknadskurser grupperas separat längre ned så att de aldrig skymmer centrala huvudboksfel.",
+    "actionLabel": "Gå till problemlistan",
+    "keywords": [
+      "datahälsa",
+      "luckor",
+      "utdrag",
+      "ingående saldo",
+      "konflikter"
+    ]
+  },
+  "data-health-critical-signal": {
+    "title": "Kritiska dataproblem påverkar rapporternas fullständighet",
+    "body": "Följ direktlänken Åtgärda på varje kritisk punkt för att täppa till utdragsluckor eller stämma av saldon innan du litar på årsrapporter eller nettoförmögenhet.",
+    "actionLabel": "Granska viktigaste felen",
+    "keywords": [
+      "datahälsa",
+      "kritisk",
+      "fel",
+      "åtgärda"
+    ]
+  },
+  "ai-settings-byok-local": {
+    "title": "100 % frivillig AI: eget BYOK-moln eller lokal Ollama",
+    "body": "Tresorium stannar helt lokalt tills du väljer leverantör och ger samtycke per funktion. Moln-API-nycklar krypteras i arbetsytans valv och alla samtycken kan återkallas med ett klick.",
+    "actionLabel": "AI-installationsguide",
+    "keywords": [
+      "ai",
+      "inställningar",
+      "byok",
+      "ollama",
+      "samtycke",
+      "integritet"
+    ]
+  },
+  "ai-settings-local-unavailable-signal": {
+    "title": "Den lokala AI-motorn kan inte nås på servern",
+    "body": "Tresorium växlar aldrig tyst över till moln-API:er. Byt till en egen BYOK-molnleverantör eller be serveroperatören konfigurera den lokala Ollama-slutpunkten.",
+    "keywords": [
+      "ollama",
+      "lokal",
+      "otillgänglig",
+      "ai-inställningar"
+    ]
+  },
+  "assistant-proposals-workflow": {
+    "title": "Skrivskyddade verktyg, förslag i chatten & tillfälliga samtal",
+    "body": "Varje siffra kommer från deterministiska skrivskyddade verktyg i din aktiva vy. Chattmeddelanden finns enbart i webbläsarens minne, medan föreslagna transaktioner, budgetar, regler och sparmål väntar nedan på din granskning och bekräftelse med 1 klick.",
+    "actionLabel": "Gå till förslag",
+    "keywords": [
+      "assistent",
+      "treso",
+      "förslag",
+      "färdigheter",
+      "chatt",
+      "mcp"
+    ]
+  },
+  "assistant-disabled-mode-a-signal": {
+    "title": "Använd lokal Treso utan att slå på AI",
+    "body": "Öppna Treso-panelen när som helst för direkta utgifts- och budgetrapporter, snabbregistrering, lokala kvitton och kontextuella guider helt utan AI-anrop.",
+    "actionLabel": "AI-installationsguide",
+    "keywords": [
+      "assistent",
+      "lokal",
+      "utan ai",
+      "treso"
+    ]
+  },
+  "suggestions-vs-assistant-queue": {
+    "title": "Dokument- & AI-förslag mot Åtgärder & regler (Treso)",
+    "body": "Den här kön samlar valfria AI-utkast för kvitto-OCR, okategoriserade transaktioner och förhandsvisningar av PDF-utdrag — deterministiska regler körs alltid först. Åtgärdsförslag från chatt eller snabbkommandon finns i /assistant.",
+    "actionLabel": "Öppna Åtgärder & regler (Treso)",
+    "keywords": [
+      "förslag",
+      "utkast",
+      "ocr",
+      "kategorier",
+      "kö",
+      "godkännande"
+    ]
+  },
+  "suggestions-pending-signal": {
+    "title": "Väntande AI-utkast inväntar din granskning",
+    "body": "Redigera handlare, belopp eller kategori direkt på plats innan du godkänner. Ingenting ändras i huvudboken eller bland dokumenten förrän du klickar på Godkänn & spara.",
+    "actionLabel": "Granska utkast",
+    "keywords": [
+      "förslag",
+      "väntande",
+      "granska",
+      "godkänn"
+    ]
+  },
+  "export-restore-verify": {
+    "title": "Förhandsgranska alltid återställningsplanen innan du verkställer",
+    "body": "Välj din ZIP-säkerhetskopia och målomfång för att skapa en skrivskyddad förhandsvisning med SHA-256-kontrollsumma och postantal per tabell. Verkställning kräver ny lösenordsbekräftelse från Ägaren.",
+    "actionLabel": "Guide för säkerhetskopia & återställning",
+    "keywords": [
+      "export",
+      "återställning",
+      "förhandsgranskning",
+      "kontrollsumma",
+      "ny inloggning"
+    ]
+  },
+  "export-scope-warning-signal": {
+    "title": "Full säkerhetskopia exporterar alla åtkomliga omfång",
+    "body": "Även om din aktiva vy är filtrerad till Mitt eller Vårt inkluderar den portabla ZIP-exporten all data du har åtkomst till i arbetsytan.",
+    "actionLabel": "Guide för säkerhetskopia & återställning",
+    "keywords": [
+      "export",
+      "omfång",
+      "alla",
+      "säkerhetskopia",
+      "integritet"
+    ]
+  },
+  "onboarding-step-1-locale": {
+    "title": "Steg 1: Språk, land & basvaluta",
+    "body": "Välj arbetsytans språk, land (som styr aktiva landspaket), tidszon och basvaluta. Du kan alltid komma tillbaka hit senare.",
+    "keywords": [
+      "startguide",
+      "språk",
+      "land",
+      "valuta",
+      "tidszon"
+    ]
+  },
+  "onboarding-step-2-goals": {
+    "title": "Steg 2: Välj livsmål eller en lugn förinställning",
+    "body": "Börja gärna med Enkel eller Standard för ren navigering — du aktiverar bara de verktyg du faktiskt använder i dag.",
+    "keywords": [
+      "startguide",
+      "förinställning",
+      "mål",
+      "enkel",
+      "standard"
+    ]
+  },
+  "onboarding-step-3-modules": {
+    "title": "Steg 3: Slå på och av valfria moduler tryggt",
+    "body": "Att aktivera en modul lägger till dess vy och kort; att stänga av den döljer vyn prydligt utan att någonsin radera din historik.",
+    "keywords": [
+      "startguide",
+      "moduler",
+      "inställning",
+      "aktivera",
+      "inaktivera"
+    ]
+  },
+  "onboarding-step-4-appearance": {
+    "title": "Steg 4: Tema, layout & valfritt regelpaket",
+    "body": "Förhandsgranska ljust eller mörkt färgläge samt sidomeny mot toppmeny live innan du sparar. Du kan också lägga till ett startpaket med kategoriregler för snabbare sortering från dag ett.",
+    "keywords": [
+      "startguide",
+      "tema",
+      "utseende",
+      "layout",
+      "regelpaket"
+    ]
+  }
+}

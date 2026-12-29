@@ -1,0 +1,320 @@
+{
+  "capture": {
+    "title": "Kameraskanning & säker dokumentinläsning",
+    "subtitle": "Fotografera ett kvitto eller ladda upp JPEG, PNG, WebP eller PDF (max 20 MiB). Bilder roteras automatiskt och kodas om till WebP samtidigt som EXIF-, GPS- och kamerametadata rensas.",
+    "badgeExifStrip": "EXIF & GPS rensade",
+    "badgeMaxSize": "Max 20 MiB · 30 MP",
+    "disabledTitle": "Modulen Kvitton & fakturor är inaktiverad",
+    "disabledDescription": "Aktivera modulen Kvitton & fakturor under Konfigurera arbetsyta för att fotografera eller ladda upp kvitton och fakturor.",
+    "enableModuleAction": "Öppna arbetsytans inställningar",
+    "privacyWarning": {
+      "title": "Granska känslig data före uppladdning (ingen automatisk OCR eller AI)",
+      "body": "Utan OCR kan Tresorium inte garantera att kortnummer (PAN), CVV/CVC eller annan känslig text i bildpixlar eller skannade PDF-filer upptäcks. Maskera känsliga områden nedan eller kasta filen innan du laddar upp.",
+      "noAutoAi": "AI aktiveras aldrig automatiskt för skanning eller granskning av dokument utan ditt uttryckliga samtycke."
+    },
+    "stage": {
+      "title": "Fotografera eller välj fil",
+      "description": "Enbilds-JPEG, PNG, WebP eller obetrodd PDF-bilaga. SVG, animerad WebP/APNG och förfalskade filändelser blockeras.",
+      "emptyTitle": "Ingen fil vald",
+      "emptyHint": "Använd bakre kameran eller välj en JPEG-, PNG-, WebP- eller PDF-fil upp till 20 MiB. Rita svarta maskeringsrutor över känsliga fält på bilder före uppladdning.",
+      "ephemeralMemoryNote": "Förhandsvisningar finns strikt i tillfälligt RAM-minne och rensas omedelbart vid avfärdning, uppladdning, stängning, byte av arbetsyta, utloggning eller offlineläge."
+    },
+    "actions": {
+      "takePhoto": "Ta foto",
+      "chooseFile": "Välj fil",
+      "discard": "Kasta fil",
+      "verifyAndUpload": "Sanera & verifiera fil",
+      "verifying": "Sanerar…",
+      "verifyAndUploadPrivate": "Ladda upp som Privat",
+      "verifyAndUploadShared": "Ladda upp som Delad"
+    },
+    "redaction": {
+      "hint": "Dra över bilden nedan för att permanent täcka kortnummer, adresser eller personuppgifter med svarta rutor före uppladdning.",
+      "canvasAria": "Maskeringsyta för bild före uppladdning",
+      "countBadge": "{{count}} maskering(ar)",
+      "undo": "Ångra",
+      "clear": "Rensa"
+    },
+    "pdf": {
+      "untrustedNotice": "Obetrodd bilaga endast för nedladdning: Tresorium renderar aldrig PDF-filer direkt i webbläsaren, kör aldrig PDF-skript och tolkar aldrig PDF-filer som kontoutdrag. Kasta filen om den innehåller känsliga kortnummer."
+    },
+    "metadata": {
+      "title": "Dokumentuppgifter",
+      "description": "Välj dokumenttyp samt valfri faktura- eller räkningsmetadata. Korthemligheter blockeras strikt.",
+      "docTypeLabel": "Dokumenttyp",
+      "scopeLabel": "Omfång",
+      "notesLabel": "Anteckningar (valfritt)",
+      "notesPlaceholder": "Kort beskrivning (ange aldrig fullständiga kortnummer eller CVV)"
+    },
+    "docTypes": {
+      "receipt": "Kvitto (hushåll)",
+      "invoice": "Faktura (B2B / VAT)",
+      "bill": "Räkning / Driftkostnad"
+    },
+    "scopes": {
+      "shared": "Delat (hushåll)",
+      "private": "Privat (mitt)",
+      "privateHint": "Synlig bara för dig",
+      "sharedHint": "Synlig för hushållet"
+    },
+    "b2b": {
+      "heading": "Valfria B2B- / VAT-fält",
+      "hint": "Lagras i nullbara kolumner; lämnas tomma för hushållskvitton.",
+      "taxIdLabel": "Motpartens moms-/skatte-ID (NIP / VAT)",
+      "taxIdPlaceholder": "t.ex. SE556000123401",
+      "netLabel": "Nettobelopp ({{currency}})",
+      "vatLabel": "VAT-belopp ({{currency}})",
+      "vatRateLabel": "VAT-sats (%)"
+    },
+    "result": {
+      "title": "Dokumentet sanerades och verifierades",
+      "mime": "Utdata-MIME",
+      "size": "Sanerad storlek",
+      "dimensions": "Roterade dimensioner",
+      "exif": "Metadata",
+      "exifStrippedYes": "EXIF / GPS / ICC rensade",
+      "pdfUntrusted": "Obetrodd PDF (endast nedladdning)",
+      "sha256": "SHA-256",
+      "memoryCleared": "Originalförhandsvisningen och filbufferten har raderats ur webbläsarens minne.",
+      "openDetails": "Öppna kvittodetaljer"
+    },
+    "errors": {
+      "noFile": "Välj eller fotografera en fil först.",
+      "empty": "Den valda filen är tom.",
+      "tooLarge": "Filen överskrider maxstorleken på 20 MiB.",
+      "unsupportedType": "Filtypen stöds inte. Endast enbilds-JPEG, PNG, WebP och PDF tillåts (SVG och GIF blockeras).",
+      "spoofedType": "Filändelsen eller MIME-typen stämmer inte överens med den faktiska binära filsignaturen.",
+      "animatedNotAllowed": "Animerade PNG (APNG) och animerade WebP-bilder tillåts inte. Ladda upp en enbildsfil.",
+      "pixelLimitExceeded": "Bilden överskrider säkerhetsgränsen på 30 megapixlar (30 MP).",
+      "decodeTimeout": "Bildavkodningen överskred säkerhetstidsgränsen.",
+      "decodeFailed": "Bilden kunde inte avkodas säkert och kan vara skadad.",
+      "invalidPdf": "PDF-filen verkar vara felformaterad eller avklippt.",
+      "cardSecretForbidden": "Fullständiga kortnummer (PAN), CVV/CVC och PIN är strikt förbjudna i filnamn, moms-ID och anteckningar.",
+      "invalidB2bAmount": "Ange ett giltigt belopp enligt valutans precision.",
+      "invalidVatRate": "Ange en giltig VAT-sats mellan 0 och 100 % (högst 2 decimaler).",
+      "moduleDisabled": "Aktivera modulen Kvitton & fakturor under Konfigurera arbetsyta först.",
+      "forbidden": "Din roll eller token saknar behörighet att ladda upp kvitton (write:receipts krävs).",
+      "generic": "Dokumentverifieringen misslyckades. Försök igen."
+    },
+    "privacyShortNote": "Bearbetas lokalt på din server; EXIF/GPS-metadata tas bort."
+  },
+  "receipt": {
+    "untitled": "Namnlöst dokument",
+    "subtitle": "Matcha detta kvitto eller denna faktura mot bokförda transaktioner, redigera N:M-kopplingsallokeringar och dela upp kategoriserade rader utan att belasta kontosaldon igen.",
+    "backToCapture": "Tillbaka till skanning",
+    "readOnlyBadge": "Skrivskyddad",
+    "moduleDisabledReadonly": "Modulen Kvitton & fakturor är för närvarande inaktiverad. Du kan granska och ladda ned befintliga dokument, men redigering är låst.",
+    "errorTitle": "Det gick inte att läsa in dokumentet",
+    "errorDescription": "Dokumentet kan ha tagits bort eller tillhöra ett omfång du inte har åtkomst till.",
+    "actions": {
+      "download": "Ladda ned verifierad fil",
+      "downloading": "Verifierar & laddar ned…",
+      "saveMetadata": "Spara metadata",
+      "runAiOcr": "Kör AI OCR-utkast",
+      "runningAiOcr": "Skapar AI-utkast…",
+      "viewSuggestions": "AI-förslag",
+      "openAiSettings": "Öppna AI & samtycke"
+    },
+    "metadata": {
+      "title": "Metadata & garantier",
+      "description": "Redigera handlare, datum, totalsumma, garantier och anteckningar. Fulltextindexet uppdateras direkt vid sparning.",
+      "vendorLabel": "Handlare / Leverantör",
+      "vendorPlaceholder": "t.ex. Matbutik, Elektronikbutik",
+      "dateLabel": "Dokumentdatum",
+      "totalLabel": "Dokumentets totalbelopp",
+      "currencyLabel": "Valuta",
+      "warrantyHeading": "Garanti- och reklamationsdatum",
+      "warrantyUntilLabel": "Tillverkargaranti t.o.m.",
+      "statutoryWarrantyLabel": "Lagstadgad reklamationsrätt t.o.m."
+    },
+    "matching": {
+      "title": "Transaktionsmatchning & kopplingar",
+      "description": "Kandidater matchar exakt belopp och valuta rangordnade efter datumavstånd. Ingenting kopplas förrän du uttryckligen bekräftar.",
+      "suggestionsHeading": "Rankade matchningskandidater",
+      "noAutoLinkBadge": "Ingen autokoppling",
+      "noCandidates": "Inga matchande bokförda transaktioner hittades inom ±7 dagar för detta belopp och denna valuta.",
+      "unnamedTx": "Namnlös transaktion",
+      "sameDay": "Exakt dag",
+      "dayDistance": "±{{days}} d",
+      "remainingHint": "Oallokerat: {{amount}}",
+      "confirmLink": "Bekräfta koppling",
+      "linkedBadge": "Kopplad",
+      "createNewTx": "Ny transaktion"
+    },
+    "createTx": {
+      "title": "Skapa & koppla ny utgiftstransaktion",
+      "expenseAmountLabel": "Utgiftsbelopp",
+      "submit": "Bokför & koppla transaktion"
+    },
+    "links": {
+      "heading": "Kopplade transaktioner (N:M-allokerade)",
+      "allocatedTotal": "Allokerat: {{amount}}",
+      "empty": "Inga transaktioner kopplade ännu. Bekräfta ett rankat förslag, välj en befintlig transaktion eller skapa en ny.",
+      "allocatedLabel": "Allokerat belopp",
+      "remove": "Ta bort koppling",
+      "addExistingLabel": "Välj transaktion i samma omfång",
+      "addExistingPlaceholder": "Välj transaktion att koppla…",
+      "addButton": "Lägg till koppling",
+      "saveAtomic": "Spara kopplingar atomiskt",
+      "noRedebitNote": "Redigering eller ersättning av kopplingar körs i en enda atomisk databastransaktion och ändrar aldrig kontosaldon."
+    },
+    "items": {
+      "title": "Manuella kvittorader & uppdelningar",
+      "description": "Ange varor, rabatter och kategorier manuellt. Hela nettosumman valideras strikt innan uppdelningar tillämpas på den kopplade transaktionen.",
+      "netSumBadge": "Rader netto: {{amount}}",
+      "balancedBadge": "Exakt matchning",
+      "mismatchBadge": "Avvikelse: {{delta}}",
+      "empty": "Inga kvittorader ännu. Lägg till rader nedan för att spåra specificerade köp, rabatter och kategoriuppdelningar.",
+      "colLabel": "Radbeskrivning",
+      "labelPlaceholder": "t.ex. Ekologiskt bröd",
+      "colQty": "Antal",
+      "colGross": "Brutto",
+      "colDiscount": "Rabatt",
+      "notesPlaceholder": "Valfri radanteckning",
+      "removeRow": "Ta bort rad",
+      "addRow": "Lägg till rad",
+      "saveItems": "Spara rader",
+      "applySplits": "Tillämpa rader på transaktionens uppdelning",
+      "splitInvariantNote": "Att tillämpa kvittorader uppdaterar transaktionens kategoriuppdelningar via M1-11 split() utan att debitera om eller ändra kontosaldon.",
+      "moreFields": "Rabatt / tillgång / anteckningar",
+      "hideMoreFields": "Dölj extra fält"
+    },
+    "toasts": {
+      "metadataSaved": "Dokumentmetadata och sökindex sparades.",
+      "linksSaved": "Transaktionskopplingarna uppdaterades atomiskt.",
+      "transactionCreated": "Ny transaktion bokfördes och kopplades.",
+      "itemsSaved": "Kvittoraderna sparades.",
+      "splitsApplied": "Tillämpade {{count}} delrad(er) på den kopplade transaktionen.",
+      "aiDraftCreated": "AI OCR-utkast skapades — granska och godkänn det under AI-förslag innan några ändringar sparas."
+    },
+    "errors": {
+      "itemsSumMismatch": "Summan av kvittoraderna matchar inte dokumentets eller den kopplade transaktionens totalbelopp (422).",
+      "itemsEmpty": "Lägg till minst en kvittorad innan du tillämpar uppdelningar.",
+      "notLinked": "Koppla detta dokument till en bokförd transaktion innan du tillämpar uppdelningar.",
+      "multipleLinks": "Dokumentet är kopplat till flera transaktioner; använd en 1:1-helkoppling innan du tillämpar kvittoradsuppdelningar.",
+      "categoryRequired": "Tilldela en kategori till varje kvittorad innan du tillämpar uppdelningar.",
+      "exceedsTransaction": "Allokerade kopplingar skulle överskrida transaktionens totalbelopp.",
+      "exceedsDocument": "Allokerade kopplingar skulle överskrida dokumentets totalbelopp.",
+      "scopeMismatch": "Dokument, konto, kategori och transaktion måste tillhöra exakt samma omfång.",
+      "currencyMismatch": "Dokumentets valuta måste matcha den kopplade transaktionens eller kontots valuta.",
+      "transferForbidden": "Interna överföringstransaktioner kan inte kopplas till kvitton eller fakturor.",
+      "cardSecretForbidden": "Fullständiga kortnummer (PAN), CVV/CVC och PIN är strikt förbjudna.",
+      "moduleDisabled": "Aktivera modulen Kvitton & fakturor under Konfigurera arbetsyta för att göra ändringar.",
+      "accountRequired": "Välj ett aktivt konto i detta dokuments omfång.",
+      "itemLabelRequired": "Varje kvittorad måste ha en icke-tom beskrivning.",
+      "invalidAmount": "Ange ett giltigt decimalbelopp enligt valutans precision.",
+      "downloadFailed": "Det gick inte att verifiera och ladda ned det krypterade dokumentet.",
+      "forbidden": "Din roll i arbetsytan tillåter inte ändring av kvitton.",
+      "aiConsentRequired": "AI-kvitto-OCR är inaktiverat. Aktivera samtycke för kvitto-OCR och en leverantör under AI & samtycke först.",
+      "aiLocalUnavailable": "Den lokala AI-motorn är otillgänglig eller inkompatibel med strikt Responses OCR.",
+      "aiExtractionInvalid": "AI-svaret klarade inte strikt schema- eller säkerhetsvalidering. Inga ändringar sparades.",
+      "itemInBasketError": "Den här kvittoraden används i din personliga inflationskorg. Ta bort den ur korgen innan du raderar raden.",
+      "resourceInUse": "Den här kvittoraden används just nu och kan inte tas bort.",
+      "generic": "Åtgärden misslyckades. Kontrollera dina uppgifter och försök igen."
+    },
+    "unsavedBadge": "Osparade ändringar",
+    "backToArchive": "Tillbaka till Arkiv",
+    "tabs": {
+      "summary": "Översikt & länkar",
+      "items": "Rader ({{count}})",
+      "metadata": "Metadata & garanti"
+    },
+    "summaryKpi": {
+      "total": "Dokumenttotal",
+      "date": "Utfärdandedatum",
+      "links": "Kopplade transaktioner",
+      "items": "Artiklar",
+      "unset": "Ej angivet",
+      "itemsSum": "Summa av rader:"
+    },
+    "dirtyNavDialog": {
+      "title": "Kassera osparade ändringar?",
+      "description": "Du har osparade ändringar i det här dokumentet. Om du lämnar sidan nu går de förlorade.",
+      "stay": "Stanna på sidan",
+      "discard": "Kassera och lämna"
+    }
+  },
+  "archive": {
+    "title": "Dokumentarkiv & garantier",
+    "subtitle": "Fulltextsökning över synliga handlare, kvittorader, anteckningar och moms-ID. Privata dokument och antal exponeras aldrig mellan medlemmar.",
+    "readOnlyBadge": "Skrivskyddad",
+    "moduleDisabledReadonly": "Modulen Kvitton & fakturor är för närvarande inaktiverad. Du kan fortfarande söka, granska och ladda ned befintliga dokument, medan aviseringsåtgärder är låsta.",
+    "enableModuleAction": "Öppna arbetsytans inställningar",
+    "errorTitle": "Det gick inte att läsa in dokumentarkivet",
+    "errorDescription": "Servern returnerade inte dina arkivresultat. Försök igen.",
+    "actions": {
+      "captureNew": "Skanna eller ladda upp",
+      "openDocument": "Öppna detaljer",
+      "download": "Ladda ned"
+    },
+    "alerts": {
+      "title": "Påminnelser om garanti & reklamationsrätt",
+      "description": "Automatiska 30-dagars- och 7-dagarspåminnelser för tillverkargaranti och lagstadgad reklamationsrätt. Varje länk öppnar den behöriga dokumentvyn.",
+      "checkNow": "Kontrollera garantivarningar",
+      "showAcknowledged": "Visa kvitterade",
+      "hideAcknowledged": "Dölj kvitterade",
+      "loading": "Läser in garantivarningar…",
+      "empty": "Inga aktiva 30-dagars- eller 7-dagarsgarantipåminnelser i den här vyn.",
+      "windowBadge": "{{days}} d fönster",
+      "acknowledgedBadge": "Kvitterad",
+      "acknowledge": "Kvittera",
+      "acknowledgedToast": "Garantipåminnelsen kvitterades.",
+      "evaluatedToast": "Garantipåminnelserna uppdaterades ({{count}} nya).",
+      "compactEmptyTitle": "Inga kommande garantipåminnelser",
+      "expandToggle": "Visa detaljer",
+      "collapseToggle": "Dölj"
+    },
+    "warranty": {
+      "kind": {
+        "warranty": "Garanti",
+        "statutory": "Lagstadgad garanti"
+      },
+      "today": "Går ut idag",
+      "inDays": "Om {{count}} d",
+      "expiredDaysAgo": "Utgick för {{count}} d sedan",
+      "warrantyDateBadge": "Garanti {{date}} ({{remaining}})",
+      "statutoryDateBadge": "Lagstadgad {{date}} ({{remaining}})"
+    },
+    "search": {
+      "title": "Sök i arkivet",
+      "description": "Sök bland handlarnamn, manuella kvittorader, anteckningar, filnamn och moms-ID strikt inom din aktiva omfångsvy.",
+      "label": "Sök dokument",
+      "placeholder": "Sök handlare, vara, anteckning eller moms-ID…",
+      "submit": "Sök",
+      "clear": "Rensa"
+    },
+    "filters": {
+      "docTypeLabel": "Dokumenttyp",
+      "docTypeAll": "Alla typer",
+      "warrantyLabel": "Garantistatus",
+      "warrantyAll": "Alla garantistatusar",
+      "warrantyActive": "Aktiv ({{count}})",
+      "warrantyExpiring30": "Går ut inom 30 d ({{count}})",
+      "warrantyExpiring7": "Går ut inom 7 d ({{count}})",
+      "warrantyExpired": "Utgången ({{count}})",
+      "fromLabel": "Dokumentdatum från",
+      "toLabel": "Dokumentdatum till",
+      "reset": "Återställ filter"
+    },
+    "results": {
+      "heading": "Dokument ({{count}})",
+      "queryActive": "Matchar \"{{query}}\"",
+      "emptyTitle": "Inga dokument i den här vyn ännu",
+      "emptyDescription": "Fotografera eller ladda upp ett kvitto, en faktura eller en räkning för att börja bygga ditt sökbara krypterade arkiv.",
+      "noMatchTitle": "Inga matchande dokument",
+      "noMatchDescription": "Justera dina sökord, dokumenttyp, garantifilter eller datumintervall.",
+      "dateLabel": "Datum: {{date}}",
+      "taxIdLabel": "Moms-ID: {{taxId}}",
+      "itemsCount": "{{count}} kvittorad(er)",
+      "activeAlertsBadge": "{{count}} varning(ar)",
+      "limitNotice": "Visar de första {{shown}} av {{total}} dokument. Förfina sökning eller datumfilter."
+    },
+    "errors": {
+      "invalidDateRange": "Slutdatum måste vara samma dag eller efter startdatum.",
+      "moduleDisabled": "Aktivera Kvitton & fakturor under Konfigurera arbetsyta för att uppdatera garantivarningar.",
+      "forbidden": "Din roll i arbetsytan tillåter inte uppdatering av garantivarningar.",
+      "downloadFailed": "Det gick inte att verifiera och ladda ned det krypterade dokumentet.",
+      "generic": "Arkivåtgärden misslyckades. Försök igen."
+    }
+  }
+}

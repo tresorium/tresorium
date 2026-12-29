@@ -1,0 +1,60 @@
+{
+  "title": "Roboczy raport PIT-38 (Polska)",
+  "badge": "Polska (PL) · Wyłącznie roboczy szkic",
+  "summary": "Sprawdź krok po kroku, jak Tresorium paruje zamknięte pozycje metodą FIFO, przelicza waluty po kursie NBP z dnia D-1 i oznacza potencjalne luki przed Twoim oficjalnym rozliczeniem.",
+  "steps": {
+    "year_rules": {
+      "title": "Wybierz rok podatkowy i sprawdź zestaw reguł",
+      "body": "Upewnij się, że rok raportu zgadza się z rokiem zastosowanego zestawu reguł podatkowych. Jeśli widzisz ostrzeżenie o rozbieżności reguł, potraktuj wyliczenie wyłącznie jako orientacyjne."
+    },
+    "lots_fifo": {
+      "title": "Zweryfikuj zamknięte pozycje i koszty FIFO",
+      "body": "Tresorium dopasowuje sprzedaż do najstarszych partii zakupu (FIFO) i przelicza przychód oraz koszt na PLN według średniego kursu NBP z ostatniego dnia roboczego przed transakcją (D-1)."
+    },
+    "dividends_wht": {
+      "title": "Sprawdź dywidendy i podatek u źródła (WHT)",
+      "body": "Upewnij się, że każda dywidenda zagraniczna ma wpisaną kwotę brutto oraz pobrany podatek WHT w walucie wypłaty, aby prawidłowo wykazać różnicę do 19%."
+    },
+    "exclusions": {
+      "title": "Potwierdź wyłączenia IKE, IKZE, PPK i OIPE",
+      "body": "Konta emerytalne oznaczone jako zwolnione z podatku Belki są automatycznie pomijane w PIT-38. Sprawdź przypisanie portfeli, aby nic nie trafiło do złej grupy."
+    },
+    "reconcile": {
+      "title": "Porównaj zestawienie z PIT-8C i raportem brokera",
+      "body": "Zawsze uzgodnij kwoty robocze z oficjalnym PIT-8C lub rocznym zestawieniem brokera przed wpisaniem liczb w Twój e-PIT."
+    }
+  },
+  "copyBoxes": {
+    "pit38_checklist": {
+      "label": "Checklista kontrolna przed e-PIT",
+      "content": "1. Rok podatkowy zgodny z regułami raportu\n2. Wszystkie transakcje zakupu i sprzedaży zaksięgowane bez luk\n3. Kompletne kursy NBP D-1 dla walut obcych\n4. Dywidendy z wpisanym podatkiem WHT\n5. Uzgodnienie z PIT-8C / raportem brokera"
+    }
+  },
+  "conditionalWarnings": {
+    "draft_only": {
+      "title": "To jest wyłącznie roboczy raport pomocniczy",
+      "body": "Tresorium przygotowuje robocze wyliczenie pomocnicze, a nie oficjalne zeznanie ani poradę podatkową. Zawsze zweryfikuj dane z PIT-8C lub doradcą przed złożeniem w urzędzie skarbowym."
+    },
+    "rules_mismatch": {
+      "title": "Rozbieżność roku reguł podatkowych",
+      "body": "Wybrany rok nie odpowiada pełnemu zestawowi zaimplementowanych reguł dla tego roku — sprawdź ręcznie progi i stawki przed użyciem kwot."
+    },
+    "incomplete": {
+      "title": "Raport ma braki danych lub kursów NBP",
+      "body": "Wykryto brakujące kursy walut lub niedopasowane partie zakupu. Uzupełnij brakujące transakcje w Inwestycjach albo odśwież darmowe kursy NBP."
+    }
+  },
+  "caveat": "Raport PIT-38 dotyczy wyłącznie rezydencji podatkowej PL i opiera się na kompletności wpisanych transakcji portfelowych.",
+  "primaryCtaLabel": "Przejdź do statusu raportu PIT-38",
+  "keywords": [
+    "pit-38",
+    "pit38",
+    "podatek",
+    "belka",
+    "fifo",
+    "nbp",
+    "dywidendy",
+    "wht",
+    "pit-8c"
+  ]
+}

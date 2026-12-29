@@ -1,0 +1,51 @@
+{
+  "title": "Family Allowances & Kids' Jars",
+  "badge": "Guardian-managed · No child accounts",
+  "summary": "Set up recurring allowances, percentage jar splits (spend, save, give), and a transparent ledger without creating login accounts for children.",
+  "steps": {
+    "create_program": {
+      "title": "Create an allowance program",
+      "body": "Enter the child's name, currency, and scope. Guardians manage the ledger together in one calm view."
+    },
+    "cadence_amount": {
+      "title": "Set cadence and recurring amount",
+      "body": "Pick weekly or monthly payouts and a consistent base amount to make budgeting predictable."
+    },
+    "jar_split": {
+      "title": "Configure jar percentages (total 100%)",
+      "body": "Split each payout across jars such as spending, savings goal, and sharing. Jar percentages must total exactly 100%."
+    },
+    "record_entry": {
+      "title": "Record payouts, spending, or transfers",
+      "body": "Every payout, purchase, or jar transfer is logged in the History tab with a clear audit trail."
+    },
+    "guardians": {
+      "title": "Review guardian permissions",
+      "body": "Open the Guardians tab to verify which household members can post entries versus view only."
+    }
+  },
+  "copyBoxes": {
+    "jar_split_template": {
+      "label": "Classic 3-jar split (60 / 30 / 10)",
+      "hint": "A simple starting split — adjust proportions to match your child's age.",
+      "content": "Spend jar: 60%\nSave / big goal: 30%\nGive / gifts: 10%"
+    }
+  },
+  "conditionalWarnings": {
+    "guardian_managed_only": {
+      "title": "Managed solely by guardians",
+      "body": "Children do not get separate login credentials or access to adult accounts — review jars together on a guardian's device."
+    }
+  },
+  "caveat": "Allowance jars act as a dedicated family ledger and never alter your real bank account balances unless you record a separate transaction.",
+  "primaryCtaLabel": "Jump to allowance jars",
+  "keywords": [
+    "allowances",
+    "jars",
+    "kids",
+    "family",
+    "guardians",
+    "history",
+    "split"
+  ]
+}

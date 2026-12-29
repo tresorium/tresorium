@@ -1,0 +1,978 @@
+{
+  "aiSettings": {
+    "title": "AI通信・任意同意設定",
+    "subtitle": "AIは初期状態でオフです。3つのステップで独自のAPIキーまたはローカルOllamaを接続し、許可する機能を選ぶか、ワンクリックですべてオフにできます。",
+    "errorTitle": "AI設定を読み込めませんでした",
+    "errorDescription": "サーバーから個人のAI同意設定を取得できませんでした。もう一度お試しください。",
+    "viewerReadOnlyBadge": "読み取り専用閲覧者",
+    "viewerReadOnlyNotice": "現在のワークスペース権限は読み取り専用です。閲覧者はAIプライバシー開示を確認できますが、AI通信の有効化やAPIキーの保存はできません。",
+    "status": {
+      "disabled": "無効 · 外部通信ゼロ",
+      "cloudByok": "クラウドBYOK 有効",
+      "localOperator": "ローカル運用エンジン 有効"
+    },
+    "disclosure": {
+      "recipientTitle": "データ送信先 / ホスト",
+      "recipientNone": "なし（AI無効）",
+      "recipientRemoteHint": "このプロバイダーのみへの暗号化された直接HTTPS接続。",
+      "recipientLocalHint": "サーバー運用者によって厳格に設定されます。クラウドBYOKキーがローカルエンジンへ送信されることはありません。",
+      "recipientDisabledHint": "無効中はDNS参照も外部AIリクエストも一切発生しません。",
+      "transmissionTitle": "送信範囲",
+      "activePurposesCount": "4用途中 {{count}}件に同意済み",
+      "transmissionZeroByDefault": "通信モードと下の各タスク個別同意の両方が明示的に有効化されない限り、Tresoriumから外部へデータが送信されることはありません。",
+      "costTitle": "プロバイダー料金ポリシー",
+      "costCloudByok": "クラウドBYOKはご自身のAPIキーを使用し、選択したAIプロバイダーのトークン単価に従って直接課金されます。",
+      "costLocalOperator": "ローカル運用エンジンはサーバー運用者が構成したインフラ上で動作し、クラウドプロバイダーのAPI課金は発生しません。",
+      "previewDraftLabel": "下書きプレビュー（未保存）",
+      "savedActiveLabel": "保存済みの有効設定",
+      "currentlySavedSummary": "現在の保存設定：{{status}} · ホスト：{{host}} · 同意数：{{count}}"
+    },
+    "consents": {
+      "heading": "用途別の任意同意",
+      "description": "すべての用途は初期設定でオフになっており、ご自身の個人ユーザーアカウントに厳格に限定されます。明示的に利用したいタスクのみ有効にしてください。",
+      "lastUpdated": "同意設定の最終更新日時: {{date}}",
+      "receiptOcr": {
+        "title": "レシート・請求書OCR下書き",
+        "scope": "選択したサニタイズ済みレシートまたは請求書ファイルのみを送信し、確認用の店舗名・日付・合計・明細行の下書きを抽出します。"
+      },
+      "categorySuggestions": {
+        "title": "カテゴリ提案",
+        "scope": "カテゴリ下書きを提案するため、サニタイズ済みの支払先・件名・金額とカテゴリ一覧のみを送信します。カード番号や認証情報は一切送信されません。"
+      },
+      "bankPdfPreview": {
+        "title": "銀行PDF明細プレビュー",
+        "scope": "手動インポート前に編集可能なプレビュー下書きを作成するため、選択したPDF明細ファイルの全体を送信します。"
+      },
+      "assistant": {
+        "title": "ファイナンスAIアシスタント",
+        "scope": "質問への回答や有効期限付きの下書き提案を作成するために必要な、明示的なプロンプトと最小限のスコープ内指標のみを送信します。"
+      }
+    },
+    "provider": {
+      "heading": "プロバイダー・BYOKキー保管庫",
+      "description": "外部AI通信ゼロ、ご自身のHTTPS BYOKプロバイダー、または運用者設定のローカルエンジンから選択できます。",
+      "modeLabel": "通信モード",
+      "modes": {
+        "disabled": "無効 — 外部AI通信ゼロ",
+        "cloudByok": "クラウドBYOK — ご自身のHTTPSプロバイダーとAPIキー",
+        "localOperatorAvailable": "ローカル運用エンジン ({{host}})",
+        "localOperatorUnavailable": "ローカル運用エンジン（サーバー運用者により未設定）"
+      },
+      "localOperatorNotice": "ローカルAIエンジンの接続先はサーバー運用者によって厳格に設定され（TRESORIUM_LOCAL_AI_ORIGIN）、エンドユーザーが任意指定することはできません。",
+      "cloudProviderLabel": "クラウドプロバイダー形式",
+      "cloudProviders": {
+        "openai": "OpenAI (https://api.openai.com/v1)",
+        "openaiCompatible": "OpenAI互換 HTTPSホスト"
+      },
+      "modelLabel": "リモートモデル名",
+      "modelPlaceholder": "例：gpt-4.1-mini",
+      "baseUrlLabel": "リモートHTTPSベースURL",
+      "baseUrlHint": "HTTPSのみ、ポート443の公開DNSホスト名限定。生IPアドレス、URL内の認証情報、リダイレクトは不可。",
+      "apiKeyLabel": "APIキー",
+      "apiKeyStored": "キー暗号化保管済み ({{hint}})",
+      "apiKeyNotSet": "キー未設定",
+      "apiKeyPlaceholder": "プロバイダーのAPIキーを貼り付け…",
+      "apiKeyReplacePlaceholder": "暗号化保管中のキーを入れ替えるには新しいキーを入力…",
+      "removeKey": "キーを削除",
+      "removingKey": "削除中…",
+      "apiKeySecurityHint": "キーは個人スコープDEKのもとAES-256-GCMで暗号化され、API応答やエクスポートに含まれることはなく、保存直後にブラウザメモリから消去されます。",
+      "localConfiguredTitle": "運用者ローカルエンジン準備完了: {{host}}",
+      "localUnconfiguredTitle": "ローカル運用エンジンは未設定です",
+      "localNoCloudKeyHint": "ローカル運用エンジン呼び出し時、TresoriumはすべてのクラウドAuthorizationヘッダーを削除します。",
+      "localModelLabel": "ローカルモデル名",
+      "localModelPlaceholder": "例：llama3.2-vision"
+    },
+    "actions": {
+      "save": "AI設定を保存",
+      "discardDraft": "変更を破棄"
+    },
+    "revoke": {
+      "heading": "すべてのAI同意を取り消す",
+      "description": "ワンクリックで4つすべてのAI用途を即時オフにし、AI通信を無効化します。",
+      "wipeKeyLabel": "保管中のBYOK APIキーも完全に削除する",
+      "guarantee": "即座に適用され、取り消し後は外部AIリクエストが一切許可されません。",
+      "button": "すべてのAI同意を取り消す",
+      "revoking": "取り消し中…"
+    },
+    "notices": {
+      "saved": "AI設定と個人同意設定を保存しました。",
+      "keyRemoved": "暗号化保管されていたBYOK APIキーを完全に削除しました。",
+      "consentRevoked": "すべてのAI同意を取り消し、AI通信を無効化しました。"
+    },
+    "errors": {
+      "urlForbidden": "リモートベースURLは認証情報・IPリテラル・ローカルアドレスを含まない、ポート443の有効な公開HTTPSホスト名である必要があります。",
+      "localUnconfigured": "このインスタンスではサーバー運用者によるローカルAIエンジンが構成されていません。",
+      "cardSecretForbidden": "設定項目にカード番号（PAN）、CVV/CVC、PINを入力することは厳禁です。",
+      "revisionConflict": "別タブで設定が変更されました。再読み込みして再度お試しください。",
+      "forbidden": "現在のワークスペース権限ではAI設定を変更できません。",
+      "keyTooShort": "BYOK APIキーは8文字以上である必要があります。",
+      "generic": "AI設定を更新できませんでした。もう一度お試しください。",
+      "keyRotationRequired": "別のAIプロバイダーやサーバーへ切り替えるには、同じ保存操作で新しいAPIキーを入力する必要があります。",
+      "capabilityUnsupported": "選択中のプロバイダーまたは接続形式はこの文書形式（PDF銀行明細全体など）に対応していません。"
+    },
+    "steps": {
+      "step1Title": "ステップ 1 · AIプロバイダーを選択",
+      "step1Desc": "TresoriumはAIなしでも完全に動作します。独自のキーでクラウドを使うか、ローカルOllama、またはオフのままにできます。",
+      "step2Title": "ステップ 2 · キー、モデル、接続設定",
+      "step2Desc": "APIキーを入力してモデルを選択します。キーは安全に保管され、二度と画面に表示されません。",
+      "step3Title": "ステップ 3 · AIに任せる作業を選択",
+      "step3Desc": "各作業に個別の同意が必要です。AIは常に確認用の下書きのみを作成します。",
+      "step2LocalTitle": "2. ローカルエンジン状態（クラウドキー不要）",
+      "step2LocalDesc": "このモードは管理者が構成したローカルエンジンを使用するため外部APIキーは不要です。"
+    },
+    "cards": {
+      "disabledTitle": "AIオフ",
+      "disabledDesc": "外部通信ゼロ。AIを使わずに利用します。",
+      "anthropicTitle": "Anthropic Claude",
+      "anthropicDesc": "高度な家計分析、レシートOCR、完全なPDF明細プレビューに対応。",
+      "openaiTitle": "OpenAI ChatGPT",
+      "openaiDesc": "高速アシスタント、レシート読み取り、PDF銀行明細プレビュー。",
+      "geminiTitle": "Google Gemini",
+      "geminiDesc": "レシートOCRとネイティブPDF対応の高速・低コストモデル。",
+      "openaiCompatibleTitle": "OpenRouter / カスタムサーバー",
+      "openaiCompatibleDesc": "OpenRouter、Groq、Mistralなどの互換HTTPSサーバー。",
+      "localOperatorTitle": "ローカル Ollama",
+      "localOperatorDesc": "サーバー管理者が構成したトークン課金なしのプライベート環境。",
+      "selectedBadge": "選択中",
+      "pinnedHostBadge": "公式アドレス: {{host}}",
+      "unavailableBadge": "未設定",
+      "pdfSupportedTag": "レシート + PDF",
+      "imageOnlyTag": "レシート（画像）"
+    },
+    "protocol": {
+      "label": "接続形式",
+      "chatCompletions": "標準チャット (OpenRouter / Groq / Mistral)",
+      "responses": "OpenAI Responses（PDF明細にも対応）",
+      "hint": "OpenRouterなどの多くのプロバイダーは標準チャット形式を使用します。",
+      "suggestedModels": "おすすめモデル:"
+    },
+    "recipientChange": {
+      "title": "AIデータの送信先を変更します",
+      "description": "{{from}} から {{to}} に切り替えます。安全のため新しいプロバイダー用のAPIキーを入力し、同意の引き継ぎを確認してください。",
+      "confirmLabel": "この新しいキーで選択した作業を {{host}} に送信することに同意します",
+      "freshKeyRequiredHint": "変更を保存するには、上に {{host}} 用の新しいAPIキーを入力してください。"
+    },
+    "capabilities": {
+      "bankPdfUnsupportedBadge": "この形式では利用不可",
+      "bankPdfUnsupportedNote": "この接続形式はアシスタント・カテゴリ提案・レシート画像に対応しますが、PDF明細全体には非対応です。PDFにはAnthropic Claude、OpenAI、またはGoogle Geminiをご利用ください。"
+    },
+    "disabledCardHint": "AIは現在オフです。利用するにはステップ1でプロバイダーを選択してください。",
+    "techNote": {
+      "summary": "セキュリティとプライバシーの技術詳細",
+      "encryption": "APIキーはプライベート保管庫キーでAES-256-GCM暗号化され、エクスポートやログから除外され、保存直後にブラウザメモリから消去されます。",
+      "network": "クラウド通信はポート443のHTTPSのみを使用し、DNS固定、TLS/SNI検証、プライベートIPおよびリダイレクトの遮断、プロキシ無効化を適用します。"
+    },
+    "unsavedBannerTitle": "未保存の変更があります",
+    "unsavedBannerDesc": "保存をクリックするまで現在の有効設定は変わりません。"
+  },
+  "suggestions": {
+    "title": "AI提案・確認キュー",
+    "subtitle": "すべてのAI抽出結果は、あなたが確認・編集し明示的に承認するまで保留中の下書きにとどまります。決定論的なM1ルールが常にAI呼び出しゼロで先に実行されます。",
+    "humanInLoopBadge": "AI下書き · 要手動承認",
+    "readOnlyBadge": "読み取り専用",
+    "errorTitle": "AI提案を読み込めませんでした",
+    "errorDescription": "ワークスペースのAI提案キューを再度読み込んでみてください。",
+    "emptyTitle": "条件に一致するAI下書きはありません",
+    "emptyDescription": "個人のAI同意を有効にしている場合、レシート画面から任意のAI OCR下書きを実行するか、カテゴリ提案をリクエストできます。",
+    "modulePartialNotice": "1つ以上の任意モジュール（「レシート・請求書」または「AIアシスタント」）が無効です。下書きの閲覧は可能ですが、無効化されたモジュールの承認はロックされています。",
+    "untitledReceipt": "レシートOCR下書き",
+    "bankPdfTitle": "銀行PDF明細プレビュー ({{count}}行)",
+    "expiresAt": "有効期限: {{date}}",
+    "optInBanner": {
+      "offTitle": "AI提案は初期設定でオフです（外部通信ゼロ）",
+      "offDescription": "TresoriumはAIなしで100%動作します。下書きを生成するには、用途別の任意同意を有効にし、BYOKプロバイダーまたはローカル運用エンジンを設定してください。",
+      "configureCta": "AI・同意を設定",
+      "activeLabel": "個人AI任意有効化:",
+      "on": "オン",
+      "off": "オフ",
+      "partialOffTitle": "書類・カテゴリの自動提案はオフです",
+      "partialOffDescription": "AIチャットは有効ですが、レシートOCR・カテゴリ提案・PDF明細プレビューの同意がオフになっています。このキューで下書きを作成するには、AI・同意設定で必要な同意を有効にしてください。"
+    },
+    "badges": {
+      "aiDraftRequiresApproval": "AI提案（下書き — 要承認）"
+    },
+    "kinds": {
+      "receipt_ocr": "レシートOCR",
+      "category_suggestion": "カテゴリ提案",
+      "bank_pdf_preview": "銀行PDFプレビュー"
+    },
+    "kindDescriptions": {
+      "receipt_ocr": "ドキュメントへ保存する前に店舗名・日付・合計・明細行を編集できます。自動での紐付けや記帳は行われません。",
+      "category_suggestion": "決定論的ルールに一致しなかった場合のみ提案されます。承認前に同一公開範囲のカテゴリを選択・確認してください。",
+      "bank_pdf_preview": "PDF銀行明細から抽出された編集可能なプレビュー行です。承認するとプレビュー行のみが確定され、取引が自動記帳されることはありません。"
+    },
+    "statuses": {
+      "pending": "確認待ち",
+      "approved": "承認済み",
+      "rejected": "却下済み",
+      "expired": "期限切れ"
+    },
+    "providers": {
+      "cloud_byok": "クラウドBYOK",
+      "local_operator": "ローカル運用"
+    },
+    "filters": {
+      "statusLabel": "下書きステータス",
+      "allStatuses": "すべてのステータス",
+      "kindLabel": "提案タイプ",
+      "allKinds": "すべてのタイプ",
+      "documentScoped": "ドキュメントで絞り込み中",
+      "clearDocument": "すべてのドキュメントを表示"
+    },
+    "receipt": {
+      "vendorLabel": "店舗 / 取引先",
+      "vendorPlaceholder": "例：薬局、スーパーマーケット",
+      "dayLabel": "レシート日付",
+      "totalLabel": "合計金額",
+      "currencyLabel": "通貨",
+      "itemsHeading": "抽出された明細行 ({{count}})",
+      "addItem": "品目を追加",
+      "noItems": "明細行は抽出されませんでした。メタデータのみ承認するか、手動で品目を追加できます。",
+      "itemLabel": "品目名",
+      "itemAmount": "金額",
+      "itemCategory": "カテゴリ",
+      "noCategory": "カテゴリなし",
+      "removeItem": "品目を削除",
+      "sumMismatchHint": "保存する前に、明細行の合計 ({{itemsSum}}) をレシート合計額と一致させてください。",
+      "suggestedHints": "一致する記帳済み取引候補が {{count}}件見つかりました（参照ヒントのみ）。",
+      "suggestedHintsNote": "候補が自動で紐付けられることはありません。レシート詳細画面で確認のうえ明示的に紐付けてください。",
+      "applySplitsLabel": "紐付け取引のカテゴリ分割にも明細行を適用する（口座残高は変更しません）"
+    },
+    "category": {
+      "rationaleLabel": "モデルの判断根拠",
+      "selectLabel": "承認時に割り当てるカテゴリ"
+    },
+    "bankPdf": {
+      "noAutoPostNote": "承認すると手動インポート用の編集可能プレビュー行が確定されます。台帳への自動記帳は一切行われません。",
+      "emptyRows": "抽出された明細行はありません。",
+      "bookedOn": "計上日",
+      "amount": "金額",
+      "payee": "支払先",
+      "memo": "メモ / 件名",
+      "removeRow": "行を削除",
+      "openImport": "明細インポートを開く"
+    },
+    "actions": {
+      "refresh": "更新",
+      "openAiSettings": "AI・同意設定",
+      "openSetup": "ワークスペース設定",
+      "openDocument": "ドキュメントを開く",
+      "reject": "下書きを却下",
+      "approveAndSave": "承認して保存",
+      "saving": "保存中…",
+      "openAssistantQueue": "Treso の操作",
+      "showAllDrafts": "すべてのステータスを表示",
+      "addReceiptCta": "レシートを追加",
+      "openTransactionsCta": "取引を開く"
+    },
+    "notices": {
+      "approved": "AI下書きを承認し、変更を保存しました。",
+      "bankPdfApproved": "手動インポート用の銀行PDFプレビュー行を承認しました（自動記帳は0件です）。",
+      "rejected": "データを一切変更せずにAI下書きを却下しました。"
+    },
+    "errors": {
+      "cardSecretForbidden": "カード番号（PAN）、CVV/CVC、PINの入力は厳禁です。",
+      "draftExpired": "このAI下書きは有効期限切れです。必要な場合は新しく生成してください。",
+      "alreadyDecided": "このAI下書きは既に承認または却下されています。",
+      "settlementManaged": "精算管理対象のドキュメントはAI OCR下書きから変更できません。",
+      "splitCategoryConflict": "この取引には既に分割が設定されているため、単一カテゴリを割り当てられません。",
+      "transferCategoryForbidden": "確定済みの内部振替にはカテゴリを割り当てられません。",
+      "moduleDisabled": "この下書きを承認する前に、ワークスペース設定で必要なモジュールを有効にしてください。",
+      "invalidDraft": "下書きの値が厳格な検証に失敗しました（合計、日付、カテゴリを確認してください）。",
+      "invalidCategory": "同一公開範囲に属する有効なカテゴリを選択してください。",
+      "itemLabelRequired": "すべてのレシート明細行に品目名を入力してください。",
+      "invalidAmount": "通貨の小数桁数に適合する有効な金額を入力してください。",
+      "sumMismatch": "承認する前に、明細行の合計をレシート合計額と一致させてください。",
+      "forbidden": "現在のワークスペース権限ではAI下書きを承認・却下できません。",
+      "generic": "このAI下書きを処理できませんでした。入力内容を確認してもう一度お試しください。"
+    },
+    "emptyQueueTitle": "提案キューは空です"
+  },
+  "assistant": {
+    "loadErrorTitle": "アシスタントワークスペースを読み込めませんでした",
+    "loadErrorDescription": "ネットワーク接続を確認してもう一度お試しください。",
+    "retry": "再試行",
+    "eyebrow": "読み取り専用ツール · ワンクリック提案 · 内蔵MCP",
+    "title": "AIアシスタント・オープンスキル",
+    "subtitle": "現在の表示範囲における決定論的な最小通貨単位計算を裏付けに質問できます。アシスタントが口座、取引、予算、ルール、貯蓄目標を直接書き換えることはできません。",
+    "viewBadge": "現在の表示範囲: {{view}}",
+    "moduleDisabledTitle": "AIアシスタントモジュールはオフです",
+    "moduleDisabledDescription": "質問の実行、提案の確認、外部MCPクライアント連携を行うには、ワークスペース設定で「AIアシスタント・MCP」モジュールを有効にしてください。無効中はAIリクエストが一切送信されません。",
+    "openSetup": "ワークスペース設定を開く",
+    "optInRequiredTitle": "AIアシスタントには明示的な同意が必要です",
+    "optInRequiredDescription": "「AI・同意設定」でプロバイダー（クラウドBYOKまたはローカル運用Ollama）を選択し、AIアシスタントへの同意を有効にするまで、AI通信は厳格に無効のままです。リクエストは一切送信されていません。",
+    "localUnavailableTitle": "このサーバーではローカルAIエンジンが未設定です",
+    "localUnavailableDescription": "プロフィールが「ローカル運用エンジン」に設定されていますが、現在利用できません。TresoriumがクラウドAPIへ勝手にフォールバックすることはありません。プロバイダーを切り替えるか、サーバー運用者にお問い合わせください。",
+    "openAiSettings": "AI・同意設定を開く",
+    "providerBadgeLocal": "ローカル運用 · {{model}}",
+    "providerBadgeCloud": "クラウドBYOK · {{model}}",
+    "providerBadgeOff": "AI無効",
+    "skillsTitle": "オープン Agent Skills (SKILL.md)",
+    "skillsDescription": "Tresoriumに同梱された監査可能な分析プレイブックです。すべてのスキルはホワイトリスト化された決定論的ツールのみを使用し、外部通信は一切行いません。",
+    "skillGeneral": "自由質問",
+    "skillGeneralDescription": "このワークスペースで有効な最大{{count}}個の決定論的・読み取り専用金融ツールを使って自由に質問できます。",
+    "skillToolsLabel": "許可ツール",
+    "skillSelectedBadge": "選択中",
+    "skillCatalog": {
+      "subscription-audit": {
+        "title": "サブスクリプション監査",
+        "description": "決済手段ごとに有効な定期サブスクリプションを監査し、年間コストを定量化して、任意の予算・ルール提案を下書きします。"
+      },
+      "monthly-review": {
+        "title": "月次レビュー",
+        "description": "月間の収入・支出、カテゴリ内訳、予算進捗、一致レシートを集計し、任意のルール・予算提案を下書きします。"
+      },
+      "lifestyle-creep": {
+        "title": "生活水準インフレ診断",
+        "description": "直近期間の支出を過去基準と比較し、定期サブスクの増加や予算圧迫を検出して上限・貯蓄提案を下書きします。"
+      },
+      "big-purchase": {
+        "title": "大型支出シミュレーター",
+        "description": "予定している大型購入を決定論的キャッシュフロー予測に当てはめて試算し、必要に応じて貯蓄目標枠を提案します。"
+      },
+      "debt-payoff": {
+        "title": "ローン完済プランナー",
+        "description": "表示可能なローン全体で、完済分の自動繰り越しを含むアバランチ方式とスノーボール方式の返済計画を比較します。"
+      },
+      "pl-ike-ikze-year-end": {
+        "title": "PL IKE / IKZE 年末上限チェック",
+        "description": "読み取り専用ツールを用いてポーランドのIKE、IKZE、OIPE、PPE、PPK年間拠出残枠を評価し、PIT-38税額見積りを確認します。"
+      },
+      "pl-mortgage-vs-edo": {
+        "title": "PL 住宅ローン繰上返済 vs EDO国債",
+        "description": "住宅ローン繰上返済による利息節約額と、10年物インフレ連動ポーランドEDO国債（19%ベルカ税考慮後）の試算を比較します。"
+      },
+      "vehicle-tco": {
+        "title": "車両の総保有コスト (TCO) 分析",
+        "description": "現金流出、運行維持費、ローン利息、資産価値変動、実質TCO、1kmあたりコストを分離して車両の真の維持費を分析します。"
+      },
+      "rental-performance": {
+        "title": "賃貸不動産の運用成績レビュー",
+        "description": "賃貸物件のNOI、返済後キャッシュフロー、ROI、Cash-on-Cash利回り、XIRR、元本返済、資産価値変動を評価します。"
+      },
+      "contribution-rebalance": {
+        "title": "積立リバランスプランナー",
+        "description": "売却を発生させずに、目標比率・売買単位・証券手数料を考慮した新規拠出の買付専用配分を正確に算出します。"
+      },
+      "financial-independence": {
+        "title": "FIRE・経済的自立シミュレーター",
+        "description": "FIRE目標資産、達成率、見込み達成年、必要な毎月追加積立額、つなぎ資金、実質資産推移をモデル化します。"
+      },
+      "pl-oki-year-end": {
+        "title": "PL OKI 年末レビュー",
+        "description": "ポーランドOKIの年間貯蓄・投資非課税枠、資産価値税の見込み、外国源泉徴収税、照合差異、PIT-38との分離状況を確認します。"
+      },
+      "contract-deadlines": {
+        "title": "契約の解約通知・更新レビュー",
+        "description": "近づいている契約の解約通知期間、解約最終期限、更新費用、および今後の家計キャッシュフローへの影響を確認します。"
+      },
+      "accountant-checklist": {
+        "title": "税理士向け請求書完備チェック",
+        "description": "手動の税理士引き継ぎ準備の前に、ビジネスワークスペースの資金余力、未払ZUS/PIT/VAT引当金、未確定請求書件数を確認します。"
+      },
+      "receipt-intake": {
+        "title": "Receipt intake & companion actions",
+        "description": "Inspect a staged receipt or invoice, match accounts, categories, and assets, and draft optional split, loan, or cost proposals."
+      },
+      "quick-ledger-entry": {
+        "title": "Quick ledger entry & edit",
+        "description": "Look up visible accounts, categories, and recent transactions, then prepare a draft proposal to add or update an entry."
+      },
+      "inbox-triage": {
+        "title": "Inbox notification triage",
+        "description": "Review pending private inbox events, match them with visible accounts and categories, and draft booking proposals for approval."
+      },
+      "wealth-valuation-checkup": {
+        "title": "Wealth valuation checkup",
+        "description": "Inspect FX, gold, portfolio, and asset valuations for staleness and draft free quote refreshes or manual valuation updates."
+      },
+      "household-split-helper": {
+        "title": "Household & shared split helper",
+        "description": "Inspect visible accounts, shared transactions, personal loans, and subscriptions to draft settlements, IOUs, or split subscriptions."
+      },
+      "workspace-setup-coach": {
+        "title": "Workspace setup coach",
+        "description": "Review enabled workspace modules and help workspace owners draft safe proposals to enable or disable optional domain modules."
+      }
+    },
+    "skillStarterPrompts": {
+      "subscription-audit": "カード別にすべての定期サブスクリプションを監査し、重複プランや高額プランを洗い出してください。",
+      "monthly-review": "今月の支出と予算進捗について決定論的な月次レビューを作成してください。",
+      "lifestyle-creep": "最近の支出カテゴリと定期支払いを比較して、生活費の膨張傾向がないか調べてください。",
+      "big-purchase": "今後の大型購入を6か月キャッシュフロー予測に組み込み、残高がプラスに保たれるか試算してください。",
+      "debt-payoff": "毎月の追加繰上返済を加えた場合について、現在有効なローンのアバランチ方式とスノーボール方式の完済時期を比較してください。",
+      "pl-ike-ikze-year-end": "今年のポーランドIKE、IKZE、OIPE、PPE、PPKの残り上限枠を確認し、PIT-38の見込み税額を要約してください。",
+      "pl-mortgage-vs-edo": "住宅ローンの繰上返済による利息節約と、19%ベルカ税引後の10年物インフレ連動ポーランドEDO国債を比較してください。",
+      "vehicle-tco": "この期間におけるマイカーの現金流出、実質TCO、1kmあたりの真のコストはいくらですか？",
+      "rental-performance": "運営費・融資返済・CAPEX・税金・資産価値変動を分離して見たとき、この賃貸物件はまだ採算が取れていますか？",
+      "contribution-rebalance": "売却を行わずに、売買単位と手数料を踏まえて次のポートフォリオ追加積立を各目標へどう配分すべきですか？",
+      "financial-independence": "現在の前提条件でいつ経済的自立に到達できますか？また必要なつなぎ資金はいくらですか？",
+      "pl-oki-year-end": "非課税枠、資産価値税、外国源泉税、照合差異を含めたポーランドOKIの年末レビューを行ってください。",
+      "contract-deadlines": "近づいている契約の解約通知期間と最終期限はどれですか？また更新がキャッシュフローにどう影響しますか？",
+      "accountant-checklist": "税理士向けにすべての事業請求書が確定していますか？また今期のZUS・PIT・VAT引当金は資金でカバーされていますか？",
+      "receipt-intake": "Review my latest staged receipt and prepare a matching expense, asset cost, or shared split proposal.",
+      "quick-ledger-entry": "Help me draft a new transaction or update an existing uncategorized entry in my ledger.",
+      "inbox-triage": "Review my pending inbox notifications and draft booking proposals with matching accounts and categories.",
+      "wealth-valuation-checkup": "Check which asset valuations or market quotes are stale and draft a free refresh or manual valuation update.",
+      "household-split-helper": "Review recent shared expenses and subscriptions, and draft a household settlement or personal loan split proposal.",
+      "workspace-setup-coach": "Review which workspace modules are enabled and suggest safe optional modules I might enable or turn off."
+    },
+    "composerTitle": "アシスタントに質問する",
+    "composerDescription": "すべての合計値はTresoriumが最小通貨単位で決定論的に計算します。取引テキストは非信頼データとして分離されるため、プロンプトインジェクションによる書き込みは発生しません。",
+    "promptLabel": "お金に関する質問",
+    "promptPlaceholder": "例：動画配信サブスクにカード別で毎月いくら使っていますか？また来月2,000 PLN支出した場合、6か月後の残高はどうなりますか？",
+    "submitButton": "アシスタントに質問",
+    "submittingButton": "決定論的に分析中…",
+    "clearSkill": "スキル選択を解除",
+    "safetyNote": "DB直接書込ゼロ · store=false · カード番号(PAN)、CVV、PINは絶対に貼り付けないでください。",
+    "answerTitle": "アシスタントの回答",
+    "answerMeta": "{{provider}} · {{model}} · 表示範囲: {{view}}",
+    "answerUntrustedReminder": "提案された変更を承認する前に、必ず内容を確認してください。",
+    "toolCitationsTitle": "実行された決定論的ツール ({{count}})",
+    "toolCitationReadonly": "読み取り専用",
+    "toolCitationProposal": "下書き提案",
+    "toolCitationError": "ブロック / エラー",
+    "proposalsCreatedBanner": "下に {{count}}件の保留中提案を下書きしました — 内容を確認のうえワンクリックで明示的に承認できます。",
+    "proposalsTitle": "保留中の提案（ワンクリック承認）",
+    "proposalsDescription": "アシスタントが作成できるのは一時的な下書き提案（TTL 7日以内）のみです。あなたが明示的に承認するまで、台帳・ルール・予算・貯蓄目標は一切変更されません。",
+    "proposalsEmptyTitle": "提案はまだありません",
+    "proposalsEmptyDescription": "アシスタントが新しい自動分類ルール、予算上限、または貯蓄目標を提案すると、ワンクリック確認用の下書きがここに表示されます。",
+    "viewerReadOnlyNote": "現在のワークスペース権限は「閲覧者（読み取り専用）」です。提案を承認・却下できるのはオーナーとメンバーのみです。",
+    "proposalKinds": {
+      "propose_rule": "ルール提案",
+      "propose_budget": "予算提案",
+      "propose_goal": "貯蓄目標提案",
+      "propose_transaction": "Transaction proposal",
+      "propose_transaction_update": "Transaction update",
+      "propose_receipt_commit": "Receipt commit",
+      "propose_refresh_free_quotes": "Free quote refresh",
+      "propose_account": "Account proposal",
+      "propose_account_archive": "Archive / restore account",
+      "propose_category": "Category proposal",
+      "propose_tag": "Tag proposal",
+      "propose_subscription": "Subscription proposal",
+      "propose_subscription_update": "Subscription update",
+      "propose_contract": "Contract proposal",
+      "propose_contract_update": "Contract update",
+      "propose_project": "Project proposal",
+      "propose_personal_loan": "Personal loan / split proposal",
+      "propose_household_settlement": "Household settlement share",
+      "propose_inbox_book": "Inbox item booking",
+      "propose_manual_valuation": "Manual valuation",
+      "propose_crypto_holding": "Crypto holding proposal",
+      "propose_metal_holding": "Precious metal holding",
+      "propose_bond_lot": "Treasury bond lot",
+      "propose_portfolio_trade": "Portfolio trade",
+      "propose_property_asset": "Property / vehicle asset",
+      "propose_asset_cost": "Asset cost allocation",
+      "propose_business_cost": "Business cost allocation",
+      "propose_budget_update": "Budget update",
+      "propose_goal_update": "Goal update",
+      "propose_rule_update": "Rule update",
+      "propose_workspace_modules": "Workspace module change"
+    },
+    "proposalStatus": {
+      "pending": "確認待ち",
+      "approved": "承認済み",
+      "rejected": "却下済み",
+      "expired": "期限切れ",
+      "applying": "Applying…"
+    },
+    "proposalFields": {
+      "rationale": "提案理由",
+      "scope": "公開範囲",
+      "scopePrivate": "個人",
+      "scopeShared": "共有",
+      "pattern": "一致パターン",
+      "matchField": "一致対象項目",
+      "priority": "優先度",
+      "categoryId": "カテゴリID",
+      "limit": "月次上限",
+      "month": "開始月",
+      "goalName": "目標名",
+      "target": "目標金額",
+      "targetDate": "目標期日",
+      "notes": "メモ",
+      "expiresAt": "有効期限: {{time}}",
+      "appliedResource": "適用先リソースID: {{id}}",
+      "matchFieldValues": {
+        "payee": "支払先",
+        "title": "タイトル",
+        "both": "支払先とタイトル"
+      }
+    },
+    "approveButton": "承認して適用",
+    "approvingButton": "適用中…",
+    "rejectButton": "却下",
+    "rejectingButton": "却下中…",
+    "refreshProposals": "更新",
+    "mcpTitle": "内蔵・読み取り専用MCPサーバー",
+    "mcpDescription": "スコープ付きのパーソナルアクセストークン（PAT）を使用して、Streamable HTTP経由で外部AIエージェント（Claude Desktop、Cursor、OpenAI Agents）を接続できます。完全な読み取り専用であり、変更系・提案系ツールは一切公開されません。",
+    "mcpEndpointLabel": "Streamable HTTP エンドポイント",
+    "mcpCopyEndpoint": "URLをコピー",
+    "mcpCopiedEndpoint": "コピー済み",
+    "mcpAuthRequirement": "必須ヘッダー: read:finance スコープ付きの Authorization: Bearer <PAT>（Cookieセッションは拒否され、すべての呼び出しが監査ログに記録されます）。",
+    "mcpToolsHeading": "読み取り専用ツール一覧（有効なワークスペースモジュールと国で絞り込み、最大{{count}}個）",
+    "mcpCreatePatButton": "セキュリティ画面で read:finance トークンを管理",
+    "feedback": {
+      "approved": "提案を承認し、ワークスペースに適用しました。",
+      "rejected": "データを一切変更せずに提案を却下しました。"
+    },
+    "errors": {
+      "cardSecretForbidden": "カード番号（PAN）、CVV/CVC、PINの入力は厳禁です。",
+      "moduleDisabled": "先にワークスペース設定で「AIアシスタント」モジュールを有効にしてください。",
+      "consentRequired": "先に「AI・同意設定」でAIアシスタントの任意同意を有効にしてください。",
+      "localUnavailable": "このサーバーではローカルAI運用エンジンが設定されていません。",
+      "proposalExpired": "この提案は有効期限切れのため適用できません。",
+      "alreadyDecided": "この提案は既に承認または却下されています。",
+      "forbidden": "現在のワークスペース権限ではこの操作を行えません。",
+      "queryFailed": "アシスタントへの問い合わせを完了できませんでした。AIプロバイダー設定を確認してもう一度お試しください。",
+      "decisionFailed": "この提案を更新できませんでした。再読み込みして再度お試しください。"
+    },
+    "openLocalTreso": "ローカルTresoを開く（AIなし）",
+    "disabledSkillsHint": "AI有効化後に利用可能（{{count}}スキル）",
+    "mcpAdvancedTitle": "上級者向け（MCP）",
+    "mcpExpandToggle": "MCP詳細を表示",
+    "mcpCollapseToggle": "MCP詳細を隠す",
+    "reviewInQueueBelow": "下で確認する",
+    "openSuggestionsQueue": "書類・カテゴリ下書き",
+    "proposalsHistoryTitle": "提案履歴（{{count}}件）",
+    "proposalsHistoryShow": "履歴を表示",
+    "proposalsHistoryHide": "履歴を隠す",
+    "skillOperationalBadge": "Action"
+  },
+  "tresoChat": {
+    "modeBBadge": "AIチャット",
+    "modeBSubtitle": "財務アナリスト · メモリ限定の一時セッション",
+    "tabChat": "AIチャット",
+    "tabGuide": "ガイド",
+    "expandFullView": "アシスタントの全画面を開く",
+    "clearConversation": "会話をクリア",
+    "privacyShieldButton": "送信内容の確認",
+    "privacyShieldTitle": "今Tresoriumから送信される内容",
+    "privacyShieldRecipient": "送信先: {{host}}",
+    "privacyShieldScope": "送信されるのは質問内容、メモリ内の直近最大6往復、回答に必要な最小限の正確な数値のみです。カード番号や認証情報はブロックされます。",
+    "privacyShieldEphemeralNote": "この会話はメモリ内のみに保持され、データベースやブラウザに保存されません。ログアウト・ワークスペース/表示切替・プロバイダ変更・オフライン時に即時消去されます。",
+    "privacyShieldDisableAi": "AIをオフにする",
+    "privacyShieldDisablingAi": "オフにしています…",
+    "privacyShieldTechSummary": "技術的なセキュリティ詳細",
+    "privacyShieldTechBody": "通信はTresoriumの固定HTTPSトランスポート（DNS/TLS検証・リダイレクト禁止・store=false）経由で行われます。ツールは読み取り専用です。",
+    "contextScreenLabel": "画面: {{screen}}",
+    "topicsHeading": "おすすめトピック",
+    "topicsShowAll": "すべてのトピック（{{count}}）",
+    "topicsShowLess": "折りたたむ",
+    "emptyGreetingTitle": "Tresoに数字を聞いてみましょう",
+    "emptyGreetingBody": "上のトピックを選ぶか、普段の言葉で質問してください。すべての金額は現在の表示の正確な計算に基づきます。",
+    "composerPlaceholder": "支出、サブスク、上限、キャッシュフロー予測について質問…",
+    "sendButton": "送信",
+    "citationsSummary": "参照した正確なツール（{{count}}）",
+    "inFlightError": "Tresoは前のメッセージを処理中です。少し待ってから再度お試しください。",
+    "offlineClearedNotice": "接続が切れました — プライバシー保護のためメモリから会話を消去しました。",
+    "providerPills": {
+      "anthropic": "Claude · クラウド",
+      "openai": "GPT · クラウド",
+      "gemini": "Gemini · クラウド",
+      "openai_compatible": "独自サーバー · クラウド",
+      "local_operator": "Ollama · ローカル"
+    },
+    "thinkingStages": {
+      "stage1": "取引データを確認しています…",
+      "stage2": "予算とカテゴリを比較しています…",
+      "stage3": "まとめを作成しています…"
+    },
+    "receiptAttachedUserMessage": "Attached receipt: {{filename}}",
+    "receiptStagedAssistantMessage": "Receipt staged safely. Review the fields below and confirm how to save it.",
+    "receiptWithPromptPlaceholder": "Optional note for Treso about this receipt (or press Send to review)…",
+    "multiProposalHeading": "変更の提案 ({{count}})",
+    "multiProposalReview": "確認",
+    "multiProposalCollapse": "閉じる",
+    "multiProposalMaskedItem": "提案 #{{index}}（金額非表示）",
+    "multiProposalStatusPending": "保留中",
+    "multiProposalStatusApproved": "承認済み",
+    "multiProposalStatusRejected": "却下済み",
+    "multiProposalStatusExpired": "期限切れ",
+    "privacyShieldAttachmentsNote": "添付レシートはローカルで暗号化保存されます。OCR 同意が有効かつローカル限定がオフの場合のみ画像が AI に送信されます。",
+    "privacyShieldRevokeDetail": "すべての AI 機能をオフにすると、チャット・OCR・カテゴリ・PDF の同意が即座に取り消されます。API キーは AI 設定から削除できます。",
+    "privacyShieldMaskNote": "金額の非表示は画面保護のみであり、AI の同意設定は変更しません。",
+    "partialProposalFailure": "{{saved}}件の提案を保存しました · {{failed}}件は準備できませんでした。不足項目を確認してもう一度お試しください。",
+    "allProposalsFailed": "{{failed}}件の提案を準備できませんでした — 変更は保存されていません。"
+  },
+  "tresoProposal": {
+    "affectedCount": "この範囲内の表示対象取引 {{count}} 件に一致",
+    "approveAction": "承認",
+    "editAction": "編集",
+    "rejectAction": "却下",
+    "approvedTitle": "承認して適用しました — 画面を更新済み",
+    "rejectedTitle": "変更なしで却下しました",
+    "editingHintBanner": "Tresoの提案から事前入力されました。保存すると保留中の提案を置き換えます。",
+    "categoryLabel": "カテゴリ"
+  },
+  "tresoAction": {
+    "deterministicImpactLabel": "Exact change preview",
+    "cautionBanner": "High-impact action — verify amounts, accounts, and scope carefully before confirming.",
+    "confirmAction": "Confirm",
+    "reviewInApp": "Open view",
+    "conflictBanner": "This record was modified elsewhere while you were reviewing it. Refresh to load the latest version before trying again.",
+    "cooldownBanner": "Free quotes were refreshed recently. Wait {{seconds}} seconds and try again.",
+    "diffField": "Field",
+    "diffBefore": "Before",
+    "diffAfter": "After",
+    "pickAccount": "Select account",
+    "transactionKindLabel": "Entry type",
+    "fromAccountLabel": "From account",
+    "toAccountLabel": "To account",
+    "counterAmountLabel": "Destination amount",
+    "refreshHint": "Refreshes free NBP/ECB exchange rates, NBP gold price, and local Polish retail bond valuations.",
+    "refreshSummary": "Updated {{fx}} FX rates and {{bonds}} bond series.",
+    "txKinds": {
+      "expense": "Expense",
+      "income": "Income",
+      "transfer": "Transfer"
+    },
+    "receipt": {
+      "thumbnailAlt": "Staged receipt preview",
+      "ocrBadgeActive": "OCR extracted",
+      "ocrBadgeLocal": "Local staging",
+      "ocrFallbackNotice": "Automatic reading was unavailable — enter the amount manually or link this file to an existing bank transaction.",
+      "commitModeLabel": "How to save this receipt",
+      "modes": {
+        "create_transaction": "Expense + Archive",
+        "link_existing": "Link to transaction",
+        "archive_only": "Archive only"
+      },
+      "linkTransactionLabel": "Matching transaction",
+      "linkTransactionPlaceholder": "Choose a transaction to link",
+      "noCandidatesHint": "No recent unlinked transactions found in this scope — create a new expense or archive only.",
+      "docTypeLabel": "Document type",
+      "docTypes": {
+        "receipt": "Receipt",
+        "invoice": "Invoice",
+        "bill": "Bill"
+      },
+      "warrantyMonthsLabel": "Warranty (months)",
+      "warrantyPlaceholder": "e.g. 24"
+    },
+    "validation": {
+      "accountRequired": "Select an account matching the chosen scope.",
+      "counterAccountRequired": "Select a different destination account in the same scope.",
+      "amountRequired": "Enter a valid positive amount.",
+      "counterAmountRequired": "Enter a valid positive destination amount.",
+      "dateRequired": "Select a valid date.",
+      "categoryRequired": "Select a category matching the chosen scope.",
+      "patternRequired": "Enter a matching pattern.",
+      "nameRequired": "Enter a name.",
+      "linkTransactionRequired": "Choose a transaction to link this receipt to.",
+      "warrantyInvalid": "Enter a warranty duration between 0 and 240 months.",
+      "moduleRequired": "Keep at least one module to enable or disable.",
+      "splitAmountInvalid": "サブスクリプション金額が設定された割り勘と一致しません。"
+    },
+    "errors": {
+      "scopeMismatch": "Selected account or category does not match the chosen scope. Pick a matching item and confirm again."
+    },
+    "modifiedBadge": "承認前に変更あり",
+    "fieldModifiedTag": "編集済み",
+    "invalidDraftSummary": "正確な影響を再計算して確定するには、強調された項目を修正してください。",
+    "applyingBanner": "操作を適用中です。接続が中断された場合は少し待ってから状態を更新してください。",
+    "applyingRefreshAction": "状態を更新",
+    "fields": {
+      "name": "Name",
+      "kind": "Type",
+      "currency": "Currency",
+      "openingBalance": "Opening balance",
+      "color": "Color",
+      "cadence": "Cadence",
+      "nextDueOn": "Next due date",
+      "status": "Status",
+      "paymentMethod": "Payment method",
+      "noneSelected": "None",
+      "provider": "Provider",
+      "decision": "Decision",
+      "endsOn": "End date",
+      "renewalAmount": "Renewal amount",
+      "noticePeriod": "Notice period",
+      "noticeUnit": "Unit",
+      "autoRenew": "Auto-renew",
+      "budget": "Budget",
+      "party": "Person / counterparty",
+      "dueOn": "Due date",
+      "label": "Label",
+      "includeReceipt": "Include attached receipt",
+      "price": "Unit price",
+      "valuationDay": "Valuation date",
+      "quantityAtoms": "Quantity (base units)",
+      "costBasis": "Acquisition cost",
+      "form": "Form",
+      "units": "Units",
+      "weight": "Gross weight",
+      "weightUnit": "Weight unit",
+      "series": "Bond series",
+      "portfolio": "Portfolio",
+      "postCashMovement": "Post settlement cash movement",
+      "asset": "Asset",
+      "netAmount": "Net amount",
+      "vatAmount": "VAT amount",
+      "costCenter": "Cost center",
+      "period": "Period",
+      "rollover": "Carry over unused balance",
+      "fundingMode": "Funding mode",
+      "ruleEnabled": "Rule active",
+      "enableModules": "Modules to enable",
+      "disableModules": "Modules to disable",
+      "autoAddedParents": "Also enables required: {{modules}}",
+      "subscriptionSplitTitle": "定期費用の割り勘",
+      "dueOffsetBadge": "期限 +{{days}}日",
+      "autoAccrueOn": "自動計上",
+      "autoAccrueOff": "手動計上",
+      "splitDisabled": "分割は無効",
+      "ownShareBadge": "あなたの負担: {{amount}}",
+      "shareToHousehold": "世帯の共有精算にも公開する",
+      "shareToHouseholdWarning": "注意：承認すると、この個人取引は全メンバーが閲覧できる共有世帯台帳に公開されます。",
+      "shareLabelPlaceholder": "共有精算のラベル（任意）",
+      "forcePostNew": "新規取引として強制記帳する（照合をスキップ）",
+      "matchTransactionDisclosure": "新規作成せず、一致する既存の取引に紐付けます。",
+      "unlinkTransaction": "紐付けを解除"
+    },
+    "archiveActions": {
+      "archive": "Archive account",
+      "restore": "Restore account"
+    },
+    "accountKinds": {
+      "checking": "Checking",
+      "savings": "Savings",
+      "cash": "Cash",
+      "credit": "Credit card",
+      "payment": "Payment wallet",
+      "subaccount": "Sub-account"
+    },
+    "cadences": {
+      "weekly": "Weekly",
+      "monthly": "Monthly",
+      "quarterly": "Quarterly",
+      "yearly": "Yearly",
+      "custom": "Custom"
+    },
+    "subscriptionStatuses": {
+      "active": "Active",
+      "paused": "Paused",
+      "cancelled": "Cancelled"
+    },
+    "contractKinds": {
+      "life_insurance": "Life insurance",
+      "home_insurance": "Home insurance",
+      "auto_insurance": "Auto insurance",
+      "telecom": "Internet & telecom",
+      "utilities": "Utilities",
+      "lease": "Lease / rental",
+      "loyalty": "Membership",
+      "other": "Other"
+    },
+    "contractDecisions": {
+      "undecided": "Undecided",
+      "keep": "Keep",
+      "cancel": "Cancel",
+      "renewed": "Renewed"
+    },
+    "noticeUnits": {
+      "days": "Days",
+      "months": "Months",
+      "manual": "Manual date"
+    },
+    "projectStatuses": {
+      "planned": "Planned",
+      "active": "Active",
+      "completed": "Completed"
+    },
+    "loanKinds": {
+      "expense": "Shared expense",
+      "lent": "Lent",
+      "borrowed": "Borrowed"
+    },
+    "inboxActions": {
+      "book": "Book to ledger",
+      "dismiss": "Dismiss without booking"
+    },
+    "inboxDismissNote": "Marks the inbox notification dismissed with zero ledger entries.",
+    "metalForms": {
+      "coin": "Coin",
+      "bar": "Bar",
+      "other": "Other"
+    },
+    "propertyKinds": {
+      "real_estate": "Real estate",
+      "vehicle": "Vehicle"
+    },
+    "assetCostKinds": {
+      "fuel": "Fuel",
+      "charging": "EV charging",
+      "insurance": "Insurance",
+      "service": "Service",
+      "tires": "Tires",
+      "parking_tolls": "Parking & tolls",
+      "inspection": "Inspection",
+      "wash_other": "Wash & other",
+      "financing_fee": "Financing fee",
+      "utilities": "Utilities",
+      "admin_hoa": "HOA / admin",
+      "property_tax": "Property tax",
+      "maintenance": "Maintenance",
+      "renovation": "Renovation",
+      "capex": "Capital expenditure",
+      "other": "Other"
+    },
+    "goalFundingModes": {
+      "envelope": "Virtual envelope",
+      "dedicated_account": "Dedicated account"
+    },
+    "visibility": {
+      "private": "個人",
+      "shared": "共有"
+    }
+  },
+  "tresoWorkbench": {
+    "tabWorkbench": "Actions",
+    "commandPlaceholder": "48.20 Coffee · +5000 salary · spending…",
+    "commandSubmit": "Run local command",
+    "attachReceipt": "Attach receipt or PDF",
+    "scopeToggleLabel": "Switch scope between Mine and Ours",
+    "noAiToggle": "ローカルのみ（AIなし）",
+    "stagingReceiptStatus": "Encrypting and preparing receipt…",
+    "receiptsDisabledNotice": "The Receipts & invoices module is turned off for this workspace. Enable it in Workspace setup to attach and archive receipts.",
+    "quickActionsHeading": "Quick actions & instant reports",
+    "zeroLlmBadge": "ローカルモード（AIなし）",
+    "localDraftRationale": "Prepared locally in Mode A — review fields and confirm to save.",
+    "transferTemplate": "transfer 100 ",
+    "defaultGoalName": "Savings goal",
+    "quickActions": {
+      "new_expense": "+ Expense",
+      "new_income": "+ Income",
+      "new_transfer": "+ Transfer",
+      "attach_receipt": "Receipt / PDF",
+      "new_budget": "+ Budget",
+      "new_goal": "+ Goal",
+      "refresh_free_quotes": "Refresh free quotes",
+      "report_spending": "Spending",
+      "report_budgets": "Budgets",
+      "report_forecast": "Forecast"
+    },
+    "reports": {
+      "get_spending_breakdown": "Spending summary",
+      "get_budget_status": "Budget progress",
+      "run_cashflow_forecast": "Cashflow forecast",
+      "get_subscriptions_by_card": "Recurring subscriptions",
+      "get_data_health": "Data health",
+      "generic": "Instant report"
+    },
+    "reportLabels": {
+      "expenses": "Expenses",
+      "income": "Income",
+      "net": "Net",
+      "noBudgets": "No active budgets in this view yet.",
+      "closingBalance": "Projected closing",
+      "lowestBalance": "Lowest point",
+      "forecastNegativeWarning": "Projected balance dips below zero during this horizon.",
+      "readySummary": "Report calculated locally from your ledger.",
+      "uncategorizedCategory": "未分類"
+    },
+    "ambiguous": {
+      "defaultHint": "I could not match that phrase locally. Pick one of the quick actions below or connect optional AI for natural language.",
+      "accountNotFound": "No matching active account found in this currency and scope. Create an account or pick a quick action below.",
+      "transferAccountsNotFound": "Could not match two accounts in the same scope for this transfer. Try the transfer quick action below.",
+      "crossCurrencyTransfer": "Cross-currency transfers need the destination amount — open the transfer card below to fill both currencies.",
+      "categoryNotFound": "Could not match that category in this scope. Pick a quick action below.",
+      "ambiguousAccount": "この範囲で複数の口座が一致しました。正確な口座名を入力するか手動で選択してください。",
+      "ambiguousTransferAccounts": "この振替に複数の口座ペアが一致しました。より具体的な口座名を指定してください。",
+      "ambiguousCategory": "この範囲で複数のカテゴリが一致しました。正確なカテゴリ名を入力してください。"
+    },
+    "errors": {
+      "fileTooLarge": "File exceeds the 20 MB limit. Choose a smaller image or PDF.",
+      "unsupportedFile": "Unsupported file format. Attach a JPEG, PNG, WebP image, or PDF document.",
+      "generic": "Could not complete this local action. Please check your input and try again."
+    },
+    "targetVisibilityToggle": "新規登録の公開範囲：{{scope}}（クリックで切替）",
+    "targetVisibilityReadonly": "新規登録の公開範囲：{{scope}}",
+    "localOnlyReceiptBadge": "ローカルのみ（AI OCRなし）",
+    "scopeMissing": {
+      "noAccountInScope": "選択中の範囲（{{scope}}）に有効な口座がありません。範囲は自動で切り替わりません。",
+      "noTransferAccountsInScope": "{{scope}} の範囲で振替を作成するには、有効な口座が2つ以上必要です。",
+      "noCategoryInScope": "選択中の範囲（{{scope}}）に有効な支出カテゴリがありません。範囲は自動で切り替わりません。",
+      "switchScopeCta": "範囲を切り替え：{{scope}}",
+      "openAccountsCta": "口座を追加",
+      "openRulesCta": "カテゴリを追加"
+    },
+    "quickForm": {
+      "title_new_expense": "新規支出",
+      "title_new_income": "新規収入",
+      "title_new_transfer": "新規振替",
+      "title_new_budget": "新規予算",
+      "title_new_goal": "新規貯蓄目標",
+      "hint": "実際の金額を入力してください — 「提案を作成」をクリックするまで提案は作成されません。",
+      "amountLabel": "金額 ({{currency}})",
+      "amountPlaceholder": "例: 45.50",
+      "counterAmountLabel": "振替先金額 ({{currency}})",
+      "limitLabel": "月間上限 ({{currency}})",
+      "targetLabel": "目標金額 ({{currency}})",
+      "accountLabel": "口座",
+      "fromAccountLabel": "出金口座",
+      "toAccountLabel": "入金口座",
+      "categoryLabel": "カテゴリ",
+      "payeeLabel": "支払先またはメモ（任意）",
+      "payeePlaceholder": "例: スーパー、コーヒー、家賃",
+      "goalNameLabel": "目標名",
+      "goalNamePlaceholder": "例: 生活防衛資金",
+      "dateLabel": "日付",
+      "submitAction": "提案を作成",
+      "cancelAction": "キャンセル",
+      "privacyBlockedHint": "プライバシーモード中はフォームを表示してから金額を入力してください。"
+    },
+    "securityScreenHelpHint": "セキュリティ画面ではローカルガイドが優先されます。",
+    "commandPlaceholderMasked": "コマンドを入力（例: 支出、予算、レポート）…",
+    "showQuickActions": "操作を表示",
+    "hideQuickActions": "操作を隠す",
+    "receiptsDisabledMemberNotice": "The Receipts & invoices module is turned off for this workspace. Ask a workspace owner to enable it in Workspace setup.",
+    "enableReceiptsQuickProposal": "Prepare proposal to enable Receipts",
+    "enableReceiptsProposalTitle": "Enable Receipts & invoices module",
+    "enableReceiptsProposalRationale": "Owner requested enabling the Receipts & invoices module to attach and archive receipts in Treso.",
+    "enableReceiptsProposalChatMessage": "I prepared a workspace module proposal below. Confirm it to enable Receipts & invoices."
+  },
+  "tresoPrivacy": {
+    "maskedNotice": "プライバシーモードにより、この画面の金額は非表示です。",
+    "revealAction": "金額を表示",
+    "hideAction": "もう一度隠す",
+    "confirmBlockedHint": "内容を確認して承認するには、このカードの金額を表示してください。",
+    "receiptThumbnailHidden": "プライバシーモード中は書類プレビューを非表示",
+    "chatMaskedPlaceholder": "プライバシーモード中はメッセージを非表示",
+    "chatRevealAction": "チャットを表示",
+    "chatHideAction": "チャットを隠す",
+    "attachmentHidden": "添付ファイル非表示",
+    "amountPlaceholderNeutral": "金額を入力"
+  },
+  "tresoGuide": {
+    "stripHeading": "この画面のガイド",
+    "openTopic": "ガイドを開く",
+    "collapseStrip": "ガイドバーを折りたたむ",
+    "expandStrip": "この画面のガイドを表示",
+    "focusedTopicBadge": "選択中のトピック",
+    "howItWorksButton": "使い方は？",
+    "interactiveBadge": "ステップガイド",
+    "loopbackCallbackWarning": "このURLはローカル開発環境 (localhost/127.0.0.1) を指しています。本番環境では公開HTTPSのURLを使用してください。",
+    "copyFailedManualHint": "自動コピーがブロックされました — 上のテキストを選択して手動でコピーしてください (Ctrl/Cmd+C)。",
+    "copyTemplateLabel": "コピー用テンプレート",
+    "copyButton": "コピー",
+    "stepsHeadingCount": "{{count}} つの設定ステップ",
+    "variantsHeading": "方式を選択",
+    "statusMeaningsHeading": "ステータスの意味",
+    "sectionActiveSignals": "いま有効なヒント",
+    "sectionForScreen": "この画面向け",
+    "sectionInteractiveGuides": "ステップガイド",
+    "sectionRelated": "関連",
+    "sectionGeneral": "全般",
+    "openInteractiveGuide": "ガイドを開く",
+    "hiddenTipsHeading": "非表示のヒント ({{count}})",
+    "restoreSingleTip": "復元",
+    "restoreScreenTips": "この画面のヒントを復元",
+    "dragHandleLabel": "Tresoパネルを展開または折りたたむ",
+    "moduleDisabledTitle": "このモジュールは現在オフです",
+    "moduleDisabledBody": "任意モジュールをオフにしてもデータは削除されません。ワークスペース設定からいつでも再有効化できます。",
+    "readOnlyFallbackNote": "閲覧者（読み取り専用）権限のため、書き込みを伴わない安全なヒントのみ表示しています。"
+  }
+}

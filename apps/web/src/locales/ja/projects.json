@@ -1,0 +1,152 @@
+{
+  "projects": {
+    "title": "プロジェクト・イベント",
+    "description": "実際の台帳キャッシュフローを歪めることなく、複数月にわたるリフォーム、旅行、特別企画を最大3通貨で管理します。",
+    "emptyTitle": "プロジェクトがまだありません",
+    "emptyDescription": "プロジェクトや旅行の予算を作成し、決済通貨ベースで実績支出・予定マイルストーン・返金を追跡しましょう。",
+    "activeCount": "進行中 {{count}}件",
+    "loadingTitle": "プロジェクトを読み込み中",
+    "loadingDescription": "プロジェクト予算と3通貨配分を読み込んでいます。",
+    "errorTitle": "プロジェクトを読み込めませんでした",
+    "errorDescription": "プロジェクトの読み込み中にエラーが発生しました。もう一度お試しください。",
+    "createButton": "新規プロジェクト",
+    "editButton": "プロジェクトを編集",
+    "addPlannedButton": "予定項目を追加",
+    "assignTxButton": "プロジェクトに割り当て",
+    "openProjectsButton": "プロジェクトを開く",
+    "showArchived": "アーカイブ済みを表示",
+    "statuses": {
+      "planned": "計画中",
+      "active": "進行中",
+      "completed": "完了",
+      "archived": "アーカイブ済み"
+    },
+    "partKinds": {
+      "expense": "支出",
+      "refund": "返金",
+      "planned_expense": "支出予定",
+      "expected_refund": "返金予定"
+    },
+    "kpi": {
+      "budget": "予算",
+      "spent": "支出済み",
+      "baseSpent": "基準通貨支出額",
+      "received": "受取済み返金",
+      "planned": "予定コスト",
+      "expected": "返金見込み",
+      "remaining": "残予算",
+      "estimate": "最終見込みコスト",
+      "incompleteValue": "未確定（為替不足）"
+    },
+    "flags": {
+      "excludedFromTypical": "通常の月間支出から除外",
+      "includedInTypical": "通常の月間支出に含む",
+      "linkedAsset": "資産に紐付け済み"
+    },
+    "provenance": {
+      "trigger": "この数値の根拠は？",
+      "period": "分析期間: {{from}} – {{to}}",
+      "asOf": "評価基準日: {{day}}",
+      "currency": "プロジェクト通貨: {{currency}}",
+      "version": "計算式バージョン: {{version}}",
+      "sourcesTitle": "データ・為替ソース",
+      "assumptionsTitle": "前提条件",
+      "incompleteTitle": "為替データ不足 — 0円補完なし",
+      "incompleteDescription": "1件以上の外貨予定項目にシナリオ為替レートまたは確定レートがありません: {{missing}}"
+    },
+    "overruns": {
+      "title": "カテゴリ別上限・超過状況",
+      "empty": "このプロジェクトにはカテゴリ別上限が設定されていません。",
+      "colCategory": "カテゴリ",
+      "colLimit": "上限",
+      "colSpent": "純支出",
+      "colStatus": "状態",
+      "overrunBadge": "{{amount}} 超過",
+      "withinLimitBadge": "上限内"
+    },
+    "topExpenses": {
+      "title": "主な高額支出項目",
+      "empty": "このプロジェクトに割り当てられた実績支出はまだありません。",
+      "colItem": "項目",
+      "colDate": "日付",
+      "colOriginal": "元金額",
+      "colProject": "プロジェクト通貨換算",
+      "colBase": "基準通貨換算",
+      "colFx": "為替ソース"
+    },
+    "parts": {
+      "title": "プロジェクト明細・予定マイルストーン",
+      "empty": "紐付けられた明細や予定はまだありません。",
+      "colKind": "種別",
+      "colLabel": "内容",
+      "colDate": "日付",
+      "colOriginal": "元金額",
+      "colProject": "プロジェクト通貨換算",
+      "colFx": "為替 / シナリオ",
+      "colActions": "操作",
+      "removeButton": "削除",
+      "scenarioTag": "シナリオ: {{source}}",
+      "frozenTag": "確定済み: {{source}}",
+      "cachedTag": "キャッシュ済み公示値: {{source}}",
+      "filterLabel": "Filter project items",
+      "filterAll": "All",
+      "filterLargest": "Largest expenses",
+      "filterPlanned": "Planned"
+    },
+    "documents": {
+      "title": "プロジェクト文書",
+      "empty": "このプロジェクトに添付された文書はまだありません。"
+    },
+    "typical": {
+      "title": "通常月間支出との比較",
+      "description": "除外指定されたプロジェクトは通常の消費平均、予測ベースライン、標準FIRE計算から除かれますが、過去のキャッシュフロー・口座残高・年間合計はそのまま維持されます。",
+      "withoutExcluded": "通常支出（除外プロジェクトなし）",
+      "withProjects": "総支出（全プロジェクト含む）",
+      "delta": "期間中の除外プロジェクト支出"
+    },
+    "form": {
+      "createTitle": "プロジェクト予算を作成",
+      "editTitle": "プロジェクト予算を編集",
+      "nameLabel": "プロジェクト名",
+      "namePlaceholder": "例：プラハ旅行、浴室リフォーム",
+      "currencyLabel": "プロジェクト通貨",
+      "budgetLabel": "総予算 ({{currency}})",
+      "statusLabel": "ステータス",
+      "startsOnLabel": "開始日（任意）",
+      "endsOnLabel": "終了日（任意）",
+      "visibilityLabel": "公開範囲",
+      "visibilityPrivate": "個人",
+      "visibilityShared": "共有",
+      "excludeTypicalLabel": "通常の月間支出から除外する",
+      "excludeTypicalHint": "過去のキャッシュフローや口座残高を変更せずに、通常支出平均と予測ベースラインからこのプロジェクトを除外します。",
+      "saveButton": "プロジェクトを保存",
+      "saving": "保存中…",
+      "cancelButton": "キャンセル",
+      "plannedTitle": "予定項目または返金予定を追加",
+      "plannedKindLabel": "項目種別",
+      "plannedLabel": "内容",
+      "plannedLabelPlaceholder": "例：ホテル残金、航空券デポジット返金",
+      "plannedDateLabel": "予定日",
+      "plannedCurrencyLabel": "通貨",
+      "plannedAmountLabel": "金額",
+      "scenarioFxLabel": "{{currency}}へのシナリオ為替レート（任意、例: 0.04）",
+      "scenarioFxHint": "将来の予定項目にのみ適用され、過去の支出実績には影響しません。",
+      "addPlannedSubmit": "予定項目を追加",
+      "quickAssignLabel": "プロジェクト（任意）",
+      "quickAssignNone": "プロジェクトなし"
+    },
+    "errors": {
+      "overAllocation": "配分額が元取引の未配分残額を超えています。",
+      "notFound": "指定されたプロジェクトまたは元項目が表示範囲内に見つかりませんでした。",
+      "revisionConflict": "このプロジェクトは別タブで更新されました。再読み込みして再度お試しください。",
+      "invalidAmount": "{{currency}}の有効な金額を入力してください。",
+      "nameRequired": "プロジェクト名を入力してください。",
+      "quickAssignFailed": "取引は保存されましたが、プロジェクトへの割り当てに失敗しました。「プロジェクト」画面から割り当ててください。",
+      "generic": "操作に失敗しました。もう一度お試しください。"
+    },
+    "fxSources": {
+      "identity": "No FX conversion",
+      "scenarioUser": "Custom rate"
+    }
+  }
+}

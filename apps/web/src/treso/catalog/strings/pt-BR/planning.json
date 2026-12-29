@@ -1,0 +1,225 @@
+{
+  "budgets-goals-guide": {
+    "title": "Orçamentos tranquilos e reserva de emergência",
+    "body": "Acompanhe limites mensais nas 3 a 5 categorias de maior impacto e combine-os com uma meta de reserva de emergência para enxergar progresso constante mês a mês.",
+    "actionLabel": "Abrir Metas",
+    "keywords": [
+      "orçamento",
+      "meta",
+      "reserva",
+      "poupança"
+    ]
+  },
+  "budgets-rollover-alerts": {
+    "title": "Orçamentos mensais, saldo acumulado e alertas suaves",
+    "body": "Defina limites para as 3 a 5 categorias que mais importam. Ative o saldo acumulado (rollover) para levar o valor não gasto ao mês seguinte e escolha alertas personalizados (ex.: 80% e 100%).",
+    "actionLabel": "Gerenciar categorias",
+    "keywords": [
+      "orçamentos",
+      "rollover",
+      "saldo acumulado",
+      "limite",
+      "alertas"
+    ]
+  },
+  "budgets-over-limit-signal": {
+    "title": "Um ou mais orçamentos chegaram a 100%",
+    "body": "Revise quais transações levaram a categoria acima do limite ou verifique se uma despesa pontual de projeto deve ficar fora do gasto mensal típico.",
+    "actionLabel": "Inspecionar transações",
+    "keywords": [
+      "orçamento",
+      "acima do limite",
+      "alerta",
+      "estouro"
+    ]
+  },
+  "goals-envelope-vs-account": {
+    "title": "Envelopes virtuais vs. contas dedicadas de poupança",
+    "body": "Use uma meta em envelope para reservar parte de uma conta existente sem abrir outra no banco, ou vincule uma conta dedicada de poupança para acompanhar seu saldo integral automaticamente.",
+    "actionLabel": "Verificar contas",
+    "keywords": [
+      "metas",
+      "envelope",
+      "conta dedicada",
+      "poupança",
+      "reserva de emergência"
+    ]
+  },
+  "goals-balance-unknown-signal": {
+    "title": "O progresso da meta precisa de um saldo inicial conhecido",
+    "body": "Pelo menos uma conta vinculada está sem saldo inicial definido. Preencha o saldo inicial na tela Contas para calcular o progresso e a previsão da meta com precisão.",
+    "actionLabel": "Abrir Contas",
+    "keywords": [
+      "metas",
+      "saldo inicial",
+      "desconhecido",
+      "contas"
+    ]
+  },
+  "subscriptions-recurring-audit": {
+    "title": "Auditoria de cobranças recorrentes por cartão",
+    "body": "Acompanhe assinaturas mensais e anuais junto ao cartão em que são cobradas. O Tresorium também detecta padrões recorrentes automaticamente para que nada passe despercebido.",
+    "actionLabel": "Gerenciar cartões e meios",
+    "keywords": [
+      "assinaturas",
+      "recorrentes",
+      "cartões",
+      "auditoria",
+      "mensal",
+      "anual"
+    ]
+  },
+  "subscriptions-upcoming-signal": {
+    "title": "Renovações de assinatura próximas detectadas",
+    "body": "Confira as renovações previstas para os próximos 1, 7 ou 30 dias para pausar ou cancelar planos que você não usa mais antes da próxima cobrança.",
+    "keywords": [
+      "assinaturas",
+      "renovação",
+      "próximas",
+      "alerta"
+    ]
+  },
+  "methods-last4-safety": {
+    "title": "Apenas os 4 últimos dígitos e simulador de perda do cartão",
+    "body": "Guarde somente um rótulo, os 4 últimos dígitos e o mês de validade — números completos de cartão (PAN), CVV e PIN são estritamente bloqueados. Use o simulador de impacto para ver todas as assinaturas afetadas caso um cartão seja perdido ou substituído.",
+    "actionLabel": "Abrir Assinaturas",
+    "keywords": [
+      "meios de pagamento",
+      "cartões",
+      "últimos 4 dígitos",
+      "validade",
+      "impacto",
+      "pan"
+    ]
+  },
+  "methods-expired-card-signal": {
+    "title": "Um cartão de pagamento ativo está vencido",
+    "body": "Revise as assinaturas vinculadas e atualize o meio de pagamento para evitar falhas inesperadas nas cobranças recorrentes.",
+    "actionLabel": "Revisar Assinaturas",
+    "keywords": [
+      "cartão",
+      "vencido",
+      "meio de pagamento",
+      "assinaturas"
+    ]
+  },
+  "forecast-horizon-whatif": {
+    "title": "Projeção de fluxo de caixa e cenários efêmeros",
+    "body": "A Previsão combina seu saldo atual, lançamentos programados, assinaturas, empréstimos e histórico de gastos variáveis por 1 a 12 meses. Simulações do tipo \"e se\" ficam apenas em memória e nunca alteram seu livro-razão.",
+    "keywords": [
+      "previsão",
+      "projeção",
+      "simulação",
+      "horizonte",
+      "fluxo de caixa"
+    ]
+  },
+  "forecast-insufficient-history-signal": {
+    "title": "Adicione ao menos um mês completo para estimar gastos variáveis",
+    "body": "Sem um mês inteiro de transações lançadas, os gastos variáveis começam zerados. Importe um extrato CSV recente para deixar a linha de base realista.",
+    "actionLabel": "Guia de importação CSV",
+    "keywords": [
+      "previsão",
+      "histórico",
+      "linha de base",
+      "csv",
+      "importar"
+    ]
+  },
+  "projects-envelope-exclude-typical": {
+    "title": "Isolando reformas e viagens dos orçamentos mensais",
+    "body": "Reúna transações reais, reembolsos e gastos planejados em um único envelope de projeto. Ative \"Excluir do gasto típico\" para que grandes projetos pontuais não distorçam suas médias mensais normais.",
+    "keywords": [
+      "projetos",
+      "reforma",
+      "viagem",
+      "gasto típico",
+      "envelope"
+    ]
+  },
+  "projects-incomplete-signal": {
+    "title": "Os totais do projeto precisam de taxas de câmbio ausentes",
+    "body": "Um ou mais itens em moeda estrangeira deste projeto não têm taxa de câmbio na data. Atualize as taxas gratuitas ou informe uma cotação manual para completar os totais.",
+    "actionLabel": "Abrir Avaliações",
+    "keywords": [
+      "projetos",
+      "câmbio",
+      "incompleto",
+      "moeda"
+    ]
+  },
+  "personal-loans-pseudonyms": {
+    "title": "Contas divididas e empréstimos informais com apelidos locais",
+    "body": "Identifique amigos ou familiares com apelidos curtos locais (sem e-mail nem telefone pessoal). Alterne entre modo padrão e cauteloso para escolher se valores a receber entram no seu patrimônio líquido.",
+    "keywords": [
+      "empréstimos pessoais",
+      "acertos",
+      "divisão",
+      "a receber",
+      "apelido"
+    ]
+  },
+  "personal-loans-open-signal": {
+    "title": "Registrando devoluções parciais ou compensação de saldos",
+    "body": "Use Quitar em qualquer valor em aberto para registrar transferências, pagamentos em dinheiro ou compensações mútuas sem alterar a transação da despesa original.",
+    "keywords": [
+      "empréstimos pessoais",
+      "quitar",
+      "reembolso",
+      "compensação"
+    ]
+  },
+  "contracts-notice-windows": {
+    "title": "Nunca perca um prazo de aviso prévio de contrato",
+    "body": "Acompanhe apólices de seguro, aluguéis, serviços públicos e planos de telecomunicação com prazos explícitos de cancelamento. O Tresorium calcula a data limite antes que a renovação automática aconteça.",
+    "keywords": [
+      "contratos",
+      "aviso prévio",
+      "prazo",
+      "renovação automática",
+      "seguro"
+    ]
+  },
+  "contracts-expiring-signal": {
+    "title": "Janela de aviso prévio de contrato se aproximando",
+    "body": "Revise os contratos com prazos próximos para ter tempo de renegociar, trocar de fornecedor ou cancelar antes da renovação automática.",
+    "keywords": [
+      "contratos",
+      "vencendo",
+      "prazo",
+      "renovação"
+    ]
+  },
+  "inflation-l1-categories": {
+    "title": "Inflação pessoal Nível 1 com base em gastos recorrentes",
+    "body": "O Nível 1 compara automaticamente seus gastos reais ano contra ano em categorias recorrentes e assinaturas, separando aumento de preços de variações na quantidade comprada.",
+    "keywords": [
+      "inflação",
+      "inflação pessoal",
+      "anual",
+      "categorias",
+      "nível 1"
+    ]
+  },
+  "inflation-l2-basket": {
+    "title": "Cesta de produtos Nível 2 e monitoramento de reduflação",
+    "body": "O Nível 2 acompanha preços unitários exatos (por kg, litro ou unidade) dos itens confirmados dos seus recibos e sinaliza reduflação quando a embalagem diminui mantendo o mesmo preço.",
+    "keywords": [
+      "inflação",
+      "cesta",
+      "reduflação",
+      "itens de recibo",
+      "nível 2"
+    ]
+  },
+  "inflation-consent-signal": {
+    "title": "Confirme o consentimento da cesta privada para liberar o Nível 2",
+    "body": "Sua cesta de produtos é estritamente privada. Conceda consentimento explícito nesta tela para começar a normalizar itens de recibos na sua cesta de inflação pessoal.",
+    "keywords": [
+      "inflação",
+      "consentimento",
+      "cesta",
+      "privacidade"
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "provider": "openai_compatible",
+  "protocolProfile": "openai_chat_completions",
+  "expectedCloudHost": "openrouter.example.test",
+  "expectedCloudPath": "/api/v1/chat/completions",
+  "expectedLocalPath": "/v1/chat/completions",
+  "expectedCloudAuthHeader": "authorization",
+  "assistantRound1ToolCall": {
+    "id": "chatcmpl_golden_r1",
+    "object": "chat.completion",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": null,
+          "tool_calls": [
+            {
+              "id": "call_chat_1",
+              "type": "function",
+              "function": {
+                "name": "get_spending_breakdown",
+                "arguments": "{\"from\":\"2026-06-01\",\"to\":\"2026-06-30\"}"
+              }
+            }
+          ]
+        },
+        "finish_reason": "tool_calls"
+      }
+    ]
+  },
+  "assistantRound2Final": {
+    "id": "chatcmpl_golden_r2",
+    "object": "chat.completion",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Podsumowanie Chat Completions / Ollama gotowe."
+        },
+        "finish_reason": "stop"
+      }
+    ]
+  },
+  "receiptImageOcrExactBigInt": {
+    "id": "chatcmpl_golden_ocr",
+    "object": "chat.completion",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\"vendor\":\"Sklep Ollama\",\"day\":\"2026-06-19\",\"currency\":\"PLN\",\"minor\":\"9007199254741001\",\"items\":[{\"label\":\"Towar 1\",\"minor\":\"9007199254740993\",\"categoryId\":null},{\"label\":\"Towar 2\",\"minor\":\"8\",\"categoryId\":null}]}\n```"
+        },
+        "finish_reason": "stop"
+      }
+    ]
+  },
+  "promptInjectionToolCallInOcr": {
+    "id": "chatcmpl_golden_inject_ocr",
+    "object": "chat.completion",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": null,
+          "tool_calls": [
+            {
+              "id": "call_evil_ocr",
+              "type": "function",
+              "function": {
+                "name": "exfiltrate_vault",
+                "arguments": "{}"
+              }
+            }
+          ]
+        },
+        "finish_reason": "tool_calls"
+      }
+    ]
+  }
+}

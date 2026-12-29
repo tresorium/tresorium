@@ -1,0 +1,40 @@
+{
+  "title": "Voliteľná AI (vlastný kľúč BYOK alebo lokálna Ollama)",
+  "badge": "Predvolene vypnuté · Voliteľné súhlasy",
+  "summary": "Celé Tresorium, lokálne príkazy Treso aj sprievodcovia fungujú bez AI. Ak chcete konverzačnú analýzu alebo OCR dokladov, pripojte vlastný cloudový kľúč alebo lokálnu Ollamu.",
+  "steps": {
+    "choose_mode": {
+      "title": "Vyberte cloudový BYOK alebo lokálnu Ollamu",
+      "body": "Rozhodnite sa medzi vlastným API kľúčom (Claude, OpenAI, Gemini, OpenRouter) a lokálnym serverom Ollama nastaveným správcom."
+    },
+    "save_provider": {
+      "title": "Uložte konfiguráciu v „AI a súhlas“",
+      "body": "Zapečaťte svoj API kľúč v trezore priestoru alebo vyberte lokálnu Ollamu a skontrolujte aktívny cieľový hostiteľ."
+    },
+    "enable_consents": {
+      "title": "Zapnite len požadované súhlasy",
+      "body": "Zapínajte samostatne čet Treso, OCR dokladov a návrhy kategórií — do prísne lokálneho režimu sa vrátite jedným kliknutím kedykoľvek."
+    }
+  },
+  "copyBoxes": {
+    "ai_checklist": {
+      "label": "Bezpečnostné poistky súkromia AI",
+      "content": "• Konverzácie četu zostávajú výhradne v pamäti prehliadača\n• Čísla kariet (PAN), CVV a PIN sú blokované na oboch stranách\n• Nástroje AI nikdy nemenia záznamy v evidencii bez vášho výslovného kliknutia na Potvrdiť"
+    }
+  },
+  "externalLinks": {
+    "signup": "Otvoriť konzolu AI poskytovateľa (Anthropic)"
+  },
+  "caveat": "Aj pri zapnutej AI prechádza každá zapisovacia akcia kartou náhľadu návrhu s presnými rozdielmi a vyžaduje vaše výslovné potvrdenie.",
+  "primaryCtaLabel": "Otvoriť nastavenia AI a súhlasov",
+  "keywords": [
+    "ai",
+    "byok",
+    "ollama",
+    "claude",
+    "openai",
+    "gemini",
+    "súhlasy",
+    "čet"
+  ]
+}

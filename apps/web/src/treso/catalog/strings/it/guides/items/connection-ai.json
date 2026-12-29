@@ -1,0 +1,40 @@
+{
+  "title": "Assistente IA e Treso (Modalità B)",
+  "badge": "Chiave API personale o Ollama locale",
+  "summary": "Chat opzionale con Treso, OCR scontrini e suggerimenti categoria con la tua chiave (Claude, OpenAI, Gemini, OpenRouter) o Ollama locale.",
+  "steps": {
+    "choose_mode": {
+      "title": "Scegli il tuo provider IA o Ollama locale",
+      "body": "Genera una chiave API dal provider preferito (Anthropic Claude, OpenAI, Google AI Studio, OpenRouter) oppure configura Ollama locale."
+    },
+    "save_provider": {
+      "title": "Salva la chiave in «IA e consenso»",
+      "body": "Apri le impostazioni IA, scegli il provider e sigilla privatamente la chiave nel caveau."
+    },
+    "enable_consents": {
+      "title": "Attiva solo i consensi desiderati",
+      "body": "Scegli separatamente chat Treso, OCR scontrini e suggerimenti — puoi tornare alla Modalità senza IA in un clic."
+    }
+  },
+  "copyBoxes": {
+    "ai_checklist": {
+      "label": "Tutele privacy per l'IA",
+      "content": "• Le conversazioni della chat vivono solo nella memoria del browser\n• Numeri di carta (PAN), CVV e PIN sono bloccati su entrambi i lati\n• Gli strumenti IA non modificano mai il libro mastro senza il tuo clic esplicito su Conferma"
+    }
+  },
+  "externalLinks": {
+    "signup": "Apri console del provider IA"
+  },
+  "caveat": "L'IA è spenta per impostazione predefinita (Modalità senza IA). Ogni funzione richiede un consenso separato e le conversazioni restano solo nella memoria del browser.",
+  "primaryCtaLabel": "Apri impostazioni IA",
+  "keywords": [
+    "ia",
+    "byok",
+    "ollama",
+    "claude",
+    "openai",
+    "gemini",
+    "consensi",
+    "chat"
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "dash-day0-start": {
+    "title": "Cum începi în 2 minute",
+    "body": "Adaugă contul tău bancar principal sau încarcă un extras CSV — seiful calculează imediat soldurile exacte, categoriile și pulsul lunar.",
+    "actionLabel": "Importă extras CSV",
+    "keywords": [
+      "start",
+      "cont",
+      "csv",
+      "import",
+      "început"
+    ]
+  },
+  "dash-vault-overview": {
+    "title": "Seiful tău într-o privire calmă",
+    "body": "Cardul principal al seifului afișează soldul net exact și evoluția pe 12 luni. Elementele în așteptare rămân grupate curat sub un singur buton de verificare.",
+    "actionLabel": "Deschide Avere",
+    "keywords": [
+      "tablou de bord",
+      "seif",
+      "avere netă",
+      "grafic"
+    ]
+  },
+  "tx-quick-entry": {
+    "title": "Introducere rapidă și reguli automate",
+    "body": "De fiecare dată când atribui o categorie unui beneficiar, Tresorium poate salva o regulă astfel încât tranzacțiile viitoare să fie clasificate automat.",
+    "actionLabel": "Categorii și reguli",
+    "keywords": [
+      "tranzacții",
+      "cheltuială",
+      "venit",
+      "reguli",
+      "categorii"
+    ]
+  },
+  "import-banks-guide": {
+    "title": "Previzualizare sigură înainte de import",
+    "body": "Fiecare import CSV afișează mai întâi o previzualizare completă și semnalează posibilele duplicate înainte ca vreun rând să atingă registrul.",
+    "actionLabel": "Ghid import CSV",
+    "keywords": [
+      "import",
+      "csv",
+      "bancă",
+      "duplicate",
+      "extras"
+    ]
+  },
+  "dash-day0-first-tx": {
+    "title": "Contul e gata — adaugă prima tranzacție sau un CSV",
+    "body": "Contul tău este configurat, însă registrul este încă gol. Încarcă un extras CSV recent sau scrie o cheltuială în Treso (ex. „45.50 Brutărie”) ca să prindă viață graficele.",
+    "actionLabel": "Ghid pas cu pas CSV",
+    "keywords": [
+      "start",
+      "prima",
+      "tranzacție",
+      "csv",
+      "import"
+    ]
+  },
+  "accounts-opening-balance": {
+    "title": "Sold inițial și limita dintre Ale mele / Ale noastre",
+    "body": "Setează un sold inițial exact pentru ziua în care începi evidența, astfel încât Tresorium să coincidă la ban cu banca. Ale mele vs. Ale noastre controlează vizibilitatea în gospodărie.",
+    "actionLabel": "Cum funcționează confidențialitatea în gospodărie",
+    "keywords": [
+      "conturi",
+      "cont",
+      "sold inițial",
+      "sold",
+      "ale mele",
+      "ale noastre"
+    ]
+  },
+  "accounts-opening-unknown": {
+    "title": "Completează soldul inițial lipsă",
+    "body": "Unul sau mai multe conturi nu au încă un sold inițial. Fără acesta, soldul calculat reflectă doar înregistrările importate, nu soldul complet din bancă.",
+    "actionLabel": "Deschide Conturi",
+    "keywords": [
+      "sold inițial",
+      "sold",
+      "lipsă",
+      "cont"
+    ]
+  },
+  "tx-transfer-vs-expense": {
+    "title": "Transferurile proprii nu sunt cheltuieli",
+    "body": "Când muți bani între propriile conturi (economii sau rambursarea cardului de credit), alege Transfer în loc de Cheltuială, pentru ca totalul lunar să rămână corect.",
+    "actionLabel": "Mergi la câmpul categorie",
+    "keywords": [
+      "transfer",
+      "cheltuială",
+      "tranzacții",
+      "dublă evidență",
+      "categorie"
+    ]
+  },
+  "import-conflicts-help": {
+    "title": "Rezolvă conflictele semnalate înainte de salvare",
+    "body": "Previzualizarea a detectat rânduri care seamănă cu înregistrări deja existente în registru. Verifică fiecare conflict și alege Omite sau Importă oricum înainte de confirmarea lotului.",
+    "actionLabel": "Deschide ghidul CSV",
+    "keywords": [
+      "import",
+      "conflicte",
+      "duplicate",
+      "csv",
+      "previzualizare"
+    ]
+  },
+  "import-invalid-rows-help": {
+    "title": "Corectează rândurile formatate greșit din CSV",
+    "body": "Unele rânduri au o dată, o sumă sau o monedă invalidă. Verifică maparea coloanelor în previzualizare — rândurile invalide nu sunt importate niciodată tacit.",
+    "actionLabel": "Vezi exemplul de structură CSV",
+    "keywords": [
+      "import",
+      "invalid",
+      "rânduri",
+      "csv",
+      "format",
+      "separator"
+    ]
+  },
+  "inbox-automation-overview": {
+    "title": "Inbox: coadă sigură pentru notificările de pe telefon",
+    "body": "Alertele de plată din MacroDroid, Tasker sau Apple Shortcuts ajung mai întâi aici pentru verificare. Nimic nu intră în registru până nu aprobi explicit.",
+    "actionLabel": "Configurare telefon pas cu pas",
+    "keywords": [
+      "inbox",
+      "telefon",
+      "macrodroid",
+      "tasker",
+      "shortcuts",
+      "automatizare",
+      "notificări"
+    ]
+  },
+  "inbox-review-queue-help": {
+    "title": "Evenimentele din Inbox așteaptă decizia ta",
+    "body": "Aprobă alertele de plată valide, atribuie categorii sau respinge duplicatele. Evenimentele respinse cu aceeași cheie de idempotență nu vor mai reapărea.",
+    "actionLabel": "Cum funcționează Inbox",
+    "keywords": [
+      "inbox",
+      "coadă",
+      "așteptare",
+      "verificare"
+    ]
+  },
+  "cashflow-sankey-overview": {
+    "title": "Cum citești diagrama de flux Sankey",
+    "body": "Fluxul separă intrările în stânga de cheltuieli și economii în dreapta. Transferurile interne confirmate între conturile tale sunt excluse automat, ca să nu umfle totalurile.",
+    "actionLabel": "Inspectează tranzacțiile",
+    "keywords": [
+      "flux de numerar",
+      "sankey",
+      "venituri",
+      "cheltuieli",
+      "economii",
+      "transferuri"
+    ]
+  },
+  "cashflow-bars-mobile": {
+    "title": "Bare pe categorii și acces rapid la detalii",
+    "body": "Atinge orice bară de categorie pentru a sări direct la tranzacțiile din perioada selectată. Poți comuta oricând între vederea compactă cu bare și diagrama completă Sankey.",
+    "keywords": [
+      "flux de numerar",
+      "bare",
+      "mobil",
+      "categorii",
+      "detalii"
+    ]
+  },
+  "cashflow-compare-yearly": {
+    "title": "Compararea lunilor și tendințele anuale",
+    "body": "Folosește Comparare pentru a vedea diferențele exacte de la o lună la alta pe categorii sau comută la Anual pentru a analiza toate cele 12 luni alăturat, la nivel de subdiviziune monetară.",
+    "keywords": [
+      "flux de numerar",
+      "comparare",
+      "anual",
+      "tendință",
+      "lună"
+    ]
+  },
+  "cashflow-uncategorized-signal": {
+    "title": "Există elemente necategorizate în această perioadă",
+    "body": "Unele tranzacții din acest interval nu au încă o categorie. Atribuie-le acum sau adaugă o regulă deterministă pentru ca rapoartele viitoare să rămână curate automat.",
+    "actionLabel": "Deschide Categorii și reguli",
+    "keywords": [
+      "necategorizate",
+      "reguli",
+      "categorii",
+      "flux de numerar"
+    ]
+  },
+  "banks-ais-readonly": {
+    "title": "Open banking doar-citire (AIS) și consimțământ pe 90 de zile",
+    "body": "Conexiunile bancare folosesc exclusiv acces doar-citire prin serviciul AIS — Tresorium nu poate iniția niciodată plăți. Consimțămintele bancare sunt valabile de regulă 90 de zile și pot fi reînnoite sau revocate oricând.",
+    "actionLabel": "Ghid Enable Banking",
+    "keywords": [
+      "bănci",
+      "enable banking",
+      "ais",
+      "psd2",
+      "consimțământ",
+      "doar-citire"
+    ]
+  },
+  "banks-consent-expiring-signal": {
+    "title": "Consimțământul bancar expiră în mai puțin de 14 zile",
+    "body": "Reînnoiește autorizarea bancară înainte de expirare, astfel încât importurile automate de tranzacții să continue fără întreruperi.",
+    "keywords": [
+      "bancă",
+      "consimțământ",
+      "expirare",
+      "reînnoire",
+      "90 zile"
+    ]
+  },
+  "banks-connection-expired-signal": {
+    "title": "O conexiune bancară a expirat",
+    "body": "Reconectează banca pentru a relua preluarea extraselor noi. Tranzacțiile deja sincronizate rămân păstrate în siguranță în registrul tău.",
+    "keywords": [
+      "bancă",
+      "expirat",
+      "reconectare",
+      "sincronizare"
+    ]
+  },
+  "rules-priority-order": {
+    "title": "Cum funcționează prioritatea regulilor deterministe",
+    "body": "Regulile rulează întotdeauna înaintea oricărei sugestii AI opționale, în ordinea priorității (numărul mai mic are prioritate). Poți testa tipare regex sau instala oricând un pachet regional de pornire.",
+    "keywords": [
+      "reguli",
+      "prioritate",
+      "regex",
+      "categorisire",
+      "pachet reguli"
+    ]
+  },
+  "rules-categories-hierarchy": {
+    "title": "Categorii pe două niveluri și arhivare sigură",
+    "body": "Păstrează categoriile principale clare (ex. Locuință, Alimentație, Transport), cu subcategorii opționale dedesubt. Arhivarea unei categorii o ascunde din liste fără a afecta rapoartele istorice.",
+    "keywords": [
+      "categorii",
+      "ierarhie",
+      "arhivare",
+      "subcategorii"
+    ]
+  },
+  "rules-tags-crosscut": {
+    "title": "Etichete transversale fără a dubla categoriile",
+    "body": "Folosește etichete pentru teme care traversează mai multe categorii — cum ar fi o călătorie, o cheltuială deductibilă sau una decontabilă — în loc să multiplici arborele de categorii.",
+    "keywords": [
+      "etichete",
+      "taguri",
+      "filtru",
+      "categorii"
+    ]
+  },
+  "rules-empty-signal": {
+    "title": "Încă nu ai reguli active de categorisire",
+    "body": "Creează prima regulă pentru un beneficiar recurent sau aplică un pachet de pornire ca tranzacțiile importate să se clasifice automat.",
+    "keywords": [
+      "reguli",
+      "pornire",
+      "gol",
+      "automatizare"
+    ]
+  }
+}

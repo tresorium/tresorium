@@ -1,0 +1,39 @@
+{
+  "title": "MetalpriceAPI",
+  "badge": "Quota gratuita o piano a pagamento",
+  "summary": "Prezzi spot globali per argento (XAG), platino (XPT), palladio (XPD) e oro per oncia troy.",
+  "steps": {
+    "check_free_nbp": {
+      "title": "Crea un account MetalpriceAPI",
+      "body": "Registrati se desideri prezzi automatici per argento, platino, palladio o oro in USD/EUR per oncia troy."
+    },
+    "copy_key": {
+      "title": "Copia la chiave API dalla dashboard",
+      "body": "Dopo l'accesso, individua la tua chiave API nella dashboard principale di MetalpriceAPI e copiala."
+    },
+    "test_units": {
+      "title": "Incolla, testa e sigilla in Tresorium",
+      "body": "Incolla la chiave nella scheda MetalpriceAPI, testa la connessione e salvala nel caveau."
+    }
+  },
+  "copyBoxes": {
+    "metalpriceapi_checklist": {
+      "label": "Unità di prezzo dei metalli",
+      "content": "• Oro NBP (gratuito): PLN per 1 grammo\n• MetalpriceAPI: USD / EUR per oncia troy (31,1035 g)\n• Prezzi manuali e CSV funzionano sempre senza chiave"
+    }
+  },
+  "externalLinks": {
+    "signup": "Registrati su MetalpriceAPI"
+  },
+  "caveat": "L'oro ufficiale NBP (PLN/g) funziona già senza alcuna chiave. MetalpriceAPI è opzionale per argento, platino, palladio o quotazioni in USD/EUR per oncia troy.",
+  "primaryCtaLabel": "Vai al modulo chiave",
+  "keywords": [
+    "metalpriceapi",
+    "metalli",
+    "oro",
+    "argento",
+    "platino",
+    "oncia",
+    "nbp"
+  ]
+}

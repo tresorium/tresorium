@@ -1,0 +1,188 @@
+{
+  "splitThreeToTwoThreeSells": {
+    "buy": {
+      "quantity": { "atoms": "2", "scale": 0 },
+      "grossPln": "1000",
+      "feePln": "1",
+      "occurredAt": "2026-01-10T10:00:00.000Z",
+      "taxDay": "2026-01-12"
+    },
+    "split": {
+      "splitRatio": { "n": "3", "d": "2" },
+      "occurredAt": "2026-01-15T08:00:00.000Z",
+      "taxDay": "2026-01-15"
+    },
+    "sells": [
+      {
+        "quantity": { "atoms": "1", "scale": 0 },
+        "grossPln": "500",
+        "feePln": "2",
+        "occurredAt": "2026-02-01T10:00:00.000Z",
+        "taxDay": "2026-02-03"
+      },
+      {
+        "quantity": { "atoms": "1", "scale": 0 },
+        "grossPln": "520",
+        "feePln": "2",
+        "occurredAt": "2026-02-02T10:00:00.000Z",
+        "taxDay": "2026-02-04"
+      },
+      {
+        "quantity": { "atoms": "1", "scale": 0 },
+        "grossPln": "540",
+        "feePln": "2",
+        "occurredAt": "2026-02-03T10:00:00.000Z",
+        "taxDay": "2026-02-05"
+      }
+    ],
+    "expectedCosts": ["334", "333", "334"],
+    "expectedTotalCost": "1001"
+  },
+  "multiLotAndOversell": {
+    "lots": [
+      {
+        "quantity": { "atoms": "2", "scale": 0 },
+        "grossPln": "1000",
+        "feePln": "10",
+        "occurredAt": "2026-01-05T10:00:00.000Z",
+        "taxDay": "2026-01-07"
+      },
+      {
+        "quantity": { "atoms": "3", "scale": 0 },
+        "grossPln": "1800",
+        "feePln": "15",
+        "occurredAt": "2026-01-10T10:00:00.000Z",
+        "taxDay": "2026-01-12"
+      }
+    ],
+    "validSell": {
+      "quantity": { "atoms": "4", "scale": 0 },
+      "grossPln": "3200",
+      "feePln": "20",
+      "occurredAt": "2026-02-01T10:00:00.000Z",
+      "taxDay": "2026-02-03"
+    },
+    "expectedMatchCosts": ["1010", "1210"],
+    "expectedMatchGross": ["1600", "1600"],
+    "expectedMatchSellFees": ["10", "10"],
+    "expectedRealizedCost": "2220",
+    "expectedRealizedNetProceeds": "3180",
+    "expectedRealizedGain": "960",
+    "expectedRemainingAtoms": "1",
+    "expectedRemainingCost": "605",
+    "oversell": {
+      "quantity": { "atoms": "2", "scale": 0 },
+      "grossPln": "1600",
+      "feePln": "10",
+      "occurredAt": "2026-02-10T10:00:00.000Z",
+      "taxDay": "2026-02-12"
+    }
+  },
+  "sellBeforeAndAfterSplit": {
+    "buy": {
+      "quantity": { "atoms": "4", "scale": 0 },
+      "grossPln": "1000",
+      "feePln": "1",
+      "occurredAt": "2026-01-05T10:00:00.000Z",
+      "taxDay": "2026-01-07"
+    },
+    "preSplitSell": {
+      "quantity": { "atoms": "1", "scale": 0 },
+      "grossPln": "400",
+      "feePln": "0",
+      "occurredAt": "2026-01-10T10:00:00.000Z",
+      "taxDay": "2026-01-12"
+    },
+    "split": {
+      "splitRatio": { "n": "2", "d": "1" },
+      "occurredAt": "2026-01-15T08:00:00.000Z",
+      "taxDay": "2026-01-15"
+    },
+    "postSplitSells": [
+      {
+        "quantity": { "atoms": "2", "scale": 0 },
+        "grossPln": "450",
+        "feePln": "1",
+        "occurredAt": "2026-01-20T10:00:00.000Z",
+        "taxDay": "2026-01-22"
+      },
+      {
+        "quantity": { "atoms": "4", "scale": 0 },
+        "grossPln": "900",
+        "feePln": "2",
+        "occurredAt": "2026-01-25T10:00:00.000Z",
+        "taxDay": "2026-01-27"
+      }
+    ],
+    "expectedCosts": ["250", "250", "501"],
+    "expectedTotalCost": "1001"
+  },
+  "cashInLieuSplit": {
+    "buy": {
+      "quantity": { "atoms": "1", "scale": 0 },
+      "grossPln": "1000",
+      "feePln": "1",
+      "occurredAt": "2026-01-05T10:00:00.000Z",
+      "taxDay": "2026-01-07"
+    },
+    "split": {
+      "splitRatio": { "n": "3", "d": "2" },
+      "occurredAt": "2026-01-15T08:00:00.000Z",
+      "taxDay": "2026-01-15",
+      "cashInLieu": {
+        "proceedsPln": "600",
+        "feePln": "10"
+      }
+    },
+    "finalSell": {
+      "quantity": { "atoms": "1", "scale": 0 },
+      "grossPln": "1200",
+      "feePln": "5",
+      "occurredAt": "2026-01-25T10:00:00.000Z",
+      "taxDay": "2026-01-27"
+    },
+    "expectedCashInLieuCost": "334",
+    "expectedFinalSellCost": "667",
+    "expectedTotalCost": "1001"
+  },
+  "retroactiveBackdatedBuy": {
+    "initialBuys": [
+      {
+        "label": "buy-jan-10",
+        "quantity": { "atoms": "200000000", "scale": 8 },
+        "grossMinor": "1000",
+        "feeMinor": "10",
+        "occurredAt": "2026-01-10T10:00:00.000Z",
+        "taxDay": "2026-01-12"
+      },
+      {
+        "label": "buy-jan-20",
+        "quantity": { "atoms": "200000000", "scale": 8 },
+        "grossMinor": "2000",
+        "feeMinor": "20",
+        "occurredAt": "2026-01-20T10:00:00.000Z",
+        "taxDay": "2026-01-22"
+      }
+    ],
+    "sell": {
+      "label": "sell-feb-10",
+      "quantity": { "atoms": "200000000", "scale": 8 },
+      "grossMinor": "3000",
+      "feeMinor": "15",
+      "occurredAt": "2026-02-10T10:00:00.000Z",
+      "taxDay": "2026-02-12"
+    },
+    "backdatedBuy": {
+      "label": "buy-jan-05-backdated",
+      "quantity": { "atoms": "200000000", "scale": 8 },
+      "grossMinor": "600",
+      "feeMinor": "6",
+      "occurredAt": "2026-01-05T10:00:00.000Z",
+      "taxDay": "2026-01-07"
+    },
+    "expectedGen1MatchCost": "1010",
+    "expectedGen1Gain": "1975",
+    "expectedGen2MatchCost": "606",
+    "expectedGen2Gain": "2379"
+  }
+}

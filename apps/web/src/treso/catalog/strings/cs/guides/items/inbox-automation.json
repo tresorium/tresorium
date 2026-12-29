@@ -1,0 +1,78 @@
+{
+  "title": "Automatizace Finanční schránky z telefonu",
+  "badge": "Lokálně bez AI · Jen alias + token",
+  "summary": "Přeposílejte platební oznámení z Androidu nebo iOS přímo do kontrolní fronty Finanční schránky v Tresorium. Příchozí události před zápisem do účetní knihy čekají na vaše schválení.",
+  "steps": {
+    "enable_module": {
+      "title": "Ověřte, že je modul Finanční schránka zapnutý",
+      "body": "V Nastavení prostoru zkontrolujte, zda je modul Finanční schránka aktivní pro cílový pracovní prostor."
+    },
+    "create_alias": {
+      "title": "Vytvořte alias účtu v sekci Zabezpečení a přístup",
+      "body": "Na obrazovce Zabezpečení a přístup přidejte krátký čitelný alias (např. osobni-karta) napojený na účet — váš telefon tak nikdy neposílá skutečný IBAN ani interní identifikátory."
+    },
+    "create_token": {
+      "title": "Vygenerujte token zařízení s minimálními oprávněními",
+      "body": "Vytvořte vyhrazený osobní přístupový token (PAT) omezený přísně na zápis do Finanční schránky a jednorázově jej zkopírujte přímo do automatizační aplikace v telefonu."
+    },
+    "configure_device": {
+      "title": "Nastavte požadavek HTTP POST v telefonu",
+      "body": "Použijte šablony hlaviček a JSON těla níže (s jedinečným klíčem idempotence pro každou událost) a vyberte variantu své automatizační aplikace."
+    },
+    "test_event": {
+      "title": "Odešlete testovací událost a schvalte ji ve Finanční schránce",
+      "body": "Pošlete drobné zkušební oznámení, otevřete Finanční schránku v Tresorium a položku schvalte nebo zamítněte — opakovaná odeslání se stejným klíčem idempotence se bezpečně sloučí."
+    }
+  },
+  "copyBoxes": {
+    "inbox_json_template": {
+      "label": "Šablona JSON těla (bez tajných údajů)",
+      "hint": "Záporná hodnota v nejmenších jednotkách znamená výdaj (např. -4299 = -42,99). Nahraďte accountAlias aliasem vytvořeným v Zabezpečení a přístup."
+    },
+    "inbox_headers_template": {
+      "label": "Šablona HTTP hlaviček",
+      "hint": "Nahraďte <device-inbox-token> svým PAT tokenem pouze přímo v aplikaci v telefonu — nikdy nevkládejte živé tokeny do poznámek ani chatu."
+    }
+  },
+  "variants": {
+    "macrodroid": {
+      "label": "MacroDroid (Android)",
+      "body": "Spouštěč: přijaté oznámení z bankovní aplikace. Akce: HTTP Request (POST) s typem application/json, hlavičkou Authorization Bearer a hlavičkou Idempotency-Key složenou z časové značky a částky."
+    },
+    "tasker": {
+      "label": "Tasker (Android)",
+      "body": "Profil: Event → UI → Notification (bankovní aplikace). Úloha: HTTP Request POST s JSON tělem výše za použití lokálních proměnných pro částku a obchodníka."
+    },
+    "apple_shortcuts": {
+      "label": "Apple Shortcuts (iOS)",
+      "body": "Automatizace: Transakce Apple Pay (Peněženka). Akce: Načíst obsah URL metodou POST, nastavit hlavičky Authorization a Idempotency-Key a předat částku transakce a obchodníka."
+    },
+    "custom": {
+      "label": "Vlastní skript / webhook",
+      "body": "Odešlete požadavek HTTPS POST na /api/v1/inbox vaší instance Tresorium s jedinečnou hlavičkou Idempotency-Key, aby síťová opakování nikdy nevytvářela duplicity."
+    }
+  },
+  "conditionalWarnings": {
+    "no_sensitive_payload": {
+      "title": "Nikdy neposílejte celá čísla karet ani SMS kódy",
+      "body": "Do JSON těla vkládejte pouze částku, měnu, časové razítko, obchodníka a alias. Čísla karet (PAN), CVV/CVC a jednorázové bezpečnostní kódy jsou přísně zakázány."
+    },
+    "no_aliases": {
+      "title": "Zatím nemáte nastavený žádný alias účtu",
+      "body": "V sekci Zabezpečení a přístup zatím není vytvořen alias pro Finanční schránku. Před odesíláním událostí z telefonu přidejte alespoň jeden alias."
+    }
+  },
+  "caveat": "Každá událost ve Finanční schránce nejprve přistane v kontrolní frontě — Tresorium nikdy nezaúčtuje externí oznámení bez vašeho schválení nebo výslovného pravidla.",
+  "primaryCtaLabel": "Přejít na aliasy v Zabezpečení a přístup",
+  "keywords": [
+    "finanční schránka",
+    "macrodroid",
+    "tasker",
+    "apple shortcuts",
+    "zkratky",
+    "alias",
+    "telefon",
+    "automatizace",
+    "token"
+  ]
+}

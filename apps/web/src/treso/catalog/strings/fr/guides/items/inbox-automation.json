@@ -1,0 +1,78 @@
+{
+  "title": "Automatisation mobile vers la Boîte",
+  "badge": "Local sans IA · Alias + jeton uniquement",
+  "summary": "Transférez vos alertes de paiement depuis Android ou iOS directement dans la file de validation de la Boîte Tresorium. Les événements entrants attendent votre confirmation avant d'entrer dans le grand livre.",
+  "steps": {
+    "enable_module": {
+      "title": "Vérifiez que le module Boîte est activé",
+      "body": "Dans Configuration, assurez-vous que le module Boîte est activé pour l'espace de travail cible."
+    },
+    "create_alias": {
+      "title": "Créez un alias de compte dans Sécurité",
+      "body": "Sur l'écran Sécurité, ajoutez un alias court et lisible (ex. personal-card) lié à un compte — votre téléphone n'envoie jamais d'IBAN brut ni d'identifiant interne."
+    },
+    "create_token": {
+      "title": "Générez un jeton d'appareil à privilèges minimaux",
+      "body": "Créez un Personal Access Token dédié, limité strictement aux écritures vers la Boîte, et copiez-le une seule fois directement dans votre application d'automatisation mobile."
+    },
+    "configure_device": {
+      "title": "Configurez la requête HTTP POST sur votre téléphone",
+      "body": "Utilisez les modèles d'en-têtes et de corps JSON ci-dessous (avec un Idempotency-Key unique par événement) et choisissez la variante de votre application."
+    },
+    "test_event": {
+      "title": "Envoyez un événement de test et validez-le dans la Boîte",
+      "body": "Envoyez une petite notification de test, ouvrez la Boîte dans Tresorium puis approuvez-la ou écartez-la — les tentatives répétées portant le même Idempotency-Key sont dédupliquées automatiquement."
+    }
+  },
+  "copyBoxes": {
+    "inbox_json_template": {
+      "label": "Modèle de charge utile JSON (sans secrets)",
+      "hint": "Les unités mineures négatives représentent une dépense (ex. -4299 = -42,99). Remplacez accountAlias par l'alias créé dans Sécurité."
+    },
+    "inbox_headers_template": {
+      "label": "Modèle d'en-têtes HTTP",
+      "hint": "Remplacez <device-inbox-token> par votre PAT uniquement dans votre application mobile — ne collez jamais un jeton actif dans des notes ou un chat."
+    }
+  },
+  "variants": {
+    "macrodroid": {
+      "label": "MacroDroid (Android)",
+      "body": "Déclencheur : notification reçue de votre application bancaire. Action : requête HTTP (POST) en application/json, en-tête Authorization Bearer et Idempotency-Key formé à partir de l'horodatage + montant."
+    },
+    "tasker": {
+      "label": "Tasker (Android)",
+      "body": "Profil : Event → UI → Notification (application bancaire). Tâche : requête HTTP POST avec le corps JSON ci-dessus et vos variables locales pour le montant et le marchand."
+    },
+    "apple_shortcuts": {
+      "label": "Apple Shortcuts (iOS)",
+      "body": "Automatisation : transaction Apple Pay (Cartes). Action : Obtenir le contenu de l'URL en POST, renseigner les en-têtes Authorization et Idempotency-Key, et transmettre le montant et le marchand."
+    },
+    "custom": {
+      "label": "Script personnalisé / webhook",
+      "body": "Envoyez un HTTPS POST vers /api/v1/inbox sur votre instance Tresorium avec un en-tête Idempotency-Key unique afin que les relances réseau ne créent jamais de doublons."
+    }
+  },
+  "conditionalWarnings": {
+    "no_sensitive_payload": {
+      "title": "N'envoyez jamais de numéro de carte complet ni de code SMS",
+      "body": "N'incluez dans votre JSON que le montant, la devise, l'horodatage, le marchand et l'alias. Tout numéro de carte complet (PAN), code CVV/CVC ou code à usage unique est strictement interdit."
+    },
+    "no_aliases": {
+      "title": "Aucun alias de compte configuré pour le moment",
+      "body": "Vous n'avez pas encore créé d'alias de boîte dans Sécurité. Ajoutez au moins un alias avant d'envoyer des événements depuis votre téléphone."
+    }
+  },
+  "caveat": "Chaque événement de la Boîte passe d'abord en file de contrôle — Tresorium ne comptabilise jamais de notifications externes sans votre validation ou une règle explicite.",
+  "primaryCtaLabel": "Aller aux alias dans Sécurité",
+  "keywords": [
+    "boîte",
+    "macrodroid",
+    "tasker",
+    "apple shortcuts",
+    "shortcuts",
+    "alias",
+    "téléphone",
+    "automatisation",
+    "jeton"
+  ]
+}

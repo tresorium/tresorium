@@ -1,0 +1,126 @@
+{
+  "emergencyVault": {
+    "title": "应急档案",
+    "description": "受二次身份验证保护的财务延续清单，为可信赖的家庭联系人准备关键指引。",
+    "emptyTitle": "应急档案为空",
+    "emptyDescription": "在新鲜二次认证保护下存放关键机构索引及定期复核提醒。",
+    "reviewInterval": "每 {{days}} 天定期复核一次",
+    "reviewNeeded": "建议复核",
+    "upToDate": "已是最新",
+    "reviewReasonsTitle": "复核触发原因",
+    "reviewReasons": {
+      "empty_vault": "尚未保存任何延续清单条目",
+      "review_date_due": "已到达预定复核日期",
+      "wealth_changed": "自上次更新档案以来，账户或资产已发生变动"
+    },
+    "forbiddenTitle": "严禁填写密码、PIN 码、完整卡号、CVV、2FA 密钥、恢复码、API 令牌、私钥及助记词。",
+    "limitationNotice": "格式校验会拦截已知格式的凭证、卡号、私钥、助记词和令牌，但无法保证识别写成普通词语的任意密码。请绝不录入任何密码或密钥；原始备注及附件文本绝不会被自动导入。",
+    "addItemTitle": "添加受控延续条目",
+    "editItemTitle": "更新延续条目",
+    "formHint": "简短说明不超过 240 个字符。仅接受末 4 位卡号及经格式校验的公开加密钱包地址。",
+    "itemsTitle": "已保存的延续条目",
+    "itemsDescription": "使用您的范围 DEK 加密；绝不包含在标准 ZIP 备份中。",
+    "inventoryTitle": "检测到的资产与合同索引",
+    "inventoryDescription": "来自您可见范围的概要索引（不含原始备注或附件正文）。",
+    "inventoryCount": "{{count}} 项可见记录",
+    "actions": "操作",
+    "saveBtn": "保存条目",
+    "updateBtn": "更新条目",
+    "saving": "保存中…",
+    "editBtn": "编辑",
+    "cancelEdit": "取消",
+    "savedNotice": "延续条目已加密保存。",
+    "updatedNotice": "延续条目已更新。",
+    "loadError": "无法加载应急档案条目。",
+    "saveError": "无法保存应急档案条目。",
+    "visibility": {
+      "private": "私有（仅我可见）",
+      "shared": "共享（家庭可见）"
+    },
+    "fields": {
+      "section": "类别",
+      "visibility": "可见范围",
+      "label": "机构或项目名称",
+      "contact": "联系渠道",
+      "instruction": "应急处理指引",
+      "last4": "末 4 位编号（可选）",
+      "location": "纸质文档或硬件存放位置（可选）",
+      "publicAddress": "公开加密钱包地址（可选）",
+      "reviewOn": "下次复核日期（可选）"
+    },
+    "placeholders": {
+      "label": "例如：主力银行活期账户",
+      "contact": "例如：遗产客服热线或理财顾问电话",
+      "instruction": "例如：携证件至网点办理；切勿填写密码或 PIN",
+      "location": "例如：家中资料柜第 2 层文件夹",
+      "publicAddress": "例如：bc1...、0x... 或 solana:..."
+    },
+    "sections": {
+      "banks": "银行",
+      "brokers": "券商",
+      "bonds": "国债",
+      "crypto": "加密资产",
+      "metals": "贵金属",
+      "real_estate": "房产",
+      "vehicles": "车辆",
+      "loans": "贷款与负债",
+      "policies": "保险与保单",
+      "business": "企业与财税",
+      "instructions": "指引与联系人"
+    },
+    "export": {
+      "title": "需二次认证的可打印 HTML/PDF 导出",
+      "description": "生成独立离线 HTML 文档以便本地打印为 PDF，零外部资源加载、零 PWA 缓存且严格隔离范围。",
+      "scopeLabel": "包含的财富范围",
+      "views": {
+        "mine": "我的财富（仅私有）",
+        "ours": "共享（仅家庭）",
+        "all": "我的 + 共享（绝不含伴侣私有数据）"
+      },
+      "amountsLabel": "金额披露程度",
+      "amounts": {
+        "none": "不显示金额（默认）",
+        "approximate": "近似金额（四舍五入至千位）",
+        "full": "完整精确金额"
+      },
+      "includeLocations": "包含贵重物品与硬件的物理存放位置",
+      "includeAddresses": "包含公开加密钱包地址",
+      "selectCol": "包含",
+      "selectionModeLabel": "导出选择模式",
+      "selectionModes": {
+        "explicit": "仅导出显式勾选的条目（{{items}} 条档案项，{{inventory}} 条资产索引）",
+        "allInView": "导出所选范围内的全部可见条目（需显式确认）"
+      },
+      "selectionRequired": "请在上方至少勾选一条档案条目或资产索引，或显式切换为导出范围内全部条目。",
+      "reauthPasswordLabel": "输入您的密码以授权本次一次性导出",
+      "noAutoDeliveryNotice": "Tresorium 绝不会自动发送应急档案文件，也不提供“失联自动触发”机制。每位伴侣须自行确认并导出其私有部分。",
+      "downloadHtmlBtn": "确认并下载可打印 HTML",
+      "exporting": "正在授权并导出…",
+      "downloadedNotice": "可打印的应急档案 HTML 已下载至本地。您可离线打开并按需打印为 PDF。",
+      "passwordRequired": "请输入当前密码以确认导出。",
+      "reauthFailed": "二次身份验证失败，请核对密码后重试。",
+      "failed": "应急档案导出失败或已被拦截。",
+      "outOfScopeBadge": "超出导出范围",
+      "summaryTitle": "导出摘要",
+      "summaryIncluded": "将在“{{scope}}”范围内导出 {{total}} 条记录（{{items}} 条保险箱条目，{{inventory}} 条资产清单）。",
+      "scopeMismatchWarning": "有 {{excluded}} 项已选记录超出当前范围（{{scope}}）将被省略。导出前请将范围扩大为“全部”或取消勾选这些项目。",
+      "expandScopeAction": "包含全部范围",
+      "pruneExcludedAction": "取消勾选范围外条目",
+      "scopeSyncing": "正在同步所选范围的摘要…",
+      "scopeSyncError": "无法加载所选导出范围的条目，请重试。"
+    },
+    "bundle": {
+      "recipientLabel": "离线 age 公钥接收方（可选，用于 .zip.age 加密包）",
+      "recipientPlaceholder": "age1pq1... 或 age1...",
+      "separateChannelHint": "请仅粘贴公开的 age 接收公钥（严禁粘贴 AGE-SECRET-KEY-...）。请通过独立的物理或带外渠道交付私钥，并提前离线测试解密一次。",
+      "downloadAgeBtn": "确认并下载加密 .zip.age 归档包",
+      "recipientRequired": "请输入有效的公开 age 接收公钥（age1pq1... 或 age1...）以创建加密包。",
+      "downloadedNotice": "加密的 .zip.age 应急档案包已下载。请使用官方 age v1.4.0 测试离线解密并核验 manifest.json 的 SHA-256 哈希值。",
+      "failed": "加密应急档案包导出失败或已被拦截。"
+    },
+    "statusChecking": "检查中...",
+    "statusError": "状态不可用",
+    "statusEmpty": "尚未配置",
+    "closeFormBtn": "隐藏表单"
+  }
+}

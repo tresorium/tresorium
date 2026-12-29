@@ -1,0 +1,1191 @@
+{
+  "brand": {
+    "name": "Tresorium",
+    "subtitle": "Sistem Keuangan Pribadi & Kekayaan"
+  },
+  "common": {
+    "cancel": "Batal",
+    "close": "Tutup",
+    "save": "Simpan",
+    "saving": "Menyimpan…",
+    "retry": "Coba lagi",
+    "signOut": "Keluar",
+    "skipToContent": "Lewati ke konten utama",
+    "navigation": "Navigasi utama",
+    "toggleMenu": "Buka/tutup menu navigasi",
+    "switchLanguage": "Ganti bahasa antarmuka",
+    "optIn": "Opsional",
+    "active": "Aktif",
+    "enabledCount": "{{count}} aktif",
+    "delete": "Hapus",
+    "loading": "Memuat…"
+  },
+  "nav": {
+    "dashboard": "Dasbor",
+    "cashflow": "Arus kas & Sankey",
+    "budgets": "Anggaran",
+    "goals": "Target",
+    "investments": "Investasi",
+    "netWorth": "Kekayaan bersih",
+    "crypto": "Saldo kripto",
+    "metals": "Logam mulia",
+    "property": "Properti & utang",
+    "retirement": "Batas pensiun",
+    "bonds": "Obligasi negara",
+    "taxReport": "Laporan pajak (PIT-38)",
+    "capture": "Struk & tangkap",
+    "archive": "Arsip & garansi",
+    "subscriptions": "Langganan",
+    "methods": "Kartu & metode",
+    "forecast": "Proyeksi",
+    "household": "Rumah tangga",
+    "settlements": "Penyelesaian",
+    "transactions": "Entri cepat",
+    "import": "Impor mutasi",
+    "banks": "Koneksi bank",
+    "accounts": "Rekening",
+    "rules": "Kategori & aturan",
+    "export": "Cadangan data penuh",
+    "onboarding": "Pengaturan ruang",
+    "assistant": "Asisten AI & MCP",
+    "suggestions": "Saran AI",
+    "aiSettings": "AI & izin",
+    "security": "Keamanan & akses",
+    "workspacesSwitch": "Ruang kerja & keluar",
+    "activeModulesTitle": "Modul aktif",
+    "groups": {
+      "daily": "Harian",
+      "planning": "Perencanaan",
+      "wealth": "Kekayaan",
+      "system": "Sistem"
+    },
+    "start": "Beranda",
+    "transactionsShort": "Transaksi",
+    "wealthHub": "Aset",
+    "moreGroup": "Lainnya",
+    "modeSimple": "Mode sederhana",
+    "modeFull": "Mode lengkap",
+    "modeSwitchLabel": "Ganti mode navigasi",
+    "businessIncome": "Pendapatan",
+    "businessCosts": "Biaya & pajak",
+    "businessDocuments": "Dokumen",
+    "businessAccountant": "Untuk akuntan",
+    "connections": "Koneksi & data",
+    "valuations": "Valuasi"
+  },
+  "viewSwitcher": {
+    "label": "Cakupan tampilan",
+    "mine": "Milik saya",
+    "ours": "Bersama",
+    "all": "Semua",
+    "hintMine": "Hanya rekening, transaksi, anggaran, dan laporan pribadi Anda",
+    "hintOurs": "Hanya rekening, transaksi, anggaran, dan laporan rumah tangga bersama",
+    "hintAll": "Semua data yang terlihat bagi Anda: catatan rumah tangga bersama serta catatan pribadi Anda"
+  },
+  "appearance": {
+    "button": "Tampilan",
+    "title": "Tema & Tampilan",
+    "description": "Pratinjau dan simpan tema visual, mode warna, serta tata letak navigasi Anda.",
+    "themeLabel": "Tema visual",
+    "modeLabel": "Mode warna",
+    "layoutLabel": "Tata letak navigasi",
+    "save": "Simpan tampilan",
+    "saving": "Menyimpan…",
+    "saveError": "Tidak dapat menyimpan preferensi tampilan.",
+    "themes": {
+      "emerald": "Emerald Neo",
+      "cobalt": "Cobalt Glass",
+      "swiss": "Swiss Private Bank",
+      "nordic": "Nordic Quiet",
+      "terminal": "Fintech Pro",
+      "organic": "Organic Craft"
+    },
+    "modes": {
+      "light": "Terang",
+      "dark": "Gelap",
+      "system": "Sistem"
+    },
+    "layouts": {
+      "sidebar": "Bilah sisi",
+      "top-nav": "Navigasi atas"
+    },
+    "motionLabel": "Animasi",
+    "motion": {
+      "full": "Penuh",
+      "reduced": "Dikurangi",
+      "off": "Mati"
+    }
+  },
+  "countries": {
+    "PL": "Polandia (PL)",
+    "DE": "Jerman (DE)",
+    "GB": "Britania Raya (GB)",
+    "US": "Amerika Serikat (US)",
+    "FR": "Prancis (FR)",
+    "CZ": "Ceko (CZ)",
+    "CH": "Swiss (CH)",
+    "NL": "Belanda (NL)",
+    "SE": "Swedia (SE)",
+    "CA": "Kanada (CA)"
+  },
+  "modules": {
+    "budgets": {
+      "title": "Anggaran",
+      "description": "Amplop kategori bulanan, batas pengeluaran, dan peringatan ambang."
+    },
+    "goals": {
+      "title": "Target tabungan",
+      "description": "Dana darurat dan target tabungan khusus."
+    },
+    "subscriptions_cards": {
+      "title": "Langganan & kartu",
+      "description": "Tagihan rutin, pelacakan masa berlaku kartu, dan proyeksi arus kas."
+    },
+    "receipts_invoices": {
+      "title": "Struk & faktur",
+      "description": "Brankas struk terenkripsi, garansi, dan faktur VAT."
+    },
+    "investments_net_worth": {
+      "title": "Investasi & kekayaan bersih",
+      "description": "Portofolio, obligasi, logam mulia, dan kekayaan bersih terkonsolidasi."
+    },
+    "household": {
+      "title": "Rumah tangga & pembagian",
+      "description": "Anggaran bersama dan penyelesaian pasangan yang adil."
+    },
+    "country_packs": {
+      "title": "Paket negara",
+      "description": "Parser bank lokal, kurs valuta asing resmi, dan skema pajak."
+    },
+    "ai_assistant": {
+      "title": "Asisten AI",
+      "description": "Kopilot keuangan lokal atau BYOK bersifat opsional (nonaktif secara bawaan)."
+    },
+    "data_health": {
+      "title": "Kesehatan data",
+      "description": "Diagnostik kategori kosong, celah kurs valas, dan kebersihan buku besar."
+    },
+    "inbox": {
+      "title": "Kotak masuk keuangan",
+      "description": "Draf masuk dan item tertunda yang ditinjau sebelum dibukukan."
+    },
+    "projects": {
+      "title": "Proyek & acara",
+      "description": "Anggaran multiperiode untuk renovasi, perjalanan, dan proyek khusus."
+    },
+    "personal_loans": {
+      "title": "Pinjaman pribadi",
+      "description": "Pinjaman pribadi dan utang piutang dengan keluarga atau teman."
+    },
+    "contracts": {
+      "title": "Kontrak & perpanjangan",
+      "description": "Tenggat kontrak, masa pemberitahuan, dan pengingat perpanjangan."
+    },
+    "asset_costs": {
+      "title": "Biaya kepemilikan aset",
+      "description": "Total biaya kepemilikan properti dan kendaraan (memerlukan Investasi & kekayaan bersih)."
+    },
+    "personal_inflation": {
+      "title": "Inflasi pribadi",
+      "description": "Inflasi pengeluaran rumah tangga dibandingkan dengan CPI resmi."
+    },
+    "portfolio_planning": {
+      "title": "Perencanaan portofolio",
+      "description": "Alokasi target, pemeriksaan deviasi, dan penyeimbangan ulang kontribusi (memerlukan Investasi & kekayaan bersih)."
+    },
+    "broker_sync": {
+      "title": "Sinkronisasi broker",
+      "description": "Sinkronisasi broker baca-saja bersifat opsional (memerlukan Investasi & kekayaan bersih)."
+    },
+    "emergency_vault": {
+      "title": "Brankas darurat",
+      "description": "Daftar periksa kesinambungan dengan autentikasi ulang dan pengingat tinjauan berkala."
+    },
+    "family_allowances": {
+      "title": "Uang saku keluarga",
+      "description": "Uang saku anak dan jadwal pemberian berkala (memerlukan Rumah tangga & pembagian)."
+    },
+    "business": {
+      "title": "Bisnis",
+      "description": "Alat arus kas dan persiapan pajak yang hanya tersedia di ruang kerja bisnis."
+    }
+  },
+  "offline": {
+    "badge": "Mode luring",
+    "title": "Anda sedang luring",
+    "description": "Data keuangan tetap tersembunyi saat luring dan tidak pernah disimpan di perangkat ini. Sambungkan kembali ke jaringan untuk memverifikasi sesi dan melanjutkan.",
+    "privacyNote": "Ruang kerja khusus daring · Tanpa penyimpanan keuangan lokal",
+    "retry": "Coba sambungkan lagi",
+    "retrying": "Memeriksa koneksi…"
+  },
+  "security": {
+    "patScopes": {
+      "legend": "Cakupan",
+      "readFinance": "Keuangan baca-saja (Asisten & MCP)",
+      "readTransactions": "Baca transaksi",
+      "writeTransactions": "Tulis transaksi",
+      "readAccounts": "Baca rekening",
+      "writeAccounts": "Tulis rekening",
+      "readBudgets": "Baca anggaran",
+      "readReports": "Baca laporan",
+      "readDocuments": "Baca dokumen",
+      "readReceipts": "Baca struk",
+      "writeReceipts": "Tulis struk"
+    },
+    "never": "Tidak pernah",
+    "copy": "Salin",
+    "copyAll": "Salin semua",
+    "copied": "Disalin",
+    "header": {
+      "subtitle": "Identitas & kontrol keamanan",
+      "protectedBadge": "Masuk terlindungi"
+    },
+    "auth": {
+      "heroTitle": "Keamanan privat dan tenang untuk keuangan rumah tangga.",
+      "heroDescription": "Masuk dengan kata sandi, passkey perangkat, atau verifikasi dua langkah.",
+      "bulletPasskey": "Masuk cepat dan anti-phishing dengan passkey",
+      "bulletTwoFactor": "Aplikasi autentikator (2FA) dan kode pemulihan sekali pakai",
+      "bulletPrivacy": "Isolasi ruang kerja ketat dan penyimpanan terenkripsi",
+      "techArchitecture": "Dilindungi Argon2id, WebAuthn, TOTP terenkripsi, dan PostgreSQL RLS.",
+      "backToSignIn": "Kembali ke masuk",
+      "twoFactorTitle": "Verifikasi dua langkah",
+      "twoFactorDescription": "Masukkan kode autentikator atau kode pemulihan sekali pakai.",
+      "totpModeTab": "Kode autentikator",
+      "recoveryModeTab": "Kode pemulihan",
+      "totpCodeLabel": "Kode 6 digit",
+      "verifyTotpAction": "Verifikasi kode",
+      "recoveryCodeLabel": "Kode pemulihan sekali pakai",
+      "verifyRecoveryAction": "Verifikasi kode",
+      "signInTab": "Masuk",
+      "signUpTab": "Buat akun",
+      "emailLabel": "Alamat email",
+      "emailPlaceholder": "anda@contoh.id",
+      "passwordLabel": "Kata sandi",
+      "passwordPlaceholder": "Masukkan kata sandi",
+      "signInPasswordAction": "Masuk dengan kata sandi",
+      "orSeparator": "atau",
+      "signInPasskeyAction": "Masuk dengan passkey",
+      "fullNameLabel": "Nama lengkap",
+      "fullNamePlaceholder": "Budi Santoso",
+      "newPasswordLabel": "Kata sandi (minimal 8 karakter)",
+      "newPasswordPlaceholder": "Frasa sandi kuat",
+      "createAccountAction": "Buat akun",
+      "signInHeading": "Masuk ke Tresorium",
+      "signUpHeading": "Buat akun Tresorium",
+      "heroTitleSignUp": "Mulai brankas keuangan rumah tangga Anda dalam 30 detik.",
+      "heroDescriptionSignUp": "Buat akun dengan kata sandi kuat. Anda dapat menambahkan passkey atau 2FA kapan saja di Keamanan.",
+      "authTabsLabel": "Masuk atau buat akun",
+      "twoFactorTabsLabel": "Metode verifikasi dua langkah",
+      "showPassword": "Tampilkan kata sandi",
+      "hidePassword": "Sembunyikan kata sandi",
+      "signingIn": "Masuk…",
+      "signingInPasskey": "Menunggu passkey…",
+      "creatingAccount": "Membuat akun…",
+      "verifyingCode": "Memverifikasi…",
+      "validation": {
+        "emailRequired": "Masukkan alamat email yang valid.",
+        "passwordRequired": "Masukkan kata sandi Anda.",
+        "nameRequired": "Masukkan nama Anda.",
+        "passwordTooShort": "Gunakan minimal 8 karakter untuk kata sandi.",
+        "codeRequired": "Masukkan kode verifikasi.",
+        "termsRequired": "Setujui Ketentuan Layanan untuk membuat akun.",
+        "turnstileRequired": "Selesaikan pemeriksaan verifikasi sebelum melanjutkan.",
+        "passwordMismatch": "Kata sandi tidak cocok."
+      },
+      "forgotPasswordLink": "Lupa kata sandi?",
+      "termsAcceptPrefix": "Saya menyetujui",
+      "termsLinkLabel": "Ketentuan Layanan",
+      "termsAndSeparator": "dan",
+      "privacyLinkLabel": "Kebijakan Privasi",
+      "updatesOptInLabel": "Kirim pembaruan produk sesekali melalui email (opsional)",
+      "verification": {
+        "title": "Periksa kotak masuk Anda",
+        "description": "Kami mengirim tautan verifikasi ke {{email}}. Buka tautan dalam 24 jam untuk mengaktifkan akun Anda.",
+        "resendAction": "Kirim ulang email verifikasi",
+        "resending": "Mengirim…",
+        "resentStatus": "Email verifikasi telah dikirim ulang. Periksa kotak masuk Anda."
+      },
+      "forgot": {
+        "title": "Atur ulang kata sandi",
+        "description": "Masukkan email akun Anda dan kami akan mengirimkan tautan pengaturan ulang kata sandi.",
+        "submitAction": "Kirim tautan atur ulang",
+        "submitting": "Mengirim…",
+        "sentStatus": "Jika akun dengan email tersebut ada, tautan pengaturan ulang kata sandi telah dikirim."
+      },
+      "reset": {
+        "title": "Buat kata sandi baru",
+        "description": "Pilih kata sandi baru yang kuat. Semua sesi aktif akan keluar.",
+        "newPasswordLabel": "Kata sandi baru (minimal 8 karakter)",
+        "confirmPasswordLabel": "Konfirmasi kata sandi baru",
+        "submitAction": "Perbarui kata sandi",
+        "submitting": "Memperbarui…",
+        "successStatus": "Kata sandi diperbarui. Masuk dengan kata sandi baru Anda."
+      }
+    },
+    "session": {
+      "checking": "Memeriksa sesi…",
+      "authenticated": "Terautentikasi",
+      "totpEnabled": "2FA aktif",
+      "totpOff": "2FA mati",
+      "title": "Keamanan & masuk",
+      "signedInAs": "Masuk sebagai {{email}}",
+      "accountIdDetails": "Pengenal akun"
+    },
+    "reauth": {
+      "title": "Konfirmasi kata sandi untuk mengubah keamanan",
+      "description": "Perubahan sensitif memerlukan verifikasi terbaru.",
+      "passwordPlaceholder": "Kata sandi saat ini",
+      "passwordAria": "Kata sandi saat ini untuk verifikasi",
+      "confirmAction": "Konfirmasi identitas"
+    },
+    "passkeys": {
+      "title": "Passkey",
+      "description": "Masuk cepat dengan Face ID, Touch ID, Windows Hello, atau kunci keamanan.",
+      "label": "Nama passkey",
+      "defaultDeviceName": "Perangkat utama",
+      "defaultName": "Passkey Tresorium",
+      "placeholder": "Nama perangkat (mis. Laptop Touch ID)",
+      "registerAction": "Tambah passkey",
+      "registeredCount": "Passkey terdaftar ({{count}})",
+      "empty": "Belum ada passkey terdaftar.",
+      "synced": "Passkey tersinkron",
+      "deviceBound": "Hanya perangkat ini",
+      "removeAction": "Hapus"
+    },
+    "totp": {
+      "title": "Aplikasi autentikator & kode pemulihan",
+      "description": "Tambahkan langkah 6 digit dan simpan kode cadangan dengan aman.",
+      "enablePasswordLabel": "Konfirmasi kata sandi untuk mengaktifkan 2FA",
+      "enableAction": "Aktifkan 2FA",
+      "setupKeyTitle": "Kunci pengaturan",
+      "recoveryCodesSaveTitle": "Kode pemulihan sekali pakai (simpan aman)",
+      "confirmCodeLabel": "Masukkan kode 6 digit dari aplikasi",
+      "confirmAction": "Konfirmasi 2FA",
+      "activeRecoveryCodes": "Kode pemulihan aktif",
+      "managePasswordLabel": "Konfirmasi kata sandi untuk perubahan 2FA",
+      "regenerateAction": "Buat kode baru",
+      "disableAction": "Matikan 2FA"
+    },
+    "sessions": {
+      "title": "Perangkat & sesi aktif",
+      "description": "Tinjau browser yang masuk dan keluar dari perangkat dari jarak jauh.",
+      "refreshAria": "Segarkan sesi aktif",
+      "refresh": "Segarkan",
+      "activeCount": "Sesi aktif ({{count}})",
+      "empty": "Tidak ada sesi aktif.",
+      "browserFallback": "Sesi browser",
+      "currentDevice": "Perangkat ini",
+      "ipAndActive": "IP: {{ip}} · Aktif {{activeAt}}",
+      "unknownIp": "tidak diketahui",
+      "expiresAt": "Kedaluwarsa {{expiresAt}}",
+      "revokeAction": "Keluar",
+      "technicalDetails": "Technical details"
+    },
+    "pat": {
+      "title": "Token akses pribadi",
+      "description": "Token terbatas untuk skrip, cadangan, dan integrasi baca-saja.",
+      "createdTitle": "Salin token sekarang — hanya ditampilkan sekali",
+      "createdMeta": "{{name}} · kedaluwarsa {{expiresAt}}",
+      "dismissAria": "Tutup token",
+      "nameLabel": "Nama token",
+      "namePlaceholder": "Skrip cadangan / Sinkron baca-saja",
+      "expirationLabel": "Masa berlaku",
+      "daysOption": "{{count}} hari",
+      "createAction": "Buat token",
+      "activeCount": "Token aktif ({{count}})",
+      "empty": "Belum ada token aktif.",
+      "expiresAndUsed": "Kedaluwarsa {{expiresAt}} · Terakhir dipakai {{lastUsedAt}}",
+      "revokeAction": "Cabut"
+    },
+    "status": {
+      "accountCreated": "Akun dibuat dan ruang kerja pribadi siap.",
+      "twoFactorRequired": "Kata sandi diterima. Selesaikan verifikasi dua langkah.",
+      "signedIn": "Berhasil masuk.",
+      "signedInPasskey": "Berhasil masuk dengan passkey.",
+      "twoFactorVerified": "Verifikasi dua langkah selesai.",
+      "signedInRecovery": "Masuk dengan kode pemulihan sekali pakai.",
+      "signedOut": "Berhasil keluar.",
+      "reauthSuccess": "Identitas terkonfirmasi.",
+      "passkeyRegistered": "Passkey ditambahkan.",
+      "passkeyRemoved": "Passkey dihapus.",
+      "totpPendingConfirm": "Simpan kode pemulihan lalu masukkan kode 6 digit.",
+      "totpEnabled": "Autentikasi 2FA kini aktif.",
+      "recoveryRegenerated": "Kode pemulihan baru dibuat.",
+      "totpDisabled": "Autentikasi 2FA dimatikan.",
+      "currentSessionRevoked": "Sesi saat ini diakhiri.",
+      "sessionRevoked": "Sesi perangkat diakhiri.",
+      "patCreated": "Token dibuat. Salin sekarang.",
+      "patRevoked": "Token dicabut."
+    },
+    "errors": {
+      "signUpFailed": "Tidak dapat membuat akun.",
+      "invalidCredentials": "Email atau kata sandi tidak valid.",
+      "signInFailed": "Gagal masuk.",
+      "passkeyFailed": "Gagal masuk dengan passkey.",
+      "invalidTotp": "Kode autentikator tidak valid.",
+      "invalidRecovery": "Kode pemulihan tidak valid atau sudah dipakai.",
+      "signOutFailed": "Gagal keluar.",
+      "csrfUnavailable": "Token keamanan tidak tersedia. Muat ulang halaman.",
+      "reauthFailed": "Verifikasi kata sandi gagal.",
+      "passkeyRegisterFailed": "Gagal menambah passkey.",
+      "passkeyDeleteFailed": "Gagal menghapus passkey.",
+      "totpInitFailed": "Gagal memulai 2FA.",
+      "totpMissingUri": "Kunci pengaturan 2FA gagal dibuat.",
+      "recoveryRegenFailed": "Gagal membuat kode baru.",
+      "totpDisableFailed": "Gagal mematikan 2FA.",
+      "sessionRevokeFailed": "Gagal mengakhiri sesi.",
+      "patScopeRequired": "Pilih minimal satu izin.",
+      "patCreateFailed": "Gagal membuat token.",
+      "patRevokeFailed": "Gagal mencabut token.",
+      "emailNotVerified": "Verifikasi alamat email Anda terlebih dahulu untuk masuk.",
+      "registrationCapReached": "Kapasitas pendaftaran saat ini penuh.",
+      "registrationClosed": "Pendaftaran akun baru saat ini ditutup.",
+      "turnstileFailed": "Pemeriksaan verifikasi gagal. Coba lagi.",
+      "resendVerificationFailed": "Tidak dapat mengirim ulang email verifikasi.",
+      "passwordResetRequestFailed": "Tidak dapat mengirim email pengaturan ulang kata sandi.",
+      "passwordResetFailed": "Tidak dapat mengatur ulang kata sandi. Tautan mungkin sudah kedaluwarsa.",
+      "invalidResetToken": "Tautan pengaturan ulang kata sandi ini tidak valid atau kedaluwarsa."
+    },
+    "accountStatus": {
+      "title": "Status akun & penyimpanan",
+      "statusActive": "Aktif",
+      "statusExpiringSoon": "Segera berakhir",
+      "statusExpired": "Hanya baca",
+      "statusSuspended": "Ditangguhkan",
+      "activeUntil": "Aktif hingga {{date}}",
+      "expiredOn": "Berakhir pada {{date}}",
+      "graceUntil": "Akses hanya baca hingga {{date}}",
+      "exportAlwaysAvailable": "Ekspor ZIP portabel penuh tetap tersedia kapan saja.",
+      "exportZipAction": "Unduh ekspor ZIP",
+      "storageLabel": "Penyimpanan dokumen",
+      "storageUsage": "{{used}} MB / {{limit}} MB",
+      "bannerExpiringSoon": "Akses akun Anda berakhir pada {{date}}. Ekspor ZIP penuh selalu tersedia.",
+      "bannerGrace": "Mode hanya baca aktif. Data Anda tetap dapat dibaca dan diekspor sebagai ZIP hingga {{date}}.",
+      "bannerGraceNoDate": "Mode hanya baca aktif. Data Anda tetap dapat dibaca dan diekspor sebagai ZIP.",
+      "bannerSuspended": "Perubahan ruang kerja dijeda. Anda masih dapat melihat catatan dan mengunduh ekspor ZIP penuh.",
+      "bannerManageLink": "Status akun"
+    },
+    "deleteAccount": {
+      "title": "Hapus akun",
+      "description": "Hapus permanen akun, ruang kerja milik Anda, data pribadi, dan dokumen terenkripsi.",
+      "openAction": "Hapus akun",
+      "dialogTitle": "Hapus akun Anda secara permanen?",
+      "dialogDescription": "Ini segera menghapus ruang kerja milik Anda, catatan pribadi, dan dokumen tersimpan. Entri audit keamanan tetap dipseudonimkan.",
+      "exportReminder": "Unduh cadangan ZIP portabel sebelum menghapus akun Anda.",
+      "exportAction": "Unduh cadangan ZIP",
+      "activeWorkspaceExportNote": "File ZIP ini hanya mengekspor ruang kerja yang sedang aktif ({{workspace}}).",
+      "otherWorkspacesNote": "Beralihlah ke ruang kerja lain Anda dan ekspor secara terpisah sebelum menghapus akun: {{workspaces}}.",
+      "personalWorkspaceFallback": "Ruang kerja pribadi",
+      "householdWorkspaceFallback": "Ruang kerja keluarga",
+      "businessWorkspaceFallback": "Ruang kerja bisnis",
+      "passwordLabel": "Konfirmasi kata sandi saat ini untuk melanjutkan",
+      "passwordPlaceholder": "Kata sandi saat ini",
+      "confirmAction": "Hapus akun",
+      "deleting": "Menghapus…",
+      "errors": {
+        "ownershipTransferRequired": "Alihkan kepemilikan ruang keluarga bersama dengan anggota aktif lain sebelum menghapus akun Anda.",
+        "reauthRequired": "Masukkan kata sandi saat ini untuk mengonfirmasi penghapusan akun.",
+        "deleteFailed": "Tidak dapat menghapus akun Anda."
+      }
+    },
+    "blikPreferences": {
+      "title": "Telepon BLIK untuk pengingat pelunasan",
+      "description": "Nomor opsional yang disertakan saat Anda menyusun pengingat pelunasan manual di Pinjaman pribadi.",
+      "label": "Nomor telepon BLIK Anda (opsional)",
+      "placeholder": "+48 501 234 567",
+      "saveAction": "Simpan nomor BLIK",
+      "clearAction": "Hapus",
+      "privacyNote": "Disimpan khusus di preferensi pribadi Anda — tidak pernah dibagikan ke anggota lain, tidak pernah disimpan di pihak lawan, dan dikecualikan dari ekspor keuangan.",
+      "savedNotice": "Nomor telepon BLIK disimpan.",
+      "clearedNotice": "Nomor telepon BLIK dihapus.",
+      "cardSecretError": "Nomor kartu, CVV, dan PIN dilarang keras.",
+      "invalidError": "Masukkan 9 hingga 15 digit dengan tanda '+' opsional di awal (mis. +48501234567).",
+      "saveError": "Gagal menyimpan nomor telepon BLIK Anda. Silakan coba lagi."
+    }
+  },
+  "onboarding": {
+    "badge": "Pengaturan 30 detik",
+    "title": "Siapkan ruang kerja Tresorium Anda",
+    "subtitle": "Pilih bahasa, wilayah, modul, dan tampilan Anda. Semuanya dapat diubah nanti tanpa kehilangan data.",
+    "languageLabel": "Bahasa antarmuka",
+    "languageEn": "English",
+    "languagePl": "Polski",
+    "regionSection": "Wilayah & mata uang",
+    "countryLabel": "Negara",
+    "countryPlaceholder": "Pilih negara",
+    "countryPackAvailable": "Termasuk paket negara {{pack}}",
+    "timezoneLabel": "Zona waktu",
+    "timezonePlaceholder": "Pilih zona waktu",
+    "currencyLabel": "Mata uang dasar",
+    "currencyPlaceholder": "Pilih mata uang",
+    "presetSection": "Kompleksitas ruang kerja",
+    "presets": {
+      "simple": {
+        "title": "Sederhana",
+        "description": "Anggaran beserta paket negara lokal Anda jika tersedia."
+      },
+      "standard": {
+        "title": "Standar",
+        "description": "Anggaran, target, langganan, kartu, struk, dan paket negara."
+      },
+      "full": {
+        "title": "Lengkap",
+        "description": "Semua modul keuangan inti, kekayaan, dan rumah tangga (AI tetap opsional)."
+      },
+      "custom": {
+        "title": "Pilihan kustom",
+        "description": "Pilih modul tertentu yang ingin Anda aktifkan sekarang."
+      }
+    },
+    "customModulesTitle": "Pilih modul aktif",
+    "customModulesHint": "Menonaktifkan modul hanya menyembunyikan alatnya dan tidak pernah menghapus data.",
+    "workspaceKinds": {
+      "personal": "Pribadi",
+      "household": "Rumah tangga",
+      "business": "Bisnis"
+    },
+    "moduleDependencies": {
+      "requires": "Memerlukan: {{modules}}",
+      "usedBy": "Diperlukan oleh: {{modules}}",
+      "workspaceKindOnly": "Khusus ruang kerja {{kind}}",
+      "disableConfirmTitle": "Nonaktifkan {{module}} dan modul dependen?",
+      "disableConfirmDescription": "Menonaktifkan {{module}} juga akan menonaktifkan modul dependen berikut: {{dependents}}. Data yang ada tetap tersimpan.",
+      "disableConfirmAction": "Nonaktifkan semua"
+    },
+    "appearanceSection": "Tema visual & tata letak",
+    "submit": "Selesaikan & buka dasbor",
+    "submitting": "Menyimpan ruang kerja…",
+    "errorTitle": "Tidak dapat menyimpan preferensi",
+    "errorFallback": "Periksa pilihan Anda dan coba lagi.",
+    "stepIndicator": "Step {{current}} of {{total}}",
+    "nextStep": "Next",
+    "prevStep": "Back",
+    "finishQuick": "Selesai dengan bawaan",
+    "steps": {
+      "language": "Language",
+      "region": "Country & currency",
+      "goals": "Your goals",
+      "appearance": "Appearance"
+    },
+    "tresoStep1": "Hi! I'm Treso. Pick the language that feels most natural to you.",
+    "tresoStep2": "Pilih negara dan mata uang utama, lalu pastikan zona waktu Anda.",
+    "tresoStep3": "What do you want to organize first? I'll enable only the tools you need.",
+    "tresoStep4": "Pick the mood of your financial studio — tap any theme to preview it live.",
+    "timezoneAutoSummary": "Auto-detected time zone: {{tz}}",
+    "timezoneChangeToggle": "Change time zone",
+    "goalsSectionTitle": "What would you like to track?",
+    "goalsSectionHint": "Pick any combination of goals or choose a preset below.",
+    "advancedPresetsToggle": "Presets & manual module switches",
+    "lifeGoals": {
+      "everyday": {
+        "title": "Everyday spending & budget",
+        "desc": "Monthly category limits and cashflow pulse."
+      },
+      "savings": {
+        "title": "Cushion & savings goals",
+        "desc": "Build an emergency fund or save for a milestone."
+      },
+      "bills": {
+        "title": "Bills, contracts & receipts",
+        "desc": "Reminders for subscriptions, warranties, and renewals."
+      },
+      "wealth": {
+        "title": "Wealth, investing & retirement",
+        "desc": "Portfolios, bonds, metals, property, and retirement limits."
+      },
+      "household": {
+        "title": "Shared household finances",
+        "desc": "Shared budgets and calm household settlements."
+      },
+      "local": {
+        "title": "Local country pack",
+        "desc": "Official FX rates, local bank parsers, and tax limits."
+      }
+    },
+    "revisitBadge": "Pengaturan ruang kerja",
+    "revisitTitle": "Ubah pengaturan ruang kerja",
+    "saveSettings": "Simpan pengaturan",
+    "allLanguagesLabel": "Semua 22 bahasa",
+    "showAllLanguages": "Tampilkan semua {{count}} bahasa",
+    "showPopularLanguages": "Tampilkan bahasa populer",
+    "timezoneDeviceSummary": "Terdeteksi dari perangkat ini: {{tz}}",
+    "timezoneCountrySummary": "Disarankan untuk negara terpilih: {{tz}}",
+    "timezoneSavedSummary": "Zona waktu tersimpan: {{tz}}",
+    "timezoneManualSummary": "Zona waktu dipilih: {{tz}}",
+    "countryPackNames": {
+      "PL": "Polandia (kurs NBP, PIT-38, IKE/IKZE)"
+    },
+    "previewSampleLabel": "Contoh saldo brankas",
+    "previewLiquidBadge": "Kas & rekening",
+    "previewGoalBadge": "Dana darurat",
+    "layoutDesktopHint": "Tata letak bilah samping dan navigasi atas berlaku pada layar tablet dan desktop."
+  },
+  "accounts": {
+    "title": "Rekening",
+    "subtitle": "Lacak rekening giro, tabungan, tunai, kredit, pembayaran, dan subrekening bersarang dengan saldo unit terkecil yang tepat.",
+    "addAccount": "Rekening baru",
+    "showArchived": "Tampilkan arsip",
+    "asOfDate": "Per {{day}}",
+    "activeCount": "{{count}} aktif",
+    "summaryTitle": "Total saldo per mata uang",
+    "loadingTitle": "Memuat rekening…",
+    "loadingDescription": "Mengambil rekening ruang kerja yang terlihat dan saldo akurat.",
+    "errorTitle": "Tidak dapat memuat rekening",
+    "errorDescription": "Server tidak mengembalikan daftar rekening Anda. Silakan coba lagi.",
+    "emptyTitle": "Belum ada rekening",
+    "emptyDescription": "Buat rekening giro, tabungan, tunai, atau pembayaran pertama Anda dengan saldo awal untuk mulai mencatat buku besar.",
+    "createFirst": "Buat rekening pertama",
+    "kinds": {
+      "checking": "Giro",
+      "savings": "Tabungan",
+      "cash": "Tunai",
+      "credit": "Kredit",
+      "payment": "Pembayaran",
+      "subaccount": "Subrekening"
+    },
+    "scopes": {
+      "shared": "Bersama",
+      "private": "Pribadi"
+    },
+    "archivedBadge": "Diarsipkan",
+    "openingInfo": "Saldo awal {{amount}} pada {{day}}",
+    "parentInfo": "Subrekening dari {{parent}}",
+    "edit": "Ubah",
+    "archive": "Arsipkan",
+    "unarchive": "Pulihkan",
+    "archiveHistoryHint": "Pengarsipan menyembunyikan rekening dari tampilan aktif sambil tetap menyimpan seluruh riwayat buku besarnya.",
+    "dialog": {
+      "createTitle": "Buat rekening",
+      "createDescription": "Tetapkan jenis rekening, mata uang, cakupan, dan saldo awal pada tanggal tertentu.",
+      "editTitle": "Ubah rekening",
+      "editDescription": "Perbarui metadata rekening atau saldo awal. Cakupan tidak dapat diubah setelah dibuat.",
+      "nameLabel": "Nama rekening",
+      "namePlaceholder": "mis. Rekening giro utama",
+      "kindLabel": "Jenis rekening",
+      "currencyLabel": "Mata uang",
+      "scopeLabel": "Cakupan",
+      "scopeImmutableHint": "Cakupan tidak dapat diubah setelah pembuatan.",
+      "parentLabel": "Rekening induk (opsional)",
+      "parentNone": "Tidak ada (rekening utama)",
+      "openingBalanceLabel": "Saldo awal",
+      "openingBalanceHint": "Gunakan tanda titik untuk desimal (skala: {{scale}} angka desimal untuk {{currency}}).",
+      "openingDateLabel": "Tanggal saldo awal",
+      "submitCreate": "Buat rekening",
+      "submitEdit": "Simpan perubahan",
+      "submitting": "Menyimpan…",
+      "errors": {
+        "nameRequired": "Masukkan nama rekening (1–120 karakter).",
+        "invalidAmount": "Masukkan jumlah desimal yang valid untuk {{currency}} (maks. {{scale}} angka desimal).",
+        "overflow": "Jumlah melebihi rentang bilangan bulat maksimum buku besar yang didukung.",
+        "dateRequired": "Pilih tanggal saldo awal yang valid.",
+        "revisionConflict": "Rekening ini telah diubah di tempat lain. Muat ulang dan coba lagi.",
+        "currencyConflict": "Mata uang tidak dapat diubah setelah ada transaksi yang dibukukan pada rekening ini.",
+        "forbidden": "Peran ruang kerja Anda tidak mengizinkan pengubahan rekening.",
+        "generic": "Tidak dapat menyimpan rekening. Periksa kembali kolom dan coba lagi."
+      }
+    }
+  },
+  "quickEntry": {
+    "title": "Entri cepat & buku besar",
+    "subtitle": "Catat pengeluaran atau pemasukan dalam hitungan detik dengan unit terkecil yang tepat, bagi ke beberapa kategori, atau batalkan tanpa menghilangkan riwayat.",
+    "expense": "Pengeluaran",
+    "income": "Pemasukan",
+    "amountLabel": "Jumlah",
+    "amountPlaceholder": "0.00",
+    "accountLabel": "Rekening",
+    "dateLabel": "Tanggal",
+    "categoryLabel": "Kategori",
+    "uncategorized": "Tanpa kategori",
+    "addCategory": "Kategori baru",
+    "newCategoryPlaceholder": "Nama kategori",
+    "createCategory": "Tambah",
+    "payeeLabel": "Penerima (opsional)",
+    "payeePlaceholder": "mis. Toko Roti, Supermarket",
+    "noteLabel": "Catatan (opsional)",
+    "notePlaceholder": "Deskripsi singkat",
+    "taxDeductibleLabel": "Dapat dikurangkan pajak (%)",
+    "costCenterLabel": "Pusat biaya",
+    "submit": "Simpan entri",
+    "submitting": "Menyimpan…",
+    "savedToast": "Transaksi dicatat.",
+    "noAccountsTitle": "Buat rekening terlebih dahulu",
+    "noAccountsDescription": "Tambahkan setidaknya satu rekening aktif untuk mulai mencatat transaksi.",
+    "goToAccounts": "Buka rekening",
+    "loadingTitle": "Memuat buku besar…",
+    "loadingDescription": "Mengambil rekening aktif, kategori, dan entri terbaru Anda.",
+    "errorTitle": "Tidak dapat memuat buku besar",
+    "errorDescription": "Server tidak mengembalikan data buku besar Anda. Silakan coba lagi.",
+    "listTitle": "Transaksi terbaru",
+    "filteredTitle": "Transaksi tersaring",
+    "activeFiltersLabel": "Filter analitik aktif",
+    "filterRangeBadge": "Periode: [{{from}}, {{to}})",
+    "filterViewBadge": "Tampilan: {{view}}",
+    "filterCategoryBadge": "Kategori: {{category}}",
+    "filterUncategorizedBadge": "Hanya tanpa kategori",
+    "filterDirectionInflow": "Hanya arus masuk (+)",
+    "filterDirectionOutflow": "Hanya arus keluar (−)",
+    "clearFilters": "Hapus filter",
+    "showVoided": "Tampilkan yang dibatalkan",
+    "emptyTitle": "Belum ada transaksi",
+    "emptyDescription": "Gunakan formulir cepat di atas untuk mencatat transaksi pertama Anda.",
+    "loadMore": "Muat lebih banyak",
+    "loadingMore": "Memuat…",
+    "splitButton": "Bagi",
+    "tagsButton": "Tag",
+    "voidButton": "Batalkan",
+    "voidedBadge": "Dibatalkan",
+    "splitBadge": "Terbagi ({{count}})",
+    "baseConverted": "Dasar: {{amount}}",
+    "changeCategoryLabel": "Ubah kategori",
+    "learnBanner": {
+      "titleCreate": "Buat aturan otomatis untuk \"{{match}}\"?",
+      "titleUpdate": "Perbarui aturan untuk \"{{match}}\"?",
+      "categoryArrow": "Tetapkan ke {{category}}",
+      "hitsSummary": "Cocok dengan {{total}} transaksi ({{uncategorized}} tanpa kategori). Transaksi yang sudah ada tidak akan ditimpa.",
+      "saveButton": "Simpan aturan",
+      "updateButton": "Perbarui aturan",
+      "saving": "Menyimpan aturan…",
+      "savedToast": "Aturan disimpan untuk transaksi mendatang.",
+      "updatedToast": "Aturan yang ada diperbarui untuk transaksi mendatang.",
+      "unchangedToast": "Aturan sudah aktif.",
+      "dismiss": "Tutup"
+    },
+    "tagsDialog": {
+      "title": "Tag transaksi",
+      "description": "Sematkan atau hapus tag dalam cakupan transaksi ini.",
+      "empty": "Belum ada tag di cakupan ini. Buat tag di Kategori & aturan.",
+      "submit": "Simpan tag",
+      "submitting": "Menyimpan…"
+    },
+    "splitDialog": {
+      "title": "Bagi transaksi",
+      "description": "Alokasikan total yang tepat ke beberapa kategori. Sisa pecahan mata uang didistribusikan berdasarkan sisa terbesar.",
+      "totalLabel": "Target",
+      "allocatedLabel": "Dialokasikan",
+      "remainingLabel": "Tersisa",
+      "balanced": "Seimbang",
+      "categoryLabel": "Kategori",
+      "toggleSign": "Ubah tanda pembagian",
+      "amountLabel": "Jumlah",
+      "noteLabel": "Catatan",
+      "notePlaceholder": "Catatan opsional",
+      "addRow": "Tambah baris pembagian",
+      "removeRow": "Hapus baris",
+      "submit": "Simpan pembagian",
+      "submitting": "Menyimpan…",
+      "privacyHiddenNotice": "Mode Privasi aktif — nominal pemecahan disembunyikan agar nilai transaksi tidak terlihat.",
+      "revealToEdit": "Tampilkan nominal untuk mengedit pemecahan"
+    },
+    "errors": {
+      "accountRequired": "Pilih rekening yang aktif.",
+      "amountRequired": "Masukkan jumlah bukan nol yang valid untuk {{currency}} (maks. {{scale}} desimal).",
+      "dateRequired": "Pilih tanggal pembukuan yang valid.",
+      "categoryNameRequired": "Masukkan nama kategori (1–80 karakter).",
+      "splitPartsInvalid": "Setiap baris pembagian memerlukan kategori dan jumlah desimal yang valid.",
+      "splitSumMismatch": "Total baris pembagian harus sama persis dengan jumlah transaksi.",
+      "revisionConflict": "Transaksi ini telah diubah di tempat lain. Muat ulang dan coba lagi.",
+      "voidedConflict": "Transaksi yang dibatalkan tidak dapat diubah.",
+      "missingFx": "Kurs valas resmi belum tersedia untuk tanggal ini.",
+      "overflow": "Jumlah melebihi rentang bilangan bulat maksimum buku besar yang didukung.",
+      "forbidden": "Peran ruang kerja Anda tidak mengizinkan pencatatan atau pengubahan transaksi.",
+      "generic": "Tidak dapat menyimpan transaksi. Silakan coba lagi.",
+      "transferTargetRequired": "Pilih akun tujuan yang berbeda dalam cakupan yang sama."
+    },
+    "transfer": "Transfer",
+    "transferFromAccount": "Dari akun",
+    "transferToAccount": "Ke akun",
+    "transferNoTargetAccount": "Tambahkan akun aktif kedua di cakupan ini untuk mencatat transfer internal.",
+    "transferTargetAmountLabel": "Jumlah diterima ({{currency}})",
+    "transferDefaultTitle": "Transfer internal",
+    "saveExpense": "Simpan pengeluaran",
+    "saveIncome": "Simpan pemasukan",
+    "saveTransfer": "Simpan transfer",
+    "addAccountAndReturn": "Tambah rekening & mulai catat",
+    "filterQueryBadge": "Cari: \"{{query}}\"",
+    "filterAccountBadge": "Akun: {{account}}"
+  },
+  "dashboard": {
+    "greeting": "Ringkasan ruang kerja",
+    "loadingTitle": "Memuat ruang kerja…",
+    "loadingDescription": "Mengambil preferensi, tema, dan modul aktif Anda.",
+    "errorTitle": "Tidak dapat memuat preferensi ruang kerja",
+    "errorDescription": "Server tidak mengembalikan pengaturan ruang kerja Anda. Coba muat ulang."
+  },
+  "cashflow": {
+    "loadingTitle": "Memuat analitik arus kas…",
+    "loadingDescription": "Menghitung aliran unit terkecil yang tepat, hierarki kategori, dan saldo."
+  },
+  "import": {
+    "loadingTitle": "Memuat panduan impor…",
+    "loadingDescription": "Mengambil rekening aktif, templat pemetaan tersimpan, dan parser bank Anda."
+  },
+  "banks": {
+    "loadingTitle": "Memuat koneksi bank…",
+    "loadingDescription": "Membaca koneksi bank yang terlihat dan status konfigurasi Enable Banking."
+  },
+  "rules": {
+    "loadingTitle": "Memuat kategori & aturan…",
+    "loadingDescription": "Mengambil kategori, tag, dan aturan kategorisasi ruang kerja Anda."
+  },
+  "export": {
+    "loadingTitle": "Memuat alat ekspor…",
+    "loadingDescription": "Menyiapkan kontrol ekspor arsip dan metadata OpenAPI 3.0.3."
+  },
+  "budgets": {
+    "loadingTitle": "Memuat anggaran…",
+    "loadingDescription": "Menghitung pengeluaran kategori, sisa anggaran bergulir, dan peringatan ambang aktif.",
+    "disabledTitle": "Modul Anggaran dinonaktifkan",
+    "disabledDescription": "Aktifkan modul Anggaran di Pengaturan ruang untuk melihat dan mengelola amplop pengeluaran. Data anggaran historis tidak pernah dihapus saat dinonaktifkan.",
+    "enableModuleAction": "Buka pengaturan ruang"
+  },
+  "goals": {
+    "loadingTitle": "Memuat target…",
+    "loadingDescription": "Menghitung progres dalam mata uang dasar, tabungan bulanan yang diperlukan, dan estimasi laju 3 bulan."
+  },
+  "subscriptions": {
+    "loadingTitle": "Memuat langganan…",
+    "loadingDescription": "Mengambil langganan, usulan, dan peringatan dalam cakupan aktif Anda."
+  },
+  "methods": {
+    "loadingTitle": "Memuat metode pembayaran…",
+    "loadingDescription": "Mengambil kartu dan metode pembayaran yang terlihat di cakupan aktif Anda."
+  },
+  "forecast": {
+    "loadingTitle": "Memuat proyeksi…",
+    "loadingDescription": "Menghitung lintasan saldo dan patokan pengeluaran variabel."
+  },
+  "capture": {
+    "loadingTitle": "Memuat tangkapan struk…",
+    "loadingDescription": "Menyiapkan kamera dan alat penyuntingan sementara sebelum unggah."
+  },
+  "receipt": {
+    "loadingTitle": "Memuat detail dokumen…",
+    "loadingDescription": "Mengambil metadata, saran transaksi berperingkat, tautan, dan item baris struk."
+  },
+  "archive": {
+    "loadingTitle": "Memuat arsip dokumen…",
+    "loadingDescription": "Mencari dokumen yang terlihat, kecocokan teks penuh, dan pengingat garansi."
+  },
+  "household": {
+    "loadingTitle": "Memuat ruang kerja & anggota…",
+    "loadingDescription": "Mengambil ruang kerja aktif, anggota rumah tangga, dan undangan tertunda Anda."
+  },
+  "settlements": {
+    "loadingTitle": "Memuat penyelesaian bersama…",
+    "loadingDescription": "Membuka cuplikan penyelesaian rumah tangga terenkripsi untuk ruang kerja ini."
+  },
+  "aiSettings": {
+    "loadingTitle": "Memuat pengaturan AI…",
+    "loadingDescription": "Mengambil status izin opsional pribadi dan status penyedia Anda."
+  },
+  "suggestions": {
+    "loadingTitle": "Memuat draf AI…",
+    "loadingDescription": "Mengambil saran tertunda, status izin, dan kategori yang terlihat."
+  },
+  "assistant": {
+    "loadingTitle": "Memuat asisten AI…",
+    "loadingDescription": "Menyiapkan Agent Skills transparan, usulan tertunda, dan detail MCP baca-saja."
+  },
+  "portfolio": {
+    "loadingTitle": "Memuat portofolio",
+    "loadingDescription": "Membaca rekening sekuritas, posisi terbuka, dan buku besar transaksi..."
+  },
+  "crypto": {
+    "loadingTitle": "Memuat kepemilikan kripto…",
+    "loadingDescription": "Mengambil alamat pantau-saja, posisi manual, dan valuasi spot."
+  },
+  "metals": {
+    "loadingTitle": "Memuat logam mulia",
+    "loadingDescription": "Menyiapkan valuasi massa tepat dan grafik pasar."
+  },
+  "property": {
+    "loadingTitle": "Memuat aset & pinjaman…",
+    "loadingDescription": "Menghitung saldo pinjaman tepat dan simulasi pelunasan."
+  },
+  "netWorth": {
+    "loadingTitle": "Memuat riwayat kekayaan bersih",
+    "loadingDescription": "Mengambil baris valuasi harian yang dipublikasikan."
+  },
+  "retirement": {
+    "loadingTitle": "Memuat batas pensiun",
+    "loadingDescription": "Mengevaluasi batas akun pensiun dan kontribusi."
+  },
+  "bonds": {
+    "loadingTitle": "Memuat obligasi",
+    "loadingDescription": "Menilai seri yang dimiliki dan penetapan makro."
+  },
+  "taxReport": {
+    "loadingTitle": "Menghitung PIT-38",
+    "loadingDesc": "Mengumpulkan pencocokan FIFO biasa, dividen luar negeri, dan pengecualian."
+  },
+  "techNote": {
+    "legalSource": "Dasar hukum & detail",
+    "securityDetails": "Detail teknis keamanan",
+    "details": "Detail teknis"
+  },
+  "pickers": {
+    "transactionSearchPlaceholder": "Cari transaksi…",
+    "transactionUntitled": "Transaksi",
+    "transactionSelected": "Transaksi terpilih",
+    "clearSelection": "Hapus pilihan",
+    "noTransactionsFound": "Tidak ada transaksi yang cocok",
+    "splitSelectLabel": "Pilih pembagian (opsional)",
+    "splitSelectTransactionFirst": "Pilih transaksi terlebih dahulu",
+    "splitNoneAvailable": "Seluruh transaksi (tanpa pembagian)",
+    "splitWholeTransaction": "Seluruh transaksi (pembagian opsional)",
+    "splitCategoryFallback": "Pembagian",
+    "memberSearchPlaceholder": "Pilih anggota rumah tangga…",
+    "householdMember": "Anggota rumah tangga",
+    "noMembersFound": "Tidak ada anggota yang cocok",
+    "selectedCategory": "Kategori terpilih",
+    "unknownAccount": "Rekening",
+    "untitledDocument": "Dokumen",
+    "untitledAsset": "Aset",
+    "untitledSubscription": "Langganan",
+    "unknownParty": "Pinjaman"
+  },
+  "issues": {
+    "actions": {
+      "addSalary": "Tambah gaji",
+      "openSetup": "Buka pengaturan",
+      "signIn": "Masuk"
+    },
+    "missingPayroll": {
+      "title": "Gaji kotor diperlukan untuk estimasi PPK",
+      "explanation": "Tambahkan gaji kotor bulanan jika Anda ikut PPK, atau sembunyikan PPK."
+    },
+    "missingLimit": {
+      "title": "Batas tahunan belum diumumkan",
+      "explanation": "Batas resmi untuk tahun ini belum dipublikasikan."
+    },
+    "limitExceeded": {
+      "title": "Batas kontribusi tahunan terlampaui",
+      "explanation": "Kontribusi tercatat melebihi batas tahunan resmi."
+    },
+    "moduleDisabled": {
+      "title": "Bagian ini dimatikan",
+      "explanation": "Anda dapat mengaktifkannya kapan saja tanpa kehilangan data."
+    },
+    "conflict": {
+      "title": "Data berubah di tampilan lain",
+      "explanation": "Segarkan tampilan dan periksa nilai terbaru sebelum menyimpan."
+    },
+    "inconsistent": {
+      "title": "Catatan perlu diperiksa",
+      "explanation": "Dua entri terkait belum cocok."
+    },
+    "forbidden": {
+      "title": "Tindakan tidak diizinkan untuk peran Anda",
+      "explanation": "Peran Anda saat ini hanya memiliki akses baca."
+    },
+    "unauthorized": {
+      "title": "Sesi berakhir",
+      "explanation": "Silakan masuk kembali untuk melanjutkan."
+    },
+    "notFound": {
+      "title": "Item tidak ditemukan",
+      "explanation": "Catatan mungkin telah dihapus atau berada di cakupan lain."
+    },
+    "networkError": {
+      "title": "Masalah koneksi",
+      "explanation": "Tidak dapat menghubungi server. Periksa koneksi Anda."
+    },
+    "validationError": {
+      "title": "Periksa data yang dimasukkan",
+      "explanation": "Satu atau lebih kolom belum lengkap atau tidak valid."
+    },
+    "rateLimited": {
+      "title": "Terlalu banyak permintaan",
+      "explanation": "Tunggu sebentar sebelum mencoba lagi."
+    },
+    "aiConsentRequired": {
+      "title": "Akses AI dimatikan",
+      "explanation": "Aktifkan fitur ini terlebih dahulu di pengaturan AI."
+    },
+    "aiKeyRotationRequired": {
+      "title": "Kunci API baru diperlukan",
+      "explanation": "Masukkan kunci API baru saat mengganti penyedia AI."
+    },
+    "aiCapabilityUnsupported": {
+      "title": "Tidak didukung oleh profil AI ini",
+      "explanation": "Penyedia ini tidak mendukung ekstraksi PDF langsung. Gunakan CSV/XLSX."
+    },
+    "generic": {
+      "title": "Memerlukan perhatian Anda",
+      "explanation": "Data ini tidak dapat dimuat sekarang. Coba segarkan sebentar lagi."
+    }
+  },
+  "wealthHub": {
+    "heroLabel": "Ringkasan aset Anda",
+    "heroDescription": "Rekening, investasi, obligasi, dana pensiun, dan aset fisik dalam satu tampilan tenang.",
+    "noBalancesYet": "Tambahkan rekening pertama Anda untuk melihat total aset.",
+    "manageAccounts": "Kelola rekening",
+    "enableInvestmentsTitle": "Pantau investasi dan aset",
+    "enableInvestmentsDescription": "Aktifkan modul Investasi & kekayaan bersih untuk portofolio, obligasi, kripto, logam mulia, dan properti.",
+    "enableInvestmentsAction": "Aktifkan modul Investasi",
+    "tiles": {
+      "accountsDesc": "{{count}} rekening aktif.",
+      "netWorthDesc": "Riwayat harian dan komposisi aset.",
+      "investmentsDesc": "Portofolio, lot pembelian, dan dividen.",
+      "bondsDesc": "Obligasi negara dan bunga.",
+      "retirementDesc": "Batas tahunan dan setoran.",
+      "cryptoDesc": "Dompet pantauan dan posisi manual.",
+      "metalsDesc": "Emas dan perak fisik.",
+      "propertyDesc": "Properti, kendaraan, dan utang.",
+      "taxDesc": "Ringkasan pajak tahunan.",
+      "valuationsDesc": "Perbarui harga saham, ETF, kripto, dan logam sekaligus."
+    },
+    "updateValuations": "Perbarui valuasi",
+    "dataConnections": "Koneksi & data",
+    "heroCashOnlyLabel": "Hanya saldo kas ({{currency}})",
+    "statusComplete": "Valuasi lengkap per {{day}}",
+    "statusPartial": "Valuasi sebagian ({{day}}) — {{count}} harga atau kurs belum tersedia",
+    "statusCashOnlyNoSnapshot": "Hanya kas {{currency}} — belum ada cuplikan kekayaan bersih",
+    "statusCashOnlyModuleOff": "Hanya kas {{currency}} — aktifkan modul Investasi & Kekayaan Bersih untuk valuasi penuh",
+    "statusNetWorthError": "Valuasi kekayaan bersih tidak tersedia — hanya menampilkan kas {{currency}}",
+    "statusForeignExcluded": "{{count}} akun valuta asing tidak termasuk dalam total kas ini",
+    "tileNoValuation": "Belum dinilai",
+    "tilePartialBadge": "Valuasi sebagian",
+    "day0Title": "Ingin mulai dari mana?",
+    "day0Subtitle": "Tambahkan rekening, investasi, atau properti pertama Anda — bagian lain terisi otomatis.",
+    "showAllTools": "Tampilkan semua alat kekayaan ({{count}})",
+    "hideAllTools": "Sembunyikan alat kekayaan tambahan",
+    "toolsHeading": "Modul kekayaan & aset"
+  },
+  "cmdk": {
+    "button": "Cari",
+    "title": "Palet perintah",
+    "description": "Buka layar mana saja, jalankan aksi cepat, atau tanya Treso.",
+    "placeholder": "Cari layar, aksi, rekening, atau transaksi…",
+    "empty": "Tidak ada hasil yang cocok.",
+    "footerHints": "↑↓ pilih · ↵ buka · Esc tutup",
+    "askTreso": "Tanya Treso",
+    "askTresoWithQuery": "Tanya Treso: {{query}}",
+    "groups": {
+      "actions": "Aksi cepat",
+      "destinations": "Buka",
+      "transactions": "Transaksi"
+    },
+    "actions": {
+      "addExpense": "Tambah pengeluaran",
+      "addIncome": "Tambah pemasukan",
+      "importStatement": "Impor mutasi bank",
+      "scanReceipt": "Pindai struk",
+      "toggleThemeMode": "Ganti mode terang / gelap",
+      "toggleNavMode": "Ganti mode sederhana / lengkap",
+      "togglePrivacy": "Sembunyikan nominal",
+      "showAmounts": "Tampilkan nominal"
+    },
+    "txSearching": "Mencari transaksi…",
+    "txSearchError": "Tidak dapat mencari transaksi saat ini. Periksa koneksi Anda.",
+    "txSearchEmpty": "Tidak ada transaksi yang cocok dengan \"{{query}}\"."
+  },
+  "mobileDock": {
+    "quickAdd": "Tambah",
+    "sheetTitle": "Tambahkan ke brankas",
+    "sheetDescription": "Catat transaksi, pindai struk, atau impor mutasi bank.",
+    "expense": "Pengeluaran",
+    "income": "Pemasukan",
+    "receipt": "Struk",
+    "import": "Impor",
+    "transfer": "Transfer sendiri"
+  },
+  "treso": {
+    "drawerTitle": "Treso",
+    "modeABadge": "Mode lokal (tanpa AI)",
+    "modeASubtitle": "Local contextual guide — zero external data sent",
+    "privacyActiveSubtitle": "Privacy Mode — amounts hidden",
+    "openLabel": "Open Treso guide",
+    "openHint": "Guide · ⌘J",
+    "mutedRestore": "Show Treso",
+    "searchPlaceholder": "Search tips (e.g. PPK, CSV, shortcuts)…",
+    "privacyHide": "Sembunyikan nominal",
+    "privacyShow": "Tampilkan nominal",
+    "privacyToggle": "Toggle amount privacy mask",
+    "dismissTip": "Dismiss tip",
+    "restoreTips": "Restore tips",
+    "noTipsTitle": "No matching tips",
+    "noTipsDescription": "Try another keyword or restore dismissed tips.",
+    "upgradeTitle": "Want to chat with Treso about your numbers?",
+    "upgradeDescription": "Right now I run 100% locally. You can optionally connect your own key (Claude, ChatGPT, Gemini, OpenRouter) or local Ollama with explicit per-purpose consent.",
+    "upgradeCta": "Configure optional AI",
+    "zeroAiFooter": "Mode lokal (tanpa AI)",
+    "muteCta": "Bisukan Treso",
+    "unmuteCta": "Unmute Treso",
+    "snapHalf": "Half height",
+    "snapFull": "Full height",
+    "privacyAmountHidden": "Jumlah disembunyikan",
+    "openHintShortcut": "Panduan · {{shortcut}}",
+    "footerHint": "Setiap perubahan hanya disimpan setelah konfirmasi Anda",
+    "pendingReviewBadge": "Menunggu persetujuan ({{count}})",
+    "pendingReviewTitle": "Item menunggu persetujuan Anda",
+    "pendingProposalsLabel": "Operasi & aturan (Treso)",
+    "pendingProposalsHint": "Transaksi, anggaran, tujuan, dan aturan",
+    "pendingDraftsLabel": "Dokumen & saran AI",
+    "pendingDraftsHint": "OCR struk, kategori, dan pratinjau PDF",
+    "searchPlaceholderGlobal": "Cari tips (mis. CSV, anggaran, pintasan)…",
+    "footerHintMobile": "Disimpan hanya setelah konfirmasi",
+    "pendingReviewSplitBoth": "Operasi ({{ops}}) · Dokumen & saran ({{drafts}})",
+    "pendingReviewSplitOps": "Operasi ({{count}})",
+    "pendingReviewSplitDrafts": "Dokumen & saran ({{count}})"
+  },
+  "confirm": {
+    "deleting": "Menghapus…",
+    "archiving": "Mengarsipkan…",
+    "revoking": "Mencabut…",
+    "processing": "Memproses…",
+    "budgetDeleteTitle": "Hapus anggaran \"{{name}}\"?",
+    "budgetDeleteDesc": "Menghapus anggaran dan peringatannya secara permanen. Transaksi Anda tetap aman.",
+    "budgetArchiveInstead": "Arsipkan saja",
+    "ruleDeleteTitle": "Hapus aturan kategorisasi?",
+    "ruleDeleteDesc": "Transaksi mendatang tidak lagi dikategorikan otomatis oleh \"{{name}}\".",
+    "ruleDisableInstead": "Nonaktifkan saja",
+    "tagDeleteTitle": "Hapus tag \"{{name}}\"?",
+    "tagDeleteDesc": "Menghapus tag dan melepasnya dari transaksi tanpa menghapus transaksi.",
+    "txVoidTitle": "Batalkan transaksi ini?",
+    "txVoidDesc": "{{label}} ({{amount}}) akan dikecualikan dari saldo dan laporan, namun tetap tercatat di riwayat audit.",
+    "txVoidAction": "Batalkan transaksi",
+    "accountArchiveTitle": "Arsipkan rekening \"{{name}}\"?",
+    "accountArchiveDesc": "Rekening terarsip disembunyikan dari total aktif. Riwayat tetap utuh dan dapat dipulihkan kapan saja.",
+    "accountArchiveAction": "Arsipkan rekening",
+    "inboxRejectTitle": "Tolak item masuk?",
+    "inboxRejectDesc": "\"{{label}}\" akan ditandai ditolak dan tidak dibukukan.",
+    "inboxRejectAction": "Tolak item",
+    "projectPartDetachTitle": "Lepaskan transaksi dari proyek?",
+    "projectPartDetachDesc": "\"{{label}}\" dihapus dari proyek tetapi transaksi tetap utuh di buku besar.",
+    "projectPartDeleteTitle": "Hapus item rencana proyek?",
+    "projectPartDeleteDesc": "\"{{label}}\" akan dihapus permanen dari biaya rencana proyek.",
+    "projectPartDetachAction": "Lepas dari proyek",
+    "retirementDeleteTitle": "Hapus kontribusi pensiun?",
+    "retirementDeleteDesc": "Hapus kontribusi {{amount}} pada {{day}}? Batas tahunan dihitung ulang segera.",
+    "retirementDeleteAria": "Hapus kontribusi tanggal {{day}}",
+    "energyDeleteTitle": "Hapus catatan BBM / pengisian daya?",
+    "energyDeleteDesc": "Hapus catatan {{day}} ({{amount}})? Statistik konsumsi akan dihitung ulang.",
+    "energyDeleteAria": "Hapus catatan energi tanggal {{day}}",
+    "securitySessionRevokeTitle": "Keluarkan perangkat ini?",
+    "securitySessionRevokeDesc": "Sesi jarak jauh ({{device}}) akan segera dikeluarkan.",
+    "securityCurrentSessionRevokeTitle": "Keluar dari perangkat ini sekarang?",
+    "securityCurrentSessionRevokeDesc": "Sesi aktif di browser ini akan dicabut dan Anda kembali ke halaman masuk.",
+    "securityPatRevokeTitle": "Cabut token akses \"{{name}}\"?",
+    "securityPatRevokeDesc": "Skrip atau integrasi MCP yang memakai token ini akan langsung kehilangan akses.",
+    "securityInboxPatRevokeTitle": "Cabut token kotak masuk \"{{name}}\"?",
+    "securityInboxPatRevokeDesc": "Penerusan dengan token ini akan berhenti mengirim item.",
+    "securityPasskeyRemoveTitle": "Hapus passkey \"{{name}}\"?",
+    "securityPasskeyRemoveDesc": "Anda tidak dapat masuk dengan passkey ini sampai mendaftarkannya kembali.",
+    "securityTotpDisableTitle": "Matikan autentikasi dua faktor (2FA)?",
+    "securityTotpDisableDesc": "Akun hanya mengandalkan kata sandi atau passkey tanpa kode 6 digit.",
+    "methodArchiveTitle": "Arsipkan metode pembayaran \"{{name}}\"?",
+    "methodArchiveDesc": "Pengingat kedaluwarsa kartu akan berhenti. Riwayat transaksi tetap terjaga.",
+    "methodArchiveLinkedWarning": "{{count}} langganan aktif merujuk metode ini — perbarui metode bayar di sana.",
+    "methodArchiveViewSubs": "Lihat langganan",
+    "methodArchiveAction": "Arsipkan metode",
+    "contractNoticeTitle": "Tandai pemberitahuan pembatalan terkirim?",
+    "contractNoticeDesc": "Verifikasi tanggal pengiriman pemberitahuan sebenarnya untuk \"{{name}}\".",
+    "contractNoticeDateLabel": "Tanggal kirim pemberitahuan",
+    "contractNoticeAction": "Simpan tanggal kirim",
+    "contractCancelConfirmTitle": "Konfirmasi pembatalan kontrak?",
+    "contractCancelConfirmDesc": "Periksa tanggal konfirmasi untuk \"{{name}}\".",
+    "contractCancelConfirmDateLabel": "Tanggal konfirmasi pembatalan",
+    "contractCancelConfirmAction": "Konfirmasi pembatalan"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "title": "JDG-Finanzen (Polen): ZUS-, PIT- und VAT-Rücklagen",
+  "badge": "Schritt-für-Schritt-Anleitung",
+  "summary": "Trenne das verfügbare Geschäftsguthaben klar von monatlichen Rücklagen für ZUS, PIT und VAT — streng isoliert im Geschäftsbereich.",
+  "steps": {
+    "workspace_month": {
+      "title": "Geschäftsbereich und Abrechnungsmonat wählen",
+      "body": "Arbeite immer im eigenen Geschäftsbereich, damit geschäftliche Buchungen niemals mit privaten Konten vermischt werden."
+    },
+    "profile_or_manual": {
+      "title": "JDG-Steuerprofil einrichten oder Beträge manuell pflegen",
+      "body": "Hinterlege Besteuerungsart, MwSt.-Status und ZUS-Stufe im Profil oder trage monatliche Rücklagen gezielt von Hand ein."
+    },
+    "invoices_costs": {
+      "title": "Verkaufs- und Kostenrechnungen bestätigen",
+      "body": "Prüfe offene Belege und bestätige Kostenrechnungen im Tab Kosten, damit Rücklagen und Buchhaltungspaket vollständig sind."
+    },
+    "check_reserves": {
+      "title": "Verfügbare Liquidität nach Rücklagen prüfen",
+      "body": "Vergleiche deinen Kontostand mit der Summe offener ZUS-, PIT- und VAT-Rücklagen, bevor du Privatentnahmen tätigst."
+    },
+    "record_payment": {
+      "title": "Zahlungen verknüpfen oder neu buchen",
+      "body": "Verknüpfe bestehende Banküberweisungen mit den Rücklagen, statt eine Zahlung doppelt zu erfassen."
+    }
+  },
+  "copyBoxes": {
+    "jdg_checklist": {
+      "label": "Monatliche JDG-Checkliste",
+      "content": "Geschäftsbereich / Profil / Bestätigte Rechnungen / ZUS-PIT-VAT-Rücklagen / Zahlungsabgleich"
+    }
+  },
+  "conditionalWarnings": {
+    "workspace_required": {
+      "title": "Eigener Geschäftsbereich erforderlich",
+      "body": "Wechsle in einen Geschäftsbereich oder lege einen an — private Bereiche zeigen keine JDG-Rücklagen."
+    },
+    "unpaid_reserves": {
+      "title": "Offene Rücklagen im gewählten Monat",
+      "body": "Für diesen Zeitraum bestehen noch unbezahlte ZUS-, PIT- oder VAT-Rücklagen."
+    },
+    "unconfirmed_invoices": {
+      "title": "Unbestätigte Rechnungsdokumente vorhanden",
+      "body": "Bestätige offene Belege, bevor du deine Rücklagen oder das Buchhaltungspaket abschließt."
+    }
+  },
+  "caveat": "Die JDG-Rücklagenberechnung gilt ausschließlich für polnische Geschäftsbereiche (country=PL) und unterstützt die Liquiditätsplanung — verbindliche Erklärungen prüft deine Buchhaltung.",
+  "primaryCtaLabel": "Zu den JDG-Rücklagen springen",
+  "keywords": [
+    "jdg",
+    "zus",
+    "pit",
+    "vat",
+    "rücklagen",
+    "kosten",
+    "polen"
+  ]
+}

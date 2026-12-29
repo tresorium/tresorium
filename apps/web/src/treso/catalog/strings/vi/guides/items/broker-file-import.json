@@ -1,0 +1,54 @@
+{
+  "title": "Nhập lịch sử sàn chứng khoán (Chính sách chỉ dùng tệp)",
+  "badge": "Chỉ nhận tệp CSV/XLSX · Không dùng khóa API sàn",
+  "summary": "Nhập giao dịch cổ phiếu, cổ tức và dòng tiền từ sao kê sàn chứng khoán mà không bao giờ phải chia sẻ mật khẩu đăng nhập hay khóa API sàn.",
+  "steps": {
+    "choose_portfolio": {
+      "title": "Chọn danh mục đích và phạm vi",
+      "body": "Chọn chính xác danh mục đầu tư trước khi tải tệp lên để tài khoản chứng khoán chịu thuế thông thường không bao giờ bị trộn lẫn với tài khoản hưu trí ưu đãi."
+    },
+    "upload_file": {
+      "title": "Xuất sao kê từ sàn và tải lên",
+      "body": "Tải lịch sử giao dịch dạng CSV hoặc XLSX trực tiếp từ cổng sàn chứng khoán của bạn (vd. IBKR, XTB, Trading 212) rồi kéo thả vào Tresorium."
+    },
+    "resolve_instruments": {
+      "title": "Kiểm tra công cụ tài chính đã khớp (ISIN, mã chứng khoán, MIC)",
+      "body": "Xác nhận mã sàn MIC và đồng tiền niêm yết của từng mã chứng khoán để việc định giá và tính lô thuế diễn ra chính xác."
+    },
+    "check_cash_fees": {
+      "title": "Kiểm tra phí, cổ tức và thuế khấu trừ tại nguồn",
+      "body": "Rà lại phí giao dịch, chuyển đổi ngoại tệ và thuế WHT cổ tức xem đã khớp chính xác trước khi lưu."
+    },
+    "verify_lots": {
+      "title": "Xác nhận lưu và đối chiếu vị thế đang nắm giữ",
+      "body": "So sánh số lượng cổ phiếu hiển thị trong thẻ Vị thế với sao kê của sàn — các lần nhập chồng lấn thời gian sẽ tự động bỏ qua bản ghi trùng an toàn."
+    }
+  },
+  "copyBoxes": {
+    "broker_checklist": {
+      "label": "Danh sách kiểm tra khi nhập tệp từ sàn",
+      "content": "1. Chọn đúng danh mục (chịu thuế thông thường hay hưu trí)\n2. Xuất sao kê dạng CSV/XLSX trực tiếp từ sàn\n3. Xác nhận ISIN, mã sàn MIC và đồng tiền niêm yết\n4. Số lượng vị thế cuối cùng khớp với báo cáo của sàn"
+    }
+  },
+  "conditionalWarnings": {
+    "file_only_policy": {
+      "title": "Chính sách chủ đích chỉ dùng tệp (không nhận khóa API sàn)",
+      "body": "Tresorium chủ đích KHÔNG BAO GIỜ yêu cầu khóa API sàn chứng khoán, bí mật Flex hay thông tin đăng nhập giao dịch. Nhập qua tệp giúp loại bỏ hoàn toàn rủi ro lộ thông tin đăng nhập."
+    }
+  },
+  "caveat": "Bạn có thể nhập tệp lặp lại nhiều lần một cách an toàn — tuyệt đối không chia sẻ mật khẩu sàn chứng khoán hay mã API giao dịch.",
+  "primaryCtaLabel": "Đi tới nhập tệp từ sàn",
+  "keywords": [
+    "sàn giao dịch",
+    "nhập sao kê",
+    "tệp",
+    "csv",
+    "xlsx",
+    "ibkr",
+    "xtb",
+    "trading212",
+    "isin",
+    "mic",
+    "danh mục"
+  ]
+}

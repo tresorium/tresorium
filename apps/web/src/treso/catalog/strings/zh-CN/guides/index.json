@@ -1,0 +1,260 @@
+{
+  "csv-import": {
+    "title": "安全导入 CSV 银行对账单",
+    "badge": "本地无 AI · 保存前先预览",
+    "summary": "零重复风险导入银行交易。Tresorium 会先构建完整预览，校验日期和金额，并在写入账本前清晰列出所有冲突。",
+    "keywords": [
+      "csv",
+      "导入",
+      "对账单",
+      "银行",
+      "重复",
+      "冲突",
+      "列映射",
+      "表头"
+    ]
+  },
+  "inbox-automation": {
+    "title": "手机收件箱自动记账",
+    "badge": "本地无 AI · 仅需别名与令牌",
+    "summary": "将 Android 或 iOS 的支付通知直接转发至 Tresorium 财务收件箱审核队列。所有传入事件均等待您确认后才会正式入账。",
+    "keywords": [
+      "收件箱",
+      "macrodroid",
+      "tasker",
+      "apple shortcuts",
+      "快捷指令",
+      "别名",
+      "手机",
+      "自动化",
+      "令牌"
+    ]
+  },
+  "tax-pit38": {
+    "title": "PIT-38 工作税务报告（波兰）",
+    "badge": "波兰 (PL) · 仅作工作底稿",
+    "summary": "逐步了解 Tresorium 如何按 FIFO 匹配已平仓批次、采用 NBP D-1 官方汇率折算，并在正式报税前提示数据缺口。",
+    "keywords": [
+      "pit-38",
+      "pit38",
+      "税务",
+      "报税",
+      "fifo",
+      "nbp",
+      "股息",
+      "wht",
+      "pit-8c"
+    ]
+  },
+  "tax-oki": {
+    "title": "年度 OKI 汇总（波兰）",
+    "badge": "波兰 (PL) · 仅限个人隐私范围",
+    "summary": "理解五种 OKI 计算状态、每日估值的重要性，以及如何将 Tresorium 估算结果与金融机构的官方年度对账单核对。",
+    "keywords": [
+      "oki",
+      "税务",
+      "年度",
+      "模拟",
+      "临时",
+      "估算",
+      "最终",
+      "估值"
+    ]
+  },
+  "receipt-lifecycle": {
+    "title": "收据与发票全周期：采集、关联与保修",
+    "badge": "本地无 AI · 加密档案库",
+    "summary": "完整掌握一张单据从拍照或上传 PDF、安全脱敏遮蔽、字段校验，到关联银行交易与保修期追踪的全流程。",
+    "keywords": [
+      "收据",
+      "发票",
+      "档案",
+      "采集",
+      "脱敏",
+      "保修",
+      "pdf",
+      "关联"
+    ]
+  },
+  "family-allowances": {
+    "title": "家庭零花钱与儿童分罐储蓄",
+    "badge": "监护人管理 · 无需儿童账号",
+    "summary": "无需为孩子创建登录账号，即可轻松设置定期零花钱、按比例分配储蓄罐（消费、储蓄、分享）并保留清晰透明的账本。",
+    "keywords": [
+      "零花钱",
+      "存钱罐",
+      "储蓄罐",
+      "子女",
+      "家庭",
+      "监护人",
+      "历史",
+      "分配"
+    ]
+  },
+  "household-privacy": {
+    "title": "家庭隐私：个人、共同与全部",
+    "badge": "严格的成员数据隔离",
+    "summary": "清楚了解家庭共享工作区中谁能看到哪些内容，以及如何在不暴露私人账户的前提下协作管理家庭共同账单。",
+    "keywords": [
+      "家庭",
+      "个人",
+      "共同",
+      "全部",
+      "隐私",
+      "可见范围",
+      "角色"
+    ]
+  },
+  "business-jdg": {
+    "title": "个体经营 (JDG)：ZUS、PIT、VAT 与成本",
+    "badge": "独立商业工作区",
+    "summary": "按月预留 ZUS、PIT 与 VAT 税费储备，清晰划清企业账户总现金与真正可自由支配资金之间的界线。",
+    "keywords": [
+      "商业",
+      "jdg",
+      "zus",
+      "pit",
+      "vat",
+      "储备",
+      "成本",
+      "发票",
+      "现金流"
+    ]
+  },
+  "accountant-pack": {
+    "title": "会计导出包：普通 ZIP vs 加密 .zip.age",
+    "badge": "二次身份验证 · 安全交付",
+    "summary": "导出包含月度发票与 CSV/PDF 汇总的完整资料包，并根据传送方式选择普通 ZIP 或端到端加密 .zip.age。",
+    "keywords": [
+      "会计",
+      "导出包",
+      "zip",
+      "age",
+      "加密",
+      "发票",
+      "二次验证",
+      "导出"
+    ]
+  },
+  "broker-file-import": {
+    "title": "券商交易历史导入（纯文件策略）",
+    "badge": "仅限 CSV/XLSX 文件 · 零券商 API 密钥",
+    "summary": "无需提供任何券商密码或 API 密钥，直接通过券商导出的对账单文件导入股票交易、分红与资金流水。",
+    "keywords": [
+      "券商",
+      "导入",
+      "文件",
+      "csv",
+      "xlsx",
+      "ibkr",
+      "xtb",
+      "trading212",
+      "isin",
+      "mic",
+      "组合"
+    ]
+  },
+  "emergency-recovery": {
+    "title": "应急档案与离线 age 恢复",
+    "badge": "离线 .zip.age 加密 · 零密码存储",
+    "summary": "使用无需 Tresorium 服务器即可完全离线解密的 age 公钥加密技术，为亲友准备一份加密的重要财务指引地图。",
+    "keywords": [
+      "应急档案",
+      "应急",
+      "age",
+      "age-keygen",
+      "解密",
+      "恢复",
+      "离线",
+      "备份"
+    ]
+  },
+  "connection-enable-banking": {
+    "title": "Enable Banking（开放银行 PSD2）",
+    "badge": "免费个人模式 · 只读权限",
+    "summary": "在个人 Restricted Mode 下连接您的欧洲银行账户 — Tresorium 仅读取余额与交易历史，零付款权限。",
+    "keywords": [
+      "enable banking",
+      "psd2",
+      "开放银行",
+      "银行",
+      "回调",
+      "重定向",
+      "rsa",
+      "pem"
+    ]
+  },
+  "connection-coingecko": {
+    "title": "CoinGecko（加密资产行情）",
+    "badge": "免费注册 Demo 或 Pro 套餐",
+    "summary": "使用自有 BYOK 密钥自动刷新加密资产价格 — 即使不配密钥，也可随时在“批量估值”中手动或通过 CSV 更新价格。",
+    "keywords": [
+      "coingecko",
+      "加密资产",
+      "比特币",
+      "eth",
+      "api",
+      "密钥",
+      "demo",
+      "pro"
+    ]
+  },
+  "connection-twelvedata": {
+    "title": "Twelve Data（股票与 ETF）",
+    "badge": "免费 Basic 档主要覆盖美股",
+    "summary": "用于自动刷新股票和 ETF 行情的可选密钥。对于套餐未涵盖的标的，Tresorium 绝不猜测价格 — 随时可在“批量估值”中几秒内更新。",
+    "keywords": [
+      "twelvedata",
+      "twelve data",
+      "股票",
+      "etf",
+      "交易所",
+      "mic",
+      "行情"
+    ]
+  },
+  "connection-metalpriceapi": {
+    "title": "MetalpriceAPI（贵金属）",
+    "badge": "NBP 黄金免费 · 密钥可选",
+    "summary": "以 PLN/克 计价的 NBP 黄金定盘价完全免费且免 API 密钥。如需自动获取白银、铂金、钯金或美元/欧元金衡盎司黄金报价，可按需添加 MetalpriceAPI。",
+    "keywords": [
+      "metalpriceapi",
+      "贵金属",
+      "黄金",
+      "白银",
+      "铂金",
+      "盎司",
+      "nbp"
+    ]
+  },
+  "connection-ai": {
+    "title": "可选 AI（自有 BYOK 密钥或本地 Ollama）",
+    "badge": "默认关闭 · 按项自主授权",
+    "summary": "Tresorium 全部核心功能、本地 Treso 命令与指南均无需 AI 即可使用。如需对话式分析或收据 OCR，可按需连接自有云端密钥或本地 Ollama。",
+    "keywords": [
+      "ai",
+      "byok",
+      "ollama",
+      "claude",
+      "openai",
+      "gemini",
+      "授权",
+      "对话"
+    ]
+  },
+  "backup-restore": {
+    "title": "工作区备份与安全恢复",
+    "badge": "本地无 AI · 先预演再写入",
+    "summary": "下载完整的可迁移归档包（CSV、JSON、附件与 SHA-256 清单），或先执行只读预演恢复预览，核验各表记录数后再写入任何数据。",
+    "keywords": [
+      "备份",
+      "导出",
+      "恢复",
+      "zip",
+      "归档",
+      "sha256",
+      "清单",
+      "找回"
+    ]
+  }
+}

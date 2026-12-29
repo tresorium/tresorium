@@ -1,0 +1,126 @@
+{
+  "emergencyVault": {
+    "title": "Seif de urgență",
+    "description": "Listă de continuitate protejată prin re-autentificare și instrucțiuni esențiale pentru persoanele de încredere din familie.",
+    "emptyTitle": "Seiful de urgență este gol",
+    "emptyDescription": "Stochează referințe critice ale instituțiilor și mementouri periodice de revizuire în spatele unei re-autentificări proaspete.",
+    "reviewInterval": "Revizuire periodică la fiecare {{days}} zi/zile",
+    "reviewNeeded": "Revizuire recomandată",
+    "upToDate": "Actualizat",
+    "reviewReasonsTitle": "Motive de revizuire",
+    "reviewReasons": {
+      "empty_vault": "Încă nu există elemente de continuitate salvate",
+      "review_date_due": "Data programată de revizuire a fost atinsă",
+      "wealth_changed": "Conturile sau activele s-au modificat de la ultima actualizare a seifului"
+    },
+    "forbiddenTitle": "Parolele, codurile PIN, numerele complete de card, codurile CVV, secretele 2FA, codurile de recuperare, jetoanele API, cheile private și frazele seed sunt strict interzise.",
+    "limitationNotice": "Validarea prin tipare blochează formate cunoscute de credențiale, numere de card, chei private, fraze seed și jetoane, dar nu poate garanta detectarea parolelor arbitrare scrise drept cuvinte obișnuite. Nu introduce niciodată parole sau secrete; notele brute și textul atașamentelor nu sunt importate niciodată automat.",
+    "addItemTitle": "Adaugă intrare controlată de continuitate",
+    "editItemTitle": "Actualizează intrarea de continuitate",
+    "formHint": "Descrieri scurte de până la 240 de caractere. Sunt acceptate doar ultimele 4 cifre și adrese cripto publice validate pe rețea.",
+    "itemsTitle": "Elemente de continuitate salvate",
+    "itemsDescription": "Criptate cu cheia DEK a domeniului tău; nu sunt incluse niciodată în backup-urile ZIP standard.",
+    "inventoryTitle": "Referințe detectate de active și contracte",
+    "inventoryDescription": "Referințe la nivel înalt din domeniile tale vizibile (fără note brute sau text din atașamente).",
+    "inventoryCount": "{{count}} element(e) vizibile",
+    "actions": "Acțiuni",
+    "saveBtn": "Salvează intrarea",
+    "updateBtn": "Actualizează intrarea",
+    "saving": "Se salvează...",
+    "editBtn": "Editează",
+    "cancelEdit": "Anulează",
+    "savedNotice": "Intrarea de continuitate a fost criptată și salvată.",
+    "updatedNotice": "Intrarea de continuitate a fost actualizată.",
+    "loadError": "Nu s-au putut încărca intrările Seifului de urgență.",
+    "saveError": "Nu s-a putut salva intrarea în Seiful de urgență.",
+    "visibility": {
+      "private": "Privat (doar eu)",
+      "shared": "Partajat (gospodărie)"
+    },
+    "fields": {
+      "section": "Secțiune",
+      "visibility": "Domeniu",
+      "label": "Etichetă instituție sau element",
+      "contact": "Canal de contact",
+      "instruction": "Instrucțiune de continuitate",
+      "last4": "Ultimele 4 cifre (opțional)",
+      "location": "Locație document sau dispozitiv (opțional)",
+      "publicAddress": "Adresă cripto publică (opțional)",
+      "reviewOn": "Următoarea dată de revizuire (opțional)"
+    },
+    "placeholders": {
+      "label": "ex. Cont curent la banca principală",
+      "contact": "ex. Linie asistență succesiuni sau telefon consilier",
+      "instruction": "ex. Prezentați documentele la sucursală; fără parole sau PIN-uri",
+      "location": "ex. Biblioraft acasă raftul 2",
+      "publicAddress": "ex. bc1... sau 0x... sau solana:..."
+    },
+    "sections": {
+      "banks": "Bănci",
+      "brokers": "Brokeri",
+      "bonds": "Obligațiuni de stat",
+      "crypto": "Cripto",
+      "metals": "Metale prețioase",
+      "real_estate": "Imobile",
+      "vehicles": "Vehicule",
+      "loans": "Împrumuturi și datorii",
+      "policies": "Asigurări și polițe",
+      "business": "Afaceri și contabilitate",
+      "instructions": "Instrucțiuni și contacte"
+    },
+    "export": {
+      "title": "Export tipăribil HTML/PDF re-autentificat",
+      "description": "Generează un document HTML offline autonom pentru tipărire locală în PDF, fără resurse externe, fără cache PWA și cu izolare strictă pe domenii.",
+      "scopeLabel": "Domeniu de avere inclus",
+      "views": {
+        "mine": "Averea mea (doar Privat)",
+        "ours": "Partajat (doar Gospodărie)",
+        "all": "A mea + Partajat (niciodată privatul partenerului)"
+      },
+      "amountsLabel": "Afișarea sumelor",
+      "amounts": {
+        "none": "Fără sume (implicit)",
+        "approximate": "Aproximative (rotunjite la mii)",
+        "full": "Sume exacte complete"
+      },
+      "includeLocations": "Include locațiile fizice ale valorilor și dispozitivelor",
+      "includeAddresses": "Include adresele cripto publice",
+      "selectCol": "Include",
+      "selectionModeLabel": "Mod de selecție pentru export",
+      "selectionModes": {
+        "explicit": "Doar intrările bifate explicit ({{items}} element(e) din seif, {{inventory}} referință/referințe de active)",
+        "allInView": "Tot ce este vizibil în domeniul ales (confirmare explicită)"
+      },
+      "selectionRequired": "Selectează cel puțin un element din seif sau o referință de activ mai sus, ori schimbă explicit modul de selecție pentru a exporta tot ce există în domeniu.",
+      "reauthPasswordLabel": "Confirmă parola pentru a autoriza acest export de unică folosință",
+      "noAutoDeliveryNotice": "Tresorium nu trimite niciodată automat fișierele Seifului de urgență și nu implementează mecanisme automate de declanșare în caz de inactivitate. Fiecare partener confirmă și exportă propria parte privată.",
+      "downloadHtmlBtn": "Confirmă și descarcă HTML tipăribil",
+      "exporting": "Se autorizează și se exportă...",
+      "downloadedNotice": "Documentul HTML tipăribil al Seifului de urgență a fost descărcat local. Deschide-l offline și tipărește-l în PDF dacă dorești.",
+      "passwordRequired": "Introdu parola curentă pentru a confirma acest export.",
+      "reauthFailed": "Re-autentificarea a eșuat. Verifică parola și încearcă din nou.",
+      "failed": "Exportul Seifului de urgență a eșuat sau a fost blocat.",
+      "outOfScopeBadge": "În afara domeniului de export",
+      "summaryTitle": "Rezumatul exportului",
+      "summaryIncluded": "Se vor exporta {{total}} înregistrări ({{items}} elemente seif, {{inventory}} articole inventar) în domeniul: {{scope}}.",
+      "scopeMismatchWarning": "{{excluded}} intrări selectate sunt în afara domeniului ({{scope}}) și ar fi omise. Extinde domeniul la Toate sau deselectează-le înainte de export.",
+      "expandScopeAction": "Include toate domeniile",
+      "pruneExcludedAction": "Deselectează intrările din afara domeniului",
+      "scopeSyncing": "Se sincronizează sumarul pentru domeniul selectat…",
+      "scopeSyncError": "Nu s-au putut încărca elementele pentru domeniul de export selectat. Încearcă din nou."
+    },
+    "bundle": {
+      "recipientLabel": "Destinatar public offline age (opțional, pentru pachet .zip.age)",
+      "recipientPlaceholder": "age1pq1... sau age1...",
+      "separateChannelHint": "Lipește DOAR destinatarul public age (niciodată AGE-SECRET-KEY-...). Transmite cheia privată de decriptare printr-un canal fizic sau separat și testează decriptarea offline o dată.",
+      "downloadAgeBtn": "Confirmă și descarcă pachetul criptat .zip.age",
+      "recipientRequired": "Introdu un destinatar public age valid (age1pq1... sau age1...) pentru a crea un pachet criptat.",
+      "downloadedNotice": "Pachetul criptat .zip.age al Seifului de urgență a fost descărcat. Testează decriptarea offline cu age v1.4.0 oficial și verifică hash-urile SHA-256 din manifest.json.",
+      "failed": "Exportul pachetului criptat al Seifului de urgență a eșuat sau a fost blocat."
+    },
+    "statusChecking": "Se verifică...",
+    "statusError": "Stare indisponibilă",
+    "statusEmpty": "Încă neconfigurat",
+    "closeFormBtn": "Ascunde formularul"
+  }
+}

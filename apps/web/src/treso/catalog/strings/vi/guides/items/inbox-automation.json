@@ -1,0 +1,78 @@
+{
+  "title": "Tự động hóa Hộp thư đến từ điện thoại",
+  "badge": "Nội bộ không dùng AI · Chỉ dùng bí danh + token",
+  "summary": "Chuyển tiếp thông báo thanh toán từ Android hoặc iOS thẳng vào hàng đợi duyệt Hộp thư đến của Tresorium. Mọi sự kiện gửi tới đều chờ bạn xác nhận trước khi vào sổ cái.",
+  "steps": {
+    "enable_module": {
+      "title": "Xác nhận mô-đun Hộp thư tài chính đã được bật",
+      "body": "Kiểm tra trong Thiết lập không gian để chắc chắn mô-đun Hộp thư tài chính đang bật cho không gian làm việc đích."
+    },
+    "create_alias": {
+      "title": "Tạo bí danh tài khoản trong mục Bảo mật",
+      "body": "Tại màn hình Bảo mật, tạo một bí danh ngắn dễ nhớ (vd. personal-card) gắn với tài khoản — điện thoại của bạn sẽ không bao giờ phải gửi số IBAN thật hay mã định danh nội bộ."
+    },
+    "create_token": {
+      "title": "Tạo mã token thiết bị với quyền tối thiểu",
+      "body": "Tạo một Personal Access Token (PAT) riêng chỉ giới hạn quyền ghi Hộp thư đến và sao chép trực tiếp một lần vào ứng dụng tự động hóa trên điện thoại."
+    },
+    "configure_device": {
+      "title": "Cấu hình yêu cầu HTTP POST trên điện thoại",
+      "body": "Dùng mẫu header và nội dung JSON bên dưới (kèm khóa idempotency duy nhất cho mỗi sự kiện) rồi chọn hướng dẫn theo ứng dụng tự động hóa bạn dùng."
+    },
+    "test_event": {
+      "title": "Gửi sự kiện thử nghiệm và duyệt trong Hộp thư đến",
+      "body": "Gửi một thông báo thử nhỏ, mở Hộp thư đến trong Tresorium rồi phê duyệt hoặc bỏ qua — các lần gửi lại cùng khóa idempotency sẽ tự động được khử trùng an toàn."
+    }
+  },
+  "copyBoxes": {
+    "inbox_json_template": {
+      "label": "Mẫu dữ liệu JSON (không chứa bí mật)",
+      "hint": "Đơn vị tiền tệ nhỏ mang dấu âm biểu thị khoản chi (vd. -4299 = -42.99). Thay accountAlias bằng bí danh bạn đã tạo trong mục Bảo mật."
+    },
+    "inbox_headers_template": {
+      "label": "Mẫu HTTP headers",
+      "hint": "Chỉ thay <device-inbox-token> bằng mã PAT ngay trong ứng dụng điện thoại — tuyệt đối không dán token thật vào ghi chú hay khung trò chuyện."
+    }
+  },
+  "variants": {
+    "macrodroid": {
+      "label": "MacroDroid (Android)",
+      "body": "Kích hoạt (Trigger): Nhận thông báo từ ứng dụng ngân hàng. Hành động (Action): HTTP Request (POST) với application/json, header Authorization Bearer và Idempotency-Key ghép từ dấu thời gian + số tiền."
+    },
+    "tasker": {
+      "label": "Tasker (Android)",
+      "body": "Hồ sơ (Profile): Event → UI → Notification (ứng dụng ngân hàng). Tác vụ (Task): HTTP Request POST gửi mẫu JSON phía trên kèm các biến cục bộ cho số tiền và tên điểm thanh toán."
+    },
+    "apple_shortcuts": {
+      "label": "Apple Shortcuts (iOS)",
+      "body": "Tự động hóa (Automation): Giao dịch Apple Pay (Wallet). Hành động: Get Contents of URL bằng phương thức POST, thiết lập header Authorization và Idempotency-Key, rồi truyền số tiền và tên đơn vị chấp nhận thẻ."
+    },
+    "custom": {
+      "label": "Tập lệnh tùy chỉnh / webhook",
+      "body": "Gửi yêu cầu HTTPS POST tới /api/v1/inbox trên máy chủ Tresorium của bạn kèm header Idempotency-Key duy nhất để các lần thử lại mạng không bao giờ tạo bản ghi trùng."
+    }
+  },
+  "conditionalWarnings": {
+    "no_sensitive_payload": {
+      "title": "Tuyệt đối không gửi số thẻ đầy đủ hay mã OTP SMS",
+      "body": "Chỉ đưa số tiền, loại tiền tệ, dấu thời gian, tên điểm thanh toán và bí danh vào nội dung JSON. Số thẻ đầy đủ (PAN), CVV/CVC và mã xác thực dùng một lần bị cấm nghiêm ngặt."
+    },
+    "no_aliases": {
+      "title": "Chưa có bí danh tài khoản nào được cấu hình",
+      "body": "Bạn chưa tạo bí danh Hộp thư đến nào trong mục Bảo mật. Hãy thêm ít nhất một bí danh trước khi gửi sự kiện từ điện thoại."
+    }
+  },
+  "caveat": "Mọi sự kiện Hộp thư đến đều dừng ở hàng đợi duyệt trước — Tresorium không bao giờ tự ghi nhận thông báo bên ngoài nếu chưa có phê duyệt của bạn hoặc quy tắc rõ ràng.",
+  "primaryCtaLabel": "Đi tới bí danh trong Bảo mật",
+  "keywords": [
+    "hộp thư đến",
+    "macrodroid",
+    "tasker",
+    "apple shortcuts",
+    "shortcuts",
+    "bí danh",
+    "điện thoại",
+    "tự động hóa",
+    "token"
+  ]
+}

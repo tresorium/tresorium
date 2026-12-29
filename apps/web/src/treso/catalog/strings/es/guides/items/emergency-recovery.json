@@ -1,0 +1,58 @@
+{
+  "title": "Bóveda de emergencia y recuperación sin conexión con age",
+  "badge": "Cifrado .zip.age sin conexión · Cero contraseñas",
+  "summary": "Prepara un mapa cifrado de instrucciones clave para tus seres queridos con cifrado de clave pública age que se descifra totalmente sin conexión ni servidores de Tresorium.",
+  "steps": {
+    "add_instructions": {
+      "title": "Documenta cuentas, contactos y ubicaciones (¡sin contraseñas!)",
+      "body": "Anota en qué bancos, aseguradoras y asesores están tus activos y dónde se guardan los documentos en papel — sin escribir contraseñas ni códigos PIN."
+    },
+    "recipient_keygen": {
+      "title": "Tu persona de confianza genera un par de claves age",
+      "body": "Ejecuta age-keygen sin conexión para crear un par de claves. Guarda el archivo de clave privada estrictamente fuera de Tresorium (por ejemplo, en una caja fuerte física)."
+    },
+    "verify_public_key": {
+      "title": "Pega solo la clave pública (age1…) en Tresorium",
+      "body": "Añade únicamente la clave pública que empieza por age1… a los destinatarios de tu Bóveda de emergencia — nunca pegues la clave privada."
+    },
+    "export_bundle": {
+      "title": "Exporta el paquete cifrado .zip.age",
+      "body": "Confirma la reautenticación, descarga el archivo cifrado .zip.age y entrégalo a tu contacto de confianza o guárdalo sin conexión."
+    },
+    "offline_drill": {
+      "title": "Realiza un simulacro de descifrado sin conexión",
+      "body": "Cada 6–12 meses prueba a descifrar el paquete con el comando de abajo para tener la certeza de que la recuperación funciona sin contratiempos en una emergencia."
+    }
+  },
+  "copyBoxes": {
+    "age_keygen_cmd": {
+      "label": "Generar un par de claves age (ejecutar en local)",
+      "hint": "Guarda emergency-recipient.key de forma segura sin conexión. Pega en Tresorium solo la clave pública mostrada (age1…)."
+    },
+    "age_decrypt_cmd": {
+      "label": "Descifrar el paquete de recuperación sin conexión",
+      "hint": "Funciona completamente sin conexión y sin ninguna dependencia de los servidores de Tresorium."
+    }
+  },
+  "conditionalWarnings": {
+    "never_store_secrets": {
+      "title": "NUNCA guardes aquí claves privadas, PIN ni frases semilla cripto",
+      "body": "La Bóveda de emergencia es un mapa de instrucciones (qué existe y a quién contactar), no un gestor de contraseñas. Jamás incluyas claves privadas age, contraseñas bancarias, códigos CVV ni frases semilla de 12/24 palabras."
+    }
+  },
+  "externalLinks": {
+    "age_docs": "Documentación oficial del cifrado age"
+  },
+  "caveat": "Revisar las instrucciones cada 6–12 meses y ensayar el descifrado una vez garantiza que tu kit de recuperación responda cuando haga falta.",
+  "primaryCtaLabel": "Ir a exportar paquete de emergencia",
+  "keywords": [
+    "emergencia",
+    "bóveda",
+    "age",
+    "age-keygen",
+    "descifrar",
+    "recuperación",
+    "sin conexión",
+    "copia"
+  ]
+}

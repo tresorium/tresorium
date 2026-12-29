@@ -1,0 +1,901 @@
+{
+  "crypto": {
+    "title": "Kryptosaldon",
+    "watchOnlyBadge": "Endast bevakning",
+    "subtitle": "Bevakning av publika adresser, manuella innehav, börs-CSV-importer och saldoavstämning.",
+    "includeArchived": "Visa arkiverade",
+    "disabledTitle": "Investeringsmodulen är inaktiverad",
+    "disabledDescription": "Aktivera Investeringar & nettoförmögenhet under Konfigurera arbetsyta för att följa kryptosaldon.",
+    "enableModuleAction": "Öppna arbetsytans inställningar",
+    "errorTitle": "Det gick inte att läsa in kryptodata",
+    "errorDescription": "Kontrollera din anslutning och försök uppdatera.",
+    "securityNoticeTitle": "Endast publika adresser — klistra aldrig in privata nycklar eller seed-fraser",
+    "securityNoticeBody": "När du lägger till en publik adress delas den med den konfigurerade blockkedjeleverantören (RPC/Esplora) vid saldokontroll. Privata nycklar (WIF, hex, xprv, Solana-nyckelpar), keystores och seed-fraser på 12–24 ord avvisas strikt.",
+    "actions": {
+      "addAddress": "Lägg till publik adress",
+      "addManual": "Lägg till manuell position",
+      "importCsv": "Importera börs-CSV",
+      "refreshBalance": "Uppdatera saldo",
+      "archive": "Arkivera",
+      "retry": "Försök igen",
+      "cancel": "Avbryt",
+      "save": "Spara",
+      "updateValuations": "Uppdatera värderingar",
+      "openConnections": "Datakällor"
+    },
+    "toasts": {
+      "addressAdded": "Den publika bevakningsadressen sparades.",
+      "balanceRefreshed": "Observerad saldoögonblicksbild registrerades.",
+      "addressArchived": "Adressen arkiverades; observationshistoriken behölls.",
+      "manualAdded": "Den manuella kryptopositionen sparades.",
+      "csvImported": "Importerade {{imported}} rader ({{duplicates}} dubbletter hoppades över).",
+      "reconciled": "Avstämningsbeslutet registrerades."
+    },
+    "addresses": {
+      "title": "Observerade publika adresser",
+      "description": "Skrivskyddade nativa spotsaldon hämtade direkt från publika kedjenoder.",
+      "emptyTitle": "Inga bevakningsadresser ännu",
+      "emptyDescription": "Lägg till en publik Bitcoin-, EVM- eller Solana-adress efter att du bekräftat leverantörsupplysningen.",
+      "archived": "Arkiverad",
+      "neverObserved": "Ej hämtad ännu",
+      "observedAt": "Observerad {{time}}",
+      "historyCount": "Historik ({{count}})",
+      "showEmpty": "Lägg till bevakad adress",
+      "hideEmpty": "Dölj"
+    },
+    "manual": {
+      "title": "Manuella positioner & börs-CSV",
+      "description": "Egenregistrerade innehav som hålls åtskilda från observerade nodögonblicksbilder.",
+      "emptyTitle": "Inga manuella positioner ännu",
+      "emptyDescription": "Lägg till en manuell kryptopost eller importera ett CSV-utdrag från en kryptobörs.",
+      "costBasis": "Anskaffningsvärde",
+      "source": {
+        "manual": "Manuell",
+        "exchange_csv": "Börs-CSV"
+      }
+    },
+    "reconciliation": {
+      "title": "Saldoavstämning",
+      "description": "Manuella huvudboksinnehav och observerade kedjesaldon skiljer sig när nya överföringar eller avgifter inträffar.",
+      "conflictCount": "{{count}} konflikt(er)",
+      "manualVsObserved": "Manuellt: {{manual}} {{symbol}} · Observerat: {{observed}} {{symbol}} · Skillnad: {{delta}} {{symbol}}",
+      "preferObserved": "Föredra observerat",
+      "preferManual": "Föredra manuellt",
+      "status": {
+        "aligned": "Överensstämmer",
+        "conflict": "Konflikt",
+        "resolved": "Löst",
+        "pending_observation": "Inväntar observation",
+        "manual_only": "Endast manuell post"
+      },
+      "manualOnlyDetail": "Ingen bevakad on-chain-adress — manuellt saldo: {{manual}} {{symbol}}"
+    },
+    "prices": {
+      "title": "CoinGecko spot & historik",
+      "description": "Cachade värderingar för dina bevakade tillgångar.",
+      "points": "{{count}} prispunkt(er)",
+      "spotAt": "Noterad {{time}} · {{source}}",
+      "dayCol": "Dag",
+      "timestampCol": "Noterad vid",
+      "priceCol": "Pris",
+      "noHistory": "Inga historiska prispunkter ännu.",
+      "stale": "Inaktuell cache",
+      "entitlementMissing": "Kursuppdatering kräver behörighet",
+      "sources": {
+        "manual_entry": "Manual entry"
+      }
+    },
+    "addressDialog": {
+      "title": "Lägg till publik bevakningsadress",
+      "description": "Ange endast en publik mottagaradress. Klistra aldrig in nycklar eller återställningsfraser.",
+      "secretWarning": "Säkerhetskontroll: WIF-nycklar, 64-hex privata nycklar, xprv, keystores och 12–24-ords seed-fraser blockeras före varje RPC-anrop.",
+      "labelPlaceholder": "t.ex. Hårdvaruplånbok kall BTC",
+      "addressPlaceholder": "bc1q..., 0x..., eller Solana-adress",
+      "disclosureCheckbox": "Jag förstår att saldokontroll avslöjar den publika adressen för den externa RPC/Esplora-leverantören.",
+      "fetchInitial": "Hämta aktuellt on-chain-saldo direkt"
+    },
+    "manualDialog": {
+      "title": "Lägg till manuell kryptoposition",
+      "description": "Registrera ett innehav utan att ändra observerade RPC-ögonblicksbilder."
+    },
+    "csvDialog": {
+      "title": "Importera börs-CSV",
+      "description": "Tolka spotköp, försäljningar, insättningar, uttag och avgifter deterministiskt.",
+      "useTemplate": "Fyll i exempel-CSV"
+    },
+    "fields": {
+      "chain": "Nätverk",
+      "visibility": "Synlighet",
+      "label": "Etikett",
+      "address": "Publik adress",
+      "symbol": "Tillgångssymbol",
+      "tradeKind": "Sida",
+      "quantity": "Antal",
+      "acquiredAt": "Tidpunkt",
+      "costBasis": "Anskaffningsvärde",
+      "currency": "Valuta",
+      "externalId": "Externt ID (valfritt)",
+      "notes": "Anteckningar (valfritt)",
+      "csvText": "CSV-innehåll"
+    },
+    "errors": {
+      "secretForbidden": "Privata nycklar, seed-fraser och keystores är strikt förbjudna.",
+      "cardSecretForbidden": "Korthemligheter är förbjudna.",
+      "disclosureRequired": "Bekräfta först att den publika adressen delas med RPC/Esplora-leverantören.",
+      "invalidAddress": "Ange en giltig publik adress för det valda nätverket.",
+      "unsupportedChain": "Blockkedjenätverket stöds inte.",
+      "duplicateAddress": "Den här publika adressen är redan registrerad i det här omfånget.",
+      "chainMismatch": "RPC-noden rapporterade ett annat kedje-ID än förväntat.",
+      "duplicateExternalId": "En position med detta externa ID finns redan.",
+      "coingeckoMismatch": "CoinGecko-tillgångens ID måste matcha nätverkets nativa valuta.",
+      "invalidCsv": "Det gick inte att tolka rader i börs-CSV:n.",
+      "invalidQuantity": "Kontrollera formatet för antal, pris och datum.",
+      "moduleDisabled": "Aktivera Investeringar & nettoförmögenhet under Konfigurera arbetsyta först.",
+      "forbidden": "Din roll i arbetsytan tillåter inte denna åtgärd.",
+      "generic": "Det gick inte att slutföra kryptoförfrågan. Försök igen."
+    },
+    "summary": {
+      "holdingsValue": "Kryptovärde",
+      "observedValue": "Värde bevakade plånböcker",
+      "manualValue": "Värde manuella poster",
+      "observedAlso": "Bevakade plånböcker: {{amount}}",
+      "noValuationYet": "Ingen marknadsvärdering ännu",
+      "valuedCount": "{{valued}} värderade position(er)",
+      "positionsCount": "Spårade poster",
+      "positionsSub": "{{manual}} manuella · {{addresses}} bevakade",
+      "observedAlsoLabel": "Följda plånböcker:",
+      "closedManualPositions": "Alla manuella positioner stängda",
+      "partialValuation": "Delvärdering: {{valued}} av {{open}} öppna tillgångar"
+    },
+    "chains": {
+      "other": "Other network"
+    },
+    "tradeKinds": {
+      "buy": "Buy",
+      "sell": "Sell",
+      "deposit": "Deposit",
+      "withdrawal": "Withdrawal",
+      "fee": "Fee"
+    }
+  },
+  "metals": {
+    "title": "Fysiska ädelmetaller",
+    "subtitle": "Mynt, tackor, exakt renvikt, återköpsspreadvärdering och officiell NBP-fixing.",
+    "refresh": "Uppdatera kurser",
+    "refreshing": "Uppdaterar…",
+    "addLot": "Lägg till metallpost",
+    "disabled": {
+      "title": "Investeringar & nettoförmögenhet är avstängd",
+      "description": "Aktivera Investeringar & nettoförmögenhet under Konfigurera arbetsyta för att följa fysiskt guld, silver, platina och palladium.",
+      "action": "Öppna arbetsytans inställningar"
+    },
+    "controls": {
+      "unitLabel": "Visningsenhet",
+      "unitGrams": "Gram (g)",
+      "unitOunces": "Troy ounce (t oz)",
+      "currencyLabel": "Valuta",
+      "metalLabel": "Diagrammetall",
+      "includeArchived": "Visa arkiverade"
+    },
+    "metalNames": {
+      "XAU": "Guld (XAU)",
+      "XAG": "Silver (XAG)",
+      "XPT": "Platina (XPT)",
+      "XPD": "Palladium (XPD)"
+    },
+    "forms": {
+      "coin": "Mynt",
+      "bar": "Tacka",
+      "other": "Övrigt"
+    },
+    "visibility": {
+      "shared": "Delat",
+      "private": "Privat"
+    },
+    "summary": {
+      "costLabel": "Anskaffningskostnad",
+      "spotLabel": "Spotvärde",
+      "buybackLabel": "Återköpsvärde (efter spread)",
+      "spreadCostLabel": "Handlarspreadkostnad",
+      "spotGainLabel": "mot spot",
+      "buybackGainLabel": "mot återköp",
+      "lotsCount": "{{valued}} av {{total}} post(er) värderade",
+      "pureMassLabel": "Renvikt",
+      "fxOrQuoteMissing": "Inväntar kurs eller FX-kurs",
+      "byMetalTitle": "Innehav per metall"
+    },
+    "chart": {
+      "title": "Internationell spot & historik",
+      "description": "Visningsenhet ({{unit}}) och valuta ({{currency}}) konverterar endast priser; lagrad renvikt ändras aldrig.",
+      "spotNow": "Spot: {{price}}",
+      "delayedNotice": "Flödesfördröjning: ~{{seconds}} s ({{tier}} · {{source}})",
+      "delayLive": "Flödeskälla: {{tier}} · {{source}}",
+      "stale": "Inaktuell cache",
+      "entitlementMissing": "Liveuppdatering kräver kursbehörighet; visar cachad eller manuell data.",
+      "pollHint": "Uppdateras automatiskt var {{seconds}} s medan fliken är aktiv.",
+      "tradingViewNotice": "Interaktivt diagram drivs av TradingView Lightweight Charts™ (Apache-2.0, Copyright TradingView, Inc.).",
+      "tradingViewLinkLabel": "TradingView",
+      "noHistory": "Inga historiska prispunkter har cachats för vald metall ännu.",
+      "tableCaption": "Tillgänglig prishistoriktabell som matchar diagramserien",
+      "colDay": "Dag",
+      "colQuotedAt": "Noterad vid",
+      "colPricePerUnit": "Pris ({{currency}} / {{unit}})",
+      "colSource": "Källa",
+      "scopeLabel": "Omfång för prisserie"
+    },
+    "nbp": {
+      "title": "Officiell NBP-guldreferens (PLN/g)",
+      "badge": "goldPL:XAU · Fixing",
+      "description": "Separat officiell fixing från Narodowy Bank Polski för rent guld per gram (1000‰), blandas aldrig med internationella XAU-spotflöden.",
+      "noQuote": "Ingen officiell NBP-guldkurs cachad ännu.",
+      "rateLabel": "Officiell fixingkurs",
+      "effectiveDayLabel": "Gäller dag: {{day}}",
+      "separationNote": "Endast referens — internationella spotinnehav ovan förblir på {{instrument}}.",
+      "colDay": "Gäller dag",
+      "colRate": "NBP-kurs (PLN/g)"
+    },
+    "lots": {
+      "title": "Fysiska metallposter",
+      "description": "Exakt rationell bruttovikt, finhalt (‰) och renvikt bevaras oförändrade oavsett enhets- och valutabyte.",
+      "emptyTitle": "Inga metallposter registrerade ännu",
+      "emptyDescription": "Lägg till ett mynt, en tacka eller en annan fysisk ädelmetallpost för att följa renvikt och återköpsvärde.",
+      "viewerNotice": "Läsarbehörighet är skrivskyddad. Be en ägare eller medlem i arbetsytan att lägga till eller uppdatera poster.",
+      "pureLabel": "Renvikt",
+      "grossLabel": "Brutto × finhalt",
+      "spreadLabel": "Återköpsspread",
+      "acquiredLabel": "Anskaffad",
+      "costLabel": "Kostnad",
+      "spotLabel": "Spot",
+      "buybackLabel": "Återköp",
+      "archivedBadge": "Arkiverad",
+      "edit": "Redigera",
+      "archive": "Arkivera",
+      "archiveConfirmTitle": "Arkivera metallpost?",
+      "archiveConfirmDescription": "Arkivering tar bort {{name}} från aktiva summor men bevarar den historiska posten.",
+      "archiveConfirmAction": "Arkivera post"
+    },
+    "dialog": {
+      "createTitle": "Lägg till fysisk metallpost",
+      "createDescription": "Registrera mynt- eller tackvikt, finhalt i promille (‰), inköpskostnad och handlarens återköpsspread.",
+      "editTitle": "Redigera metallpost",
+      "editDescription": "Uppdatera registrerad vikt, finhalt, anskaffningskostnad eller handlarspread.",
+      "unitMassNote": "Renvikten beräknas en gång som ett exakt rationellt tal ur bruttovikt och finhalt."
+    },
+    "fields": {
+      "visibility": "Synlighet",
+      "metalCode": "Metall",
+      "form": "Form",
+      "name": "Postnamn",
+      "namePlaceholder": "t.ex. Britannia 1 oz guldmynt",
+      "units": "Antal",
+      "grossWeight": "Bruttovikt per enhet",
+      "grossUnit": "Viktenhet vid inmatning",
+      "purityPerMille": "Finhalt (‰)",
+      "acquiredOn": "Anskaffningsdatum",
+      "costAmount": "Total anskaffningskostnad",
+      "costCurrency": "Kostnadsvaluta",
+      "spreadPercent": "Återköpsspread (%)",
+      "notes": "Anteckningar (valfritt)"
+    },
+    "errors": {
+      "moduleDisabled": "Aktivera Investeringar & nettoförmögenhet under Konfigurera arbetsyta först.",
+      "forbidden": "Din roll i arbetsytan tillåter inte ändring av metallposter.",
+      "notFound": "Den här metallposten hittades inte i det aktiva omfånget.",
+      "cardSecretForbidden": "Korthemligheter är strikt förbjudna.",
+      "invalidLot": "Kontrollera vikt, finhalt (0 < ‰ ≤ 1000), kostnad och spread (0–100 %).",
+      "generic": "Det gick inte att läsa in eller uppdatera ädelmetalldata. Försök igen."
+    },
+    "actions": {
+      "updateValuations": "Uppdatera värderingar",
+      "openConnections": "Datakällor"
+    }
+  },
+  "property": {
+    "title": "Fastigheter, fordon & skulder",
+    "subtitle": "Värdering av fastigheter och fordon, exakta låneplaner och planering för skuldavbetalning.",
+    "errorTitle": "Det gick inte att läsa in fastighets- & skulddata",
+    "moduleDisabledTitle": "Investeringar & nettoförmögenhet är inaktiverad",
+    "moduleDisabledDescription": "Aktivera modulen under Konfigurera arbetsyta för att följa fastigheter, lån och avbetalningsplaner.",
+    "openSetup": "Öppna arbetsytans inställningar",
+    "refresh": "Uppdatera",
+    "addProperty": "Lägg till tillgång",
+    "editProperty": "Redigera tillgång",
+    "propertyDialogDesc": "Följ anskaffning, eventuell avyttringslikvid och tillgångsuppgifter.",
+    "addAppraisal": "Värdering",
+    "addLoan": "Lägg till lån",
+    "editLoan": "Redigera lån",
+    "loanDialogDesc": "Exakt rationell amortering; ändring av ränta eller läge räknar om framtida avbetalningar.",
+    "recordPayment": "Registrera betalning",
+    "kpiAssets": "Tillgångsvärde",
+    "kpiAssetsSub": "{{active}} aktiva · {{disposed}} avyttrade",
+    "kpiDebt": "Återstående skuld",
+    "kpiDebtSub": "{{active}} aktiva · {{closed}} avslutade",
+    "kpiEquity": "Eget fastighetskapital",
+    "fxMissingNote": "{{count}} post(er) saknar FX-kurs till basvalutan",
+    "assetsTitle": "Fastigheter & fordon",
+    "assetsDescription": "Anskaffnings-/avyttringsdatum och tidslinje för återkommande värderingar.",
+    "assetsEmptyTitle": "Inga fastigheter eller fordon ännu",
+    "assetsEmptyDescription": "Lägg till en fastighet eller ett fordon för att registrera värderingar och kopplade lån.",
+    "disposedBadge": "Avyttrad {{day}}",
+    "acquiredMeta": "Anskaffad {{day}} · Kostnad {{cost}}",
+    "proceedsMeta": "Likvid {{amount}}",
+    "gainLossLabel": "Resultat {{amount}}",
+    "equityLabel": "Eget kapital {{amount}}",
+    "appraisalTimelineTitle": "Värderingshistorik",
+    "loansTitle": "Lån & bolån",
+    "loansDescription": "Faktiskt bokförda återbetalningar hålls strikt åtskilda från framtida prognosplaner.",
+    "loansEmptyTitle": "Inga lån registrerade ännu",
+    "loansEmptyDescription": "Lägg till ett bolån, billån eller privatlån för att följa amorteringar och extraamorteringar.",
+    "closedBadge": "Slutbetalt",
+    "loanMeta": "{{rate}} årsränta · Avi {{payment}} · {{remaining}}/{{term}} mån kvar",
+    "principalMeta": "Ursprungligt {{amount}}",
+    "actualTab": "Faktiska ({{count}})",
+    "forecastTab": "Prognos ({{months}} mån)",
+    "actualSummary": "Betalt {{total}} (ränta {{interest}})",
+    "forecastSummary": "Beräknad återstående ränta {{interest}}",
+    "actualEmpty": "Inga faktiska avbetalningar registrerade ännu.",
+    "forecastEmpty": "Inga återstående avbetalningar schemalagda.",
+    "plannerTitle": "Skuldavbetalningsplanerare",
+    "plannerDescription": "Jämför lavin- och snöbollsmetoden med automatisk överföring av frigjorda delbetalningar.",
+    "extraMonthlyLabel": "Extra månadsbudget ({{currency}})",
+    "simulate": "Simulera",
+    "simulating": "Simulerar…",
+    "plannerEmpty": "Lägg till ett aktivt lån med positivt saldo för att simulera avbetalningsstrategier.",
+    "baselineCard": "Endast minimibelopp",
+    "monthsCount": "{{months}} månader",
+    "totalInterestLabel": "Ränta {{amount}}",
+    "debtFreeDateLabel": "Skuldfri {{date}}",
+    "recommendedBadge": "Lägst ränta",
+    "savedSummary": "Spara {{interest}} · {{months}} mån snabbare",
+    "visPrivate": "Privat",
+    "visShared": "Delat",
+    "noneProperty": "Ingen",
+    "colDate": "Datum",
+    "colMethod": "Metod",
+    "colValue": "Värde",
+    "colNotes": "Anteckningar",
+    "colOpening": "Ingående",
+    "colPrincipal": "Amortering",
+    "colInterest": "Ränta",
+    "colExtra": "Extra",
+    "colTotal": "Totalt",
+    "colOutstanding": "Skuld",
+    "colLoan": "Lån",
+    "colBalance": "Skuld",
+    "colRate": "Ränta",
+    "colPayoffMonth": "Månad",
+    "colDebtFreeDate": "Skuldfri",
+    "assetKinds": {
+      "real_estate": "Fastighet",
+      "vehicle": "Fordon"
+    },
+    "methods": {
+      "manual": "Manuell",
+      "appraisal": "Värdering",
+      "market_index": "Marknadsindex",
+      "purchase": "Inköp",
+      "disposal": "Avyttring"
+    },
+    "loanKinds": {
+      "mortgage": "Bolån",
+      "auto": "Billån",
+      "personal": "Privatlån",
+      "credit_card": "Kreditkort",
+      "student": "Studielån",
+      "other": "Övrigt"
+    },
+    "modes": {
+      "shorten": "Korta löptid",
+      "reduce": "Sänk månadsbelopp"
+    },
+    "strategies": {
+      "avalanche": "Lavin (högst ränta)",
+      "snowball": "Snöboll (lägst skuld)"
+    },
+    "fields": {
+      "visibility": "Synlighet",
+      "currency": "Valuta",
+      "kind": "Typ",
+      "name": "Namn",
+      "lender": "Långivare (valfritt)",
+      "acquiredOn": "Anskaffningsdatum",
+      "acquisitionCost": "Anskaffningskostnad",
+      "disposedOn": "Avyttringsdatum",
+      "disposalProceeds": "Avyttringslikvid",
+      "notes": "Anteckningar",
+      "prepaymentMode": "Effekt av extraamortering",
+      "principal": "Lånebelopp",
+      "ratePct": "Årsränta (%)",
+      "termMonths": "Löptid (månader)",
+      "remainingMonths": "Återstående (månader)",
+      "linkedProperty": "Kopplad tillgång",
+      "startedOn": "Startdatum",
+      "extraPrepayment": "Extraamortering",
+      "extraOnly": "Endast extraamortering (utanför ordinarie förfallodag)",
+      "paymentOverride": "Åsidosätt betalning (valfritt)"
+    },
+    "errors": {
+      "moduleDisabled": "Aktivera Investeringar & nettoförmögenhet under Konfigurera arbetsyta först.",
+      "forbidden": "Din roll tillåter inte ändring av tillgångar eller lån.",
+      "notFound": "Tillgången eller lånet hittades inte i det aktiva omfånget.",
+      "cardSecretForbidden": "Korthemligheter är strikt förbjudna.",
+      "conflict": "Den här åtgärden krockar med tillgångens eller lånets nuvarande tillstånd.",
+      "invalidInput": "Kontrollera datum, belopp, räntor och löptidsfält.",
+      "generic": "Det gick inte att läsa in eller uppdatera fastighets- och lånedata."
+    },
+    "plannerToggle": "Öppna simulator",
+    "acquiredDayPrefix": "Förvärvad {{day}} · Kostnad",
+    "proceedsPrefix": "Försäljningsintäkt",
+    "gainLossPrefix": "Vinst/förlust",
+    "equityPrefix": "Eget kapital"
+  },
+  "netWorth": {
+    "title": "Historik för nettoförmögenhet",
+    "subtitle": "Daglig rekonstruktion av förmögenhet över alla tillgångsslag utan framåtblick eller bakåtdatering av plånböcker.",
+    "recompute": "Räkna om historik",
+    "recomputing": "Räknar om…",
+    "openSetup": "Öppna arbetsytans inställningar",
+    "disabledTitle": "Investeringar & nettoförmögenhet är inaktiverad",
+    "disabledDescription": "Aktivera modulen under Konfigurera arbetsyta för att se daglig historik för nettoförmögenhet.",
+    "errorTitle": "Det gick inte att läsa in historik för nettoförmögenhet",
+    "emptyTitle": "Ingen historik för nettoförmögenhet ännu",
+    "emptyDescription": "Kör en omräkning för att rekonstruera dagliga tillgångar, skulder och nettoförmögenhet.",
+    "kpi": {
+      "total": "Nettoförmögenhet",
+      "assets": "Totala tillgångar",
+      "liabilities": "Skulder",
+      "status": "Fullständighet",
+      "change": "Förändring i perioden: {{delta}}",
+      "generation": "Generation #{{gen}}",
+      "twr": "Tidsviktad avkastning (TWR)",
+      "xirr": "Kapitalviktad avkastning (XIRR)",
+      "twrSub": "{{count}} delperiod(er)",
+      "xirrSub": "{{flows}} externa flöde(n), {{transfers}} överföring(ar) exkluderade",
+      "unavailable": "Ej tillgänglig",
+      "changeIncludesContributions": "Periodförändring (inkl. insättningar): {{delta}}"
+    },
+    "perfWarn": {
+      "EMPTY_PERIODS": "Kräver minst 2 dagar",
+      "MISSING_BOUNDARY_VALUATION": "Saknar värdering vid periodgräns",
+      "NON_POSITIVE_START": "Icke-positivt ingående saldo",
+      "INSUFFICIENT_FLOWS": "Kräver motriktade flöden",
+      "NO_SIGN_CHANGE": "Inget teckenskifte i flöden",
+      "MULTIPLE_SIGN_CHANGES": "Flera rötter — analysera manuellt",
+      "UNRESOLVED_BRACKET": "Utanför beräkningsgränserna",
+      "UNRESOLVED_CONVERGENCE": "Konvergerade inte"
+    },
+    "status": {
+      "complete": "Komplett",
+      "gaps": "{{count}} saknade kurs(er)"
+    },
+    "chart": {
+      "title": "Nettoförmögenhet över tid",
+      "attribution": "Diagram från TradingView",
+      "partialNotice": "Grafen använder delvisa värderingar: {{instruments}} instrument saknar kurser ({{gaps}} luckor).",
+      "insufficientHistory": "Minst 2 dagliga ögonblicksbilder krävs för att rita en trendlinje.",
+      "includesContributionsNote": "Förmögenhetsförändringen inkluderar både marknadsrörelser och insättningar/uttag."
+    },
+    "breakdown": {
+      "title": "Fördelning av tillgångar & skulder",
+      "cash": "Likvida medel & konton",
+      "broker": "Mäklarvärdepapper",
+      "wallet": "Observerade plånböcker",
+      "walletUnobserved": "Ej observerad ännu",
+      "manualCrypto": "Manuell krypto",
+      "metals": "Ädelmetaller",
+      "property": "Fastigheter & fordon",
+      "bonds": "Obligationer",
+      "receivables": "Privata fordringar",
+      "loans": "Lån",
+      "payables": "Privata skulder",
+      "unvalued": "Ej värderad",
+      "partial": "Delvärdering"
+    },
+    "gaps": {
+      "title": "Värderingsluckor",
+      "description": "{{count}} saknade marknadskurs(er) upptäcktes utan att ersättas med noll.",
+      "noneDescription": "Alla värderade tillgångar har aktuella kurser för perioden.",
+      "groupedDescription": "{{instruments}} instrument har {{count}} saknade dagskurser.",
+      "fixInValuations": "Uppdatera värderingar",
+      "lastKnown": "Senast känd: {{day}}",
+      "daysMissing": "{{count}} d saknas"
+    },
+    "table": {
+      "title": "Dagliga ögonblicksbilder",
+      "day": "Dag"
+    },
+    "errors": {
+      "moduleDisabled": "Aktivera Investeringar & nettoförmögenhet under Konfigurera arbetsyta först.",
+      "forbidden": "Din roll tillåter inte omräkning av nettoförmögenhet.",
+      "staleEpoch": "Arbetsytans medlemskap ändrades under omräkningen. Försök igen.",
+      "staleRevision": "Underliggande poster ändrades under omräkningen. Försök igen.",
+      "generic": "Det gick inte att läsa in eller räkna om historiken för nettoförmögenhet."
+    },
+    "tabs": {
+      "overview": "Översikt & graf",
+      "daily": "Daglig översikt",
+      "fire": "FIRE-simulator",
+      "diagnostics": "Diagnostik"
+    },
+    "ranges": {
+      "1M": "1M",
+      "6M": "6M",
+      "1Y": "1Å",
+      "3Y": "3Å",
+      "ALL": "Alla"
+    }
+  },
+  "connections": {
+    "title": "Kopplingar och datakällor",
+    "subtitle": "Uppdatera kostnadsfria officiella kurser med ett klick eller anslut egna BYOK-API-nycklar — förseglade i arbetsytans valv.",
+    "byokBadge": "Egna nycklar (BYOK)",
+    "refreshPage": "Uppdatera status",
+    "loadingTitle": "Läser in datakällor",
+    "loadingDescription": "Kontrollerar officiella flöden och leverantörsstatus…",
+    "errorTitle": "Kunde inte läsa in datakällor",
+    "errorDescription": "Kontrollera anslutningen till Tresorium och försök igen.",
+    "readOnlyBannerTitle": "Skrivskyddad kopplingsstatus",
+    "readOnlyBannerMember": "Endast arbetsytans ägare kan spara, testa eller ta bort API-nycklar. Du kan fortfarande uppdatera kostnadsfria officiella källor.",
+    "readOnlyBannerViewer": "Du har läsbehörighet — du ser leverantörsstatus utan tillgång till nycklar eller uppdateringar.",
+    "free": {
+      "title": "Kostnadsfria officiella källor (ingen API-nyckel)",
+      "description": "Fungerar direkt i varje arbetsyta — ingen extern registrering krävs.",
+      "badge": "Ingen API-nyckel",
+      "refreshButton": "Uppdatera gratiskurser nu",
+      "refreshing": "Uppdaterar…",
+      "viewerDisabledHint": "Uppdatering kräver medlems- eller ägarbehörighet.",
+      "fxTitle": "NBP / ECB valutakurser",
+      "fxLatest": "Senaste kurs: {{date}}",
+      "fxCurrencies": "Valutor: {{currencies}}",
+      "fxNone": "Inga utländska valutor i aktiva konton",
+      "goldTitle": "NBP guldpris (PLN/g)",
+      "goldLatest": "{{price}} PLN/g ({{date}})",
+      "goldPending": "Redo att hämtas från NBP",
+      "walletsTitle": "On-chain kryptoplånböcker",
+      "walletsCount": "Aktiva läsadresser: {{count}}",
+      "bondsTitle": "Polska statsobligationer",
+      "bondsCount": "Beräknas lokalt (EDO/COI/TOS/ROR/DOR): {{count}}",
+      "refreshedOk": "Gratiskällor uppdaterade (valutakurser: {{fxCount}}, plånböcker: {{walletsCount}}).",
+      "refreshedPartial": "Gratiskällor delvis uppdaterade (valutakurser: {{fxCount}}, plånböcker: {{walletsCount}}). Cachade värden behölls.",
+      "cooldownError": "Gratisuppdatering är tillfälligt begränsad. Försök igen om {{seconds}} s."
+    },
+    "byok": {
+      "sectionTitle": "Valfria personliga API-nycklar (BYOK)",
+      "sectionDescription": "Anslut bara de källor du behöver. Varje nyckel förseglas med arbetsytans DEK och returneras aldrig i klartext."
+    },
+    "status": {
+      "connected": "Ansluten",
+      "envConnected": "Servermiljö",
+      "notConfigured": "Ej konfigurerad",
+      "keyHint": "Nyckel: {{hint}}",
+      "tierLabel": "Nivå: {{tier}}",
+      "lastTestedOk": "Senaste test: OK ({{date}})",
+      "lastTestedError": "Senaste test: misslyckades ({{date}})"
+    },
+    "tiers": {
+      "demo": "Demo (api.coingecko.com)",
+      "coingeckoPro": "Pro (pro-api.coingecko.com)",
+      "free": "Basic / Gratis",
+      "paid": "Betald",
+      "pro": "Pro"
+    },
+    "actions": {
+      "connectWithTreso": "Installationsguide ({{minutes}} min)",
+      "rotateKey": "Ändra nyckel",
+      "saveKey": "Försegla och spara",
+      "testKey": "Testa anslutning",
+      "testing": "Testar…",
+      "deleteKey": "Ta bort nyckel",
+      "deleting": "Tar bort…",
+      "openBanks": "Öppna bankkopplingar",
+      "openAiSettings": "Öppna AI-inställningar",
+      "openValuations": "Massvärderingar",
+      "copyCallbackUrl": "Kopiera omdirigerings-URL",
+      "copied": "Kopierad",
+      "configure": "Konfigurera",
+      "copiedNotice": "Kopierat till urklipp.",
+      "copyFailedNotice": "Kunde inte kopiera — kopiera manuellt."
+    },
+    "form": {
+      "apiKeyLabel": "Din API-nyckel",
+      "apiKeyPlaceholder": "Klistra in API-nyckel…",
+      "tierSelectLabel": "API-plannivå",
+      "missingApiKey": "Klistra in en API-nyckel innan du sparar.",
+      "envManagedNote": "Denna leverantör använder serverns miljövariabel. Att spara en nyckel i arbetsytan åsidosätter den i valvet.",
+      "enableAppIdLabel": "Enable Banking Application ID",
+      "enableAppIdPlaceholder": "Klistra in applikations-ID…",
+      "enablePrivateKeyLabel": "Privat RSA-nyckel (PEM)",
+      "enablePrivateKeyPlaceholder": "-----BEGIN PRIVATE KEY-----",
+      "enableRedirectLabel": "Fast återanrops-URL (Redirect URL)",
+      "enableMissingFields": "Ange både Application ID och privat RSA-nyckel (PEM)."
+    },
+    "notices": {
+      "keySaved": "Nyckel för {{provider}} förseglad och sparad i arbetsytans valv.",
+      "keyDeleted": "Nyckel för {{provider}} borttagen. Tidigare cachade kurser behölls.",
+      "bankConfigSaved": "Enable Banking-uppgifter förseglade i arbetsytans valv.",
+      "bankConfigDeleted": "Enable Banking-konfiguration borttagen från valvet.",
+      "testOk": "{{provider}} ansluten ({{latencyMs}} ms · {{instrument}}: {{price}} {{currency}}).",
+      "testOkUnsaved": "{{provider}}-nyckel verifierad ({{latencyMs}} ms · {{instrument}}: {{price}} {{currency}}). Klicka på «Försegla och spara» för att spara den.",
+      "testRateLimited": "Testgräns nådd för {{provider}}. Vänta {{seconds}} s och försök igen."
+    },
+    "deleteDialog": {
+      "title": "Ta bort uppgifter för {{provider}}?",
+      "marketDescription": "Nyckeln tas bort permanent från valvet. Historiska kurser som redan cachats för arbetsytan behålls.",
+      "bankDescription": "Enable Banking får bara tas bort när inga aktiva bankkopplingar eller väntande auktoriseringar finns.",
+      "confirm": "Ta bort från valv"
+    },
+    "techNote": {
+      "summary": "Hur Tresorium skyddar dina API-nycklar och kurscache",
+      "encryptionBody": "Varje nyckel kuvertkrypteras (AES-256-GCM) med arbetsytans delade DEK innan lagring i PostgreSQL med tvingande RLS. Klartextnycklar skickas aldrig till webbläsare eller loggar, och osparade utkast rensas automatiskt vid byte eller utloggning.",
+      "isolationBody": "Kurser hämtade med din BYOK-nyckel lagras strikt i arbetsytans och omfångets isolerade cache (privat vs delat) — delas aldrig mellan konton och ingår aldrig i ZIP-exporter."
+    },
+    "errors": {
+      "notConfigured": "Ingen API-nyckel konfigurerad för leverantören. Klistra in en nyckel före test.",
+      "rateLimited": "Leverantören eller skyddsgränsen begränsar anrop tillfälligt. Vänta en stund och försök igen.",
+      "invalidApiKey": "Leverantören avvisade API-nyckeln (HTTP 401). Kontrollera nyckeln och vald plan.",
+      "entitlementDenied": "Nyckeln saknar behörighet för vald nivå eller marknad (t.ex. icke-US-börser på Basic eller Demo-nyckel testad som Pro).",
+      "timeout": "Leverantören svarade inte i tid. Försök igen snart.",
+      "providerError": "Leverantören returnerade ett tekniskt fel vid testet. Försök igen senare.",
+      "invalidTier": "Vald plannivå gäller inte för denna leverantör.",
+      "credentialIntegrity": "Integritetskontrollen av lagrade valvuppgifter misslyckades. Spara nyckeln igen.",
+      "bankConfigInUse": "Kan inte ändra eller ta bort Enable Banking medan aktiva bankkopplingar, öppna auktoriseringar eller återkallanden finns.",
+      "bankConfigChanged": "Enable Banking-konfigurationen ändrades under åtgärden. Ladda om sidan och försök igen.",
+      "invalidRsaKey": "Ange en giltig PEM-kodad privat RSA-nyckel (PKCS#1 eller PKCS#8).",
+      "invalidRedirectUrl": "Redirect-URL måste vara en giltig HTTPS-adress.",
+      "forbidden": "Denna åtgärd kräver ägarbehörighet i arbetsytan.",
+      "generic": "Åtgärden misslyckades. Försök igen."
+    },
+    "providers": {
+      "enable_banking": {
+        "name": "Enable Banking (PSD2)",
+        "shortDescription": "Direkt läsning av saldon och transaktioner från europeiska banker via open banking (endast AIS).",
+        "planLabel": "Personlig (Restricted Mode)",
+        "caveat": "Giltighetstiden för PSD2-samtycke beror på din bank och kräver regelbunden förnyelse. Restricted Mode ansluter dina privata konton enbart för läsning.",
+        "signupLabel": "Öppna Enable Banking-panelen"
+      },
+      "coingecko": {
+        "name": "CoinGecko",
+        "shortDescription": "Automatiska kryptokurser för bevakade plånböcker och manuella kryptoinnehav.",
+        "planLabel": "Demo- eller Pro-plan",
+        "caveat": "Välj nivå som matchar din nyckel: Demo (api.coingecko.com) eller betald Pro (pro-api.coingecko.com). On-chain-saldon uppdateras även utan nyckel.",
+        "signupLabel": "Öppna CoinGecko Developer Dashboard"
+      },
+      "twelvedata": {
+        "name": "Twelve Data",
+        "shortDescription": "Automatiska aktie- och ETF-kurser för mäklarportföljer.",
+        "planLabel": "Basic (US) eller betald plan",
+        "caveat": "Gratisplanen Basic täcker främst USA-börser med dagsgräns. Europeiska ETF:er och Warszawa (XETR/XWAR) kräver betald plan eller manuell massvärdering.",
+        "signupLabel": "Skapa konto hos Twelve Data"
+      },
+      "metalpriceapi": {
+        "name": "MetalpriceAPI",
+        "shortDescription": "Globala spotkurser för silver (XAG), platina (XPT), palladium (XPD) och guld per troy ounce.",
+        "planLabel": "Gratiskvot eller betald plan",
+        "caveat": "Officiellt NBP-guld (PLN/g) fungerar redan utan API-nyckel. MetalpriceAPI är valfritt för silver, platina, palladium eller USD/EUR per troy ounce.",
+        "signupLabel": "Skapa konto hos MetalpriceAPI"
+      },
+      "ai_byok": {
+        "name": "AI-assistent & Treso (Läge B)",
+        "shortDescription": "Valfri Treso-chatt, kvitto-OCR och kategoriförslag med egen nyckel (Claude, OpenAI, Gemini, OpenRouter) eller lokal Ollama.",
+        "planLabel": "Egen API-nyckel eller lokal Ollama",
+        "caveat": "AI är avstängt som standard (utan AI-läge). Varje funktion kräver separat samtycke och samtal stannar i webbläsarens minne.",
+        "signupLabel": "Öppna AI-leverantörskonsol",
+        "activeStatus": "Aktiv (BYOK)",
+        "localStatus": "Lokal (Ollama)",
+        "disabledStatus": "Av (utan AI-läge)",
+        "unknownStatus": "AI-status ej tillgänglig"
+      }
+    },
+    "guide": {
+      "subtitle": "Steg för steg · utan AI-läge (noll data till AI)",
+      "backToTreso": "Tillbaka till Treso",
+      "estimatedTime": "Ca {{minutes}} min",
+      "stepsHeading": "3 konfigurationssteg",
+      "copyCallbackHeading": "Fast Redirect URL",
+      "copyCallbackHint": "Kopiera denna URL och lägg till den bland tillåtna omdirigeringsadresser i Enable Banking Control Panel.",
+      "caveatHeading": "Bra att veta",
+      "focusFormButton": "Gå till nyckelformuläret",
+      "openAiSettingsButton": "Öppna AI-inställningar",
+      "statusTesting": "Testar anslutning till leverantör…",
+      "statusOk": "Perfekt! Leverantörsnyckeln svarade korrekt.",
+      "statusError": "Testet rapporterade ett fel — kontrollera kortmeddelandet eller vald plan.",
+      "zeroAiNotice": "Guiden körs 100 % lokalt (utan AI-läge). Inga nycklar eller ekonomidata skickas till AI-chatten.",
+      "enable_banking": {
+        "step1": {
+          "title": "Logga in i Enable Banking Control Panel",
+          "body": "Skapa en personlig app i Restricted Mode — avsedd för dina egna bankkonton."
+        },
+        "step2": {
+          "title": "Vitlista Redirect URL och ladda ned RSA-nyckel",
+          "body": "Klistra in återanrops-URL:en ovan i appinställningarna och ladda ned filen med din privata RSA-nyckel (PEM)."
+        },
+        "step3": {
+          "title": "Försegla Application ID och PEM-nyckel i valvet",
+          "body": "Klistra in båda värdena i Tresorium och spara — anslut sedan dina banker under «Bankkopplingar»."
+        }
+      },
+      "coingecko": {
+        "step1": {
+          "title": "Öppna CoinGecko Developer Dashboard",
+          "body": "Logga in på CoinGecko och välj Demo API-planen (gratis registrering) eller en betald Pro-plan."
+        },
+        "step2": {
+          "title": "Generera en ny API-nyckel",
+          "body": "Skapa en ny nyckel under fliken API Keys och kopiera tokenet."
+        },
+        "step3": {
+          "title": "Välj Demo eller Pro och testa",
+          "body": "Klistra in nyckeln i Tresorium, matcha Demo eller Pro med din plan, testa och försegla i valvet."
+        }
+      },
+      "twelvedata": {
+        "step1": {
+          "title": "Skapa ett Twelve Data-konto",
+          "body": "Registrera dig hos Twelve Data — Basic ger en gratis dagskvot främst för amerikanska börser."
+        },
+        "step2": {
+          "title": "Kopiera nyckeln från API Keys",
+          "body": "Öppna kontrollpanelen, gå till API Keys och kopiera huvudnyckeln."
+        },
+        "step3": {
+          "title": "Testa anslutningen och spara i valvet",
+          "body": "Klistra in nyckeln i Twelve Data-kortet, välj plan (Basic / Betald / Pro), testa och försegla den."
+        }
+      },
+      "metalpriceapi": {
+        "step1": {
+          "title": "Skapa ett MetalpriceAPI-konto",
+          "body": "Registrera dig om du vill ha automatiska kurser för silver, platina, palladium eller guld i USD/EUR per troy ounce."
+        },
+        "step2": {
+          "title": "Kopiera API-nyckeln från panelen",
+          "body": "Hitta din API-nyckel på MetalpriceAPI:s huvudpanel efter inloggning och kopiera den."
+        },
+        "step3": {
+          "title": "Klistra in, testa och försegla i Tresorium",
+          "body": "Klistra in nyckeln på MetalpriceAPI-kortet, testa anslutningen och spara i valvet."
+        }
+      },
+      "ai_byok": {
+        "step1": {
+          "title": "Välj AI-leverantör eller lokal Ollama",
+          "body": "Skapa en API-nyckel hos önskad leverantör (Anthropic Claude, OpenAI, Google AI Studio, OpenRouter) eller konfigurera lokal Ollama."
+        },
+        "step2": {
+          "title": "Spara nyckeln under «AI och samtycke»",
+          "body": "Öppna AI-inställningarna, välj leverantör och försegla nyckeln privat i valvet."
+        },
+        "step3": {
+          "title": "Aktivera bara önskade samtycken",
+          "body": "Välj separat för Treso-chatt, kvitto-OCR och kategoriförslag — du kan återgå till utan AI-läge med ett klick."
+        }
+      }
+    }
+  },
+  "valuations": {
+    "title": "Massvärderingar",
+    "subtitle": "Uppdatera priser för aktier, ETF:er, krypto och metaller i ett steg — ingen API-nyckel krävs. Privata och delade innehav hålls strikt åtskilda.",
+    "readOnlyBadge": "Skrivskyddad",
+    "readOnlyTitle": "Läsläge — skrivskyddade värderingar",
+    "readOnlyDescription": "Du kan se aktiva innehav och senaste cachade priser, men sparande eller uppdatering kräver medlems- eller ägarbehörighet.",
+    "loadingTitle": "Läser in värderingar",
+    "loadingDescription": "Hämtar aktiva innehav, senaste omfångsisolerade priser och status för flöden…",
+    "errorTitle": "Kunde inte läsa in värderingar",
+    "errorDescription": "Kontrollera anslutningen till Tresorium och försök igen.",
+    "valuationDayLabel": "Värderingsdatum",
+    "currencyVsBase": "Noterad i {{listing}} (bas: {{base}})",
+    "missingMicHint": "Börskod MIC saknas — ange MIC på instrumentet i Investeringar innan du anger pris.",
+    "fixMicAction": "Redigera i Investeringar",
+    "staleDays": "{{days}} d gammal",
+    "staleNever": "Inget pris än",
+    "inputLabel": "Nytt pris för {{name}} ({{currency}}, {{unit}})",
+    "outlierConfirmLabel": "Priset avviker {{percent}} från senaste kurs — bekräfta att värdet stämmer",
+    "autoAvailableBadge": "Auto-uppdatering tillgänglig",
+    "manualOnlyBadge": "Manuell inmatning",
+    "actions": {
+      "refreshFree": "Uppdatera gratiskällor",
+      "refreshByok": "Uppdatera med min API-nyckel",
+      "refreshingByok": "Uppdaterar BYOK…",
+      "importCsv": "Importera kurs-CSV",
+      "openConnections": "Kopplingar och nycklar",
+      "clearDrafts": "Rensa utkast",
+      "saveBatch": "Spara alla värderingar"
+    },
+    "summary": {
+      "holdingsCount": "{{count}} innehav",
+      "staleCount": "{{count}} behöver uppdateras",
+      "skippedCount": "{{count}} omappade överhoppade",
+      "pendingEdits": "{{count}} ändrade"
+    },
+    "filters": {
+      "label": "Filtrera efter tillgångsslag",
+      "all": "Alla",
+      "equity": "Aktier & ETF:er",
+      "crypto": "Krypto",
+      "metal": "Metaller",
+      "emptyFiltered": "Inga innehav matchar det aktiva filtret.",
+      "clearFilter": "Rensa filter"
+    },
+    "list": {
+      "title": "Aktiva prissatta innehav",
+      "description": "Lämna oförändrade rader tomma. Manuella priser går före automatiska kurser för valt datum och räknar om nettoförmögenheten direkt."
+    },
+    "columns": {
+      "asset": "Tillgång & omfång",
+      "holding": "Öppet innehav",
+      "lastPrice": "Senaste pris",
+      "newPrice": "Nytt pris",
+      "status": "Källäge"
+    },
+    "units": {
+      "perUnit": "per enhet / andel",
+      "troyOz": "per troy ounce (t oz)",
+      "nbpGram": "PLN / g (NBP-fixing)"
+    },
+    "saveBar": {
+      "idleHint": "Ange ett eller flera nya priser ovan för att spara i klump.",
+      "readySummary": "Redo att spara {{count}} värdering(ar) för {{day}}."
+    },
+    "empty": {
+      "title": "Inga prissatta innehav ännu",
+      "description": "När du lagt till aktier, ETF:er, krypto eller fysiska metaller kan du uppdatera alla priser här på sekunder utan API-nyckel.",
+      "openInvestments": "Öppna Investeringar"
+    },
+    "sources": {
+      "none": "Ingen kurs",
+      "manualEntry": "Manuell inmatning",
+      "manualCsv": "Kurs-CSV",
+      "nbpGold": "NBP Guld",
+      "twelvedata": "Twelve Data",
+      "coingecko": "CoinGecko",
+      "metalpriceapi": "MetalpriceAPI",
+      "marketFeed": "Marknadsflöde"
+    },
+    "byokStatus": {
+      "refreshed": "Uppdaterad",
+      "skippedNoKey": "Ingen nyckel",
+      "entitlementLimited": "Utanför API-plan — ange manuellt",
+      "rateLimited": "Gräns nådd",
+      "missingMic": "MIC saknas",
+      "deadlineExceeded": "Tidsgräns nådd",
+      "failed": "Uppdatering misslyckades"
+    },
+    "notices": {
+      "batchSaved": "Sparade {{saved}} värdering(ar) för {{day}} (oförändrade: {{unchanged}}). Nettoförmögenhetshistoriken har räknats om.",
+      "byokRefreshedOk": "Uppdaterade {{refreshed}} innehav med dina BYOK-nycklar.",
+      "byokRefreshedPartial": "Uppdaterade {{refreshed}} innehav (utanför plan: {{limited}}, fel eller gräns: {{failed}}). Fyll i övriga rader manuellt.",
+      "byokCooldownError": "BYOK-uppdatering är tillfälligt begränsad. Försök igen om {{seconds}} s.",
+      "csvImported": "Importerade {{imported}} CSV-kurs(er) (oförändrade: {{unchanged}})."
+    },
+    "csvDialog": {
+      "title": "Importera kurs-CSV",
+      "description": "Klistra in slutkursrader (day, instrument, currency, price, basis) i arbetsytans isolerade kurslager.",
+      "visibilityLabel": "Målomfång",
+      "csvLabel": "CSV-innehåll",
+      "fillSample": "Fyll i exempel",
+      "placeholder": "day,instrument,currency,price,basis",
+      "emptyError": "Klistra in minst en CSV-kursrad innan import.",
+      "submit": "Importera kurser"
+    },
+    "errors": {
+      "invalidDate": "Välj ett giltigt värderingsdatum.",
+      "futureDate": "Värderingsdatumet får inte ligga i framtiden.",
+      "invalidDecimal": "Ange ett giltigt decimaltal (t.ex. 412,50 eller 412.50).",
+      "nonPositive": "Priset måste vara större än noll.",
+      "invalidRows": "Rätta ogiltiga prisvärden innan du sparar.",
+      "duplicateEntries": "Dubbletter upptäcktes för samma omfång, instrument, MIC och valuta.",
+      "confirmOutliersFirst": "Bekräfta varje prishopp över 50 % innan du sparar.",
+      "noEntries": "Ange minst ett pris innan du sparar.",
+      "invalidBatchSize": "Du kan spara högst 200 värderingar per gång.",
+      "instrumentNotHeld": "Ett eller flera begärda instrument är inte aktiva innehav i dina synliga omfång.",
+      "missingMic": "Tilldela en giltig börskod MIC innan du sparar eller uppdaterar denna aktie/ETF.",
+      "invalidCurrency": "Valutan matchar inte instrumentets noteringsvaluta.",
+      "moduleDisabled": "Aktivera Investeringar och förmögenhet i Inställningar för att importera kurs-CSV.",
+      "forbidden": "Din roll tillåter inte att spara eller uppdatera värderingar.",
+      "rateLimited": "För många uppdateringsförsök. Vänta en stund och försök igen.",
+      "writerUnavailable": "Offentlig kursskrivare är tillfälligt otillgänglig.",
+      "generic": "Kunde inte slutföra värderingsbegäran. Försök igen."
+    },
+    "inputLabelWithScope": "Price for {{name}} ({{scope}}, {{currency}} / {{unit}})"
+  }
+}

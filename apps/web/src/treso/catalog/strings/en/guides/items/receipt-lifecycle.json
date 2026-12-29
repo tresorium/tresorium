@@ -1,0 +1,55 @@
+{
+  "title": "Receipt & Invoice Lifecycle: Capture, Link, Warranty",
+  "badge": "Local without AI · Encrypted Archive",
+  "summary": "Follow a document from photo or PDF capture through safe redaction and field verification to linking with a bank transaction and warranty tracking.",
+  "steps": {
+    "choose_file": {
+      "title": "Upload a receipt photo or PDF invoice",
+      "body": "Attach a clear JPEG, PNG, WebP image or PDF document up to 20 MB. Files are encrypted inside your workspace vault."
+    },
+    "redact_scope": {
+      "title": "Choose Mine/Ours scope and redact sensitive areas",
+      "body": "On images, mask card tails or personal addresses before saving, and double-check the visibility scope."
+    },
+    "verify_fields": {
+      "title": "Check vendor, date, total, and line items",
+      "body": "Verify the total amount and optional line items. If item totals diverge from the document total, Tresorium highlights the discrepancy."
+    },
+    "link_transactions": {
+      "title": "Link to an existing transaction or create an expense",
+      "body": "If the bank transaction already exists, link the receipt instead of duplicating the expense — or store it as Archive only."
+    },
+    "warranty": {
+      "title": "Add warranty period and tags",
+      "body": "For electronics, appliances, or services, record warranty months so proof of purchase is one search away."
+    }
+  },
+  "copyBoxes": {
+    "receipt_checklist": {
+      "label": "Archive document checklist",
+      "content": "1. Correct visibility scope (Mine / Ours)\n2. Sensitive areas redacted on photos\n3. Date and total amount verified\n4. Linked to bank transaction (no duplicate)\n5. Warranty duration added for durable goods"
+    }
+  },
+  "conditionalWarnings": {
+    "pdf_no_redaction": {
+      "title": "PDF files do not support pixel redaction",
+      "body": "Unlike images, PDFs are stored intact. Confirm the document does not contain unnecessary sensitive information before uploading."
+    },
+    "items_mismatch": {
+      "title": "Line-item sum differs from document total",
+      "body": "Check discounts, deposits, or typos in receipt items so split categories stay exact."
+    }
+  },
+  "caveat": "Default receipt staging works 100% locally without sending files to external AI unless you explicitly enable OCR consent.",
+  "primaryCtaLabel": "Jump to document links",
+  "keywords": [
+    "receipt",
+    "invoice",
+    "archive",
+    "capture",
+    "redaction",
+    "warranty",
+    "pdf",
+    "link"
+  ]
+}

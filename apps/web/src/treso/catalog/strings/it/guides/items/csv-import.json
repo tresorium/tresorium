@@ -1,0 +1,56 @@
+{
+  "title": "Importazione sicura di estratti conto CSV",
+  "badge": "Locale senza IA · Anteprima prima di salvare",
+  "summary": "Importa i movimenti bancari senza rischio di duplicati. Tresorium crea prima un'anteprima completa, verifica date e importi e segnala i conflitti prima di toccare il libro mastro.",
+  "steps": {
+    "select_file": {
+      "title": "Scegli il conto di destinazione e il file CSV",
+      "body": "Seleziona un conto preciso nell'ambito scelto (Miei o Nostri) e carica l'estratto conto CSV esportato dalla banca (UTF-8 o Windows-1250)."
+    },
+    "mapping": {
+      "title": "Verifica la mappatura colonne e il separatore",
+      "body": "Conferma che le colonne data, importo, valuta e beneficiario corrispondano al tuo estratto. Vedi lo schema minimo di esempio qui sotto."
+    },
+    "preview": {
+      "title": "Avvia l'anteprima di importazione",
+      "body": "Clicca Anteprima — nulla viene ancora scritto nel libro mastro. Controlla le nuove righe, i possibili duplicati e le eventuali righe con errori di formato."
+    },
+    "conflicts": {
+      "title": "Risolvi conflitti e righe non valide",
+      "body": "Per ogni duplicato segnalato scegli Salta o Importa comunque. Correggi date o importi non validi nel file oppure lascia escluse le righe errate."
+    },
+    "verify": {
+      "title": "Conferma il lotto e verifica il saldo",
+      "body": "Dopo il salvataggio confronta il saldo risultante con l'estratto conto bancario. Se manca lo storico precedente, imposta un saldo iniziale nella schermata Conti."
+    }
+  },
+  "copyBoxes": {
+    "csv_sample": {
+      "label": "Schema CSV minimo di esempio",
+      "hint": "Usa questa riga di intestazione se prepari un foglio di calcolo personalizzato prima del caricamento.",
+      "content": "date,amount,currency,payee,title\n2026-12-10,-42.50,PLN,Panificio,Pane\n2026-12-11,4500.00,PLN,Datore di lavoro,Stipendio"
+    }
+  },
+  "conditionalWarnings": {
+    "conflicts": {
+      "title": "Possibili duplicati rilevati nell'anteprima",
+      "body": "Alcune righe corrispondono a movimenti già presenti nel libro mastro. Esamina i conflitti prima di confermare per non contare due volte le spese."
+    },
+    "invalid_rows": {
+      "title": "Alcune righe contengono errori di formato",
+      "body": "Controlla separatori decimali, date YYYY-MM-DD e valute nelle righe evidenziate — le voci non valide non vengono mai importate in silenzio."
+    }
+  },
+  "caveat": "L'importazione CSV non modifica mai movimenti esistenti senza la tua approvazione e scrive sempre rigorosamente nell'ambito del conto selezionato.",
+  "primaryCtaLabel": "Vai all'anteprima di importazione",
+  "keywords": [
+    "csv",
+    "importa",
+    "estratto",
+    "banca",
+    "duplicati",
+    "conflitti",
+    "mappatura",
+    "colonne"
+  ]
+}

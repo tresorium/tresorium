@@ -1,0 +1,93 @@
+{
+  "description": "Anonymized M3v2 Waves A-E round-trip and M3 (001-028 -> 060) upgrade fixture including leap year 2024-02-29, 2 household members, disabled modules, non-redistributable commercial quote series, Emergency Vault separate channel, guardian-only child allowance, and business workspace reserves/invoices/costs",
+  "period": {
+    "from": "2024-02-25",
+    "to": "2024-03-05",
+    "leapDay": "2024-02-29"
+  },
+  "migrationUpgrade": {
+    "m3MaxVersion": 28,
+    "m3v2TargetVersion": 60,
+    "expectedNewCount": 32
+  },
+  "vaultCanary": {
+    "recordId": "00000000-0000-4000-8000-000000006201",
+    "plaintext": "m3v2-62-vault-canary-2026-keep-readable-after-upgrade-and-kek-rotation"
+  },
+  "secrets": {
+    "memberBPrivateAccount": "MEMBER_B_PRIVATE_SECRET_ACCOUNT_62",
+    "memberBPrivatePayee": "MEMBER_B_PRIVATE_SECRET_PAYEE_62",
+    "emergencyVaultInstruction": "EMERGENCY_VAULT_ONLY_CHANNEL_SECRET_62",
+    "emergencyVaultContact": "Notary Secret Office 62",
+    "childAllowanceAlias": "GuardianChild_M62_Only",
+    "childAllowanceJar": "M62_Bike_Jar",
+    "sharedSettlementNote": "M2_PRIVATE_LINK_SETTLEMENT_NOTE_62",
+    "byokAiApiKey": "sk-m62-secret-byok-must-never-export-987654321"
+  },
+  "quotes": {
+    "permittedOpenSource": "nbp:table_a",
+    "nonRedistributableSource": "twelve_data",
+    "instrument": {
+      "isin": "IE00B4L5Y983",
+      "mic": "XETR",
+      "symbol": "IWDA",
+      "name": "iShares Core MSCI World UCITS ETF",
+      "kind": "etf",
+      "currency": "EUR"
+    },
+    "eurPlnRate": { "n": "43000", "d": "10000" },
+    "etfPriceEur": { "n": "8500", "d": "100" }
+  },
+  "household": {
+    "name": "M62 Household PL",
+    "baseCurrency": "PLN",
+    "country": "PL",
+    "timezone": "Europe/Warsaw",
+    "disabledModules": ["personal_inflation", "broker_sync", "ai_assistant"],
+    "accounts": {
+      "sharedChecking": {
+        "name": "M62 Shared Checking PLN",
+        "openingBalanceMinor": "2000000",
+        "openingBalanceOn": "2024-01-01"
+      },
+      "ownerPrivate": {
+        "name": "M62 Owner Private PLN",
+        "openingBalanceMinor": "500000",
+        "openingBalanceOn": "2024-01-01"
+      }
+    },
+    "project": {
+      "name": "Kitchen Renovation M62",
+      "budgetMinor": "1500000",
+      "allocatedMinor": "250000"
+    },
+    "personalLoan": {
+      "counterparty": "Friend Jan M62",
+      "principalMinor": "60000",
+      "settledMinor": "20000"
+    },
+    "contract": {
+      "title": "Fiber Internet M62",
+      "counterparty": "Orange Fiber M62",
+      "noticeDays": 30,
+      "endOn": "2026-06-30",
+      "renewalMinor": "9900"
+    },
+    "vehicle": {
+      "name": "Skoda Octavia M62",
+      "acquisitionCostMinor": "9500000",
+      "serviceCostMinor": "45000"
+    }
+  },
+  "business": {
+    "name": "M62 Studio JDG PL",
+    "country": "PL",
+    "taxId": "5260250995",
+    "period": "2026-03",
+    "reserves": [
+      { "kind": "zus", "dueOn": "2026-04-20", "amountMinor": "160000" },
+      { "kind": "pit", "dueOn": "2026-04-20", "amountMinor": "220000" },
+      { "kind": "vat", "dueOn": "2026-04-25", "amountMinor": "90000" }
+    ]
+  }
+}

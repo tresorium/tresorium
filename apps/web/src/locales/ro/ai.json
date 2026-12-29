@@ -1,0 +1,978 @@
+{
+  "aiSettings": {
+    "title": "Transport AI și consimțământ opțional",
+    "subtitle": "AI este dezactivat implicit. Conectează propria cheie sau Ollama local în 3 pași simpli, alege ce sarcini sunt permise sau oprește totul cu un singur clic.",
+    "errorTitle": "Nu s-au putut încărca setările AI",
+    "errorDescription": "Serverul nu a returnat configurația ta privată de consimțământ AI. Încearcă din nou.",
+    "viewerReadOnlyBadge": "Vizualizator doar-citire",
+    "viewerReadOnlyNotice": "Rolul tău în spațiul de lucru este doar-citire. Vizualizatorii pot inspecta informațiile de confidențialitate AI, dar nu pot activa transportul AI sau stoca chei API.",
+    "status": {
+      "disabled": "Dezactivat · Zero trafic extern",
+      "cloudByok": "Cloud BYOK activ",
+      "localOperator": "Motor local al operatorului activ"
+    },
+    "disclosure": {
+      "recipientTitle": "Destinatar date / gazdă",
+      "recipientNone": "Niciunul (AI dezactivat)",
+      "recipientRemoteHint": "Conexiune HTTPS directă și criptată exclusiv către acest furnizor.",
+      "recipientLocalHint": "Configurat strict de operatorul serverului. Cheia ta cloud BYOK nu este transmisă niciodată către motorul local.",
+      "recipientDisabledHint": "Nu se fac interogări DNS sau cereri AI externe cât timp este dezactivat.",
+      "transmissionTitle": "Domeniu de transmisie",
+      "activePurposesCount": "{{count}} din 4 scopuri activate",
+      "transmissionZeroByDefault": "Nimic nu părăsește Tresorium decât dacă atât modul de transport, cât și consimțământul pentru sarcina specifică de mai jos sunt activate explicit.",
+      "costTitle": "Politica de cost a furnizorului",
+      "costCloudByok": "Cloud BYOK folosește propria ta cheie API și este facturat direct de furnizorul AI ales conform tarifelor sale per jeton.",
+      "costLocalOperator": "Motorul local al operatorului rulează pe infrastructura configurată de operatorul serverului tău, fără facturare API către un furnizor cloud.",
+      "previewDraftLabel": "Previzualizare ciornă (nesalvat)",
+      "savedActiveLabel": "Configurație activă salvată",
+      "currentlySavedSummary": "Salvat acum: {{status}} · gazdă: {{host}} · consimțăminte: {{count}}"
+    },
+    "consents": {
+      "heading": "Consimțământ opțional pe scop",
+      "description": "Fiecare scop este oprit implicit și izolat strict la contul tău privat de utilizator. Activează doar sarcinile pe care le dorești explicit.",
+      "lastUpdated": "Preferințe de consimțământ actualizate ultima dată: {{date}}",
+      "receiptOcr": {
+        "title": "Schițe OCR pentru bonuri și facturi",
+        "scope": "Transmite doar fișierul curățat al bonului sau facturii selectate pentru a extrage schița comerciantului, datei, totalurilor și articolelor pentru verificarea ta."
+      },
+      "categorySuggestions": {
+        "title": "Sugestii de categorii",
+        "scope": "Transmite doar beneficiarul curățat, titlul, suma și lista ta de categorii pentru a propune categorii. Numerele de card și credențialele nu sunt trimise niciodată."
+      },
+      "bankPdfPreview": {
+        "title": "Previzualizare extrase bancare PDF",
+        "scope": "Transmite întregul fișier PDF al extrasului selectat pentru a genera o previzualizare editabilă înainte de importul manual."
+      },
+      "assistant": {
+        "title": "Asistent AI financiar",
+        "scope": "Transmite doar întrebarea ta explicită și indicatorii minimali din domeniu necesari pentru a răspunde sau a crea propuneri temporare."
+      }
+    },
+    "provider": {
+      "heading": "Furnizor și seif pentru cheia BYOK",
+      "description": "Alege între zero trafic AI extern, propriul tău furnizor HTTPS BYOK sau un motor local configurat de operator.",
+      "modeLabel": "Mod de transport",
+      "modes": {
+        "disabled": "Dezactivat — zero trafic AI extern",
+        "cloudByok": "Cloud BYOK — propriul tău furnizor HTTPS și cheie API",
+        "localOperatorAvailable": "Motor local al operatorului ({{host}})",
+        "localOperatorUnavailable": "Motor local al operatorului (neconfigurat de operatorul serverului)"
+      },
+      "localOperatorNotice": "Originile motorului AI local sunt configurate strict de operatorul serverului (TRESORIUM_LOCAL_AI_ORIGIN) și nu pot fi introduse de utilizatorii finali.",
+      "cloudProviderLabel": "Format furnizor cloud",
+      "cloudProviders": {
+        "openai": "OpenAI (https://api.openai.com/v1)",
+        "openaiCompatible": "Gazdă HTTPS compatibilă OpenAI"
+      },
+      "modelLabel": "Nume model la distanță",
+      "modelPlaceholder": "ex. gpt-4.1-mini",
+      "baseUrlLabel": "URL de bază HTTPS la distanță",
+      "baseUrlHint": "Doar HTTPS, nume de gazdă DNS public pe portul 443, fără adrese IP brute, fără credențiale în URL și fără redirecționări.",
+      "apiKeyLabel": "Cheia ta API",
+      "apiKeyStored": "Cheie sigilată ({{hint}})",
+      "apiKeyNotSet": "Nicio cheie salvată",
+      "apiKeyPlaceholder": "Lipește cheia API a furnizorului…",
+      "apiKeyReplacePlaceholder": "Introdu o cheie nouă pentru a roti cheia sigilată…",
+      "removeKey": "Elimină cheia",
+      "removingKey": "Se elimină…",
+      "apiKeySecurityHint": "Cheia ta este criptată cu AES-256-GCM sub cheia DEK a domeniului tău privat, nu este returnată niciodată în răspunsuri API sau exporturi și este ștearsă din memoria browserului imediat după salvare.",
+      "localConfiguredTitle": "Motor local al operatorului pregătit: {{host}}",
+      "localUnconfiguredTitle": "Motorul local al operatorului nu este configurat",
+      "localNoCloudKeyHint": "Tresorium elimină toate anteturile Authorization de cloud atunci când apelează motorul local al operatorului.",
+      "localModelLabel": "Nume model local",
+      "localModelPlaceholder": "ex. llama3.2-vision"
+    },
+    "actions": {
+      "save": "Salvează setările AI",
+      "discardDraft": "Renunță la ciornă"
+    },
+    "revoke": {
+      "heading": "Revocă întregul consimțământ AI",
+      "description": "Oprește imediat toate cele patru scopuri AI și dezactivează transportul AI dintr-un singur clic.",
+      "wipeKeyLabel": "Șterge permanent și cheia mea API BYOK stocată",
+      "guarantee": "Intră în vigoare imediat — zero cereri AI externe sunt permise după revocare.",
+      "button": "Revocă tot consimțământul AI",
+      "revoking": "Se revocă…"
+    },
+    "notices": {
+      "saved": "Setările AI și preferințele private de consimțământ au fost salvate.",
+      "keyRemoved": "Cheia API BYOK sigilată a fost ștearsă permanent.",
+      "consentRevoked": "Toate consimțămintele AI au fost revocate și transportul AI a fost dezactivat."
+    },
+    "errors": {
+      "urlForbidden": "URL-ul de bază la distanță trebuie să fie un nume de gazdă HTTPS public valid pe portul 443, fără credențiale, adrese IP directe sau adrese locale.",
+      "localUnconfigured": "Operatorul serverului nu a configurat un motor AI local pe această instanță.",
+      "cardSecretForbidden": "Numerele de card (PAN), codurile CVV/CVC sau valorile PIN sunt strict interzise în câmpurile de setări.",
+      "revisionConflict": "Setările tale s-au modificat în altă filă. Reîncarcă și încearcă din nou.",
+      "forbidden": "Rolul tău în spațiul de lucru nu permite modificarea setărilor AI.",
+      "keyTooShort": "Cheia API BYOK trebuie să aibă cel puțin 8 caractere.",
+      "generic": "Nu s-au putut actualiza setările AI. Încearcă din nou.",
+      "keyRotationRequired": "Schimbarea furnizorului sau a serverului necesită introducerea unei chei API noi în aceeași salvare.",
+      "capabilityUnsupported": "Furnizorul sau formatul activ nu acceptă acest tip de document (precum extrasele bancare PDF complete)."
+    },
+    "steps": {
+      "step1Title": "Pasul 1 · Alege furnizorul AI",
+      "step1Desc": "Tresorium funcționează 100% fără AI. Alege un furnizor cloud cu propria cheie, Ollama local sau lasă AI oprit.",
+      "step2Title": "Pasul 2 · Cheie, model și conexiune",
+      "step2Desc": "Introdu cheia API și alege un model. Cheia este stocată în siguranță și nu va mai fi afișată.",
+      "step3Title": "Pasul 3 · Alege cu ce te poate ajuta AI",
+      "step3Desc": "Fiecare sarcină are propriul consimțământ. AI creează întotdeauna mai întâi o ciornă spre aprobare.",
+      "step2LocalTitle": "2. Starea motorului local (fără cheie cloud)",
+      "step2LocalDesc": "Acest mod folosește operatorul local auto-găzduit — nu necesită cheie API externă."
+    },
+    "cards": {
+      "disabledTitle": "AI oprit",
+      "disabledDesc": "Zero cereri externe. Tresorium rămâne complet fără AI.",
+      "anthropicTitle": "Anthropic Claude",
+      "anthropicDesc": "Analiză financiară puternică, OCR pentru bonuri și extrase PDF complete.",
+      "openaiTitle": "OpenAI ChatGPT",
+      "openaiDesc": "Asistent rapid, citire bonuri și previzualizare extrase PDF.",
+      "geminiTitle": "Google Gemini",
+      "geminiDesc": "Model rapid și eficient cu OCR pentru bonuri și suport PDF nativ.",
+      "openaiCompatibleTitle": "OpenRouter / server propriu",
+      "openaiCompatibleDesc": "Orice server HTTPS compatibil precum OpenRouter, Groq sau Mistral.",
+      "localOperatorTitle": "Ollama local",
+      "localOperatorDesc": "Motor privat configurat de administrator fără taxe per token.",
+      "selectedBadge": "Selectat",
+      "pinnedHostBadge": "Adresă oficială: {{host}}",
+      "unavailableBadge": "Neconfigurat",
+      "pdfSupportedTag": "Bonuri + PDF",
+      "imageOnlyTag": "Bonuri (imagini)"
+    },
+    "protocol": {
+      "label": "Format conexiune",
+      "chatCompletions": "Chat standard (OpenRouter / Groq / Mistral)",
+      "responses": "OpenAI Responses (suportă și extrase PDF)",
+      "hint": "Majoritatea furnizorilor precum OpenRouter folosesc formatul chat standard.",
+      "suggestedModels": "Modele recomandate:"
+    },
+    "recipientChange": {
+      "title": "Schimbi destinatarul datelor AI",
+      "description": "Treci de la {{from}} la {{to}}. Pentru siguranță, lipește o cheie API nouă și confirmă transferul consimțămintelor.",
+      "confirmLabel": "Confirm trimiterea sarcinilor selectate către {{host}} cu această cheie nouă",
+      "freshKeyRequiredHint": "Lipește mai sus o cheie API nouă pentru {{host}} pentru a salva."
+    },
+    "capabilities": {
+      "bankPdfUnsupportedBadge": "Indisponibil în acest format",
+      "bankPdfUnsupportedNote": "Acest format suportă asistentul, sugestiile de categorii și imaginile de bonuri, dar nu extrasele PDF complete. Alege Anthropic Claude, OpenAI sau Google Gemini pentru PDF."
+    },
+    "disabledCardHint": "AI este momentan oprit. Alege un furnizor la Pasul 1 sau salvează pentru a rămâne fără AI.",
+    "techNote": {
+      "summary": "Detalii tehnice de securitate și confidențialitate",
+      "encryption": "Cheia API este criptată AES-256-GCM sub cheia privată a seifului tău, exclusă din exporturi și jurnale și ștearsă imediat din memoria browserului după salvare.",
+      "network": "Cererile cloud folosesc doar HTTPS pe portul 443 cu DNS fixat, verificare TLS/SNI, blocarea IP-urilor private și redirecționărilor, fără proxy."
+    },
+    "unsavedBannerTitle": "Ai modificări nesalvate în ciornă",
+    "unsavedBannerDesc": "Configurația activă nu se schimbă până nu apeși Salvează."
+  },
+  "suggestions": {
+    "title": "Sugestii AI și coadă de revizuire",
+    "subtitle": "Fiecare extragere AI rămâne o schiță în așteptare până o verifici, o editezi și o aprobi explicit. Regulile deterministe M1 rulează întotdeauna primele, cu zero apeluri AI.",
+    "humanInLoopBadge": "Schiță AI · necesită aprobare umană",
+    "readOnlyBadge": "Doar-citire",
+    "errorTitle": "Nu s-au putut încărca sugestiile AI",
+    "errorDescription": "Încearcă din nou să încarci coada de sugestii AI a spațiului tău.",
+    "emptyTitle": "Nicio schiță AI nu corespunde acestor filtre",
+    "emptyDescription": "Rulează opțional o schiță OCR AI dintr-un bon sau solicită o sugestie de categorie când consimțământul tău privat AI este activat.",
+    "modulePartialNotice": "Unul sau mai multe module opționale (Bonuri și facturi sau Asistent AI) sunt dezactivate. Poți inspecta schițele, însă aprobarea este blocată pentru modulele dezactivate.",
+    "untitledReceipt": "Schiță OCR bon",
+    "bankPdfTitle": "Previzualizare extras bancar PDF ({{count}} rânduri)",
+    "expiresAt": "Expiră: {{date}}",
+    "optInBanner": {
+      "offTitle": "Sugestiile AI sunt oprite implicit (zero trafic extern)",
+      "offDescription": "Tresorium funcționează 100% fără AI. Activează consimțământul pe scop și configurează furnizorul tău BYOK sau motorul local al operatorului pentru a genera schițe.",
+      "configureCta": "Configurează AI și consimțământ",
+      "activeLabel": "Activare AI privată:",
+      "on": "PORNIT",
+      "off": "OPRIT",
+      "partialOffTitle": "Sugestiile automate de documente și categorii sunt dezactivate",
+      "partialOffDescription": "Chatul AI rămâne activ, însă consimțămintele pentru OCR bonuri, sugestii de categorii și previzualizare extrase PDF sunt dezactivate. Activează consimțămintele dorite în setările AI pentru a genera schițe în această coadă."
+    },
+    "badges": {
+      "aiDraftRequiresApproval": "Sugestie AI (schiță — necesită aprobare)"
+    },
+    "kinds": {
+      "receipt_ocr": "OCR bon",
+      "category_suggestion": "Sugestie de categorie",
+      "bank_pdf_preview": "Previzualizare PDF bancar"
+    },
+    "kindDescriptions": {
+      "receipt_ocr": "Editează comerciantul, data, totalul și pozițiile înainte de salvare pe document. Nimic nu este legat sau înregistrat automat.",
+      "category_suggestion": "Sugerată doar atunci când nicio regulă deterministă nu s-a potrivit. Alege sau confirmă o categorie din același domeniu înainte de aprobare.",
+      "bank_pdf_preview": "Rânduri editabile de previzualizare extrase dintr-un extras bancar PDF. Aprobarea confirmă doar rândurile de previzualizare și nu înregistrează niciodată tranzacții automat."
+    },
+    "statuses": {
+      "pending": "În așteptare",
+      "approved": "Aprobată",
+      "rejected": "Respinsă",
+      "expired": "Expirată"
+    },
+    "providers": {
+      "cloud_byok": "Cloud BYOK",
+      "local_operator": "Operator local"
+    },
+    "filters": {
+      "statusLabel": "Stare schiță",
+      "allStatuses": "Toate stările",
+      "kindLabel": "Tip sugestie",
+      "allKinds": "Toate tipurile",
+      "documentScoped": "Filtrat după document",
+      "clearDocument": "Arată toate documentele"
+    },
+    "receipt": {
+      "vendorLabel": "Comerciant / Furnizor",
+      "vendorPlaceholder": "ex. Farmacie, Supermarket",
+      "dayLabel": "Data bonului",
+      "totalLabel": "Sumă totală",
+      "currencyLabel": "Monedă",
+      "itemsHeading": "Articole extrase ({{count}})",
+      "addItem": "Adaugă articol",
+      "noItems": "Nu au fost extrase articole. Poți aproba doar metadatele sau poți adăuga articole manual.",
+      "itemLabel": "Denumire articol",
+      "itemAmount": "Sumă",
+      "itemCategory": "Categorie",
+      "noCategory": "Fără categorie",
+      "removeItem": "Elimină articolul",
+      "sumMismatchHint": "Suma articolelor ({{itemsSum}}) trebuie să corespundă totalului bonului înainte de salvare.",
+      "suggestedHints": "{{count}} candidat(i) de tranzacție înregistrată compatibili găsiți (indiciu doar-citire).",
+      "suggestedHintsNote": "Candidații nu sunt legați niciodată automat — verifică-i și leagă-i explicit pe pagina de detalii a bonului.",
+      "applySplitsLabel": "Aplică articolele și ca împărțiri pe tranzacția legată (fără a modifica soldul contului)"
+    },
+    "category": {
+      "rationaleLabel": "Motivația modelului",
+      "selectLabel": "Categoria de atribuit la aprobare"
+    },
+    "bankPdf": {
+      "noAutoPostNote": "Aprobarea confirmă aceste rânduri editabile de previzualizare pentru import manual — zero tranzacții sunt înregistrate automat în registru.",
+      "emptyRows": "Nu au fost extrase rânduri din extras.",
+      "bookedOn": "Data contabilizării",
+      "amount": "Sumă",
+      "payee": "Beneficiar",
+      "memo": "Descriere / titlu",
+      "removeRow": "Elimină rândul",
+      "openImport": "Deschide import extrase"
+    },
+    "actions": {
+      "refresh": "Actualizează",
+      "openAiSettings": "AI și consimțământ",
+      "openSetup": "Configurare spațiu",
+      "openDocument": "Deschide documentul",
+      "reject": "Respinge schița",
+      "approveAndSave": "Aprobă și salvează",
+      "saving": "Se salvează…",
+      "openAssistantQueue": "Operațiuni în Treso",
+      "showAllDrafts": "Arată toate statusurile",
+      "addReceiptCta": "Adaugă bon",
+      "openTransactionsCta": "Deschide tranzacțiile"
+    },
+    "notices": {
+      "approved": "Schița AI a fost aprobată și modificările au fost salvate.",
+      "bankPdfApproved": "Rândurile de previzualizare ale extrasului PDF au fost aprobate pentru import manual (zero tranzacții înregistrate automat).",
+      "rejected": "Schița AI a fost respinsă fără nicio modificare adusă datelor tale."
+    },
+    "errors": {
+      "cardSecretForbidden": "Numerele de card (PAN), codurile CVV/CVC și PIN-urile sunt strict interzise.",
+      "draftExpired": "Această schiță AI a expirat. Generează o schiță nouă dacă mai ai nevoie.",
+      "alreadyDecided": "Această schiță AI a fost deja aprobată sau respinsă.",
+      "settlementManaged": "Documentele gestionate prin decontări nu pot fi modificate prin schițe OCR AI.",
+      "splitCategoryConflict": "Această tranzacție are deja împărțiri și nu poate primi o singură atribuire de categorie.",
+      "transferCategoryForbidden": "Transferurilor interne confirmate nu li se poate atribui o categorie.",
+      "moduleDisabled": "Activează modulul necesar în Configurare spațiu înainte de a aproba această schiță.",
+      "invalidDraft": "Valorile schiței au eșuat validarea strictă (verifică totalurile, datele și categoriile).",
+      "invalidCategory": "Alege o categorie activă din exact același domeniu.",
+      "itemLabelRequired": "Fiecare articol de pe bon trebuie să aibă o denumire nevidă.",
+      "invalidAmount": "Introdu o sumă zecimală validă compatibilă cu precizia monedei.",
+      "sumMismatch": "Suma articolelor trebuie să fie egală cu totalul bonului înainte de aprobare.",
+      "forbidden": "Rolul tău în spațiul de lucru nu permite aprobarea sau respingerea schițelor AI.",
+      "generic": "Nu s-a putut procesa această schiță AI. Verifică datele și încearcă din nou."
+    },
+    "emptyQueueTitle": "Coada de sugestii este goală"
+  },
+  "assistant": {
+    "loadErrorTitle": "Nu s-a putut încărca spațiul asistentului",
+    "loadErrorDescription": "Verifică conexiunea și încearcă din nou.",
+    "retry": "Încearcă din nou",
+    "eyebrow": "Instrumente doar-citire · Propuneri cu 1 clic · MCP integrat",
+    "title": "Asistent AI și abilități deschise",
+    "subtitle": "Pune întrebări bazate pe calcule deterministe în subdiviziuni monetare din vizualizarea ta activă. Asistentul nu poate modifica direct conturi, tranzacții, bugete, reguli sau obiective.",
+    "viewBadge": "Vizualizare activă: {{view}}",
+    "moduleDisabledTitle": "Modulul Asistent AI este dezactivat",
+    "moduleDisabledDescription": "Activează modulul Asistent AI și MCP în Configurare spațiu pentru a rula interogări, a revizui propuneri sau a conecta clienți MCP externi. Cât timp este dezactivat, nu se trimite nicio cerere AI.",
+    "openSetup": "Deschide configurarea spațiului",
+    "optInRequiredTitle": "Asistentul AI necesită activarea ta explicită",
+    "optInRequiredDescription": "Apelurile AI rămân strict dezactivate până alegi un furnizor (BYOK cloud sau Ollama local al operatorului) și activezi consimțământul pentru asistentul AI în setările AI și consimțământ. Nu s-a trimis nicio cerere.",
+    "localUnavailableTitle": "Motorul AI local nu este configurat pe acest server",
+    "localUnavailableDescription": "Profilul tău este setat pe Motor local al operatorului, care este momentan indisponibil. Tresorium nu revine niciodată tacit la API-uri cloud — schimbă furnizorul sau contactează operatorul serverului.",
+    "openAiSettings": "Deschide setările AI și consimțământ",
+    "providerBadgeLocal": "Operator local · {{model}}",
+    "providerBadgeCloud": "Cloud BYOK · {{model}}",
+    "providerBadgeOff": "AI dezactivat",
+    "skillsTitle": "Abilități deschise de agent (SKILL.md)",
+    "skillsDescription": "Ghiduri analitice inspectabile incluse în Tresorium. Fiecare abilitate folosește doar instrumente deterministe autorizate, fără apeluri externe.",
+    "skillGeneral": "Întrebare generală",
+    "skillGeneralDescription": "Întreabă liber folosind până la {{count}} instrumente financiare deterministe doar-citire activate pentru acest spațiu.",
+    "skillToolsLabel": "Instrumente permise",
+    "skillSelectedBadge": "Selectată",
+    "skillCatalog": {
+      "subscription-audit": {
+        "title": "Audit abonamente",
+        "description": "Auditează abonamentele recurente active grupate după metoda de plată, cuantifică costul anualizat și pregătește opțional propuneri de buget sau reguli."
+      },
+      "monthly-review": {
+        "title": "Revizuire lunară",
+        "description": "Rezumă veniturile lunare, cheltuielile, defalcarea pe categorii, progresul bugetelor și bonurile asociate, cu propuneri opționale de reguli sau bugete."
+      },
+      "lifestyle-creep": {
+        "title": "Verificare creștere a cheltuielilor",
+        "description": "Compară cheltuielile recente cu o bază anterioară, verifică deriva abonamentelor recurente și presiunea pe bugete și propune plafoane sau ținte de economisire."
+      },
+      "big-purchase": {
+        "title": "Simulator achiziție majoră",
+        "description": "Simulează o achiziție mare planificată în prognoza deterministă a fluxului de numerar și propune opțional un plic pentru un obiectiv de economisire."
+      },
+      "debt-payoff": {
+        "title": "Planificator rambursare datorii",
+        "description": "Compară planurile deterministe de rambursare tip avalanșă versus bulgăre de zăpadă cu reportarea automată a ratelor eliberate între împrumuturile vizibile."
+      },
+      "pl-ike-ikze-year-end": {
+        "title": "Verificare limite anuale IKE / IKZE (PL)",
+        "description": "Evaluează marja anuală rămasă pentru conturile poloneze IKE, IKZE, OIPE, PPE și PPK și inspectează expunerea fiscală provizorie PIT-38 prin instrumente doar-citire."
+      },
+      "pl-mortgage-vs-edo": {
+        "title": "Rambursare anticipată ipotecă vs obligațiuni EDO (PL)",
+        "description": "Compară economiile deterministe de dobândă din rambursarea anticipată a ipotecii cu obligațiunile poloneze de stat EDO pe 10 ani indexate la inflație și impactul impozitului Belka de 19%."
+      },
+      "vehicle-tco": {
+        "title": "Cost total de deținere (TCO) vehicul",
+        "description": "Analizează costul real de deținere al vehiculului separând ieșirile de numerar, costurile de operare, dobânda finanțării, variația valorii, TCO economic și costul pe kilometru."
+      },
+      "rental-performance": {
+        "title": "Analiză performanță proprietate închiriată",
+        "description": "Evaluează venitul operațional net al proprietății închiriate, fluxul după finanțare, ROI, randamentul cash-on-cash, XIRR, rambursarea principalului și variația valorii."
+      },
+      "contribution-rebalance": {
+        "title": "Planificator reechilibrare prin contribuție",
+        "description": "Calculează o alocare exactă doar prin cumpărare pentru o nouă contribuție la portofoliu pe ponderi țintă, dimensiuni de lot și comisioane, fără vânzări."
+      },
+      "financial-independence": {
+        "title": "Simulator independență financiară",
+        "description": "Modelează capitalul țintă de independență financiară, rata de acoperire, anul estimat, economiile lunare suplimentare necesare, puntea de lichiditate și traiectoria reală a averii."
+      },
+      "pl-oki-year-end": {
+        "title": "Revizuire de final de an OKI (PL)",
+        "description": "Revizuiește limitele anuale poloneze OKI de economisire și investiții, proiecția impozitului pe valoarea activelor, impozitele reținute la sursă în străinătate, diferențele de reconciliere și separarea de PIT-38."
+      },
+      "contract-deadlines": {
+        "title": "Revizuire preavize și reînnoiri contracte",
+        "description": "Verifică ferestrele apropiate de preaviz contractual, termenele finale de reziliere, costurile de reînnoire și impactul lor asupra fluxului viitor al gospodăriei."
+      },
+      "accountant-checklist": {
+        "title": "Verificare completitudine facturi pentru contabil",
+        "description": "Verifică lichiditatea spațiului de afaceri, rezervele neplătite ZUS/PIT/VAT și numărul de facturi neconfirmate înainte de predarea manuală către contabil."
+      },
+      "receipt-intake": {
+        "title": "Receipt intake & companion actions",
+        "description": "Inspect a staged receipt or invoice, match accounts, categories, and assets, and draft optional split, loan, or cost proposals."
+      },
+      "quick-ledger-entry": {
+        "title": "Quick ledger entry & edit",
+        "description": "Look up visible accounts, categories, and recent transactions, then prepare a draft proposal to add or update an entry."
+      },
+      "inbox-triage": {
+        "title": "Inbox notification triage",
+        "description": "Review pending private inbox events, match them with visible accounts and categories, and draft booking proposals for approval."
+      },
+      "wealth-valuation-checkup": {
+        "title": "Wealth valuation checkup",
+        "description": "Inspect FX, gold, portfolio, and asset valuations for staleness and draft free quote refreshes or manual valuation updates."
+      },
+      "household-split-helper": {
+        "title": "Household & shared split helper",
+        "description": "Inspect visible accounts, shared transactions, personal loans, and subscriptions to draft settlements, IOUs, or split subscriptions."
+      },
+      "workspace-setup-coach": {
+        "title": "Workspace setup coach",
+        "description": "Review enabled workspace modules and help workspace owners draft safe proposals to enable or disable optional domain modules."
+      }
+    },
+    "skillStarterPrompts": {
+      "subscription-audit": "Auditează toate abonamentele recurente pe card și evidențiază planurile care se suprapun sau au costuri ridicate.",
+      "monthly-review": "Oferă-mi o revizuire deterministă lunară a cheltuielilor și bugetelor pentru luna curentă.",
+      "lifestyle-creep": "Compară categoriile mele recente de cheltuieli și angajamentele recurente pentru a depista creșterea cheltuielilor.",
+      "big-purchase": "Modelează o achiziție majoră viitoare în prognoza de flux pe 6 luni și verifică dacă soldul rămâne pozitiv.",
+      "debt-payoff": "Compară termenele de rambursare avalanșă vs bulgăre de zăpadă pentru împrumuturile mele active cu o plată anticipată lunară suplimentară.",
+      "pl-ike-ikze-year-end": "Verifică limitele mele poloneze rămase IKE, IKZE, OIPE, PPE și PPK pe acest an și rezumă expunerea provizorie PIT-38.",
+      "pl-mortgage-vs-edo": "Compară economiile din rambursarea anticipată a ipotecii cu obligațiunile poloneze EDO pe 10 ani indexate la inflație, după impozitul Belka de 19%.",
+      "vehicle-tco": "Cât mă costă cu adevărat vehiculul meu ca ieșiri de numerar, TCO economic și pe kilometru în această perioadă?",
+      "rental-performance": "Mai merită proprietatea mea închiriată după separarea costurilor operaționale, a finanțării, CAPEX, impozitelor și variației de valoare?",
+      "contribution-rebalance": "Cum ar trebui să împart următoarea contribuție la portofoliu pe țintele mele, cu loturi discrete și comisioane, fără să vând?",
+      "financial-independence": "Când pot atinge independența financiară în ipotezele actuale și de ce punte de lichiditate am nevoie?",
+      "pl-oki-year-end": "Oferă-mi o revizuire poloneză OKI de final de an privind limitele, impozitul pe valoarea activelor, reținerea la sursă externă și diferențele de reconciliere.",
+      "contract-deadlines": "Ce ferestre de preaviz contractual și termene limită de reziliere urmează și cum afectează reînnoirile fluxul de numerar?",
+      "accountant-checklist": "Am toate facturile de afaceri confirmate pentru contabil și sunt acoperite rezervele ZUS, PIT și VAT pentru această perioadă?",
+      "receipt-intake": "Review my latest staged receipt and prepare a matching expense, asset cost, or shared split proposal.",
+      "quick-ledger-entry": "Help me draft a new transaction or update an existing uncategorized entry in my ledger.",
+      "inbox-triage": "Review my pending inbox notifications and draft booking proposals with matching accounts and categories.",
+      "wealth-valuation-checkup": "Check which asset valuations or market quotes are stale and draft a free refresh or manual valuation update.",
+      "household-split-helper": "Review recent shared expenses and subscriptions, and draft a household settlement or personal loan split proposal.",
+      "workspace-setup-coach": "Review which workspace modules are enabled and suggest safe optional modules I might enable or turn off."
+    },
+    "composerTitle": "Întreabă asistentul",
+    "composerDescription": "Toate totalurile sunt calculate determinist de Tresorium în subdiviziuni monetare. Textul tranzacțiilor este încadrat ca date neîncrezute, astfel încât injectarea de prompturi nu poate declanșa scrieri.",
+    "promptLabel": "Întrebarea ta financiară",
+    "promptPlaceholder": "ex. Cât cheltuiesc lunar pe abonamente de streaming per card și ce se întâmplă cu soldul meu pe 6 luni dacă cheltuiesc 2.000 PLN luna viitoare?",
+    "submitButton": "Întreabă asistentul",
+    "submittingButton": "Se analizează determinist…",
+    "clearSkill": "Șterge abilitatea",
+    "safetyNote": "Zero scrieri directe în BD · store=false · Nu lipi niciodată PAN, CVV sau PIN de card.",
+    "answerTitle": "Răspunsul asistentului",
+    "answerMeta": "{{provider}} · {{model}} · Vizualizare: {{view}}",
+    "answerUntrustedReminder": "Verifică recomandările înainte de a aproba orice modificare propusă.",
+    "toolCitationsTitle": "Instrumente deterministe executate ({{count}})",
+    "toolCitationReadonly": "Doar-citire",
+    "toolCitationProposal": "Schiță propunere",
+    "toolCitationError": "Blocat / eroare",
+    "proposalsCreatedBanner": "{{count}} propunere/propuneri în așteptare pregătite mai jos — verifică și aprobă explicit cu 1 clic.",
+    "proposalsTitle": "Propuneri în așteptare (aprobare cu 1 clic)",
+    "proposalsDescription": "Asistentul poate crea doar propuneri temporare (TTL <= 7 zile). Nimic nu se schimbă în registru, reguli, bugete sau obiective până nu aprobi explicit.",
+    "proposalsEmptyTitle": "Încă nu există propuneri",
+    "proposalsEmptyDescription": "Când asistentul recomandă o regulă nouă de categorisire, un plafon de buget sau un obiectiv de economisire, schița apare aici pentru aprobare cu 1 clic.",
+    "viewerReadOnlyNote": "Rolul tău în spațiu este Vizualizator (doar-citire). Doar Proprietarii și Membrii pot aproba sau respinge propuneri.",
+    "proposalKinds": {
+      "propose_rule": "Propunere regulă",
+      "propose_budget": "Propunere buget",
+      "propose_goal": "Propunere obiectiv economisire",
+      "propose_transaction": "Transaction proposal",
+      "propose_transaction_update": "Transaction update",
+      "propose_receipt_commit": "Receipt commit",
+      "propose_refresh_free_quotes": "Free quote refresh",
+      "propose_account": "Account proposal",
+      "propose_account_archive": "Archive / restore account",
+      "propose_category": "Category proposal",
+      "propose_tag": "Tag proposal",
+      "propose_subscription": "Subscription proposal",
+      "propose_subscription_update": "Subscription update",
+      "propose_contract": "Contract proposal",
+      "propose_contract_update": "Contract update",
+      "propose_project": "Project proposal",
+      "propose_personal_loan": "Personal loan / split proposal",
+      "propose_household_settlement": "Household settlement share",
+      "propose_inbox_book": "Inbox item booking",
+      "propose_manual_valuation": "Manual valuation",
+      "propose_crypto_holding": "Crypto holding proposal",
+      "propose_metal_holding": "Precious metal holding",
+      "propose_bond_lot": "Treasury bond lot",
+      "propose_portfolio_trade": "Portfolio trade",
+      "propose_property_asset": "Property / vehicle asset",
+      "propose_asset_cost": "Asset cost allocation",
+      "propose_business_cost": "Business cost allocation",
+      "propose_budget_update": "Budget update",
+      "propose_goal_update": "Goal update",
+      "propose_rule_update": "Rule update",
+      "propose_workspace_modules": "Workspace module change"
+    },
+    "proposalStatus": {
+      "pending": "În așteptare",
+      "approved": "Aprobată",
+      "rejected": "Respinsă",
+      "expired": "Expirată",
+      "applying": "Applying…"
+    },
+    "proposalFields": {
+      "rationale": "Motivație",
+      "scope": "Domeniu",
+      "scopePrivate": "Privat",
+      "scopeShared": "Partajat",
+      "pattern": "Tipar",
+      "matchField": "Câmp de potrivire",
+      "priority": "Prioritate",
+      "categoryId": "ID categorie",
+      "limit": "Limită lunară",
+      "month": "Luna de început",
+      "goalName": "Nume obiectiv",
+      "target": "Sumă țintă",
+      "targetDate": "Data țintă",
+      "notes": "Note",
+      "expiresAt": "Expiră: {{time}}",
+      "appliedResource": "ID resursă aplicată: {{id}}",
+      "matchFieldValues": {
+        "payee": "Beneficiar",
+        "title": "Titlu",
+        "both": "Beneficiar și titlu"
+      }
+    },
+    "approveButton": "Aprobă și aplică",
+    "approvingButton": "Se aplică…",
+    "rejectButton": "Respinge",
+    "rejectingButton": "Se respinge…",
+    "refreshProposals": "Actualizează",
+    "mcpTitle": "Server MCP doar-citire integrat",
+    "mcpDescription": "Conectează agenți AI externi (Claude Desktop, Cursor, OpenAI Agents) prin Streamable HTTP folosind un jeton personal de acces (PAT) cu permisiuni limitate. Strict doar-citire — zero instrumente de scriere sau propunere nu sunt expuse.",
+    "mcpEndpointLabel": "Endpoint Streamable HTTP",
+    "mcpCopyEndpoint": "Copiază URL",
+    "mcpCopiedEndpoint": "Copiat",
+    "mcpAuthRequirement": "Antet obligatoriu: Authorization: Bearer <PAT> cu permisiunea read:finance (sesiunile cookie sunt respinse; fiecare apel este auditat).",
+    "mcpToolsHeading": "Catalog instrumente doar-citire (filtrat după modulele active și țara spațiului, până la {{count}})",
+    "mcpCreatePatButton": "Gestionează jetoane read:finance în Securitate",
+    "feedback": {
+      "approved": "Propunerea a fost aprobată și aplicată în spațiul tău.",
+      "rejected": "Propunerea a fost respinsă fără nicio modificare adusă datelor tale."
+    },
+    "errors": {
+      "cardSecretForbidden": "Numerele de card (PAN), codurile CVV/CVC și PIN-urile sunt strict interzise.",
+      "moduleDisabled": "Activează mai întâi modulul Asistent AI în Configurare spațiu.",
+      "consentRequired": "Activează mai întâi consimțământul pentru Asistentul AI în setările AI și consimțământ.",
+      "localUnavailable": "Motorul AI local al operatorului nu este configurat pe acest server.",
+      "proposalExpired": "Această propunere a expirat și nu mai poate fi aplicată.",
+      "alreadyDecided": "Această propunere a fost deja aprobată sau respinsă.",
+      "forbidden": "Rolul tău în spațiul de lucru nu permite această acțiune.",
+      "queryFailed": "Nu s-a putut finaliza interogarea asistentului. Verifică setările furnizorului AI și încearcă din nou.",
+      "decisionFailed": "Nu s-a putut actualiza această propunere. Reîncarcă și încearcă din nou."
+    },
+    "openLocalTreso": "Deschide Treso local (fără AI)",
+    "disabledSkillsHint": "Disponibil după activarea AI ({{count}} abilități)",
+    "mcpAdvancedTitle": "Pentru avansați (MCP)",
+    "mcpExpandToggle": "Arată detalii MCP",
+    "mcpCollapseToggle": "Ascunde detalii MCP",
+    "reviewInQueueBelow": "Verifică mai jos",
+    "openSuggestionsQueue": "Ciorne de documente și categorii",
+    "proposalsHistoryTitle": "Istoric propuneri ({{count}})",
+    "proposalsHistoryShow": "Arată istoricul",
+    "proposalsHistoryHide": "Ascunde istoricul",
+    "skillOperationalBadge": "Action"
+  },
+  "tresoChat": {
+    "modeBBadge": "Chat AI",
+    "modeBSubtitle": "Analist financiar · sesiune efemeră în memorie",
+    "tabChat": "Chat AI",
+    "tabGuide": "Ghid",
+    "expandFullView": "Deschide vederea completă a asistentului",
+    "clearConversation": "Șterge conversația",
+    "privacyShieldButton": "Ce se trimite?",
+    "privacyShieldTitle": "Ce părăsește Tresorium acum?",
+    "privacyShieldRecipient": "Destinatar activ: {{host}}",
+    "privacyShieldScope": "Doar întrebarea ta, cel mult 6 schimburi recente în memorie și cifre exacte minime părăsesc Tresorium. Numerele de card și parolele sunt blocate.",
+    "privacyShieldEphemeralNote": "Conversația există doar în memorie — nu se salvează în baza de date sau browser și se șterge la deconectare, schimbare de spațiu/vedere, furnizor sau offline.",
+    "privacyShieldDisableAi": "Dezactivează AI",
+    "privacyShieldDisablingAi": "Se dezactivează…",
+    "privacyShieldTechSummary": "Detalii tehnice de securitate",
+    "privacyShieldTechBody": "Apelurile trec prin transportul HTTPS fixat al Tresorium (validare DNS/TLS, fără redirecționări, store=false). Uneltele rămân doar pentru citire.",
+    "contextScreenLabel": "Ecran: {{screen}}",
+    "topicsHeading": "Subiecte sugerate",
+    "topicsShowAll": "Toate subiectele ({{count}})",
+    "topicsShowLess": "Arată mai puțin",
+    "emptyGreetingTitle": "Întreabă-l pe Treso despre cifrele tale",
+    "emptyGreetingBody": "Alege un subiect de mai sus sau întreabă liber. Fiecare sumă provine din calcule exacte din vederea activă.",
+    "composerPlaceholder": "Întreabă despre cheltuieli, abonamente, limite sau prognoze…",
+    "sendButton": "Trimite",
+    "citationsSummary": "Unelte exacte verificate ({{count}})",
+    "inFlightError": "Treso încă lucrează la mesajul anterior. Așteaptă o clipă și încearcă din nou.",
+    "offlineClearedNotice": "Conexiune pierdută — conversația a fost ștearsă din memorie pentru confidențialitate.",
+    "providerPills": {
+      "anthropic": "Claude · cloud",
+      "openai": "GPT · cloud",
+      "gemini": "Gemini · cloud",
+      "openai_compatible": "Server propriu · cloud",
+      "local_operator": "Ollama · local"
+    },
+    "thinkingStages": {
+      "stage1": "Verific tranzacțiile tale…",
+      "stage2": "Compar bugetele și categoriile…",
+      "stage3": "Pregătesc rezumatul…"
+    },
+    "receiptAttachedUserMessage": "Attached receipt: {{filename}}",
+    "receiptStagedAssistantMessage": "Receipt staged safely. Review the fields below and confirm how to save it.",
+    "receiptWithPromptPlaceholder": "Optional note for Treso about this receipt (or press Send to review)…",
+    "multiProposalHeading": "Modificări propuse ({{count}})",
+    "multiProposalReview": "Verifică",
+    "multiProposalCollapse": "Restrânge",
+    "multiProposalMaskedItem": "Propunerea #{{index}} (sumă ascunsă)",
+    "multiProposalStatusPending": "În așteptare",
+    "multiProposalStatusApproved": "Aprobată",
+    "multiProposalStatusRejected": "Respinsă",
+    "multiProposalStatusExpired": "Expirată",
+    "privacyShieldAttachmentsNote": "Bonurile atașate sunt criptate și stocate local; imaginea este trimisă către AI doar când consimțământul OCR este activ și modul strict local este oprit.",
+    "privacyShieldRevokeDetail": "Dezactivarea AI revocă imediat toate consimțămintele AI (chat, OCR, categorii și PDF). Cheia API poate fi ștearsă separat din Setări AI.",
+    "privacyShieldMaskNote": "Ascunderea sumelor protejează ecranul. Nu modifică consimțămintele AI.",
+    "partialProposalFailure": "Propuneri salvate: {{saved}} · {{failed}} nu au putut fi pregătite. Verifică detaliile lipsă sau încearcă din nou.",
+    "allProposalsFailed": "Nu au putut fi pregătite propunerile ({{failed}}) — nu s-a salvat nicio modificare."
+  },
+  "tresoProposal": {
+    "affectedCount": "Se potrivește cu {{count}} tranzacții vizibile în acest domeniu",
+    "approveAction": "Aprobă",
+    "editAction": "Editează",
+    "rejectAction": "Respinge",
+    "approvedTitle": "Aprobat și aplicat — date actualizate",
+    "rejectedTitle": "Respins fără modificări",
+    "editingHintBanner": "Precompletat din sugestia Treso. Salvarea înlocuiește propunerea în așteptare.",
+    "categoryLabel": "Categorie"
+  },
+  "tresoAction": {
+    "deterministicImpactLabel": "Exact change preview",
+    "cautionBanner": "High-impact action — verify amounts, accounts, and scope carefully before confirming.",
+    "confirmAction": "Confirm",
+    "reviewInApp": "Open view",
+    "conflictBanner": "This record was modified elsewhere while you were reviewing it. Refresh to load the latest version before trying again.",
+    "cooldownBanner": "Free quotes were refreshed recently. Wait {{seconds}} seconds and try again.",
+    "diffField": "Field",
+    "diffBefore": "Before",
+    "diffAfter": "After",
+    "pickAccount": "Select account",
+    "transactionKindLabel": "Entry type",
+    "fromAccountLabel": "From account",
+    "toAccountLabel": "To account",
+    "counterAmountLabel": "Destination amount",
+    "refreshHint": "Refreshes free NBP/ECB exchange rates, NBP gold price, and local Polish retail bond valuations.",
+    "refreshSummary": "Updated {{fx}} FX rates and {{bonds}} bond series.",
+    "txKinds": {
+      "expense": "Expense",
+      "income": "Income",
+      "transfer": "Transfer"
+    },
+    "receipt": {
+      "thumbnailAlt": "Staged receipt preview",
+      "ocrBadgeActive": "OCR extracted",
+      "ocrBadgeLocal": "Local staging",
+      "ocrFallbackNotice": "Automatic reading was unavailable — enter the amount manually or link this file to an existing bank transaction.",
+      "commitModeLabel": "How to save this receipt",
+      "modes": {
+        "create_transaction": "Expense + Archive",
+        "link_existing": "Link to transaction",
+        "archive_only": "Archive only"
+      },
+      "linkTransactionLabel": "Matching transaction",
+      "linkTransactionPlaceholder": "Choose a transaction to link",
+      "noCandidatesHint": "No recent unlinked transactions found in this scope — create a new expense or archive only.",
+      "docTypeLabel": "Document type",
+      "docTypes": {
+        "receipt": "Receipt",
+        "invoice": "Invoice",
+        "bill": "Bill"
+      },
+      "warrantyMonthsLabel": "Warranty (months)",
+      "warrantyPlaceholder": "e.g. 24"
+    },
+    "validation": {
+      "accountRequired": "Select an account matching the chosen scope.",
+      "counterAccountRequired": "Select a different destination account in the same scope.",
+      "amountRequired": "Enter a valid positive amount.",
+      "counterAmountRequired": "Enter a valid positive destination amount.",
+      "dateRequired": "Select a valid date.",
+      "categoryRequired": "Select a category matching the chosen scope.",
+      "patternRequired": "Enter a matching pattern.",
+      "nameRequired": "Enter a name.",
+      "linkTransactionRequired": "Choose a transaction to link this receipt to.",
+      "warrantyInvalid": "Enter a warranty duration between 0 and 240 months.",
+      "moduleRequired": "Keep at least one module to enable or disable.",
+      "splitAmountInvalid": "Suma abonamentului este incompatibilă cu împărțirea costurilor configurată."
+    },
+    "errors": {
+      "scopeMismatch": "Selected account or category does not match the chosen scope. Pick a matching item and confirm again."
+    },
+    "modifiedBadge": "Modificat înainte de aprobare",
+    "fieldModifiedTag": "editat",
+    "invalidDraftSummary": "Corectează câmpurile evidențiate pentru a recalcula impactul exact și a confirma.",
+    "applyingBanner": "Operațiunea se aplică. Dacă conexiunea s-a întrerupt, reîmprospătați statusul.",
+    "applyingRefreshAction": "Actualizează statusul",
+    "fields": {
+      "name": "Name",
+      "kind": "Type",
+      "currency": "Currency",
+      "openingBalance": "Opening balance",
+      "color": "Color",
+      "cadence": "Cadence",
+      "nextDueOn": "Next due date",
+      "status": "Status",
+      "paymentMethod": "Payment method",
+      "noneSelected": "None",
+      "provider": "Provider",
+      "decision": "Decision",
+      "endsOn": "End date",
+      "renewalAmount": "Renewal amount",
+      "noticePeriod": "Notice period",
+      "noticeUnit": "Unit",
+      "autoRenew": "Auto-renew",
+      "budget": "Budget",
+      "party": "Person / counterparty",
+      "dueOn": "Due date",
+      "label": "Label",
+      "includeReceipt": "Include attached receipt",
+      "price": "Unit price",
+      "valuationDay": "Valuation date",
+      "quantityAtoms": "Quantity (base units)",
+      "costBasis": "Acquisition cost",
+      "form": "Form",
+      "units": "Units",
+      "weight": "Gross weight",
+      "weightUnit": "Weight unit",
+      "series": "Bond series",
+      "portfolio": "Portfolio",
+      "postCashMovement": "Post settlement cash movement",
+      "asset": "Asset",
+      "netAmount": "Net amount",
+      "vatAmount": "VAT amount",
+      "costCenter": "Cost center",
+      "period": "Period",
+      "rollover": "Carry over unused balance",
+      "fundingMode": "Funding mode",
+      "ruleEnabled": "Rule active",
+      "enableModules": "Modules to enable",
+      "disableModules": "Modules to disable",
+      "autoAddedParents": "Also enables required: {{modules}}",
+      "subscriptionSplitTitle": "Împărțire recurentă a costurilor",
+      "dueOffsetBadge": "Scadență +{{days}} z",
+      "autoAccrueOn": "Înregistrare automată",
+      "autoAccrueOff": "Înregistrare manuală",
+      "splitDisabled": "Împărțire dezactivată",
+      "ownShareBadge": "Partea ta: {{amount}}",
+      "shareToHousehold": "Publică și în decontările comune ale gospodăriei",
+      "shareToHouseholdWarning": "Avertisment: confirmarea va publica această tranzacție privată în registrul comun al gospodăriei, vizibil tuturor membrilor.",
+      "shareLabelPlaceholder": "Etichetă opțională pentru decontarea comună",
+      "forcePostNew": "Forțează înregistrarea ca tranzacție nouă (omite potrivirea)",
+      "matchTransactionDisclosure": "Se va lega la o tranzacție existentă potrivită în loc să creeze una nouă.",
+      "unlinkTransaction": "Elimină legătura"
+    },
+    "archiveActions": {
+      "archive": "Archive account",
+      "restore": "Restore account"
+    },
+    "accountKinds": {
+      "checking": "Checking",
+      "savings": "Savings",
+      "cash": "Cash",
+      "credit": "Credit card",
+      "payment": "Payment wallet",
+      "subaccount": "Sub-account"
+    },
+    "cadences": {
+      "weekly": "Weekly",
+      "monthly": "Monthly",
+      "quarterly": "Quarterly",
+      "yearly": "Yearly",
+      "custom": "Custom"
+    },
+    "subscriptionStatuses": {
+      "active": "Active",
+      "paused": "Paused",
+      "cancelled": "Cancelled"
+    },
+    "contractKinds": {
+      "life_insurance": "Life insurance",
+      "home_insurance": "Home insurance",
+      "auto_insurance": "Auto insurance",
+      "telecom": "Internet & telecom",
+      "utilities": "Utilities",
+      "lease": "Lease / rental",
+      "loyalty": "Membership",
+      "other": "Other"
+    },
+    "contractDecisions": {
+      "undecided": "Undecided",
+      "keep": "Keep",
+      "cancel": "Cancel",
+      "renewed": "Renewed"
+    },
+    "noticeUnits": {
+      "days": "Days",
+      "months": "Months",
+      "manual": "Manual date"
+    },
+    "projectStatuses": {
+      "planned": "Planned",
+      "active": "Active",
+      "completed": "Completed"
+    },
+    "loanKinds": {
+      "expense": "Shared expense",
+      "lent": "Lent",
+      "borrowed": "Borrowed"
+    },
+    "inboxActions": {
+      "book": "Book to ledger",
+      "dismiss": "Dismiss without booking"
+    },
+    "inboxDismissNote": "Marks the inbox notification dismissed with zero ledger entries.",
+    "metalForms": {
+      "coin": "Coin",
+      "bar": "Bar",
+      "other": "Other"
+    },
+    "propertyKinds": {
+      "real_estate": "Real estate",
+      "vehicle": "Vehicle"
+    },
+    "assetCostKinds": {
+      "fuel": "Fuel",
+      "charging": "EV charging",
+      "insurance": "Insurance",
+      "service": "Service",
+      "tires": "Tires",
+      "parking_tolls": "Parking & tolls",
+      "inspection": "Inspection",
+      "wash_other": "Wash & other",
+      "financing_fee": "Financing fee",
+      "utilities": "Utilities",
+      "admin_hoa": "HOA / admin",
+      "property_tax": "Property tax",
+      "maintenance": "Maintenance",
+      "renovation": "Renovation",
+      "capex": "Capital expenditure",
+      "other": "Other"
+    },
+    "goalFundingModes": {
+      "envelope": "Virtual envelope",
+      "dedicated_account": "Dedicated account"
+    },
+    "visibility": {
+      "private": "Privat",
+      "shared": "Comun"
+    }
+  },
+  "tresoWorkbench": {
+    "tabWorkbench": "Actions",
+    "commandPlaceholder": "48.20 Coffee · +5000 salary · spending…",
+    "commandSubmit": "Run local command",
+    "attachReceipt": "Attach receipt or PDF",
+    "scopeToggleLabel": "Switch scope between Mine and Ours",
+    "noAiToggle": "Doar local (fără AI)",
+    "stagingReceiptStatus": "Encrypting and preparing receipt…",
+    "receiptsDisabledNotice": "The Receipts & invoices module is turned off for this workspace. Enable it in Workspace setup to attach and archive receipts.",
+    "quickActionsHeading": "Quick actions & instant reports",
+    "zeroLlmBadge": "Mod local (fără AI)",
+    "localDraftRationale": "Prepared locally in Mode A — review fields and confirm to save.",
+    "transferTemplate": "transfer 100 ",
+    "defaultGoalName": "Savings goal",
+    "quickActions": {
+      "new_expense": "+ Expense",
+      "new_income": "+ Income",
+      "new_transfer": "+ Transfer",
+      "attach_receipt": "Receipt / PDF",
+      "new_budget": "+ Budget",
+      "new_goal": "+ Goal",
+      "refresh_free_quotes": "Refresh free quotes",
+      "report_spending": "Spending",
+      "report_budgets": "Budgets",
+      "report_forecast": "Forecast"
+    },
+    "reports": {
+      "get_spending_breakdown": "Spending summary",
+      "get_budget_status": "Budget progress",
+      "run_cashflow_forecast": "Cashflow forecast",
+      "get_subscriptions_by_card": "Recurring subscriptions",
+      "get_data_health": "Data health",
+      "generic": "Instant report"
+    },
+    "reportLabels": {
+      "expenses": "Expenses",
+      "income": "Income",
+      "net": "Net",
+      "noBudgets": "No active budgets in this view yet.",
+      "closingBalance": "Projected closing",
+      "lowestBalance": "Lowest point",
+      "forecastNegativeWarning": "Projected balance dips below zero during this horizon.",
+      "readySummary": "Report calculated locally from your ledger.",
+      "uncategorizedCategory": "Fără categorie"
+    },
+    "ambiguous": {
+      "defaultHint": "I could not match that phrase locally. Pick one of the quick actions below or connect optional AI for natural language.",
+      "accountNotFound": "No matching active account found in this currency and scope. Create an account or pick a quick action below.",
+      "transferAccountsNotFound": "Could not match two accounts in the same scope for this transfer. Try the transfer quick action below.",
+      "crossCurrencyTransfer": "Cross-currency transfers need the destination amount — open the transfer card below to fill both currencies.",
+      "categoryNotFound": "Could not match that category in this scope. Pick a quick action below.",
+      "ambiguousAccount": "Mai mult de un cont se potrivește în acest domeniu. Introdu un nume mai precis sau alege manual.",
+      "ambiguousTransferAccounts": "Mai mult de o pereche de conturi se potrivește transferului. Introdu nume mai precise.",
+      "ambiguousCategory": "Mai mult de o categorie se potrivește în acest domeniu. Introdu un nume mai precis."
+    },
+    "errors": {
+      "fileTooLarge": "File exceeds the 20 MB limit. Choose a smaller image or PDF.",
+      "unsupportedFile": "Unsupported file format. Attach a JPEG, PNG, WebP image, or PDF document.",
+      "generic": "Could not complete this local action. Please check your input and try again."
+    },
+    "targetVisibilityToggle": "Noile înregistrări se salvează ca: {{scope}} (clic pentru schimbare)",
+    "targetVisibilityReadonly": "Noile înregistrări se salvează ca: {{scope}}",
+    "localOnlyReceiptBadge": "Doar local (0 AI OCR)",
+    "scopeMissing": {
+      "noAccountInScope": "Nu există niciun cont activ în domeniul selectat ({{scope}}). Domeniul nu se schimbă automat.",
+      "noTransferAccountsInScope": "Ai nevoie de cel puțin 2 conturi active în domeniul {{scope}} pentru a pregăti un transfer.",
+      "noCategoryInScope": "Nu există nicio categorie activă de cheltuieli în domeniul selectat ({{scope}}). Domeniul nu se schimbă automat.",
+      "switchScopeCta": "Comută la domeniul: {{scope}}",
+      "openAccountsCta": "Adaugă cont",
+      "openRulesCta": "Adaugă categorie"
+    },
+    "quickForm": {
+      "title_new_expense": "Cheltuială nouă",
+      "title_new_income": "Venit nou",
+      "title_new_transfer": "Transfer nou",
+      "title_new_budget": "Buget nou",
+      "title_new_goal": "Obiectiv nou de economii",
+      "hint": "Introdu suma reală — propunerea se creează abia după ce apeși „Pregătește propunerea”.",
+      "amountLabel": "Sumă ({{currency}})",
+      "amountPlaceholder": "ex. 45,50",
+      "counterAmountLabel": "Sumă destinație ({{currency}})",
+      "limitLabel": "Limită lunară ({{currency}})",
+      "targetLabel": "Sumă țintă ({{currency}})",
+      "accountLabel": "Cont",
+      "fromAccountLabel": "Din contul",
+      "toAccountLabel": "În contul",
+      "categoryLabel": "Categorie",
+      "payeeLabel": "Beneficiar sau notă (opțional)",
+      "payeePlaceholder": "ex. Supermarket, cafea, chirie",
+      "goalNameLabel": "Numele obiectivului",
+      "goalNamePlaceholder": "ex. Fond de urgență",
+      "dateLabel": "Dată",
+      "submitAction": "Pregătește propunerea",
+      "cancelAction": "Anulează",
+      "privacyBlockedHint": "Afișează formularul pentru a introduce sume în Modul Confidențial."
+    },
+    "securityScreenHelpHint": "Sunteți pe un ecran de securitate — ghidul local are prioritate aici.",
+    "commandPlaceholderMasked": "Scrie o comandă (ex. cheltuială, buget, raport)…",
+    "showQuickActions": "Arată acțiunile",
+    "hideQuickActions": "Ascunde acțiunile",
+    "receiptsDisabledMemberNotice": "The Receipts & invoices module is turned off for this workspace. Ask a workspace owner to enable it in Workspace setup.",
+    "enableReceiptsQuickProposal": "Prepare proposal to enable Receipts",
+    "enableReceiptsProposalTitle": "Enable Receipts & invoices module",
+    "enableReceiptsProposalRationale": "Owner requested enabling the Receipts & invoices module to attach and archive receipts in Treso.",
+    "enableReceiptsProposalChatMessage": "I prepared a workspace module proposal below. Confirm it to enable Receipts & invoices."
+  },
+  "tresoPrivacy": {
+    "maskedNotice": "Modul Confidențialitate ascunde sumele pe acest ecran.",
+    "revealAction": "Afișează sumele",
+    "hideAction": "Ascunde din nou",
+    "confirmBlockedHint": "Afișează sumele din acest card pentru a verifica și confirma operațiunea.",
+    "receiptThumbnailHidden": "Previzualizarea documentului este ascunsă în Modul Confidențialitate",
+    "chatMaskedPlaceholder": "Mesaj ascuns în Modul Confidențialitate",
+    "chatRevealAction": "Afișează chatul",
+    "chatHideAction": "Ascunde chatul",
+    "attachmentHidden": "Atașament ascuns",
+    "amountPlaceholderNeutral": "Introdu suma"
+  },
+  "tresoGuide": {
+    "stripHeading": "Ghid pentru acest ecran",
+    "openTopic": "Deschide ghidul",
+    "collapseStrip": "Restrânge bara de ghid",
+    "expandStrip": "Arată ghidul pentru acest ecran",
+    "focusedTopicBadge": "Subiect selectat",
+    "howItWorksButton": "Cum funcționează?",
+    "interactiveBadge": "Ghid pas cu pas",
+    "loopbackCallbackWarning": "Această adresă indică mediul local (localhost/127.0.0.1). În producție folosește URL-ul HTTPS public al instanței tale Tresorium.",
+    "copyFailedManualHint": "Copierea automată a fost blocată — selectează textul de mai sus și copiază-l manual (Ctrl/Cmd+C).",
+    "copyTemplateLabel": "Șablon de copiat",
+    "copyButton": "Copiază",
+    "stepsHeadingCount": "{{count}} pași de configurare",
+    "variantsHeading": "Alege varianta",
+    "statusMeaningsHeading": "Semnificația stărilor",
+    "sectionActiveSignals": "Recomandări active acum",
+    "sectionForScreen": "Pentru acest ecran",
+    "sectionInteractiveGuides": "Ghiduri pas cu pas",
+    "sectionRelated": "Conexe",
+    "sectionGeneral": "Generale",
+    "openInteractiveGuide": "Deschide ghidul",
+    "hiddenTipsHeading": "Sfaturi ascunse ({{count}})",
+    "restoreSingleTip": "Restabilește",
+    "restoreScreenTips": "Restabilește pentru acest ecran",
+    "dragHandleLabel": "Extinde sau restrânge panoul Treso",
+    "moduleDisabledTitle": "Acest modul este dezactivat",
+    "moduleDisabledBody": "Dezactivarea unui modul opțional ascunde pagina fără a șterge date. Îl puteți reactiva oricând din Configurare.",
+    "readOnlyFallbackNote": "Rolul dvs. este Vizualizator (doar citire). Ghidul afișează sfaturi sigure fără acțiuni de scriere."
+  }
+}

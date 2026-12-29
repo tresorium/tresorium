@@ -1,0 +1,77 @@
+{
+  "country": "PL",
+  "schemaVersion": "1.0.0",
+  "verifiedAt": "2026-12-15",
+  "datasets": {
+    "cpi": {
+      "file": "cpi.csv",
+      "seriesKind": "cpi_yoy",
+      "source": "gus:cpi",
+      "sha256": "696d3b5d1f908eb57ae3e394d437120befca5015bab6c59a24f0f61e8446702c",
+      "schemaVersion": "1.0.0",
+      "verifiedAt": "2026-12-15",
+      "officialPageUrl": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/",
+      "sourceUrl": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultstronaopisowa/4741/1/1/miesieczne_wskazniki_cen_towarow_i_uslug_konsumpcyjnych_od_1982_roku__3.csv",
+      "allowedHosts": ["stat.gov.pl", "*.stat.gov.pl"],
+      "confirmedHeaderContract": {
+        "repoHeaders": [
+          "period",
+          "index_base_100",
+          "yoy_bps",
+          "published_at",
+          "effective_from",
+          "revision",
+          "source",
+          "komunikat_url"
+        ],
+        "repoDelimiter": ";",
+        "repoEncoding": "utf-8",
+        "upstreamHeaders": [
+          "Nazwa zmiennej",
+          "Jednostka terytorialna",
+          "Sposób prezentacji",
+          "Rok",
+          "Miesiąc",
+          "Wartość"
+        ],
+        "upstreamDelimiter": ";",
+        "upstreamEncoding": "windows-1250",
+        "upstreamTerritory": "Polska",
+        "upstreamPresentation": "Analogiczny miesiąc poprzedniego roku = 100"
+      }
+    },
+    "reference": {
+      "file": "reference.csv",
+      "seriesKind": "nbp_ref_rate",
+      "source": "nbp:ref",
+      "sha256": "1db1f49ffac036c1f91e50b4f8ab32d7784ebafcf8efda3bd4174af420bc0711",
+      "schemaVersion": "1.0.0",
+      "verifiedAt": "2026-12-15",
+      "officialPageUrl": "https://nbp.pl/polityka-pieniezna/decyzje-rpp/podstawowe-stopy-procentowe-nbp/",
+      "sourceUrl": "https://static.nbp.pl/dane/stopy/stopy_procentowe.xml",
+      "archiveUrl": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml",
+      "allowedHosts": ["static.nbp.pl"],
+      "confirmedHeaderContract": {
+        "repoHeaders": [
+          "effective_from",
+          "published_at",
+          "rate_pct",
+          "rate_bps",
+          "decision_ref",
+          "source",
+          "revision"
+        ],
+        "repoDelimiter": ",",
+        "repoEncoding": "utf-8",
+        "upstreamRootTag": "stopy_procentowe",
+        "upstreamRootPublishedAttr": "data_publikacji",
+        "upstreamTableTag": "tabela",
+        "upstreamTableId": "stoproc",
+        "upstreamPositionTag": "pozycja",
+        "upstreamPositionId": "ref",
+        "upstreamRateAttr": "oprocentowanie",
+        "upstreamEffectiveFromAttr": "obowiazuje_od"
+      }
+    }
+  }
+}

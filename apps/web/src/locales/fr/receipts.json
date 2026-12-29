@@ -1,0 +1,320 @@
+{
+  "capture": {
+    "title": "Capture photo et ingestion sûre",
+    "subtitle": "Photographiez un reçu ou téléversez un JPEG, PNG, WebP ou PDF (20 Mio max). Les images sont réorientées automatiquement et réencodées en WebP sans métadonnées EXIF, GPS ni appareil photo.",
+    "badgeExifStrip": "EXIF & GPS supprimés",
+    "badgeMaxSize": "20 Mio max · 30 MP",
+    "disabledTitle": "Module Reçus et factures désactivé",
+    "disabledDescription": "Activez le module Reçus et factures dans Configuration pour capturer ou téléverser des reçus et factures.",
+    "enableModuleAction": "Ouvrir la configuration",
+    "privacyWarning": {
+      "title": "Vérifiez les données sensibles avant envoi (sans OCR ni IA automatique)",
+      "body": "Sans OCR, Tresorium ne peut garantir la détection de numéros de carte (PAN), CVV/CVC ou autres textes sensibles dans les pixels d'image ou PDF scannés. Masquez les zones sensibles ci-dessous ou écartez le fichier avant téléversement.",
+      "noAutoAi": "L'IA n'est jamais activée automatiquement pour analyser ou inspecter des documents sans votre consentement explicite."
+    },
+    "stage": {
+      "title": "Capturer ou choisir un fichier",
+      "description": "Image fixe JPEG, PNG, WebP ou pièce jointe PDF non fiable. Les fichiers SVG, WebP/APNG animés et extensions falsifiées sont bloqués.",
+      "emptyTitle": "Aucun fichier sélectionné",
+      "emptyHint": "Utilisez votre appareil photo ou choisissez un fichier JPEG, PNG, WebP ou PDF jusqu'à 20 Mio. Tracez des rectangles noirs sur les zones sensibles avant envoi.",
+      "ephemeralMemoryNote": "Les aperçus restent strictement en RAM éphémère et sont effacés immédiatement lors de la suppression, l'envoi, la fermeture, le changement d'espace, la déconnexion ou la mise hors ligne."
+    },
+    "actions": {
+      "takePhoto": "Prendre une photo",
+      "chooseFile": "Choisir un fichier",
+      "discard": "Écarter le fichier",
+      "verifyAndUpload": "Assainir et vérifier",
+      "verifying": "Assainissement…",
+      "verifyAndUploadPrivate": "Enregistrer en Privé",
+      "verifyAndUploadShared": "Enregistrer en Partagé"
+    },
+    "redaction": {
+      "hint": "Glissez sur l'image ci-dessous pour masquer définitivement numéros de carte, adresses ou données personnelles avec des blocs noirs avant l'envoi.",
+      "canvasAria": "Zone de masquage d'image avant envoi",
+      "countBadge": "{{count}} masquage(s)",
+      "undo": "Annuler",
+      "clear": "Effacer"
+    },
+    "pdf": {
+      "untrustedNotice": "Pièce jointe non fiable en téléchargement uniquement : Tresorium n'affiche jamais de PDF en ligne, n'exécute jamais de scripts PDF et ne les analyse jamais comme relevés bancaires. Écartez le fichier s'il contient des numéros de carte sensibles."
+    },
+    "metadata": {
+      "title": "Détails du document",
+      "description": "Choisissez le type de document et d'éventuelles métadonnées de facture. Les secrets bancaires de carte sont strictement bloqués.",
+      "docTypeLabel": "Type de document",
+      "scopeLabel": "Périmètre",
+      "notesLabel": "Notes (optionnel)",
+      "notesPlaceholder": "Courte description (ne saisissez jamais un numéro complet de carte ni CVV)"
+    },
+    "docTypes": {
+      "receipt": "Reçu (foyer)",
+      "invoice": "Facture (B2B / VAT)",
+      "bill": "Facture / Énergie"
+    },
+    "scopes": {
+      "shared": "Partagé (foyer)",
+      "private": "Privé (moi)",
+      "privateHint": "Visible uniquement par vous",
+      "sharedHint": "Visible par le foyer"
+    },
+    "b2b": {
+      "heading": "Champs B2B / VAT optionnels",
+      "hint": "Stockés dans des colonnes facultatives ; laissés vides pour les reçus du foyer.",
+      "taxIdLabel": "ID fiscal contrepartie (NIP / VAT)",
+      "taxIdPlaceholder": "ex. PL5261040828",
+      "netLabel": "Montant HT ({{currency}})",
+      "vatLabel": "Montant VAT ({{currency}})",
+      "vatRateLabel": "Taux VAT (%)"
+    },
+    "result": {
+      "title": "Document assaini et vérifié",
+      "mime": "MIME final",
+      "size": "Taille assainie",
+      "dimensions": "Dimensions orientées",
+      "exif": "Métadonnées",
+      "exifStrippedYes": "EXIF / GPS / ICC supprimés",
+      "pdfUntrusted": "PDF non fiable (téléchargement seul)",
+      "sha256": "SHA-256",
+      "memoryCleared": "L'aperçu original et le tampon mémoire ont été effacés du navigateur.",
+      "openDetails": "Ouvrir la fiche du reçu"
+    },
+    "errors": {
+      "noFile": "Sélectionnez ou capturez d'abord un fichier.",
+      "empty": "Le fichier sélectionné est vide.",
+      "tooLarge": "Le fichier dépasse la limite maximale de 20 Mio.",
+      "unsupportedType": "Type de fichier non pris en charge. Seuls JPEG, PNG, WebP fixes et PDF sont autorisés (SVG et GIF bloqués).",
+      "spoofedType": "L'extension ou le type MIME ne correspond pas à la signature binaire réelle du fichier.",
+      "animatedNotAllowed": "Les images PNG animées (APNG) et WebP animées sont interdites. Envoyez une image fixe.",
+      "pixelLimitExceeded": "L'image dépasse la limite de sécurité de 30 mégapixels (30 MP).",
+      "decodeTimeout": "Le décodage de l'image a dépassé le délai de sécurité.",
+      "decodeFailed": "L'image n'a pas pu être décodée en sécurité et pourrait être corrompue.",
+      "invalidPdf": "Le fichier PDF semble malformé ou tronqué.",
+      "cardSecretForbidden": "Les numéros complets de carte (PAN), CVV/CVC et PIN sont strictement interdits dans les noms de fichiers, identifiants fiscaux et notes.",
+      "invalidB2bAmount": "Saisissez un montant monétaire valide conforme à la précision de la devise.",
+      "invalidVatRate": "Saisissez un taux VAT valide entre 0 et 100 % (jusqu'à 2 décimales).",
+      "moduleDisabled": "Activez d'abord le module Reçus et factures dans Configuration.",
+      "forbidden": "Votre rôle ou jeton ne permet pas de téléverser des reçus (droit write:receipts requis).",
+      "generic": "La vérification du document a échoué. Veuillez réessayer."
+    },
+    "privacyShortNote": "Traité localement sur votre serveur ; les métadonnées EXIF/GPS sont supprimées."
+  },
+  "receipt": {
+    "untitled": "Document sans titre",
+    "subtitle": "Rapprochez ce reçu ou cette facture de transactions comptabilisées, ajustez les liens N:M et ventilez les lignes par catégorie sans redébiter vos soldes.",
+    "backToCapture": "Retour à la capture",
+    "readOnlyBadge": "Lecture seule",
+    "moduleDisabledReadonly": "Le module Reçus et factures est actuellement désactivé. Vous pouvez consulter et télécharger les documents existants, mais l'édition est verrouillée.",
+    "errorTitle": "Impossible de charger le document",
+    "errorDescription": "Ce document a peut-être été supprimé ou appartient à un périmètre inaccessible.",
+    "actions": {
+      "download": "Télécharger le fichier vérifié",
+      "downloading": "Vérification et téléchargement…",
+      "saveMetadata": "Enregistrer métadonnées",
+      "runAiOcr": "Lancer brouillon OCR IA",
+      "runningAiOcr": "Création du brouillon IA…",
+      "viewSuggestions": "Suggestions IA",
+      "openAiSettings": "Ouvrir IA & consentement"
+    },
+    "metadata": {
+      "title": "Métadonnées et garanties",
+      "description": "Modifiez commerçant, date, total, garanties et notes. L'index de recherche plein texte se met à jour dès l'enregistrement.",
+      "vendorLabel": "Commerçant / Fournisseur",
+      "vendorPlaceholder": "ex. Supermarché, Magasin électronique",
+      "dateLabel": "Date du document",
+      "totalLabel": "Total du document",
+      "currencyLabel": "Devise",
+      "warrantyHeading": "Dates de garantie commerciale et légale",
+      "warrantyUntilLabel": "Garantie fabricant jusqu'au",
+      "statutoryWarrantyLabel": "Garantie légale jusqu'au"
+    },
+    "matching": {
+      "title": "Rapprochement et liens transactions",
+      "description": "Les candidates correspondent au montant exact et à la devise, classées par proximité de date. Rien n'est lié sans votre confirmation explicite.",
+      "suggestionsHeading": "Correspondances classées",
+      "noAutoLinkBadge": "Zéro liaison auto",
+      "noCandidates": "Aucune transaction comptabilisée correspondante trouvée à ±7 jours pour ce montant et cette devise.",
+      "unnamedTx": "Transaction sans titre",
+      "sameDay": "Même jour",
+      "dayDistance": "±{{days}} j",
+      "remainingHint": "Non affecté : {{amount}}",
+      "confirmLink": "Confirmer le lien",
+      "linkedBadge": "Lié",
+      "createNewTx": "Nouvelle transaction"
+    },
+    "createTx": {
+      "title": "Créer et lier une nouvelle dépense",
+      "expenseAmountLabel": "Montant de la dépense",
+      "submit": "Comptabiliser et lier"
+    },
+    "links": {
+      "heading": "Transactions liées (affectation N:M)",
+      "allocatedTotal": "Affecté : {{amount}}",
+      "empty": "Aucune transaction liée pour le moment. Confirmez une suggestion, choisissez une transaction existante ou créez-en une nouvelle.",
+      "allocatedLabel": "Montant affecté",
+      "remove": "Retirer le lien",
+      "addExistingLabel": "Choisir une transaction du même périmètre",
+      "addExistingPlaceholder": "Sélectionner une transaction à lier…",
+      "addButton": "Ajouter le lien",
+      "saveAtomic": "Enregistrer les liens atomiquement",
+      "noRedebitNote": "Modifier ou remplacer les liens s'exécute dans une transaction atomique unique et ne modifie jamais les soldes de comptes."
+    },
+    "items": {
+      "title": "Lignes manuelles de reçu et ventilations",
+      "description": "Saisissez articles, remises et catégories manuellement. La somme nette complète est strictement validée avant d'appliquer les ventilations à la transaction liée.",
+      "netSumBadge": "Net articles : {{amount}}",
+      "balancedBadge": "Correspondance exacte",
+      "mismatchBadge": "Écart : {{delta}}",
+      "empty": "Aucune ligne pour le moment. Ajoutez des articles ci-dessous pour détailler vos achats, remises et ventilations par catégorie.",
+      "colLabel": "Article",
+      "labelPlaceholder": "ex. Pain bio",
+      "colQty": "Qté",
+      "colGross": "Brut",
+      "colDiscount": "Remise",
+      "notesPlaceholder": "Note article optionnelle",
+      "removeRow": "Supprimer la ligne",
+      "addRow": "Ajouter une ligne",
+      "saveItems": "Enregistrer les lignes",
+      "applySplits": "Appliquer en ventilation de transaction",
+      "splitInvariantNote": "Appliquer les lignes met à jour la ventilation par catégorie via M1-11 split() sans redébiter ni modifier les soldes des comptes.",
+      "moreFields": "Remise / actif / notes",
+      "hideMoreFields": "Masquer les champs"
+    },
+    "toasts": {
+      "metadataSaved": "Métadonnées du document et index de recherche enregistrés.",
+      "linksSaved": "Liens de transactions mis à jour atomiquement.",
+      "transactionCreated": "Nouvelle transaction comptabilisée et liée.",
+      "itemsSaved": "Lignes du reçu enregistrées.",
+      "splitsApplied": "{{count}} ligne(s) de ventilation appliquée(s) à la transaction liée.",
+      "aiDraftCreated": "Brouillon OCR IA créé — vérifiez-le et approuvez-le dans Suggestions IA avant tout enregistrement."
+    },
+    "errors": {
+      "itemsSumMismatch": "La somme des lignes ne correspond pas au total du document ou de la transaction liée (422).",
+      "itemsEmpty": "Ajoutez au moins une ligne avant d'appliquer les ventilations.",
+      "notLinked": "Liez ce document à une transaction comptabilisée avant d'appliquer les ventilations.",
+      "multipleLinks": "Ce document est lié à plusieurs transactions ; utilisez un lien complet 1:1 avant d'appliquer la ventilation des articles.",
+      "categoryRequired": "Attribuez une catégorie à chaque ligne de reçu avant d'appliquer les ventilations.",
+      "exceedsTransaction": "Les liens affectés dépasseraient le montant total de la transaction.",
+      "exceedsDocument": "Les liens affectés dépasseraient le montant total du document.",
+      "scopeMismatch": "Le document, le compte, la catégorie et la transaction doivent appartenir exactement au même périmètre.",
+      "currencyMismatch": "La devise du document doit correspondre à celle de la transaction ou du compte lié.",
+      "transferForbidden": "Les virements internes ne peuvent pas être liés à des reçus ou factures.",
+      "cardSecretForbidden": "Les numéros complets de carte (PAN), CVV/CVC et PIN sont strictement interdits.",
+      "moduleDisabled": "Activez Reçus et factures dans Configuration pour effectuer des modifications.",
+      "accountRequired": "Sélectionnez un compte actif dans le périmètre de ce document.",
+      "itemLabelRequired": "Chaque ligne de reçu doit avoir un libellé non vide.",
+      "invalidAmount": "Saisissez un montant décimal valide conforme à la précision de la devise.",
+      "downloadFailed": "Impossible de vérifier et télécharger le document chiffré.",
+      "forbidden": "Votre rôle dans l'espace ne permet pas de modifier les reçus.",
+      "aiConsentRequired": "L'OCR IA de reçu est désactivé. Activez d'abord le consentement OCR et un fournisseur dans IA & consentement.",
+      "aiLocalUnavailable": "Le moteur IA local opérateur est indisponible ou incompatible avec le format strict Responses OCR.",
+      "aiExtractionInvalid": "La réponse IA a échoué à la validation stricte du schéma ou de sécurité. Aucune modification n'a été enregistrée.",
+      "itemInBasketError": "Cet article de reçu est utilisé dans votre panier d'inflation personnelle. Retirez-le du panier avant de supprimer la ligne.",
+      "resourceInUse": "Cet article de reçu est actuellement utilisé et ne peut pas être supprimé.",
+      "generic": "L'opération a échoué. Vérifiez vos saisies et réessayez."
+    },
+    "unsavedBadge": "Modifications non enregistrées",
+    "backToArchive": "Retour aux Archives",
+    "tabs": {
+      "summary": "Résumé et liens",
+      "items": "Lignes ({{count}})",
+      "metadata": "Métadonnées et garantie"
+    },
+    "summaryKpi": {
+      "total": "Total du document",
+      "date": "Date d’émission",
+      "links": "Transactions liées",
+      "items": "Articles",
+      "unset": "Non défini",
+      "itemsSum": "Somme des articles :"
+    },
+    "dirtyNavDialog": {
+      "title": "Ignorer les modifications non enregistrées ?",
+      "description": "Vous avez des modifications non enregistrées sur ce document. Si vous quittez maintenant, elles seront perdues.",
+      "stay": "Rester sur la page",
+      "discard": "Ignorer et quitter"
+    }
+  },
+  "archive": {
+    "title": "Archives documentaires et garanties",
+    "subtitle": "Recherche plein texte sur commerçants visibles, lignes de reçus, notes et identifiants fiscaux. Les documents privés et compteurs ne sont jamais exposés entre membres.",
+    "readOnlyBadge": "Lecture seule",
+    "moduleDisabledReadonly": "Le module Reçus et factures est actuellement désactivé. Vous pouvez toujours rechercher, consulter et télécharger les documents existants, mais les actions sur les alertes sont verrouillées.",
+    "enableModuleAction": "Ouvrir la configuration",
+    "errorTitle": "Impossible de charger les archives",
+    "errorDescription": "Le serveur n'a pas renvoyé vos résultats d'archives. Réessayez.",
+    "actions": {
+      "captureNew": "Capturer ou téléverser",
+      "openDocument": "Ouvrir la fiche",
+      "download": "Télécharger"
+    },
+    "alerts": {
+      "title": "Rappels de garantie commerciale et légale",
+      "description": "Rappels automatiques à 30 et 7 jours avant échéance des garanties fabricant et légale. Chaque lien ouvre la fiche document autorisée.",
+      "checkNow": "Vérifier les garanties",
+      "showAcknowledged": "Afficher acquittées",
+      "hideAcknowledged": "Masquer acquittées",
+      "loading": "Chargement des alertes de garantie…",
+      "empty": "Aucun rappel de garantie actif à 30 ou 7 jours dans cette vue.",
+      "windowBadge": "Fenêtre {{days}} j",
+      "acknowledgedBadge": "Acquittée",
+      "acknowledge": "Acquitter",
+      "acknowledgedToast": "Rappel de garantie acquitté.",
+      "evaluatedToast": "Rappels de garantie actualisés ({{count}} nouveau(x)).",
+      "compactEmptyTitle": "Aucune alerte de garantie à venir",
+      "expandToggle": "Afficher les détails",
+      "collapseToggle": "Masquer"
+    },
+    "warranty": {
+      "kind": {
+        "warranty": "Garantie",
+        "statutory": "Garantie légale"
+      },
+      "today": "Expire aujourd'hui",
+      "inDays": "Dans {{count}} j",
+      "expiredDaysAgo": "Expirée il y a {{count}} j",
+      "warrantyDateBadge": "Garantie {{date}} ({{remaining}})",
+      "statutoryDateBadge": "Légale {{date}} ({{remaining}})"
+    },
+    "search": {
+      "title": "Rechercher dans les archives",
+      "description": "Recherchez par commerçant, ligne manuelle de reçu, note, nom de fichier et identifiant fiscal strictement dans votre périmètre actif.",
+      "label": "Rechercher des documents",
+      "placeholder": "Commerçant, article, note ou ID fiscal…",
+      "submit": "Rechercher",
+      "clear": "Effacer"
+    },
+    "filters": {
+      "docTypeLabel": "Type de document",
+      "docTypeAll": "Tous les types",
+      "warrantyLabel": "État de garantie",
+      "warrantyAll": "Tous les états",
+      "warrantyActive": "Active ({{count}})",
+      "warrantyExpiring30": "Expire sous 30 j ({{count}})",
+      "warrantyExpiring7": "Expire sous 7 j ({{count}})",
+      "warrantyExpired": "Expirée ({{count}})",
+      "fromLabel": "Date document du",
+      "toLabel": "Date document au",
+      "reset": "Réinitialiser filtres"
+    },
+    "results": {
+      "heading": "Documents ({{count}})",
+      "queryActive": "Correspondant à « {{query}} »",
+      "emptyTitle": "Aucun document dans cette vue",
+      "emptyDescription": "Capturez ou téléversez un reçu ou une facture pour constituer votre archive chiffrée interrogeable.",
+      "noMatchTitle": "Aucun document correspondant",
+      "noMatchDescription": "Ajustez vos mots-clés, le type de document, le filtre de garantie ou la plage de dates.",
+      "dateLabel": "Date : {{date}}",
+      "taxIdLabel": "ID fiscal : {{taxId}}",
+      "itemsCount": "{{count}} article(s)",
+      "activeAlertsBadge": "{{count}} alerte(s)",
+      "limitNotice": "Affichage des {{shown}} premiers documents sur {{total}}. Affinez la recherche ou les dates."
+    },
+    "errors": {
+      "invalidDateRange": "La date de fin doit être postérieure ou égale à la date de début.",
+      "moduleDisabled": "Activez Reçus et factures dans Configuration pour mettre à jour les alertes de garantie.",
+      "forbidden": "Votre rôle dans l'espace ne permet pas de mettre à jour les alertes de garantie.",
+      "downloadFailed": "Impossible de vérifier et télécharger le document chiffré.",
+      "generic": "L'opération d'archivage a échoué. Veuillez réessayer."
+    }
+  }
+}

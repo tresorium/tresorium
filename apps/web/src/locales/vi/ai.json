@@ -1,0 +1,978 @@
+{
+  "aiSettings": {
+    "title": "Truyền tải AI & chấp thuận tự chọn",
+    "subtitle": "AI được tắt theo mặc định. Kết nối khóa API của riêng bạn hoặc Ollama cục bộ trong 3 bước đơn giản, chọn tác vụ cho phép hoặc tắt tất cả chỉ với một cú nhấp.",
+    "errorTitle": "Không thể tải cài đặt AI",
+    "errorDescription": "Máy chủ không trả về cấu hình chấp thuận AI riêng tư của bạn. Vui lòng thử lại.",
+    "viewerReadOnlyBadge": "Người xem chỉ đọc",
+    "viewerReadOnlyNotice": "Vai trò không gian của bạn là chỉ đọc. Người xem có thể xem thông tin quyền riêng tư AI nhưng không thể bật truyền tải AI hay lưu API key.",
+    "status": {
+      "disabled": "Đã tắt · Không lưu lượng gửi ra",
+      "cloudByok": "Cloud BYOK đang bật",
+      "localOperator": "Động cơ cục bộ đang bật"
+    },
+    "disclosure": {
+      "recipientTitle": "Bên nhận dữ liệu / máy chủ",
+      "recipientNone": "Không có (AI đang tắt)",
+      "recipientRemoteHint": "Kết nối HTTPS trực tiếp được mã hóa chỉ tới nhà cung cấp này.",
+      "recipientLocalHint": "Do quản trị viên máy chủ cấu hình nghiêm ngặt. Khóa Cloud BYOK của bạn không bao giờ được gửi tới động cơ cục bộ.",
+      "recipientDisabledHint": "Không thực hiện tra cứu DNS hay gửi yêu cầu AI nào ra ngoài khi đang tắt.",
+      "transmissionTitle": "Phạm vi truyền dữ liệu",
+      "activePurposesCount": "Đã chọn {{count}} / 4 mục đích",
+      "transmissionZeroByDefault": "Không có dữ liệu nào rời khỏi Tresorium trừ khi cả chế độ truyền tải lẫn chấp thuận tác vụ cụ thể bên dưới đều được bật rõ ràng.",
+      "costTitle": "Chính sách chi phí nhà cung cấp",
+      "costCloudByok": "Cloud BYOK dùng API key của chính bạn và được nhà cung cấp AI bạn chọn tính phí trực tiếp theo đơn giá token của họ.",
+      "costLocalOperator": "Động cơ cục bộ chạy trên hạ tầng do quản trị viên máy chủ cấu hình, không phát sinh phí API nhà cung cấp đám mây.",
+      "previewDraftLabel": "Xem trước bản nháp (chưa lưu)",
+      "savedActiveLabel": "Cấu hình đang hoạt động đã lưu",
+      "currentlySavedSummary": "Đang lưu: {{status}} · máy chủ: {{host}} · đồng ý: {{count}}"
+    },
+    "consents": {
+      "heading": "Chấp thuận tự chọn theo từng mục đích",
+      "description": "Mọi mục đích mặc định đều tắt và chỉ áp dụng riêng cho tài khoản cá nhân của bạn. Chỉ bật những tác vụ bạn thực sự muốn.",
+      "lastUpdated": "Cập nhật tùy chọn chấp thuận lần cuối: {{date}}",
+      "receiptOcr": {
+        "title": "Bản nháp OCR hóa đơn & biên lai",
+        "scope": "Chỉ gửi tệp biên lai hoặc hóa đơn đã làm sạch bạn chọn để trích xuất bản nháp cửa hàng, ngày, tổng tiền và dòng mặt hàng cho bạn rà soát."
+      },
+      "categorySuggestions": {
+        "title": "Gợi ý danh mục",
+        "scope": "Chỉ gửi đối tác, tiêu đề, số tiền đã làm sạch và danh sách danh mục của bạn để gợi ý danh mục nháp. Số thẻ và thông tin đăng nhập không bao giờ được gửi."
+      },
+      "bankPdfPreview": {
+        "title": "Xem trước sao kê ngân hàng PDF",
+        "scope": "Gửi toàn bộ tệp sao kê PDF bạn đã chọn để tạo bản xem trước có thể chỉnh sửa trước khi nhập thủ công."
+      },
+      "assistant": {
+        "title": "Trợ lý AI tài chính",
+        "scope": "Chỉ gửi câu hỏi rõ ràng của bạn và các chỉ số tối thiểu trong phạm vi cần thiết để trả lời hoặc tạo đề xuất nháp có thời hạn TTL."
+      }
+    },
+    "provider": {
+      "heading": "Nhà cung cấp & kho khóa BYOK",
+      "description": "Chọn giữa không gửi AI ra ngoài, nhà cung cấp HTTPS BYOK của riêng bạn hoặc động cơ cục bộ do quản trị viên cấu hình.",
+      "modeLabel": "Chế độ truyền tải",
+      "modes": {
+        "disabled": "Đã tắt — không gửi lưu lượng AI ra ngoài",
+        "cloudByok": "Cloud BYOK — nhà cung cấp HTTPS & API key của riêng bạn",
+        "localOperatorAvailable": "Động cơ cục bộ ({{host}})",
+        "localOperatorUnavailable": "Động cơ cục bộ (chưa được quản trị viên máy chủ cấu hình)"
+      },
+      "localOperatorNotice": "Nguồn gốc động cơ AI cục bộ chỉ do quản trị viên máy chủ cấu hình (TRESORIUM_LOCAL_AI_ORIGIN) và người dùng cuối không thể tự cung cấp.",
+      "cloudProviderLabel": "Định dạng nhà cung cấp đám mây",
+      "cloudProviders": {
+        "openai": "OpenAI (https://api.openai.com/v1)",
+        "openaiCompatible": "Máy chủ HTTPS tương thích OpenAI"
+      },
+      "modelLabel": "Tên mô hình từ xa",
+      "modelPlaceholder": "VD: gpt-4.1-mini",
+      "baseUrlLabel": "URL cơ sở HTTPS từ xa",
+      "baseUrlHint": "Chỉ HTTPS, tên miền DNS công khai trên cổng 443, không địa chỉ IP thô, không thông tin đăng nhập trong URL và không chuyển hướng.",
+      "apiKeyLabel": "Khóa API của bạn",
+      "apiKeyStored": "Đã niêm phong khóa ({{hint}})",
+      "apiKeyNotSet": "Chưa lưu khóa",
+      "apiKeyPlaceholder": "Dán API key nhà cung cấp của bạn…",
+      "apiKeyReplacePlaceholder": "Nhập khóa mới để xoay vòng khóa đã niêm phong…",
+      "removeKey": "Xóa khóa",
+      "removingKey": "Đang xóa…",
+      "apiKeySecurityHint": "Khóa của bạn được mã hóa bằng AES-256-GCM dưới DEK phạm vi riêng, không bao giờ trả về trong phản hồi API hay bản xuất, và bị xóa khỏi bộ nhớ trình duyệt ngay sau khi lưu.",
+      "localConfiguredTitle": "Động cơ cục bộ sẵn sàng: {{host}}",
+      "localUnconfiguredTitle": "Động cơ cục bộ chưa được cấu hình",
+      "localNoCloudKeyHint": "Tresorium loại bỏ mọi tiêu đề Authorization đám mây khi gọi động cơ cục bộ.",
+      "localModelLabel": "Tên mô hình cục bộ",
+      "localModelPlaceholder": "VD: llama3.2-vision"
+    },
+    "actions": {
+      "save": "Lưu cài đặt AI",
+      "discardDraft": "Hủy bản nháp"
+    },
+    "revoke": {
+      "heading": "Thu hồi mọi chấp thuận AI",
+      "description": "Tắt ngay lập tức cả bốn mục đích AI và vô hiệu hóa truyền tải AI chỉ bằng một lần nhấn.",
+      "wipeKeyLabel": "Đồng thời xóa vĩnh viễn API key BYOK đã lưu của tôi",
+      "guarantee": "Có hiệu lực ngay lập tức — không có yêu cầu AI nào được phép gửi ra ngoài sau khi thu hồi.",
+      "button": "Thu hồi mọi chấp thuận AI",
+      "revoking": "Đang thu hồi…"
+    },
+    "notices": {
+      "saved": "Đã lưu cài đặt AI và tùy chọn chấp thuận riêng tư.",
+      "keyRemoved": "Đã xóa vĩnh viễn API key BYOK đã niêm phong.",
+      "consentRevoked": "Đã thu hồi mọi chấp thuận AI và tắt truyền tải AI."
+    },
+    "errors": {
+      "urlForbidden": "URL cơ sở từ xa phải là tên miền HTTPS công khai hợp lệ trên cổng 443, không chứa thông tin đăng nhập, IP thô hay địa chỉ cục bộ.",
+      "localUnconfigured": "Quản trị viên máy chủ chưa cấu hình động cơ AI cục bộ trên phiên bản này.",
+      "cardSecretForbidden": "Nghiêm cấm số thẻ (PAN), CVV/CVC hoặc mã PIN trong các trường cài đặt.",
+      "revisionConflict": "Cài đặt của bạn đã thay đổi ở thẻ khác. Hãy làm mới và thử lại.",
+      "forbidden": "Vai trò không gian của bạn không cho phép chỉnh sửa cài đặt AI.",
+      "keyTooShort": "API key BYOK phải dài ít nhất 8 ký tự.",
+      "generic": "Không thể cập nhật cài đặt AI. Vui lòng thử lại.",
+      "keyRotationRequired": "Chuyển sang nhà cung cấp hoặc máy chủ khác yêu cầu nhập khóa API mới trong cùng lần lưu.",
+      "capabilityUnsupported": "Nhà cung cấp hoặc định dạng kết nối hiện tại không hỗ trợ loại tài liệu này (như tệp sao kê ngân hàng PDF đầy đủ)."
+    },
+    "steps": {
+      "step1Title": "Bước 1 · Chọn nhà cung cấp AI",
+      "step1Desc": "Tresorium hoạt động 100% không cần AI. Chọn nhà cung cấp đám mây bằng khóa riêng, Ollama cục bộ hoặc giữ AI tắt.",
+      "step2Title": "Bước 2 · Khóa, mô hình & kết nối",
+      "step2Desc": "Nhập khóa API và chọn mô hình. Khóa được lưu an toàn và không bao giờ hiển thị lại.",
+      "step3Title": "Bước 3 · Chọn việc AI có thể hỗ trợ",
+      "step3Desc": "Mỗi tác vụ có sự đồng ý riêng. AI luôn tạo bản nháp để bạn xem trước khi lưu.",
+      "step2LocalTitle": "2. Trạng thái bộ máy cục bộ (không cần khóa đám mây)",
+      "step2LocalDesc": "Chế độ này dùng bộ vận hành cục bộ tự lưu trữ — không cần khóa API bên ngoài."
+    },
+    "cards": {
+      "disabledTitle": "Tắt AI",
+      "disabledDesc": "Không có yêu cầu ra ngoài. Tresorium hoạt động hoàn toàn không có AI.",
+      "anthropicTitle": "Anthropic Claude",
+      "anthropicDesc": "Phân tích tài chính mạnh mẽ, OCR hóa đơn và xem trước sao kê PDF đầy đủ.",
+      "openaiTitle": "OpenAI ChatGPT",
+      "openaiDesc": "Trợ lý nhanh, đọc hóa đơn và xem trước sao kê ngân hàng PDF.",
+      "geminiTitle": "Google Gemini",
+      "geminiDesc": "Mô hình nhanh, tiết kiệm với OCR hóa đơn và hỗ trợ PDF gốc.",
+      "openaiCompatibleTitle": "OpenRouter / máy chủ riêng",
+      "openaiCompatibleDesc": "Bất kỳ máy chủ HTTPS tương thích nào như OpenRouter, Groq hoặc Mistral.",
+      "localOperatorTitle": "Ollama cục bộ",
+      "localOperatorDesc": "Công cụ riêng tư do quản trị viên máy chủ cấu hình, không tốn phí token.",
+      "selectedBadge": "Đã chọn",
+      "pinnedHostBadge": "Địa chỉ chính thức: {{host}}",
+      "unavailableBadge": "Chưa cấu hình",
+      "pdfSupportedTag": "Hóa đơn + PDF",
+      "imageOnlyTag": "Hóa đơn (ảnh)"
+    },
+    "protocol": {
+      "label": "Định dạng kết nối",
+      "chatCompletions": "Trò chuyện chuẩn (OpenRouter / Groq / Mistral)",
+      "responses": "OpenAI Responses (hỗ trợ cả sao kê PDF)",
+      "hint": "Hầu hết nhà cung cấp như OpenRouter sử dụng định dạng trò chuyện chuẩn.",
+      "suggestedModels": "Mô hình gợi ý:"
+    },
+    "recipientChange": {
+      "title": "Bạn đang thay đổi bên nhận dữ liệu AI",
+      "description": "Bạn đang chuyển từ {{from}} sang {{to}}. Để an toàn, hãy dán khóa API mới cho nhà cung cấp mới và xác nhận giữ các đồng ý.",
+      "confirmLabel": "Tôi xác nhận gửi các tác vụ đã chọn tới {{host}} bằng khóa mới này",
+      "freshKeyRequiredHint": "Hãy dán khóa API mới cho {{host}} ở trên để lưu thay đổi."
+    },
+    "capabilities": {
+      "bankPdfUnsupportedBadge": "Không khả dụng ở định dạng này",
+      "bankPdfUnsupportedNote": "Định dạng này hỗ trợ trợ lý, gợi ý danh mục và ảnh hóa đơn nhưng không đọc tệp sao kê PDF đầy đủ. Hãy chọn Anthropic Claude, OpenAI hoặc Google Gemini cho PDF."
+    },
+    "disabledCardHint": "AI hiện đang tắt. Chọn nhà cung cấp ở Bước 1 hoặc lưu để tiếp tục dùng không có AI.",
+    "techNote": {
+      "summary": "Chi tiết kỹ thuật về bảo mật và quyền riêng tư",
+      "encryption": "Khóa API của bạn được mã hóa AES-256-GCM dưới khóa két riêng tư, không nằm trong bản xuất hay nhật ký và được xóa khỏi bộ nhớ trình duyệt ngay sau khi lưu.",
+      "network": "Yêu cầu đám mây chỉ dùng HTTPS cổng 443 với DNS cố định, xác minh TLS/SNI, chặn IP nội bộ và chuyển hướng, không dùng proxy."
+    },
+    "unsavedBannerTitle": "Bạn có thay đổi bản nháp chưa lưu",
+    "unsavedBannerDesc": "Cấu hình đang hoạt động không đổi cho đến khi bạn nhấn Lưu."
+  },
+  "suggestions": {
+    "title": "Gợi ý AI & hàng đợi duyệt",
+    "subtitle": "Mọi trích xuất AI đều ở trạng thái bản nháp chờ cho đến khi bạn rà soát, chỉnh sửa và phê duyệt rõ ràng. Các quy tắc xác định M1 luôn chạy trước mà không gọi AI.",
+    "humanInLoopBadge": "Nháp AI · cần người duyệt",
+    "readOnlyBadge": "Chỉ đọc",
+    "errorTitle": "Không thể tải gợi ý AI",
+    "errorDescription": "Vui lòng thử tải lại hàng đợi gợi ý AI của không gian.",
+    "emptyTitle": "Không có bản nháp AI nào khớp bộ lọc",
+    "emptyDescription": "Chạy bản nháp AI OCR tùy chọn từ một biên lai hoặc yêu cầu gợi ý danh mục khi chấp thuận AI riêng tư của bạn đang bật.",
+    "modulePartialNotice": "Một hoặc nhiều mô-đun tùy chọn (Hóa đơn & biên lai hoặc Trợ lý AI) đang tắt. Bạn vẫn có thể xem bản nháp, nhưng quyền phê duyệt bị khóa đối với mô-đun đang tắt.",
+    "untitledReceipt": "Bản nháp OCR biên lai",
+    "bankPdfTitle": "Xem trước sao kê ngân hàng PDF ({{count}} dòng)",
+    "expiresAt": "Hết hạn: {{date}}",
+    "optInBanner": {
+      "offTitle": "Gợi ý AI tắt theo mặc định (không lưu lượng gửi ra)",
+      "offDescription": "Tresorium hoạt động 100% không cần AI. Bật chấp thuận tự chọn theo từng mục đích và cấu hình nhà cung cấp BYOK hoặc động cơ cục bộ để tạo bản nháp.",
+      "configureCta": "Cấu hình AI & chấp thuận",
+      "activeLabel": "Tự chọn AI riêng tư:",
+      "on": "BẬT",
+      "off": "TẮT",
+      "partialOffTitle": "Gợi ý tài liệu và danh mục tự động đang tắt",
+      "partialOffDescription": "Trò chuyện AI vẫn đang bật, nhưng các quyền chấp thuận cho OCR biên lai, gợi ý danh mục và xem trước sao kê PDF đang tắt. Hãy bật các quyền chấp thuận bạn muốn trong Cài đặt AI để tạo bản nháp trong hàng đợi này."
+    },
+    "badges": {
+      "aiDraftRequiresApproval": "Gợi ý AI (nháp — cần phê duyệt)"
+    },
+    "kinds": {
+      "receipt_ocr": "OCR biên lai",
+      "category_suggestion": "Gợi ý danh mục",
+      "bank_pdf_preview": "Xem trước PDF ngân hàng"
+    },
+    "kindDescriptions": {
+      "receipt_ocr": "Chỉnh cửa hàng, ngày, tổng tiền và dòng mặt hàng trước khi lưu vào tài liệu. Không có gì được tự động liên kết hay ghi sổ.",
+      "category_suggestion": "Chỉ gợi ý khi không có quy tắc xác định nào khớp. Chọn hoặc xác nhận một danh mục cùng phạm vi trước khi phê duyệt.",
+      "bank_pdf_preview": "Các dòng xem trước có thể chỉnh sửa trích xuất từ sao kê ngân hàng PDF. Phê duyệt chỉ xác nhận các dòng xem trước và không bao giờ tự động ghi sổ giao dịch."
+    },
+    "statuses": {
+      "pending": "Chờ duyệt",
+      "approved": "Đã duyệt",
+      "rejected": "Đã từ chối",
+      "expired": "Hết hạn"
+    },
+    "providers": {
+      "cloud_byok": "Cloud BYOK",
+      "local_operator": "Cục bộ"
+    },
+    "filters": {
+      "statusLabel": "Trạng thái nháp",
+      "allStatuses": "Mọi trạng thái",
+      "kindLabel": "Loại gợi ý",
+      "allKinds": "Mọi loại",
+      "documentScoped": "Đã lọc theo tài liệu",
+      "clearDocument": "Hiện mọi tài liệu"
+    },
+    "receipt": {
+      "vendorLabel": "Cửa hàng / Nhà cung cấp",
+      "vendorPlaceholder": "VD: Nhà thuốc, Siêu thị",
+      "dayLabel": "Ngày biên lai",
+      "totalLabel": "Tổng số tiền",
+      "currencyLabel": "Tiền tệ",
+      "itemsHeading": "Mặt hàng trích xuất ({{count}})",
+      "addItem": "Thêm mặt hàng",
+      "noItems": "Không trích xuất được dòng mặt hàng nào. Bạn có thể chỉ phê duyệt siêu dữ liệu hoặc tự thêm mặt hàng.",
+      "itemLabel": "Tên mặt hàng",
+      "itemAmount": "Số tiền",
+      "itemCategory": "Danh mục",
+      "noCategory": "Không có danh mục",
+      "removeItem": "Xóa mặt hàng",
+      "sumMismatchHint": "Tổng các dòng mặt hàng ({{itemsSum}}) phải khớp tổng biên lai trước khi lưu.",
+      "suggestedHints": "Tìm thấy {{count}} giao dịch đã ghi sổ ứng viên khớp (gợi ý chỉ đọc).",
+      "suggestedHintsNote": "Ứng viên không bao giờ được tự động liên kết — hãy rà soát và liên kết rõ ràng ở trang chi tiết biên lai.",
+      "applySplitsLabel": "Đồng thời áp dụng các mặt hàng làm dòng tách trên giao dịch liên kết (không đổi số dư tài khoản)"
+    },
+    "category": {
+      "rationaleLabel": "Lý giải của mô hình",
+      "selectLabel": "Danh mục sẽ gán khi phê duyệt"
+    },
+    "bankPdf": {
+      "noAutoPostNote": "Phê duyệt chỉ xác nhận các dòng xem trước có thể sửa này cho lượt nhập thủ công — không có giao dịch sổ cái nào được ghi tự động.",
+      "emptyRows": "Không trích xuất được dòng sao kê nào.",
+      "bookedOn": "Ngày hạch toán",
+      "amount": "Số tiền",
+      "payee": "Đối tác",
+      "memo": "Ghi chú / tiêu đề",
+      "removeRow": "Xóa dòng",
+      "openImport": "Mở nhập sao kê"
+    },
+    "actions": {
+      "refresh": "Làm mới",
+      "openAiSettings": "AI & chấp thuận",
+      "openSetup": "Thiết lập không gian",
+      "openDocument": "Mở tài liệu",
+      "reject": "Từ chối nháp",
+      "approveAndSave": "Duyệt & lưu",
+      "saving": "Đang lưu…",
+      "openAssistantQueue": "Thao tác trong Treso",
+      "showAllDrafts": "Hiện tất cả trạng thái",
+      "addReceiptCta": "Thêm hóa đơn",
+      "openTransactionsCta": "Mở giao dịch"
+    },
+    "notices": {
+      "approved": "Đã phê duyệt bản nháp AI và lưu thay đổi.",
+      "bankPdfApproved": "Đã phê duyệt dòng xem trước PDF ngân hàng cho lượt nhập thủ công (không tự động ghi giao dịch nào).",
+      "rejected": "Đã từ chối bản nháp AI mà không thay đổi dữ liệu của bạn."
+    },
+    "errors": {
+      "cardSecretForbidden": "Nghiêm cấm số thẻ (PAN), CVV/CVC và mã PIN.",
+      "draftExpired": "Bản nháp AI này đã hết hạn. Hãy tạo bản nháp mới nếu vẫn cần.",
+      "alreadyDecided": "Bản nháp AI này đã được phê duyệt hoặc từ chối trước đó.",
+      "settlementManaged": "Tài liệu do quyết toán quản lý không thể chỉnh sửa qua bản nháp AI OCR.",
+      "splitCategoryConflict": "Giao dịch này đã được tách và không thể nhận một danh mục đơn lẻ.",
+      "transferCategoryForbidden": "Chuyển khoản nội bộ đã xác nhận không thể gán danh mục.",
+      "moduleDisabled": "Bật mô-đun không gian yêu cầu trong Thiết lập không gian trước khi duyệt bản nháp này.",
+      "invalidDraft": "Giá trị bản nháp không qua kiểm tra nghiêm ngặt (kiểm tra tổng tiền, ngày và danh mục).",
+      "invalidCategory": "Chọn một danh mục đang hoạt động thuộc chính xác cùng phạm vi.",
+      "itemLabelRequired": "Mỗi mặt hàng biên lai phải có tên không để trống.",
+      "invalidAmount": "Nhập số tiền thập phân hợp lệ khớp độ chính xác của tiền tệ.",
+      "sumMismatch": "Tổng các dòng mặt hàng phải bằng tổng biên lai trước khi duyệt.",
+      "forbidden": "Vai trò không gian của bạn không cho phép phê duyệt hoặc từ chối bản nháp AI.",
+      "generic": "Không thể xử lý bản nháp AI này. Vui lòng kiểm tra mục nhập và thử lại."
+    },
+    "emptyQueueTitle": "Hàng đợi gợi ý đang trống"
+  },
+  "assistant": {
+    "loadErrorTitle": "Không thể tải không gian trợ lý",
+    "loadErrorDescription": "Vui lòng kiểm tra kết nối và thử lại.",
+    "retry": "Thử lại",
+    "eyebrow": "Công cụ chỉ đọc · Đề xuất 1 lần nhấn · MCP tích hợp",
+    "title": "Trợ lý AI & kỹ năng mở",
+    "subtitle": "Đặt câu hỏi dựa trên các phép tính xác định theo đơn vị nhỏ nhất trong phạm vi xem hiện hành. Trợ lý không thể trực tiếp sửa tài khoản, giao dịch, ngân sách, quy tắc hay mục tiêu.",
+    "viewBadge": "Phạm vi xem: {{view}}",
+    "moduleDisabledTitle": "Mô-đun Trợ lý AI đang tắt",
+    "moduleDisabledDescription": "Bật mô-đun Trợ lý AI & MCP trong Thiết lập không gian để chạy truy vấn, duyệt đề xuất hoặc kết nối ứng dụng MCP ngoài. Không có yêu cầu AI nào được gửi khi tắt.",
+    "openSetup": "Mở thiết lập không gian",
+    "optInRequiredTitle": "Trợ lý AI cần bạn chủ động chấp thuận",
+    "optInRequiredDescription": "Mọi cuộc gọi AI luôn bị tắt cho đến khi bạn chọn nhà cung cấp (Cloud BYOK hoặc Ollama cục bộ) và bật chấp thuận Trợ lý AI trong cài đặt AI & chấp thuận. Chưa có yêu cầu nào được gửi.",
+    "localUnavailableTitle": "Động cơ AI cục bộ chưa cấu hình trên máy chủ này",
+    "localUnavailableDescription": "Hồ sơ của bạn đang chọn Động cơ cục bộ nhưng hiện không khả dụng. Tresorium không bao giờ tự chuyển ngầm sang API đám mây — hãy đổi nhà cung cấp hoặc liên hệ quản trị viên máy chủ.",
+    "openAiSettings": "Mở cài đặt AI & chấp thuận",
+    "providerBadgeLocal": "Cục bộ · {{model}}",
+    "providerBadgeCloud": "Cloud BYOK · {{model}}",
+    "providerBadgeOff": "AI đang tắt",
+    "skillsTitle": "Kỹ năng Agent mở (SKILL.md)",
+    "skillsDescription": "Các kịch bản phân tích minh bạch tích hợp sẵn trong Tresorium. Mọi kỹ năng chỉ dùng các công cụ xác định nằm trong danh sách cho phép và không gọi ra ngoài.",
+    "skillGeneral": "Câu hỏi chung",
+    "skillGeneralDescription": "Hỏi tự do với tối đa {{count}} công cụ tài chính xác định chỉ đọc đang bật cho không gian này.",
+    "skillToolsLabel": "Công cụ được phép",
+    "skillSelectedBadge": "Đã chọn",
+    "skillCatalog": {
+      "subscription-audit": {
+        "title": "Kiểm toán gói đăng ký",
+        "description": "Rà soát các gói đăng ký định kỳ theo phương thức thanh toán, định lượng chi phí theo năm và soạn nháp đề xuất ngân sách hoặc quy tắc tùy chọn."
+      },
+      "monthly-review": {
+        "title": "Đánh giá tháng",
+        "description": "Tóm tắt thu nhập, chi tiêu hằng tháng, cơ cấu danh mục, tiến độ ngân sách và biên lai khớp kèm đề xuất nháp quy tắc hoặc ngân sách tùy chọn."
+      },
+      "lifestyle-creep": {
+        "title": "Kiểm tra lạm phát lối sống",
+        "description": "So sánh chi tiêu gần đây với mốc trước đó, kiểm tra trôi dạt gói đăng ký định kỳ và áp lực ngân sách, đồng thời soạn đề xuất trần chi tiêu hoặc tiết kiệm."
+      },
+      "big-purchase": {
+        "title": "Mô phỏng khoản mua lớn",
+        "description": "Mô phỏng khoản mua lớn dự kiến trên dự báo dòng tiền xác định và tùy chọn đề xuất phong bì mục tiêu tiết kiệm."
+      },
+      "debt-payoff": {
+        "title": "Kế hoạch trả nợ",
+        "description": "So sánh lịch trả nợ xác định kiểu thác lũ (avalanche) với quả cầu tuyết (snowball) kèm tự động dồn khoản trả giữa các khoản vay hiển thị."
+      },
+      "pl-ike-ikze-year-end": {
+        "title": "Kiểm tra hạn mức IKE / IKZE cuối năm (PL)",
+        "description": "Đánh giá dư địa đóng góp năm còn lại cho IKE, IKZE, OIPE, PPE và PPK của Ba Lan và xem nháp nghĩa vụ thuế PIT-38 bằng công cụ chỉ đọc."
+      },
+      "pl-mortgage-vs-edo": {
+        "title": "Trả trước vay mua nhà hay trái phiếu EDO (PL)",
+        "description": "So sánh xác định số lãi tiết kiệm khi trả trước khoản vay mua nhà với trái phiếu kho bạc Ba Lan EDO 10 năm gắn lạm phát sau thuế Belka 19%."
+      },
+      "vehicle-tco": {
+        "title": "Tổng chi phí sở hữu phương tiện",
+        "description": "Phân tích chi phí sở hữu xe thực tế bằng cách tách dòng tiền chi ra, chi phí vận hành, lãi vay, biến động giá trị, TCO kinh tế và chi phí trên mỗi km."
+      },
+      "rental-performance": {
+        "title": "Đánh giá hiệu quả bất động sản cho thuê",
+        "description": "Đánh giá thu nhập vận hành ròng (NOI), dòng tiền sau tài trợ, ROI, Cash-on-Cash, XIRR, trả gốc vay và biến động giá trị của bất động sản cho thuê."
+      },
+      "contribution-rebalance": {
+        "title": "Kế hoạch tái cân bằng theo khoản góp mới",
+        "description": "Tính phân bổ chỉ mua chính xác cho khoản góp danh mục mới theo tỷ trọng mục tiêu, cỡ lô và phí môi giới mà không phát sinh lệnh bán."
+      },
+      "financial-independence": {
+        "title": "Mô phỏng tự do tài chính",
+        "description": "Mô hình hóa vốn mục tiêu tự do tài chính, tỷ lệ bao phủ, năm đạt mục tiêu dự kiến, khoản tiết kiệm thêm hằng tháng, cầu nối thanh khoản và lộ trình tài sản thực."
+      },
+      "pl-oki-year-end": {
+        "title": "Rà soát cuối năm OKI (PL)",
+        "description": "Rà soát ngưỡng tiết kiệm và đầu tư OKI hằng năm của Ba Lan, dự phóng thuế giá trị tài sản, thuế khấu trừ nước ngoài, chênh lệch đối chiếu và tách biệt PIT-38."
+      },
+      "contract-deadlines": {
+        "title": "Rà soát hạn báo trước & gia hạn hợp đồng",
+        "description": "Rà soát khung báo trước hợp đồng sắp tới, hạn chót hủy, chi phí gia hạn và tác động đến dòng tiền hộ gia đình sắp tới."
+      },
+      "accountant-checklist": {
+        "title": "Kiểm tra đủ hóa đơn cho kế toán",
+        "description": "Kiểm tra thanh khoản không gian kinh doanh, dự phòng ZUS/PIT/VAT chưa nộp và số hóa đơn chờ xác nhận trước khi chuẩn bị bàn giao kế toán thủ công."
+      },
+      "receipt-intake": {
+        "title": "Receipt intake & companion actions",
+        "description": "Inspect a staged receipt or invoice, match accounts, categories, and assets, and draft optional split, loan, or cost proposals."
+      },
+      "quick-ledger-entry": {
+        "title": "Quick ledger entry & edit",
+        "description": "Look up visible accounts, categories, and recent transactions, then prepare a draft proposal to add or update an entry."
+      },
+      "inbox-triage": {
+        "title": "Inbox notification triage",
+        "description": "Review pending private inbox events, match them with visible accounts and categories, and draft booking proposals for approval."
+      },
+      "wealth-valuation-checkup": {
+        "title": "Wealth valuation checkup",
+        "description": "Inspect FX, gold, portfolio, and asset valuations for staleness and draft free quote refreshes or manual valuation updates."
+      },
+      "household-split-helper": {
+        "title": "Household & shared split helper",
+        "description": "Inspect visible accounts, shared transactions, personal loans, and subscriptions to draft settlements, IOUs, or split subscriptions."
+      },
+      "workspace-setup-coach": {
+        "title": "Workspace setup coach",
+        "description": "Review enabled workspace modules and help workspace owners draft safe proposals to enable or disable optional domain modules."
+      }
+    },
+    "skillStarterPrompts": {
+      "subscription-audit": "Kiểm toán toàn bộ gói đăng ký định kỳ theo từng thẻ và nêu các gói trùng lặp hoặc chi phí cao.",
+      "monthly-review": "Cho tôi báo cáo đánh giá chi tiêu và ngân sách xác định cho tháng hiện tại.",
+      "lifestyle-creep": "So sánh các danh mục chi tiêu gần đây và cam kết định kỳ của tôi để phát hiện lạm phát lối sống.",
+      "big-purchase": "Mô phỏng một khoản mua lớn sắp tới trong dự báo dòng tiền 6 tháng và kiểm tra số dư có giữ dương không.",
+      "debt-payoff": "So sánh tiến độ trả nợ kiểu avalanche và snowball cho các khoản vay đang mở của tôi khi trả thêm hằng tháng.",
+      "pl-ike-ikze-year-end": "Kiểm tra hạn mức IKE, IKZE, OIPE, PPE và PPK Ba Lan còn lại năm nay và tóm tắt nghĩa vụ PIT-38 nháp.",
+      "pl-mortgage-vs-edo": "So sánh lãi tiết kiệm từ trả trước vay mua nhà với trái phiếu kho bạc Ba Lan EDO 10 năm gắn lạm phát sau thuế Belka 19%.",
+      "vehicle-tco": "Phương tiện của tôi thực sự tốn bao nhiêu theo dòng tiền chi ra, TCO kinh tế và trên mỗi km trong kỳ này?",
+      "rental-performance": "Bất động sản cho thuê của tôi có còn hiệu quả sau khi tách riêng chi phí vận hành, tài trợ, CAPEX, thuế và biến động giá trị không?",
+      "contribution-rebalance": "Tôi nên chia khoản góp danh mục tiếp theo vào các mục tiêu thế nào với cỡ lô rời rạc và phí mà không bán bớt?",
+      "financial-independence": "Khi nào tôi có thể đạt tự do tài chính theo các giả định hiện tại và tôi cần cầu nối thanh khoản bao nhiêu?",
+      "pl-oki-year-end": "Cho tôi bản rà soát OKI cuối năm tại Ba Lan gồm các ngưỡng, thuế giá trị tài sản, thuế khấu trừ nước ngoài và chênh lệch đối chiếu.",
+      "contract-deadlines": "Những khung báo trước và hạn chót hủy hợp đồng nào sắp đến, và việc gia hạn ảnh hưởng thế nào đến dòng tiền?",
+      "accountant-checklist": "Tôi đã xác nhận đủ hóa đơn kinh doanh cho kế toán chưa, và các khoản dự phòng ZUS, PIT, VAT cho kỳ này đã đủ tiền chưa?",
+      "receipt-intake": "Review my latest staged receipt and prepare a matching expense, asset cost, or shared split proposal.",
+      "quick-ledger-entry": "Help me draft a new transaction or update an existing uncategorized entry in my ledger.",
+      "inbox-triage": "Review my pending inbox notifications and draft booking proposals with matching accounts and categories.",
+      "wealth-valuation-checkup": "Check which asset valuations or market quotes are stale and draft a free refresh or manual valuation update.",
+      "household-split-helper": "Review recent shared expenses and subscriptions, and draft a household settlement or personal loan split proposal.",
+      "workspace-setup-coach": "Review which workspace modules are enabled and suggest safe optional modules I might enable or turn off."
+    },
+    "composerTitle": "Hỏi trợ lý",
+    "composerDescription": "Mọi tổng số đều được Tresorium tính xác định theo đơn vị nhỏ nhất. Văn bản giao dịch được bọc như dữ liệu không tin cậy để chống chèn lệnh gây ghi dữ liệu.",
+    "promptLabel": "Câu hỏi tài chính của bạn",
+    "promptPlaceholder": "VD: Tôi đang chi bao nhiêu mỗi tháng cho gói streaming theo từng thẻ, và số dư 6 tháng tới ra sao nếu tháng sau tôi chi 2.000 PLN?",
+    "submitButton": "Hỏi trợ lý",
+    "submittingButton": "Đang phân tích xác định…",
+    "clearSkill": "Bỏ chọn kỹ năng",
+    "safetyNote": "Không ghi DB trực tiếp · store=false · Không bao giờ dán PAN, CVV hay PIN thẻ.",
+    "answerTitle": "Câu trả lời của trợ lý",
+    "answerMeta": "{{provider}} · {{model}} · Phạm vi: {{view}}",
+    "answerUntrustedReminder": "Kiểm chứng các khuyến nghị trước khi phê duyệt bất kỳ thay đổi nào được đề xuất.",
+    "toolCitationsTitle": "Công cụ xác định đã thực thi ({{count}})",
+    "toolCitationReadonly": "Chỉ đọc",
+    "toolCitationProposal": "Đề xuất nháp",
+    "toolCitationError": "Bị chặn / lỗi",
+    "proposalsCreatedBanner": "Đã soạn {{count}} đề xuất chờ duyệt bên dưới — rà soát và phê duyệt rõ ràng với 1 lần nhấn.",
+    "proposalsTitle": "Đề xuất chờ duyệt (phê duyệt 1 lần nhấn)",
+    "proposalsDescription": "Trợ lý chỉ có thể tạo đề xuất nháp tạm thời (TTL <= 7 ngày). Không có gì thay đổi trong sổ cái, quy tắc, ngân sách hay mục tiêu cho đến khi bạn duyệt rõ ràng.",
+    "proposalsEmptyTitle": "Chưa có đề xuất nào",
+    "proposalsEmptyDescription": "Khi trợ lý khuyến nghị quy tắc phân loại, hạn mức ngân sách hoặc mục tiêu tiết kiệm mới, bản nháp sẽ xuất hiện tại đây để bạn duyệt bằng 1 lần nhấn.",
+    "viewerReadOnlyNote": "Vai trò không gian của bạn là Người xem (chỉ đọc). Chỉ Chủ sở hữu và Thành viên mới có thể duyệt hoặc từ chối đề xuất.",
+    "proposalKinds": {
+      "propose_rule": "Đề xuất quy tắc",
+      "propose_budget": "Đề xuất ngân sách",
+      "propose_goal": "Đề xuất mục tiêu tiết kiệm",
+      "propose_transaction": "Transaction proposal",
+      "propose_transaction_update": "Transaction update",
+      "propose_receipt_commit": "Receipt commit",
+      "propose_refresh_free_quotes": "Free quote refresh",
+      "propose_account": "Account proposal",
+      "propose_account_archive": "Archive / restore account",
+      "propose_category": "Category proposal",
+      "propose_tag": "Tag proposal",
+      "propose_subscription": "Subscription proposal",
+      "propose_subscription_update": "Subscription update",
+      "propose_contract": "Contract proposal",
+      "propose_contract_update": "Contract update",
+      "propose_project": "Project proposal",
+      "propose_personal_loan": "Personal loan / split proposal",
+      "propose_household_settlement": "Household settlement share",
+      "propose_inbox_book": "Inbox item booking",
+      "propose_manual_valuation": "Manual valuation",
+      "propose_crypto_holding": "Crypto holding proposal",
+      "propose_metal_holding": "Precious metal holding",
+      "propose_bond_lot": "Treasury bond lot",
+      "propose_portfolio_trade": "Portfolio trade",
+      "propose_property_asset": "Property / vehicle asset",
+      "propose_asset_cost": "Asset cost allocation",
+      "propose_business_cost": "Business cost allocation",
+      "propose_budget_update": "Budget update",
+      "propose_goal_update": "Goal update",
+      "propose_rule_update": "Rule update",
+      "propose_workspace_modules": "Workspace module change"
+    },
+    "proposalStatus": {
+      "pending": "Chờ duyệt",
+      "approved": "Đã duyệt",
+      "rejected": "Đã từ chối",
+      "expired": "Hết hạn",
+      "applying": "Applying…"
+    },
+    "proposalFields": {
+      "rationale": "Lý do",
+      "scope": "Phạm vi",
+      "scopePrivate": "Riêng tư",
+      "scopeShared": "Chung",
+      "pattern": "Mẫu khớp",
+      "matchField": "Trường khớp",
+      "priority": "Độ ưu tiên",
+      "categoryId": "ID danh mục",
+      "limit": "Hạn mức tháng",
+      "month": "Tháng bắt đầu",
+      "goalName": "Tên mục tiêu",
+      "target": "Số tiền mục tiêu",
+      "targetDate": "Ngày mục tiêu",
+      "notes": "Ghi chú",
+      "expiresAt": "Hết hạn: {{time}}",
+      "appliedResource": "ID tài nguyên đã áp dụng: {{id}}",
+      "matchFieldValues": {
+        "payee": "Người nhận",
+        "title": "Tiêu đề",
+        "both": "Người nhận & tiêu đề"
+      }
+    },
+    "approveButton": "Duyệt & áp dụng",
+    "approvingButton": "Đang áp dụng…",
+    "rejectButton": "Từ chối",
+    "rejectingButton": "Đang từ chối…",
+    "refreshProposals": "Làm mới",
+    "mcpTitle": "Máy chủ MCP chỉ đọc tích hợp",
+    "mcpDescription": "Kết nối tác nhân AI bên ngoài (Claude Desktop, Cursor, OpenAI Agents) qua Streamable HTTP bằng Personal Access Token có giới hạn quyền. Chỉ đọc nghiêm ngặt — không lộ công cụ ghi hay đề xuất.",
+    "mcpEndpointLabel": "Điểm cuối Streamable HTTP",
+    "mcpCopyEndpoint": "Sao chép URL",
+    "mcpCopiedEndpoint": "Đã sao chép",
+    "mcpAuthRequirement": "Tiêu đề bắt buộc: Authorization: Bearer <PAT> với quyền read:finance (phiên cookie bị từ chối; mọi lệnh gọi đều được ghi nhật ký kiểm toán).",
+    "mcpToolsHeading": "Danh mục công cụ chỉ đọc (lọc theo mô-đun & quốc gia đang bật, tối đa {{count}})",
+    "mcpCreatePatButton": "Quản lý token read:finance trong Bảo mật",
+    "feedback": {
+      "approved": "Đã phê duyệt và áp dụng đề xuất vào không gian làm việc.",
+      "rejected": "Đã từ chối đề xuất mà không thay đổi dữ liệu của bạn."
+    },
+    "errors": {
+      "cardSecretForbidden": "Nghiêm cấm số thẻ (PAN), CVV/CVC và mã PIN.",
+      "moduleDisabled": "Hãy bật mô-đun Trợ lý AI trong Thiết lập không gian trước.",
+      "consentRequired": "Hãy bật chấp thuận tự chọn Trợ lý AI trong cài đặt AI & chấp thuận trước.",
+      "localUnavailable": "Động cơ AI cục bộ chưa được cấu hình trên máy chủ này.",
+      "proposalExpired": "Đề xuất này đã hết hạn và không còn áp dụng được.",
+      "alreadyDecided": "Đề xuất này đã được phê duyệt hoặc từ chối trước đó.",
+      "forbidden": "Vai trò không gian của bạn không cho phép thao tác này.",
+      "queryFailed": "Không thể hoàn tất truy vấn trợ lý. Kiểm tra cài đặt nhà cung cấp AI và thử lại.",
+      "decisionFailed": "Không thể cập nhật đề xuất này. Hãy làm mới và thử lại."
+    },
+    "openLocalTreso": "Mở Treso cục bộ (không AI)",
+    "disabledSkillsHint": "Khả dụng sau khi bật AI ({{count}} kỹ năng)",
+    "mcpAdvancedTitle": "Dành cho người dùng nâng cao (MCP)",
+    "mcpExpandToggle": "Hiện chi tiết MCP",
+    "mcpCollapseToggle": "Ẩn chi tiết MCP",
+    "reviewInQueueBelow": "Xem bên dưới",
+    "openSuggestionsQueue": "Bản nháp tài liệu & danh mục",
+    "proposalsHistoryTitle": "Lịch sử đề xuất ({{count}})",
+    "proposalsHistoryShow": "Hiện lịch sử",
+    "proposalsHistoryHide": "Ẩn lịch sử",
+    "skillOperationalBadge": "Action"
+  },
+  "tresoChat": {
+    "modeBBadge": "Trò chuyện AI",
+    "modeBSubtitle": "Chuyên gia tài chính · phiên tạm thời trong bộ nhớ",
+    "tabChat": "Trò chuyện AI",
+    "tabGuide": "Hướng dẫn",
+    "expandFullView": "Mở chế độ trợ lý toàn màn hình",
+    "clearConversation": "Xóa cuộc trò chuyện",
+    "privacyShieldButton": "Gửi gì đi?",
+    "privacyShieldTitle": "Dữ liệu nào đang rời khỏi Tresorium?",
+    "privacyShieldRecipient": "Bên nhận hiện tại: {{host}}",
+    "privacyShieldScope": "Chỉ câu hỏi của bạn, tối đa 6 lượt gần nhất trong bộ nhớ và các số liệu chính xác tối thiểu rời khỏi Tresorium. Số thẻ và mật khẩu bị chặn.",
+    "privacyShieldEphemeralNote": "Cuộc trò chuyện chỉ tồn tại trong bộ nhớ — không bao giờ lưu vào cơ sở dữ liệu hay trình duyệt và bị xóa ngay khi đăng xuất, đổi không gian/chế độ xem, đổi nhà cung cấp hoặc ngoại tuyến.",
+    "privacyShieldDisableAi": "Tắt AI",
+    "privacyShieldDisablingAi": "Đang tắt…",
+    "privacyShieldTechSummary": "Chi tiết bảo mật kỹ thuật",
+    "privacyShieldTechBody": "Yêu cầu đi qua giao vận HTTPS ghim của Tresorium (xác thực DNS/TLS, không chuyển hướng, store=false). Công cụ chỉ đọc và mọi đề xuất cần bạn duyệt.",
+    "contextScreenLabel": "Màn hình: {{screen}}",
+    "topicsHeading": "Chủ đề gợi ý",
+    "topicsShowAll": "Tất cả chủ đề ({{count}})",
+    "topicsShowLess": "Thu gọn",
+    "emptyGreetingTitle": "Hỏi Treso về các con số của bạn",
+    "emptyGreetingBody": "Chọn chủ đề phía trên hoặc đặt câu hỏi bằng ngôn ngữ tự nhiên. Mọi con số đều từ tính toán chính xác của chế độ xem hiện tại.",
+    "composerPlaceholder": "Hỏi về chi tiêu, gói đăng ký, hạn mức hoặc dự báo…",
+    "sendButton": "Gửi",
+    "citationsSummary": "Công cụ chính xác đã kiểm tra ({{count}})",
+    "inFlightError": "Treso vẫn đang xử lý tin nhắn trước. Vui lòng đợi một chút rồi thử lại.",
+    "offlineClearedNotice": "Mất kết nối — cuộc trò chuyện đã được xóa khỏi bộ nhớ để bảo vệ quyền riêng tư.",
+    "providerPills": {
+      "anthropic": "Claude · đám mây",
+      "openai": "GPT · đám mây",
+      "gemini": "Gemini · đám mây",
+      "openai_compatible": "Máy chủ riêng · đám mây",
+      "local_operator": "Ollama · cục bộ"
+    },
+    "thinkingStages": {
+      "stage1": "Đang kiểm tra giao dịch của bạn…",
+      "stage2": "Đang so sánh ngân sách và danh mục…",
+      "stage3": "Đang chuẩn bị tóm tắt…"
+    },
+    "receiptAttachedUserMessage": "Attached receipt: {{filename}}",
+    "receiptStagedAssistantMessage": "Receipt staged safely. Review the fields below and confirm how to save it.",
+    "receiptWithPromptPlaceholder": "Optional note for Treso about this receipt (or press Send to review)…",
+    "multiProposalHeading": "Thay đổi được đề xuất ({{count}})",
+    "multiProposalReview": "Xem lại",
+    "multiProposalCollapse": "Thu gọn",
+    "multiProposalMaskedItem": "Đề xuất #{{index}} (đã ẩn số tiền)",
+    "multiProposalStatusPending": "Chờ duyệt",
+    "multiProposalStatusApproved": "Đã duyệt",
+    "multiProposalStatusRejected": "Đã từ chối",
+    "multiProposalStatusExpired": "Đã hết hạn",
+    "privacyShieldAttachmentsNote": "Hóa đơn đính kèm được mã hóa và lưu cục bộ; hình ảnh chỉ gửi tới AI khi đã bật đồng ý OCR và tắt chế độ chỉ cục bộ.",
+    "privacyShieldRevokeDetail": "Tắt toàn bộ AI sẽ thu hồi ngay mọi đồng ý AI (trò chuyện, OCR, danh mục, PDF). Bạn cũng có thể xóa khóa API trong Cài đặt AI.",
+    "privacyShieldMaskNote": "Ẩn số tiền chỉ bảo vệ màn hình, không làm thay đổi đồng ý xử lý AI của bạn.",
+    "partialProposalFailure": "Đã lưu {{saved}} đề xuất · Không thể chuẩn bị {{failed}} đề xuất. Hãy kiểm tra thông tin còn thiếu hoặc thử lại.",
+    "allProposalsFailed": "Không thể chuẩn bị {{failed}} đề xuất — chưa có thay đổi nào được lưu."
+  },
+  "tresoProposal": {
+    "affectedCount": "Khớp với {{count}} giao dịch hiển thị trong phạm vi này",
+    "approveAction": "Phê duyệt",
+    "editAction": "Chỉnh sửa",
+    "rejectAction": "Từ chối",
+    "approvedTitle": "Đã phê duyệt và áp dụng — đã cập nhật bảng điều khiển",
+    "rejectedTitle": "Đã bỏ qua, không có thay đổi nào",
+    "editingHintBanner": "Được điền sẵn từ đề xuất của Treso. Lưu lại sẽ thay thế đề xuất đang chờ.",
+    "categoryLabel": "Danh mục"
+  },
+  "tresoAction": {
+    "deterministicImpactLabel": "Exact change preview",
+    "cautionBanner": "High-impact action — verify amounts, accounts, and scope carefully before confirming.",
+    "confirmAction": "Confirm",
+    "reviewInApp": "Open view",
+    "conflictBanner": "This record was modified elsewhere while you were reviewing it. Refresh to load the latest version before trying again.",
+    "cooldownBanner": "Free quotes were refreshed recently. Wait {{seconds}} seconds and try again.",
+    "diffField": "Field",
+    "diffBefore": "Before",
+    "diffAfter": "After",
+    "pickAccount": "Select account",
+    "transactionKindLabel": "Entry type",
+    "fromAccountLabel": "From account",
+    "toAccountLabel": "To account",
+    "counterAmountLabel": "Destination amount",
+    "refreshHint": "Refreshes free NBP/ECB exchange rates, NBP gold price, and local Polish retail bond valuations.",
+    "refreshSummary": "Updated {{fx}} FX rates and {{bonds}} bond series.",
+    "txKinds": {
+      "expense": "Expense",
+      "income": "Income",
+      "transfer": "Transfer"
+    },
+    "receipt": {
+      "thumbnailAlt": "Staged receipt preview",
+      "ocrBadgeActive": "OCR extracted",
+      "ocrBadgeLocal": "Local staging",
+      "ocrFallbackNotice": "Automatic reading was unavailable — enter the amount manually or link this file to an existing bank transaction.",
+      "commitModeLabel": "How to save this receipt",
+      "modes": {
+        "create_transaction": "Expense + Archive",
+        "link_existing": "Link to transaction",
+        "archive_only": "Archive only"
+      },
+      "linkTransactionLabel": "Matching transaction",
+      "linkTransactionPlaceholder": "Choose a transaction to link",
+      "noCandidatesHint": "No recent unlinked transactions found in this scope — create a new expense or archive only.",
+      "docTypeLabel": "Document type",
+      "docTypes": {
+        "receipt": "Receipt",
+        "invoice": "Invoice",
+        "bill": "Bill"
+      },
+      "warrantyMonthsLabel": "Warranty (months)",
+      "warrantyPlaceholder": "e.g. 24"
+    },
+    "validation": {
+      "accountRequired": "Select an account matching the chosen scope.",
+      "counterAccountRequired": "Select a different destination account in the same scope.",
+      "amountRequired": "Enter a valid positive amount.",
+      "counterAmountRequired": "Enter a valid positive destination amount.",
+      "dateRequired": "Select a valid date.",
+      "categoryRequired": "Select a category matching the chosen scope.",
+      "patternRequired": "Enter a matching pattern.",
+      "nameRequired": "Enter a name.",
+      "linkTransactionRequired": "Choose a transaction to link this receipt to.",
+      "warrantyInvalid": "Enter a warranty duration between 0 and 240 months.",
+      "moduleRequired": "Keep at least one module to enable or disable.",
+      "splitAmountInvalid": "Số tiền gói đăng ký không tương thích với cách chia chi phí đã cấu hình."
+    },
+    "errors": {
+      "scopeMismatch": "Selected account or category does not match the chosen scope. Pick a matching item and confirm again."
+    },
+    "modifiedBadge": "Đã chỉnh trước khi duyệt",
+    "fieldModifiedTag": "đã sửa",
+    "invalidDraftSummary": "Hãy sửa các trường được đánh dấu để tính lại tác động chính xác và xác nhận.",
+    "applyingBanner": "Đang áp dụng thao tác này. Nếu kết nối bị gián đoạn, hãy làm mới trạng thái sau giây lát.",
+    "applyingRefreshAction": "Làm mới trạng thái",
+    "fields": {
+      "name": "Name",
+      "kind": "Type",
+      "currency": "Currency",
+      "openingBalance": "Opening balance",
+      "color": "Color",
+      "cadence": "Cadence",
+      "nextDueOn": "Next due date",
+      "status": "Status",
+      "paymentMethod": "Payment method",
+      "noneSelected": "None",
+      "provider": "Provider",
+      "decision": "Decision",
+      "endsOn": "End date",
+      "renewalAmount": "Renewal amount",
+      "noticePeriod": "Notice period",
+      "noticeUnit": "Unit",
+      "autoRenew": "Auto-renew",
+      "budget": "Budget",
+      "party": "Person / counterparty",
+      "dueOn": "Due date",
+      "label": "Label",
+      "includeReceipt": "Include attached receipt",
+      "price": "Unit price",
+      "valuationDay": "Valuation date",
+      "quantityAtoms": "Quantity (base units)",
+      "costBasis": "Acquisition cost",
+      "form": "Form",
+      "units": "Units",
+      "weight": "Gross weight",
+      "weightUnit": "Weight unit",
+      "series": "Bond series",
+      "portfolio": "Portfolio",
+      "postCashMovement": "Post settlement cash movement",
+      "asset": "Asset",
+      "netAmount": "Net amount",
+      "vatAmount": "VAT amount",
+      "costCenter": "Cost center",
+      "period": "Period",
+      "rollover": "Carry over unused balance",
+      "fundingMode": "Funding mode",
+      "ruleEnabled": "Rule active",
+      "enableModules": "Modules to enable",
+      "disableModules": "Modules to disable",
+      "autoAddedParents": "Also enables required: {{modules}}",
+      "subscriptionSplitTitle": "Chia chi phí định kỳ",
+      "dueOffsetBadge": "Hạn +{{days}} ngày",
+      "autoAccrueOn": "Tự động ghi nhận",
+      "autoAccrueOff": "Ghi nhận thủ công",
+      "splitDisabled": "Đã tắt chia sẻ",
+      "ownShareBadge": "Phần của bạn: {{amount}}",
+      "shareToHousehold": "Đồng thời đăng lên khoản thanh toán chung của hộ gia đình",
+      "shareToHouseholdWarning": "Cảnh báo: xác nhận sẽ công khai giao dịch riêng tư này vào sổ chung của hộ gia đình hiển thị cho mọi thành viên.",
+      "shareLabelPlaceholder": "Nhãn thanh toán chung (tùy chọn)",
+      "forcePostNew": "Bắt buộc ghi sổ như giao dịch mới (bỏ qua khớp lệnh)",
+      "matchTransactionDisclosure": "Sẽ liên kết với một giao dịch khớp sẵn có thay vì tạo giao dịch mới.",
+      "unlinkTransaction": "Xóa liên kết"
+    },
+    "archiveActions": {
+      "archive": "Archive account",
+      "restore": "Restore account"
+    },
+    "accountKinds": {
+      "checking": "Checking",
+      "savings": "Savings",
+      "cash": "Cash",
+      "credit": "Credit card",
+      "payment": "Payment wallet",
+      "subaccount": "Sub-account"
+    },
+    "cadences": {
+      "weekly": "Weekly",
+      "monthly": "Monthly",
+      "quarterly": "Quarterly",
+      "yearly": "Yearly",
+      "custom": "Custom"
+    },
+    "subscriptionStatuses": {
+      "active": "Active",
+      "paused": "Paused",
+      "cancelled": "Cancelled"
+    },
+    "contractKinds": {
+      "life_insurance": "Life insurance",
+      "home_insurance": "Home insurance",
+      "auto_insurance": "Auto insurance",
+      "telecom": "Internet & telecom",
+      "utilities": "Utilities",
+      "lease": "Lease / rental",
+      "loyalty": "Membership",
+      "other": "Other"
+    },
+    "contractDecisions": {
+      "undecided": "Undecided",
+      "keep": "Keep",
+      "cancel": "Cancel",
+      "renewed": "Renewed"
+    },
+    "noticeUnits": {
+      "days": "Days",
+      "months": "Months",
+      "manual": "Manual date"
+    },
+    "projectStatuses": {
+      "planned": "Planned",
+      "active": "Active",
+      "completed": "Completed"
+    },
+    "loanKinds": {
+      "expense": "Shared expense",
+      "lent": "Lent",
+      "borrowed": "Borrowed"
+    },
+    "inboxActions": {
+      "book": "Book to ledger",
+      "dismiss": "Dismiss without booking"
+    },
+    "inboxDismissNote": "Marks the inbox notification dismissed with zero ledger entries.",
+    "metalForms": {
+      "coin": "Coin",
+      "bar": "Bar",
+      "other": "Other"
+    },
+    "propertyKinds": {
+      "real_estate": "Real estate",
+      "vehicle": "Vehicle"
+    },
+    "assetCostKinds": {
+      "fuel": "Fuel",
+      "charging": "EV charging",
+      "insurance": "Insurance",
+      "service": "Service",
+      "tires": "Tires",
+      "parking_tolls": "Parking & tolls",
+      "inspection": "Inspection",
+      "wash_other": "Wash & other",
+      "financing_fee": "Financing fee",
+      "utilities": "Utilities",
+      "admin_hoa": "HOA / admin",
+      "property_tax": "Property tax",
+      "maintenance": "Maintenance",
+      "renovation": "Renovation",
+      "capex": "Capital expenditure",
+      "other": "Other"
+    },
+    "goalFundingModes": {
+      "envelope": "Virtual envelope",
+      "dedicated_account": "Dedicated account"
+    },
+    "visibility": {
+      "private": "Riêng tư",
+      "shared": "Chung"
+    }
+  },
+  "tresoWorkbench": {
+    "tabWorkbench": "Actions",
+    "commandPlaceholder": "48.20 Coffee · +5000 salary · spending…",
+    "commandSubmit": "Run local command",
+    "attachReceipt": "Attach receipt or PDF",
+    "scopeToggleLabel": "Switch scope between Mine and Ours",
+    "noAiToggle": "Chỉ cục bộ (không AI)",
+    "stagingReceiptStatus": "Encrypting and preparing receipt…",
+    "receiptsDisabledNotice": "The Receipts & invoices module is turned off for this workspace. Enable it in Workspace setup to attach and archive receipts.",
+    "quickActionsHeading": "Quick actions & instant reports",
+    "zeroLlmBadge": "Chế độ cục bộ (không AI)",
+    "localDraftRationale": "Prepared locally in Mode A — review fields and confirm to save.",
+    "transferTemplate": "transfer 100 ",
+    "defaultGoalName": "Savings goal",
+    "quickActions": {
+      "new_expense": "+ Expense",
+      "new_income": "+ Income",
+      "new_transfer": "+ Transfer",
+      "attach_receipt": "Receipt / PDF",
+      "new_budget": "+ Budget",
+      "new_goal": "+ Goal",
+      "refresh_free_quotes": "Refresh free quotes",
+      "report_spending": "Spending",
+      "report_budgets": "Budgets",
+      "report_forecast": "Forecast"
+    },
+    "reports": {
+      "get_spending_breakdown": "Spending summary",
+      "get_budget_status": "Budget progress",
+      "run_cashflow_forecast": "Cashflow forecast",
+      "get_subscriptions_by_card": "Recurring subscriptions",
+      "get_data_health": "Data health",
+      "generic": "Instant report"
+    },
+    "reportLabels": {
+      "expenses": "Expenses",
+      "income": "Income",
+      "net": "Net",
+      "noBudgets": "No active budgets in this view yet.",
+      "closingBalance": "Projected closing",
+      "lowestBalance": "Lowest point",
+      "forecastNegativeWarning": "Projected balance dips below zero during this horizon.",
+      "readySummary": "Report calculated locally from your ledger.",
+      "uncategorizedCategory": "Chưa phân loại"
+    },
+    "ambiguous": {
+      "defaultHint": "I could not match that phrase locally. Pick one of the quick actions below or connect optional AI for natural language.",
+      "accountNotFound": "No matching active account found in this currency and scope. Create an account or pick a quick action below.",
+      "transferAccountsNotFound": "Could not match two accounts in the same scope for this transfer. Try the transfer quick action below.",
+      "crossCurrencyTransfer": "Cross-currency transfers need the destination amount — open the transfer card below to fill both currencies.",
+      "categoryNotFound": "Could not match that category in this scope. Pick a quick action below.",
+      "ambiguousAccount": "Có nhiều tài khoản khớp trong phạm vi này. Hãy nhập tên tài khoản cụ thể hơn hoặc chọn thủ công.",
+      "ambiguousTransferAccounts": "Có nhiều cặp tài khoản khớp với giao dịch chuyển khoản này. Hãy nhập tên cụ thể hơn.",
+      "ambiguousCategory": "Có nhiều danh mục khớp trong phạm vi này. Hãy nhập tên danh mục cụ thể hơn."
+    },
+    "errors": {
+      "fileTooLarge": "File exceeds the 20 MB limit. Choose a smaller image or PDF.",
+      "unsupportedFile": "Unsupported file format. Attach a JPEG, PNG, WebP image, or PDF document.",
+      "generic": "Could not complete this local action. Please check your input and try again."
+    },
+    "targetVisibilityToggle": "Mục mới sẽ lưu là: {{scope}} (nhấn để đổi)",
+    "targetVisibilityReadonly": "Mục mới sẽ lưu là: {{scope}}",
+    "localOnlyReceiptBadge": "Chỉ cục bộ (0 AI OCR)",
+    "scopeMissing": {
+      "noAccountInScope": "Không có tài khoản hoạt động nào trong phạm vi đã chọn ({{scope}}). Phạm vi sẽ không tự động chuyển.",
+      "noTransferAccountsInScope": "Bạn cần ít nhất 2 tài khoản hoạt động trong phạm vi {{scope}} để tạo bản nháp chuyển khoản.",
+      "noCategoryInScope": "Không có danh mục chi tiêu hoạt động nào trong phạm vi đã chọn ({{scope}}). Phạm vi sẽ không tự động chuyển.",
+      "switchScopeCta": "Chuyển sang phạm vi: {{scope}}",
+      "openAccountsCta": "Thêm tài khoản",
+      "openRulesCta": "Thêm danh mục"
+    },
+    "quickForm": {
+      "title_new_expense": "Khoản chi mới",
+      "title_new_income": "Khoản thu mới",
+      "title_new_transfer": "Chuyển khoản mới",
+      "title_new_budget": "Ngân sách mới",
+      "title_new_goal": "Mục tiêu tiết kiệm mới",
+      "hint": "Nhập số tiền thực tế — đề xuất chỉ được tạo sau khi nhấn \"Chuẩn bị đề xuất\".",
+      "amountLabel": "Số tiền ({{currency}})",
+      "amountPlaceholder": "vd. 45,50",
+      "counterAmountLabel": "Số tiền đích ({{currency}})",
+      "limitLabel": "Hạn mức tháng ({{currency}})",
+      "targetLabel": "Số tiền mục tiêu ({{currency}})",
+      "accountLabel": "Tài khoản",
+      "fromAccountLabel": "Từ tài khoản",
+      "toAccountLabel": "Đến tài khoản",
+      "categoryLabel": "Danh mục",
+      "payeeLabel": "Người nhận hoặc ghi chú (tùy chọn)",
+      "payeePlaceholder": "vd. Siêu thị, cà phê, tiền thuê nhà",
+      "goalNameLabel": "Tên mục tiêu",
+      "goalNamePlaceholder": "vd. Quỹ khẩn cấp",
+      "dateLabel": "Ngày",
+      "submitAction": "Chuẩn bị đề xuất",
+      "cancelAction": "Hủy",
+      "privacyBlockedHint": "Hiển thị biểu mẫu để nhập số tiền khi Chế độ riêng tư đang bật."
+    },
+    "securityScreenHelpHint": "Bạn đang ở màn hình bảo mật — hướng dẫn cục bộ được ưu tiên tại đây.",
+    "commandPlaceholderMasked": "Nhập lệnh (vd. chi tiêu, ngân sách, báo cáo)…",
+    "showQuickActions": "Hiện thao tác",
+    "hideQuickActions": "Ẩn thao tác",
+    "receiptsDisabledMemberNotice": "The Receipts & invoices module is turned off for this workspace. Ask a workspace owner to enable it in Workspace setup.",
+    "enableReceiptsQuickProposal": "Prepare proposal to enable Receipts",
+    "enableReceiptsProposalTitle": "Enable Receipts & invoices module",
+    "enableReceiptsProposalRationale": "Owner requested enabling the Receipts & invoices module to attach and archive receipts in Treso.",
+    "enableReceiptsProposalChatMessage": "I prepared a workspace module proposal below. Confirm it to enable Receipts & invoices."
+  },
+  "tresoPrivacy": {
+    "maskedNotice": "Chế độ Riêng tư đang ẩn các số tiền trên màn hình này.",
+    "revealAction": "Hiện số tiền",
+    "hideAction": "Ẩn lại",
+    "confirmBlockedHint": "Hãy hiện số tiền trên thẻ này để kiểm tra trước khi xác nhận.",
+    "receiptThumbnailHidden": "Bản xem trước tài liệu bị ẩn trong Chế độ Riêng tư",
+    "chatMaskedPlaceholder": "Tin nhắn bị ẩn trong Chế độ Riêng tư",
+    "chatRevealAction": "Hiện trò chuyện",
+    "chatHideAction": "Ẩn trò chuyện",
+    "attachmentHidden": "Tệp đính kèm bị ẩn",
+    "amountPlaceholderNeutral": "Nhập số tiền"
+  },
+  "tresoGuide": {
+    "stripHeading": "Hướng dẫn cho màn hình này",
+    "openTopic": "Mở hướng dẫn",
+    "collapseStrip": "Thu gọn thanh hướng dẫn",
+    "expandStrip": "Hiện hướng dẫn cho màn hình này",
+    "focusedTopicBadge": "Chủ đề đã chọn",
+    "howItWorksButton": "Hoạt động ra sao?",
+    "interactiveBadge": "Hướng dẫn từng bước",
+    "loopbackCallbackWarning": "URL này trỏ tới môi trường cục bộ (localhost/127.0.0.1). Khi triển khai thực tế, hãy dùng URL HTTPS công khai của Tresorium.",
+    "copyFailedManualHint": "Không thể sao chép tự động — hãy bôi đen văn bản bên trên và sao chép thủ công (Ctrl/Cmd+C).",
+    "copyTemplateLabel": "Mẫu để sao chép",
+    "copyButton": "Sao chép",
+    "stepsHeadingCount": "{{count}} bước thiết lập",
+    "variantsHeading": "Chọn phương án",
+    "statusMeaningsHeading": "Ý nghĩa trạng thái",
+    "sectionActiveSignals": "Gợi ý đang hoạt động",
+    "sectionForScreen": "Cho màn hình này",
+    "sectionInteractiveGuides": "Hướng dẫn từng bước",
+    "sectionRelated": "Liên quan",
+    "sectionGeneral": "Chung",
+    "openInteractiveGuide": "Mở hướng dẫn",
+    "hiddenTipsHeading": "Mẹo đã ẩn ({{count}})",
+    "restoreSingleTip": "Khôi phục",
+    "restoreScreenTips": "Khôi phục cho màn hình này",
+    "dragHandleLabel": "Mở rộng hoặc thu gọn bảng Treso",
+    "moduleDisabledTitle": "Mô-đun này đang tắt",
+    "moduleDisabledBody": "Tắt mô-đun tùy chọn chỉ ẩn giao diện mà không xóa dữ liệu. Bạn có thể bật lại bất cứ lúc nào trong Thiết lập.",
+    "readOnlyFallbackNote": "Vai trò của bạn là Người xem (chỉ đọc). Hướng dẫn hiển thị mẹo an toàn không có thao tác ghi."
+  }
+}

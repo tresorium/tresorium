@@ -1,0 +1,412 @@
+{
+  "wealth-overview-exclusive": {
+    "title": "Wealth Hub — keeping valuations and totals aligned",
+    "body": "The Wealth screen brings investments, bonds, metals, crypto, and property into one view. Refresh free FX and gold quotes in Valuations so every asset class converts cleanly into your workspace base currency.",
+    "actionLabel": "Open Valuations & quotes",
+    "keywords": [
+      "wealth",
+      "wealth hub",
+      "valuations",
+      "quotes",
+      "base currency",
+      "asset classes"
+    ]
+  },
+  "ret-ppk-calm": {
+    "title": "How does the PPK allowance work?",
+    "body": "PPK scales as a percentage of monthly gross salary (up to 4% employee + 4% employer). If you don't participate in PPK, simply click Hide on its card — your data stays untouched.",
+    "actionLabel": "Review retirement limits",
+    "keywords": [
+      "ppk",
+      "salary",
+      "payroll",
+      "gross",
+      "limit"
+    ]
+  },
+  "ret-wrappers-guide": {
+    "title": "IKE, IKZE, PPK, PPE & OIPE explained",
+    "body": "IKE and OIPE exempt retirement gains from capital-gains tax, while IKZE reduces current income tax. Use the selector at the top to show only the wrappers you actually hold.",
+    "keywords": [
+      "ike",
+      "ikze",
+      "ppk",
+      "ppe",
+      "oipe",
+      "retirement",
+      "tax"
+    ]
+  },
+  "wealth-hub-guide": {
+    "title": "All your wealth in one calm hub",
+    "body": "The Wealth Hub brings cash accounts, portfolios, bonds, metals, crypto, and property together. You can toggle investment modules anytime in Setup without losing history.",
+    "actionLabel": "Manage accounts",
+    "keywords": [
+      "wealth",
+      "investments",
+      "bonds",
+      "metals",
+      "property"
+    ]
+  },
+  "valuations-batch-guide": {
+    "title": "Update all valuations without any API key",
+    "body": "Use Batch valuations to type current prices for stocks, ETFs, crypto, and metals in one pass — private and shared holdings stay strictly separated, >50% price jumps ask for confirmation, and saving immediately recalculates your net worth history.",
+    "actionLabel": "Open Batch valuations",
+    "keywords": [
+      "valuations",
+      "prices",
+      "manual",
+      "batch",
+      "etf",
+      "stocks",
+      "crypto",
+      "metals",
+      "csv",
+      "net worth"
+    ]
+  },
+  "valuations-missing-prices": {
+    "title": "Some holdings are missing a valuation",
+    "body": "At least one holding has no market price yet. Open Batch valuations to enter current prices manually or refresh free official feeds — net worth recalculates right away.",
+    "actionLabel": "Open Batch valuations",
+    "keywords": [
+      "valuations",
+      "missing",
+      "price",
+      "net worth",
+      "batch"
+    ]
+  },
+  "valuations-stale-prices": {
+    "title": "Refresh stale market valuations",
+    "body": "Some quotes are older than the freshness threshold. Use the free official refresh for NBP/ECB FX, gold, and bonds, or type updated prices in Batch valuations.",
+    "actionLabel": "Open Connections & data",
+    "keywords": [
+      "stale",
+      "quotes",
+      "refresh",
+      "nbp",
+      "ecb",
+      "valuations"
+    ]
+  },
+  "tax-pit38-guide": {
+    "title": "How the PIT-38 working draft is built",
+    "body": "Tresorium matches closed lots with FIFO and official NBP D-1 FX rates. Always verify completeness and missing FX notices before filing your official tax return.",
+    "actionLabel": "PIT-38 walkthrough",
+    "keywords": [
+      "pit38",
+      "pit-38",
+      "tax",
+      "fifo",
+      "dividends",
+      "nbp"
+    ]
+  },
+  "tax-oki-guide": {
+    "title": "How the annual OKI summary works",
+    "body": "OKI estimates stay strictly in your private scope and track valuation gaps, provisional denominators, and statement reconciliations without mixing shared data.",
+    "actionLabel": "OKI guide (5 statuses)",
+    "keywords": [
+      "oki",
+      "tax",
+      "annual",
+      "simulation",
+      "reconciliation"
+    ]
+  },
+  "investments-holdings-guide": {
+    "title": "Open holdings & exchange MIC codes",
+    "body": "Ensure every stock or ETF carries the right exchange MIC and listing currency so batch valuations and FX conversions stay exact.",
+    "actionLabel": "Open Batch valuations",
+    "keywords": [
+      "holdings",
+      "investments",
+      "portfolio",
+      "mic",
+      "etf",
+      "stocks"
+    ]
+  },
+  "investments-trades-fifo": {
+    "title": "Trade history drives exact FIFO lots",
+    "body": "Complete buy, sell, and commission records let Tresorium calculate accurate FIFO cost basis in both trade and base currencies.",
+    "actionLabel": "Jump to portfolio ledger",
+    "keywords": [
+      "trades",
+      "fifo",
+      "lots",
+      "cost basis",
+      "commissions"
+    ]
+  },
+  "investments-dividends-wht": {
+    "title": "Log gross dividends together with WHT",
+    "body": "For foreign payouts, record both gross dividend and withheld tax (WHT) so portfolio income summaries stay complete and accurate.",
+    "actionLabel": "Jump to portfolio ledger",
+    "keywords": [
+      "dividends",
+      "wht",
+      "withholding",
+      "gross",
+      "net"
+    ]
+  },
+  "investments-planning-rebalance": {
+    "title": "Target allocation without forced selling",
+    "body": "Set target weights and see where to direct new contributions to rebalance gradually without triggering unnecessary capital gains.",
+    "keywords": [
+      "allocation",
+      "rebalance",
+      "planning",
+      "portfolio",
+      "weights"
+    ]
+  },
+  "investments-broker-file-only": {
+    "title": "File-only broker imports — zero API keys",
+    "body": "Upload CSV/XLSX statements exported from your broker. Tresorium intentionally never asks for brokerage passwords or API secrets.",
+    "actionLabel": "Broker file import guide",
+    "keywords": [
+      "broker",
+      "import",
+      "file",
+      "csv",
+      "xlsx",
+      "ibkr",
+      "xtb",
+      "file-only"
+    ]
+  },
+  "investments-fx-missing-help": {
+    "title": "Missing FX rates for some holdings",
+    "body": "Refresh free NBP/ECB exchange rates or update valuations so your base-currency portfolio totals have no gaps.",
+    "actionLabel": "Open Batch valuations",
+    "keywords": [
+      "fx",
+      "rates",
+      "currency",
+      "nbp",
+      "investments"
+    ]
+  },
+  "tax-pit38-rules-mismatch": {
+    "title": "Notice: tax year differs from PIT-38 rule set",
+    "body": "Treat this output strictly as an indicative working draft and double-check statutory rules before submitting your return.",
+    "actionLabel": "PIT-38 step-by-step guide",
+    "keywords": [
+      "pit-38",
+      "rules",
+      "warning",
+      "draft",
+      "tax"
+    ]
+  },
+  "tax-oki-provisional-help": {
+    "title": "OKI denominator is currently provisional",
+    "body": "Until the tax year and official parameters close, the OKI figure remains provisional and may still change.",
+    "actionLabel": "Read all 5 OKI statuses",
+    "keywords": [
+      "oki",
+      "provisional",
+      "denominator",
+      "status",
+      "tax"
+    ]
+  },
+  "net-worth-overview-twr": {
+    "title": "Daily net worth history, TWR & XIRR returns",
+    "body": "Daily snapshots combine cash, brokers, bonds, metals, crypto, and property equity minus liabilities. TWR isolates portfolio performance from cash deposits, while XIRR measures your money-weighted return.",
+    "keywords": [
+      "net worth",
+      "twr",
+      "xirr",
+      "history",
+      "daily"
+    ]
+  },
+  "net-worth-fire-tab": {
+    "title": "Financial Independence (FIRE) simulator",
+    "body": "Model your target capital, safe withdrawal rate, retirement accounts, and liquidity bridge needed before pension age — all calculated deterministically from your real base currency.",
+    "keywords": [
+      "fire",
+      "financial independence",
+      "withdrawal",
+      "bridge",
+      "retirement"
+    ]
+  },
+  "net-worth-diagnostics-tab": {
+    "title": "Fixing historical valuation gaps",
+    "body": "Diagnostics highlights exact days with missing FX rates, quotes, or opening balances. Fill missing valuations or trigger a recalculation run to turn the history 100% complete.",
+    "actionLabel": "Open Data Health",
+    "keywords": [
+      "net worth",
+      "diagnostics",
+      "gaps",
+      "backfill",
+      "incomplete"
+    ]
+  },
+  "net-worth-incomplete-signal": {
+    "title": "Some historical net worth days have missing valuations",
+    "body": "Switch to Diagnostics or open Batch Valuations to fill missing prices and FX rates for those dates.",
+    "actionLabel": "Open Batch Valuations",
+    "keywords": [
+      "net worth",
+      "incomplete",
+      "valuations",
+      "gaps"
+    ]
+  },
+  "bonds-polish-treasury-guide": {
+    "title": "Polish Treasury bonds & early-redemption simulator",
+    "body": "Track OTS, ROR, DOR, TOS, COI, EDO, ROS, and ROD series with exact nominal values, CPI/NBP rate indexing, and Belka tax rules. Use the simulator to compare holding to maturity vs early redemption fees.",
+    "keywords": [
+      "bonds",
+      "edo",
+      "coi",
+      "tos",
+      "treasury",
+      "early redemption"
+    ]
+  },
+  "bonds-maturing-signal": {
+    "title": "Bond lot maturing within 90 days",
+    "body": "Check whether you want to roll the maturing series into a new emission (replacement) or transfer proceeds back to cash.",
+    "keywords": [
+      "bonds",
+      "maturing",
+      "rollover",
+      "redemption"
+    ]
+  },
+  "crypto-public-addresses-only": {
+    "title": "Watch-only public addresses & exchange CSV lots",
+    "body": "Track on-chain balances with public addresses or import exchange CSV lots. Seed phrases, private keys, and exchange API secrets are strictly forbidden and blocked.",
+    "actionLabel": "CoinGecko API guide",
+    "keywords": [
+      "crypto",
+      "wallet",
+      "public address",
+      "csv",
+      "coingecko"
+    ]
+  },
+  "crypto-reconciliation-signal": {
+    "title": "Resolve crypto balance reconciliation conflict",
+    "body": "Observed on-chain balance differs from manual/CSV lots. Choose explicitly which balance governs valuations or record the missing transfer/fee.",
+    "keywords": [
+      "crypto",
+      "reconciliation",
+      "conflict",
+      "balance"
+    ]
+  },
+  "metals-purity-spread-nbp": {
+    "title": "Precious metals: pure mass, buyback spread & NBP gold",
+    "body": "Record coins and bars with gross weight, purity (e.g. 999.9‰), and dealer spread. Daily NBP gold fixing works free without any API key; add MetalpriceAPI optionally for silver, platinum, or palladium.",
+    "actionLabel": "MetalpriceAPI guide",
+    "keywords": [
+      "metals",
+      "gold",
+      "silver",
+      "nbp",
+      "purity",
+      "spread",
+      "ounce"
+    ]
+  },
+  "metals-no-lots-signal": {
+    "title": "Add your first coin or bar lot",
+    "body": "Enter weight in grams or troy ounces plus purity and purchase cost to see both spot value and realistic buyback value after spread.",
+    "keywords": [
+      "metals",
+      "lot",
+      "coin",
+      "bar",
+      "gold"
+    ]
+  },
+  "property-equity-loans": {
+    "title": "Real estate, vehicles, appraisals & equity",
+    "body": "Track property and vehicle market appraisals alongside linked loans to calculate true net equity. Expand any asset card to inspect ledger costs, TCO, or rental returns.",
+    "keywords": [
+      "property",
+      "real estate",
+      "vehicle",
+      "equity",
+      "appraisal",
+      "loans"
+    ]
+  },
+  "property-loan-actual-vs-forecast": {
+    "title": "Actual ledger installments vs forecast payoff schedule",
+    "body": "Actual installments reflect posted loan payments in your history, while the Forecast tab simulates future interest savings from extra monthly overpayments (avalanche vs snowball).",
+    "keywords": [
+      "loan",
+      "mortgage",
+      "actual",
+      "forecast",
+      "overpayment",
+      "avalanche",
+      "snowball"
+    ]
+  },
+  "property-vehicle-tco-tab": {
+    "title": "Vehicle TCO & fuel / EV charging log",
+    "body": "Vehicle TCO separates cash outflow, operating costs, financing interest, and depreciation into economic TCO and cost per kilometer. Log odometer readings and fuel or EV charging sessions to sharpen the numbers.",
+    "keywords": [
+      "vehicle",
+      "tco",
+      "car",
+      "fuel",
+      "ev",
+      "odometer",
+      "cost per km"
+    ]
+  },
+  "property-rental-tab": {
+    "title": "Rental performance: NOI, cashflow, ROI & XIRR",
+    "body": "Rental analytics separates operating income (NOI), financing costs, capital expenditures, taxes, and market value changes so you see true cash-on-cash and total return.",
+    "keywords": [
+      "rental",
+      "noi",
+      "roi",
+      "cashflow",
+      "property",
+      "yield"
+    ]
+  },
+  "retirement-neutral-overview": {
+    "title": "Retirement tracking & country packs",
+    "body": "Statutory retirement contribution limits activate only when a supported country pack matches your workspace country. Outside those regions, track long-term savings via Goals, Investments, and Net Worth.",
+    "keywords": [
+      "retirement",
+      "country pack",
+      "savings",
+      "long-term"
+    ]
+  },
+  "bonds-neutral-overview": {
+    "title": "Fixed-income & retail bond catalog",
+    "body": "Country-specific retail treasury series activate only for supported country packs. In other countries, track bonds and fixed-income ETFs directly in Investments and Valuations.",
+    "keywords": [
+      "bonds",
+      "fixed income",
+      "country pack",
+      "valuations"
+    ]
+  },
+  "tax-report-neutral-overview": {
+    "title": "Tax worksheets depend on your workspace country",
+    "body": "Country-specific tax worksheets activate strictly when your workspace country matches a supported country pack. Regardless of country, you can export clean trade ledgers and dividend logs anytime.",
+    "keywords": [
+      "tax",
+      "country pack",
+      "export",
+      "ledger"
+    ]
+  }
+}

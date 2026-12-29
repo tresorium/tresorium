@@ -1,0 +1,901 @@
+{
+  "crypto": {
+    "title": "暗号資産残高",
+    "watchOnlyBadge": "閲覧専用",
+    "subtitle": "公開アドレスの残高監視、手動保有記録、取引所CSVインポート、残高照合を行えます。",
+    "includeArchived": "アーカイブ済みを表示",
+    "disabledTitle": "投資モジュールが無効です",
+    "disabledDescription": "暗号資産残高を管理するには、ワークスペース設定で「投資・純資産」を有効にしてください。",
+    "enableModuleAction": "ワークスペース設定を開く",
+    "errorTitle": "暗号資産データを読み込めませんでした",
+    "errorDescription": "ネットワーク接続を確認して再読み込みをお試しください。",
+    "securityNoticeTitle": "公開アドレスのみ対応 — 秘密鍵やシードフレーズは絶対に入力しないでください",
+    "securityNoticeBody": "公開アドレスを追加すると、残高照会時にその公開アドレスが設定済みのブロックチェーンRPC/Esploraプロバイダーへ送信されます。秘密鍵（WIF、hex、xprv、Solanaキーペア）、キーストア、12〜24語のシードフレーズは厳格に拒否されます。",
+    "actions": {
+      "addAddress": "公開アドレスを追加",
+      "addManual": "手動ポジションを追加",
+      "importCsv": "取引所CSVをインポート",
+      "refreshBalance": "残高を更新",
+      "archive": "アーカイブ",
+      "retry": "再試行",
+      "cancel": "キャンセル",
+      "save": "保存",
+      "updateValuations": "評価額を更新",
+      "openConnections": "データソース"
+    },
+    "toasts": {
+      "addressAdded": "閲覧専用の公開アドレスを保存しました。",
+      "balanceRefreshed": "オンチェーン監視残高スナップショットを記録しました。",
+      "addressArchived": "アドレスをアーカイブしました（監視履歴は保持されます）。",
+      "manualAdded": "手動の暗号資産ポジションを保存しました。",
+      "csvImported": "{{imported}}行をインポートしました（重複 {{duplicates}}件をスキップ）。",
+      "reconciled": "照合方針を記録しました。"
+    },
+    "addresses": {
+      "title": "監視中の公開アドレス",
+      "description": "パブリックチェーンノードから直接取得した読み取り専用のネイティブ残高です。",
+      "emptyTitle": "閲覧専用アドレスがまだありません",
+      "emptyDescription": "プロバイダーへのアドレス送信を確認のうえ、Bitcoin、EVM、またはSolanaの公開アドレスを追加してください。",
+      "archived": "アーカイブ済み",
+      "neverObserved": "未照会",
+      "observedAt": "取得日時 {{time}}",
+      "historyCount": "履歴 ({{count}})",
+      "showEmpty": "監視アドレスを追加",
+      "hideEmpty": "隠す"
+    },
+    "manual": {
+      "title": "手動ポジション・取引所CSV",
+      "description": "ノード監視スナップショットとは分離して管理される自己記録の保有ポジションです。",
+      "emptyTitle": "手動ポジションがまだありません",
+      "emptyDescription": "手動で暗号資産ロットを追加するか、取引所のCSV明細をインポートしてください。",
+      "costBasis": "取得原価",
+      "source": {
+        "manual": "手動",
+        "exchange_csv": "取引所CSV"
+      }
+    },
+    "reconciliation": {
+      "title": "残高照合",
+      "description": "新規送金やガス代・手数料が発生すると、手動台帳の保有数とオンチェーン監視残高に差異が生じます。",
+      "conflictCount": "差異 {{count}}件",
+      "manualVsObserved": "手動: {{manual}} {{symbol}} · 監視値: {{observed}} {{symbol}} · 差額: {{delta}} {{symbol}}",
+      "preferObserved": "監視値を優先",
+      "preferManual": "手動値を優先",
+      "status": {
+        "aligned": "一致",
+        "conflict": "差異あり",
+        "resolved": "解決済み",
+        "pending_observation": "初回監視待ち",
+        "manual_only": "手動入力のみ"
+      },
+      "manualOnlyDetail": "監視中のオンチェーンアドレスなし — 手動残高：{{manual}} {{symbol}}"
+    },
+    "prices": {
+      "title": "CoinGecko 現物価格・履歴",
+      "description": "追跡対象資産のキャッシュ済み評価価格です。",
+      "points": "価格ポイント {{count}}件",
+      "spotAt": "取得 {{time}} · {{source}}",
+      "dayCol": "日付",
+      "timestampCol": "取得時刻",
+      "priceCol": "価格",
+      "noHistory": "過去の価格データはまだありません。",
+      "stale": "古いキャッシュ",
+      "entitlementMissing": "価格更新には権限（エンタイトルメント）が必要です",
+      "sources": {
+        "manual_entry": "Manual entry"
+      }
+    },
+    "addressDialog": {
+      "title": "閲覧専用の公開アドレスを追加",
+      "description": "公開受取アドレスのみを入力してください。秘密鍵やリカバリーシードは絶対に入力しないでください。",
+      "secretWarning": "セキュリティ検証：WIF鍵、64桁hex秘密鍵、xprv、キーストア、12〜24語シードフレーズはRPC通信前に遮断されます。",
+      "labelPlaceholder": "例：ハードウェアウォレット コールドBTC",
+      "addressPlaceholder": "bc1q...、0x...、またはSolanaアドレス",
+      "disclosureCheckbox": "この残高を照会する際、公開アドレスが外部のRPC/Esploraプロバイダーへ送信されることを理解しました。",
+      "fetchInitial": "登録直後に現在のオンチェーン残高を取得する"
+    },
+    "manualDialog": {
+      "title": "手動暗号資産ポジションを追加",
+      "description": "監視中のRPCスナップショットを変更せずに保有ポジションを記録します。"
+    },
+    "csvDialog": {
+      "title": "取引所CSVをインポート",
+      "description": "現物買付、売却、入金、出金、手数料を決定論的に解析します。",
+      "useTemplate": "サンプルCSVを入力"
+    },
+    "fields": {
+      "chain": "ネットワーク",
+      "visibility": "公開範囲",
+      "label": "ラベル",
+      "address": "公開アドレス",
+      "symbol": "通貨シンボル",
+      "tradeKind": "売買区分",
+      "quantity": "数量",
+      "acquiredAt": "日時",
+      "costBasis": "取得原価",
+      "currency": "通貨",
+      "externalId": "外部ID（任意）",
+      "notes": "メモ（任意）",
+      "csvText": "CSV内容"
+    },
+    "errors": {
+      "secretForbidden": "秘密鍵、シードフレーズ、キーストアの入力は厳禁です。",
+      "cardSecretForbidden": "カード機密情報は入力できません。",
+      "disclosureRequired": "先にRPC/Esploraプロバイダーへの公開アドレス送信確認にチェックを入れてください。",
+      "invalidAddress": "選択したネットワークの有効な公開アドレスを入力してください。",
+      "unsupportedChain": "非対応のブロックチェーンネットワークです。",
+      "duplicateAddress": "この公開アドレスはこの公開範囲に既に登録されています。",
+      "chainMismatch": "RPCノードが想定と異なるチェーンIDを返しました。",
+      "duplicateExternalId": "この外部IDを持つポジションは既に存在します。",
+      "coingeckoMismatch": "CoinGecko資産IDはネットワークのネイティブ通貨と一致する必要があります。",
+      "invalidCsv": "取引所CSVの行を解析できませんでした。",
+      "invalidQuantity": "数量、価格、日付形式を確認してください。",
+      "moduleDisabled": "先にワークスペース設定で「投資・純資産」を有効にしてください。",
+      "forbidden": "現在のワークスペース権限ではこの操作を行えません。",
+      "generic": "暗号資産リクエストを完了できませんでした。もう一度お試しください。"
+    },
+    "summary": {
+      "holdingsValue": "暗号資産評価額",
+      "observedValue": "監視ウォレット評価額",
+      "manualValue": "手動保有評価額",
+      "observedAlso": "監視ウォレット：{{amount}}",
+      "noValuationYet": "市場評価はまだありません",
+      "valuedCount": "評価済み：{{valued}} 件",
+      "positionsCount": "追跡中の項目",
+      "positionsSub": "手動 {{manual}} · 監視 {{addresses}}",
+      "observedAlsoLabel": "ウォッチ専用ウォレット：",
+      "closedManualPositions": "手動ポジションはすべて決済済み",
+      "partialValuation": "一部評価：保有 {{open}} 件中 {{valued}} 件を評価済み"
+    },
+    "chains": {
+      "other": "Other network"
+    },
+    "tradeKinds": {
+      "buy": "Buy",
+      "sell": "Sell",
+      "deposit": "Deposit",
+      "withdrawal": "Withdrawal",
+      "fee": "Fee"
+    }
+  },
+  "metals": {
+    "title": "現物貴金属",
+    "subtitle": "地金型コイン・インゴットの正確な純量、買取スプレッド控除後評価額、およびNBP公式金価格を管理します。",
+    "refresh": "価格を更新",
+    "refreshing": "更新中…",
+    "addLot": "貴金属ロットを追加",
+    "disabled": {
+      "title": "「投資・純資産」モジュールはオフです",
+      "description": "現物の金、銀、プラチナ、パラジウムを管理するには、ワークスペース設定で「投資・純資産」を有効にしてください。",
+      "action": "ワークスペース設定を開く"
+    },
+    "controls": {
+      "unitLabel": "表示単位",
+      "unitGrams": "グラム (g)",
+      "unitOunces": "トロイオンス (t oz)",
+      "currencyLabel": "通貨",
+      "metalLabel": "チャート対象金属",
+      "includeArchived": "アーカイブ済みを表示"
+    },
+    "metalNames": {
+      "XAU": "金 (XAU)",
+      "XAG": "銀 (XAG)",
+      "XPT": "プラチナ (XPT)",
+      "XPD": "パラジウム (XPD)"
+    },
+    "forms": {
+      "coin": "コイン",
+      "bar": "インゴット / バー",
+      "other": "その他"
+    },
+    "visibility": {
+      "shared": "共有",
+      "private": "個人"
+    },
+    "summary": {
+      "costLabel": "取得原価",
+      "spotLabel": "スポット評価額",
+      "buybackLabel": "買取評価額（スプレッド後）",
+      "spreadCostLabel": "ディーラースプレッド差額",
+      "spotGainLabel": "スポット比",
+      "buybackGainLabel": "買取価格比",
+      "lotsCount": "{{total}}ロット中 {{valued}}ロット評価済み",
+      "pureMassLabel": "純重量",
+      "fxOrQuoteMissing": "価格または為替レート待ち",
+      "byMetalTitle": "金属別保有状況"
+    },
+    "chart": {
+      "title": "国際スポット価格・推移",
+      "description": "表示単位 ({{unit}}) と通貨 ({{currency}}) は価格表示のみを変換し、保存された純重量は一切変更しません。",
+      "spotNow": "スポット: {{price}}",
+      "delayedNotice": "フィード遅延: 約{{seconds}}秒（{{tier}} · {{source}}）",
+      "delayLive": "フィードソース: {{tier}} · {{source}}",
+      "stale": "古いキャッシュ",
+      "entitlementMissing": "リアルタイム更新には価格権限が必要です。キャッシュまたは手動データを表示しています。",
+      "pollHint": "タブ表示中は{{seconds}}秒ごとに自動更新されます。",
+      "tradingViewNotice": "インタラクティブチャートは TradingView Lightweight Charts™ (Apache-2.0, Copyright TradingView, Inc.) により提供されています。",
+      "tradingViewLinkLabel": "TradingView",
+      "noHistory": "選択した金属の過去価格キャッシュはまだありません。",
+      "tableCaption": "チャート系列に対応する価格履歴テーブル",
+      "colDay": "日付",
+      "colQuotedAt": "取得時刻",
+      "colPricePerUnit": "価格 ({{currency}} / {{unit}})",
+      "colSource": "ソース",
+      "scopeLabel": "価格系列のスコープ"
+    },
+    "nbp": {
+      "title": "NBP公式 金基準価格 (PLN/g)",
+      "badge": "goldPL:XAU · 公示値",
+      "description": "ポーランド国立銀行（NBP）による純金1g（1000‰）の公式公示値です。国際XAUスポットフィードとは厳密に分離されます。",
+      "noQuote": "キャッシュ済みのNBP公式金価格はまだありません。",
+      "rateLabel": "公式公示価格",
+      "effectiveDayLabel": "適用日: {{day}}",
+      "separationNote": "参考表示のみ — 上記の国際スポット保有評価は {{instrument}} 基準のままです。",
+      "colDay": "適用日",
+      "colRate": "NBP価格 (PLN/g)"
+    },
+    "lots": {
+      "title": "現物貴金属ロット",
+      "description": "総重量、品位 (‰)、純重量を有理数で厳密に保持し、単位・通貨を切り替えても誤差が生じません。",
+      "emptyTitle": "貴金属ロットがまだありません",
+      "emptyDescription": "コイン、インゴット、その他の現物貴金属ロットを追加して純重量と買取評価額を追跡しましょう。",
+      "viewerNotice": "閲覧者権限は読み取り専用です。ロットの追加・更新はワークスペースオーナーまたは編集者に依頼してください。",
+      "pureLabel": "純重量",
+      "grossLabel": "総重量 × 品位",
+      "spreadLabel": "買取スプレッド",
+      "acquiredLabel": "取得日",
+      "costLabel": "取得原価",
+      "spotLabel": "スポット",
+      "buybackLabel": "買取額",
+      "archivedBadge": "アーカイブ済み",
+      "edit": "編集",
+      "archive": "アーカイブ",
+      "archiveConfirmTitle": "貴金属ロットをアーカイブしますか？",
+      "archiveConfirmDescription": "アーカイブすると {{name}} は有効合計から除外されますが、過去の記録は保持されます。",
+      "archiveConfirmAction": "ロットをアーカイブ"
+    },
+    "dialog": {
+      "createTitle": "現物貴金属ロットを追加",
+      "createDescription": "コインまたはインゴットの重量、品位（パーミル ‰）、取得原価、ディーラー買取スプレッドを記録します。",
+      "editTitle": "貴金属ロットを編集",
+      "editDescription": "記録された重量、品位、取得原価、またはディーラースプレッドを更新します。",
+      "unitMassNote": "純重量は総重量と品位から厳密な有理数として1回計算されます。"
+    },
+    "fields": {
+      "visibility": "公開範囲",
+      "metalCode": "金属種別",
+      "form": "形状",
+      "name": "ロット名",
+      "namePlaceholder": "例：ブリタニア金貨 1 oz",
+      "units": "個数",
+      "grossWeight": "1個あたりの総重量",
+      "grossUnit": "入力重量単位",
+      "purityPerMille": "品位 (‰)",
+      "acquiredOn": "取得日",
+      "costAmount": "総取得原価",
+      "costCurrency": "取得通貨",
+      "spreadPercent": "買取スプレッド (%)",
+      "notes": "メモ（任意）"
+    },
+    "errors": {
+      "moduleDisabled": "先にワークスペース設定で「投資・純資産」を有効にしてください。",
+      "forbidden": "現在のワークスペース権限では貴金属ロットを編集できません。",
+      "notFound": "この貴金属ロットは現在の公開範囲内に見つかりませんでした。",
+      "cardSecretForbidden": "カード機密情報の入力は厳禁です。",
+      "invalidLot": "重量、品位 (0 < ‰ ≤ 1000)、取得原価、スプレッド (0〜100%) を確認してください。",
+      "generic": "貴金属データの読み込みまたは更新に失敗しました。もう一度お試しください。"
+    },
+    "actions": {
+      "updateValuations": "評価額を更新",
+      "openConnections": "データソース"
+    }
+  },
+  "property": {
+    "title": "不動産・車両・負債",
+    "subtitle": "不動産・車両の評価額推移、厳密なローン返済予定表、借入完済プランニングを管理します。",
+    "errorTitle": "不動産・負債データを読み込めませんでした",
+    "moduleDisabledTitle": "「投資・純資産」モジュールが無効です",
+    "moduleDisabledDescription": "不動産、ローン、完済プランを管理するには、ワークスペース設定でモジュールを有効にしてください。",
+    "openSetup": "ワークスペース設定を開く",
+    "refresh": "更新",
+    "addProperty": "資産を追加",
+    "editProperty": "資産を編集",
+    "propertyDialogDesc": "取得情報、任意の売却収入、資産詳細を記録します。",
+    "addAppraisal": "評価額を記録",
+    "addLoan": "ローンを追加",
+    "editLoan": "ローンを編集",
+    "loanDialogDesc": "厳密な有理数償却計算を行います。金利や方式を更新すると将来の返済回が再計算されます。",
+    "recordPayment": "返済を記録",
+    "kpiAssets": "資産評価額",
+    "kpiAssetsSub": "保有中 {{active}}件 · 売却済 {{disposed}}件",
+    "kpiDebt": "ローン残高",
+    "kpiDebtSub": "返済中 {{active}}件 · 完済 {{closed}}件",
+    "kpiEquity": "純エクイティ",
+    "fxMissingNote": "{{count}}件に基準通貨への為替レートがありません",
+    "assetsTitle": "不動産・車両",
+    "assetsDescription": "取得日・売却日および定期評価額のタイムラインです。",
+    "assetsEmptyTitle": "不動産・車両がまだありません",
+    "assetsEmptyDescription": "不動産または車両を追加して、評価額履歴や紐付きローンを記録しましょう。",
+    "disposedBadge": "売却済 {{day}}",
+    "acquiredMeta": "取得 {{day}} · 原価 {{cost}}",
+    "proceedsMeta": "売却額 {{amount}}",
+    "gainLossLabel": "損益 {{amount}}",
+    "equityLabel": "純資産 {{amount}}",
+    "appraisalTimelineTitle": "評価額履歴",
+    "loansTitle": "ローン・住宅ローン",
+    "loansDescription": "記帳済みの実績返済と将来の予測返済スケジュールは厳格に分離して管理されます。",
+    "loansEmptyTitle": "ローンがまだ記録されていません",
+    "loansEmptyDescription": "住宅ローン、自動車ローン、個人ローンを追加して通常返済と繰上返済を管理しましょう。",
+    "closedBadge": "完済済み",
+    "loanMeta": "年率 {{rate}} · 返済額 {{payment}} · 残 {{remaining}}/{{term}}か月",
+    "principalMeta": "当初元本 {{amount}}",
+    "actualTab": "実績 ({{count}})",
+    "forecastTab": "予測 ({{months}}か月)",
+    "actualSummary": "返済合計 {{total}}（うち利息 {{interest}}）",
+    "forecastSummary": "予測残余利息 {{interest}}",
+    "actualEmpty": "実績返済がまだ記録されていません。",
+    "forecastEmpty": "予定されている残余返済はありません。",
+    "plannerTitle": "ローン完済プランナー",
+    "plannerDescription": "完済ローンの返済額を自動繰り越ししながら、アバランチ方式とスノーボール方式を比較します。",
+    "extraMonthlyLabel": "毎月の追加返済予算 ({{currency}})",
+    "simulate": "試算する",
+    "simulating": "試算中…",
+    "plannerEmpty": "返済戦略を試算するには、残高がプラスの有効なローンを追加してください。",
+    "baselineCard": "最低返済のみ",
+    "monthsCount": "{{months}}か月",
+    "totalInterestLabel": "総利息 {{amount}}",
+    "debtFreeDateLabel": "完済予定 {{date}}",
+    "recommendedBadge": "利息最小",
+    "savedSummary": "利息 {{interest}} 節約 · {{months}}か月短縮",
+    "visPrivate": "個人",
+    "visShared": "共有",
+    "noneProperty": "なし",
+    "colDate": "日付",
+    "colMethod": "手法",
+    "colValue": "評価額",
+    "colNotes": "メモ",
+    "colOpening": "期首残高",
+    "colPrincipal": "元本",
+    "colInterest": "利息",
+    "colExtra": "繰上返済",
+    "colTotal": "合計",
+    "colOutstanding": "残高",
+    "colLoan": "ローン",
+    "colBalance": "残高",
+    "colRate": "金利",
+    "colPayoffMonth": "完済月数",
+    "colDebtFreeDate": "完済予定",
+    "assetKinds": {
+      "real_estate": "不動産",
+      "vehicle": "車両"
+    },
+    "methods": {
+      "manual": "手動",
+      "appraisal": "査定・鑑定",
+      "market_index": "市場指数",
+      "purchase": "購入価格",
+      "disposal": "売却価格"
+    },
+    "loanKinds": {
+      "mortgage": "住宅ローン",
+      "auto": "自動車ローン",
+      "personal": "フリー・個人ローン",
+      "credit_card": "クレジットカード",
+      "student": "奨学金・教育ローン",
+      "other": "その他"
+    },
+    "modes": {
+      "shorten": "期間短縮型",
+      "reduce": "返済額軽減型"
+    },
+    "strategies": {
+      "avalanche": "アバランチ（高金利優先）",
+      "snowball": "スノーボール（少額残高優先）"
+    },
+    "fields": {
+      "visibility": "公開範囲",
+      "currency": "通貨",
+      "kind": "種別",
+      "name": "名称",
+      "lender": "借入先（任意）",
+      "acquiredOn": "取得日",
+      "acquisitionCost": "取得原価",
+      "disposedOn": "売却日",
+      "disposalProceeds": "売却収入",
+      "notes": "メモ",
+      "prepaymentMode": "繰上返済の効果",
+      "principal": "元本",
+      "ratePct": "年率 (%)",
+      "termMonths": "返済期間（か月）",
+      "remainingMonths": "残余期間（か月）",
+      "linkedProperty": "紐付け資産",
+      "startedOn": "開始日",
+      "extraPrepayment": "追加繰上返済額",
+      "extraOnly": "繰上返済のみ（月次約定返済日以外）",
+      "paymentOverride": "返済額の手動上書き（任意）"
+    },
+    "errors": {
+      "moduleDisabled": "先にワークスペース設定で「投資・純資産」を有効にしてください。",
+      "forbidden": "現在の権限では資産やローンを編集できません。",
+      "notFound": "現在の公開範囲内に資産またはローンが見つかりませんでした。",
+      "cardSecretForbidden": "カード機密情報の入力は厳禁です。",
+      "conflict": "現在の資産またはローンの状態と競合しています。",
+      "invalidInput": "日付、金額、金利、期間の各項目を確認してください。",
+      "generic": "不動産・ローンデータの読み込みまたは更新に失敗しました。"
+    },
+    "plannerToggle": "シミュレーターを開く",
+    "acquiredDayPrefix": "取得日 {{day}} ・取得原価",
+    "proceedsPrefix": "売却収入",
+    "gainLossPrefix": "損益",
+    "equityPrefix": "純資産価値"
+  },
+  "netWorth": {
+    "title": "純資産推移",
+    "subtitle": "未来情報の先読みやウォレット残高の遡及捏造を行わず、全資産クラスを日次で再構築します。",
+    "recompute": "履歴を再計算",
+    "recomputing": "再計算中…",
+    "openSetup": "ワークスペース設定を開く",
+    "disabledTitle": "「投資・純資産」モジュールが無効です",
+    "disabledDescription": "日次の純資産推移を表示するには、ワークスペース設定でモジュールを有効にしてください。",
+    "errorTitle": "純資産推移を読み込めませんでした",
+    "emptyTitle": "純資産推移がまだありません",
+    "emptyDescription": "再計算を実行して、日次の資産・負債・純資産を構築してください。",
+    "kpi": {
+      "total": "純資産",
+      "assets": "総資産",
+      "liabilities": "総負債",
+      "status": "完全性",
+      "change": "期間増減: {{delta}}",
+      "generation": "世代 #{{gen}}",
+      "twr": "時間加重収益率 (TWR)",
+      "xirr": "金額加重収益率 (XIRR)",
+      "twrSub": "サブ期間 {{count}}件",
+      "xirrSub": "外部入出金 {{flows}}件、内部振替 {{transfers}}件除外",
+      "unavailable": "算出不可",
+      "changeIncludesContributions": "期間増減（入出金含む）：{{delta}}"
+    },
+    "perfWarn": {
+      "EMPTY_PERIODS": "最低2日間のデータが必要",
+      "MISSING_BOUNDARY_VALUATION": "境界日の評価額が欠損",
+      "NON_POSITIVE_START": "期首残高が0以下",
+      "INSUFFICIENT_FLOWS": "正負両方向のフローが必要",
+      "NO_SIGN_CHANGE": "フロー符号の変化なし",
+      "MULTIPLE_SIGN_CHANGES": "複数の解が存在 — 手動分析推奨",
+      "UNRESOLVED_BRACKET": "ソルバー範囲外",
+      "UNRESOLVED_CONVERGENCE": "収束せず"
+    },
+    "status": {
+      "complete": "完全",
+      "gaps": "価格欠損 {{count}}件"
+    },
+    "chart": {
+      "title": "純資産の推移",
+      "attribution": "Charting by TradingView",
+      "partialNotice": "一部評価で描画中：{{instruments}} 銘柄に価格欠落（{{gaps}} 件）。",
+      "insufficientHistory": "推移グラフの描画には2日以上の日次スナップショットが必要です。",
+      "includesContributionsNote": "純資産の増減には市場変動に加え入出金も含まれます。"
+    },
+    "breakdown": {
+      "title": "資産・負債の内訳",
+      "cash": "現金・預金",
+      "broker": "証券口座資産",
+      "wallet": "監視ウォレット",
+      "walletUnobserved": "未監視",
+      "manualCrypto": "手動暗号資産",
+      "metals": "貴金属",
+      "property": "不動産・車両",
+      "bonds": "国債",
+      "receivables": "個人未収債権",
+      "loans": "ローン",
+      "payables": "個人未払債務",
+      "unvalued": "未評価",
+      "partial": "一部評価"
+    },
+    "gaps": {
+      "title": "評価ギャップ",
+      "description": "0円補完を行わずに、{{count}}件の市場価格欠損を検出しました。",
+      "noneDescription": "選択期間のすべての評価資産に最新価格があります。",
+      "groupedDescription": "{{instruments}} 銘柄で計 {{count}} 件の日次価格が不足しています。",
+      "fixInValuations": "評価額を更新",
+      "lastKnown": "最終確認：{{day}}",
+      "daysMissing": "{{count}} 日不足"
+    },
+    "table": {
+      "title": "日次スナップショット",
+      "day": "日付"
+    },
+    "errors": {
+      "moduleDisabled": "先にワークスペース設定で「投資・純資産」を有効にしてください。",
+      "forbidden": "現在の権限では純資産を再計算できません。",
+      "staleEpoch": "再計算中にワークスペースメンバー構成が変更されました。再試行してください。",
+      "staleRevision": "再計算中に元レコードが更新されました。再試行してください。",
+      "generic": "純資産推移の読み込みまたは再計算に失敗しました。"
+    },
+    "tabs": {
+      "overview": "概要と推移",
+      "daily": "日次内訳",
+      "fire": "FIREシミュレーター",
+      "diagnostics": "診断"
+    },
+    "ranges": {
+      "1M": "1ヶ月",
+      "6M": "6ヶ月",
+      "1Y": "1年",
+      "3Y": "3年",
+      "ALL": "全期間"
+    }
+  },
+  "connections": {
+    "title": "連携とデータソース",
+    "subtitle": "無料の公式レートをワンクリックで更新するか、ご自身のBYOK APIキーを接続します — ワークスペースの保管庫に暗号化保存されます。",
+    "byokBadge": "独自キー (BYOK)",
+    "refreshPage": "状態を更新",
+    "loadingTitle": "データソースを読み込み中",
+    "loadingDescription": "公式フィードとワークスペースのプロバイダー状態を確認しています…",
+    "errorTitle": "データソースを読み込めませんでした",
+    "errorDescription": "Tresoriumへの接続を確認してもう一度お試しください。",
+    "readOnlyBannerTitle": "読み取り専用の連携ステータス",
+    "readOnlyBannerMember": "APIキーの保存・テスト・削除はワークスペース所有者のみが行えます。無料の公式ソースは引き続き更新できます。",
+    "readOnlyBannerViewer": "閲覧者権限のため、キーや更新操作にはアクセスせずステータスのみ表示されます。",
+    "free": {
+      "title": "無料の公式ソース（APIキー不要）",
+      "description": "すべてのワークスペースですぐに利用できます — 外部登録は不要です。",
+      "badge": "APIキー不要",
+      "refreshButton": "無料レートを今すぐ更新",
+      "refreshing": "更新中…",
+      "viewerDisabledHint": "レートの更新にはメンバーまたは所有者権限が必要です。",
+      "fxTitle": "NBP / ECB 為替レート",
+      "fxLatest": "最新レート: {{date}}",
+      "fxCurrencies": "通貨: {{currencies}}",
+      "fxNone": "有効な口座に外貨はありません",
+      "goldTitle": "NBP 金価格 (PLN/g)",
+      "goldLatest": "{{price}} PLN/g（{{date}}）",
+      "goldPending": "NBPから更新可能",
+      "walletsTitle": "オンチェーン暗号資産ウォレット",
+      "walletsCount": "有効な監視専用アドレス: {{count}}",
+      "bondsTitle": "ポーランド国債",
+      "bondsCount": "ローカル計算 (EDO/COI/TOS/ROR/DOR): {{count}}",
+      "refreshedOk": "無料ソースを更新しました（為替: {{fxCount}}、ウォレット: {{walletsCount}}）。",
+      "refreshedPartial": "無料ソースを一部更新しました（為替: {{fxCount}}、ウォレット: {{walletsCount}}）。キャッシュ値は保持されました。",
+      "cooldownError": "無料ソースの更新は一時的に制限されています。{{seconds}}秒後に再試行してください。"
+    },
+    "byok": {
+      "sectionTitle": "任意の個人APIキー (BYOK)",
+      "sectionDescription": "必要なソースだけ接続してください。各キーはワークスペースDEKで暗号化され、平文で返されることはありません。"
+    },
+    "status": {
+      "connected": "連携済み",
+      "envConnected": "サーバー環境変数",
+      "notConfigured": "未設定",
+      "keyHint": "キー: {{hint}}",
+      "tierLabel": "プラン: {{tier}}",
+      "lastTestedOk": "最終テスト: 正常（{{date}}）",
+      "lastTestedError": "最終テスト: エラー（{{date}}）"
+    },
+    "tiers": {
+      "demo": "Demo (api.coingecko.com)",
+      "coingeckoPro": "Pro (pro-api.coingecko.com)",
+      "free": "Basic / 無料",
+      "paid": "有料",
+      "pro": "Pro"
+    },
+    "actions": {
+      "connectWithTreso": "設定ガイド（{{minutes}}分）",
+      "rotateKey": "キーを変更",
+      "saveKey": "暗号化して保存",
+      "testKey": "接続テスト",
+      "testing": "テスト中…",
+      "deleteKey": "キーを削除",
+      "deleting": "削除中…",
+      "openBanks": "銀行連携を開く",
+      "openAiSettings": "AI設定を開く",
+      "openValuations": "評価額一括更新",
+      "copyCallbackUrl": "リダイレクトURLをコピー",
+      "copied": "コピーしました",
+      "configure": "設定する",
+      "copiedNotice": "クリップボードにコピーしました。",
+      "copyFailedNotice": "コピーできませんでした — 手動でコピーしてください。"
+    },
+    "form": {
+      "apiKeyLabel": "あなたのAPIキー",
+      "apiKeyPlaceholder": "APIキーを貼り付け…",
+      "tierSelectLabel": "APIプラン階層",
+      "missingApiKey": "保存前にAPIキーを貼り付けてください。",
+      "envManagedNote": "このプロバイダーはサーバー環境変数を使用しています。ワークスペースキーを保存すると暗号化保管庫で上書きされます。",
+      "enableAppIdLabel": "Enable Banking Application ID",
+      "enableAppIdPlaceholder": "アプリケーションIDを貼り付け…",
+      "enablePrivateKeyLabel": "RSA秘密鍵 (PEM)",
+      "enablePrivateKeyPlaceholder": "-----BEGIN PRIVATE KEY-----",
+      "enableRedirectLabel": "固定コールバックURL (Redirect URL)",
+      "enableMissingFields": "Application IDとRSA秘密鍵 (PEM) の両方を入力してください。"
+    },
+    "notices": {
+      "keySaved": "{{provider}} のキーを暗号化して保管庫に保存しました。",
+      "keyDeleted": "{{provider}} のキーを削除しました。キャッシュ済みの価格は保持されます。",
+      "bankConfigSaved": "Enable Bankingの認証情報を保管庫に保存しました。",
+      "bankConfigDeleted": "Enable Banking設定を保管庫から削除しました。",
+      "testOk": "{{provider}} 接続成功（{{latencyMs}} ms · {{instrument}}: {{price}} {{currency}}）。",
+      "testOkUnsaved": "{{provider}} キー検証成功（{{latencyMs}} ms · {{instrument}}: {{price}} {{currency}}）。保存するには「暗号化して保存」をクリックしてください。",
+      "testRateLimited": "{{provider}} のテスト上限に達しました。{{seconds}}秒後に再試行してください。"
+    },
+    "deleteDialog": {
+      "title": "{{provider}} の認証情報を削除しますか？",
+      "marketDescription": "キーは保管庫から完全に削除されます。このワークスペースにキャッシュ済みの履歴価格は保持されます。",
+      "bankDescription": "Enable Banking設定の削除は、有効な銀行連携や保留中の認可がない場合にのみ許可されます。",
+      "confirm": "保管庫から削除"
+    },
+    "techNote": {
+      "summary": "TresoriumによるAPIキーと価格キャッシュの保護方法",
+      "encryptionBody": "すべてのキーは強制RLS付きPostgreSQLへ保存される前に、ワークスペース共有DEKによるエンベロープ暗号化 (AES-256-GCM) が施されます。平文キーはブラウザやログに出力されず、未保存の入力は切替・サインアウト時に自動消去されます。",
+      "isolationBody": "BYOKキーで取得した価格はワークスペースとスコープ（個人/共有）ごとに厳格に分離され、他アカウントと共有されたりZIPエクスポートに含まれたりすることはありません。"
+    },
+    "errors": {
+      "notConfigured": "このプロバイダーにはAPIキーが設定されていません。テスト前にキーを貼り付けてください。",
+      "rateLimited": "プロバイダーの制限またはクールダウン中です。しばらく待ってから再試行してください。",
+      "invalidApiKey": "プロバイダーによりAPIキーが拒否されました (HTTP 401)。キーと選択プランを確認してください。",
+      "entitlementDenied": "このキーには選択したプランまたは市場への権限がありません（例: Basicでの米国以外市場、またはDemoキーのProテスト）。",
+      "timeout": "プロバイダーが時間内に応答しませんでした。しばらくして再試行してください。",
+      "providerError": "テスト中にプロバイダーから技術エラーが返されました。後ほどお試しください。",
+      "invalidTier": "選択されたプランはこのプロバイダーでは無効です。",
+      "credentialIntegrity": "保管庫の認証情報の整合性検証に失敗しました。キーを再保存してください。",
+      "bankConfigInUse": "有効な銀行連携、保留中の認可、または失効処理がある間はEnable Bankingを変更・削除できません。",
+      "bankConfigChanged": "操作中にEnable Banking設定が変更されました。ページを更新して再試行してください。",
+      "invalidRsaKey": "有効なPEM形式のRSA秘密鍵 (PKCS#1またはPKCS#8) を入力してください。",
+      "invalidRedirectUrl": "Redirect URLは有効なHTTPSアドレスである必要があります。",
+      "forbidden": "この操作にはワークスペース所有者権限が必要です。",
+      "generic": "操作に失敗しました。もう一度お試しください。"
+    },
+    "providers": {
+      "enable_banking": {
+        "name": "Enable Banking (PSD2)",
+        "shortDescription": "オープンバンキング経由で欧州銀行の残高・取引を読み取り専用取得（AISのみ）。",
+        "planLabel": "個人利用 (Restricted Mode)",
+        "caveat": "PSD2同意の有効期間は銀行により異なり定期更新が必要です。Restricted Modeは個人口座の読み取り専用連携用です。",
+        "signupLabel": "Enable Bankingパネルを開く"
+      },
+      "coingecko": {
+        "name": "CoinGecko",
+        "shortDescription": "監視ウォレットおよび手動暗号資産保有の自動価格取得。",
+        "planLabel": "DemoまたはProプラン",
+        "caveat": "キーに合う階層を選択してください: Demo (api.coingecko.com) または有料Pro (pro-api.coingecko.com)。オンチェーン残高はキーなしでも更新できます。",
+        "signupLabel": "CoinGecko Developer Dashboardを開く"
+      },
+      "twelvedata": {
+        "name": "Twelve Data",
+        "shortDescription": "証券口座ポートフォリオ向けの株式・ETF自動価格取得。",
+        "planLabel": "Basic (米国) または有料プラン",
+        "caveat": "無料Basicは主に米国市場向けの日次上限付きです。欧州ETFやワルシャワ市場 (XETR/XWAR) には有料プランまたは一括手動評価をご利用ください。",
+        "signupLabel": "Twelve Dataに登録"
+      },
+      "metalpriceapi": {
+        "name": "MetalpriceAPI",
+        "shortDescription": "銀 (XAG)、プラチナ (XPT)、パラジウム (XPD)、およびトロイオンス建て金のスポット価格。",
+        "planLabel": "無料枠または有料プラン",
+        "caveat": "公式NBP金価格 (PLN/g) はAPIキー不要で利用できます。MetalpriceAPIは銀・白金・パラジウムやUSD/EURトロイオンス価格用の任意オプションです。",
+        "signupLabel": "MetalpriceAPIに登録"
+      },
+      "ai_byok": {
+        "name": "AIアシスタント & Treso（モードB）",
+        "shortDescription": "独自キー（Claude、OpenAI、Gemini、OpenRouter）またはローカルOllamaによる任意のTresoチャット、レシートOCR、カテゴリ提案。",
+        "planLabel": "独自APIキーまたはローカルOllama",
+        "caveat": "AIは既定でオフです。各機能に個別の同意が必要で、会話はブラウザメモリ内のみに保持されます。",
+        "signupLabel": "AIプロバイダーコンソールを開く",
+        "activeStatus": "有効 (BYOK)",
+        "localStatus": "ローカル (Ollama)",
+        "disabledStatus": "オフ",
+        "unknownStatus": "AIステータス不明"
+      }
+    },
+    "guide": {
+      "subtitle": "ステップガイド · AI不使用（AIへデータ送信なし）",
+      "backToTreso": "Tresoに戻る",
+      "estimatedTime": "約{{minutes}}分",
+      "stepsHeading": "3ステップ設定",
+      "copyCallbackHeading": "固定Redirect URL",
+      "copyCallbackHint": "このURLをコピーし、Enable Banking Control Panelの許可リダイレクトURLに追加してください。",
+      "caveatHeading": "確認事項",
+      "focusFormButton": "キー入力フォームへ",
+      "openAiSettingsButton": "AI設定を開く",
+      "statusTesting": "プロバイダー接続をテスト中…",
+      "statusOk": "成功！プロバイダーキーが正常に応答しました。",
+      "statusError": "テストでエラーが発生しました — カードのメッセージまたは選択プランを確認してください。",
+      "zeroAiNotice": "このガイドは100%ローカル動作です。キーや金融データがAIチャットへ送信されることはありません。",
+      "enable_banking": {
+        "step1": {
+          "title": "Enable Banking Control Panelにサインイン",
+          "body": "ご自身の銀行口座を接続するため、Restricted Modeで個人アプリを作成します。"
+        },
+        "step2": {
+          "title": "Redirect URLを登録しRSA鍵をダウンロード",
+          "body": "上のコールバックURLをアプリ設定に貼り付け、RSA秘密鍵 (PEM) ファイルを生成してダウンロードします。"
+        },
+        "step3": {
+          "title": "Application IDとPEM鍵を保管庫に保存",
+          "body": "両方をTresoriumに貼り付けて保存すると、「銀行連携」画面から銀行を接続できます。"
+        }
+      },
+      "coingecko": {
+        "step1": {
+          "title": "CoinGecko Developer Dashboardを開く",
+          "body": "CoinGeckoにログインし、Demo API（無料登録）または有料Proプランを選びます。"
+        },
+        "step2": {
+          "title": "新しいAPIキーを発行",
+          "body": "API Keysタブで新しいキーを作成し、発行されたトークンをコピーします。"
+        },
+        "step3": {
+          "title": "DemoまたはProを選んでテスト",
+          "body": "Tresoriumに貼り付けてプランに合う階層を選び、テスト後に保管庫へ保存します。"
+        }
+      },
+      "twelvedata": {
+        "step1": {
+          "title": "Twelve Dataアカウントを作成",
+          "body": "Twelve Dataに登録します — Basicプランでは主に米国市場向けの無料日次枠が利用できます。"
+        },
+        "step2": {
+          "title": "API Keysからキーをコピー",
+          "body": "ダッシュボードを開き、API Keysからメインキーをコピーします。"
+        },
+        "step3": {
+          "title": "接続をテストして保管庫に保存",
+          "body": "Twelve Dataカードに貼り付けてプラン（Basic / 有料 / Pro）を選び、テストして暗号化保存します。"
+        }
+      },
+      "metalpriceapi": {
+        "step1": {
+          "title": "MetalpriceAPIアカウントを作成",
+          "body": "銀・白金・パラジウムやUSD/EURトロイオンス金の自動価格が必要な場合に登録してください。"
+        },
+        "step2": {
+          "title": "ダッシュボードからAPIキーをコピー",
+          "body": "ログイン後、MetalpriceAPIのメインダッシュボードにあるAPIキーをコピーします。"
+        },
+        "step3": {
+          "title": "Tresoriumで貼り付け・テスト・保存",
+          "body": "MetalpriceAPIカードに貼り付け、接続テストを行ってから保管庫に保存します。"
+        }
+      },
+      "ai_byok": {
+        "step1": {
+          "title": "AIプロバイダーまたはローカルOllamaを選択",
+          "body": "お好みのプロバイダー（Anthropic Claude、OpenAI、Google AI Studio、OpenRouter）でAPIキーを作成するか、ローカルOllamaを設定します。"
+        },
+        "step2": {
+          "title": "「AIと同意」画面でキーを保存",
+          "body": "AI設定を開き、プロバイダーを選んで保管庫に安全に保存します。"
+        },
+        "step3": {
+          "title": "必要な同意のみ有効化",
+          "body": "Tresoチャット、レシートOCR、カテゴリ提案を個別に選択でき、いつでもワンクリックでAI不使用に戻せます。"
+        }
+      }
+    }
+  },
+  "valuations": {
+    "title": "評価額一括更新",
+    "subtitle": "株式・ETF・暗号資産・貴金属の価格をAPIキーなしでまとめて更新します。個人保有と共有保有は厳格に分離されます。",
+    "readOnlyBadge": "読み取り専用",
+    "readOnlyTitle": "閲覧モード — 評価額は読み取り専用です",
+    "readOnlyDescription": "保有資産と最新のキャッシュ価格は確認できますが、保存や更新にはメンバーまたは所有者権限が必要です。",
+    "loadingTitle": "評価額を読み込み中",
+    "loadingDescription": "保有資産、スコープ別の最新価格、公式フィード状況を取得しています…",
+    "errorTitle": "評価額を読み込めませんでした",
+    "errorDescription": "Tresoriumへの接続を確認してもう一度お試しください。",
+    "valuationDayLabel": "評価基準日",
+    "currencyVsBase": "上場通貨: {{listing}}（基準通貨: {{base}}）",
+    "missingMicHint": "取引所MICが未設定です — 価格入力前に「投資」で銘柄のMICを設定してください。",
+    "fixMicAction": "投資で編集",
+    "staleDays": "{{days}}日前",
+    "staleNever": "価格未登録",
+    "inputLabel": "{{name}} の新価格（{{currency}}、{{unit}}）",
+    "outlierConfirmLabel": "前回価格から {{percent}} 変動しています — 意図した値であることを確認",
+    "autoAvailableBadge": "自動更新可能",
+    "manualOnlyBadge": "手動入力",
+    "actions": {
+      "refreshFree": "無料ソースを更新",
+      "refreshByok": "自分のAPIキーで更新",
+      "refreshingByok": "BYOK更新中…",
+      "importCsv": "価格CSVをインポート",
+      "openConnections": "連携とキー",
+      "clearDrafts": "入力をクリア",
+      "saveBatch": "すべての評価額を保存"
+    },
+    "summary": {
+      "holdingsCount": "保有 {{count}}件",
+      "staleCount": "要更新 {{count}}件",
+      "skippedCount": "未マッピング {{count}}件を除外",
+      "pendingEdits": "編集済み {{count}}件"
+    },
+    "filters": {
+      "label": "資産クラスで絞り込み",
+      "all": "すべて",
+      "equity": "株式・ETF",
+      "crypto": "暗号資産",
+      "metal": "貴金属",
+      "emptyFiltered": "現在のフィルターに一致する銘柄はありません。",
+      "clearFilter": "フィルターを解除"
+    },
+    "list": {
+      "title": "評価対象の保有資産",
+      "description": "変更しない行は空欄のままにしてください。手動価格は指定日の自動レートより優先され、純資産履歴を即座に再計算します。"
+    },
+    "columns": {
+      "asset": "資産・スコープ",
+      "holding": "保有数量",
+      "lastPrice": "前回価格",
+      "newPrice": "新価格",
+      "status": "ソースモード"
+    },
+    "units": {
+      "perUnit": "1単位 / 1株あたり",
+      "troyOz": "トロイオンスあたり (t oz)",
+      "nbpGram": "PLN / g（NBP公定値）"
+    },
+    "saveBar": {
+      "idleHint": "上の一覧で1つ以上の新価格を入力すると一括保存できます。",
+      "readySummary": "{{day}} 付けで {{count}}件の評価額を保存できます。"
+    },
+    "empty": {
+      "title": "評価対象の保有資産がありません",
+      "description": "株式・ETF・暗号資産・現物貴金属を登録すると、APIキーなしでここから数秒で全価格を更新できます。",
+      "openInvestments": "投資を開く"
+    },
+    "sources": {
+      "none": "価格なし",
+      "manualEntry": "手動入力",
+      "manualCsv": "CSV価格",
+      "nbpGold": "NBP金",
+      "twelvedata": "Twelve Data",
+      "coingecko": "CoinGecko",
+      "metalpriceapi": "MetalpriceAPI",
+      "marketFeed": "市場フィード"
+    },
+    "byokStatus": {
+      "refreshed": "更新済み",
+      "skippedNoKey": "キーなし",
+      "entitlementLimited": "APIプラン外 — 手動で入力",
+      "rateLimited": "上限到達",
+      "missingMic": "MIC未設定",
+      "deadlineExceeded": "タイムアウト",
+      "failed": "更新失敗"
+    },
+    "notices": {
+      "batchSaved": "{{day}} 付けで {{saved}}件の評価額を保存しました（変更なし: {{unchanged}}）。純資産履歴を再計算しました。",
+      "byokRefreshedOk": "BYOKキーで {{refreshed}}件の保有資産を更新しました。",
+      "byokRefreshedPartial": "{{refreshed}}件を更新しました（プラン外: {{limited}}、失敗または制限: {{failed}}）。残りは手動で入力できます。",
+      "byokCooldownError": "BYOK更新は一時的に制限されています。{{seconds}}秒後に再試行してください。",
+      "csvImported": "CSV価格を {{imported}}件インポートしました（変更なし: {{unchanged}}）。"
+    },
+    "csvDialog": {
+      "title": "CSV価格をインポート",
+      "description": "終値行（day, instrument, currency, price, basis）をワークスペースの分離ストレージに貼り付けてください。",
+      "visibilityLabel": "対象スコープ",
+      "csvLabel": "CSV内容",
+      "fillSample": "サンプルを入力",
+      "placeholder": "day,instrument,currency,price,basis",
+      "emptyError": "インポート前に少なくとも1行のCSV価格を貼り付けてください。",
+      "submit": "価格をインポート"
+    },
+    "errors": {
+      "invalidDate": "有効な評価基準日を選択してください。",
+      "futureDate": "評価基準日に未来の日付は指定できません。",
+      "invalidDecimal": "有効な数値を入力してください（例: 412.50 または 412,50）。",
+      "nonPositive": "価格は0より大きい値を入力してください。",
+      "invalidRows": "保存前に無効な価格入力を修正してください。",
+      "duplicateEntries": "同一スコープ・銘柄・MIC・通貨の重複が検出されました。",
+      "confirmOutliersFirst": "保存前に50%超の価格変動チェックをすべて確認してください。",
+      "noEntries": "保存前に少なくとも1つの価格を入力してください。",
+      "invalidBatchSize": "1回につき最大200件まで保存できます。",
+      "instrumentNotHeld": "要求された銘柄の一部が表示スコープ内の有効な保有資産ではありません。",
+      "missingMic": "この株式/ETFを保存・更新する前に有効な取引所MICを設定してください。",
+      "invalidCurrency": "通貨が銘柄の上場通貨と一致しません。",
+      "moduleDisabled": "CSV価格をインポートするには設定で「投資と純資産」を有効にしてください。",
+      "forbidden": "現在のロールでは評価額の保存または更新は許可されていません。",
+      "rateLimited": "更新リクエストが多すぎます。少し待ってから再試行してください。",
+      "writerUnavailable": "公開市場価格ライターが一時的に利用できません。",
+      "generic": "評価額リクエストを完了できませんでした。再試行してください。"
+    },
+    "inputLabelWithScope": "Price for {{name}} ({{scope}}, {{currency}} / {{unit}})"
+  }
+}

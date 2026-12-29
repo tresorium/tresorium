@@ -1,0 +1,126 @@
+{
+  "emergencyVault": {
+    "title": "Emergency vault",
+    "description": "Re-authentication-protected continuity checklist and essential instructions for trusted family contacts.",
+    "emptyTitle": "Emergency vault is empty",
+    "emptyDescription": "Store critical institution references and periodic review reminders behind fresh re-authentication.",
+    "reviewInterval": "Periodic review every {{days}} day(s)",
+    "reviewNeeded": "Review recommended",
+    "upToDate": "Up to date",
+    "reviewReasonsTitle": "Review triggers",
+    "reviewReasons": {
+      "empty_vault": "No continuity items saved yet",
+      "review_date_due": "Scheduled review date reached",
+      "wealth_changed": "Accounts or assets changed since last vault update"
+    },
+    "forbiddenTitle": "Passwords, PINs, full card numbers, CVVs, 2FA secrets, recovery codes, API tokens, private keys, and seed phrases are strictly forbidden.",
+    "limitationNotice": "Pattern validation blocks known credential formats, card numbers, private keys, seeds, and tokens, but cannot guarantee detection of arbitrary passwords written as ordinary words. Never enter passwords or secrets; raw notes and attachment text are never auto-imported.",
+    "addItemTitle": "Add controlled continuity entry",
+    "editItemTitle": "Update continuity entry",
+    "formHint": "Short descriptions up to 240 characters. Only last 4 digits and network-validated public crypto addresses are accepted.",
+    "itemsTitle": "Saved continuity items",
+    "itemsDescription": "Encrypted with your scope DEK; never included in standard ZIP backups.",
+    "inventoryTitle": "Detected asset & contract references",
+    "inventoryDescription": "High-level references from your visible scopes (no raw notes or attachment text).",
+    "inventoryCount": "{{count}} visible item(s)",
+    "actions": "Actions",
+    "saveBtn": "Save entry",
+    "updateBtn": "Update entry",
+    "saving": "Saving...",
+    "editBtn": "Edit",
+    "cancelEdit": "Cancel",
+    "savedNotice": "Continuity entry encrypted and saved.",
+    "updatedNotice": "Continuity entry updated.",
+    "loadError": "Could not load Emergency Vault entries.",
+    "saveError": "Could not save Emergency Vault entry.",
+    "visibility": {
+      "private": "Private (only me)",
+      "shared": "Shared (household)"
+    },
+    "fields": {
+      "section": "Section",
+      "visibility": "Scope",
+      "label": "Institution or item label",
+      "contact": "Contact channel",
+      "instruction": "Continuity instruction",
+      "last4": "Last 4 digits (optional)",
+      "location": "Document or hardware location (optional)",
+      "publicAddress": "Public crypto address (optional)",
+      "reviewOn": "Next review date (optional)"
+    },
+    "placeholders": {
+      "label": "e.g. Primary bank checking account",
+      "contact": "e.g. Estate helpline or advisor phone",
+      "instruction": "e.g. Present documents at branch; no passwords or PINs",
+      "location": "e.g. Home binder shelf 2",
+      "publicAddress": "e.g. bc1... or 0x... or solana:..."
+    },
+    "sections": {
+      "banks": "Banks",
+      "brokers": "Brokers",
+      "bonds": "Treasury bonds",
+      "crypto": "Crypto",
+      "metals": "Precious metals",
+      "real_estate": "Real estate",
+      "vehicles": "Vehicles",
+      "loans": "Loans & liabilities",
+      "policies": "Insurance & policies",
+      "business": "Business & accounting",
+      "instructions": "Instructions & contacts"
+    },
+    "export": {
+      "title": "Re-authenticated printable HTML/PDF export",
+      "description": "Generates a standalone offline HTML document for local printing to PDF with zero external assets, no PWA cache, and strict scope isolation.",
+      "scopeLabel": "Included wealth scope",
+      "views": {
+        "mine": "My wealth (Private only)",
+        "ours": "Shared (Household only)",
+        "all": "My + Shared (Never partner private)"
+      },
+      "amountsLabel": "Amount disclosure",
+      "amounts": {
+        "none": "No amounts (default)",
+        "approximate": "Approximate (rounded to thousands)",
+        "full": "Full exact amounts"
+      },
+      "includeLocations": "Include physical locations of valuables & hardware",
+      "includeAddresses": "Include public crypto addresses",
+      "selectCol": "Include",
+      "selectionModeLabel": "Export selection mode",
+      "selectionModes": {
+        "explicit": "Explicitly checked entries only ({{items}} vault item(s), {{inventory}} asset reference(s))",
+        "allInView": "Everything visible in the chosen scope (explicit confirmation)"
+      },
+      "selectionRequired": "Select at least one vault item or asset reference above, or explicitly switch selection mode to export everything in scope.",
+      "reauthPasswordLabel": "Confirm your password to authorize this single-use export",
+      "noAutoDeliveryNotice": "Tresorium never sends Emergency Vault files automatically and does not implement dead-man's switches. Each partner confirms and exports their own private part.",
+      "downloadHtmlBtn": "Confirm & download printable HTML",
+      "exporting": "Authorizing and exporting...",
+      "downloadedNotice": "Printable Emergency Vault HTML downloaded locally. Open it offline and print to PDF if desired.",
+      "passwordRequired": "Enter your current password to confirm this export.",
+      "reauthFailed": "Re-authentication failed. Verify your password and try again.",
+      "failed": "Emergency Vault export failed or was blocked.",
+      "outOfScopeBadge": "Outside export scope",
+      "summaryTitle": "Export summary",
+      "summaryIncluded": "Will export {{total}} entries ({{items}} vault items, {{inventory}} inventory records) in scope: {{scope}}.",
+      "scopeMismatchWarning": "{{excluded}} selected entries are outside the current scope ({{scope}}) and would be omitted. Expand scope to All or remove out-of-scope selections before exporting.",
+      "expandScopeAction": "Include all scopes",
+      "pruneExcludedAction": "Uncheck out-of-scope entries",
+      "scopeSyncing": "Syncing summary for selected scope…",
+      "scopeSyncError": "Could not load items for the selected export scope. Try again."
+    },
+    "bundle": {
+      "recipientLabel": "Offline age public recipient (optional, for .zip.age bundle)",
+      "recipientPlaceholder": "age1pq1... or age1...",
+      "separateChannelHint": "Paste ONLY the public age recipient (never AGE-SECRET-KEY-...). Deliver the private decryption key via a separate physical or out-of-band channel and test offline decryption once.",
+      "downloadAgeBtn": "Confirm & download encrypted .zip.age bundle",
+      "recipientRequired": "Enter a valid public age recipient (age1pq1... or age1...) to create an encrypted bundle.",
+      "downloadedNotice": "Encrypted .zip.age Emergency Vault bundle downloaded. Test offline decryption with official age v1.4.0 and verify manifest.json SHA-256 hashes.",
+      "failed": "Encrypted Emergency Vault bundle export failed or was blocked."
+    },
+    "statusChecking": "Checking...",
+    "statusError": "Status unavailable",
+    "statusEmpty": "Not configured yet",
+    "closeFormBtn": "Hide form"
+  }
+}

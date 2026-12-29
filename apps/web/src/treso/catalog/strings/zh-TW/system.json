@@ -1,0 +1,254 @@
+{
+  "export-backup-guide": {
+    "title": "隨時匯出可攜式完整保險庫備份",
+    "body": "無須受限於單一平台，隨時可在本機匯出完整帳本、單據與 OpenAPI 結構。建議將離線副本與應急復原套件一併妥善保管。",
+    "actionLabel": "備份與還原指南",
+    "keywords": [
+      "匯出",
+      "備份",
+      "封存",
+      "openapi",
+      "zip",
+      "副本"
+    ]
+  },
+  "connections-test-failed-help": {
+    "title": "連線測試失敗 — 請確認方案等級與金鑰",
+    "body": "多數失敗來自方案等級不相符（例如 CoinGecko Demo 與 Pro）或金鑰前後夾帶多餘空白。請開啟供應商卡片上的設定指南檢查。",
+    "actionLabel": "Enable Banking 指南",
+    "keywords": [
+      "錯誤",
+      "測試",
+      "連線",
+      "api",
+      "金鑰",
+      "coingecko",
+      "twelvedata"
+    ]
+  },
+  "security-passkeys-2fa": {
+    "title": "Passkeys、2FA、工作階段與最小權限 PAT",
+    "body": "新增 Passkeys 或 TOTP 2FA 驗證器、定期檢視使用中的工作階段，並將個人存取權杖 (PAT) 權限嚴格限定在必要功能內。",
+    "actionLabel": "別名與收件匣設定指南",
+    "keywords": [
+      "安全",
+      "passkey",
+      "2fa",
+      "totp",
+      "工作階段",
+      "pat",
+      "權杖",
+      "別名"
+    ]
+  },
+  "security-2fa-off-help": {
+    "title": "啟用 2FA (TOTP) 或註冊 Passkeys",
+    "body": "您的帳號目前僅以密碼保護。加入雙重驗證或 Passkeys 可大幅強化財務保險庫的存取安全。",
+    "keywords": [
+      "2fa",
+      "totp",
+      "passkey",
+      "密碼",
+      "安全"
+    ]
+  },
+  "emergency-age-bundle": {
+    "title": "為親友準備離線加密的 .zip.age 復原套件",
+    "body": "準備一份涵蓋帳戶、保單與聯絡資訊的指引清單，以收件人的 age 公鑰加密 — 不需 Tresorium 伺服器即可完全離線解密。",
+    "actionLabel": "age 復原步驟指南",
+    "keywords": [
+      "應急檔案",
+      "應急",
+      "age",
+      "復原",
+      "親友",
+      "離線"
+    ]
+  },
+  "emergency-no-secrets-rule": {
+    "title": "切勿將密碼、PIN 與助記詞放入應急檔案",
+    "body": "請勿在此處存放 age 私鑰、網銀密碼或 12/24 字復原助記詞 — 只記錄它們安全存放的位置即可。",
+    "actionLabel": "前往應急套件",
+    "keywords": [
+      "應急檔案",
+      "機密",
+      "助記詞",
+      "密碼",
+      "私鑰",
+      "安全"
+    ]
+  },
+  "emergency-review-due-help": {
+    "title": "該定期檢視您的應急檔案了",
+    "body": "距離上次檢查已有一段時間。請檢視金融機構清單與 age 收件人，並進行一次簡單的離線解密演練。",
+    "actionLabel": "離線解密指南",
+    "keywords": [
+      "檢視",
+      "應急檔案",
+      "演練",
+      "age"
+    ]
+  },
+  "data-health-fix-priority": {
+    "title": "資料健康度中應優先修復的項目",
+    "body": "優先處理紅色標示的對帳單缺口、期初餘額與匯入衝突 — 它們會直接影響餘額與稅務報表。市場報價缺口已另行分組於下方，不會掩蓋核心帳本問題。",
+    "actionLabel": "前往問題清單",
+    "keywords": [
+      "資料健康度",
+      "缺口",
+      "對帳單",
+      "期初餘額",
+      "衝突"
+    ]
+  },
+  "data-health-critical-signal": {
+    "title": "重大完整性問題正在影響報表完整度",
+    "body": "在參考年度稅務報表或淨資產總額之前，請點擊各項重大問題旁的直接修復連結，補齊對帳單缺口或完成餘額核對。",
+    "actionLabel": "檢視優先問題",
+    "keywords": [
+      "資料健康度",
+      "重大",
+      "錯誤",
+      "修復"
+    ]
+  },
+  "ai-settings-byok-local": {
+    "title": "100% 自願啟用 AI：自有雲端 BYOK 或本機 Ollama",
+    "body": "在您挑選供應商並按功能逐項同意前，Tresorium 始終嚴格維持本機運作。雲端 API 金鑰會加密封存於工作區保險庫，隨時可一鍵撤銷全部同意。",
+    "actionLabel": "AI 設定指南",
+    "keywords": [
+      "ai",
+      "設定",
+      "byok",
+      "ollama",
+      "同意",
+      "隱私"
+    ]
+  },
+  "ai-settings-local-unavailable-signal": {
+    "title": "此伺服器目前無法連線至本機 AI 引擎",
+    "body": "Tresorium 絕不會悄悄退回雲端 API。請切換至 BYOK 雲端供應商，或請伺服器管理員設定本機 Ollama 端點。",
+    "keywords": [
+      "ollama",
+      "本機",
+      "無法使用",
+      "ai設定"
+    ]
+  },
+  "assistant-proposals-workflow": {
+    "title": "唯讀工具、行內提案與暫存對話",
+    "body": "所有數據皆由目前檢視下的決定性唯讀工具產出。對話紀錄僅存於瀏覽器記憶體中，而系統建議的交易、預算、規則或目標會先停留在下方等待您審閱並一鍵確認。",
+    "actionLabel": "前往提案清單",
+    "keywords": [
+      "助理",
+      "treso",
+      "提案",
+      "技能",
+      "對話",
+      "mcp"
+    ]
+  },
+  "assistant-disabled-mode-a-signal": {
+    "title": "不啟用 AI 也能使用本機 Treso",
+    "body": "隨時開啟 Treso 側邊欄，即可在零 AI 請求下檢視即時支出／預算報表、新增交易、附加本機收據並閱讀情境指南。",
+    "actionLabel": "AI 設定指南",
+    "keywords": [
+      "助理",
+      "本機",
+      "無ai",
+      "treso"
+    ]
+  },
+  "suggestions-vs-assistant-queue": {
+    "title": "單據與分類 AI 草稿 vs Treso 操作提案",
+    "body": "此佇列彙整可選的收據 OCR、未分類交易與銀行 PDF 預覽 AI 草稿（決定性規則永遠優先執行）。來自對話或快捷指令的操作提案位於 /assistant。",
+    "actionLabel": "開啟 Treso 操作佇列",
+    "keywords": [
+      "ai建議",
+      "草稿",
+      "ocr",
+      "分類",
+      "佇列",
+      "核准"
+    ]
+  },
+  "suggestions-pending-signal": {
+    "title": "有待您審核的 AI 草稿",
+    "body": "核准前可直接於列內編輯商家、金額或分類。在您點擊「核准並儲存」前，帳本與單據不會產生任何變動。",
+    "actionLabel": "審核草稿",
+    "keywords": [
+      "ai建議",
+      "待審核",
+      "審核",
+      "核准"
+    ]
+  },
+  "export-restore-verify": {
+    "title": "執行還原前務必先預覽還原計畫",
+    "body": "選擇 ZIP 備份檔案與目標範圍後，系統會先產生含 SHA-256 摘要與各資料表筆數的唯讀還原預覽。正式寫入須由擁有者重新驗證密碼。",
+    "actionLabel": "備份與還原指南",
+    "keywords": [
+      "匯出",
+      "還原",
+      "預覽",
+      "摘要",
+      "重新驗證"
+    ]
+  },
+  "export-scope-warning-signal": {
+    "title": "完整備份會匯出您可存取的所有範圍",
+    "body": "即使您目前的檢視篩選為「我的」或「共同」，可攜式 ZIP 匯出仍會包含您在此工作區內有權存取的全部資料。",
+    "actionLabel": "備份與還原指南",
+    "keywords": [
+      "匯出",
+      "範圍",
+      "全部",
+      "備份",
+      "隱私"
+    ]
+  },
+  "onboarding-step-1-locale": {
+    "title": "步驟 1：語言、國家與基準幣別",
+    "body": "選擇工作區語言、國家（決定啟用的國家套件）、時區與基準幣別。日後隨時可回到此畫面重新調整。",
+    "keywords": [
+      "初始設定",
+      "語言",
+      "國家",
+      "幣別",
+      "時區"
+    ]
+  },
+  "onboarding-step-2-goals": {
+    "title": "步驟 2：挑選生活目標或精簡預設方案",
+    "body": "建議從「精簡」或「標準」開始，讓導覽保持清爽，只開啟您目前實際會用到的功能。",
+    "keywords": [
+      "初始設定",
+      "預設",
+      "目標",
+      "精簡",
+      "標準"
+    ]
+  },
+  "onboarding-step-3-modules": {
+    "title": "步驟 3：安全切換選用模組",
+    "body": "啟用模組會顯示對應畫面與小工具；停用則會整齊隱藏，絕不會刪除您的任何歷史紀錄。",
+    "keywords": [
+      "初始設定",
+      "模組",
+      "設定",
+      "啟用",
+      "停用"
+    ]
+  },
+  "onboarding-step-4-appearance": {
+    "title": "步驟 4：佈景主題、版面配置與選用規則套件",
+    "body": "儲存前可即時預覽淺色／深色模式與側邊欄或頂部導覽。您也可套用入門分類規則套件，從第一天就加速自動歸類。",
+    "keywords": [
+      "初始設定",
+      "主題",
+      "外觀",
+      "版面",
+      "規則套件"
+    ]
+  }
+}

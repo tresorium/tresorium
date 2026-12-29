@@ -1,0 +1,65 @@
+{
+  "title": "Háztartási adatvédelem: Saját, Közös és Összes",
+  "badge": "Szigorú tagi elkülönítés",
+  "summary": "Értsd meg pontosan, ki mit lát egy megosztott háztartási munkaterületen, és hogyan egyeztess közös számlákat a privát számláid felfedése nélkül.",
+  "steps": {
+    "check_role": {
+      "title": "Nézd át a háztartási tagok szerepköreit",
+      "body": "A Tulajdonosok kezelik a munkaterület beállításait, a Tagok a közös tételeket és saját Saját hatókörüket is szerkeszthetik, a Megtekintők pedig csak olvasási joggal látják a közös adatokat."
+    },
+    "pick_view": {
+      "title": "Ismerd meg a felső nézetváltót",
+      "body": "Kapcsolgass alább a Saját, Közös és Összes változatok között, hogy lásd az egyes nézetek pontos láthatósági határát."
+    },
+    "check_target_visibility": {
+      "title": "Új tétel felvitelekor mindig ellenőrizd a célhatókört",
+      "body": "Az Összes nézetben az űrlapok egyértelműen jelzik, hogy az új tétel a Saját vagy a Közös hatókörbe kerül-e — a Tresorium soha nem vált hatókört csendben."
+    },
+    "preview_settlement": {
+      "title": "Az elszámolások soha nem fedik fel a privát számlákat",
+      "body": "A háztartási elszámolások kizárólag közös tranzakciókat vagy közös megosztásra kifejezetten megjelölt tételeket olvasnak."
+    },
+    "republish_or_revoke": {
+      "title": "Bármikor visszavonhatsz meghívást vagy kiléphetsz",
+      "body": "A hozzáférés visszavonása azonnal megszünteti a közös munkaterület láthatóságát, miközben a privát határok érintetlenek maradnak."
+    }
+  },
+  "copyBoxes": {
+    "privacy_checklist": {
+      "label": "A háztartási adatvédelem 3 kőbe vésett szabálya",
+      "content": "• Saját = szigorúan a te privát számláid, tranzakcióid és dokumentumaid\n• Közös = közös háztartási számlák, költségvetések és blokkok\n• Összes = a te Saját + a Közös adatok együtt (SOHA nem mutatja másik tag privát adatait)"
+    }
+  },
+  "variants": {
+    "mine": {
+      "label": "Nézet: Saját",
+      "body": "Szigorúan csak a saját privát számláidat, tranzakcióidat, dokumentumaidat és portfólióidat mutatja. Egyetlen másik háztartási tag sem férhet hozzá ehhez a hatókörhöz."
+    },
+    "ours": {
+      "label": "Nézet: Közös",
+      "body": "A jogosult háztartási tagok számára látható közös háztartási számlákat, költségvetéseket, kiadásokat és blokkokat mutatja."
+    },
+    "all": {
+      "label": "Nézet: Összes",
+      "body": "A saját Saját hatókörödet egyesíti a közös Közös adatokkal a személyes áttekintésedhez — soha nem fedi fel mások privát pénzügyeit."
+    }
+  },
+  "conditionalWarnings": {
+    "all_never_exposes_others": {
+      "title": "Az Összes nézet soha nem fedi fel mások privát pénzügyeit",
+      "body": "Minden tag az Összes nézetben kizárólag a saját Saját adatait látja a megosztott Közös adatokkal együtt."
+    }
+  },
+  "caveat": "A privát és közös adatok elkülönítését a szerveroldal minden API-lekérdezésen kikényszeríti, beleértve a gyors műveleteket és a Treso csevegést is.",
+  "primaryCtaLabel": "Ugrás a háztartási adatvédelmi kártyához",
+  "keywords": [
+    "háztartás",
+    "család",
+    "saját",
+    "közös",
+    "összes",
+    "adatvédelem",
+    "láthatóság",
+    "szerepkörök"
+  ]
+}

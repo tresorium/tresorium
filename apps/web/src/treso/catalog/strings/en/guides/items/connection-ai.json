@@ -1,0 +1,40 @@
+{
+  "title": "Optional AI (Own BYOK key or local Ollama)",
+  "badge": "Off by default · Opt-in consents",
+  "summary": "All of Tresorium, local Treso commands, and guides work without AI. If you want conversational analysis or receipt OCR, connect your own cloud provider key or local Ollama.",
+  "steps": {
+    "choose_mode": {
+      "title": "Choose cloud BYOK or local Ollama",
+      "body": "Decide between your own API key (Claude, OpenAI, Gemini, OpenRouter) or an operator-configured local Ollama server."
+    },
+    "save_provider": {
+      "title": "Save configuration in AI & consent settings",
+      "body": "Seal your API key in the workspace vault or select local Ollama and verify the active recipient host."
+    },
+    "enable_consents": {
+      "title": "Enable only the consents you want",
+      "body": "Toggle Treso chat, receipt OCR, and category suggestions independently — you can return to strictly local mode in one click anytime."
+    }
+  },
+  "copyBoxes": {
+    "ai_checklist": {
+      "label": "AI privacy guardrails",
+      "content": "• Chat conversations live strictly in browser memory\n• Card numbers (PAN), CVV, and PIN are blocked on both ends\n• AI tools never modify ledger records without your explicit Confirm click"
+    }
+  },
+  "externalLinks": {
+    "signup": "Open AI provider console (Anthropic)"
+  },
+  "caveat": "Even with AI enabled, every write action passes through a preview proposal card with exact diffs and requires your explicit confirmation.",
+  "primaryCtaLabel": "Open AI & consent settings",
+  "keywords": [
+    "ai",
+    "byok",
+    "ollama",
+    "claude",
+    "openai",
+    "gemini",
+    "consents",
+    "chat"
+  ]
+}

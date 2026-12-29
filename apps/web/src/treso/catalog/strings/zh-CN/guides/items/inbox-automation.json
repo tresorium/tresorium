@@ -1,0 +1,78 @@
+{
+  "title": "手机收件箱自动记账",
+  "badge": "本地无 AI · 仅需别名与令牌",
+  "summary": "将 Android 或 iOS 的支付通知直接转发至 Tresorium 财务收件箱审核队列。所有传入事件均等待您确认后才会正式入账。",
+  "steps": {
+    "enable_module": {
+      "title": "确认已启用财务收件箱模块",
+      "body": "前往“工作区设置”，确认目标工作区已开启“财务收件箱”模块。"
+    },
+    "create_alias": {
+      "title": "在安全页面创建账户别名",
+      "body": "在“安全与权限”页面为目标账户添加简短易记的别名（如 personal-card）— 手机端无需传输原始 IBAN 或内部 ID。"
+    },
+    "create_token": {
+      "title": "生成最小权限的设备令牌",
+      "body": "创建仅限收件箱写入权限的专用个人访问令牌 (PAT)，并一次性直接复制到手机自动化应用中。"
+    },
+    "configure_device": {
+      "title": "在手机上配置 HTTP POST 请求",
+      "body": "使用下方的请求头和 JSON 请求体模板（每次事件携带唯一 Idempotency-Key），并按下方对应自动化工具的说明进行配置。"
+    },
+    "test_event": {
+      "title": "发送测试事件并在收件箱审批",
+      "body": "发送一条小额测试通知，打开 Tresorium 收件箱执行批准或忽略 — 带有相同 Idempotency-Key 的重试请求会自动安全去重。"
+    }
+  },
+  "copyBoxes": {
+    "inbox_json_template": {
+      "label": "JSON 负载模板（不含机密信息）",
+      "hint": "负的最小货币单位代表支出（例如 -4299 = -42.99）。请将 accountAlias 替换为在安全页面创建的别名。"
+    },
+    "inbox_headers_template": {
+      "label": "HTTP 请求头模板",
+      "hint": "仅在手机自动化应用内部将 <device-inbox-token> 替换为真实 PAT — 切勿将有效令牌粘贴到备忘录或聊天记录中。"
+    }
+  },
+  "variants": {
+    "macrodroid": {
+      "label": "MacroDroid（Android）",
+      "body": "触发器：收到银行应用通知。动作：HTTP 请求 (POST)，设置 application/json、Authorization Bearer 请求头，并用时间戳 + 金额组合生成 Idempotency-Key。"
+    },
+    "tasker": {
+      "label": "Tasker（Android）",
+      "body": "配置文件：Event → UI → Notification（银行应用）。任务：使用金额与商户本地变量，通过 HTTP Request POST 发送上述 JSON 负载。"
+    },
+    "apple_shortcuts": {
+      "label": "Apple Shortcuts（iOS）",
+      "body": "自动化：Apple Pay 交易（钱包）。操作：使用 POST 方式“获取 URL 内容”，填入 Authorization 与 Idempotency-Key 请求头，并传入交易金额与商户名。"
+    },
+    "custom": {
+      "label": "自定义脚本 / Webhook",
+      "body": "向您的 Tresorium 实例 /api/v1/inbox 发送 HTTPS POST 请求，并附带唯一的 Idempotency-Key 请求头，确保网络重试不会产生重复记录。"
+    }
+  },
+  "conditionalWarnings": {
+    "no_sensitive_payload": {
+      "title": "切勿发送完整卡号或短信验证码",
+      "body": "JSON 请求体中仅包含金额、币种、时间戳、商户与别名。严格禁止传输银行卡号 (PAN)、CVV/CVC 或一次性动态验证码。"
+    },
+    "no_aliases": {
+      "title": "尚未配置任何账户别名",
+      "body": "您还没有在“安全与权限”页面创建收件箱别名。从手机端推送事件前，请先至少添加一个别名。"
+    }
+  },
+  "caveat": "每条收件箱事件都会先进入审核队列 — 未经您确认或明确规则授权，外部通知绝不会自动记入账本。",
+  "primaryCtaLabel": "前往安全页面管理别名",
+  "keywords": [
+    "收件箱",
+    "macrodroid",
+    "tasker",
+    "apple shortcuts",
+    "快捷指令",
+    "别名",
+    "手机",
+    "自动化",
+    "令牌"
+  ]
+}

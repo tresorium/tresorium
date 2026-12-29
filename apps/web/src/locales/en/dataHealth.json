@@ -1,0 +1,187 @@
+{
+  "dataHealth": {
+    "title": "Data health",
+    "description": "Statement coverage continuity, reconciled balances, import conflicts, incomplete documents, transfer pairs, lots, and valuation freshness.",
+    "emptyTitle": "No data health issues",
+    "emptyDescription": "All checked accounts, statements, documents, and market data look consistent for the selected period.",
+    "issueCount": "{{count}} item(s) to review",
+    "loadingTitle": "Checking data health",
+    "loadingDescription": "Evaluating statement coverage, balances, imports, documents, and market data.",
+    "errorTitle": "Could not load data health",
+    "errorDescription": "Verify your connection and try refreshing the diagnostics.",
+    "disabledTitle": "Data health module is off",
+    "disabledDescription": "Enable the Data health module in Workspace setup to track statement coverage, balance reconciliation, and valuation gaps.",
+    "enableModuleAction": "Open workspace setup",
+    "refresh": "Refresh",
+    "openFullView": "Open data health",
+    "noScoreNote": "Actionable diagnostics only — no opaque numeric score.",
+    "period": {
+      "from": "From",
+      "to": "To (exclusive)",
+      "range": "{{from}} to {{to}}"
+    },
+    "summary": {
+      "coverageStatus": "Statement coverage",
+      "continuityDate": "Continuous data since",
+      "statementContinuity": "Statements continuous since {{day}}",
+      "continuityUnknown": "Not yet established",
+      "affectedReports": "Affected reports",
+      "noAffectedReports": "None",
+      "openIssues": "Open findings",
+      "asOf": "Checked as of {{day}}"
+    },
+    "coverageStatus": {
+      "complete": "Complete",
+      "gapped": "Gaps detected",
+      "unknown": "Unknown"
+    },
+    "openingState": {
+      "known": "Known opening balance",
+      "unknown": "Unknown opening balance"
+    },
+    "categories": {
+      "all": "All",
+      "statements": "Statements",
+      "balances": "Balances",
+      "imports": "Imports",
+      "documents": "Documents",
+      "transfers": "Transfers",
+      "lots": "Lots & cost basis",
+      "market": "Market & quotes",
+      "modules": "Modules"
+    },
+    "severity": {
+      "error": "Action required",
+      "warning": "Warning",
+      "info": "Notice"
+    },
+    "reports": {
+      "accounts": "Accounts",
+      "cashflow": "Cashflow",
+      "budgets": "Budgets",
+      "documents": "Documents",
+      "net_worth": "Net worth",
+      "tax_pit38": "PIT-38"
+    },
+    "table": {
+      "coverageTitle": "Account statement coverage",
+      "coverageDescription": "Confirmed committed statement ranges are merged automatically. Rolled-back batches are excluded.",
+      "noAccounts": "No active accounts in this view.",
+      "account": "Account",
+      "status": "Coverage",
+      "opening": "Opening balance",
+      "ranges": "Confirmed ranges",
+      "gaps": "Gaps",
+      "completeSince": "Continuous since",
+      "actions": "Action",
+      "noRanges": "Not declared",
+      "noGaps": "None",
+      "importAction": "Import statement",
+      "accountAction": "Open account",
+      "issuesTitle": "Actionable findings",
+      "issuesDescription": "Every finding links directly to the allowed screen where it can be resolved.",
+      "finding": "Finding",
+      "periodCol": "Period",
+      "reportsCol": "Affected reports",
+      "fixAction": "Review & fix",
+      "openSettings": "Open module settings",
+      "marketGapsGroupTitle": "{{count}} market valuation gaps",
+      "marketGapsGroupDesc": "Missing or stale asset prices grouped so critical ledger issues stay visible first.",
+      "expandGroup": "Expand list",
+      "collapseGroup": "Collapse",
+      "fixValuations": "Update valuations"
+    },
+    "issues": {
+      "STATEMENT_GAP": {
+        "title": "Missing statement period",
+        "detail": "Gap between confirmed statements ({{from}} to {{to}}) for {{currency}} account."
+      },
+      "STATEMENT_COVERAGE_UNKNOWN": {
+        "title": "Statement period not confirmed",
+        "detail": "Account has activity without any confirmed statement range. Gaps are never guessed from spending silence."
+      },
+      "BALANCE_UNRECONCILED": {
+        "title": "Closing balance does not match statement",
+        "detail": "As of {{asOfDay}}, ledger balance differs from confirmed statement EOD balance (difference {{delta}} {{currency}})."
+      },
+      "OPENING_BALANCE_UNKNOWN": {
+        "title": "Opening balance is unknown",
+        "detail": "Set a known opening balance anchor (since {{day}}) so running balances and net worth can be verified."
+      },
+      "IMPORT_PARTIAL_ROLLBACK": {
+        "title": "Partially reversed import batch",
+        "detail": "Batch had {{reversedCount}} reversed and {{blockedCount}} locked item(s); its statement coverage is invalidated."
+      },
+      "IMPORT_CONFLICT": {
+        "title": "Unresolved import conflict",
+        "detail": "{{count}} conflicted row(s) detected during import reconciliation."
+      },
+      "IMPORT_CONFIRMATION_CONFLICT": {
+        "title": "Conflicting booking confirmations",
+        "detail": "Transaction has {{count}} conflicting confirmation record(s) across {{sources}} source(s)."
+      },
+      "DOCUMENT_INCOMPLETE": {
+        "title": "Incomplete or unlinked document",
+        "detail": "Document ({{docType}}) is missing required metadata or a linked transaction."
+      },
+      "TRANSFER_PROPOSAL_PENDING": {
+        "title": "Pending transfer pair proposal",
+        "detail": "Review and confirm or reject the proposed internal transfer pair."
+      },
+      "TRANSFER_PAIR_INCONSISTENT": {
+        "title": "Inconsistent transfer pair",
+        "detail": "Linked transfer pair legs have an inconsistency ({{reason}})."
+      },
+      "LOT_FX_PENDING": {
+        "title": "Pending FX rate on tax lot",
+        "detail": "Missing official FX conversion for {{symbol}} ({{currency}}) blocks complete tax and cost basis output."
+      },
+      "COST_BASIS_GAP": {
+        "title": "Missing acquisition cost basis",
+        "detail": "Acquisition history or cost basis is incomplete for {{symbol}} ({{reason}})."
+      },
+      "MARKET_GAP": {
+        "title": "Missing market or FX quote",
+        "detail": "Quote gap reported by {{source}} ({{status}}) for {{instrument}}."
+      },
+      "BYOK_MARKET_GAP": {
+        "title": "Missing BYOK market quote",
+        "detail": "BYOK quote provider {{source}} reported {{status}} for {{instrument}}."
+      },
+      "VALUATION_STALE": {
+        "title": "Stale valuation relative to trading session",
+        "detail": "Latest valuation ({{lastDay}}) precedes expected trading session ({{expectedDay}})."
+      },
+      "VALUATION_GAP": {
+        "title": "Valuation gap in net worth run",
+        "detail": "Missing {{gapKind}} pricing for {{instrument}} ({{daysAffected}} day(s))."
+      },
+      "SOURCE_MODULE_DISABLED": {
+        "title": "Additional diagnostics in disabled module",
+        "detail": "Enable the module in workspace settings to inspect and resolve findings from this source."
+      }
+    },
+    "inline": {
+      "cleanTitle": "Data health looks complete",
+      "cleanContinuity": "Continuous since {{day}}",
+      "issuesTitle": "{{count}} data health finding(s)",
+      "unknownCoverage": "Statement coverage not yet confirmed",
+      "firstAction": "Fix top issue"
+    },
+    "statementPeriod": {
+      "toggleLabel": "Confirm statement coverage period",
+      "toggleHint": "Only confirmed periods are used to detect statement gaps and reconcile closing balances. CSV files never auto-confirm dates.",
+      "suggestedBadge": "Suggested from statement header",
+      "fromDayLabel": "Statement start date",
+      "toDayLabel": "Statement end date",
+      "closingBalanceLabel": "Statement closing balance (optional)",
+      "closingBalancePlaceholder": "e.g. 1250.00",
+      "confirmedSummary": "Confirmed statement coverage: {{fromDay}} – {{toDay}}"
+    },
+    "topAction": {
+      "badge": "Top priority fix"
+    },
+    "emptyFilteredTitle": "No issues in this category",
+    "emptyFilteredDescription": "Switch back to all categories to review the remaining items."
+  }
+}

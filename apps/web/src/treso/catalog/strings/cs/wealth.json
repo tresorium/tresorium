@@ -1,0 +1,412 @@
+{
+  "wealth-overview-exclusive": {
+    "title": "Majetek — sladěná ocenění a celkové součty",
+    "body": "Obrazovka Majetek spojuje investice, dluhopisy, drahé kovy, kryptoměny a nemovitosti do jednoho přehledu. Obnovte bezplatné kurzy FX a zlata v sekci Ocenění, aby se každá třída aktiv přesně převedla do základní měny vašeho prostoru.",
+    "actionLabel": "Otevřít Ocenění a kurzy",
+    "keywords": [
+      "majetek",
+      "přehled majetku",
+      "ocenění",
+      "kurzy",
+      "základní měna",
+      "třídy aktiv"
+    ]
+  },
+  "ret-ppk-calm": {
+    "title": "Jak funguje limit PPK?",
+    "body": "PPK se odvíjí jako procento z měsíční hrubé mzdy (až 4 % zaměstnanec + 4 % zaměstnavatel). Pokud PPK nevyužíváte, jednoduše klikněte na Skrýt na jeho kartě — žádná data se nemažou.",
+    "actionLabel": "Zkontrolovat Důchodové limity",
+    "keywords": [
+      "ppk",
+      "mzda",
+      "výplata",
+      "hrubá",
+      "limit"
+    ]
+  },
+  "ret-wrappers-guide": {
+    "title": "Vysvětlení IKE, IKZE, PPK, PPE a OIPE",
+    "body": "IKE a OIPE osvobozují důchodové výnosy od daně z kapitálových výnosů, zatímco IKZE snižuje aktuální daň z příjmu. Přepínačem nahoře si zobrazte jen ty obálky, které skutečně používáte.",
+    "keywords": [
+      "ike",
+      "ikze",
+      "ppk",
+      "ppe",
+      "oipe",
+      "důchod",
+      "daně"
+    ]
+  },
+  "wealth-hub-guide": {
+    "title": "Veškerý majetek v jednom klidném přehledu",
+    "body": "Přehled Majetku sdružuje hotovostní účty, portfolia, dluhopisy, drahé kovy, kryptoměny i nemovitosti. Investiční moduly můžete kdykoli zapínat a vypínat v Nastavení prostoru bez ztráty historie.",
+    "actionLabel": "Spravovat Účty",
+    "keywords": [
+      "majetek",
+      "investice",
+      "dluhopisy",
+      "kovy",
+      "nemovitosti"
+    ]
+  },
+  "valuations-batch-guide": {
+    "title": "Aktualizujte všechna ocenění bez jakéhokoli API klíče",
+    "body": "V sekci Ocenění zadáte aktuální ceny akcií, ETF, kryptoměn a kovů na jeden zátah — soukromé a sdílené pozice zůstávají přísně oddělené, skoky přes 50 % vyžadují potvrzení a po uložení se ihned přepočítá historie čistého jmění.",
+    "actionLabel": "Otevřít Ocenění",
+    "keywords": [
+      "ocenění",
+      "ceny",
+      "ruční",
+      "hromadné",
+      "etf",
+      "akcie",
+      "krypto",
+      "kovy",
+      "csv",
+      "čisté jmění"
+    ]
+  },
+  "valuations-missing-prices": {
+    "title": "Některým pozicím chybí ocenění",
+    "body": "Alespoň jedna pozice zatím nemá tržní cenu. Otevřete Ocenění, zadejte aktuální ceny ručně nebo obnovte bezplatné oficiální zdroje — čisté jmění se ihned přepočítá.",
+    "actionLabel": "Otevřít Ocenění",
+    "keywords": [
+      "ocenění",
+      "chybějící",
+      "cena",
+      "čisté jmění",
+      "hromadné"
+    ]
+  },
+  "valuations-stale-prices": {
+    "title": "Obnovte zastaralá tržní ocenění",
+    "body": "Některé kurzy jsou starší než doporučený limit čerstvosti. Použijte bezplatné oficiální obnovení pro kurzy NBP/ECB, zlato a dluhopisy, nebo zadejte nové ceny v sekci Ocenění.",
+    "actionLabel": "Otevřít Propojení a data",
+    "keywords": [
+      "zastaralé",
+      "kurzy",
+      "obnovit",
+      "nbp",
+      "ecb",
+      "ocenění"
+    ]
+  },
+  "tax-pit38-guide": {
+    "title": "Jak vzniká pracovní podklad PIT-38",
+    "body": "Tresorium páruje uzavřené dávky metodou FIFO a oficiálními kurzy NBP D-1. Před podáním daňového přiznání vždy zkontrolujte úplnost dat a upozornění na chybějící kurzy.",
+    "actionLabel": "Průvodce PIT-38",
+    "keywords": [
+      "pit38",
+      "pit-38",
+      "daně",
+      "fifo",
+      "dividendy",
+      "nbp"
+    ]
+  },
+  "tax-oki-guide": {
+    "title": "Jak funguje roční souhrn OKI",
+    "body": "Odhady OKI zůstávají přísně v soukromém rozsahu a sledují mezery v ocenění, předběžné jmenovatele i odsouhlasení výpisů bez míchání sdílených dat.",
+    "actionLabel": "Průvodce OKI (5 stavů)",
+    "keywords": [
+      "oki",
+      "daně",
+      "roční",
+      "simulace",
+      "odsouhlasení"
+    ]
+  },
+  "investments-holdings-guide": {
+    "title": "Otevřené pozice a burzovní kódy MIC",
+    "body": "Zkontrolujte, že každá akcie nebo ETF má správný burzovní kód MIC a měnu kotace, aby hromadné ocenění i měnové přepočty zůstaly přesné.",
+    "actionLabel": "Otevřít Ocenění",
+    "keywords": [
+      "pozice",
+      "investice",
+      "portfolio",
+      "mic",
+      "etf",
+      "akcie"
+    ]
+  },
+  "investments-trades-fifo": {
+    "title": "Historie obchodů určuje přesné dávky FIFO",
+    "body": "Úplné záznamy nákupů, prodejů a poplatků umožňují Tresorium vypočítat přesnou pořizovací cenu FIFO v obchodní i základní měně.",
+    "actionLabel": "Přejít do evidence portfolia",
+    "keywords": [
+      "obchody",
+      "fifo",
+      "dávky",
+      "pořizovací cena",
+      "poplatky"
+    ]
+  },
+  "investments-dividends-wht": {
+    "title": "Zapisujte hrubé dividendy společně se srážkovou daní (WHT)",
+    "body": "U zahraničních výplat zaznamenávejte jak hrubou dividendu, tak sraženou daň (WHT), aby přehledy výnosů portfolia zůstaly úplné a přesné.",
+    "actionLabel": "Přejít do evidence portfolia",
+    "keywords": [
+      "dividendy",
+      "wht",
+      "srážková daň",
+      "hrubé",
+      "čisté"
+    ]
+  },
+  "investments-planning-rebalance": {
+    "title": "Cílová alokace bez nucených prodejů",
+    "body": "Nastavte cílové váhy a zjistěte, kam směřovat nové vklady, abyste portfolio vyvažovali postupně bez zbytečného spouštění zdanitelných prodejů.",
+    "keywords": [
+      "alokace",
+      "rebalancování",
+      "plánování",
+      "portfolio",
+      "váhy"
+    ]
+  },
+  "investments-broker-file-only": {
+    "title": "Import od brokerů jen ze souborů — žádné API klíče",
+    "body": "Nahrávejte výpisy CSV/XLSX vyexportované z vašeho brokera. Tresorium po vás záměrně nikdy nechce přihlašovací hesla ani brokerské API tajné klíče.",
+    "actionLabel": "Průvodce importem od brokera",
+    "keywords": [
+      "broker",
+      "import",
+      "soubor",
+      "csv",
+      "xlsx",
+      "ibkr",
+      "xtb",
+      "pouze soubory"
+    ]
+  },
+  "investments-fx-missing-help": {
+    "title": "U některých pozic chybí směnné kurzy FX",
+    "body": "Obnovte bezplatné kurzy NBP/ECB nebo doplňte ocenění, aby součty portfolia v základní měně neměly mezery.",
+    "actionLabel": "Otevřít Ocenění",
+    "keywords": [
+      "fx",
+      "kurzy",
+      "měna",
+      "nbp",
+      "investice"
+    ]
+  },
+  "tax-pit38-rules-mismatch": {
+    "title": "Upozornění: zdaňovací rok se liší od sady pravidel PIT-38",
+    "body": "Berte tento výstup výhradně jako orientační pracovní návrh a před podáním přiznání si ověřte platné zákonné předpisy.",
+    "actionLabel": "Průvodce PIT-38 krok za krokem",
+    "keywords": [
+      "pit-38",
+      "pravidla",
+      "upozornění",
+      "návrh",
+      "daně"
+    ]
+  },
+  "tax-oki-provisional-help": {
+    "title": "Jmenovatel OKI je zatím předběžný",
+    "body": "Dokud se neuzavře zdaňovací rok a oficiální parametry, zůstává výpočet OKI předběžný a může se ještě změnit.",
+    "actionLabel": "Přečíst všech 5 stavů OKI",
+    "keywords": [
+      "oki",
+      "předběžný",
+      "jmenovatel",
+      "stav",
+      "daně"
+    ]
+  },
+  "net-worth-overview-twr": {
+    "title": "Denní historie čistého jmění a výnosy TWR i XIRR",
+    "body": "Denní snímky kombinují hotovost, brokery, dluhopisy, kovy, kryptoměny a vlastní kapitál v nemovitostech po odečtení závazků. TWR odděluje výkonnost portfolia od vkladů, zatímco XIRR měří peněžně vážený výnos.",
+    "keywords": [
+      "čisté jmění",
+      "twr",
+      "xirr",
+      "historie",
+      "denní"
+    ]
+  },
+  "net-worth-fire-tab": {
+    "title": "Simulátor finanční nezávislosti (FIRE)",
+    "body": "Namodelujte cílový kapitál, bezpečnou míru výběru, důchodové účty a likviditní most do důchodového věku — vše spočítané deterministicky v základní měně.",
+    "keywords": [
+      "fire",
+      "finanční nezávislost",
+      "výběr",
+      "most",
+      "důchod"
+    ]
+  },
+  "net-worth-diagnostics-tab": {
+    "title": "Oprava historických mezer v ocenění",
+    "body": "Diagnostika zvýrazní konkrétní dny s chybějícími kurzy FX, cenami nebo počátečními zůstatky. Doplňte chybějící ocenění nebo spusťte přepočet, aby byla historie 100 % úplná.",
+    "actionLabel": "Otevřít Zdraví dat",
+    "keywords": [
+      "čisté jmění",
+      "diagnostika",
+      "mezery",
+      "doplnění",
+      "neúplné"
+    ]
+  },
+  "net-worth-incomplete-signal": {
+    "title": "Některým dnům v historii čistého jmění chybí ocenění",
+    "body": "Přepněte do Diagnostiky nebo otevřete Ocenění a doplňte chybějící ceny i směnné kurzy pro tato data.",
+    "actionLabel": "Otevřít Ocenění",
+    "keywords": [
+      "čisté jmění",
+      "neúplné",
+      "ocenění",
+      "mezery"
+    ]
+  },
+  "bonds-polish-treasury-guide": {
+    "title": "Polské státní dluhopisy a simulátor předčasného odkupu",
+    "body": "Sledujte série OTS, ROR, DOR, TOS, COI, EDO, ROS a ROD s přesnou nominální hodnotou, indexací CPI/NBP a pravidly daně Belka. Simulátor porovná držení do splatnosti s poplatkem za předčasný odkup.",
+    "keywords": [
+      "dluhopisy",
+      "edo",
+      "coi",
+      "tos",
+      "státní dluhopisy",
+      "předčasný odkup"
+    ]
+  },
+  "bonds-maturing-signal": {
+    "title": "Dávka dluhopisů splatná do 90 dnů",
+    "body": "Rozhodněte se, zda chcete splatnou sérii převést do nové emise (výměna), nebo převést prostředky zpět na hotovostní účet.",
+    "keywords": [
+      "dluhopisy",
+      "splatnost",
+      "výměna",
+      "odkup"
+    ]
+  },
+  "crypto-public-addresses-only": {
+    "title": "Veřejné adresy pouze pro čtení a dávky CSV z burz",
+    "body": "Sledujte on-chain zůstatky přes veřejné adresy nebo importujte dávky CSV z burz. Seed fráze, soukromé klíče a API tajné klíče burz jsou přísně zakázané a blokované.",
+    "actionLabel": "Průvodce CoinGecko API",
+    "keywords": [
+      "krypto",
+      "kryptoměny",
+      "peněženka",
+      "veřejná adresa",
+      "csv",
+      "coingecko"
+    ]
+  },
+  "crypto-reconciliation-signal": {
+    "title": "Vyřešte nesoulad v odsouhlasení kryptozůstatku",
+    "body": "Sledovaný on-chain zůstatek se liší od ručních nebo CSV dávek. Výslovně vyberte, který zůstatek má platit pro ocenění, nebo doplňte chybějící převod či poplatek.",
+    "keywords": [
+      "krypto",
+      "odsouhlasení",
+      "nesoulad",
+      "zůstatek"
+    ]
+  },
+  "metals-purity-spread-nbp": {
+    "title": "Drahé kovy: ryzí hmotnost, výkupní spread a zlato NBP",
+    "body": "Evidujte mince a slitky s hrubou hmotností, ryzostí (např. 999,9 ‰) a dealerským spreadem. Denní fixing zlata NBP funguje zdarma bez API klíče; volitelně přidejte MetalpriceAPI pro stříbro, platinu nebo palladium.",
+    "actionLabel": "Průvodce MetalpriceAPI",
+    "keywords": [
+      "kovy",
+      "zlato",
+      "stříbro",
+      "nbp",
+      "ryzost",
+      "spread",
+      "unce"
+    ]
+  },
+  "metals-no-lots-signal": {
+    "title": "Přidejte svou první dávku mincí nebo slitků",
+    "body": "Zadejte hmotnost v gramech nebo trojských uncích spolu s ryzostí a nákupní cenou a ihned uvidíte spotovou i realistickou výkupní hodnotu po odečtení spreadu.",
+    "keywords": [
+      "kovy",
+      "dávka",
+      "mince",
+      "slitek",
+      "zlato"
+    ]
+  },
+  "property-equity-loans": {
+    "title": "Nemovitosti, vozidla, odhady hodnoty a vlastní kapitál",
+    "body": "Sledujte tržní odhady nemovitostí a vozidel vedle navázaných úvěrů, abyste viděli skutečný čistý kapitál. Rozbalením libovolné karty aktiva zobrazíte náklady, TCO nebo výnosy z pronájmu.",
+    "keywords": [
+      "nemovitosti",
+      "vozidlo",
+      "vlastní kapitál",
+      "odhad",
+      "úvěry"
+    ]
+  },
+  "property-loan-actual-vs-forecast": {
+    "title": "Skutečné splátky z účetní knihy vs. prognóza splácení",
+    "body": "Skutečné splátky odrážejí zaúčtované úhrady v historii, zatímco karta Prognóza simuluje budoucí úsporu na úrocích při mimořádných měsíčních splátkách (lavina vs. sněhová koule).",
+    "keywords": [
+      "úvěr",
+      "hypotéka",
+      "skutečné",
+      "prognóza",
+      "mimořádná splátka",
+      "lavina",
+      "sněhová koule"
+    ]
+  },
+  "property-vehicle-tco-tab": {
+    "title": "TCO vozidla a deník tankování / nabíjení elektromobilu",
+    "body": "TCO vozidla odděluje peněžní odtok, provozní náklady, úroky z financování a pokles hodnoty do ekonomického TCO a ceny za kilometr. Zapisujte stav tachometru a tankování či nabíjení, aby čísla zůstala přesná.",
+    "keywords": [
+      "vozidlo",
+      "tco",
+      "auto",
+      "palivo",
+      "elektromobil",
+      "tachometr",
+      "cena za km"
+    ]
+  },
+  "property-rental-tab": {
+    "title": "Výkonnost pronájmu: NOI, cashflow, ROI a XIRR",
+    "body": "Analytika pronájmu odděluje čistý provozní příjem (NOI), náklady financování, kapitálové opravy, daně a změnu tržní hodnoty, takže vidíte skutečný výnos na vloženou hotovost i celkovou návratnost.",
+    "keywords": [
+      "pronájem",
+      "noi",
+      "roi",
+      "cashflow",
+      "nemovitost",
+      "výnos"
+    ]
+  },
+  "retirement-neutral-overview": {
+    "title": "Sledování důchodového spoření a národní balíčky",
+    "body": "Zákonné limity důchodových příspěvků se aktivují pouze tehdy, když země vašeho pracovního prostoru odpovídá podporovanému národnímu balíčku. V ostatních zemích sledujte dlouhodobé spoření v sekcích Cíle, Investice a Čisté jmění.",
+    "keywords": [
+      "důchod",
+      "národní balíček",
+      "spoření",
+      "dlouhodobé"
+    ]
+  },
+  "bonds-neutral-overview": {
+    "title": "Dluhopisy a katalog retailových emisí",
+    "body": "Národní série retailových státních dluhopisů se zapínají jen pro podporované národní balíčky. V jiných zemích evidujte dluhopisy a dluhopisové ETF přímo v sekcích Investice a Ocenění.",
+    "keywords": [
+      "dluhopisy",
+      "pevný výnos",
+      "národní balíček",
+      "ocenění"
+    ]
+  },
+  "tax-report-neutral-overview": {
+    "title": "Daňové podklady závisí na zemi pracovního prostoru",
+    "body": "Národní daňové pracovní podklady se aktivují výhradně tehdy, když země prostoru odpovídá podporovanému národnímu balíčku. Bez ohledu na zemi můžete kdykoli exportovat přehlednou historii obchodů a dividend.",
+    "keywords": [
+      "daně",
+      "národní balíček",
+      "export",
+      "účetní kniha"
+    ]
+  }
+}

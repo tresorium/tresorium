@@ -1,0 +1,366 @@
+name: Release (Verified Tag, Multi-Arch OCI, SBOM & Cosign OIDC)
+
+on:
+  push:
+    tags:
+      - "v[0-9]+.[0-9]+.[0-9]+*"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  REGISTRY: ghcr.io
+  NODE_IMAGE: node:26.15.1-alpine@sha256:5f34ae846dc28d3666d2929d94301a3cf79ca946c36f467525ee869dfb171e33
+  POSTGRES_IMAGE: postgres:18.7-alpine@sha256:8b91ad9fee480dd9c050dd82285299bd6922db2a7cf19afb00fdb936ec561ce5
+  TRIVY_VERSION: "0.77.0"
+  COSIGN_VERSION: "3.1.6"
+
+jobs:
+  verify-release-gates:
+    name: Pre-Release Semver Tag, Supply Chain, Verify & RLS Gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+
+    services:
+      postgres:
+        image: postgres:18.7-alpine@sha256:8b91ad9fee480dd9c050dd82285299bd6922db2a7cf19afb00fdb936ec561ce5
+        env:
+          POSTGRES_USER: tresorium
+          POSTGRES_PASSWORD: tresorium_release_password
+          POSTGRES_DB: tresorium
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd="pg_isready -U tresorium -d tresorium"
+          --health-interval=5s
+          --health-timeout=5s
+          --health-retries=12
+
+    env:
+      TEST_DATABASE_URL: postgresql://tresorium:tresorium_release_password@127.0.0.1:5432/tresorium
+
+    steps:
+      - name: Checkout tagged release commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "26.15.1"
+          cache: "pnpm"
+
+      - name: Validate strict semver release tag
+        run: node tests/release.mjs --validate-tag "${GITHUB_REF_NAME}"
+
+      - name: Install dependencies (frozen lockfile)
+        run: pnpm install --frozen-lockfile --strict-peer-dependencies
+
+      - name: Audit lockfile and repository supply chain
+        run: |
+          pnpm audit --audit-level=high
+          pnpm --filter @tresorium/contracts generate:openapi
+          git diff --exit-code packages/contracts/openapi.json
+          node tests/release.mjs --audit-repo
+
+      - name: Install Playwright Chromium
+        run: pnpm exec playwright install --with-deps chromium
+
+      - name: Run full M1 verification and RLS matrix
+        run: pnpm verify && pnpm test:rls
+
+  compose-smoke-multiarch:
+    name: Native 2-Container Compose Smoke (${{ matrix.platform }})
+    timeout-minutes: 25
+    strategy:
+      fail-fast: true
+      matrix:
+        include:
+          - platform: linux/amd64
+            runner: ubuntu-latest
+          - platform: linux/arm64
+            runner: ubuntu-24.04-arm
+    runs-on: ${{ matrix.runner }}
+
+    steps:
+      - name: Checkout tagged release commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "26.15.1"
+
+      - name: Run clean 2-container Compose smoke natively on ${{ matrix.platform }}
+        run: node --test tests/m1/boot_two_services.test.mjs
+
+  codeql-release:
+    name: CodeQL Tag Scan, Error Gate & SARIF Publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      actions: read
+      contents: read
+      security-events: write
+
+    steps:
+      - name: Checkout tagged release commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "26.15.1"
+
+      - name: Initialize CodeQL
+        uses: github/codeql-action/init@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7
+        with:
+          languages: javascript-typescript
+          build-mode: none
+
+      - name: Analyze & upload SARIF for tagged release
+        uses: github/codeql-action/analyze@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7
+        with:
+          output: codeql-results
+
+      - name: Block release on any CodeQL error finding (result & rule-default severity)
+        run: node tests/release.mjs --check-sarif codeql-results
+
+  build-scan-sign-release:
+    name: Multi-Arch OCI, Trivy 0.77.0, CycloneDX SBOM & Cosign 3.1.6 OIDC
+    needs:
+      - verify-release-gates
+      - compose-smoke-multiarch
+      - codeql-release
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+      packages: write
+      id-token: write
+      attestations: write
+
+    steps:
+      - name: Checkout tagged release commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "26.15.1"
+
+      - name: Validate strict semver release tag
+        run: node tests/release.mjs --validate-tag "${GITHUB_REF_NAME}"
+
+      - name: Normalize lowercase OCI repository name
+        id: repo
+        run: |
+          echo "image_name=${GITHUB_REPOSITORY,,}" >> "$GITHUB_OUTPUT"
+
+      - name: Install Trivy 0.77.0 (Apache-2.0)
+        uses: aquasecurity/setup-trivy@81e514348e19b6112ce2a7e3ecbafe19c1e1f567 # v0.3.1
+        with:
+          version: v0.77.0
+
+      - name: Install Cosign 3.1.6 (Apache-2.0)
+        uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
+        with:
+          cosign-release: v3.1.6
+
+      - name: Verify exact Trivy 0.77.0 and Cosign 3.1.6 versions
+        run: |
+          trivy --version | grep -q "0.77.0"
+          cosign version | grep -q "3.1.6"
+
+      - name: Scan pinned base images & source tree with Trivy 0.77.0
+        run: |
+          trivy fs --scanners vuln,secret --severity HIGH,CRITICAL --ignore-unfixed=false --skip-dirs .git --skip-dirs node_modules --exit-code 1 .
+          trivy image --severity HIGH,CRITICAL --ignore-unfixed=false --ignorefile .github/trivy-base-images.trivyignore.yaml --skip-dirs /usr/local/lib/node_modules/npm --exit-code 1 "${NODE_IMAGE}"
+          trivy image --severity HIGH,CRITICAL --ignore-unfixed=false --ignorefile .github/trivy-base-images.trivyignore.yaml --skip-files /usr/local/bin/gosu --exit-code 1 "${POSTGRES_IMAGE}"
+
+      - name: Setup QEMU for multi-arch build (linux/amd64, linux/arm64)
+        uses: docker/setup-qemu-action@99012661954931238ded8c8b007157a8430204e1 # v4.4.0
+
+      - name: Setup Docker Buildx
+        uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
+
+      - name: Login to GitHub Container Registry
+        uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
+        with:
+          registry: ${{ env.REGISTRY }}
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Extract OCI metadata (tags published only after scan & signature gates)
+        id: meta
+        uses: docker/metadata-action@dc802804100637a589fabce1cb79ff13a1411302 # v6.2.0
+        with:
+          images: ${{ env.REGISTRY }}/${{ steps.repo.outputs.image_name }}
+          tags: |
+            type=semver,pattern={{version}}
+            type=semver,pattern={{major}}.{{minor}}
+          labels: |
+            org.opencontainers.image.licenses=AGPL-3.0-only
+            org.opencontainers.image.revision=${{ github.sha }}
+            org.opencontainers.image.source=https://github.com/${{ github.repository }}
+
+      - name: Build and push untagged multi-arch OCI image by digest only
+        id: build
+        uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
+        with:
+          context: .
+          file: ./Dockerfile
+          platforms: linux/amd64,linux/arm64
+          labels: ${{ steps.meta.outputs.labels }}
+          provenance: mode=max
+          sbom: true
+          outputs: type=image,name=${{ env.REGISTRY }}/${{ steps.repo.outputs.image_name }},push-by-digest=true,name-canonical=true,push=true
+
+      - name: Scan untagged multi-arch OCI image (linux/amd64 & linux/arm64) with Trivy 0.77.0
+        env:
+          IMAGE_REF: ${{ env.REGISTRY }}/${{ steps.repo.outputs.image_name }}@${{ steps.build.outputs.digest }}
+        run: |
+          trivy image --platform linux/amd64 --severity HIGH,CRITICAL --ignore-unfixed=false --ignorefile .github/trivy-age.trivyignore.yaml --format json --output trivy-linux-amd64.json --exit-code 1 "${IMAGE_REF}"
+          trivy image --platform linux/arm64 --severity HIGH,CRITICAL --ignore-unfixed=false --ignorefile .github/trivy-age.trivyignore.yaml --format json --output trivy-linux-arm64.json --exit-code 1 "${IMAGE_REF}"
+
+      - name: Generate CycloneDX SBOMs for both linux/amd64 and linux/arm64 with Trivy 0.77.0
+        id: sbom
+        env:
+          IMAGE_REF: ${{ env.REGISTRY }}/${{ steps.repo.outputs.image_name }}@${{ steps.build.outputs.digest }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          SBOM_AMD64="tresorium-${TAG}-linux-amd64.sbom.cdx.json"
+          SBOM_ARM64="tresorium-${TAG}-linux-arm64.sbom.cdx.json"
+          trivy image --platform linux/amd64 --format cyclonedx --output "${SBOM_AMD64}" "${IMAGE_REF}"
+          trivy image --platform linux/arm64 --format cyclonedx --output "${SBOM_ARM64}" "${IMAGE_REF}"
+          echo "amd64=${SBOM_AMD64}" >> "$GITHUB_OUTPUT"
+          echo "arm64=${SBOM_ARM64}" >> "$GITHUB_OUTPUT"
+
+      - name: Sign exact image digest and attest multi-arch CycloneDX SBOMs with Cosign 3.1.6 OIDC
+        env:
+          IMAGE_REF: ${{ env.REGISTRY }}/${{ steps.repo.outputs.image_name }}@${{ steps.build.outputs.digest }}
+          SBOM_AMD64: ${{ steps.sbom.outputs.amd64 }}
+          SBOM_ARM64: ${{ steps.sbom.outputs.arm64 }}
+        run: |
+          cosign sign --yes --bundle cosign-signature.bundle.json "${IMAGE_REF}"
+          cosign sign --yes --recursive "${IMAGE_REF}"
+          cosign attest --yes --predicate "${SBOM_AMD64}" --type cyclonedx "${IMAGE_REF}"
+          cosign attest --yes --predicate "${SBOM_ARM64}" --type cyclonedx "${IMAGE_REF}"
+
+      - name: Verify Cosign 3.1.6 OIDC signature, issuer, workflow identity & CycloneDX attestations
+        env:
+          IMAGE_REF: ${{ env.REGISTRY }}/${{ steps.repo.outputs.image_name }}@${{ steps.build.outputs.digest }}
+          OIDC_ISSUER: https://token.actions.githubusercontent.com
+          WORKFLOW_IDENTITY: https://github.com/${{ github.repository }}/.github/workflows/release.yml@refs/tags/${{ github.ref_name }}
+        run: |
+          cosign verify \
+            --certificate-oidc-issuer "${OIDC_ISSUER}" \
+            --certificate-identity "${WORKFLOW_IDENTITY}" \
+            "${IMAGE_REF}" > cosign-verify.json
+          cosign verify-attestation \
+            --type cyclonedx \
+            --certificate-oidc-issuer "${OIDC_ISSUER}" \
+            --certificate-identity "${WORKFLOW_IDENTITY}" \
+            "${IMAGE_REF}" >/dev/null
+
+      - name: Build & enforce release trust gate from real Cosign/Trivy/SBOM evidence (pre-tag gate)
+        id: gate
+        env:
+          IMAGE_REF: ${{ env.REGISTRY }}/${{ steps.repo.outputs.image_name }}@${{ steps.build.outputs.digest }}
+          IMAGE_DIGEST: ${{ steps.build.outputs.digest }}
+          SBOM_AMD64: ${{ steps.sbom.outputs.amd64 }}
+          SBOM_ARM64: ${{ steps.sbom.outputs.arm64 }}
+          TAG: ${{ github.ref_name }}
+          COMMIT_SHA: ${{ github.sha }}
+          REPO: ${{ github.repository }}
+        run: |
+          SOURCE_ARCHIVE="tresorium-${TAG}-corresponding-source.tar.gz"
+          git archive --format=tar.gz --prefix="tresorium-${TAG}/" "${COMMIT_SHA}" -o "${SOURCE_ARCHIVE}"
+
+          node tests/release.mjs --build-and-verify \
+            --out release-manifest.json \
+            --image-ref "${IMAGE_REF}" \
+            --digest "${IMAGE_DIGEST}" \
+            --repo "${REPO}" \
+            --tag "${TAG}" \
+            --commit "${COMMIT_SHA}" \
+            --cosign-version "${COSIGN_VERSION}" \
+            --trivy-version "${TRIVY_VERSION}" \
+            --cosign-verify cosign-verify.json \
+            --cosign-bundle cosign-signature.bundle.json \
+            --trivy-report trivy-linux-amd64.json \
+            --trivy-report trivy-linux-arm64.json \
+            --sbom "linux/amd64=${SBOM_AMD64}" \
+            --sbom "linux/arm64=${SBOM_ARM64}"
+
+          sha256sum "${SOURCE_ARCHIVE}" "${SBOM_AMD64}" "${SBOM_ARM64}" cosign-signature.bundle.json release-manifest.json LICENSE THIRD_PARTY_NOTICES.md > SHA256SUMS.txt
+          echo "source_archive=${SOURCE_ARCHIVE}" >> "$GITHUB_OUTPUT"
+
+      - name: Publish verified semver release tags pointing to exact signed digest
+        env:
+          IMAGE_REF: ${{ env.REGISTRY }}/${{ steps.repo.outputs.image_name }}@${{ steps.build.outputs.digest }}
+          RELEASE_TAGS: ${{ steps.meta.outputs.tags }}
+        run: |
+          TAG_ARGS=()
+          while IFS= read -r tag; do
+            [[ -n "${tag}" ]] && TAG_ARGS+=(-t "${tag}")
+          done <<< "${RELEASE_TAGS}"
+          docker buildx imagetools create "${TAG_ARGS[@]}" "${IMAGE_REF}"
+
+      - name: Attest SLSA build provenance for verified OCI digest
+        uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
+        with:
+          subject-name: ${{ env.REGISTRY }}/${{ steps.repo.outputs.image_name }}
+          subject-digest: ${{ steps.build.outputs.digest }}
+          push-to-registry: true
+
+      - name: Publish verified GitHub Release
+        uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5 # v3.0.6
+        with:
+          name: Tresorium ${{ github.ref_name }}
+          body: |
+            ## Verified OCI Image (Digest-Pinned, Multi-Arch `linux/amd64`, `linux/arm64`)
+
+            ```
+            ${{ env.REGISTRY }}/${{ steps.repo.outputs.image_name }}@${{ steps.build.outputs.digest }}
+            ```
+
+            ### Verify Signature & Multi-Arch CycloneDX SBOMs (Cosign 3.1.6 + GitHub OIDC)
+
+            ```bash
+            cosign verify \
+              --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
+              --certificate-identity "https://github.com/${{ github.repository }}/.github/workflows/release.yml@refs/tags/${{ github.ref_name }}" \
+              "${{ env.REGISTRY }}/${{ steps.repo.outputs.image_name }}@${{ steps.build.outputs.digest }}"
+
+            cosign verify-attestation \
+              --type cyclonedx \
+              --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
+              --certificate-identity "https://github.com/${{ github.repository }}/.github/workflows/release.yml@refs/tags/${{ github.ref_name }}" \
+              "${{ env.REGISTRY }}/${{ steps.repo.outputs.image_name }}@${{ steps.build.outputs.digest }}"
+            ```
+
+            ### License & Corresponding Source (`AGPL-3.0-only`)
+
+            - **Revision:** `${{ github.sha }}`
+            - **Corresponding Source Tag:** `https://github.com/${{ github.repository }}/tree/${{ github.ref_name }}`
+            - **Corresponding Source Archive:** `https://github.com/${{ github.repository }}/archive/refs/tags/${{ github.ref_name }}.tar.gz`
+            - Attached assets include the pinned corresponding source tarball, `linux/amd64` and `linux/arm64` CycloneDX SBOMs (generated by Trivy 0.77.0, Apache-2.0), `cosign-signature.bundle.json`, `release-manifest.json`, `SHA256SUMS.txt`, `LICENSE`, and `THIRD_PARTY_NOTICES.md`.
+          files: |
+            ${{ steps.gate.outputs.source_archive }}
+            ${{ steps.sbom.outputs.amd64 }}
+            ${{ steps.sbom.outputs.arm64 }}
+            cosign-signature.bundle.json
+            release-manifest.json
+            SHA256SUMS.txt
+            LICENSE
+            THIRD_PARTY_NOTICES.md
+          fail_on_unmatched_files: true

@@ -1,0 +1,225 @@
+{
+  "budgets-goals-guide": {
+    "title": "Lugna budgetar & trygg buffert",
+    "body": "Följ månadstak för dina 3–5 viktigaste kategorier och kombinera dem med ett buffertmål för att se en stabil månatlig utveckling.",
+    "actionLabel": "Öppna Sparmål",
+    "keywords": [
+      "budget",
+      "sparmål",
+      "buffert",
+      "sparande"
+    ]
+  },
+  "budgets-rollover-alerts": {
+    "title": "Månadsbudgetar, överföring & lugna tröskelvarningar",
+    "body": "Sätt tak för de 3–5 kategorier som betyder mest. Aktivera överföring för att ta med oanvänt utrymme till nästa månad och välj egna varningsgränser (t.ex. 80 % och 100 %).",
+    "actionLabel": "Hantera kategorier",
+    "keywords": [
+      "budgetar",
+      "överföring",
+      "gräns",
+      "varningar",
+      "trösklar"
+    ]
+  },
+  "budgets-over-limit-signal": {
+    "title": "En eller flera budgetar har nått 100 %",
+    "body": "Granska vilka transaktioner som drev kategorin över taket, eller kontrollera om en engångsutgift i ett projekt bör undantas från vanlig månadsförbrukning.",
+    "actionLabel": "Granska transaktioner",
+    "keywords": [
+      "budget",
+      "över gränsen",
+      "varning",
+      "överskridning"
+    ]
+  },
+  "goals-envelope-vs-account": {
+    "title": "Virtuella kuvert mot egna sparkonton",
+    "body": "Använd ett kuvertmål för att öronmärka en del av ett befintligt konto utan att öppna ett nytt bankkonto, eller koppla ett dedikerat sparkonto för att följa hela saldot automatiskt.",
+    "actionLabel": "Kontrollera Konton",
+    "keywords": [
+      "sparmål",
+      "kuvert",
+      "eget konto",
+      "sparande",
+      "buffert"
+    ]
+  },
+  "goals-balance-unknown-signal": {
+    "title": "Sparmålets framsteg kräver känt ingående kontosaldo",
+    "body": "Minst ett kopplat konto saknar ingående saldo. Ange dess ingående saldo i vyn Konton så att framsteg och prognostiserat slutdatum räknas ut korrekt.",
+    "actionLabel": "Öppna Konton",
+    "keywords": [
+      "sparmål",
+      "ingående saldo",
+      "okänt",
+      "konton"
+    ]
+  },
+  "subscriptions-recurring-audit": {
+    "title": "Granska återkommande debiteringar per betalkort",
+    "body": "Följ månads- och årsprenumerationer tillsammans med kortet de belastar. Tresorium upptäcker också återkommande transaktionsmönster automatiskt så att inget slinker under radarn.",
+    "actionLabel": "Hantera Kort & metoder",
+    "keywords": [
+      "prenumerationer",
+      "återkommande",
+      "kort",
+      "granskning",
+      "månadsvis",
+      "årsvis"
+    ]
+  },
+  "subscriptions-upcoming-signal": {
+    "title": "Kommande förnyelser av prenumerationer hittades",
+    "body": "Se över förnyelser som infaller inom 1, 7 eller 30 dagar så att du hinner pausa eller säga upp tjänster du inte längre använder före nästa debitering.",
+    "keywords": [
+      "prenumerationer",
+      "förnyelse",
+      "kommande",
+      "varning"
+    ]
+  },
+  "methods-last4-safety": {
+    "title": "Endast de 4 sista siffrorna & kontroll vid förlorat kort",
+    "body": "Spara bara en etikett, de 4 sista siffrorna och utgångsmånad — fullständiga kortnummer (PAN), CVV och PIN blockeras strikt. Använd konsekvenssimulatorn för att se alla prenumerationer som påverkas om ett kort tappas bort eller byts ut.",
+    "actionLabel": "Öppna Prenumerationer",
+    "keywords": [
+      "metoder",
+      "kort",
+      "sista 4",
+      "utgångsdatum",
+      "konsekvens",
+      "pan"
+    ]
+  },
+  "methods-expired-card-signal": {
+    "title": "Ett aktivt betalkort har gått ut",
+    "body": "Gå igenom kopplade prenumerationer och uppdatera deras betalningsmetod så att återkommande räkningar inte misslyckas oväntat.",
+    "actionLabel": "Granska Prenumerationer",
+    "keywords": [
+      "kort",
+      "utgånget",
+      "betalningsmetod",
+      "prenumerationer"
+    ]
+  },
+  "forecast-horizon-whatif": {
+    "title": "Kassaflödesprognos & tillfälliga tänk-om-scenarier",
+    "body": "Prognos kombinerar startsaldo, schemalagda flöden, prenumerationer, lån och historiska rörliga utgifter över 1–12 månader. Tänk-om-justeringar stannar enbart i minnet och ändrar aldrig din huvudbok.",
+    "keywords": [
+      "prognos",
+      "beräkning",
+      "tänk-om",
+      "horisont",
+      "kassaflöde"
+    ]
+  },
+  "forecast-insufficient-history-signal": {
+    "title": "Lägg till minst en hel månads historik för rörliga utgifter",
+    "body": "Utan en full kalendermånad med bokförda transaktioner sätts rörliga utgifter till noll. Importera ett aktuellt CSV-utdrag för en realistisk baslinje.",
+    "actionLabel": "Guide för CSV-import",
+    "keywords": [
+      "prognos",
+      "historik",
+      "baslinje",
+      "csv",
+      "import"
+    ]
+  },
+  "projects-envelope-exclude-typical": {
+    "title": "Håll renoveringar & resor åtskilda från månadsbudgeten",
+    "body": "Samla faktiska transaktioner, återbetalningar och planerade kostnader i ett projektkuvert. Aktivera ”Exkludera från typisk förbrukning” så att stora engångsprojekt inte snedvrider dina vanliga månadssnitt.",
+    "keywords": [
+      "projekt",
+      "renovering",
+      "resa",
+      "typisk förbrukning",
+      "kuvert"
+    ]
+  },
+  "projects-incomplete-signal": {
+    "title": "Projektsummor saknar valutakurser",
+    "body": "En eller flera poster i utländsk valuta i projektet saknar växelkurs för sitt datum. Uppdatera kostnadsfria valutakurser eller ange en manuell kurs så att summorna räknas ut komplett.",
+    "actionLabel": "Öppna Värderingar",
+    "keywords": [
+      "projekt",
+      "valutakurs",
+      "ofullständig",
+      "valuta"
+    ]
+  },
+  "personal-loans-pseudonyms": {
+    "title": "Delade räkningar & informella lån med lokala smeknamn",
+    "body": "Identifiera vänner eller familj med korta lokala smeknamn (aldrig e-post eller telefonnummer). Växla mellan standardläge och försiktigt läge för att styra om öppna fordringar räknas in i din nettoförmögenhet.",
+    "keywords": [
+      "privatlån",
+      "utlägg",
+      "uppdelning",
+      "fordringar",
+      "pseudonym"
+    ]
+  },
+  "personal-loans-open-signal": {
+    "title": "Reglera delbetalningar eller kvitta saldon",
+    "body": "Använd Reglera på valfri öppen fordran för att bokföra banköverföringar, kontanta återbetalningar eller ömsesidiga kvittningar utan att ändra din ursprungliga utgiftstransaktion.",
+    "keywords": [
+      "privatlån",
+      "reglera",
+      "återbetalning",
+      "kvittning"
+    ]
+  },
+  "contracts-notice-windows": {
+    "title": "Missa aldrig en uppsägningstid för avtal",
+    "body": "Följ försäkringar, hyresavtal, el- och telekomavtal med tydliga uppsägningstider. Tresorium räknar ut sista uppsägningsdatum innan tyst automatisk förnyelse träder i kraft.",
+    "keywords": [
+      "avtal",
+      "uppsägning",
+      "sista datum",
+      "autoförnyelse",
+      "försäkring"
+    ]
+  },
+  "contracts-expiring-signal": {
+    "title": "Uppsägningsfönster närmar sig",
+    "body": "Granska avtal med kommande sista uppsägningsdag så att du hinner omförhandla, byta leverantör eller säga upp före automatisk förnyelse.",
+    "keywords": [
+      "avtal",
+      "löper ut",
+      "sista datum",
+      "förnyelse"
+    ]
+  },
+  "inflation-l1-categories": {
+    "title": "Nivå 1: personlig inflation från återkommande utgifter",
+    "body": "Nivå 1 jämför automatiskt dina verkliga utgifter år över år i återkommande kategorier och prenumerationer och skiljer priseffekter från ändrade mängder.",
+    "keywords": [
+      "inflation",
+      "personlig inflation",
+      "år över år",
+      "kategorier",
+      "nivå 1"
+    ]
+  },
+  "inflation-l2-basket": {
+    "title": "Nivå 2: varukorg & krympflation",
+    "body": "Nivå 2 följer exakta jämförpriser (per kg, liter eller styck) från dina bekräftade kvittorader och flaggar krympflation när förpackningar krymper till samma pris.",
+    "keywords": [
+      "inflation",
+      "varukorg",
+      "krympflation",
+      "kvittorader",
+      "nivå 2"
+    ]
+  },
+  "inflation-consent-signal": {
+    "title": "Bekräfta samtycke för privat varukorg för att låsa upp Nivå 2",
+    "body": "Din varukorg är helt privat för dig. Ge uttryckligt samtycke på den här skärmen för att börja normalisera kvittorader till din personliga inflationskorg.",
+    "keywords": [
+      "inflation",
+      "samtycke",
+      "varukorg",
+      "sekretess"
+    ]
+  }
+}

@@ -1,0 +1,400 @@
+{
+  "wealth-overview-exclusive": {
+    "title": "Espace Patrimoine — garder valorisations et totaux alignés",
+    "body": "L'écran Patrimoine réunit investissements, obligations, métaux précieux, crypto et immobilier en une seule vue. Actualisez les cours gratuits de change et d'or dans Valorisations pour convertir proprement chaque classe d'actifs dans la devise de base.",
+    "actionLabel": "Ouvrir Valorisations et cours",
+    "keywords": [
+      "patrimoine",
+      "valorisations",
+      "cours",
+      "devise de base",
+      "classes d'actifs"
+    ]
+  },
+  "ret-ppk-calm": {
+    "title": "Comment fonctionne le plafond PPK ?",
+    "body": "Le PPK est calculé en pourcentage du salaire mensuel brut (jusqu'à 4 % salarié + 4 % employeur). Si vous ne participez pas au PPK, cliquez simplement sur Masquer sur sa carte — vos données restent intactes.",
+    "actionLabel": "Consulter les plafonds retraite",
+    "keywords": [
+      "ppk",
+      "salaire",
+      "paie",
+      "brut",
+      "plafond"
+    ]
+  },
+  "ret-wrappers-guide": {
+    "title": "IKE, IKZE, PPK, PPE et OIPE expliqués",
+    "body": "IKE et OIPE exonèrent les plus-values retraite d'impôt sur les gains en capital, tandis qu'IKZE réduit l'impôt sur le revenu courant. Utilisez le sélecteur en haut pour n'afficher que les enveloppes que vous détenez réellement.",
+    "keywords": [
+      "ike",
+      "ikze",
+      "ppk",
+      "ppe",
+      "oipe",
+      "retraite",
+      "fiscalité"
+    ]
+  },
+  "wealth-hub-guide": {
+    "title": "Tout votre patrimoine dans un espace apaisé",
+    "body": "L'espace Patrimoine regroupe comptes bancaires, portefeuilles, obligations, métaux précieux, crypto et immobilier. Vous pouvez activer ou masquer les modules d'investissement à tout moment dans Configuration sans perdre l'historique.",
+    "actionLabel": "Gérer les comptes",
+    "keywords": [
+      "patrimoine",
+      "investissements",
+      "obligations",
+      "métaux",
+      "immobilier"
+    ]
+  },
+  "valuations-batch-guide": {
+    "title": "Valorisez tout sans aucune clé API",
+    "body": "Dans « Valorisations groupées », saisissez en une fois les prix actuels de vos actions, ETF, cryptos et métaux — les portées privées et partagées restent séparées, les écarts >50 % demandent confirmation et le patrimoine net se recalcule aussitôt.",
+    "actionLabel": "Ouvrir Valorisations groupées",
+    "keywords": [
+      "valorisations",
+      "prix",
+      "manuel",
+      "etf",
+      "actions",
+      "crypto",
+      "métaux",
+      "csv",
+      "patrimoine"
+    ]
+  },
+  "valuations-missing-prices": {
+    "title": "Certains actifs n'ont pas encore de valorisation",
+    "body": "Au moins une position n'a pas encore de cours. Ouvrez Valorisations groupées pour saisir les prix actuels ou actualiser les sources officielles gratuites.",
+    "actionLabel": "Ouvrir Valorisations groupées",
+    "keywords": [
+      "valorisations",
+      "prix",
+      "manquant",
+      "patrimoine"
+    ]
+  },
+  "valuations-stale-prices": {
+    "title": "Actualisez les valorisations anciennes",
+    "body": "Certains cours dépassent le seuil de fraîcheur. Lancez l'actualisation gratuite NBP/BCE ou saisissez vos prix dans Valorisations groupées.",
+    "actionLabel": "Ouvrir Connexions et données",
+    "keywords": [
+      "obsolète",
+      "cours",
+      "actualiser",
+      "valorisations"
+    ]
+  },
+  "tax-pit38-guide": {
+    "title": "Comment est préparé le brouillon PIT-38",
+    "body": "Tresorium associe les lots clôturés en FIFO avec les taux officiels J-1. Vérifiez toujours l'exhaustivité et les alertes de change avant déclaration.",
+    "actionLabel": "Guide PIT-38 étape par étape",
+    "keywords": [
+      "pit38",
+      "fiscalité",
+      "fifo",
+      "dividendes"
+    ]
+  },
+  "tax-oki-guide": {
+    "title": "Fonctionnement du récapitulatif annuel OKI",
+    "body": "Les calculs OKI restent strictement dans votre périmètre privé et signalent les écarts de valorisation ou de rapprochement sans mélanger les données partagées.",
+    "actionLabel": "Guide OKI (5 statuts)",
+    "keywords": [
+      "oki",
+      "fiscalité",
+      "annuel",
+      "simulation"
+    ]
+  },
+  "investments-holdings-guide": {
+    "title": "Positions ouvertes et codes MIC de bourse",
+    "body": "Vérifiez que chaque action ou ETF porte le bon code MIC de place boursière et sa devise de cotation afin que les valorisations groupées et conversions restent exactes.",
+    "actionLabel": "Ouvrir Valorisations groupées",
+    "keywords": [
+      "positions",
+      "investissements",
+      "portefeuille",
+      "mic",
+      "etf",
+      "actions"
+    ]
+  },
+  "investments-trades-fifo": {
+    "title": "L'historique des ordres pilote le calcul FIFO exact",
+    "body": "Des enregistrements complets d'achats, ventes et courtages permettent à Tresorium de calculer exactement le prix de revient FIFO dans la devise d'ordre et la devise de base.",
+    "actionLabel": "Aller au journal de portefeuille",
+    "keywords": [
+      "ordres",
+      "fifo",
+      "lots",
+      "prix de revient",
+      "commissions"
+    ]
+  },
+  "investments-dividends-wht": {
+    "title": "Saisissez les dividendes bruts avec la retenue à la source (WHT)",
+    "body": "Pour les versements étrangers, consignez à la fois le dividende brut et l'impôt retenu à la source (WHT) afin que les synthèses de revenus restent exactes et complètes.",
+    "actionLabel": "Aller au journal de portefeuille",
+    "keywords": [
+      "dividendes",
+      "wht",
+      "retenue à la source",
+      "brut",
+      "net"
+    ]
+  },
+  "investments-planning-rebalance": {
+    "title": "Allocation cible sans vente forcée",
+    "body": "Définissez vos pondérations cibles et identifiez où orienter vos prochains versements pour rééquilibrer progressivement votre portefeuille sans déclencher de cessions inutiles.",
+    "keywords": [
+      "allocation",
+      "rééquilibrage",
+      "planification",
+      "portefeuille",
+      "pondérations"
+    ]
+  },
+  "investments-broker-file-only": {
+    "title": "Import courtier par fichier uniquement — zéro clé API",
+    "body": "Téléversez les relevés CSV/XLSX exportés depuis votre courtier. Tresorium ne demande délibérément jamais vos mots de passe ni clés API de courtage.",
+    "actionLabel": "Guide d'import de fichiers courtier",
+    "keywords": [
+      "courtier",
+      "import",
+      "fichier",
+      "csv",
+      "xlsx",
+      "ibkr",
+      "xtb",
+      "fichier uniquement"
+    ]
+  },
+  "investments-fx-missing-help": {
+    "title": "Taux de change manquants pour certaines positions",
+    "body": "Actualisez les taux gratuits NBP/BCE ou mettez à jour vos valorisations afin que les totaux de votre portefeuille en devise de base ne présentent aucune lacune.",
+    "actionLabel": "Ouvrir Valorisations groupées",
+    "keywords": [
+      "change",
+      "taux",
+      "devise",
+      "nbp",
+      "investissements"
+    ]
+  },
+  "tax-pit38-rules-mismatch": {
+    "title": "Attention : l'année fiscale diffère du jeu de règles PIT-38",
+    "body": "Considérez ce résultat uniquement comme un brouillon indicatif et vérifiez les règles légales en vigueur avant de déposer votre déclaration officielle.",
+    "actionLabel": "Guide PIT-38 étape par étape",
+    "keywords": [
+      "pit-38",
+      "règles",
+      "avertissement",
+      "brouillon",
+      "impôts"
+    ]
+  },
+  "tax-oki-provisional-help": {
+    "title": "Le dénominateur OKI est actuellement provisoire",
+    "body": "Tant que l'année fiscale et les paramètres officiels ne sont pas clôturés, le montant OKI reste provisoire et susceptible d'évoluer.",
+    "actionLabel": "Lire les 5 statuts OKI",
+    "keywords": [
+      "oki",
+      "provisoire",
+      "dénominateur",
+      "statut",
+      "impôts"
+    ]
+  },
+  "net-worth-overview-twr": {
+    "title": "Historique quotidien du patrimoine net, TWR et XIRR",
+    "body": "Les instantanés quotidiens agrègent liquidités, titres, obligations, métaux, crypto et valeur nette immobilière moins les dettes. Le TWR isole la performance du portefeuille des dépôts, tandis que le XIRR mesure le rendement pondéré par vos flux.",
+    "keywords": [
+      "patrimoine net",
+      "twr",
+      "xirr",
+      "historique",
+      "quotidien"
+    ]
+  },
+  "net-worth-fire-tab": {
+    "title": "Simulateur d'indépendance financière (FIRE)",
+    "body": "Modélisez votre capital cible, taux de retrait sûr, comptes retraite et passerelle de liquidité avant l'âge de la pension — le tout calculé de manière déterministe dans votre devise de base.",
+    "keywords": [
+      "fire",
+      "indépendance financière",
+      "retrait",
+      "passerelle",
+      "retraite"
+    ]
+  },
+  "net-worth-diagnostics-tab": {
+    "title": "Combler les lacunes historiques de valorisation",
+    "body": "L'onglet Diagnostics indique les dates précises où un taux de change, un cours ou un solde d'ouverture manque. Complétez les valeurs manquantes ou relancez un recalcul pour obtenir un historique complet à 100 %.",
+    "actionLabel": "Ouvrir Santé des données",
+    "keywords": [
+      "patrimoine net",
+      "diagnostics",
+      "lacunes",
+      "rattrapage",
+      "incomplet"
+    ]
+  },
+  "net-worth-incomplete-signal": {
+    "title": "Certaines dates du patrimoine net manquent de valorisations",
+    "body": "Passez à Diagnostics ou ouvrez Valorisations groupées pour compléter les cours et taux de change manquants à ces dates.",
+    "actionLabel": "Ouvrir Valorisations groupées",
+    "keywords": [
+      "patrimoine net",
+      "incomplet",
+      "valorisations",
+      "lacunes"
+    ]
+  },
+  "bonds-polish-treasury-guide": {
+    "title": "Obligations du Trésor polonais et simulateur de rachat anticipé",
+    "body": "Suivez les séries OTS, ROR, DOR, TOS, COI, EDO, ROS et ROD avec leurs valeurs nominales exactes, indexation CPI/NBP et règles d'impôt Belka. Utilisez le simulateur pour comparer détention à l'échéance et frais de rachat anticipé.",
+    "keywords": [
+      "obligations",
+      "edo",
+      "coi",
+      "tos",
+      "trésor",
+      "rachat anticipé"
+    ]
+  },
+  "bonds-maturing-signal": {
+    "title": "Un lot d'obligations arrive à échéance sous 90 jours",
+    "body": "Vérifiez si vous souhaitez reconduire la série arrivant à échéance vers une nouvelle émission ou transférer les fonds en liquidités.",
+    "keywords": [
+      "obligations",
+      "échéance",
+      "reconduction",
+      "remboursement"
+    ]
+  },
+  "crypto-public-addresses-only": {
+    "title": "Adresses publiques en lecture seule et lots CSV d'exchange",
+    "body": "Suivez vos soldes on-chain à l'aide d'adresses publiques ou importez des lots CSV d'exchange. Les phrases de récupération, clés privées et secrets API d'exchange sont strictement interdits et bloqués.",
+    "actionLabel": "Guide API CoinGecko",
+    "keywords": [
+      "crypto",
+      "portefeuille",
+      "adresse publique",
+      "csv",
+      "coingecko"
+    ]
+  },
+  "crypto-reconciliation-signal": {
+    "title": "Résoudre un écart de rapprochement crypto",
+    "body": "Le solde on-chain observé diffère de vos lots manuels ou CSV. Indiquez explicitement quel solde fait foi pour la valorisation ou enregistrez le transfert ou les frais manquants.",
+    "keywords": [
+      "crypto",
+      "rapprochement",
+      "conflit",
+      "solde"
+    ]
+  },
+  "metals-purity-spread-nbp": {
+    "title": "Métaux précieux : masse pure, écart de rachat et or NBP",
+    "body": "Enregistrez pièces et lingots avec poids brut, pureté (ex. 999,9 ‰) et spread négociant. Le fixing quotidien de l'or NBP fonctionne gratuitement sans clé API ; ajoutez MetalpriceAPI en option pour l'argent, le platine ou le palladium.",
+    "actionLabel": "Guide MetalpriceAPI",
+    "keywords": [
+      "métaux",
+      "or",
+      "argent",
+      "nbp",
+      "pureté",
+      "spread",
+      "once"
+    ]
+  },
+  "metals-no-lots-signal": {
+    "title": "Ajoutez votre première pièce ou votre premier lingot",
+    "body": "Saisissez le poids en grammes ou en onces troy, la pureté et le coût d'achat pour consulter à la fois la valeur spot et la valeur réaliste de rachat après spread.",
+    "keywords": [
+      "métaux",
+      "lot",
+      "pièce",
+      "lingot",
+      "or"
+    ]
+  },
+  "property-equity-loans": {
+    "title": "Immobilier, véhicules, estimations et fonds propres",
+    "body": "Suivez la valeur de marché de vos biens et véhicules aux côtés des prêts associés pour calculer vos vrais fonds propres nets. Dépliez chaque carte d'actif pour consulter les coûts, le TCO ou le rendement locatif.",
+    "keywords": [
+      "immobilier",
+      "véhicule",
+      "fonds propres",
+      "estimation",
+      "prêts"
+    ]
+  },
+  "property-loan-actual-vs-forecast": {
+    "title": "Échéances réelles vs échéancier prévisionnel",
+    "body": "Les échéances réelles reflètent vos remboursements déjà comptabilisés, tandis que l'onglet Prévision simule les économies d'intérêts issues de versements supplémentaires mensuels (méthode avalanche vs boule de neige).",
+    "keywords": [
+      "prêt",
+      "crédit immobilier",
+      "réel",
+      "prévision",
+      "remboursement anticipé",
+      "avalanche",
+      "boule de neige"
+    ]
+  },
+  "property-vehicle-tco-tab": {
+    "title": "TCO véhicule et journal carburant / recharge électrique",
+    "body": "Le TCO véhicule sépare sorties de trésorerie, frais d'usage, intérêts de financement et décote pour calculer le TCO économique et le coût au kilomètre. Consignez le kilométrage et vos pleins ou recharges pour affiner l'analyse.",
+    "keywords": [
+      "véhicule",
+      "tco",
+      "voiture",
+      "carburant",
+      "électrique",
+      "kilométrage",
+      "coût au km"
+    ]
+  },
+  "property-rental-tab": {
+    "title": "Performance locative : NOI, trésorerie, ROI et XIRR",
+    "body": "L'analyse locative distingue revenu net d'exploitation (NOI), coûts de financement, dépenses d'investissement, impôts et évolution de valeur pour afficher le vrai rendement cash-on-cash et global.",
+    "keywords": [
+      "location",
+      "noi",
+      "roi",
+      "trésorerie",
+      "immobilier",
+      "rendement"
+    ]
+  },
+  "retirement-neutral-overview": {
+    "title": "Épargne retraite et packs pays",
+    "body": "Les plafonds réglementaires de retraite s'activent uniquement pour les pays disposant d'un pack dédié. Ailleurs, suivez votre épargne longue via Objectifs, Investissements et Patrimoine net.",
+    "keywords": [
+      "retraite",
+      "pack pays",
+      "épargne"
+    ]
+  },
+  "bonds-neutral-overview": {
+    "title": "Obligations et catalogues nationaux",
+    "body": "Les séries d'obligations d'État de détail s'activent uniquement pour les packs pays pris en charge. Ailleurs, suivez vos obligations et ETF obligataires dans Investissements et Valorisations.",
+    "keywords": [
+      "obligations",
+      "taux fixe",
+      "investissements"
+    ]
+  },
+  "tax-report-neutral-overview": {
+    "title": "Les relevés fiscaux dépendent du pays de l'espace",
+    "body": "Les calculs fiscaux nationaux ne s'activent que si un pack pays est pris en charge. Quel que soit le pays, vous pouvez exporter votre journal de transactions et dividendes.",
+    "keywords": [
+      "impôts",
+      "pays",
+      "export"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "title": "Import d'historique courtier (fichiers uniquement)",
+  "badge": "Fichiers CSV/XLSX uniquement · Zéro clé API courtier",
+  "summary": "Importez vos ordres boursiers, dividendes et mouvements d'espèces depuis les relevés de votre courtier sans jamais partager vos mots de passe ni clés API.",
+  "steps": {
+    "choose_portfolio": {
+      "title": "Sélectionnez le portefeuille cible et le périmètre",
+      "body": "Choisissez précisément le portefeuille d'investissement avant le téléversement afin de ne jamais mélanger comptes-titres imposables et enveloppes retraite."
+    },
+    "upload_file": {
+      "title": "Exportez le relevé chez votre courtier et téléversez-le",
+      "body": "Téléchargez votre historique d'ordres au format CSV ou XLSX directement depuis votre courtier (ex. IBKR, XTB, Trading 212) et déposez-le dans Tresorium."
+    },
+    "resolve_instruments": {
+      "title": "Vérifiez les instruments reconnus (ISIN, ticker, MIC)",
+      "body": "Confirmez le code MIC de place boursière et la devise de cotation de chaque titre pour fiabiliser valorisations et lots fiscaux."
+    },
+    "check_cash_fees": {
+      "title": "Vérifiez courtages, dividendes et retenues à la source",
+      "body": "Contrôlez les commissions, conversions de devises et retenues à la source (WHT) sur dividendes avant validation."
+    },
+    "verify_lots": {
+      "title": "Validez et vérifiez les positions ouvertes",
+      "body": "Comparez les quantités obtenues dans l'onglet Positions avec votre relevé courtier — les imports qui se chevauchent ignorent automatiquement les doublons."
+    }
+  },
+  "copyBoxes": {
+    "broker_checklist": {
+      "label": "Liste de contrôle d'import courtier",
+      "content": "1. Bon portefeuille sélectionné (imposable vs retraite)\n2. Relevé exporté en CSV/XLSX directement depuis le courtier\n3. ISIN, MIC et devise de cotation vérifiés\n4. Quantités finales conformes au relevé courtier"
+    }
+  },
+  "conditionalWarnings": {
+    "file_only_policy": {
+      "title": "Politique volontaire par fichier uniquement (sans clé API courtier)",
+      "body": "Tresorium ne demande délibérément JAMAIS de clés API courtier, secrets Flex ou identifiants de négociation. L'import par fichier supprime tout risque d'exposition d'accès."
+    }
+  },
+  "caveat": "Les imports par fichier sont reproductibles et sûrs — ne confiez jamais vos mots de passe de courtage ni jetons API de trading.",
+  "primaryCtaLabel": "Aller à l'import de fichiers courtier",
+  "keywords": [
+    "courtier",
+    "import",
+    "fichier",
+    "csv",
+    "xlsx",
+    "ibkr",
+    "xtb",
+    "trading212",
+    "isin",
+    "mic",
+    "portefeuille"
+  ]
+}

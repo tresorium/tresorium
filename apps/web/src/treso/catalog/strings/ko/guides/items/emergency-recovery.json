@@ -1,0 +1,58 @@
+{
+  "title": "비상 보관함 및 오프라인 age 복구",
+  "badge": "오프라인 .zip.age 암호화 · 비밀번호 저장 금지",
+  "summary": "Tresorium 서버 없이도 완전히 오프라인에서 복호화되는 age 공개 키 암호화를 사용해 가족을 위한 핵심 안내 지도를 준비하세요.",
+  "steps": {
+    "add_instructions": {
+      "title": "계좌, 연락처 및 보관 위치 정리 (비밀번호 금지!)",
+      "body": "자산이 있는 은행, 보험사, 자문가와 종이 문서 보관 위치를 정리하세요 — 비밀번호나 PIN은 절대 적지 마세요."
+    },
+    "recipient_keygen": {
+      "title": "신뢰하는 수신자가 age 키 쌍 생성",
+      "body": "오프라인에서 age-keygen을 실행해 키 쌍을 생성하세요. 개인 키 파일은 반드시 Tresorium 외부(예: 물리적 금고)에 보관해야 합니다."
+    },
+    "verify_public_key": {
+      "title": "Tresorium에는 공개 키(age1…)만 붙여넣기",
+      "body": "비상 보관함 수신자에는 age1…로 시작하는 공개 키만 추가하고, 개인 키는 절대 붙여넣지 마세요."
+    },
+    "export_bundle": {
+      "title": "암호화된 .zip.age 번들 내보내기",
+      "body": "재인증을 완료하고 암호화된 .zip.age 아카이브를 다운로드해 신뢰하는 연락처에 전달하거나 오프라인 보관하세요."
+    },
+    "offline_drill": {
+      "title": "오프라인 복호화 모의 훈련 실행",
+      "body": "6~12개월마다 아래 명령어로 번들이 정상 복호화되는지 직접 점검해 비상시 복구가 원활히 작동하도록 유지하세요."
+    }
+  },
+  "copyBoxes": {
+    "age_keygen_cmd": {
+      "label": "age 키 쌍 생성 (로컬 실행)",
+      "hint": "emergency-recipient.key는 오프라인에 안전하게 보관하세요. 출력된 공개 키(age1…)만 Tresorium에 붙여넣습니다."
+    },
+    "age_decrypt_cmd": {
+      "label": "복구 번들 오프라인 복호화",
+      "hint": "Tresorium 서버에 전혀 의존하지 않고 완전 오프라인에서 작동합니다."
+    }
+  },
+  "conditionalWarnings": {
+    "never_store_secrets": {
+      "title": "개인 키, PIN 또는 암호화폐 시드 구문은 절대 저장하지 마세요",
+      "body": "비상 보관함은 무엇이 어디 있고 누구에게 연락할지 정리한 안내 지도이며 비밀번호 관리자가 아닙니다. age 개인 키, 은행 비밀번호, CVV 코드, 12/24단어 시드 구문은 절대 넣지 마세요."
+    }
+  },
+  "externalLinks": {
+    "age_docs": "age 암호화 공식 문서"
+  },
+  "caveat": "6~12개월마다 안내 내용을 점검하고 한 번 이상 복호화 훈련을 해 두면 정말 필요할 때 확실하게 작동합니다.",
+  "primaryCtaLabel": "비상 번들 내보내기로 이동",
+  "keywords": [
+    "비상 보관함",
+    "비상",
+    "age",
+    "age-keygen",
+    "복호화",
+    "복구",
+    "오프라인",
+    "백업"
+  ]
+}

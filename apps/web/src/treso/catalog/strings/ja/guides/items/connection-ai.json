@@ -1,0 +1,40 @@
+{
+  "title": "任意 AI（独自 BYOK キーまたはローカル Ollama）",
+  "badge": "初期設定オフ · 用途別オプトイン同意",
+  "summary": "Tresorium の全機能、ローカル Treso コマンド、および各種ガイドは AI なしで動作します。対話分析やレシート OCR を使いたい場合のみ、ご自身のクラウド API キーまたはローカル Ollama を接続できます。",
+  "steps": {
+    "choose_mode": {
+      "title": "クラウド BYOK またはローカル Ollama を選択",
+      "body": "ご自身の API キー（Claude、OpenAI、Gemini、OpenRouter）を使うか、サーバー管理者が設定したローカル Ollama を使うか選びます。"
+    },
+    "save_provider": {
+      "title": "「AI・同意設定」で設定を保存",
+      "body": "API キーをワークスペース保管庫へ暗号化保存するかローカル Ollama を選択し、有効な送信先ホストを確認します。"
+    },
+    "enable_consents": {
+      "title": "使いたい同意項目だけを有効化",
+      "body": "Treso チャット・レシート OCR・カテゴリ提案を個別に切り替えられ、いつでもワンクリックで完全ローカルモードへ戻せます。"
+    }
+  },
+  "copyBoxes": {
+    "ai_checklist": {
+      "label": "AI プライバシー保護ルール",
+      "content": "• チャット会話はブラウザメモリ内のみに保持\n• カード番号（PAN）・CVV・PIN は送受信の両端でブロック\n• AI ツールが明示的な「確認」クリックなしに元帳を変更することは一切なし"
+    }
+  },
+  "externalLinks": {
+    "signup": "AI プロバイダーコンソールを開く（Anthropic）"
+  },
+  "caveat": "AI を有効にしても、すべての書き込み操作は正確な差分つき提案カードを経由し、あなたの明示的な承認が必要です。",
+  "primaryCtaLabel": "AI・同意設定を開く",
+  "keywords": [
+    "ai",
+    "byok",
+    "ollama",
+    "claude",
+    "openai",
+    "gemini",
+    "同意",
+    "チャット"
+  ]
+}

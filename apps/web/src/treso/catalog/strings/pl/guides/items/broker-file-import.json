@@ -1,0 +1,54 @@
+{
+  "title": "Import historii od brokera (wyłącznie z plików)",
+  "badge": "Tylko pliki CSV/XLSX · Zero kluczy API brokera",
+  "summary": "Zaimportuj transakcje giełdowe, dywidendy i przepływy gotówkowe z raportów brokera bez udostępniania haseł ani kluczy API do rachunku maklerskiego.",
+  "steps": {
+    "choose_portfolio": {
+      "title": "Wybierz portfel i zakres (Moje / Nasze)",
+      "body": "Wskaż właściwy portfel inwestycyjny przed wgraniem raportu, aby uniknąć pomieszania rachunku opodatkowanego z IKE lub IKZE."
+    },
+    "upload_file": {
+      "title": "Pobierz raport z panelu brokera i wgraj plik",
+      "body": "Wyeksportuj historię operacji (CSV lub XLSX) bezpośrednio z panelu brokera (np. XTB, IBKR, Trading 212, mBank, BOŚ) i upuść plik w Tresorium."
+    },
+    "resolve_instruments": {
+      "title": "Dopasuj instrumenty (ISIN, ticker, kod giełdy MIC)",
+      "body": "Zweryfikuj rozpoznane papiery wartościowe. Poprawny kod MIC i waluta notowania są kluczowe dla późniejszych wycen oraz PIT-38."
+    },
+    "check_cash_fees": {
+      "title": "Sprawdź prowizje, dywidendy i podatek WHT",
+      "body": "Upewnij się, że prowizje maklerskie, przewalutowania i podatek pobrany u źródła zostały ujęte poprawnie przed zapisem."
+    },
+    "verify_lots": {
+      "title": "Zatwierdź import i sprawdź otwarte pozycje",
+      "body": "Po zapisie porównaj stan sztuk w zakładce Pozycje z raportem brokera — duplikaty są blokowane przy ponownym imporcie tego samego okresu."
+    }
+  },
+  "copyBoxes": {
+    "broker_checklist": {
+      "label": "Checklista importu od brokera",
+      "content": "1. Wybrany właściwy portfel (zwykły vs IKE / IKZE / OKI)\n2. Raport pobrany jako plik CSV/XLSX prosto od brokera\n3. Zweryfikowany ISIN, MIC i waluta instrumentu\n4. Zgodna liczba sztuk i gotówka po imporcie"
+    }
+  },
+  "conditionalWarnings": {
+    "file_only_policy": {
+      "title": "Świadoma zasada: wyłącznie import z plików (zero kluczy API)",
+      "body": "Tresorium celowo NIE prosi o klucze API ani hasła do Twojego konta maklerskiego ani giełdy krypto. Import oparty o pliki eliminuje ryzyko wycieku dostępu do środków."
+    }
+  },
+  "caveat": "Import z plików jest bezpieczny i powtarzalny — nigdy nie podawaj nikomu haseł ani kluczy transakcyjnych do rachunku maklerskiego.",
+  "primaryCtaLabel": "Przejdź do importu pliku brokera",
+  "keywords": [
+    "broker",
+    "import",
+    "plik",
+    "csv",
+    "xlsx",
+    "ibkr",
+    "xtb",
+    "trading212",
+    "isin",
+    "mic",
+    "portfel"
+  ]
+}

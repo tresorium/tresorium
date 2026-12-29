@@ -1,0 +1,51 @@
+{
+  "title": "Pachet pentru contabil: ZIP simplu vs. .zip.age criptat",
+  "badge": "Re-autentificare · Livrare sigură",
+  "summary": "Exportă un pachet lunar complet de facturi și rezumate CSV/PDF, alegând între o arhivă ZIP simplă și un fișier .zip.age criptat cap-la-cap.",
+  "steps": {
+    "select_period": {
+      "title": "Selectează luna sau trimestrul contabil",
+      "body": "Alege exact perioada contabilă pe care o predai — Tresorium adună automat facturile corespunzătoare și registrele centralizatoare."
+    },
+    "verify_invoices": {
+      "title": "Verifică completitudinea facturilor și totalurile",
+      "body": "Verifică dacă fiecare factură de vânzare și de achiziție pentru perioada selectată este atașată cu date și sume corecte."
+    },
+    "choose_encryption": {
+      "title": "Alege ZIP simplu sau .zip.age criptat",
+      "body": "Alege .zip.age ori de câte ori trimiți fișierul pe e-mail sau prin mesagerie, folosind cheia publică age a contabilului. Folosește ZIP simplu doar pentru încărcare directă într-un portal contabil criptat."
+    },
+    "reauthenticate": {
+      "title": "Re-autentifică-te înainte de descărcare",
+      "body": "Generarea pachetului necesită confirmare recentă cu parolă sau Passkey pentru a proteja documentele firmei pe sesiuni deblocate."
+    },
+    "deliver_safely": {
+      "title": "Livrează arhiva printr-un canal sigur",
+      "body": "Trimite arhiva descărcată contabilului tău și nu transmite niciodată chei sau parole în același mesaj cu fișierul."
+    }
+  },
+  "copyBoxes": {
+    "accountant_checklist": {
+      "label": "Comparație ZIP vs. .zip.age",
+      "content": "• ZIP — doar pentru încărcare directă în portalul HTTPS al contabilului\n• .zip.age — criptat cap-la-cap cu cheia publică age a destinatarului (sigur chiar și pe e-mail obișnuit)"
+    }
+  },
+  "conditionalWarnings": {
+    "zip_vs_age": {
+      "title": "Când alegi ZIP simplu vs. .zip.age criptat",
+      "body": "Arhiva ZIP standard nu este criptată — încarc-o doar într-un portal contabil HTTPS de încredere. Pentru atașamente trimise prin e-mail, alege .zip.age criptat cu cheia publică age a contabilului."
+    }
+  },
+  "caveat": "Pachetele sunt generate la cerere din înregistrările curente ale spațiului de Afaceri — verifică totalurile din rezumat înainte de trimitere.",
+  "primaryCtaLabel": "Mergi la selectorul de perioadă",
+  "keywords": [
+    "contabil",
+    "pachet",
+    "zip",
+    "age",
+    "criptare",
+    "facturi",
+    "reautentificare",
+    "export"
+  ]
+}

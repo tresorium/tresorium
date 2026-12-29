@@ -1,0 +1,67 @@
+{
+  "title": "Annual OKI Summary (Poland)",
+  "badge": "Poland (PL) · Private scope only",
+  "summary": "Understand the five OKI calculation statuses, why daily valuations matter, and how to reconcile Tresorium's estimate against your institution's official annual statement.",
+  "steps": {
+    "account_classification": {
+      "title": "Verify OKI account classification",
+      "body": "Mark only eligible accounts inside your private scope — shared household data is never mixed into OKI calculations."
+    },
+    "daily_valuations": {
+      "title": "Close gaps in daily valuations",
+      "body": "The taxable base relies on average daily asset value. Missing prices on part of the year trigger a valuation gap warning."
+    },
+    "denominator_compare": {
+      "title": "Check provisional denominators",
+      "body": "Mid-year or before statutory parameters finalize, the denominator stays provisional and the final amount may still change."
+    },
+    "statements": {
+      "title": "Reconcile with your provider's annual statement",
+      "body": "Enter the institution's official annual figure so Tresorium highlights any reconciliation difference immediately."
+    },
+    "forecast_payment": {
+      "title": "Plan your tax cash reserve",
+      "body": "Use the status badge to plan cash reserves while remembering that simulation and estimated states do not replace official tax documents."
+    }
+  },
+  "copyBoxes": {
+    "oki_checklist": {
+      "label": "Annual OKI checklist",
+      "content": "1. Only private-scope accounts included\n2. No valuation gaps in priced holdings\n3. Status checked: simulation / incomplete / provisional / estimated / final\n4. Reconciled with official institution statement"
+    }
+  },
+  "conditionalWarnings": {
+    "simulation": {
+      "title": "Status: Simulation",
+      "body": "Illustrative calculation run for a preview scenario or before final statutory parameters take effect."
+    },
+    "incomplete": {
+      "title": "Status: Incomplete (data gaps)",
+      "body": "Missing daily valuations, FX snapshots, or operations prevent a full estimate — update Batch valuations first."
+    },
+    "provisional": {
+      "title": "Status: Provisional (open year)",
+      "body": "The calendar denominator or statutory rate is not finalized for the full tax year yet."
+    },
+    "estimated": {
+      "title": "Status: Estimated",
+      "body": "Local data is complete, but the figure has not yet been reconciled with the provider's official annual statement."
+    },
+    "final": {
+      "title": "Status: Final (reconciled)",
+      "body": "Full valuation coverage is present and reconciled against the official annual statement."
+    }
+  },
+  "caveat": "OKI calculations remain strictly inside your private scope and assist with tracking and reconciliation rather than replacing official filings.",
+  "primaryCtaLabel": "Jump to OKI annual summary",
+  "keywords": [
+    "oki",
+    "tax",
+    "annual",
+    "simulation",
+    "provisional",
+    "estimated",
+    "final",
+    "valuations"
+  ]
+}

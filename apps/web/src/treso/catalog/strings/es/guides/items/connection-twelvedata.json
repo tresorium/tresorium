@@ -1,0 +1,39 @@
+{
+  "title": "Twelve Data",
+  "badge": "Plan Basic (US) o de pago",
+  "summary": "Cotizaciones automáticas de acciones y ETF para tus carteras de bróker.",
+  "steps": {
+    "create_account": {
+      "title": "Crea una cuenta en Twelve Data",
+      "body": "Regístrate en Twelve Data — el plan Basic ofrece una cuota diaria gratuita principalmente para bolsas de EE. UU."
+    },
+    "copy_key": {
+      "title": "Copia tu clave desde API Keys",
+      "body": "Abre el panel de tu cuenta, entra en API Keys y copia tu clave principal."
+    },
+    "test_or_manual": {
+      "title": "Prueba la conexión y guárdala en la bóveda",
+      "body": "Pega la clave en la tarjeta Twelve Data, elige tu plan (Basic / De pago / Pro), prueba y séllala en tu espacio."
+    }
+  },
+  "copyBoxes": {
+    "twelvedata_checklist": {
+      "label": "Consejo para acciones y ETF",
+      "content": "• Asigna el código MIC de mercado a cada instrumento en Inversiones\n• El plan gratuito Basic cubre principalmente bolsas de EE. UU.\n• Las bolsas europeas (GPW / XETRA) se actualizan fácilmente desde Valoraciones en bloque"
+    }
+  },
+  "externalLinks": {
+    "signup": "Registrarse en Twelve Data"
+  },
+  "caveat": "El plan gratuito Basic cubre sobre todo bolsas de EE. UU. con límite diario. Los ETF europeos y Varsovia (XETR/XWAR) requieren plan de pago o valoración manual en bloque.",
+  "primaryCtaLabel": "Ir al formulario de clave",
+  "keywords": [
+    "twelvedata",
+    "twelve data",
+    "acciones",
+    "etf",
+    "bolsa",
+    "mic",
+    "cotizaciones"
+  ]
+}

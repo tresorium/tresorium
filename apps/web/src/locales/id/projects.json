@@ -1,0 +1,152 @@
+{
+  "projects": {
+    "title": "Proyek & acara",
+    "description": "Lacak renovasi multibulan, perjalanan, dan inisiatif sekali jalan lintas tiga mata uang tanpa mendistorsi arus kas buku besar nyata Anda.",
+    "emptyTitle": "Belum ada proyek",
+    "emptyDescription": "Buat anggaran proyek atau perjalanan untuk melacak pengeluaran, tonggak terencana, dan pengembalian dana dalam mata uang penyelesaiannya.",
+    "activeCount": "{{count}} proyek aktif",
+    "loadingTitle": "Memuat proyek",
+    "loadingDescription": "Membaca anggaran proyek dan alokasi tiga mata uang Anda.",
+    "errorTitle": "Tidak dapat memuat proyek",
+    "errorDescription": "Terjadi kesalahan saat memuat proyek. Coba lagi.",
+    "createButton": "Proyek baru",
+    "editButton": "Ubah proyek",
+    "addPlannedButton": "Tambah item terencana",
+    "assignTxButton": "Tetapkan ke proyek",
+    "openProjectsButton": "Buka proyek",
+    "showArchived": "Tampilkan arsip",
+    "statuses": {
+      "planned": "Direncanakan",
+      "active": "Aktif",
+      "completed": "Selesai",
+      "archived": "Diarsipkan"
+    },
+    "partKinds": {
+      "expense": "Pengeluaran",
+      "refund": "Pengembalian dana",
+      "planned_expense": "Pengeluaran terencana",
+      "expected_refund": "Estimasi pengembalian"
+    },
+    "kpi": {
+      "budget": "Anggaran",
+      "spent": "Terpakai",
+      "baseSpent": "Terpakai (mata uang dasar)",
+      "received": "Pengembalian diterima",
+      "planned": "Biaya terencana",
+      "expected": "Estimasi pengembalian",
+      "remaining": "Sisa anggaran",
+      "estimate": "Proyeksi biaya akhir",
+      "incompleteValue": "Tidak lengkap (kurs hilang)"
+    },
+    "flags": {
+      "excludedFromTypical": "Dikecualikan dari belanja bulanan rutin",
+      "includedInTypical": "Disertakan dalam belanja bulanan rutin",
+      "linkedAsset": "Tertaut ke aset"
+    },
+    "provenance": {
+      "trigger": "Dari mana angka ini berasal?",
+      "period": "Periode analisis: {{from}} – {{to}}",
+      "asOf": "Dinilai per: {{day}}",
+      "currency": "Mata uang proyek: {{currency}}",
+      "version": "Versi rumus: {{version}}",
+      "sourcesTitle": "Sumber data & kurs valas",
+      "assumptionsTitle": "Asumsi",
+      "incompleteTitle": "Data kurs valas tidak lengkap — tanpa nol diam-diam",
+      "incompleteDescription": "Satu atau lebih item terencana bermata uang asing belum memiliki kurs skenario atau kurs resmi: {{missing}}"
+    },
+    "overruns": {
+      "title": "Batas kategori & kelebihan",
+      "empty": "Belum ada batas per kategori yang diatur untuk proyek ini.",
+      "colCategory": "Kategori",
+      "colLimit": "Batas",
+      "colSpent": "Terpakai bersih",
+      "colStatus": "Status",
+      "overrunBadge": "Melebihi {{amount}}",
+      "withinLimitBadge": "Dalam batas"
+    },
+    "topExpenses": {
+      "title": "Item pengeluaran terbesar",
+      "empty": "Belum ada pengeluaran aktual yang dialokasikan ke proyek ini.",
+      "colItem": "Item",
+      "colDate": "Tanggal",
+      "colOriginal": "Asli",
+      "colProject": "Nilai proyek",
+      "colBase": "Nilai dasar",
+      "colFx": "Sumber kurs"
+    },
+    "parts": {
+      "title": "Entri proyek & tonggak terencana",
+      "empty": "Belum ada entri yang ditautkan atau direncanakan.",
+      "colKind": "Jenis",
+      "colLabel": "Deskripsi",
+      "colDate": "Tanggal",
+      "colOriginal": "Asli",
+      "colProject": "Nilai proyek",
+      "colFx": "Kurs / Skenario",
+      "colActions": "Aksi",
+      "removeButton": "Hapus",
+      "scenarioTag": "Skenario: {{source}}",
+      "frozenTag": "Beku: {{source}}",
+      "cachedTag": "Kurs tembolok: {{source}}",
+      "filterLabel": "Filter project items",
+      "filterAll": "All",
+      "filterLargest": "Largest expenses",
+      "filterPlanned": "Planned"
+    },
+    "documents": {
+      "title": "Dokumen proyek",
+      "empty": "Belum ada dokumen yang dilampirkan ke proyek ini."
+    },
+    "typical": {
+      "title": "Perbandingan belanja bulanan rutin",
+      "description": "Proyek yang ditandai dikecualikan akan diabaikan dari konsumsi rutin, patokan proyeksi, dan FIRE bawaan — sementara arus kas historis, saldo, dan total tahunan tetap tidak berubah.",
+      "withoutExcluded": "Belanja rutin (tanpa proyek dikecualikan)",
+      "withProjects": "Total belanja (dengan semua proyek)",
+      "delta": "Belanja proyek dikecualikan pada periode ini"
+    },
+    "form": {
+      "createTitle": "Buat anggaran proyek",
+      "editTitle": "Ubah anggaran proyek",
+      "nameLabel": "Nama proyek",
+      "namePlaceholder": "mis. Liburan ke Praha atau Renovasi kamar mandi",
+      "currencyLabel": "Mata uang proyek",
+      "budgetLabel": "Total anggaran ({{currency}})",
+      "statusLabel": "Status",
+      "startsOnLabel": "Tanggal mulai (opsional)",
+      "endsOnLabel": "Tanggal berakhir (opsional)",
+      "visibilityLabel": "Cakupan",
+      "visibilityPrivate": "Pribadi",
+      "visibilityShared": "Bersama",
+      "excludeTypicalLabel": "Kecualikan dari belanja bulanan rutin",
+      "excludeTypicalHint": "Mengecualikan proyek ini dari rata-rata belanja rutin dan patokan proyeksi tanpa mengubah arus kas historis atau saldo rekening.",
+      "saveButton": "Simpan proyek",
+      "saving": "Menyimpan…",
+      "cancelButton": "Batal",
+      "plannedTitle": "Tambah item terencana atau estimasi pengembalian",
+      "plannedKindLabel": "Jenis entri",
+      "plannedLabel": "Deskripsi",
+      "plannedLabelPlaceholder": "mis. Pelunasan hotel atau pengembalian deposit tiket",
+      "plannedDateLabel": "Tanggal perkiraan",
+      "plannedCurrencyLabel": "Mata uang",
+      "plannedAmountLabel": "Jumlah",
+      "scenarioFxLabel": "Kurs skenario ke {{currency}} (opsional, mis. 0.04)",
+      "scenarioFxHint": "Hanya berlaku untuk item terencana mendatang; tidak pernah mengubah pengeluaran historis.",
+      "addPlannedSubmit": "Tambah entri terencana",
+      "quickAssignLabel": "Proyek (opsional)",
+      "quickAssignNone": "Tanpa proyek"
+    },
+    "errors": {
+      "overAllocation": "Alokasi melebihi sisa jumlah yang belum dialokasikan dari transaksi sumber.",
+      "notFound": "Proyek atau item sumber tidak ditemukan pada cakupan terlihat Anda.",
+      "revisionConflict": "Proyek ini berubah di tab lain. Muat ulang dan coba lagi.",
+      "invalidAmount": "Masukkan jumlah yang valid untuk {{currency}}.",
+      "nameRequired": "Masukkan nama proyek.",
+      "quickAssignFailed": "Transaksi tersimpan, tetapi penetapan ke proyek gagal. Tetapkan dari halaman Proyek.",
+      "generic": "Aksi gagal. Silakan coba lagi."
+    },
+    "fxSources": {
+      "identity": "No FX conversion",
+      "scenarioUser": "Custom rate"
+    }
+  }
+}

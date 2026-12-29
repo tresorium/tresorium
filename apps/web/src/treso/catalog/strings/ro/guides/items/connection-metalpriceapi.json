@@ -1,0 +1,39 @@
+{
+  "title": "MetalpriceAPI (Metale prețioase)",
+  "badge": "Aur NBP gratuit · Cheie opțională",
+  "summary": "Fixingul NBP pentru aur în PLN/g funcționează complet gratuit, fără cheie API. Adaugă MetalpriceAPI dacă dorești cotații automate pentru argint, platină, paladiu sau aur în USD/EUR pe uncie troy.",
+  "steps": {
+    "check_free_nbp": {
+      "title": "Verifică dacă fixingul gratuit NBP pentru aur este suficient",
+      "body": "Dacă urmărești doar aur fizic evaluat în PLN, fluxul oficial NBP funcționează deja fără niciun cont extern."
+    },
+    "copy_key": {
+      "title": "Creează un cont MetalpriceAPI și copiază cheia",
+      "body": "Autentifică-te în MetalpriceAPI și copiază cheia API din tabloul principal al contului."
+    },
+    "test_units": {
+      "title": "Testează conexiunea și verifică unitățile de masă",
+      "body": "Lipește cheia în Tresorium, testează conexiunea și verifică atent unciile troy (t oz) față de grame (PLN/g)."
+    }
+  },
+  "copyBoxes": {
+    "metalpriceapi_checklist": {
+      "label": "Unități de preț pentru metale",
+      "content": "• Aur NBP (gratuit): PLN per 1 gram\n• MetalpriceAPI: USD / EUR per uncie troy (31,1035 g)\n• Prețurile manuale și importul CSV funcționează mereu fără cheie"
+    }
+  },
+  "externalLinks": {
+    "signup": "Deschide înregistrarea MetalpriceAPI"
+  },
+  "caveat": "Planul gratuit MetalpriceAPI are o cotă lunară de apeluri — actualizează cotațiile doar când ai nevoie de o evaluare nouă.",
+  "primaryCtaLabel": "Mergi la formularul MetalpriceAPI",
+  "keywords": [
+    "metalpriceapi",
+    "metale",
+    "aur",
+    "argint",
+    "platină",
+    "uncie",
+    "nbp"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "title": "MetalpriceAPI (Drahé kovy)",
+  "badge": "Zlato NBP zdarma · Klíč volitelný",
+  "summary": "Fixing zlata NBP v PLN/g funguje zcela zdarma bez jakéhokoli API klíče. MetalpriceAPI přidejte tehdy, pokud chcete automatické kurzy stříbra, platiny, palladia nebo zlata v USD/EUR za trojskou unci.",
+  "steps": {
+    "check_free_nbp": {
+      "title": "Ověřte, zda vám stačí bezplatný fixing zlata NBP",
+      "body": "Pokud sledujete pouze fyzické zlato oceňované v PLN, oficiální zdroj NBP už funguje i bez jakéhokoli externího účtu."
+    },
+    "copy_key": {
+      "title": "Vytvořte účet MetalpriceAPI a zkopírujte klíč",
+      "body": "Přihlaste se do MetalpriceAPI a zkopírujte svůj API klíč z hlavního přehledu účtu."
+    },
+    "test_units": {
+      "title": "Otestujte připojení a ověřte hmotnostní jednotky",
+      "body": "Vložte klíč do Tresorium, otestujte spojení a zkontrolujte trojské unce (t oz) oproti gramům (PLN/g)."
+    }
+  },
+  "copyBoxes": {
+    "metalpriceapi_checklist": {
+      "label": "Jednotky oceňování kovů",
+      "content": "• Zlato NBP (zdarma): PLN za 1 gram\n• MetalpriceAPI: USD / EUR za trojskou unci (31,1035 g)\n• Ruční ceny a CSV fungují vždy bez klíče"
+    }
+  },
+  "externalLinks": {
+    "signup": "Otevřít registraci MetalpriceAPI"
+  },
+  "caveat": "Bezplatný tarif MetalpriceAPI má měsíční kvótu volání — kurzy obnovujte jen tehdy, když potřebujete aktualizovat ocenění.",
+  "primaryCtaLabel": "Přejít na formulář MetalpriceAPI",
+  "keywords": [
+    "metalpriceapi",
+    "kovy",
+    "zlato",
+    "stříbro",
+    "platina",
+    "unce",
+    "nbp"
+  ]
+}

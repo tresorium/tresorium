@@ -1,0 +1,55 @@
+{
+  "title": "Kvittots & fakturans livscykel: skanna, koppla, garanti",
+  "badge": "Lokalt utan AI · Krypterat arkiv",
+  "summary": "Följ ett dokument från foto eller PDF-inläsning via trygg maskering och fältkontroll till koppling mot en banktransaktion och garantibevakning.",
+  "steps": {
+    "choose_file": {
+      "title": "Ladda upp ett kvittofoto eller en PDF-faktura",
+      "body": "Bifoga en tydlig JPEG-, PNG- eller WebP-bild eller ett PDF-dokument upp till 20 MB. Filerna krypteras inne i arbetsytans valv."
+    },
+    "redact_scope": {
+      "title": "Välj omfånget Mitt/Vårt och maskera känsliga områden",
+      "body": "På bilder kan du maskera kortslut eller hemadresser innan du sparar, och dubbelkolla synlighetsomfånget."
+    },
+    "verify_fields": {
+      "title": "Kontrollera handlare, datum, totalbelopp och rader",
+      "body": "Verifiera totalbeloppet och eventuella kvittorader. Om radsumman avviker från dokumentets totalsumma lyfter Tresorium fram skillnaden."
+    },
+    "link_transactions": {
+      "title": "Koppla till en befintlig transaktion eller skapa en utgift",
+      "body": "Om banktransaktionen redan finns kopplar du kvittot i stället för att duplicera utgiften — eller sparar det som Endast arkiv."
+    },
+    "warranty": {
+      "title": "Lägg till garantitid och taggar",
+      "body": "För elektronik, vitvaror eller tjänster anger du garantimånader så att inköpsbeviset alltid finns en sökning bort."
+    }
+  },
+  "copyBoxes": {
+    "receipt_checklist": {
+      "label": "Checklista för arkivdokument",
+      "content": "1. Rätt synlighetsomfång valt (Mitt / Vårt)\n2. Känsliga områden maskerade på foton\n3. Datum och totalbelopp kontrollerade\n4. Kopplat till banktransaktion (ingen dubblett)\n5. Garantitid tillagd för varaktiga inköp"
+    }
+  },
+  "conditionalWarnings": {
+    "pdf_no_redaction": {
+      "title": "PDF-filer stöder inte pixelmaskering",
+      "body": "Till skillnad från bilder sparas PDF-filer orörda. Bekräfta att dokumentet inte innehåller onödiga känsliga uppgifter före uppladdning."
+    },
+    "items_mismatch": {
+      "title": "Radsumman avviker från dokumentets totalbelopp",
+      "body": "Kontrollera rabatter, pant eller felskrivningar i kvittoraderna så att uppdelade kategorier stämmer exakt."
+    }
+  },
+  "caveat": "Standardhanteringen av kvitton fungerar helt lokalt utan att skicka filer till extern AI om du inte uttryckligen aktiverar OCR-samtycke.",
+  "primaryCtaLabel": "Gå till dokumentlänkar",
+  "keywords": [
+    "kvitto",
+    "faktura",
+    "arkiv",
+    "skanning",
+    "maskering",
+    "garanti",
+    "pdf",
+    "länk"
+  ]
+}

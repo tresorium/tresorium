@@ -1,0 +1,978 @@
+{
+  "aiSettings": {
+    "title": "AI 전송 및 선택 동의",
+    "subtitle": "AI는 기본적으로 꺼져 있습니다. 3단계로 자체 API 키나 로컬 Ollama를 연결하고 허용할 작업을 선택하거나 한 번의 클릭으로 모두 끌 수 있습니다.",
+    "errorTitle": "AI 설정을 불러오지 못했습니다",
+    "errorDescription": "서버에서 개인 AI 동의 구성을 반환하지 않았습니다. 다시 시도해 주세요.",
+    "viewerReadOnlyBadge": "읽기 전용 조회자",
+    "viewerReadOnlyNotice": "현재 워크스페이스 역할은 읽기 전용입니다. 조회자는 AI 프라이버시 고지를 확인할 수 있지만 AI 전송을 활성화하거나 API 키를 저장할 수 없습니다.",
+    "status": {
+      "disabled": "비활성화 · 외부 트래픽 없음",
+      "cloudByok": "클라우드 BYOK 활성",
+      "localOperator": "로컬 운영자 엔진 활성"
+    },
+    "disclosure": {
+      "recipientTitle": "데이터 수신처 / 호스트",
+      "recipientNone": "없음 (AI 비활성화)",
+      "recipientRemoteHint": "이 공급자에만 연결되는 암호화된 직접 HTTPS 통신입니다.",
+      "recipientLocalHint": "서버 운영자가 직접 구성한 로컬 엔진입니다. 클라우드 BYOK 키는 로컬 엔진으로 절대 전송되지 않습니다.",
+      "recipientDisabledHint": "비활성화 상태에서는 DNS 조회나 외부 AI 요청이 전혀 발생하지 않습니다.",
+      "transmissionTitle": "전송 범위",
+      "activePurposesCount": "4개 목적 중 {{count}}개 동의됨",
+      "transmissionZeroByDefault": "전송 모드와 아래 개별 작업 동의를 모두 명시적으로 켜기 전에는 어떤 데이터도 Tresorium 외부로 전송되지 않습니다.",
+      "costTitle": "제공자 비용 정책",
+      "costCloudByok": "클라우드 BYOK는 본인의 API 키를 사용하며 선택한 AI 제공자의 토큰 요금 정책에 따라 직접 과금됩니다.",
+      "costLocalOperator": "로컬 운영자 엔진은 서버 운영자가 구성한 인프라에서 실행되며 클라우드 제공자 API 과금이 발생하지 않습니다.",
+      "previewDraftLabel": "초안 미리보기 (미저장)",
+      "savedActiveLabel": "저장된 활성 구성",
+      "currentlySavedSummary": "현재 저장됨: {{status}} · 호스트: {{host}} · 동의: {{count}}"
+    },
+    "consents": {
+      "heading": "목적별 선택 동의",
+      "description": "모든 목적은 기본적으로 꺼져 있으며 개인 사용자 계정에만 적용됩니다. 명시적으로 원하는 작업만 활성화하세요.",
+      "lastUpdated": "동의 설정 마지막 업데이트: {{date}}",
+      "receiptOcr": {
+        "title": "영수증 및 인보이스 OCR 초안",
+        "scope": "선택한 정화 완료 영수증 또는 인보이스 파일만 전송해 검토용 가맹점, 날짜, 총액 및 품목 초안을 추출합니다."
+      },
+      "categorySuggestions": {
+        "title": "카테고리 제안",
+        "scope": "정화된 거래처, 제목, 금액과 카테고리 목록만 전송해 초안 카테고리를 제안합니다. 카드 번호와 자격 증명은 절대 전송되지 않습니다."
+      },
+      "bankPdfPreview": {
+        "title": "은행 PDF 명세서 미리보기",
+        "scope": "선택한 PDF 명세서 파일 전체를 전송해 수동 가져오기 전 편집 가능한 초안 미리보기를 생성합니다."
+      },
+      "assistant": {
+        "title": "재무 AI 어시스턴트",
+        "scope": "질문에 답하거나 TTL 제한 초안 제안을 만드는 데 필요한 사용자의 프롬프트와 최소 범위 지표만 전송합니다."
+      }
+    },
+    "provider": {
+      "heading": "제공자 및 BYOK 키 금고",
+      "description": "외부 AI 미사용, 본인 HTTPS BYOK 제공자 또는 운영자 구성 로컬 엔진 중 선택하세요.",
+      "modeLabel": "전송 모드",
+      "modes": {
+        "disabled": "비활성화 — 외부 AI 트래픽 없음",
+        "cloudByok": "클라우드 BYOK — 본인 HTTPS 제공자 및 API 키",
+        "localOperatorAvailable": "로컬 운영자 엔진 ({{host}})",
+        "localOperatorUnavailable": "로컬 운영자 엔진 (서버 운영자 미구성)"
+      },
+      "localOperatorNotice": "로컬 AI 엔진 출처는 서버 운영자(TRESORIUM_LOCAL_AI_ORIGIN)만 구성할 수 있으며 최종 사용자가 임의로 입력할 수 없습니다.",
+      "cloudProviderLabel": "클라우드 제공자 형식",
+      "cloudProviders": {
+        "openai": "OpenAI (https://api.openai.com/v1)",
+        "openaiCompatible": "OpenAI 호환 HTTPS 호스트"
+      },
+      "modelLabel": "원격 모델 이름",
+      "modelPlaceholder": "예: gpt-4.1-mini",
+      "baseUrlLabel": "원격 HTTPS 기본 URL",
+      "baseUrlHint": "포트 443의 공인 DNS 호스트명 HTTPS만 허용하며 IP 리터럴, URL 내 자격 증명 및 리디렉션은 금지됩니다.",
+      "apiKeyLabel": "API 키",
+      "apiKeyStored": "키 봉인됨 ({{hint}})",
+      "apiKeyNotSet": "저장된 키 없음",
+      "apiKeyPlaceholder": "제공자 API 키 붙여넣기…",
+      "apiKeyReplacePlaceholder": "봉인된 키를 교체하려면 새 키 입력…",
+      "removeKey": "키 삭제",
+      "removingKey": "삭제 중…",
+      "apiKeySecurityHint": "키는 개인 범위 DEK 아래 AES-256-GCM으로 암호화되어 API 응답이나 내보내기에 절대 반환되지 않으며 저장 직후 브라우저 메모리에서 소거됩니다.",
+      "localConfiguredTitle": "운영자 로컬 엔진 준비됨: {{host}}",
+      "localUnconfiguredTitle": "로컬 운영자 엔진이 구성되지 않았습니다",
+      "localNoCloudKeyHint": "Tresorium은 로컬 운영자 엔진 호출 시 모든 클라우드 Authorization 헤더를 제거합니다.",
+      "localModelLabel": "로컬 모델 이름",
+      "localModelPlaceholder": "예: llama3.2-vision"
+    },
+    "actions": {
+      "save": "AI 설정 저장",
+      "discardDraft": "변경 취소"
+    },
+    "revoke": {
+      "heading": "모든 AI 동의 철회",
+      "description": "원클릭으로 네 가지 AI 목적을 모두 끄고 AI 전송을 즉시 비활성화합니다.",
+      "wipeKeyLabel": "저장된 BYOK API 키도 영구 삭제",
+      "guarantee": "즉시 적용됩니다 — 철회 이후 외부 AI 요청은 전혀 허용되지 않습니다.",
+      "button": "모든 AI 동의 철회",
+      "revoking": "철회 중…"
+    },
+    "notices": {
+      "saved": "AI 설정과 개인 동의 설정이 저장되었습니다.",
+      "keyRemoved": "봉인된 BYOK API 키가 영구 삭제되었습니다.",
+      "consentRevoked": "모든 AI 동의가 철회되었고 AI 전송이 비활성화되었습니다."
+    },
+    "errors": {
+      "urlForbidden": "원격 기본 URL은 자격 증명, IP 리터럴 또는 로컬 주소가 없는 포트 443의 유효한 공인 HTTPS 호스트명이어야 합니다.",
+      "localUnconfigured": "서버 운영자가 이 인스턴스에 로컬 AI 엔진을 구성하지 않았습니다.",
+      "cardSecretForbidden": "설정 필드에 카드 번호(PAN), CVV/CVC 또는 PIN 입력은 엄격히 금지됩니다.",
+      "revisionConflict": "다른 탭에서 설정이 변경되었습니다. 새로고침 후 다시 시도해 주세요.",
+      "forbidden": "현재 워크스페이스 역할에는 AI 설정을 수정할 권한이 없습니다.",
+      "keyTooShort": "BYOK API 키는 최소 8자 이상이어야 합니다.",
+      "generic": "AI 설정을 업데이트하지 못했습니다. 다시 시도해 주세요.",
+      "keyRotationRequired": "다른 AI 공급자나 서버로 전환하려면 같은 저장 요청에 새 API 키를 입력해야 합니다.",
+      "capabilityUnsupported": "현재 공급자 또는 연결 형식은 이 문서 유형(예: 전체 PDF 은행 명세서)을 지원하지 않습니다."
+    },
+    "steps": {
+      "step1Title": "1단계 · AI 공급자 선택",
+      "step1Desc": "Tresorium은 AI 없이도 100% 작동합니다. 자체 키로 클라우드 공급자나 로컬 Ollama를 선택하거나 꺼 두세요.",
+      "step2Title": "2단계 · 키, 모델 및 연결",
+      "step2Desc": "API 키를 입력하고 모델을 선택하세요. 키는 안전하게 보관되며 다시 표시되지 않습니다.",
+      "step3Title": "3단계 · AI가 도울 작업 선택",
+      "step3Desc": "각 작업은 개별 동의가 필요합니다. AI는 항상 검토용 초안만 먼저 생성합니다.",
+      "step2LocalTitle": "2. 로컬 엔진 상태 (클라우드 키 불필요)",
+      "step2LocalDesc": "이 모드는 관리자가 구성한 로컬 엔진을 사용하며 외부 API 키가 필요하지 않습니다."
+    },
+    "cards": {
+      "disabledTitle": "AI 끄기",
+      "disabledDesc": "외부 요청 없음. AI 없이 완전히 오프라인으로 동작합니다.",
+      "anthropicTitle": "Anthropic Claude",
+      "anthropicDesc": "뛰어난 재무 분석, 영수증 OCR 및 전체 PDF 명세서 미리보기.",
+      "openaiTitle": "OpenAI ChatGPT",
+      "openaiDesc": "빠른 어시스턴트, 영수증 인식 및 PDF 은행 명세서 미리보기.",
+      "geminiTitle": "Google Gemini",
+      "geminiDesc": "영수증 OCR과 기본 PDF를 지원하는 빠르고 경제적인 모델.",
+      "openaiCompatibleTitle": "OpenRouter / 사용자 지정 서버",
+      "openaiCompatibleDesc": "OpenRouter, Groq, Mistral 등 호환되는 HTTPS 서버.",
+      "localOperatorTitle": "로컬 Ollama",
+      "localOperatorDesc": "서버 관리자가 구성한 토큰 비용 없는 비공개 엔진.",
+      "selectedBadge": "선택됨",
+      "pinnedHostBadge": "공식 주소: {{host}}",
+      "unavailableBadge": "미구성",
+      "pdfSupportedTag": "영수증 + PDF",
+      "imageOnlyTag": "영수증 (이미지)"
+    },
+    "protocol": {
+      "label": "연결 형식",
+      "chatCompletions": "표준 채팅 (OpenRouter / Groq / Mistral)",
+      "responses": "OpenAI Responses (PDF 명세서도 지원)",
+      "hint": "OpenRouter 등 대부분의 외부 공급자는 표준 채팅 형식을 사용합니다.",
+      "suggestedModels": "추천 모델:"
+    },
+    "recipientChange": {
+      "title": "AI 데이터 수신 대상을 변경합니다",
+      "description": "{{from}}에서 {{to}}(으)로 전환합니다. 보안을 위해 새 공급자의 API 키를 입력하고 동의 유지를 확인해 주세요.",
+      "confirmLabel": "새 키를 사용해 선택한 작업을 {{host}}(으)로 전송하는 데 동의합니다",
+      "freshKeyRequiredHint": "변경을 저장하려면 위에 {{host}}용 새 API 키를 입력하세요."
+    },
+    "capabilities": {
+      "bankPdfUnsupportedBadge": "이 형식에서는 사용 불가",
+      "bankPdfUnsupportedNote": "이 연결 형식은 어시스턴트, 카테고리 제안 및 영수증 이미지는 지원하지만 전체 PDF 명세서는 읽지 못합니다. PDF에는 Anthropic Claude, OpenAI 또는 Google Gemini를 사용하세요."
+    },
+    "disabledCardHint": "현재 AI가 꺼져 있습니다. AI를 사용하려면 1단계에서 공급자를 선택하거나 그대로 저장하세요.",
+    "techNote": {
+      "summary": "보안 및 개인정보 기술 세부 정보",
+      "encryption": "API 키는 개인 금고 키로 AES-256-GCM 암호화되며 내보내기 및 로그에서 제외되고 저장 즉시 브라우저 메모리에서 지워집니다.",
+      "network": "클라우드 요청은 DNS 고정, TLS/SNI 검증, 사설 IP 및 리디렉션 차단, 프록시 비활성화가 적용된 포트 443 HTTPS만 사용합니다."
+    },
+    "unsavedBannerTitle": "저장되지 않은 초안 변경 사항이 있습니다",
+    "unsavedBannerDesc": "저장을 누르기 전까지 활성 설정은 변경되지 않습니다."
+  },
+  "suggestions": {
+    "title": "AI 제안 및 검토 대기열",
+    "subtitle": "모든 AI 추출 결과는 사용자가 검토, 편집 후 명시적으로 승인하기 전까지 초안 상태로 유지됩니다. 결정론적 M1 규칙이 항상 AI 호출 없이 먼저 실행됩니다.",
+    "humanInLoopBadge": "AI 초안 · 사용자 승인 필요",
+    "readOnlyBadge": "읽기 전용",
+    "errorTitle": "AI 제안을 불러오지 못했습니다",
+    "errorDescription": "워크스페이스의 AI 제안 대기열을 다시 불러와 주세요.",
+    "emptyTitle": "필터 조건에 맞는 AI 초안이 없습니다",
+    "emptyDescription": "개인 AI 동의가 켜져 있을 때 영수증에서 선택적 AI OCR 초안을 실행하거나 카테고리 제안을 요청할 수 있습니다.",
+    "modulePartialNotice": "하나 이상의 선택 모듈(영수증 및 인보이스 또는 AI 어시스턴트)이 비활성화되어 있습니다. 초안 조회는 가능하지만 비활성화된 모듈의 승인은 잠겨 있습니다.",
+    "untitledReceipt": "영수증 OCR 초안",
+    "bankPdfTitle": "은행 PDF 명세서 미리보기 ({{count}}행)",
+    "expiresAt": "만료: {{date}}",
+    "optInBanner": {
+      "offTitle": "AI 제안은 기본적으로 꺼져 있습니다 (외부 트래픽 없음)",
+      "offDescription": "Tresorium은 AI 없이도 100% 작동합니다. 초안을 생성하려면 목적별 선택 동의를 켜고 BYOK 제공자 또는 로컬 운영자 엔진을 구성하세요.",
+      "configureCta": "AI 및 동의 설정",
+      "activeLabel": "개인 AI 선택 동의:",
+      "on": "켜짐",
+      "off": "꺼짐",
+      "partialOffTitle": "문서 및 카테고리 자동 제안이 꺼져 있습니다",
+      "partialOffDescription": "AI 채팅은 활성 상태이지만 영수증 OCR, 카테고리 제안 및 PDF 명세서 미리보기 동의가 꺼져 있습니다. 이 대기열에서 초안을 만들려면 AI 및 동의 설정에서 원하는 동의를 켜세요."
+    },
+    "badges": {
+      "aiDraftRequiresApproval": "AI 제안 (초안 — 승인 필요)"
+    },
+    "kinds": {
+      "receipt_ocr": "영수증 OCR",
+      "category_suggestion": "카테고리 제안",
+      "bank_pdf_preview": "은행 PDF 미리보기"
+    },
+    "kindDescriptions": {
+      "receipt_ocr": "문서에 저장하기 전에 거래처, 날짜, 총액 및 품목을 편집하세요. 어떤 항목도 자동으로 연결되거나 기장되지 않습니다.",
+      "category_suggestion": "결정론적 규칙과 일치하지 않을 때만 제안됩니다. 승인 전에 같은 범위의 카테고리를 선택하거나 확인하세요.",
+      "bank_pdf_preview": "PDF 은행 명세서에서 추출한 편집 가능한 미리보기 행입니다. 승인 시 미리보기 행만 확정되며 거래가 자동 등록되지 않습니다."
+    },
+    "statuses": {
+      "pending": "검토 대기",
+      "approved": "승인됨",
+      "rejected": "거부됨",
+      "expired": "만료됨"
+    },
+    "providers": {
+      "cloud_byok": "클라우드 BYOK",
+      "local_operator": "로컬 운영자"
+    },
+    "filters": {
+      "statusLabel": "초안 상태",
+      "allStatuses": "모든 상태",
+      "kindLabel": "제안 유형",
+      "allKinds": "모든 유형",
+      "documentScoped": "특정 문서로 필터링됨",
+      "clearDocument": "모든 문서 표시"
+    },
+    "receipt": {
+      "vendorLabel": "가맹점 / 거래처",
+      "vendorPlaceholder": "예: 약국, 마트",
+      "dayLabel": "영수증 날짜",
+      "totalLabel": "총액",
+      "currencyLabel": "통화",
+      "itemsHeading": "추출된 품목 ({{count}})",
+      "addItem": "품목 추가",
+      "noItems": "추출된 품목이 없습니다. 메타데이터만 승인하거나 품목을 직접 추가할 수 있습니다.",
+      "itemLabel": "품목명",
+      "itemAmount": "금액",
+      "itemCategory": "카테고리",
+      "noCategory": "카테고리 없음",
+      "removeItem": "품목 삭제",
+      "sumMismatchHint": "저장하기 전에 품목 합계({{itemsSum}})가 영수증 총액과 일치해야 합니다.",
+      "suggestedHints": "일치하는 확정 거래 후보 {{count}}건을 찾았습니다(읽기 전용 힌트).",
+      "suggestedHintsNote": "후보는 자동으로 연결되지 않습니다 — 영수증 상세 페이지에서 검토한 뒤 직접 연결하세요.",
+      "applySplitsLabel": "연결된 거래에도 품목 분할 적용 (계좌 잔액 변경 없음)"
+    },
+    "category": {
+      "rationaleLabel": "모델 근거",
+      "selectLabel": "승인 시 지정할 카테고리"
+    },
+    "bankPdf": {
+      "noAutoPostNote": "승인 시 수동 가져오기용 편집 가능 미리보기 행만 확정되며 장부 거래는 자동으로 등록되지 않습니다.",
+      "emptyRows": "추출된 명세서 행이 없습니다.",
+      "bookedOn": "기장일",
+      "amount": "금액",
+      "payee": "거래처",
+      "memo": "메모 / 제목",
+      "removeRow": "행 삭제",
+      "openImport": "명세서 가져오기 열기"
+    },
+    "actions": {
+      "refresh": "새로고침",
+      "openAiSettings": "AI 및 동의",
+      "openSetup": "워크스페이스 설정",
+      "openDocument": "문서 열기",
+      "reject": "초안 거부",
+      "approveAndSave": "승인 및 저장",
+      "saving": "저장 중…",
+      "openAssistantQueue": "Treso 작업",
+      "showAllDrafts": "모든 상태 보기",
+      "addReceiptCta": "영수증 추가",
+      "openTransactionsCta": "거래 열기"
+    },
+    "notices": {
+      "approved": "AI 초안이 승인되어 변경 사항이 저장되었습니다.",
+      "bankPdfApproved": "수동 가져오기용 은행 PDF 미리보기 행이 승인되었습니다(자동 등록된 거래 없음).",
+      "rejected": "데이터 변경 없이 AI 초안을 거부했습니다."
+    },
+    "errors": {
+      "cardSecretForbidden": "카드 번호(PAN), CVV/CVC 및 PIN 입력은 엄격히 금지됩니다.",
+      "draftExpired": "이 AI 초안은 만료되었습니다. 여전히 필요하다면 새 초안을 생성하세요.",
+      "alreadyDecided": "이 AI 초안은 이미 승인되거나 거부되었습니다.",
+      "settlementManaged": "정산 관리 문서는 AI OCR 초안으로 수정할 수 없습니다.",
+      "splitCategoryConflict": "이 거래에는 이미 분할이 적용되어 있어 단일 카테고리를 지정할 수 없습니다.",
+      "transferCategoryForbidden": "확정된 내부 이체에는 카테고리를 지정할 수 없습니다.",
+      "moduleDisabled": "이 초안을 승인하기 전에 워크스페이스 설정에서 필요한 모듈을 활성화하세요.",
+      "invalidDraft": "초안 값이 엄격한 검증에 실패했습니다(총액, 날짜, 카테고리를 확인하세요).",
+      "invalidCategory": "정확히 같은 범위에 속한 활성 카테고리를 선택하세요.",
+      "itemLabelRequired": "모든 영수증 품목에는 비어 있지 않은 품목명이 필요합니다.",
+      "invalidAmount": "통화 정밀도에 맞는 올바른 금액을 입력하세요.",
+      "sumMismatch": "승인하기 전에 품목 합계가 영수증 총액과 같아야 합니다.",
+      "forbidden": "현재 워크스페이스 역할에는 AI 초안을 승인하거나 거부할 권한이 없습니다.",
+      "generic": "이 AI 초안을 처리하지 못했습니다. 입력 내용을 확인하고 다시 시도해 주세요."
+    },
+    "emptyQueueTitle": "제안 대기열이 비어 있습니다"
+  },
+  "assistant": {
+    "loadErrorTitle": "어시스턴트 워크스페이스를 불러오지 못했습니다",
+    "loadErrorDescription": "연결 상태를 확인하고 다시 시도해 주세요.",
+    "retry": "다시 시도",
+    "eyebrow": "읽기 전용 도구 · 원클릭 제안 · 내장 MCP",
+    "title": "AI 어시스턴트 및 오픈 스킬",
+    "subtitle": "현재 보기의 결정론적 최소 화폐 단위 계산에 기반해 질문하세요. 어시스턴트는 계좌, 거래, 예산, 규칙 또는 목표를 직접 수정할 수 없습니다.",
+    "viewBadge": "활성 보기: {{view}}",
+    "moduleDisabledTitle": "AI 어시스턴트 모듈이 꺼져 있습니다",
+    "moduleDisabledDescription": "질의 실행, 제안 검토 또는 외부 MCP 클라이언트 연결을 위해 워크스페이스 설정에서 AI 어시스턴트 및 MCP 모듈을 활성화하세요. 꺼져 있는 동안 AI 요청은 전혀 발생하지 않습니다.",
+    "openSetup": "워크스페이스 설정 열기",
+    "optInRequiredTitle": "AI 어시스턴트는 명시적 선택 동의가 필요합니다",
+    "optInRequiredDescription": "AI 및 동의 설정에서 제공자(클라우드 BYOK 또는 로컬 운영자 Ollama)를 선택하고 AI 어시스턴트 동의에 체크하기 전까지 AI 호출은 엄격히 차단됩니다. 전송된 요청은 없습니다.",
+    "localUnavailableTitle": "이 서버에 로컬 AI 엔진이 구성되지 않았습니다",
+    "localUnavailableDescription": "프로필이 로컬 운영자 엔진으로 설정되어 있지만 현재 사용할 수 없습니다. Tresorium은 클라우드 API로 몰래 전환하지 않으니 제공자를 변경하거나 서버 운영자에게 문의하세요.",
+    "openAiSettings": "AI 및 동의 설정 열기",
+    "providerBadgeLocal": "로컬 운영자 · {{model}}",
+    "providerBadgeCloud": "클라우드 BYOK · {{model}}",
+    "providerBadgeOff": "AI 비활성화",
+    "skillsTitle": "오픈 에이전트 스킬 (SKILL.md)",
+    "skillsDescription": "Tresorium에 포함된 투명한 분석 플레이북입니다. 모든 스킬은 외부 호출 없이 허용된 결정론적 도구만 사용합니다.",
+    "skillGeneral": "일반 질문",
+    "skillGeneralDescription": "이 워크스페이스에서 활성화된 최대 {{count}}개의 결정론적 읽기 전용 재무 도구를 사용해 자유롭게 질문하세요.",
+    "skillToolsLabel": "허용된 도구",
+    "skillSelectedBadge": "선택됨",
+    "skillCatalog": {
+      "subscription-audit": {
+        "title": "구독 점검",
+        "description": "결제 수단별로 활성 정기 구독을 점검하고 연간 환산 비용을 산출하며 선택적 예산 또는 규칙 제안을 초안으로 작성합니다."
+      },
+      "monthly-review": {
+        "title": "월간 결산 리뷰",
+        "description": "월별 수입, 지출, 카테고리 구성, 예산 진행률 및 매칭 영수증을 요약하고 선택적 규칙 또는 예산 제안을 초안으로 작성합니다."
+      },
+      "lifestyle-creep": {
+        "title": "생활비 상승 점검",
+        "description": "최근 기간 지출을 이전 기준 기간과 비교하고 정기 구독 증가 및 예산 압박을 확인해 한도나 저축 제안을 작성합니다."
+      },
+      "big-purchase": {
+        "title": "대형 지출 시뮬레이터",
+        "description": "결정론적 현금흐름 예측에서 계획된 대형 지출을 시뮬레이션하고 필요 시 저축 목표 봉투를 제안합니다."
+      },
+      "debt-payoff": {
+        "title": "부채 상환 플래너",
+        "description": "조회 가능한 대출 전반에서 상환액 자동 이월을 적용한 눈사태 방식과 눈덩이 방식의 결정론적 상환 일정을 비교합니다."
+      },
+      "pl-ike-ikze-year-end": {
+        "title": "폴란드 IKE / IKZE 연말 한도 점검",
+        "description": "읽기 전용 도구로 올해 남은 폴란드 IKE, IKZE, OIPE, PPE 및 PPK 연간 납입 여력을 평가하고 PIT-38 세금 초안을 확인합니다."
+      },
+      "pl-mortgage-vs-edo": {
+        "title": "폴란드 주담대 중도상환 vs EDO 국채",
+        "description": "결정론적 주택담보대출 중도상환 이자 절감액과 10년 만기 물가연동 폴란드 EDO 국채 및 19% Belka 세금 영향을 비교합니다."
+      },
+      "vehicle-tco": {
+        "title": "차량 총소유비용(TCO) 분석",
+        "description": "현금 유출, 유지비, 금융 이자, 가치 변동, 경제적 TCO 및 km당 비용을 분리해 실제 차량 보유 비용을 분석합니다."
+      },
+      "rental-performance": {
+        "title": "임대 부동산 성과 점검",
+        "description": "임대 부동산의 순영업소득(NOI), 금융 후 현금흐름, ROI, 현금 대비 수익률, XIRR, 원금 상환 및 가치 변동을 평가합니다."
+      },
+      "contribution-rebalance": {
+        "title": "적립식 리밸런싱 플래너",
+        "description": "매도 없이 목표 비중, 최소 거래 단위 및 증권사 수수료를 반영해 신규 투자금의 정확한 매수 배분을 계산합니다."
+      },
+      "financial-independence": {
+        "title": "경제적 자유(FIRE) 시뮬레이터",
+        "description": "경제적 자유 목표 자산, 충당 비율, 예상 달성 연도, 추가 월 필요 저축액, 유동성 브리지 및 실질 자산 경로를 모델링합니다."
+      },
+      "pl-oki-year-end": {
+        "title": "폴란드 OKI 연말 점검",
+        "description": "폴란드 OKI 연간 저축·투자 한도, 자산가치세 추정, 해외 원천징수세, 대사 차이 및 PIT-38 분리를 점검합니다."
+      },
+      "contract-deadlines": {
+        "title": "계약 해지 통보 및 갱신 점검",
+        "description": "다가오는 계약 해지 통보 기간, 최종 해지 마감일, 갱신 비용 및 향후 가계 현금흐름 영향을 검토합니다."
+      },
+      "accountant-checklist": {
+        "title": "세무사 전달 인보이스 완결성 점검",
+        "description": "수동 세무사 전달을 준비하기 전에 비즈니스 워크스페이스 유동성, 미납 ZUS/PIT/VAT 적립금 및 미확정 인보이스 건수를 확인합니다."
+      },
+      "receipt-intake": {
+        "title": "Receipt intake & companion actions",
+        "description": "Inspect a staged receipt or invoice, match accounts, categories, and assets, and draft optional split, loan, or cost proposals."
+      },
+      "quick-ledger-entry": {
+        "title": "Quick ledger entry & edit",
+        "description": "Look up visible accounts, categories, and recent transactions, then prepare a draft proposal to add or update an entry."
+      },
+      "inbox-triage": {
+        "title": "Inbox notification triage",
+        "description": "Review pending private inbox events, match them with visible accounts and categories, and draft booking proposals for approval."
+      },
+      "wealth-valuation-checkup": {
+        "title": "Wealth valuation checkup",
+        "description": "Inspect FX, gold, portfolio, and asset valuations for staleness and draft free quote refreshes or manual valuation updates."
+      },
+      "household-split-helper": {
+        "title": "Household & shared split helper",
+        "description": "Inspect visible accounts, shared transactions, personal loans, and subscriptions to draft settlements, IOUs, or split subscriptions."
+      },
+      "workspace-setup-coach": {
+        "title": "Workspace setup coach",
+        "description": "Review enabled workspace modules and help workspace owners draft safe proposals to enable or disable optional domain modules."
+      }
+    },
+    "skillStarterPrompts": {
+      "subscription-audit": "카드별 모든 정기 구독을 점검하고 중복되거나 비용이 높은 요금제를 강조해 줘.",
+      "monthly-review": "이번 달 지출과 예산 진행 현황을 결정론적으로 요약해 줘.",
+      "lifestyle-creep": "최근 지출 카테고리와 정기 결제를 비교해 생활비 상승 요인을 찾아 줘.",
+      "big-purchase": "6개월 현금흐름 예측에 다가올 대형 지출을 반영했을 때 잔액이 플러스로 유지되는지 확인해 줘.",
+      "debt-payoff": "매월 추가 상환금을 넣을 때 활성 대출의 눈사태 vs 눈덩이 상환 일정을 비교해 줘.",
+      "pl-ike-ikze-year-end": "올해 남은 폴란드 IKE, IKZE, OIPE, PPE, PPK 한도를 점검하고 PIT-38 초안 세액을 요약해 줘.",
+      "pl-mortgage-vs-edo": "19% Belka 세금 반영 후 주택담보대출 중도상환 절감액과 10년 물가연동 폴란드 EDO 국채를 비교해 줘.",
+      "vehicle-tco": "이번 기간 내 차량의 실제 현금 유출, 경제적 TCO 및 km당 비용이 얼마나 되는지 알려 줘.",
+      "rental-performance": "운영비, 금융비용, 자본적 지출, 세금, 가치 변동을 분리했을 때 임대 부동산 수익성이 여전히 괜찮은지 분석해 줘.",
+      "contribution-rebalance": "매도 없이 최소 거래 단위와 수수료를 고려해 다음 투자금을 목표 비중에 맞춰 어떻게 배분하면 좋을지 계산해 줘.",
+      "financial-independence": "현재 가정에서 언제 경제적 자유에 도달할 수 있고 어느 정도 유동성 브리지가 필요한지 계산해 줘.",
+      "pl-oki-year-end": "한도, 자산가치세, 해외 원천징수 및 대사 차이를 포함해 폴란드 OKI 연말 점검을 해 줘.",
+      "contract-deadlines": "다가오는 계약 해지 통보 기간과 최종 해지 마감일이 무엇이며 갱신이 현금흐름에 어떤 영향을 주는지 알려 줘.",
+      "accountant-checklist": "세무사에게 전달할 비즈니스 인보이스가 모두 확정되었는지와 이번 기간 ZUS, PIT, VAT 적립금이 충분한지 확인해 줘.",
+      "receipt-intake": "Review my latest staged receipt and prepare a matching expense, asset cost, or shared split proposal.",
+      "quick-ledger-entry": "Help me draft a new transaction or update an existing uncategorized entry in my ledger.",
+      "inbox-triage": "Review my pending inbox notifications and draft booking proposals with matching accounts and categories.",
+      "wealth-valuation-checkup": "Check which asset valuations or market quotes are stale and draft a free refresh or manual valuation update.",
+      "household-split-helper": "Review recent shared expenses and subscriptions, and draft a household settlement or personal loan split proposal.",
+      "workspace-setup-coach": "Review which workspace modules are enabled and suggest safe optional modules I might enable or turn off."
+    },
+    "composerTitle": "어시스턴트에게 질문하기",
+    "composerDescription": "모든 합계는 Tresorium이 최소 화폐 단위로 결정론적 계산합니다. 거래 텍스트는 비신뢰 데이터로 격리되어 프롬프트 인젝션으로 쓰기 작업이 실행되지 않습니다.",
+    "promptLabel": "재무 질문",
+    "promptPlaceholder": "예: 카드별 스트리밍 구독 월 지출이 얼마이고, 다음 달에 2,000 PLN을 쓰면 6개월 잔액이 어떻게 되나요?",
+    "submitButton": "어시스턴트에게 질문",
+    "submittingButton": "결정론적 분석 중…",
+    "clearSkill": "스킬 해제",
+    "safetyNote": "직접 DB 쓰기 금지 · store=false · 카드 PAN, CVV, PIN 절대 입력 금지.",
+    "answerTitle": "어시스턴트 답변",
+    "answerMeta": "{{provider}} · {{model}} · 보기: {{view}}",
+    "answerUntrustedReminder": "제안된 변경 사항을 승인하기 전에 추천 내용을 직접 확인하세요.",
+    "toolCitationsTitle": "실행된 결정론적 도구 ({{count}})",
+    "toolCitationReadonly": "읽기 전용",
+    "toolCitationProposal": "초안 제안",
+    "toolCitationError": "차단 / 오류",
+    "proposalsCreatedBanner": "아래에 대기 중인 제안 {{count}}건이 초안으로 작성되었습니다 — 검토 후 원클릭으로 명시적 승인하세요.",
+    "proposalsTitle": "대기 중인 제안 (원클릭 승인)",
+    "proposalsDescription": "어시스턴트는 임시 초안 제안(TTL <= 7일)만 생성할 수 있습니다. 사용자가 명시적으로 승인하기 전까지 장부, 규칙, 예산 또는 목표는 변경되지 않습니다.",
+    "proposalsEmptyTitle": "아직 제안이 없습니다",
+    "proposalsEmptyDescription": "어시스턴트가 새 분류 규칙, 예산 한도 또는 저축 목표를 추천하면 원클릭 검토를 위해 여기에 초안이 표시됩니다.",
+    "viewerReadOnlyNote": "현재 워크스페이스 역할은 조회자(읽기 전용)입니다. 소유자와 구성원만 제안을 승인하거나 거부할 수 있습니다.",
+    "proposalKinds": {
+      "propose_rule": "규칙 제안",
+      "propose_budget": "예산 제안",
+      "propose_goal": "저축 목표 제안",
+      "propose_transaction": "Transaction proposal",
+      "propose_transaction_update": "Transaction update",
+      "propose_receipt_commit": "Receipt commit",
+      "propose_refresh_free_quotes": "Free quote refresh",
+      "propose_account": "Account proposal",
+      "propose_account_archive": "Archive / restore account",
+      "propose_category": "Category proposal",
+      "propose_tag": "Tag proposal",
+      "propose_subscription": "Subscription proposal",
+      "propose_subscription_update": "Subscription update",
+      "propose_contract": "Contract proposal",
+      "propose_contract_update": "Contract update",
+      "propose_project": "Project proposal",
+      "propose_personal_loan": "Personal loan / split proposal",
+      "propose_household_settlement": "Household settlement share",
+      "propose_inbox_book": "Inbox item booking",
+      "propose_manual_valuation": "Manual valuation",
+      "propose_crypto_holding": "Crypto holding proposal",
+      "propose_metal_holding": "Precious metal holding",
+      "propose_bond_lot": "Treasury bond lot",
+      "propose_portfolio_trade": "Portfolio trade",
+      "propose_property_asset": "Property / vehicle asset",
+      "propose_asset_cost": "Asset cost allocation",
+      "propose_business_cost": "Business cost allocation",
+      "propose_budget_update": "Budget update",
+      "propose_goal_update": "Goal update",
+      "propose_rule_update": "Rule update",
+      "propose_workspace_modules": "Workspace module change"
+    },
+    "proposalStatus": {
+      "pending": "검토 대기",
+      "approved": "승인됨",
+      "rejected": "거부됨",
+      "expired": "만료됨",
+      "applying": "Applying…"
+    },
+    "proposalFields": {
+      "rationale": "근거",
+      "scope": "범위",
+      "scopePrivate": "개인",
+      "scopeShared": "공동",
+      "pattern": "패턴",
+      "matchField": "일치 필드",
+      "priority": "우선순위",
+      "categoryId": "카테고리 ID",
+      "limit": "월 한도",
+      "month": "시작 월",
+      "goalName": "목표 이름",
+      "target": "목표 금액",
+      "targetDate": "목표일",
+      "notes": "메모",
+      "expiresAt": "만료: {{time}}",
+      "appliedResource": "적용된 리소스 ID: {{id}}",
+      "matchFieldValues": {
+        "payee": "수취인",
+        "title": "제목",
+        "both": "수취인 및 제목"
+      }
+    },
+    "approveButton": "승인 및 적용",
+    "approvingButton": "적용 중…",
+    "rejectButton": "거부",
+    "rejectingButton": "거부 중…",
+    "refreshProposals": "새로고침",
+    "mcpTitle": "내장 읽기 전용 MCP 서버",
+    "mcpDescription": "권한 범위가 지정된 개인 액세스 토큰(PAT)을 사용해 Streamable HTTP로 외부 AI 에이전트(Claude Desktop, Cursor, OpenAI Agents)를 연결하세요. 엄격한 읽기 전용이며 변경 또는 제안 도구는 전혀 노출되지 않습니다.",
+    "mcpEndpointLabel": "Streamable HTTP 엔드포인트",
+    "mcpCopyEndpoint": "URL 복사",
+    "mcpCopiedEndpoint": "복사됨",
+    "mcpAuthRequirement": "필수 헤더: read:finance 범위가 있는 Authorization: Bearer <PAT> (쿠키 세션은 거부되며 모든 호출이 감사 기록됩니다).",
+    "mcpToolsHeading": "읽기 전용 도구 카탈로그 (활성 워크스페이스 모듈 및 국가 기준 필터링, 최대 {{count}}개)",
+    "mcpCreatePatButton": "보안에서 read:finance 토큰 관리",
+    "feedback": {
+      "approved": "제안이 승인되어 워크스페이스에 적용되었습니다.",
+      "rejected": "데이터 변경 없이 제안을 거부했습니다."
+    },
+    "errors": {
+      "cardSecretForbidden": "카드 번호(PAN), CVV/CVC 및 PIN 입력은 엄격히 금지됩니다.",
+      "moduleDisabled": "먼저 워크스페이스 설정에서 AI 어시스턴트 모듈을 활성화하세요.",
+      "consentRequired": "먼저 AI 및 동의 설정에서 AI 어시스턴트 선택 동의를 활성화하세요.",
+      "localUnavailable": "이 서버에 로컬 AI 운영자 엔진이 구성되지 않았습니다.",
+      "proposalExpired": "이 제안은 만료되어 더 이상 적용할 수 없습니다.",
+      "alreadyDecided": "이 제안은 이미 승인되거나 거부되었습니다.",
+      "forbidden": "현재 워크스페이스 역할에는 이 작업을 수행할 권한이 없습니다.",
+      "queryFailed": "어시스턴트 질의를 완료하지 못했습니다. AI 제공자 설정을 확인하고 다시 시도해 주세요.",
+      "decisionFailed": "이 제안을 업데이트하지 못했습니다. 새로고침 후 다시 시도해 주세요."
+    },
+    "openLocalTreso": "로컬 Treso 열기 (AI 없음)",
+    "disabledSkillsHint": "AI 활성화 후 사용 가능 ({{count}}개 기능)",
+    "mcpAdvancedTitle": "고급 사용자용 (MCP)",
+    "mcpExpandToggle": "MCP 상세 보기",
+    "mcpCollapseToggle": "MCP 상세 숨기기",
+    "reviewInQueueBelow": "아래에서 검토",
+    "openSuggestionsQueue": "문서 및 카테고리 초안",
+    "proposalsHistoryTitle": "제안 기록 ({{count}})",
+    "proposalsHistoryShow": "기록 보기",
+    "proposalsHistoryHide": "기록 숨기기",
+    "skillOperationalBadge": "Action"
+  },
+  "tresoChat": {
+    "modeBBadge": "AI 채팅",
+    "modeBSubtitle": "재무 분석가 · 메모리 전용 임시 세션",
+    "tabChat": "AI 채팅",
+    "tabGuide": "가이드",
+    "expandFullView": "전체 어시스턴트 보기 열기",
+    "clearConversation": "대화 지우기",
+    "privacyShieldButton": "무엇이 전송되나요?",
+    "privacyShieldTitle": "지금 Tresorium 외부로 전송되는 내용",
+    "privacyShieldRecipient": "활성 수신 대상: {{host}}",
+    "privacyShieldScope": "질문, 메모리 내 최근 최대 6턴의 대화, 답변에 필요한 최소한의 정확한 수치만 전송됩니다. 카드 번호와 비밀번호는 차단됩니다.",
+    "privacyShieldEphemeralNote": "이 대화는 메모리에만 존재하며 데이터베이스나 브라우저에 저장되지 않습니다. 로그아웃, 워크스페이스/보기 전환, 공급자 변경, 오프라인 전환 시 즉시 삭제됩니다.",
+    "privacyShieldDisableAi": "AI 끄기",
+    "privacyShieldDisablingAi": "끄는 중…",
+    "privacyShieldTechSummary": "기술 보안 세부 정보",
+    "privacyShieldTechBody": "모든 호출은 Tresorium의 고정 HTTPS 전송(DNS/TLS 검증, 리디렉션 차단, store=false)을 거칩니다. 도구는 읽기 전용이며 제안은 승인 후에만 적용됩니다.",
+    "contextScreenLabel": "화면: {{screen}}",
+    "topicsHeading": "추천 주제",
+    "topicsShowAll": "전체 주제 ({{count}})",
+    "topicsShowLess": "간략히 보기",
+    "emptyGreetingTitle": "Treso에게 재무 수치를 물어보세요",
+    "emptyGreetingBody": "위 주제를 선택하거나 편한 말로 질문하세요. 모든 금액은 활성 보기의 정확한 원장 계산에서 나옵니다.",
+    "composerPlaceholder": "지출, 구독, 한도 또는 현금흐름 예측을 물어보세요…",
+    "sendButton": "보내기",
+    "citationsSummary": "확인한 정확한 도구 ({{count}})",
+    "inFlightError": "Treso가 이전 메시지를 처리 중입니다. 잠시 후 다시 시도해 주세요.",
+    "offlineClearedNotice": "연결이 끊겼습니다 — 개인정보 보호를 위해 메모리에서 대화를 지웠습니다.",
+    "providerPills": {
+      "anthropic": "Claude · 클라우드",
+      "openai": "GPT · 클라우드",
+      "gemini": "Gemini · 클라우드",
+      "openai_compatible": "사용자 서버 · 클라우드",
+      "local_operator": "Ollama · 로컬"
+    },
+    "thinkingStages": {
+      "stage1": "거래 내역을 확인하는 중…",
+      "stage2": "예산과 카테고리를 비교하는 중…",
+      "stage3": "요약을 준비하는 중…"
+    },
+    "receiptAttachedUserMessage": "Attached receipt: {{filename}}",
+    "receiptStagedAssistantMessage": "Receipt staged safely. Review the fields below and confirm how to save it.",
+    "receiptWithPromptPlaceholder": "Optional note for Treso about this receipt (or press Send to review)…",
+    "multiProposalHeading": "변경 제안 ({{count}})",
+    "multiProposalReview": "검토",
+    "multiProposalCollapse": "접기",
+    "multiProposalMaskedItem": "제안 #{{index}} (금액 숨김)",
+    "multiProposalStatusPending": "대기 중",
+    "multiProposalStatusApproved": "승인됨",
+    "multiProposalStatusRejected": "거절됨",
+    "multiProposalStatusExpired": "만료됨",
+    "privacyShieldAttachmentsNote": "첨부된 영수증은 로컬에 암호화 저장됩니다. OCR 동의가 켜져 있고 로컬 전용이 꺼진 경우에만 이미지가 AI로 전송됩니다.",
+    "privacyShieldRevokeDetail": "모든 AI 기능 끄기를 누르면 모든 AI 동의(채팅, OCR, 카테고리, PDF)가 즉시 철회됩니다. 저장된 API 키는 AI 설정에서 삭제할 수 있습니다.",
+    "privacyShieldMaskNote": "금액 숨기기는 화면만 보호하며 AI 데이터 처리 동의를 변경하지 않습니다.",
+    "partialProposalFailure": "제안 {{saved}}건을 저장했습니다 · {{failed}}건은 준비하지 못했습니다. 누락된 항목을 확인하거나 다시 시도해 주세요.",
+    "allProposalsFailed": "제안 {{failed}}건을 준비하지 못했습니다 — 변경 사항은 저장되지 않았습니다."
+  },
+  "tresoProposal": {
+    "affectedCount": "이 범위의 표시 가능한 거래 {{count}}건과 일치",
+    "approveAction": "승인",
+    "editAction": "편집",
+    "rejectAction": "거절",
+    "approvedTitle": "승인 및 적용 완료 — 대시보드 업데이트됨",
+    "rejectedTitle": "변경 없이 거절됨",
+    "editingHintBanner": "Treso 제안으로 미리 채워졌습니다. 저장하면 대기 중인 제안이 대체됩니다.",
+    "categoryLabel": "카테고리"
+  },
+  "tresoAction": {
+    "deterministicImpactLabel": "Exact change preview",
+    "cautionBanner": "High-impact action — verify amounts, accounts, and scope carefully before confirming.",
+    "confirmAction": "Confirm",
+    "reviewInApp": "Open view",
+    "conflictBanner": "This record was modified elsewhere while you were reviewing it. Refresh to load the latest version before trying again.",
+    "cooldownBanner": "Free quotes were refreshed recently. Wait {{seconds}} seconds and try again.",
+    "diffField": "Field",
+    "diffBefore": "Before",
+    "diffAfter": "After",
+    "pickAccount": "Select account",
+    "transactionKindLabel": "Entry type",
+    "fromAccountLabel": "From account",
+    "toAccountLabel": "To account",
+    "counterAmountLabel": "Destination amount",
+    "refreshHint": "Refreshes free NBP/ECB exchange rates, NBP gold price, and local Polish retail bond valuations.",
+    "refreshSummary": "Updated {{fx}} FX rates and {{bonds}} bond series.",
+    "txKinds": {
+      "expense": "Expense",
+      "income": "Income",
+      "transfer": "Transfer"
+    },
+    "receipt": {
+      "thumbnailAlt": "Staged receipt preview",
+      "ocrBadgeActive": "OCR extracted",
+      "ocrBadgeLocal": "Local staging",
+      "ocrFallbackNotice": "Automatic reading was unavailable — enter the amount manually or link this file to an existing bank transaction.",
+      "commitModeLabel": "How to save this receipt",
+      "modes": {
+        "create_transaction": "Expense + Archive",
+        "link_existing": "Link to transaction",
+        "archive_only": "Archive only"
+      },
+      "linkTransactionLabel": "Matching transaction",
+      "linkTransactionPlaceholder": "Choose a transaction to link",
+      "noCandidatesHint": "No recent unlinked transactions found in this scope — create a new expense or archive only.",
+      "docTypeLabel": "Document type",
+      "docTypes": {
+        "receipt": "Receipt",
+        "invoice": "Invoice",
+        "bill": "Bill"
+      },
+      "warrantyMonthsLabel": "Warranty (months)",
+      "warrantyPlaceholder": "e.g. 24"
+    },
+    "validation": {
+      "accountRequired": "Select an account matching the chosen scope.",
+      "counterAccountRequired": "Select a different destination account in the same scope.",
+      "amountRequired": "Enter a valid positive amount.",
+      "counterAmountRequired": "Enter a valid positive destination amount.",
+      "dateRequired": "Select a valid date.",
+      "categoryRequired": "Select a category matching the chosen scope.",
+      "patternRequired": "Enter a matching pattern.",
+      "nameRequired": "Enter a name.",
+      "linkTransactionRequired": "Choose a transaction to link this receipt to.",
+      "warrantyInvalid": "Enter a warranty duration between 0 and 240 months.",
+      "moduleRequired": "Keep at least one module to enable or disable.",
+      "splitAmountInvalid": "구독 금액이 설정된 비용 분할과 일치하지 않습니다."
+    },
+    "errors": {
+      "scopeMismatch": "Selected account or category does not match the chosen scope. Pick a matching item and confirm again."
+    },
+    "modifiedBadge": "승인 전 수정됨",
+    "fieldModifiedTag": "수정됨",
+    "invalidDraftSummary": "정확한 영향을 다시 계산하고 확인하려면 강조된 항목을 수정하세요.",
+    "applyingBanner": "작업을 적용하는 중입니다. 연결이 끊겼다면 잠시 후 상태를 새로고침하세요.",
+    "applyingRefreshAction": "상태 새로고침",
+    "fields": {
+      "name": "Name",
+      "kind": "Type",
+      "currency": "Currency",
+      "openingBalance": "Opening balance",
+      "color": "Color",
+      "cadence": "Cadence",
+      "nextDueOn": "Next due date",
+      "status": "Status",
+      "paymentMethod": "Payment method",
+      "noneSelected": "None",
+      "provider": "Provider",
+      "decision": "Decision",
+      "endsOn": "End date",
+      "renewalAmount": "Renewal amount",
+      "noticePeriod": "Notice period",
+      "noticeUnit": "Unit",
+      "autoRenew": "Auto-renew",
+      "budget": "Budget",
+      "party": "Person / counterparty",
+      "dueOn": "Due date",
+      "label": "Label",
+      "includeReceipt": "Include attached receipt",
+      "price": "Unit price",
+      "valuationDay": "Valuation date",
+      "quantityAtoms": "Quantity (base units)",
+      "costBasis": "Acquisition cost",
+      "form": "Form",
+      "units": "Units",
+      "weight": "Gross weight",
+      "weightUnit": "Weight unit",
+      "series": "Bond series",
+      "portfolio": "Portfolio",
+      "postCashMovement": "Post settlement cash movement",
+      "asset": "Asset",
+      "netAmount": "Net amount",
+      "vatAmount": "VAT amount",
+      "costCenter": "Cost center",
+      "period": "Period",
+      "rollover": "Carry over unused balance",
+      "fundingMode": "Funding mode",
+      "ruleEnabled": "Rule active",
+      "enableModules": "Modules to enable",
+      "disableModules": "Modules to disable",
+      "autoAddedParents": "Also enables required: {{modules}}",
+      "subscriptionSplitTitle": "정기 비용 분할",
+      "dueOffsetBadge": "기한 +{{days}}일",
+      "autoAccrueOn": "자동 정산",
+      "autoAccrueOff": "수동 정산",
+      "splitDisabled": "분할 비활성화됨",
+      "ownShareBadge": "내 부담액: {{amount}}",
+      "shareToHousehold": "가구 공동 정산에도 게시",
+      "shareToHouseholdWarning": "주의: 승인하면 이 개인 거래가 모든 구성원에게 보이는 공동 가구 원장에 게시됩니다.",
+      "shareLabelPlaceholder": "공동 정산 라벨(선택 사항)",
+      "forcePostNew": "새 거래로 강제 기장(일치 건너뛰기)",
+      "matchTransactionDisclosure": "새 거래를 만들지 않고 일치하는 기존 거래에 연결합니다.",
+      "unlinkTransaction": "연결 해제"
+    },
+    "archiveActions": {
+      "archive": "Archive account",
+      "restore": "Restore account"
+    },
+    "accountKinds": {
+      "checking": "Checking",
+      "savings": "Savings",
+      "cash": "Cash",
+      "credit": "Credit card",
+      "payment": "Payment wallet",
+      "subaccount": "Sub-account"
+    },
+    "cadences": {
+      "weekly": "Weekly",
+      "monthly": "Monthly",
+      "quarterly": "Quarterly",
+      "yearly": "Yearly",
+      "custom": "Custom"
+    },
+    "subscriptionStatuses": {
+      "active": "Active",
+      "paused": "Paused",
+      "cancelled": "Cancelled"
+    },
+    "contractKinds": {
+      "life_insurance": "Life insurance",
+      "home_insurance": "Home insurance",
+      "auto_insurance": "Auto insurance",
+      "telecom": "Internet & telecom",
+      "utilities": "Utilities",
+      "lease": "Lease / rental",
+      "loyalty": "Membership",
+      "other": "Other"
+    },
+    "contractDecisions": {
+      "undecided": "Undecided",
+      "keep": "Keep",
+      "cancel": "Cancel",
+      "renewed": "Renewed"
+    },
+    "noticeUnits": {
+      "days": "Days",
+      "months": "Months",
+      "manual": "Manual date"
+    },
+    "projectStatuses": {
+      "planned": "Planned",
+      "active": "Active",
+      "completed": "Completed"
+    },
+    "loanKinds": {
+      "expense": "Shared expense",
+      "lent": "Lent",
+      "borrowed": "Borrowed"
+    },
+    "inboxActions": {
+      "book": "Book to ledger",
+      "dismiss": "Dismiss without booking"
+    },
+    "inboxDismissNote": "Marks the inbox notification dismissed with zero ledger entries.",
+    "metalForms": {
+      "coin": "Coin",
+      "bar": "Bar",
+      "other": "Other"
+    },
+    "propertyKinds": {
+      "real_estate": "Real estate",
+      "vehicle": "Vehicle"
+    },
+    "assetCostKinds": {
+      "fuel": "Fuel",
+      "charging": "EV charging",
+      "insurance": "Insurance",
+      "service": "Service",
+      "tires": "Tires",
+      "parking_tolls": "Parking & tolls",
+      "inspection": "Inspection",
+      "wash_other": "Wash & other",
+      "financing_fee": "Financing fee",
+      "utilities": "Utilities",
+      "admin_hoa": "HOA / admin",
+      "property_tax": "Property tax",
+      "maintenance": "Maintenance",
+      "renovation": "Renovation",
+      "capex": "Capital expenditure",
+      "other": "Other"
+    },
+    "goalFundingModes": {
+      "envelope": "Virtual envelope",
+      "dedicated_account": "Dedicated account"
+    },
+    "visibility": {
+      "private": "개인",
+      "shared": "공유"
+    }
+  },
+  "tresoWorkbench": {
+    "tabWorkbench": "Actions",
+    "commandPlaceholder": "48.20 Coffee · +5000 salary · spending…",
+    "commandSubmit": "Run local command",
+    "attachReceipt": "Attach receipt or PDF",
+    "scopeToggleLabel": "Switch scope between Mine and Ours",
+    "noAiToggle": "로컬 전용 (AI 없음)",
+    "stagingReceiptStatus": "Encrypting and preparing receipt…",
+    "receiptsDisabledNotice": "The Receipts & invoices module is turned off for this workspace. Enable it in Workspace setup to attach and archive receipts.",
+    "quickActionsHeading": "Quick actions & instant reports",
+    "zeroLlmBadge": "로컬 모드 (AI 없음)",
+    "localDraftRationale": "Prepared locally in Mode A — review fields and confirm to save.",
+    "transferTemplate": "transfer 100 ",
+    "defaultGoalName": "Savings goal",
+    "quickActions": {
+      "new_expense": "+ Expense",
+      "new_income": "+ Income",
+      "new_transfer": "+ Transfer",
+      "attach_receipt": "Receipt / PDF",
+      "new_budget": "+ Budget",
+      "new_goal": "+ Goal",
+      "refresh_free_quotes": "Refresh free quotes",
+      "report_spending": "Spending",
+      "report_budgets": "Budgets",
+      "report_forecast": "Forecast"
+    },
+    "reports": {
+      "get_spending_breakdown": "Spending summary",
+      "get_budget_status": "Budget progress",
+      "run_cashflow_forecast": "Cashflow forecast",
+      "get_subscriptions_by_card": "Recurring subscriptions",
+      "get_data_health": "Data health",
+      "generic": "Instant report"
+    },
+    "reportLabels": {
+      "expenses": "Expenses",
+      "income": "Income",
+      "net": "Net",
+      "noBudgets": "No active budgets in this view yet.",
+      "closingBalance": "Projected closing",
+      "lowestBalance": "Lowest point",
+      "forecastNegativeWarning": "Projected balance dips below zero during this horizon.",
+      "readySummary": "Report calculated locally from your ledger.",
+      "uncategorizedCategory": "미분류"
+    },
+    "ambiguous": {
+      "defaultHint": "I could not match that phrase locally. Pick one of the quick actions below or connect optional AI for natural language.",
+      "accountNotFound": "No matching active account found in this currency and scope. Create an account or pick a quick action below.",
+      "transferAccountsNotFound": "Could not match two accounts in the same scope for this transfer. Try the transfer quick action below.",
+      "crossCurrencyTransfer": "Cross-currency transfers need the destination amount — open the transfer card below to fill both currencies.",
+      "categoryNotFound": "Could not match that category in this scope. Pick a quick action below.",
+      "ambiguousAccount": "이 범위에서 일치하는 계좌가 여러 개입니다. 더 구체적인 계좌 이름을 입력하거나 직접 선택하세요.",
+      "ambiguousTransferAccounts": "이 이체에 일치하는 계좌 쌍이 여러 개입니다. 더 구체적인 계좌 이름을 입력하세요.",
+      "ambiguousCategory": "이 범위에서 일치하는 카테고리가 여러 개입니다. 더 구체적인 카테고리 이름을 입력하세요."
+    },
+    "errors": {
+      "fileTooLarge": "File exceeds the 20 MB limit. Choose a smaller image or PDF.",
+      "unsupportedFile": "Unsupported file format. Attach a JPEG, PNG, WebP image, or PDF document.",
+      "generic": "Could not complete this local action. Please check your input and try again."
+    },
+    "targetVisibilityToggle": "새 항목 저장 범위: {{scope}} (클릭하여 전환)",
+    "targetVisibilityReadonly": "새 항목 저장 범위: {{scope}}",
+    "localOnlyReceiptBadge": "로컬 전용 (AI OCR 없음)",
+    "scopeMissing": {
+      "noAccountInScope": "선택한 범위({{scope}})에 활성 계좌가 없습니다. 범위는 자동으로 전환되지 않습니다.",
+      "noTransferAccountsInScope": "{{scope}} 범위에서 이체 초안을 만들려면 활성 계좌가 2개 이상 필요합니다.",
+      "noCategoryInScope": "선택한 범위({{scope}})에 활성 지출 카테고리가 없습니다. 범위는 자동으로 전환되지 않습니다.",
+      "switchScopeCta": "범위 전환: {{scope}}",
+      "openAccountsCta": "계좌 추가",
+      "openRulesCta": "카테고리 추가"
+    },
+    "quickForm": {
+      "title_new_expense": "새 지출",
+      "title_new_income": "새 수입",
+      "title_new_transfer": "새 이체",
+      "title_new_budget": "새 예산",
+      "title_new_goal": "새 저축 목표",
+      "hint": "실제 금액을 입력하세요 — \"제안 준비\"를 클릭해야만 제안이 생성됩니다.",
+      "amountLabel": "금액 ({{currency}})",
+      "amountPlaceholder": "예: 45.50",
+      "counterAmountLabel": "입금 금액 ({{currency}})",
+      "limitLabel": "월 한도 ({{currency}})",
+      "targetLabel": "목표 금액 ({{currency}})",
+      "accountLabel": "계좌",
+      "fromAccountLabel": "출금 계좌",
+      "toAccountLabel": "입금 계좌",
+      "categoryLabel": "카테고리",
+      "payeeLabel": "거래처 또는 메모 (선택)",
+      "payeePlaceholder": "예: 마트, 커피, 월세",
+      "goalNameLabel": "목표 이름",
+      "goalNamePlaceholder": "예: 비상금",
+      "dateLabel": "날짜",
+      "submitAction": "제안 준비",
+      "cancelAction": "취소",
+      "privacyBlockedHint": "프라이버시 모드에서 금액을 입력하려면 양식을 표시하세요."
+    },
+    "securityScreenHelpHint": "보안 화면에서는 로컬 가이드가 우선 표시됩니다.",
+    "commandPlaceholderMasked": "명령을 입력하세요 (예: 지출, 예산, 리포트)…",
+    "showQuickActions": "빠른 작업 보기",
+    "hideQuickActions": "빠른 작업 숨기기",
+    "receiptsDisabledMemberNotice": "The Receipts & invoices module is turned off for this workspace. Ask a workspace owner to enable it in Workspace setup.",
+    "enableReceiptsQuickProposal": "Prepare proposal to enable Receipts",
+    "enableReceiptsProposalTitle": "Enable Receipts & invoices module",
+    "enableReceiptsProposalRationale": "Owner requested enabling the Receipts & invoices module to attach and archive receipts in Treso.",
+    "enableReceiptsProposalChatMessage": "I prepared a workspace module proposal below. Confirm it to enable Receipts & invoices."
+  },
+  "tresoPrivacy": {
+    "maskedNotice": "프라이버시 모드에서 이 화면의 금액이 숨겨집니다.",
+    "revealAction": "금액 표시",
+    "hideAction": "다시 숨기기",
+    "confirmBlockedHint": "작업을 확인하고 승인하려면 이 카드의 금액을 먼저 표시하세요.",
+    "receiptThumbnailHidden": "프라이버시 모드에서 문서 미리보기 숨김",
+    "chatMaskedPlaceholder": "프라이버시 모드에서 메시지 숨김",
+    "chatRevealAction": "채팅 표시",
+    "chatHideAction": "채팅 숨기기",
+    "attachmentHidden": "첨부 파일 숨김",
+    "amountPlaceholderNeutral": "금액 입력"
+  },
+  "tresoGuide": {
+    "stripHeading": "이 화면 가이드",
+    "openTopic": "가이드 열기",
+    "collapseStrip": "가이드 바 접기",
+    "expandStrip": "이 화면 가이드 표시",
+    "focusedTopicBadge": "선택된 주제",
+    "howItWorksButton": "어떻게 작동하나요?",
+    "interactiveBadge": "단계별 가이드",
+    "loopbackCallbackWarning": "이 URL은 로컬 개발 환경(localhost/127.0.0.1)을 가리킵니다. 운영 환경에서는 Tresorium의 공개 HTTPS URL을 사용하세요.",
+    "copyFailedManualHint": "자동 복사가 차단되었습니다 — 위 텍스트를 선택해 직접 복사하세요 (Ctrl/Cmd+C).",
+    "copyTemplateLabel": "복사할 템플릿",
+    "copyButton": "복사",
+    "stepsHeadingCount": "{{count}}단계 설정",
+    "variantsHeading": "방식 선택",
+    "statusMeaningsHeading": "상태 의미",
+    "sectionActiveSignals": "지금 활성화된 팁",
+    "sectionForScreen": "이 화면용",
+    "sectionInteractiveGuides": "단계별 가이드",
+    "sectionRelated": "관련 항목",
+    "sectionGeneral": "일반",
+    "openInteractiveGuide": "가이드 열기",
+    "hiddenTipsHeading": "숨긴 팁 ({{count}})",
+    "restoreSingleTip": "복원",
+    "restoreScreenTips": "이 화면 팁 복원",
+    "dragHandleLabel": "Treso 패널 펼치기 또는 접기",
+    "moduleDisabledTitle": "이 모듈은 현재 꺼져 있습니다",
+    "moduleDisabledBody": "선택 모듈을 꺼도 데이터는 삭제되지 않습니다. 작업공간 설정에서 언제든 다시 켤 수 있습니다.",
+    "readOnlyFallbackNote": "읽기 전용(뷰어) 역할입니다. 쓰기 작업 없이 안전한 가이드만 표시됩니다."
+  }
+}

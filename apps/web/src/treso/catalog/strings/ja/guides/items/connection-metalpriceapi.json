@@ -1,0 +1,39 @@
+{
+  "title": "MetalpriceAPI（貴金属）",
+  "badge": "NBP 金価格は無料 · キー任意",
+  "summary": "PLN/g 建ての NBP 金価格は API キー不要で完全無料です。銀・プラチナ・パラジウムや USD/EUR 建てトロイオンス金価格を自動取得したい場合に MetalpriceAPI を追加できます。",
+  "steps": {
+    "check_free_nbp": {
+      "title": "無料の NBP 金価格で十分か確認",
+      "body": "PLN 建ての現物金のみを管理している場合、外部アカウントを作らなくても公式 NBP フィードだけで利用できます。"
+    },
+    "copy_key": {
+      "title": "MetalpriceAPI アカウントを作成しキーをコピー",
+      "body": "MetalpriceAPI にログインし、メインダッシュボードから API キーをコピーします。"
+    },
+    "test_units": {
+      "title": "接続をテストし重量単位を確認",
+      "body": "Tresorium にキーを貼り付けて接続テストを行い、トロイオンス（t oz）とグラム（PLN/g）の単位を確認してください。"
+    }
+  },
+  "copyBoxes": {
+    "metalpriceapi_checklist": {
+      "label": "貴金属の価格単位",
+      "content": "• NBP 金価格（無料）：1グラムあたり PLN\n• MetalpriceAPI：1トロイオンス（31.1035 g）あたり USD / EUR\n• 手動入力と CSV はキーなしでいつでも利用可能"
+    }
+  },
+  "externalLinks": {
+    "signup": "MetalpriceAPI に登録する"
+  },
+  "caveat": "MetalpriceAPI の無料プランには月間コール上限があります — 評価額を更新したいタイミングでのみ取得を実行してください。",
+  "primaryCtaLabel": "MetalpriceAPI フォームへ移動",
+  "keywords": [
+    "metalpriceapi",
+    "貴金属",
+    "金",
+    "銀",
+    "プラチナ",
+    "オンス",
+    "nbp"
+  ]
+}

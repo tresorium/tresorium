@@ -1,0 +1,39 @@
+{
+  "title": "Twelve Data",
+  "badge": "Basic (US) oder kostenpflichtig",
+  "summary": "Automatische Aktien- und ETF-Kurse für Broker-Depots.",
+  "steps": {
+    "create_account": {
+      "title": "Twelve-Data-Konto erstellen",
+      "body": "Registriere dich bei Twelve Data — der Basic-Tarif bietet ein kostenloses Tageskontingent vorwiegend für US-Börsen."
+    },
+    "copy_key": {
+      "title": "Schlüssel unter API Keys kopieren",
+      "body": "Öffne dein Dashboard, wechsle zu „API Keys“ und kopiere deinen Hauptschlüssel."
+    },
+    "test_or_manual": {
+      "title": "Verbindung testen und im Tresor sichern",
+      "body": "Füge den Schlüssel auf der Twelve-Data-Karte ein, wähle deinen Tarif (Basic / Bezahlt / Pro), teste ihn und speichere ihn im Tresor."
+    }
+  },
+  "copyBoxes": {
+    "twelvedata_checklist": {
+      "label": "Tipp für Aktien & ETFs",
+      "content": "• Hinterlege den Börsen-MIC-Code bei jedem Wertpapier unter Investments\n• Der kostenlose Basic-Tarif deckt vor allem US-Börsen ab\n• Europäische Börsen (GPW / XETRA) lassen sich einfach über Sammelbewertungen pflegen"
+    }
+  },
+  "externalLinks": {
+    "signup": "Bei Twelve Data registrieren"
+  },
+  "caveat": "Der kostenlose Basic-Tarif deckt vor allem US-Börsen mit Tageslimit ab. Europäische ETFs und Warschauer Titel (XETR/XWAR) erfordern einen Bezahltarif oder die manuelle Sammelbewertung.",
+  "primaryCtaLabel": "Zum Schlüsselformular",
+  "keywords": [
+    "twelvedata",
+    "twelve data",
+    "aktien",
+    "etf",
+    "börse",
+    "mic",
+    "kurse"
+  ]
+}

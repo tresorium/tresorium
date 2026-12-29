@@ -1,0 +1,39 @@
+{
+  "title": "MetalpriceAPI (Kim loại quý)",
+  "badge": "Vàng NBP miễn phí · Khóa API tùy chọn",
+  "summary": "Giá vàng niêm yết NBP theo PLN/g hoạt động hoàn toàn miễn phí không cần khóa API. Chỉ cần thêm MetalpriceAPI nếu bạn muốn cập nhật tự động giá bạc, bạch kim, paladi hoặc vàng ounce troy theo USD/EUR.",
+  "steps": {
+    "check_free_nbp": {
+      "title": "Kiểm tra xem giá vàng NBP miễn phí đã đủ nhu cầu chưa",
+      "body": "Nếu bạn chỉ theo dõi vàng vật chất định giá theo PLN, nguồn dữ liệu NBP chính thức đã sẵn sàng mà không cần tài khoản ngoài."
+    },
+    "copy_key": {
+      "title": "Tạo tài khoản MetalpriceAPI và sao chép khóa",
+      "body": "Đăng nhập MetalpriceAPI và sao chép khóa API ngay trên bảng điều khiển tài khoản chính."
+    },
+    "test_units": {
+      "title": "Kiểm tra kết nối và đối chiếu đơn vị khối lượng",
+      "body": "Dán khóa vào Tresorium, chạy kiểm tra kết nối và rà kỹ đơn vị ounce troy (t oz) so với gram (PLN/g)."
+    }
+  },
+  "copyBoxes": {
+    "metalpriceapi_checklist": {
+      "label": "Đơn vị định giá kim loại quý",
+      "content": "• Vàng NBP (miễn phí): PLN trên 1 gram\n• MetalpriceAPI: USD / EUR trên 1 ounce troy (31.1035 g)\n• Nhập giá thủ công và CSV luôn hoạt động không cần khóa"
+    }
+  },
+  "externalLinks": {
+    "signup": "Mở trang đăng ký MetalpriceAPI"
+  },
+  "caveat": "Gói MetalpriceAPI miễn phí có hạn mức số lượt gọi mỗi tháng — chỉ làm mới báo giá khi bạn cần cập nhật định giá.",
+  "primaryCtaLabel": "Đi tới biểu mẫu MetalpriceAPI",
+  "keywords": [
+    "metalpriceapi",
+    "kim loại quý",
+    "vàng",
+    "bạc",
+    "bạch kim",
+    "ounce",
+    "nbp"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "title": "Jaaroverzicht OKI (Polen)",
+  "badge": "Polen (PL) · Alleen privébereik",
+  "summary": "Begrijp de vijf OKI-berekeningsstatussen, waarom dagelijkse waarderingen tellen en hoe je de schatting van Tresorium afstemt op de officiële jaaropgave van je instelling.",
+  "steps": {
+    "account_classification": {
+      "title": "Controleer de OKI-rekeningclassificatie",
+      "body": "Markeer uitsluitend in aanmerking komende rekeningen binnen je privébereik — gedeelde huishoudgegevens worden nooit gemengd in OKI-berekeningen."
+    },
+    "daily_valuations": {
+      "title": "Dicht gaten in dagelijkse waarderingen",
+      "body": "De belastinggrondslag steunt op de gemiddelde dagwaarde van je vermogen. Ontbrekende prijzen in een deel van het jaar geven een melding over waarderingsgaten."
+    },
+    "denominator_compare": {
+      "title": "Controleer voorlopige noemers",
+      "body": "Halverwege het jaar of zolang wettelijke parameters nog niet definitief zijn, blijft de noemer voorlopig en kan het eindbedrag nog verschuiven."
+    },
+    "statements": {
+      "title": "Stem af met de jaaropgave van je aanbieder",
+      "body": "Voer het officiële jaarbedrag van je instelling in zodat Tresorium elk afstemmingsverschil direct inzichtelijk maakt."
+    },
+    "forecast_payment": {
+      "title": "Plan je fiscale kasreserve",
+      "body": "Gebruik de statusbadge om kasreserves te plannen, maar houd er rekening mee dat de statussen simulatie en geschat geen officiële belastingdocumenten vervangen."
+    }
+  },
+  "copyBoxes": {
+    "oki_checklist": {
+      "label": "Jaarlijkse OKI-checklist",
+      "content": "1. Alleen rekeningen in privébereik opgenomen\n2. Geen waarderingsgaten bij geprijsde posities\n3. Status gecontroleerd: simulatie / onvolledig / voorlopig / geschat / definitief\n4. Afgestemd met de officiële jaaropgave van je instelling"
+    }
+  },
+  "conditionalWarnings": {
+    "simulation": {
+      "title": "Status: Simulatie",
+      "body": "Indicatieve berekening voor een voorbeeldscenario of vóór het ingaan van definitieve wettelijke parameters."
+    },
+    "incomplete": {
+      "title": "Status: Onvolledig (ontbrekende gegevens)",
+      "body": "Ontbrekende dagwaarderingen, wisselkoersopnamen of mutaties verhinderen een volledige schatting — werk eerst Bulkwaarderingen bij."
+    },
+    "provisional": {
+      "title": "Status: Voorlopig (lopend jaar)",
+      "body": "De kalendernoemer of het wettelijke tarief is voor het volledige belastingjaar nog niet definitief vastgesteld."
+    },
+    "estimated": {
+      "title": "Status: Geschat",
+      "body": "Lokale gegevens zijn compleet, maar het bedrag is nog niet afgestemd op de officiële jaaropgave van je aanbieder."
+    },
+    "final": {
+      "title": "Status: Definitief (afgestemd)",
+      "body": "Volledige waarderingsdekking is aanwezig en afgestemd op de officiële jaaropgave."
+    }
+  },
+  "caveat": "OKI-berekeningen blijven strikt binnen je privébereik en dienen als hulp bij opvolging en afstemming, niet als vervanging van officiële aangiften.",
+  "primaryCtaLabel": "Naar jaaroverzicht OKI",
+  "keywords": [
+    "oki",
+    "belasting",
+    "jaarlijks",
+    "simulatie",
+    "voorlopig",
+    "geschat",
+    "definitief",
+    "waarderingen"
+  ]
+}

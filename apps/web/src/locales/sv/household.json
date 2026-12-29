@@ -1,0 +1,232 @@
+{
+  "household": {
+    "title": "Hushåll & arbetsytor",
+    "subtitle": "Byt arbetsytor, skapa ett gemensamt hushållsvalv, bjud in verifierade medlemmar med engångslänkar giltiga i 48 timmar och hantera roller med omedelbar epokogiltigförklaring.",
+    "errorTitle": "Det gick inte att läsa in hushållsarbetsytor",
+    "errorDescription": "Servern returnerade inte dina arbetsytemedlemskap. Försök igen.",
+    "kinds": {
+      "personal": "Privat",
+      "household": "Hushåll",
+      "business": "Företag"
+    },
+    "roles": {
+      "owner": "Ägare",
+      "member": "Medlem",
+      "viewer": "Läsare"
+    },
+    "disabledNotice": {
+      "title": "Hushållsmodulen är inaktiverad",
+      "description": "Aktivera hushållsmodulen under Konfigurera arbetsyta för att bjuda in medlemmar eller hantera roller. Byte av arbetsyta, godkännande av inbjudningar, dataexport och frivilligt utträde är alltid tillgängliga.",
+      "openSetup": "Öppna arbetsytans inställningar"
+    },
+    "workspaces": {
+      "title": "Dina arbetsytor",
+      "description": "Byte rensar ekonomivyer i arbetsminnet omedelbart och laddar om strikt inom målarbetsytan.",
+      "createButton": "Nytt hushåll",
+      "current": "Aktuell",
+      "switch": "Byt",
+      "switching": "Byter…",
+      "isolationHint": "Varje arbetsyta upprätthåller oberoende PostgreSQL-isolering på radnivå. Privata poster förblir strikt bundna till sin ägare."
+    },
+    "createDialog": {
+      "title": "Skapa hushållsarbetsyta",
+      "description": "Privata arbetsytor är alltid privata för en ensam ägare. Skapa en dedikerad hushållsarbetsyta för att samarbeta med delade och privata omfång.",
+      "nameLabel": "Hushållsnamn",
+      "namePlaceholder": "t.ex. Familjens valv",
+      "currencyLabel": "Basvaluta",
+      "countryLabel": "Land",
+      "timezoneLabel": "Tidszon",
+      "nameRequired": "Ange ett hushållsnamn (1–120 tecken).",
+      "submit": "Skapa & byt",
+      "submitting": "Skapar…",
+      "createdToast": "Skapade och bytte till hushållsarbetsytan \"{{name}}\"."
+    },
+    "accept": {
+      "title": "Acceptera en inbjudan",
+      "description": "Klistra in en hushållsinbjudningslänk eller token utfärdad till din verifierade e-postadress.",
+      "tokenLabel": "Inbjudningslänk eller token",
+      "tokenPlaceholder": "Klistra in länk eller trs_inv_…",
+      "submit": "Acceptera inbjudan",
+      "submitting": "Accepterar…",
+      "securityNote": "Inbjudningar löper ut efter 48 timmar, fungerar strikt en gång och kräver en verifierad e-postadress som matchar den inbjudna mottagaren.",
+      "joinedToast": "Gick med i {{workspace}} som {{role}}."
+    },
+    "members": {
+      "title": "Arbetsytans medlemmar",
+      "description": "Rolländringar och borttagningar träder i kraft omedelbart i sessioner, PAT-nycklar och bakgrundsjobb.",
+      "count": "{{count}} aktiva",
+      "youBadge": "Du",
+      "joinedOn": "Gick med {{date}}",
+      "roleSelectAria": "Ändra roll för {{member}}",
+      "remove": "Ta bort",
+      "roleUpdatedToast": "Medlemsrollen uppdaterades och epoken räknades upp.",
+      "memberRemovedToast": "Medlemmen togs bort och åtkomsten till arbetsytan återkallades.",
+      "privateDataGuarantee": "Att ta bort eller nedgradera en medlem raderar eller överför aldrig dennes privata poster eller privata krypteringsnycklar till någon ägare."
+    },
+    "invites": {
+      "title": "Inbjudningar",
+      "description": "Endast arbetsytans ägare kan skicka inbjudningar. Endast SHA-256-hashen lagras i databasen; dela den kopierade länken manuellt.",
+      "personalOnlyTitle": "Privata arbetsytor kan inte bjuda in medlemmar",
+      "personalOnlyDescription": "Skapa eller byt till en hushållsarbetsyta för att bjuda in partners eller familjemedlemmar med delade och privata omfång.",
+      "emailLabel": "Mottagarens e-post",
+      "emailPlaceholder": "partner@example.com",
+      "roleLabel": "Roll",
+      "createButton": "Skapa inbjudningslänk",
+      "creating": "Skapar…",
+      "generatedTitle": "Engångsinbjudningslänk klar för {{email}}",
+      "shownOnceHint": "Kopiera och skicka länken manuellt. Av säkerhetsskäl visas den fullständiga länken bara en gång och löper ut om 48 timmar.",
+      "linkInputAria": "Genererad inbjudningslänk",
+      "copyLink": "Kopiera länk",
+      "copied": "Kopierad",
+      "expiresAt": "Löper ut {{time}}",
+      "listTitle": "Inbjudningshistorik",
+      "empty": "Inga inbjudningar har utfärdats för den här arbetsytan ännu.",
+      "revoke": "Återkalla",
+      "statuses": {
+        "pending": "Väntande",
+        "accepted": "Accepterad",
+        "revoked": "Återkallad",
+        "expired": "Utgången"
+      },
+      "headerInviteCta": "Invite household member"
+    },
+    "removeDialog": {
+      "title": "Ta bort medlem ur arbetsytan",
+      "description": "Återkalla {{member}}s åtkomst till denna arbetsyta omedelbart? Deras aktiva epok, arbetsyte-tokens, väntande inbjudningar och köade jobb stoppas direkt.",
+      "privacyNote": "Deras privata konton, privata transaktioner och privata omfångs-DEK förblir orörda och oåtkomliga för övriga medlemmar.",
+      "confirm": "Ta bort medlem"
+    },
+    "leave": {
+      "button": "Lämna arbetsytan"
+    },
+    "leaveDialog": {
+      "title": "Lämna den här arbetsytan",
+      "description": "Innan du lämnar {{workspace}} kan du ladda ned en komplett portabel ZIP-export av alla delade poster plus dina egna privata poster.",
+      "exportTitle": "Exportera din data först (rekommenderas)",
+      "exportDescription": "Ladda ned ditt UTF-8 CSV-, förlustfria JSON- och SHA-256-manifestarkiv innan ditt medlemskap återkallas.",
+      "exportButton": "Ladda ned export (.zip)",
+      "exporting": "Förbereder arkiv…",
+      "openExportPage": "Öppna fullständig export",
+      "exportSuccess": "Laddade ned {{filename}} ({{size}}).",
+      "exportError": "Det gick inte att ladda ned arkivet. Du kan försöka igen eller öppna den fullständiga exportsidan.",
+      "soleOwnerWarning": "Du är den sista aktiva ägaren av denna arbetsyta. Befordra en annan medlem till Ägare innan du lämnar.",
+      "confirm": "Lämna arbetsytan",
+      "leaving": "Lämnar…",
+      "leftToast": "Du har lämnat arbetsytan och bytt tillbaka till din standardarbetsyta."
+    },
+    "errors": {
+      "personalWorkspaceForbidden": "Privata arbetsytor kan inte bjuda in fler medlemmar. Skapa en hushållsarbetsyta i stället.",
+      "moduleDisabled": "Aktivera hushållsmodulen under Konfigurera arbetsyta innan du bjuder in medlemmar eller ändrar roller.",
+      "forbidden": "Du har inte behörighet att utföra den här åtgärden.",
+      "lastOwnerRequired": "Varje arbetsyta måste behålla minst en aktiv ägare. Befordra en annan ägare först.",
+      "alreadyMember": "Du är redan en aktiv medlem i denna arbetsyta. Rolländringar måste utföras av en ägare i medlemslistan.",
+      "emailNotVerified": "Verifiera din e-postadress innan du accepterar en inbjudan.",
+      "emailMismatch": "Den här inbjudan utfärdades för en annan e-postadress.",
+      "inviteExpired": "Den här inbjudan har löpt ut (48 timmars giltighetstid).",
+      "inviteRevoked": "Den här inbjudan har återkallats.",
+      "inviteAlreadyUsed": "Den här inbjudan har redan accepterats.",
+      "invalidInvite": "Ogiltig inbjudningstoken eller länk.",
+      "invalidEmail": "Ange en giltig e-postadress för mottagaren.",
+      "memberLimitReached": "Arbetsytans medlemsgräns har nåtts.",
+      "generic": "Åtgärden misslyckades. Kontrollera uppgifterna och försök igen."
+    },
+    "privacy": {
+      "title": "How family privacy works",
+      "technicalDetails": "Technical security details",
+      "technicalBody": "Each workspace enforces independent PostgreSQL row-level security (RLS) with per-user private encryption keys (DEK) and immediate epoch invalidation on role changes."
+    },
+    "roleConfirmDialog": {
+      "title": "Confirm role change",
+      "description": "Change {{member}}'s role to {{role}}? Owners can manage invitations, shared settings, and member roles.",
+      "confirm": "Update role"
+    }
+  },
+  "settlements": {
+    "title": "Enskilda avräkningar",
+    "subtitle": "Dela en minimal ögonblicksbild av ett privat inköp (etikett, datum, belopp, isolerat ID) med hushållsmedlemmar utan att exponera intilliggande transaktioner, privata kontosaldon eller privata ID:n. Dubbelräknas aldrig i saldon eller kassaflöde.",
+    "isolationBadge": "Separat vy · Noll saldopåverkan",
+    "refresh": "Uppdatera",
+    "errorTitle": "Det gick inte att läsa in avräkningar",
+    "errorDescription": "Servern returnerade inte delade avräkningsögonblicksbilder. Försök igen.",
+    "disabledNotice": {
+      "title": "Hushållsmodulen är inaktiverad",
+      "description": "Aktivera hushållsmodulen under Konfigurera arbetsyta för att dela nya poster eller återpublicera ändringar. Visning och återkallande av tidigare delade ögonblicksbilder förblir alltid tillgängliga.",
+      "openSetup": "Öppna arbetsytans inställningar"
+    },
+    "shareForm": {
+      "title": "Dela ett privat inköp",
+      "description": "Välj en enskild privat transaktion för att förhandsgranska dess exakta delade projektion med 4 fält före publicering.",
+      "transactionLabel": "Privat transaktion",
+      "transactionPlaceholder": "Välj ett privat inköp…",
+      "noPrivateTransactions": "Inga odelade privata transaktioner tillgängliga",
+      "labelOverride": "Delad etikett (valfritt)",
+      "labelPlaceholder": "Standard är mottagare & rubrik",
+      "receiptLabel": "Bifoga kvittokopia",
+      "receiptOffBadge": "Av som standard",
+      "receiptUnavailableHint": "Delning av kvittobilagor är avstängd som standard och låses upp med krypterad dokumentlagring (M2-12).",
+      "privacyGuarantee": "Källmappningen stannar strikt i ditt privata omfång; andra medlemmar ser aldrig intilliggande poster eller kontosaldon.",
+      "personalLoanShareHint": "Bekräftade delar av privatlån eller delade utgiftskrav kan också publiceras selektivt från Privatlån utan att exponera lokala pseudonymer eller privat avräkningshistorik.",
+      "previewButton": "Förhandsgranska ögonblicksbild",
+      "previewing": "Förbereder förhandsvisning…",
+      "selectRequired": "Välj först en privat transaktion att förhandsgranska.",
+      "publishedToast": "Delad avräkningsögonblicksbild publicerades med ett isolerat ID."
+    },
+    "previewDialog": {
+      "title": "Förhandsgranska minimal delad ögonblicksbild",
+      "description": "Hushållsmedlemmar ser ENDAST de 4 fälten nedan — ingenting annat från ditt privata konto.",
+      "fieldLabel": "Etikett",
+      "fieldDay": "Datum",
+      "fieldAmount": "Belopp",
+      "fieldId": "Ögonblicksbilds-ID",
+      "newIdAssigned": "Helt nytt isolerat UUID tilldelas vid publicering",
+      "receiptOffNote": "Kvittobilaga är inaktiverad (av som standard fram till M2-12).",
+      "noAutoSyncNote": "Redigering av den ursprungliga privata transaktionen uppdaterar inte denna ögonblicksbild automatiskt; du måste uttryckligen återpublicera.",
+      "downloadedCopyCaveat": "Du kan återkalla ögonblicksbilden när som helst, men kopior som redan laddats ned eller sparats på annan plats kan inte återkallas.",
+      "confirmPublish": "Publicera ögonblicksbild",
+      "publishing": "Publicerar…"
+    },
+    "republishDialog": {
+      "title": "Förhandsgranska uppdaterad delad ögonblicksbild",
+      "description": "Granska de exakta 4 fält som hushållsmedlemmar kommer att se innan du publicerar uppdateringen. Anpassade maskerade etiketter bevaras om du inte ändrar dem här.",
+      "labelInputLabel": "Delad etikett",
+      "keepCurrentLabel": "Behåll nuvarande delade etikett",
+      "labelRequired": "Ange en delad etikett (1–240 tecken) före återpublicering.",
+      "customLabelPreservedNote": "Uttryckligt anpassade etiketter förblir maskerade och skrivs aldrig över med din privata mottagare eller rubrik om du inte själv väljer att ändra dem.",
+      "confirmRepublish": "Bekräfta & återpublicera"
+    },
+    "list": {
+      "title": "Delade avräkningsögonblicksbilder",
+      "description": "Minimala hushållsavräkningsposter som lagras separat från konton, budgetar och kassaflödesrapporter.",
+      "count": "{{count}} delade",
+      "emptyTitle": "Inga delade avräkningar ännu",
+      "emptyDescription": "Dela ett privat inköp ovan för att reglera en gemensam utgift utan att exponera resten av din privata huvudbok.",
+      "sharedByYou": "Delad av dig",
+      "outdatedBadge": "Original redigerat",
+      "sourceVoidedBadge": "Original makulerat",
+      "snapshotId": "ID {{id}}…",
+      "republish": "Återpublicera",
+      "republishing": "Återpublicerar…",
+      "republishedToast": "Den delade ögonblicksbilden uppdaterades från din privata transaktion.",
+      "revoke": "Återkalla"
+    },
+    "revokeDialog": {
+      "title": "Återkalla delad avräkning",
+      "description": "Ta bort den delade ögonblicksbilden \"{{label}}\", ogiltigförklara dess delningslänk omedelbart och köa rensning av eventuell delad kopia?",
+      "downloadedCopyCaveat": "Efter återkallelse returnerar den delade kopian och länken omedelbart 404. Kopior som mottagare redan har laddat ned eller sparat kan inte återkallas.",
+      "confirm": "Återkalla ögonblicksbild",
+      "revoking": "Återkallar…",
+      "revokedToast": "Den delade ögonblicksbilden återkallades och länkarna ogiltigförklarades."
+    },
+    "errors": {
+      "moduleDisabled": "Aktivera hushållsmodulen under Konfigurera arbetsyta innan du delar eller återpublicerar avräkningar.",
+      "receiptNotAvailable": "Delning av kvittobilagor är inte tillgänglig förrän krypterad dokumentlagring (M2-12) är aktiverad.",
+      "alreadyShared": "Den här privata transaktionen är redan delad. Återpublicera eller återkalla den befintliga ögonblicksbilden i stället.",
+      "privateRequired": "Endast privata transaktioner kan delas som en avräkningsögonblicksbild.",
+      "transactionVoided": "Makulerade transaktioner kan inte delas eller återpubliceras.",
+      "forbidden": "Endast medlemmen som delade ögonblicksbilden kan ändra eller återkalla den.",
+      "notFound": "Den här delade avräkningsögonblicksbilden finns inte längre eller har redan återkallats.",
+      "generic": "Avräkningsåtgärden misslyckades. Försök igen.",
+      "previewStale": "Källtransaktionen har ändrats sedan den här förhandsgranskningen skapades. Förhandsgranskningen har uppdaterats — kontrollera det nya beloppet, datumet och etiketten innan du publicerar."
+    }
+  }
+}

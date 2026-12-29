@@ -1,0 +1,1191 @@
+{
+  "brand": {
+    "name": "Tresorium",
+    "subtitle": "SO de Finanças Pessoais e Patrimônio"
+  },
+  "common": {
+    "cancel": "Cancelar",
+    "close": "Fechar",
+    "save": "Salvar",
+    "saving": "Salvando…",
+    "retry": "Tentar novamente",
+    "signOut": "Sair",
+    "skipToContent": "Pular para o conteúdo principal",
+    "navigation": "Navegação principal",
+    "toggleMenu": "Alternar menu de navegação",
+    "switchLanguage": "Alterar idioma da interface",
+    "optIn": "Opcional",
+    "active": "Ativo",
+    "enabledCount": "{{count}} ativos",
+    "delete": "Excluir",
+    "loading": "Carregando…"
+  },
+  "nav": {
+    "dashboard": "Painel",
+    "cashflow": "Fluxo e Sankey",
+    "budgets": "Orçamentos",
+    "goals": "Metas",
+    "investments": "Investimentos",
+    "netWorth": "Patrimônio líquido",
+    "crypto": "Criptoativos",
+    "metals": "Metais preciosos",
+    "property": "Imóveis e dívidas",
+    "retirement": "Limites previdência",
+    "bonds": "Títulos públicos",
+    "taxReport": "Relatório fiscal (PIT-38)",
+    "capture": "Recibos e captura",
+    "archive": "Arquivo e garantias",
+    "subscriptions": "Assinaturas",
+    "methods": "Cartões e meios",
+    "forecast": "Previsão",
+    "household": "Domicílio",
+    "settlements": "Acertos",
+    "transactions": "Lançamento rápido",
+    "import": "Importar extratos",
+    "banks": "Conexões bancárias",
+    "accounts": "Contas",
+    "rules": "Categorias e regras",
+    "export": "Backup completo",
+    "onboarding": "Configuração",
+    "assistant": "Assistente IA e MCP",
+    "suggestions": "Sugestões de IA",
+    "aiSettings": "IA e consentimento",
+    "security": "Segurança e acesso",
+    "workspacesSwitch": "Espaços e saída",
+    "activeModulesTitle": "Módulos ativos",
+    "groups": {
+      "daily": "Dia a dia",
+      "planning": "Planejamento",
+      "wealth": "Patrimônio",
+      "system": "Sistema"
+    },
+    "start": "Início",
+    "transactionsShort": "Transações",
+    "wealthHub": "Patrimônio",
+    "moreGroup": "Mais",
+    "modeSimple": "Modo simples",
+    "modeFull": "Modo completo",
+    "modeSwitchLabel": "Alternar modo de navegação",
+    "businessIncome": "Receitas",
+    "businessCosts": "Custos e impostos",
+    "businessDocuments": "Documentos",
+    "businessAccountant": "Para contador",
+    "connections": "Conexões e dados",
+    "valuations": "Avaliações"
+  },
+  "viewSwitcher": {
+    "label": "Visão de escopo",
+    "mine": "Meu",
+    "ours": "Nosso",
+    "all": "Tudo",
+    "hintMine": "Apenas suas contas, transações, orçamentos e relatórios privados",
+    "hintOurs": "Apenas contas, transações, orçamentos e relatórios compartilhados do domicílio",
+    "hintAll": "Todos os dados visíveis para você: registros compartilhados do domicílio mais seus registros privados"
+  },
+  "appearance": {
+    "button": "Aparência",
+    "title": "Tema e Aparência",
+    "description": "Visualize e salve seu tema visual, modo de cor e layout de navegação.",
+    "themeLabel": "Tema visual",
+    "modeLabel": "Modo de cor",
+    "layoutLabel": "Layout de navegação",
+    "save": "Salvar aparência",
+    "saving": "Salvando…",
+    "saveError": "Não foi possível salvar as preferências de aparência.",
+    "themes": {
+      "emerald": "Esmeralda Neo",
+      "cobalt": "Vidro Cobalto",
+      "swiss": "Banco Privado Suíço",
+      "nordic": "Nórdico Silencioso",
+      "terminal": "Fintech Pro",
+      "organic": "Artesanal Orgânico"
+    },
+    "modes": {
+      "light": "Claro",
+      "dark": "Escuro",
+      "system": "Sistema"
+    },
+    "layouts": {
+      "sidebar": "Barra lateral",
+      "top-nav": "Menu superior"
+    },
+    "motionLabel": "Animações",
+    "motion": {
+      "full": "Completas",
+      "reduced": "Reduzidas",
+      "off": "Desativadas"
+    }
+  },
+  "countries": {
+    "PL": "Polônia (PL)",
+    "DE": "Alemanha (DE)",
+    "GB": "Reino Unido (GB)",
+    "US": "Estados Unidos (US)",
+    "FR": "França (FR)",
+    "CZ": "Tchéquia (CZ)",
+    "CH": "Suíça (CH)",
+    "NL": "Países Baixos (NL)",
+    "SE": "Suécia (SE)",
+    "CA": "Canadá (CA)"
+  },
+  "modules": {
+    "budgets": {
+      "title": "Orçamentos",
+      "description": "Envelopes mensais por categoria, tetos de gastos e alertas de limite."
+    },
+    "goals": {
+      "title": "Metas de poupança",
+      "description": "Reserva de emergência e objetivos dedicados de poupança."
+    },
+    "subscriptions_cards": {
+      "title": "Assinaturas e cartões",
+      "description": "Contas recorrentes, controle de validade de cartões e previsão de fluxo de caixa."
+    },
+    "receipts_invoices": {
+      "title": "Recibos e faturas",
+      "description": "Cofre criptografado de recibos, garantias e faturas com VAT."
+    },
+    "investments_net_worth": {
+      "title": "Investimentos e patrimônio",
+      "description": "Carteiras, títulos, metais preciosos e patrimônio líquido consolidado."
+    },
+    "household": {
+      "title": "Domicílio e rateios",
+      "description": "Orçamentos compartilhados e acertos justos entre parceiros."
+    },
+    "country_packs": {
+      "title": "Pacotes regionais",
+      "description": "Leitores de bancos locais, taxas de câmbio oficiais e regimes fiscais."
+    },
+    "ai_assistant": {
+      "title": "Assistente de IA",
+      "description": "Copiloto financeiro local ou BYOK por adesão voluntária (desativado por padrão)."
+    },
+    "data_health": {
+      "title": "Saúde dos dados",
+      "description": "Diagnóstico de categorias ausentes, lacunas de câmbio e higiene contábil."
+    },
+    "inbox": {
+      "title": "Caixa de entrada",
+      "description": "Rascunhos recebidos e itens pendentes revisados antes do lançamento."
+    },
+    "projects": {
+      "title": "Projetos e eventos",
+      "description": "Orçamentos multiperíodo para reformas, viagens e projetos especiais."
+    },
+    "personal_loans": {
+      "title": "Empréstimos pessoais",
+      "description": "Empréstimos particulares e acertos com familiares ou amigos."
+    },
+    "contracts": {
+      "title": "Contratos e renovações",
+      "description": "Prazos contratuais, avisos prévios e lembretes de renovação."
+    },
+    "asset_costs": {
+      "title": "Custos de propriedade",
+      "description": "Custo total de propriedade de imóveis e veículos (requer Investimentos e patrimônio)."
+    },
+    "personal_inflation": {
+      "title": "Inflação pessoal",
+      "description": "Inflação dos gastos do domicílio comparada ao índice oficial de preços."
+    },
+    "portfolio_planning": {
+      "title": "Planejamento de carteira",
+      "description": "Alocações-alvo, checagem de desvios e rebalanceamento por aportes (requer Investimentos e patrimônio)."
+    },
+    "broker_sync": {
+      "title": "Sincronização de corretoras",
+      "description": "Sincronização opcional somente leitura com corretoras (requer Investimentos e patrimônio)."
+    },
+    "emergency_vault": {
+      "title": "Cofre de emergência",
+      "description": "Checklist de continuidade protegido por reautenticação e lembretes periódicos de revisão."
+    },
+    "family_allowances": {
+      "title": "Mesadas familiares",
+      "description": "Mesadas infantis e cronogramas de repasse (requer Domicílio e rateios)."
+    },
+    "business": {
+      "title": "Empresa",
+      "description": "Fluxo de caixa e ferramentas fiscais disponíveis apenas em um espaço empresarial."
+    }
+  },
+  "offline": {
+    "badge": "Modo offline",
+    "title": "Você está offline",
+    "description": "Seus dados financeiros permanecem ocultos offline e nunca são armazenados neste dispositivo. Reconecte-se à rede para verificar sua sessão e continuar.",
+    "privacyNote": "Espaço somente online · Zero persistência financeira local",
+    "retry": "Tentar reconectar",
+    "retrying": "Verificando conexão…"
+  },
+  "security": {
+    "patScopes": {
+      "legend": "Escopos",
+      "readFinance": "Finanças somente leitura (Assistente e MCP)",
+      "readTransactions": "Ler transações",
+      "writeTransactions": "Gravar transações",
+      "readAccounts": "Ler contas",
+      "writeAccounts": "Gravar contas",
+      "readBudgets": "Ler orçamentos",
+      "readReports": "Ler relatórios",
+      "readDocuments": "Ler documentos",
+      "readReceipts": "Ler recibos",
+      "writeReceipts": "Gravar recibos"
+    },
+    "never": "Nunca",
+    "copy": "Copiar",
+    "copyAll": "Copiar tudo",
+    "copied": "Copiado",
+    "header": {
+      "subtitle": "Identidade e segurança",
+      "protectedBadge": "Login protegido"
+    },
+    "auth": {
+      "heroTitle": "Segurança privada e tranquila para suas finanças.",
+      "heroDescription": "Entre com senha, passkey ou verificação em duas etapas.",
+      "bulletPasskey": "Login rápido e resistente a phishing com passkeys",
+      "bulletTwoFactor": "App autenticador (2FA) e códigos de recuperação únicos",
+      "bulletPrivacy": "Isolamento rigoroso do espaço e credenciais criptografadas",
+      "techArchitecture": "Protegido com Argon2id, WebAuthn, TOTP criptografado e PostgreSQL RLS.",
+      "backToSignIn": "Voltar ao login",
+      "twoFactorTitle": "Verificação em duas etapas",
+      "twoFactorDescription": "Digite o código do app autenticador ou um código de recuperação.",
+      "totpModeTab": "Código autenticador",
+      "recoveryModeTab": "Código de recuperação",
+      "totpCodeLabel": "Código de 6 dígitos",
+      "verifyTotpAction": "Verificar código",
+      "recoveryCodeLabel": "Código único de recuperação",
+      "verifyRecoveryAction": "Verificar código",
+      "signInTab": "Entrar",
+      "signUpTab": "Criar conta",
+      "emailLabel": "E-mail",
+      "emailPlaceholder": "voce@exemplo.com",
+      "passwordLabel": "Senha",
+      "passwordPlaceholder": "Digite sua senha",
+      "signInPasswordAction": "Entrar com senha",
+      "orSeparator": "ou",
+      "signInPasskeyAction": "Entrar com passkey",
+      "fullNameLabel": "Nome completo",
+      "fullNamePlaceholder": "Ana Silva",
+      "newPasswordLabel": "Senha (mínimo 8 caracteres)",
+      "newPasswordPlaceholder": "Frase-senha forte",
+      "createAccountAction": "Criar conta",
+      "signInHeading": "Entrar no Tresorium",
+      "signUpHeading": "Criar sua conta Tresorium",
+      "heroTitleSignUp": "Crie seu cofre financeiro privado em 30 segundos.",
+      "heroDescriptionSignUp": "Crie uma conta com senha forte. Você pode adicionar passkey ou 2FA depois em Segurança.",
+      "authTabsLabel": "Entrar ou criar conta",
+      "twoFactorTabsLabel": "Método de verificação em duas etapas",
+      "showPassword": "Mostrar senha",
+      "hidePassword": "Ocultar senha",
+      "signingIn": "Entrando…",
+      "signingInPasskey": "Aguardando passkey…",
+      "creatingAccount": "Criando conta…",
+      "verifyingCode": "Verificando…",
+      "validation": {
+        "emailRequired": "Digite um e-mail válido.",
+        "passwordRequired": "Digite sua senha.",
+        "nameRequired": "Digite seu nome.",
+        "passwordTooShort": "Use pelo menos 8 caracteres na senha.",
+        "codeRequired": "Digite o código de verificação.",
+        "termsRequired": "Aceite os Termos de Serviço para criar uma conta.",
+        "turnstileRequired": "Conclua a verificação antes de continuar.",
+        "passwordMismatch": "As senhas não coincidem."
+      },
+      "forgotPasswordLink": "Esqueceu a senha?",
+      "termsAcceptPrefix": "Aceito os",
+      "termsLinkLabel": "Termos de Serviço",
+      "termsAndSeparator": "e a",
+      "privacyLinkLabel": "Política de Privacidade",
+      "updatesOptInLabel": "Receber atualizações ocasionais do produto por e-mail (opcional)",
+      "verification": {
+        "title": "Verifique sua caixa de entrada",
+        "description": "Enviamos um link de verificação para {{email}}. Abra o link em até 24 horas para ativar sua conta.",
+        "resendAction": "Reenviar e-mail de verificação",
+        "resending": "Enviando…",
+        "resentStatus": "E-mail de verificação reenviado. Verifique sua caixa de entrada."
+      },
+      "forgot": {
+        "title": "Redefinir senha",
+        "description": "Informe o e-mail da sua conta e enviaremos um link para redefinir a senha.",
+        "submitAction": "Enviar link de redefinição",
+        "submitting": "Enviando…",
+        "sentStatus": "Se existir uma conta com este e-mail, enviamos um link de redefinição."
+      },
+      "reset": {
+        "title": "Definir nova senha",
+        "description": "Escolha uma nova senha forte. Todas as sessões ativas serão encerradas.",
+        "newPasswordLabel": "Nova senha (mínimo de 8 caracteres)",
+        "confirmPasswordLabel": "Confirmar nova senha",
+        "submitAction": "Atualizar senha",
+        "submitting": "Atualizando…",
+        "successStatus": "Senha atualizada. Entre com sua nova senha."
+      }
+    },
+    "session": {
+      "checking": "Verificando sessão…",
+      "authenticated": "Autenticado",
+      "totpEnabled": "2FA ativa",
+      "totpOff": "2FA desativada",
+      "title": "Segurança e login",
+      "signedInAs": "Conectado como {{email}}",
+      "accountIdDetails": "Identificador da conta"
+    },
+    "reauth": {
+      "title": "Confirme sua senha para alterar a segurança",
+      "description": "Alterações sensíveis exigem confirmação recente.",
+      "passwordPlaceholder": "Senha atual",
+      "passwordAria": "Senha atual para confirmação",
+      "confirmAction": "Confirmar identidade"
+    },
+    "passkeys": {
+      "title": "Passkeys",
+      "description": "Entre rapidamente com Face ID, Touch ID, Windows Hello ou chave de segurança.",
+      "label": "Nome do passkey",
+      "defaultDeviceName": "Dispositivo principal",
+      "defaultName": "Passkey Tresorium",
+      "placeholder": "Nome do dispositivo (ex. Laptop Touch ID)",
+      "registerAction": "Adicionar passkey",
+      "registeredCount": "Passkeys registrados ({{count}})",
+      "empty": "Nenhum passkey registrado ainda.",
+      "synced": "Passkey sincronizado",
+      "deviceBound": "Somente este dispositivo",
+      "removeAction": "Remover"
+    },
+    "totp": {
+      "title": "App autenticador e códigos de recuperação",
+      "description": "Adicione verificação de 6 dígitos e guarde códigos reserva.",
+      "enablePasswordLabel": "Confirme a senha atual para ativar 2FA",
+      "enableAction": "Ativar 2FA",
+      "setupKeyTitle": "Chave de configuração",
+      "recoveryCodesSaveTitle": "Códigos de recuperação únicos (guarde com segurança)",
+      "confirmCodeLabel": "Digite o código de 6 dígitos do app",
+      "confirmAction": "Confirmar 2FA",
+      "activeRecoveryCodes": "Códigos de recuperação ativos",
+      "managePasswordLabel": "Confirme a senha atual para alterações de 2FA",
+      "regenerateAction": "Gerar novos códigos",
+      "disableAction": "Desativar 2FA"
+    },
+    "sessions": {
+      "title": "Dispositivos e sessões ativas",
+      "description": "Revise navegadores conectados e encerre sessões remotamente.",
+      "refreshAria": "Atualizar sessões ativas",
+      "refresh": "Atualizar",
+      "activeCount": "Sessões ativas ({{count}})",
+      "empty": "Nenhuma sessão ativa encontrada.",
+      "browserFallback": "Sessão de navegador",
+      "currentDevice": "Este dispositivo",
+      "ipAndActive": "IP: {{ip}} · Ativa {{activeAt}}",
+      "unknownIp": "desconhecido",
+      "expiresAt": "Expira {{expiresAt}}",
+      "revokeAction": "Desconectar",
+      "technicalDetails": "Technical details"
+    },
+    "pat": {
+      "title": "Tokens de acesso pessoal",
+      "description": "Tokens com escopo restrito para scripts e backups.",
+      "createdTitle": "Copie o token agora — exibido apenas uma vez",
+      "createdMeta": "{{name}} · expira {{expiresAt}}",
+      "dismissAria": "Fechar token criado",
+      "nameLabel": "Nome do token",
+      "namePlaceholder": "Script de backup / Sincro somente leitura",
+      "expirationLabel": "Expiração",
+      "daysOption": "{{count}} dias",
+      "createAction": "Criar token",
+      "activeCount": "Tokens ativos ({{count}})",
+      "empty": "Nenhum token ativo ainda.",
+      "expiresAndUsed": "Expira {{expiresAt}} · Último uso {{lastUsedAt}}",
+      "revokeAction": "Revogar"
+    },
+    "status": {
+      "accountCreated": "Conta criada e espaço pessoal pronto.",
+      "twoFactorRequired": "Senha aceita. Conclua a verificação em duas etapas.",
+      "signedIn": "Login realizado com sucesso.",
+      "signedInPasskey": "Login realizado com passkey.",
+      "twoFactorVerified": "Verificação em duas etapas concluída.",
+      "signedInRecovery": "Login realizado com código de recuperação único.",
+      "signedOut": "Sessão encerrada.",
+      "reauthSuccess": "Identidade confirmada.",
+      "passkeyRegistered": "Passkey adicionado.",
+      "passkeyRemoved": "Passkey removido.",
+      "totpPendingConfirm": "Guarde os códigos e digite o código de 6 dígitos.",
+      "totpEnabled": "Autenticação 2FA ativada.",
+      "recoveryRegenerated": "Novos códigos de recuperação gerados.",
+      "totpDisabled": "Autenticação 2FA desativada.",
+      "currentSessionRevoked": "Sessão atual encerrada.",
+      "sessionRevoked": "Sessão do dispositivo encerrada.",
+      "patCreated": "Token criado. Copie agora.",
+      "patRevoked": "Token revogado."
+    },
+    "errors": {
+      "signUpFailed": "Não foi possível criar a conta.",
+      "invalidCredentials": "E-mail ou senha inválidos.",
+      "signInFailed": "Falha no login.",
+      "passkeyFailed": "Falha no login com passkey.",
+      "invalidTotp": "Código autenticador inválido.",
+      "invalidRecovery": "Código de recuperação inválido ou já utilizado.",
+      "signOutFailed": "Falha ao sair.",
+      "csrfUnavailable": "Token de segurança indisponível. Recarregue a página.",
+      "reauthFailed": "Falha na verificação de senha.",
+      "passkeyRegisterFailed": "Não foi possível adicionar o passkey.",
+      "passkeyDeleteFailed": "Não foi possível remover o passkey.",
+      "totpInitFailed": "Não foi possível iniciar a 2FA.",
+      "totpMissingUri": "Não foi possível gerar a chave 2FA.",
+      "recoveryRegenFailed": "Não foi possível gerar novos códigos.",
+      "totpDisableFailed": "Não foi possível desativar a 2FA.",
+      "sessionRevokeFailed": "Não foi possível encerrar a sessão.",
+      "patScopeRequired": "Selecione ao menos uma permissão.",
+      "patCreateFailed": "Não foi possível criar o token.",
+      "patRevokeFailed": "Não foi possível revogar o token.",
+      "emailNotVerified": "Verifique seu e-mail primeiro para entrar.",
+      "registrationCapReached": "A capacidade de cadastro está esgotada no momento.",
+      "registrationClosed": "O cadastro de novas contas está fechado no momento.",
+      "turnstileFailed": "Falha na verificação. Tente novamente.",
+      "resendVerificationFailed": "Não foi possível reenviar o e-mail de verificação.",
+      "passwordResetRequestFailed": "Não foi possível enviar o e-mail de redefinição de senha.",
+      "passwordResetFailed": "Não foi possível redefinir sua senha. O link pode ter expirado.",
+      "invalidResetToken": "Este link de redefinição é inválido ou expirou."
+    },
+    "accountStatus": {
+      "title": "Status da conta e armazenamento",
+      "statusActive": "Ativa",
+      "statusExpiringSoon": "Expirando em breve",
+      "statusExpired": "Somente leitura",
+      "statusSuspended": "Suspensa",
+      "activeUntil": "Ativa até {{date}}",
+      "expiredOn": "Expirou em {{date}}",
+      "graceUntil": "Acesso somente leitura até {{date}}",
+      "exportAlwaysAvailable": "A exportação completa em ZIP continua disponível a qualquer momento.",
+      "exportZipAction": "Baixar exportação ZIP",
+      "storageLabel": "Armazenamento de documentos",
+      "storageUsage": "{{used}} MB / {{limit}} MB",
+      "bannerExpiringSoon": "O acesso da sua conta expira em {{date}}. A exportação ZIP completa está sempre disponível.",
+      "bannerGrace": "Modo somente leitura ativo. Seus dados permanecem legíveis e exportáveis em ZIP até {{date}}.",
+      "bannerGraceNoDate": "Modo somente leitura ativo. Seus dados permanecem legíveis e exportáveis em ZIP.",
+      "bannerSuspended": "As alterações no espaço estão pausadas. Você ainda pode consultar seus registros e baixar o ZIP completo.",
+      "bannerManageLink": "Status da conta"
+    },
+    "deleteAccount": {
+      "title": "Excluir conta",
+      "description": "Remova permanentemente sua conta, espaços próprios, dados privados e documentos criptografados.",
+      "openAction": "Excluir conta",
+      "dialogTitle": "Excluir sua conta permanentemente?",
+      "dialogDescription": "Isso remove imediatamente seus espaços próprios, registros privados e documentos armazenados. Os registros de auditoria de segurança permanecem pseudonimizados.",
+      "exportReminder": "Baixe um backup portátil em ZIP antes de excluir sua conta.",
+      "exportAction": "Baixar backup ZIP",
+      "activeWorkspaceExportNote": "Este arquivo ZIP exporta apenas o espaço de trabalho ativo no momento ({{workspace}}).",
+      "otherWorkspacesNote": "Alterne para seus outros espaços de trabalho e exporte cada um separadamente antes de excluir: {{workspaces}}.",
+      "personalWorkspaceFallback": "Espaço pessoal",
+      "householdWorkspaceFallback": "Espaço familiar",
+      "businessWorkspaceFallback": "Espaço empresarial",
+      "passwordLabel": "Confirme sua senha atual para continuar",
+      "passwordPlaceholder": "Senha atual",
+      "confirmAction": "Excluir conta",
+      "deleting": "Excluindo…",
+      "errors": {
+        "ownershipTransferRequired": "Transfira a propriedade de espaços familiares compartilhados com outros membros ativos antes de excluir sua conta.",
+        "reauthRequired": "Informe sua senha atual para confirmar a exclusão.",
+        "deleteFailed": "Não foi possível excluir sua conta."
+      }
+    },
+    "blikPreferences": {
+      "title": "Telefone BLIK para lembretes de acerto",
+      "description": "Número opcional incluído ao redigir lembretes manuais de acerto em Empréstimos pessoais.",
+      "label": "Seu número de telefone BLIK (opcional)",
+      "placeholder": "+48 501 234 567",
+      "saveAction": "Salvar número BLIK",
+      "clearAction": "Limpar",
+      "privacyNote": "Salvo apenas nas suas preferências privadas — nunca compartilhado com outros membros, nunca vinculado a terceiros e excluído de exportações financeiras.",
+      "savedNotice": "Número BLIK salvo.",
+      "clearedNotice": "Número BLIK removido.",
+      "cardSecretError": "Números de cartão, CVV e PIN são estritamente proibidos.",
+      "invalidError": "Informe de 9 a 15 dígitos com '+' opcional no início (ex.: +48501234567).",
+      "saveError": "Não foi possível salvar o número BLIK. Tente novamente."
+    }
+  },
+  "onboarding": {
+    "badge": "Configuração em 30s",
+    "title": "Configure seu espaço Tresorium",
+    "subtitle": "Escolha seu idioma, região, módulos e visual. Você pode alterar tudo depois sem perder dados.",
+    "languageLabel": "Idioma da interface",
+    "languageEn": "English",
+    "languagePl": "Polski",
+    "regionSection": "Região e moeda",
+    "countryLabel": "País",
+    "countryPlaceholder": "Selecione o país",
+    "countryPackAvailable": "Inclui o pacote regional {{pack}}",
+    "timezoneLabel": "Fuso horário",
+    "timezonePlaceholder": "Selecione o fuso horário",
+    "currencyLabel": "Moeda base",
+    "currencyPlaceholder": "Selecione a moeda",
+    "presetSection": "Complexidade do espaço",
+    "presets": {
+      "simple": {
+        "title": "Simples",
+        "description": "Orçamentos mais o pacote regional local quando disponível."
+      },
+      "standard": {
+        "title": "Padrão",
+        "description": "Orçamentos, metas, assinaturas, cartões, recibos e pacote regional."
+      },
+      "full": {
+        "title": "Completo",
+        "description": "Todos os módulos essenciais de finanças, patrimônio e domicílio (IA continua opcional)."
+      },
+      "custom": {
+        "title": "Seleção personalizada",
+        "description": "Escolha exatamente os módulos que deseja ativar agora."
+      }
+    },
+    "customModulesTitle": "Selecionar módulos ativos",
+    "customModulesHint": "Desativar um módulo apenas oculta suas ferramentas no espaço e nunca apaga dados.",
+    "workspaceKinds": {
+      "personal": "Pessoal",
+      "household": "Domicílio",
+      "business": "Empresarial"
+    },
+    "moduleDependencies": {
+      "requires": "Requer: {{modules}}",
+      "usedBy": "Necessário para: {{modules}}",
+      "workspaceKindOnly": "Somente em espaço {{kind}}",
+      "disableConfirmTitle": "Desativar {{module}} e módulos dependentes?",
+      "disableConfirmDescription": "Desativar {{module}} também desativará os seguintes módulos dependentes: {{dependents}}. Os dados existentes serão preservados.",
+      "disableConfirmAction": "Desativar todos os listados"
+    },
+    "appearanceSection": "Tema visual e layout",
+    "submit": "Concluir e abrir painel",
+    "submitting": "Salvando espaço…",
+    "errorTitle": "Não foi possível salvar as preferências",
+    "errorFallback": "Verifique suas escolhas e tente novamente.",
+    "stepIndicator": "Step {{current}} of {{total}}",
+    "nextStep": "Next",
+    "prevStep": "Back",
+    "finishQuick": "Concluir com padrões",
+    "steps": {
+      "language": "Language",
+      "region": "Country & currency",
+      "goals": "Your goals",
+      "appearance": "Appearance"
+    },
+    "tresoStep1": "Hi! I'm Treso. Pick the language that feels most natural to you.",
+    "tresoStep2": "Escolha seu país e moeda base e confirme seu fuso horário.",
+    "tresoStep3": "What do you want to organize first? I'll enable only the tools you need.",
+    "tresoStep4": "Pick the mood of your financial studio — tap any theme to preview it live.",
+    "timezoneAutoSummary": "Auto-detected time zone: {{tz}}",
+    "timezoneChangeToggle": "Change time zone",
+    "goalsSectionTitle": "What would you like to track?",
+    "goalsSectionHint": "Pick any combination of goals or choose a preset below.",
+    "advancedPresetsToggle": "Presets & manual module switches",
+    "lifeGoals": {
+      "everyday": {
+        "title": "Everyday spending & budget",
+        "desc": "Monthly category limits and cashflow pulse."
+      },
+      "savings": {
+        "title": "Cushion & savings goals",
+        "desc": "Build an emergency fund or save for a milestone."
+      },
+      "bills": {
+        "title": "Bills, contracts & receipts",
+        "desc": "Reminders for subscriptions, warranties, and renewals."
+      },
+      "wealth": {
+        "title": "Wealth, investing & retirement",
+        "desc": "Portfolios, bonds, metals, property, and retirement limits."
+      },
+      "household": {
+        "title": "Shared household finances",
+        "desc": "Shared budgets and calm household settlements."
+      },
+      "local": {
+        "title": "Local country pack",
+        "desc": "Official FX rates, local bank parsers, and tax limits."
+      }
+    },
+    "revisitBadge": "Configurações do espaço",
+    "revisitTitle": "Editar configuração do espaço",
+    "saveSettings": "Salvar configurações",
+    "allLanguagesLabel": "Todos os 22 idiomas",
+    "showAllLanguages": "Mostrar todos os {{count}} idiomas",
+    "showPopularLanguages": "Mostrar idiomas populares",
+    "timezoneDeviceSummary": "Detectado neste dispositivo: {{tz}}",
+    "timezoneCountrySummary": "Sugerido para o país escolhido: {{tz}}",
+    "timezoneSavedSummary": "Fuso horário salvo: {{tz}}",
+    "timezoneManualSummary": "Fuso horário selecionado: {{tz}}",
+    "countryPackNames": {
+      "PL": "Polônia (taxas NBP, PIT-38, IKE/IKZE)"
+    },
+    "previewSampleLabel": "Saldo de exemplo do cofre",
+    "previewLiquidBadge": "Dinheiro e contas",
+    "previewGoalBadge": "Reserva de emergência",
+    "layoutDesktopHint": "Barra lateral e barra superior aplicam-se a telas maiores de tablet e desktop."
+  },
+  "accounts": {
+    "title": "Contas",
+    "subtitle": "Acompanhe contas correntes, poupança, dinheiro, crédito, pagamento e subcontas com saldos em unidades mínimas exatas.",
+    "addAccount": "Nova conta",
+    "showArchived": "Mostrar arquivadas",
+    "asOfDate": "Em {{day}}",
+    "activeCount": "{{count}} ativas",
+    "summaryTitle": "Saldo total por moeda",
+    "loadingTitle": "Carregando contas…",
+    "loadingDescription": "Buscando as contas visíveis do espaço e os saldos exatos.",
+    "errorTitle": "Não foi possível carregar as contas",
+    "errorDescription": "O servidor não retornou sua lista de contas. Tente novamente.",
+    "emptyTitle": "Nenhuma conta ainda",
+    "emptyDescription": "Crie sua primeira conta corrente, poupança, dinheiro ou pagamento com saldo inicial para começar seu livro-razão.",
+    "createFirst": "Criar primeira conta",
+    "kinds": {
+      "checking": "Conta corrente",
+      "savings": "Poupança",
+      "cash": "Dinheiro",
+      "credit": "Crédito",
+      "payment": "Pagamento",
+      "subaccount": "Subconta"
+    },
+    "scopes": {
+      "shared": "Compartilhada",
+      "private": "Privada"
+    },
+    "archivedBadge": "Arquivada",
+    "openingInfo": "Saldo inicial {{amount}} em {{day}}",
+    "parentInfo": "Subconta de {{parent}}",
+    "edit": "Editar",
+    "archive": "Arquivar",
+    "unarchive": "Restaurar",
+    "archiveHistoryHint": "Arquivar oculta a conta das visualizações ativas preservando todo o histórico contábil.",
+    "dialog": {
+      "createTitle": "Criar conta",
+      "createDescription": "Defina o tipo de conta, moeda, escopo e saldo inicial em uma data específica.",
+      "editTitle": "Editar conta",
+      "editDescription": "Atualize os dados da conta ou o saldo inicial. O escopo permanece fixo após a criação.",
+      "nameLabel": "Nome da conta",
+      "namePlaceholder": "ex.: Conta corrente principal",
+      "kindLabel": "Tipo de conta",
+      "currencyLabel": "Moeda",
+      "scopeLabel": "Escopo",
+      "scopeImmutableHint": "O escopo não pode ser alterado após a criação.",
+      "parentLabel": "Conta principal (opcional)",
+      "parentNone": "Nenhuma (conta principal)",
+      "openingBalanceLabel": "Saldo inicial",
+      "openingBalanceHint": "Use ponto como separador decimal (escala: {{scale}} casas decimais para {{currency}}).",
+      "openingDateLabel": "Data do saldo inicial",
+      "submitCreate": "Criar conta",
+      "submitEdit": "Salvar alterações",
+      "submitting": "Salvando…",
+      "errors": {
+        "nameRequired": "Informe um nome para a conta (1–120 caracteres).",
+        "invalidAmount": "Informe um valor decimal válido para {{currency}} (máx. {{scale}} casas decimais).",
+        "overflow": "O valor excede o limite máximo suportado pelo livro-razão.",
+        "dateRequired": "Selecione uma data válida para o saldo inicial.",
+        "revisionConflict": "Esta conta foi modificada em outro lugar. Atualize a página e tente novamente.",
+        "currencyConflict": "A moeda não pode ser alterada depois que existirem transações lançadas nesta conta.",
+        "forbidden": "Seu papel no espaço não permite modificar contas.",
+        "generic": "Não foi possível salvar a conta. Verifique os campos e tente novamente."
+      }
+    }
+  },
+  "quickEntry": {
+    "title": "Lançamento rápido e razão",
+    "subtitle": "Lance uma despesa ou receita em segundos com unidades mínimas exatas, rateie entre categorias ou estorne sem perder o histórico.",
+    "expense": "Despesa",
+    "income": "Receita",
+    "amountLabel": "Valor",
+    "amountPlaceholder": "0.00",
+    "accountLabel": "Conta",
+    "dateLabel": "Data",
+    "categoryLabel": "Categoria",
+    "uncategorized": "Sem categoria",
+    "addCategory": "Nova categoria",
+    "newCategoryPlaceholder": "Nome da categoria",
+    "createCategory": "Adicionar",
+    "payeeLabel": "Favorecido (opcional)",
+    "payeePlaceholder": "ex.: Padaria, Supermercado",
+    "noteLabel": "Observação (opcional)",
+    "notePlaceholder": "Descrição curta",
+    "taxDeductibleLabel": "Dedutível no imposto (%)",
+    "costCenterLabel": "Centro de custo",
+    "submit": "Salvar lançamento",
+    "submitting": "Salvando…",
+    "savedToast": "Transação registrada.",
+    "noAccountsTitle": "Crie uma conta primeiro",
+    "noAccountsDescription": "Adicione pelo menos uma conta ativa para começar a lançar transações.",
+    "goToAccounts": "Abrir contas",
+    "loadingTitle": "Carregando livro-razão…",
+    "loadingDescription": "Buscando suas contas ativas, categorias e lançamentos recentes.",
+    "errorTitle": "Não foi possível carregar o razão",
+    "errorDescription": "O servidor não retornou seus dados contábeis. Tente novamente.",
+    "listTitle": "Transações recentes",
+    "filteredTitle": "Transações filtradas",
+    "activeFiltersLabel": "Filtros analíticos ativos",
+    "filterRangeBadge": "Período: [{{from}}, {{to}})",
+    "filterViewBadge": "Visão: {{view}}",
+    "filterCategoryBadge": "Categoria: {{category}}",
+    "filterUncategorizedBadge": "Somente sem categoria",
+    "filterDirectionInflow": "Somente entradas (+)",
+    "filterDirectionOutflow": "Somente saídas (−)",
+    "clearFilters": "Limpar filtros",
+    "showVoided": "Mostrar anuladas",
+    "emptyTitle": "Nenhuma transação ainda",
+    "emptyDescription": "Use o formulário rápido acima para registrar sua primeira transação.",
+    "loadMore": "Carregar mais",
+    "loadingMore": "Carregando…",
+    "splitButton": "Ratear",
+    "tagsButton": "Tags",
+    "voidButton": "Anular",
+    "voidedBadge": "Anulada",
+    "splitBadge": "Rateio ({{count}})",
+    "baseConverted": "Base: {{amount}}",
+    "changeCategoryLabel": "Alterar categoria",
+    "learnBanner": {
+      "titleCreate": "Criar regra automática para \"{{match}}\"?",
+      "titleUpdate": "Atualizar regra para \"{{match}}\"?",
+      "categoryArrow": "Atribuir a {{category}}",
+      "hitsSummary": "Corresponde a {{total}} transações ({{uncategorized}} sem categoria). Transações existentes não serão sobrescritas.",
+      "saveButton": "Salvar regra",
+      "updateButton": "Atualizar regra",
+      "saving": "Salvando regra…",
+      "savedToast": "Regra salva para transações futuras.",
+      "updatedToast": "Regra existente atualizada para transações futuras.",
+      "unchangedToast": "A regra já está ativa.",
+      "dismiss": "Dispensar"
+    },
+    "tagsDialog": {
+      "title": "Tags da transação",
+      "description": "Vincule ou remova tags no escopo desta transação.",
+      "empty": "Ainda não há tags neste escopo. Crie tags em Categorias e regras.",
+      "submit": "Salvar tags",
+      "submitting": "Salvando…"
+    },
+    "splitDialog": {
+      "title": "Ratear transação",
+      "description": "Aloque o valor exato entre categorias. Centavos remanescentes são distribuídos pelo método do maior resto.",
+      "totalLabel": "Total",
+      "allocatedLabel": "Alocado",
+      "remainingLabel": "Restante",
+      "balanced": "Equilibrado",
+      "categoryLabel": "Categoria",
+      "toggleSign": "Alternar sinal do rateio",
+      "amountLabel": "Valor",
+      "noteLabel": "Observação",
+      "notePlaceholder": "Observação opcional",
+      "addRow": "Adicionar linha",
+      "removeRow": "Remover linha",
+      "submit": "Salvar rateio",
+      "submitting": "Salvando…",
+      "privacyHiddenNotice": "O Modo Privacidade está ativo — os valores da divisão ficam ocultos para não revelar o valor da transação.",
+      "revealToEdit": "Mostrar valores para editar divisão"
+    },
+    "errors": {
+      "accountRequired": "Selecione uma conta ativa.",
+      "amountRequired": "Informe um valor diferente de zero para {{currency}} (máx. {{scale}} decimais).",
+      "dateRequired": "Selecione uma data de lançamento válida.",
+      "categoryNameRequired": "Informe um nome para a categoria (1–80 caracteres).",
+      "splitPartsInvalid": "Cada linha de rateio precisa de uma categoria e um valor decimal válido.",
+      "splitSumMismatch": "As linhas do rateio devem somar exatamente o valor da transação.",
+      "revisionConflict": "Esta transação foi modificada em outro lugar. Atualize e tente novamente.",
+      "voidedConflict": "Transações anuladas não podem ser modificadas.",
+      "missingFx": "Ainda não há taxa de câmbio oficial disponível para esta data.",
+      "overflow": "O valor excede o limite máximo suportado pelo livro-razão.",
+      "forbidden": "Seu papel no espaço não permite lançar ou modificar transações.",
+      "generic": "Não foi possível salvar a transação. Tente novamente.",
+      "transferTargetRequired": "Selecione uma conta de destino diferente no mesmo escopo."
+    },
+    "transfer": "Transferência",
+    "transferFromAccount": "Da conta",
+    "transferToAccount": "Para a conta",
+    "transferNoTargetAccount": "Adicione uma segunda conta ativa neste escopo para registrar uma transferência interna.",
+    "transferTargetAmountLabel": "Valor recebido ({{currency}})",
+    "transferDefaultTitle": "Transferência interna",
+    "saveExpense": "Salvar despesa",
+    "saveIncome": "Salvar receita",
+    "saveTransfer": "Salvar transferência",
+    "addAccountAndReturn": "Adicionar conta e lançar",
+    "filterQueryBadge": "Busca: \"{{query}}\"",
+    "filterAccountBadge": "Conta: {{account}}"
+  },
+  "dashboard": {
+    "greeting": "Visão geral do espaço",
+    "loadingTitle": "Carregando espaço…",
+    "loadingDescription": "Buscando suas preferências, tema e módulos ativos.",
+    "errorTitle": "Não foi possível carregar as preferências do espaço",
+    "errorDescription": "O servidor não retornou as configurações do seu espaço. Tente atualizar a página."
+  },
+  "cashflow": {
+    "loadingTitle": "Carregando análise de fluxo de caixa…",
+    "loadingDescription": "Calculando fluxos em unidades mínimas exatas, hierarquia de categorias e saldos."
+  },
+  "import": {
+    "loadingTitle": "Carregando assistente de importação…",
+    "loadingDescription": "Buscando suas contas ativas, modelos de mapeamento salvos e leitores bancários."
+  },
+  "banks": {
+    "loadingTitle": "Carregando conexões bancárias…",
+    "loadingDescription": "Lendo conexões bancárias visíveis e status de configuração do Enable Banking."
+  },
+  "rules": {
+    "loadingTitle": "Carregando categorias e regras…",
+    "loadingDescription": "Buscando categorias, tags e regras de categorização do seu espaço."
+  },
+  "export": {
+    "loadingTitle": "Carregando ferramentas de exportação…",
+    "loadingDescription": "Preparando controles de exportação de arquivos e metadados OpenAPI 3.0.3."
+  },
+  "budgets": {
+    "loadingTitle": "Carregando orçamentos…",
+    "loadingDescription": "Calculando gastos por categoria, saldo acumulado e alertas de limite ativos.",
+    "disabledTitle": "Módulo de orçamentos desativado",
+    "disabledDescription": "Ative o módulo Orçamentos em Configuração do espaço para gerenciar envelopes de gastos. Os dados históricos nunca são apagados ao desativar.",
+    "enableModuleAction": "Abrir configuração"
+  },
+  "goals": {
+    "loadingTitle": "Carregando metas…",
+    "loadingDescription": "Calculando progresso na moeda base, poupança mensal necessária e previsão pelo ritmo de 3 meses."
+  },
+  "subscriptions": {
+    "loadingTitle": "Carregando assinaturas…",
+    "loadingDescription": "Buscando assinaturas, propostas e alertas no seu escopo ativo."
+  },
+  "methods": {
+    "loadingTitle": "Carregando meios de pagamento…",
+    "loadingDescription": "Buscando cartões e meios de pagamento visíveis no seu escopo ativo."
+  },
+  "forecast": {
+    "loadingTitle": "Carregando previsão…",
+    "loadingDescription": "Calculando trajetória de saldo e linha de base de gastos variáveis."
+  },
+  "capture": {
+    "loadingTitle": "Carregando captura de recibos…",
+    "loadingDescription": "Preparando captura de câmera e ferramentas efêmeras de tarjamento antes do envio."
+  },
+  "receipt": {
+    "loadingTitle": "Carregando detalhes do documento…",
+    "loadingDescription": "Buscando metadados, sugestões ranqueadas de transações, vínculos e itens do recibo."
+  },
+  "archive": {
+    "loadingTitle": "Carregando arquivo de documentos…",
+    "loadingDescription": "Consultando documentos visíveis, resultados de busca textual e lembretes de garantia."
+  },
+  "household": {
+    "loadingTitle": "Carregando espaços e membros…",
+    "loadingDescription": "Buscando seus espaços ativos, membros do domicílio e convites pendentes."
+  },
+  "settlements": {
+    "loadingTitle": "Carregando acertos compartilhados…",
+    "loadingDescription": "Abrindo registros criptografados de acertos do domicílio neste espaço."
+  },
+  "aiSettings": {
+    "loadingTitle": "Carregando configurações de IA…",
+    "loadingDescription": "Buscando seu consentimento privado opcional e o status do provedor."
+  },
+  "suggestions": {
+    "loadingTitle": "Carregando rascunhos de IA…",
+    "loadingDescription": "Buscando sugestões pendentes, status de consentimento e categorias visíveis."
+  },
+  "assistant": {
+    "loadingTitle": "Carregando assistente de IA…",
+    "loadingDescription": "Preparando Agent Skills transparentes, propostas pendentes e detalhes do MCP somente leitura."
+  },
+  "portfolio": {
+    "loadingTitle": "Carregando carteiras",
+    "loadingDescription": "Lendo contas em corretoras, posições abertas e livro de operações..."
+  },
+  "crypto": {
+    "loadingTitle": "Carregando posições cripto…",
+    "loadingDescription": "Buscando endereços somente leitura, posições manuais e avaliações à vista."
+  },
+  "metals": {
+    "loadingTitle": "Carregando metais preciosos",
+    "loadingDescription": "Preparando avaliação exata por massa e gráfico de mercado."
+  },
+  "property": {
+    "loadingTitle": "Carregando bens e financiamentos…",
+    "loadingDescription": "Calculando saldos exatos de empréstimos e simulações de quitação."
+  },
+  "netWorth": {
+    "loadingTitle": "Carregando histórico patrimonial",
+    "loadingDescription": "Buscando registros diários publicados de avaliação."
+  },
+  "retirement": {
+    "loadingTitle": "Carregando limites de previdência",
+    "loadingDescription": "Avaliando limites de planos e aportes realizados."
+  },
+  "bonds": {
+    "loadingTitle": "Carregando títulos públicos",
+    "loadingDescription": "Avaliando séries em carteira e indicadores macroeconômicos."
+  },
+  "taxReport": {
+    "loadingTitle": "Calculando PIT-38",
+    "loadingDesc": "Agregando correspondências FIFO ordinárias, dividendos no exterior e exclusões."
+  },
+  "techNote": {
+    "legalSource": "Base legal e detalhes",
+    "securityDetails": "Detalhes técnicos de segurança",
+    "details": "Detalhes técnicos"
+  },
+  "pickers": {
+    "transactionSearchPlaceholder": "Buscar transação…",
+    "transactionUntitled": "Transação",
+    "transactionSelected": "Transação selecionada",
+    "clearSelection": "Limpar seleção",
+    "noTransactionsFound": "Nenhuma transação encontrada",
+    "splitSelectLabel": "Selecionar divisão (opcional)",
+    "splitSelectTransactionFirst": "Selecione primeiro uma transação",
+    "splitNoneAvailable": "Transação inteira (sem divisões)",
+    "splitWholeTransaction": "Transação inteira (divisão opcional)",
+    "splitCategoryFallback": "Divisão",
+    "memberSearchPlaceholder": "Selecionar membro da família…",
+    "householdMember": "Membro da família",
+    "noMembersFound": "Nenhum membro encontrado",
+    "selectedCategory": "Categoria selecionada",
+    "unknownAccount": "Conta",
+    "untitledDocument": "Documento",
+    "untitledAsset": "Ativo",
+    "untitledSubscription": "Assinatura",
+    "unknownParty": "Empréstimo"
+  },
+  "issues": {
+    "actions": {
+      "addSalary": "Adicionar salário",
+      "openSetup": "Abrir configuração",
+      "signIn": "Entrar"
+    },
+    "missingPayroll": {
+      "title": "Salário bruto necessário para estimar PPK",
+      "explanation": "Adicione seu salário bruto mensal se usa PPK ou oculte PPK."
+    },
+    "missingLimit": {
+      "title": "Limite anual ainda não anunciado",
+      "explanation": "Os limites oficiais para este ano ainda não foram publicados."
+    },
+    "limitExceeded": {
+      "title": "Limite anual excedido",
+      "explanation": "As contribuições registradas excedem o limite anual legal."
+    },
+    "moduleDisabled": {
+      "title": "Esta seção está desativada",
+      "explanation": "Você pode ativá-la a qualquer momento sem perder dados."
+    },
+    "conflict": {
+      "title": "Dados alterados em outra visualização",
+      "explanation": "Atualize a página e revise os valores antes de salvar."
+    },
+    "inconsistent": {
+      "title": "Os registros precisam de revisão",
+      "explanation": "Dois lançamentos vinculados ainda não conferem."
+    },
+    "forbidden": {
+      "title": "Ação não permitida para o seu perfil",
+      "explanation": "Seu perfil atual tem apenas permissão de leitura."
+    },
+    "unauthorized": {
+      "title": "Sessão expirada",
+      "explanation": "Faça login novamente para continuar."
+    },
+    "notFound": {
+      "title": "Item não encontrado",
+      "explanation": "Este registro pode ter sido removido ou pertencer a outro escopo."
+    },
+    "networkError": {
+      "title": "Problema de conexão",
+      "explanation": "Não foi possível conectar ao servidor. Verifique sua rede."
+    },
+    "validationError": {
+      "title": "Verifique os dados informados",
+      "explanation": "Um ou mais campos estão incompletos ou fora do limite."
+    },
+    "rateLimited": {
+      "title": "Muitas solicitações",
+      "explanation": "Aguarde um instante antes de tentar novamente."
+    },
+    "aiConsentRequired": {
+      "title": "O acesso de IA está desativado",
+      "explanation": "Ative este recurso primeiro nas configurações de IA."
+    },
+    "aiKeyRotationRequired": {
+      "title": "Nova chave API necessária",
+      "explanation": "Informe uma nova chave API ao trocar de provedor."
+    },
+    "aiCapabilityUnsupported": {
+      "title": "Não compatível com este perfil de IA",
+      "explanation": "Este provedor não suporta leitura nativa de PDF. Use CSV/XLSX."
+    },
+    "generic": {
+      "title": "Requer sua atenção",
+      "explanation": "Não foi possível carregar estes dados agora. Tente novamente em breve."
+    }
+  },
+  "wealthHub": {
+    "heroLabel": "Visão geral do seu patrimônio",
+    "heroDescription": "Contas, investimentos, títulos, previdência e bens físicos em uma só visão.",
+    "noBalancesYet": "Adicione sua primeira conta para ver seu patrimônio total.",
+    "manageAccounts": "Gerenciar contas",
+    "enableInvestmentsTitle": "Acompanhe investimentos e patrimônio",
+    "enableInvestmentsDescription": "Ative o módulo de Investimentos e patrimônio quando quiser acompanhar carteiras, títulos, cripto, metais e imóveis.",
+    "enableInvestmentsAction": "Ativar módulo de Investimentos",
+    "tiles": {
+      "accountsDesc": "{{count}} contas ativas.",
+      "netWorthDesc": "Histórico diário consolidado e composição.",
+      "investmentsDesc": "Carteiras, lotes e dividendos.",
+      "bondsDesc": "Títulos públicos e rendimentos.",
+      "retirementDesc": "Limites anuais e aportes.",
+      "cryptoDesc": "Carteiras observadas e posições manuais.",
+      "metalsDesc": "Ouro e prata físicos.",
+      "propertyDesc": "Imóveis, veículos e dívidas.",
+      "taxDesc": "Resumo fiscal anual.",
+      "valuationsDesc": "Atualize em lote preços de ações, ETFs, cripto e metais."
+    },
+    "updateValuations": "Atualizar avaliações",
+    "dataConnections": "Conexões e dados",
+    "heroCashOnlyLabel": "Apenas saldos em conta ({{currency}})",
+    "statusComplete": "Avaliação completa em {{day}}",
+    "statusPartial": "Avaliação parcial ({{day}}) — faltam {{count}} cotações ou taxas",
+    "statusCashOnlyNoSnapshot": "Apenas saldo em {{currency}} — ainda sem retrato de patrimônio líquido",
+    "statusCashOnlyModuleOff": "Apenas saldo em {{currency}} — ative Investimentos e Patrimônio para avaliação completa",
+    "statusNetWorthError": "Avaliação indisponível — exibindo apenas saldo em {{currency}}",
+    "statusForeignExcluded": "{{count}} contas em moeda estrangeira fora desta soma em conta",
+    "tileNoValuation": "Sem avaliação",
+    "tilePartialBadge": "Avaliação parcial",
+    "day0Title": "Por onde você gostaria de começar?",
+    "day0Subtitle": "Adicione sua primeira conta, investimento ou imóvel — o restante se preenche automaticamente.",
+    "showAllTools": "Mostrar todas as ferramentas de patrimônio ({{count}})",
+    "hideAllTools": "Ocultar ferramentas adicionais",
+    "toolsHeading": "Módulos de patrimônio e ativos"
+  },
+  "cmdk": {
+    "button": "Buscar",
+    "title": "Paleta de comandos",
+    "description": "Vá para qualquer tela, execute ações ou pergunte ao Treso.",
+    "placeholder": "Buscar telas, ações, contas ou transações…",
+    "empty": "Nenhum resultado encontrado.",
+    "footerHints": "↑↓ selecionar · ↵ abrir · Esc fechar",
+    "askTreso": "Pedir ajuda ao Treso",
+    "askTresoWithQuery": "Perguntar ao Treso: {{query}}",
+    "groups": {
+      "actions": "Ações rápidas",
+      "destinations": "Ir para",
+      "transactions": "Transações"
+    },
+    "actions": {
+      "addExpense": "Adicionar despesa",
+      "addIncome": "Adicionar receita",
+      "importStatement": "Importar extrato",
+      "scanReceipt": "Escanear recibo",
+      "toggleThemeMode": "Alternar modo claro / escuro",
+      "toggleNavMode": "Alternar navegação simples / completa",
+      "togglePrivacy": "Ocultar valores",
+      "showAmounts": "Mostrar valores"
+    },
+    "txSearching": "Buscando transações…",
+    "txSearchError": "Não foi possível buscar transações agora. Verifique sua conexão.",
+    "txSearchEmpty": "Nenhuma transação encontrada para \"{{query}}\"."
+  },
+  "mobileDock": {
+    "quickAdd": "Adicionar",
+    "sheetTitle": "Adicionar ao cofre",
+    "sheetDescription": "Registre uma transação, escaneie um recibo ou importe um extrato.",
+    "expense": "Despesa",
+    "income": "Receita",
+    "receipt": "Recibo",
+    "import": "Importar",
+    "transfer": "Transferência"
+  },
+  "treso": {
+    "drawerTitle": "Treso",
+    "modeABadge": "Modo local (sem IA)",
+    "modeASubtitle": "Ações locais, recibos e guia — sem envio de dados",
+    "privacyActiveSubtitle": "Privacy Mode — amounts hidden",
+    "openLabel": "Open Treso guide",
+    "openHint": "Guide · ⌘J",
+    "mutedRestore": "Show Treso",
+    "searchPlaceholder": "Search tips (e.g. PPK, CSV, shortcuts)…",
+    "privacyHide": "Ocultar valores",
+    "privacyShow": "Mostrar valores",
+    "privacyToggle": "Toggle amount privacy mask",
+    "dismissTip": "Dismiss tip",
+    "restoreTips": "Restore tips",
+    "noTipsTitle": "No matching tips",
+    "noTipsDescription": "Try another keyword or restore dismissed tips.",
+    "upgradeTitle": "Want to chat with Treso about your numbers?",
+    "upgradeDescription": "Right now I run 100% locally. You can optionally connect your own key (Claude, ChatGPT, Gemini, OpenRouter) or local Ollama with explicit per-purpose consent.",
+    "upgradeCta": "Configure optional AI",
+    "zeroAiFooter": "Modo local (sem IA)",
+    "muteCta": "Silenciar Treso",
+    "unmuteCta": "Unmute Treso",
+    "snapHalf": "Half height",
+    "snapFull": "Full height",
+    "privacyAmountHidden": "Valor oculto",
+    "openHintShortcut": "Guia · {{shortcut}}",
+    "footerHint": "Cada alteração só é salva após a sua confirmação",
+    "pendingReviewBadge": "Para aprovar ({{count}})",
+    "pendingReviewTitle": "Itens aguardando sua aprovação",
+    "pendingProposalsLabel": "Operações e regras (Treso)",
+    "pendingProposalsHint": "Transações, orçamentos, metas e regras",
+    "pendingDraftsLabel": "Documentos e sugestões de IA",
+    "pendingDraftsHint": "OCR de recibos, categorias e extratos PDF",
+    "searchPlaceholderGlobal": "Buscar dicas (ex.: CSV, orçamento, atalhos)…",
+    "footerHintMobile": "Salvo somente após confirmação",
+    "pendingReviewSplitBoth": "Operações ({{ops}}) · Documentos e sugestões ({{drafts}})",
+    "pendingReviewSplitOps": "Operações ({{count}})",
+    "pendingReviewSplitDrafts": "Documentos e sugestões ({{count}})"
+  },
+  "confirm": {
+    "deleting": "Excluindo…",
+    "archiving": "Arquivando…",
+    "revoking": "Revogando…",
+    "processing": "Processando…",
+    "budgetDeleteTitle": "Excluir orçamento \"{{name}}\"?",
+    "budgetDeleteDesc": "Remove permanentemente o orçamento e seus alertas. Suas transações não serão apagadas.",
+    "budgetArchiveInstead": "Arquivar em vez disso",
+    "ruleDeleteTitle": "Excluir regra de categorização?",
+    "ruleDeleteDesc": "Transações futuras não serão mais classificadas por \"{{name}}\".",
+    "ruleDisableInstead": "Desativar em vez disso",
+    "tagDeleteTitle": "Excluir tag \"{{name}}\"?",
+    "tagDeleteDesc": "Remove a tag e desvincula das transações sem excluí-las.",
+    "txVoidTitle": "Anular esta transação?",
+    "txVoidDesc": "{{label}} ({{amount}}) será excluída de saldos e relatórios, mantendo o histórico de auditoria.",
+    "txVoidAction": "Anular transação",
+    "accountArchiveTitle": "Arquivar conta \"{{name}}\"?",
+    "accountArchiveDesc": "Contas arquivadas ficam ocultas dos totais ativos. Todo o histórico é mantido e restaurável.",
+    "accountArchiveAction": "Arquivar conta",
+    "inboxRejectTitle": "Rejeitar item recebido?",
+    "inboxRejectDesc": "\"{{label}}\" será marcado como rejeitado e não será lançado.",
+    "inboxRejectAction": "Rejeitar item",
+    "projectPartDetachTitle": "Desvincular transação do projeto?",
+    "projectPartDetachDesc": "\"{{label}}\" será removida do projeto, mantendo a transação no livro.",
+    "projectPartDeleteTitle": "Excluir item planejado do projeto?",
+    "projectPartDeleteDesc": "\"{{label}}\" será removida permanentemente dos custos planejados.",
+    "projectPartDetachAction": "Desvincular do projeto",
+    "retirementDeleteTitle": "Excluir contribuição previdenciária?",
+    "retirementDeleteDesc": "Remover o aporte de {{amount}} em {{day}}? O limite anual será recalculado.",
+    "retirementDeleteAria": "Excluir contribuição de {{day}}",
+    "energyDeleteTitle": "Excluir abastecimento / recarga?",
+    "energyDeleteDesc": "Remover o registro de {{day}} ({{amount}})? As estatísticas de consumo serão recalculadas.",
+    "energyDeleteAria": "Excluir registro de energia de {{day}}",
+    "securitySessionRevokeTitle": "Desconectar este dispositivo?",
+    "securitySessionRevokeDesc": "A sessão ({{device}}) será desconectada imediatamente.",
+    "securityCurrentSessionRevokeTitle": "Sair deste dispositivo atual?",
+    "securityCurrentSessionRevokeDesc": "Você revogará sua sessão ativa neste navegador e voltará ao login.",
+    "securityPatRevokeTitle": "Revogar token \"{{name}}\"?",
+    "securityPatRevokeDesc": "Scripts e integrações MCP que usam este token perderão acesso imediatamente.",
+    "securityInboxPatRevokeTitle": "Revogar token da caixa \"{{name}}\"?",
+    "securityInboxPatRevokeDesc": "Encaminhamentos com este token deixarão de entregar itens.",
+    "securityPasskeyRemoveTitle": "Remover passkey \"{{name}}\"?",
+    "securityPasskeyRemoveDesc": "Você não poderá entrar com esta passkey até cadastrá-la novamente.",
+    "securityTotpDisableTitle": "Desativar verificação em duas etapas (2FA)?",
+    "securityTotpDisableDesc": "Sua conta dependerá apenas de senha ou passkeys sem códigos de 6 dígitos.",
+    "methodArchiveTitle": "Arquivar método de pagamento \"{{name}}\"?",
+    "methodArchiveDesc": "Os lembretes de vencimento serão desativados. O histórico é mantido.",
+    "methodArchiveLinkedWarning": "{{count}} assinatura(s) ativa(s) usam este método — atualize o pagamento nelas.",
+    "methodArchiveViewSubs": "Ver assinaturas",
+    "methodArchiveAction": "Arquivar método",
+    "contractNoticeTitle": "Marcar aviso de cancelamento como enviado?",
+    "contractNoticeDesc": "Confirme a data real do envio do aviso para \"{{name}}\".",
+    "contractNoticeDateLabel": "Data de envio do aviso",
+    "contractNoticeAction": "Registrar envio",
+    "contractCancelConfirmTitle": "Confirmar cancelamento do contrato?",
+    "contractCancelConfirmDesc": "Verifique a data de confirmação para \"{{name}}\".",
+    "contractCancelConfirmDateLabel": "Data de confirmação do cancelamento",
+    "contractCancelConfirmAction": "Confirmar cancelamento"
+  }
+}

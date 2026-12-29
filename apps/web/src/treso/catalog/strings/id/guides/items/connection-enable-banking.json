@@ -1,0 +1,39 @@
+{
+  "title": "Enable Banking (Koneksi Bank PSD2)",
+  "badge": "Mode pribadi gratis · Baca-saja",
+  "summary": "Hubungkan rekening bank Eropa Anda dalam Restricted Mode pribadi — Tresorium hanya membaca saldo dan riwayat, tanpa izin pembayaran sama sekali.",
+  "steps": {
+    "open_panel": {
+      "title": "Masuk ke Enable Banking Control Panel",
+      "body": "Buat aplikasi pribadi Restricted Mode gratis yang dirancang untuk menghubungkan rekening bank milik Anda sendiri."
+    },
+    "register_callback": {
+      "title": "Daftarkan Redirect URL di atas dan unduh kunci RSA",
+      "body": "Salin URL callback tetap yang ditampilkan di atas panduan ini, tambahkan ke daftar redirect URL yang diizinkan di Enable Banking, lalu buat dan unduh berkas kunci privat RSA (PEM)."
+    },
+    "save_credentials": {
+      "title": "Segel Application ID dan kunci PEM di brankas",
+      "body": "Tempel kedua nilai ke kartu Enable Banking di Tresorium, simpan ke brankas terenkripsi, lalu hubungkan bank Anda di layar Koneksi bank."
+    }
+  },
+  "copyBoxes": {
+    "enable_banking_callback": {
+      "label": "Redirect URL tetap"
+    }
+  },
+  "externalLinks": {
+    "signup": "Buka Enable Banking Control Panel"
+  },
+  "caveat": "Akses PSD2 bersifat ketat baca-saja dan memerlukan pembaruan izin bank secara berkala (biasanya setiap 90–180 hari). Di produksi, daftarkan domain HTTPS publik instans Tresorium Anda.",
+  "primaryCtaLabel": "Ke formulir Enable Banking",
+  "keywords": [
+    "enable banking",
+    "psd2",
+    "open banking",
+    "bank",
+    "callback",
+    "redirect",
+    "rsa",
+    "pem"
+  ]
+}

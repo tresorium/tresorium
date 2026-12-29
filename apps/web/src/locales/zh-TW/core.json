@@ -1,0 +1,1191 @@
+{
+  "brand": {
+    "name": "Tresorium",
+    "subtitle": "個人財務與財富作業系統"
+  },
+  "common": {
+    "cancel": "取消",
+    "close": "關閉",
+    "save": "儲存",
+    "saving": "儲存中…",
+    "retry": "重試",
+    "signOut": "登出",
+    "skipToContent": "跳至主要內容",
+    "navigation": "主要導覽",
+    "toggleMenu": "切換導覽選單",
+    "switchLanguage": "切換介面語言",
+    "optIn": "自願啟用",
+    "active": "啟用中",
+    "enabledCount": "已啟用 {{count}} 項",
+    "delete": "刪除",
+    "loading": "載入中…"
+  },
+  "nav": {
+    "dashboard": "儀表板",
+    "cashflow": "現金流與桑基圖",
+    "budgets": "預算",
+    "goals": "目標",
+    "investments": "投資",
+    "netWorth": "淨資產",
+    "crypto": "加密貨幣",
+    "metals": "貴金屬",
+    "property": "不動產與負債",
+    "retirement": "退休額度",
+    "bonds": "公債",
+    "taxReport": "稅務報表 (PIT-38)",
+    "capture": "收據與拍攝",
+    "archive": "單據歸檔與保固",
+    "subscriptions": "訂閱",
+    "methods": "卡片與付款方式",
+    "forecast": "財務預測",
+    "household": "家庭",
+    "settlements": "拆帳結算",
+    "transactions": "快速記帳",
+    "import": "匯入對帳單",
+    "banks": "銀行連線",
+    "accounts": "帳戶",
+    "rules": "分類與規則",
+    "export": "完整資料備份",
+    "onboarding": "工作區設定",
+    "assistant": "AI 助理與 MCP",
+    "suggestions": "AI 建議",
+    "aiSettings": "AI 與同意權",
+    "security": "安全與存取",
+    "workspacesSwitch": "切換與退出工作區",
+    "activeModulesTitle": "已啟用模組",
+    "groups": {
+      "daily": "日常",
+      "planning": "規劃",
+      "wealth": "財富",
+      "system": "系統"
+    },
+    "start": "首頁",
+    "transactionsShort": "交易",
+    "wealthHub": "資產",
+    "moreGroup": "更多",
+    "modeSimple": "簡潔模式",
+    "modeFull": "完整模式",
+    "modeSwitchLabel": "切換導覽模式",
+    "businessIncome": "收入",
+    "businessCosts": "成本與稅務",
+    "businessDocuments": "單據",
+    "businessAccountant": "給會計",
+    "connections": "連線與資料源",
+    "valuations": "批次估值"
+  },
+  "viewSwitcher": {
+    "label": "範圍檢視",
+    "mine": "我的",
+    "ours": "共同",
+    "all": "全部",
+    "hintMine": "僅顯示您個人的私人帳戶、交易、預算與報表",
+    "hintOurs": "僅顯示家庭共同帳戶、交易、預算與報表",
+    "hintAll": "所有您可見的資料：家庭共同紀錄與您個人的私人紀錄"
+  },
+  "appearance": {
+    "button": "外觀",
+    "title": "主題與外觀",
+    "description": "預覽並儲存您的視覺主題、色彩模式與導覽版面配置。",
+    "themeLabel": "視覺主題",
+    "modeLabel": "色彩模式",
+    "layoutLabel": "導覽版面",
+    "save": "儲存外觀設定",
+    "saving": "儲存中…",
+    "saveError": "無法儲存外觀偏好設定。",
+    "themes": {
+      "emerald": "翡翠新潮",
+      "cobalt": "鈷藍玻璃",
+      "swiss": "瑞士私人銀行",
+      "nordic": "北歐靜謐",
+      "terminal": "金融科技專業版",
+      "organic": "自然工藝"
+    },
+    "modes": {
+      "light": "淺色",
+      "dark": "深色",
+      "system": "跟隨系統"
+    },
+    "layouts": {
+      "sidebar": "側邊欄",
+      "top-nav": "頂部導覽列"
+    },
+    "motionLabel": "動畫",
+    "motion": {
+      "full": "完整",
+      "reduced": "精簡",
+      "off": "關閉"
+    }
+  },
+  "countries": {
+    "PL": "波蘭 (PL)",
+    "DE": "德國 (DE)",
+    "GB": "英國 (GB)",
+    "US": "美國 (US)",
+    "FR": "法國 (FR)",
+    "CZ": "捷克 (CZ)",
+    "CH": "瑞士 (CH)",
+    "NL": "荷蘭 (NL)",
+    "SE": "瑞典 (SE)",
+    "CA": "加拿大 (CA)"
+  },
+  "modules": {
+    "budgets": {
+      "title": "預算",
+      "description": "每月分類信封、支出上限與門檻警示。"
+    },
+    "goals": {
+      "title": "儲蓄目標",
+      "description": "緊急預備金與專屬儲蓄目標追蹤。"
+    },
+    "subscriptions_cards": {
+      "title": "訂閱與卡片",
+      "description": "週期性帳單、卡片到期追蹤與現金流預測。"
+    },
+    "receipts_invoices": {
+      "title": "收據與發票",
+      "description": "加密收據保存庫、保固提醒與 VAT 發票管理。"
+    },
+    "investments_net_worth": {
+      "title": "投資與淨資產",
+      "description": "投資組合、債券、貴金屬與合併淨資產總覽。"
+    },
+    "household": {
+      "title": "家庭與分帳",
+      "description": "共同預算與公平的伴侶拆帳結算。"
+    },
+    "country_packs": {
+      "title": "國家套件",
+      "description": "在地銀行解析器、官方匯率與稅務帳戶。"
+    },
+    "ai_assistant": {
+      "title": "AI 助理",
+      "description": "自願啟用的本機或自備金鑰 (BYOK) 財務副駕（預設關閉）。"
+    },
+    "data_health": {
+      "title": "資料健康度",
+      "description": "診斷遺漏分類、匯率缺口與帳本完整性。"
+    },
+    "inbox": {
+      "title": "財務收件匣",
+      "description": "入帳前先審核待處理項目與草稿。"
+    },
+    "projects": {
+      "title": "專案與活動",
+      "description": "針對裝潢、旅遊與特定專案的跨期預算。"
+    },
+    "personal_loans": {
+      "title": "私人借貸",
+      "description": "記錄與親友之間的私人借款與借據。"
+    },
+    "contracts": {
+      "title": "合約與續約",
+      "description": "合約期限、提前通知期與續約提醒。"
+    },
+    "asset_costs": {
+      "title": "資產持有成本",
+      "description": "不動產與車輛的總持有成本分析（需啟用「投資與淨資產」）。"
+    },
+    "personal_inflation": {
+      "title": "個人通膨",
+      "description": "將家庭實際支出通膨與官方 CPI 進行對照。"
+    },
+    "portfolio_planning": {
+      "title": "投資組合規劃",
+      "description": "目標配置、偏離檢查與資金投入再平衡（需啟用「投資與淨資產」）。"
+    },
+    "broker_sync": {
+      "title": "券商同步",
+      "description": "自願啟用的唯讀券商同步功能（需啟用「投資與淨資產」）。"
+    },
+    "emergency_vault": {
+      "title": "應急檔案",
+      "description": "需重新驗證身分的緊急應變檢核表與定期檢視提醒。"
+    },
+    "family_allowances": {
+      "title": "家庭零用錢",
+      "description": "子女零用錢與定期發放排程（需啟用「家庭與分帳」）。"
+    },
+    "business": {
+      "title": "商業營運",
+      "description": "僅限商業工作區使用的現金流與報稅準備工具。"
+    }
+  },
+  "offline": {
+    "badge": "離線模式",
+    "title": "您目前處於離線狀態",
+    "description": "離線時財務資料會保持隱藏，且絕不儲存於此裝置上。請重新連線網路以驗證您的工作階段並繼續使用。",
+    "privacyNote": "純線上工作區 · 本機零財務資料留存",
+    "retry": "重新連線",
+    "retrying": "正在檢查連線…"
+  },
+  "security": {
+    "patScopes": {
+      "legend": "權限範圍",
+      "readFinance": "唯讀財務資料（助理與 MCP）",
+      "readTransactions": "讀取交易",
+      "writeTransactions": "寫入交易",
+      "readAccounts": "讀取帳戶",
+      "writeAccounts": "寫入帳戶",
+      "readBudgets": "讀取預算",
+      "readReports": "讀取報表",
+      "readDocuments": "讀取單據",
+      "readReceipts": "讀取收據",
+      "writeReceipts": "寫入收據"
+    },
+    "never": "從未",
+    "copy": "複製",
+    "copyAll": "全部複製",
+    "copied": "已複製",
+    "header": {
+      "subtitle": "身分與安全控制",
+      "protectedBadge": "受保護登入"
+    },
+    "auth": {
+      "heroTitle": "為家庭財務提供私密且安心的保護。",
+      "heroDescription": "透過密碼、通行金鑰（Passkey）或兩步驟驗證登入。",
+      "bulletPasskey": "使用裝置通行金鑰快速、防釣魚登入",
+      "bulletTwoFactor": "選用驗證器 App（2FA）與一次性備援碼",
+      "bulletPrivacy": "嚴格的工作區隔離與加密憑證儲存",
+      "techArchitecture": "採用 Argon2id、WebAuthn、加密 TOTP 與 PostgreSQL RLS 保護。",
+      "backToSignIn": "返回登入",
+      "twoFactorTitle": "兩步驟驗證",
+      "twoFactorDescription": "輸入驗證器代碼或一次性備援碼以完成登入。",
+      "totpModeTab": "驗證器代碼",
+      "recoveryModeTab": "備援碼",
+      "totpCodeLabel": "6 位驗證碼",
+      "verifyTotpAction": "驗證代碼",
+      "recoveryCodeLabel": "一次性備援碼",
+      "verifyRecoveryAction": "驗證備援碼",
+      "signInTab": "登入",
+      "signUpTab": "建立帳戶",
+      "emailLabel": "電子郵件",
+      "emailPlaceholder": "you@example.com",
+      "passwordLabel": "密碼",
+      "passwordPlaceholder": "輸入密碼",
+      "signInPasswordAction": "使用密碼登入",
+      "orSeparator": "或",
+      "signInPasskeyAction": "使用通行金鑰登入",
+      "fullNameLabel": "姓名",
+      "fullNamePlaceholder": "陳怡君",
+      "newPasswordLabel": "密碼（至少 8 個字元）",
+      "newPasswordPlaceholder": "強密碼短語",
+      "createAccountAction": "建立帳戶",
+      "signInHeading": "登入 Tresorium",
+      "signUpHeading": "建立 Tresorium 帳戶",
+      "heroTitleSignUp": "30 秒開啟您的私人家庭財務金庫。",
+      "heroDescriptionSignUp": "使用強密碼建立帳戶。您可隨時於安全性設定中新增通行金鑰或雙重驗證。",
+      "authTabsLabel": "登入或建立帳戶",
+      "twoFactorTabsLabel": "兩步驟驗證方式",
+      "showPassword": "顯示密碼",
+      "hidePassword": "隱藏密碼",
+      "signingIn": "登入中…",
+      "signingInPasskey": "等待通行金鑰…",
+      "creatingAccount": "建立帳戶中…",
+      "verifyingCode": "驗證中…",
+      "validation": {
+        "emailRequired": "請輸入有效的電子郵件。",
+        "passwordRequired": "請輸入密碼。",
+        "nameRequired": "請輸入姓名。",
+        "passwordTooShort": "密碼至少需 8 個字元。",
+        "codeRequired": "請輸入驗證碼。",
+        "termsRequired": "請先同意服務條款再建立帳號。",
+        "turnstileRequired": "繼續前請先完成驗證檢查。",
+        "passwordMismatch": "兩次輸入的密碼不相符。"
+      },
+      "forgotPasswordLink": "忘記密碼？",
+      "termsAcceptPrefix": "我同意",
+      "termsLinkLabel": "服務條款",
+      "termsAndSeparator": "與",
+      "privacyLinkLabel": "隱私權政策",
+      "updatesOptInLabel": "透過電子郵件接收不定期產品更新（選填）",
+      "verification": {
+        "title": "請查看您的收件匣",
+        "description": "我們已將驗證連結寄送至 {{email}}。請在 24 小時內開啟連結以啟用帳號。",
+        "resendAction": "重新寄送驗證郵件",
+        "resending": "寄送中…",
+        "resentStatus": "已重新寄送驗證郵件，請查看收件匣。"
+      },
+      "forgot": {
+        "title": "重設密碼",
+        "description": "輸入您的帳號電子郵件，我們將寄送密碼重設連結。",
+        "submitAction": "寄送重設連結",
+        "submitting": "寄送中…",
+        "sentStatus": "若此電子郵件已註冊，我們已寄出密碼重設連結。"
+      },
+      "reset": {
+        "title": "設定新密碼",
+        "description": "請設定高強度新密碼。所有作用中工作階段將被登出。",
+        "newPasswordLabel": "新密碼（至少 8 個字元）",
+        "confirmPasswordLabel": "確認新密碼",
+        "submitAction": "更新密碼",
+        "submitting": "更新中…",
+        "successStatus": "密碼已更新，請使用新密碼登入。"
+      }
+    },
+    "session": {
+      "checking": "正在檢查工作階段…",
+      "authenticated": "已驗證",
+      "totpEnabled": "2FA 已啟用",
+      "totpOff": "2FA 未啟用",
+      "title": "安全與登入",
+      "signedInAs": "目前登入：{{email}}",
+      "accountIdDetails": "帳戶識別碼"
+    },
+    "reauth": {
+      "title": "確認密碼以變更安全設定",
+      "description": "敏感憑證變更需要重新驗證身分。",
+      "passwordPlaceholder": "目前密碼",
+      "passwordAria": "用於驗證的目前密碼",
+      "confirmAction": "確認身分"
+    },
+    "passkeys": {
+      "title": "通行金鑰",
+      "description": "使用 Face ID、Touch ID、Windows Hello 或安全金鑰快速登入。",
+      "label": "通行金鑰名稱",
+      "defaultDeviceName": "主要裝置",
+      "defaultName": "Tresorium 通行金鑰",
+      "placeholder": "裝置名稱（如 Laptop Touch ID）",
+      "registerAction": "新增通行金鑰",
+      "registeredCount": "已註冊通行金鑰（{{count}}）",
+      "empty": "尚未註冊通行金鑰。",
+      "synced": "已同步通行金鑰",
+      "deviceBound": "僅限此裝置",
+      "removeAction": "移除"
+    },
+    "totp": {
+      "title": "驗證器 App 與備援碼",
+      "description": "新增 6 位數驗證並妥善保存備援碼。",
+      "enablePasswordLabel": "確認目前密碼以啟用 2FA",
+      "enableAction": "啟用 2FA",
+      "setupKeyTitle": "設定金鑰",
+      "recoveryCodesSaveTitle": "一次性備援碼（請妥善保存）",
+      "confirmCodeLabel": "輸入驗證器 App 的 6 位代碼",
+      "confirmAction": "確認啟用 2FA",
+      "activeRecoveryCodes": "有效備援碼",
+      "managePasswordLabel": "確認目前密碼以變更 2FA",
+      "regenerateAction": "重新產生備援碼",
+      "disableAction": "關閉 2FA"
+    },
+    "sessions": {
+      "title": "活躍裝置與工作階段",
+      "description": "檢視已登入的瀏覽器並遠端登出裝置。",
+      "refreshAria": "重新整理活躍工作階段",
+      "refresh": "重新整理",
+      "activeCount": "活躍工作階段（{{count}}）",
+      "empty": "找不到活躍工作階段。",
+      "browserFallback": "瀏覽器工作階段",
+      "currentDevice": "此裝置",
+      "ipAndActive": "IP: {{ip}} · 活躍 {{activeAt}}",
+      "unknownIp": "未知",
+      "expiresAt": "到期 {{expiresAt}}",
+      "revokeAction": "登出裝置",
+      "technicalDetails": "Technical details"
+    },
+    "pat": {
+      "title": "個人存取權杖",
+      "description": "供腳本、備份或唯讀整合使用的受限權杖。",
+      "createdTitle": "請立即複製權杖 — 僅顯示一次",
+      "createdMeta": "{{name}} · 到期 {{expiresAt}}",
+      "dismissAria": "關閉權杖提示",
+      "nameLabel": "權杖名稱",
+      "namePlaceholder": "備份腳本 / 唯讀同步",
+      "expirationLabel": "有效期限",
+      "daysOption": "{{count}} 天",
+      "createAction": "建立存取權杖",
+      "activeCount": "有效權杖（{{count}}）",
+      "empty": "尚無有效存取權杖。",
+      "expiresAndUsed": "到期 {{expiresAt}} · 上次使用 {{lastUsedAt}}",
+      "revokeAction": "撤銷"
+    },
+    "status": {
+      "accountCreated": "帳戶已建立，個人工作區已就緒。",
+      "twoFactorRequired": "密碼已接受，請完成兩步驟驗證。",
+      "signedIn": "登入成功。",
+      "signedInPasskey": "已使用通行金鑰登入。",
+      "twoFactorVerified": "兩步驟驗證已完成。",
+      "signedInRecovery": "已使用一次性備援碼登入。",
+      "signedOut": "已登出。",
+      "reauthSuccess": "身分已確認。",
+      "passkeyRegistered": "已新增通行金鑰。",
+      "passkeyRemoved": "已移除通行金鑰。",
+      "totpPendingConfirm": "請儲存備援碼並輸入 6 位代碼以啟用 2FA。",
+      "totpEnabled": "兩步驟驗證已啟用。",
+      "recoveryRegenerated": "已產生新的備援碼。",
+      "totpDisabled": "兩步驟驗證已關閉。",
+      "currentSessionRevoked": "已登出目前裝置。",
+      "sessionRevoked": "已登出該裝置工作階段。",
+      "patCreated": "已建立權杖，請立即複製。",
+      "patRevoked": "已撤銷權杖。"
+    },
+    "errors": {
+      "signUpFailed": "無法建立帳戶。",
+      "invalidCredentials": "電子郵件或密碼無效。",
+      "signInFailed": "登入失敗。",
+      "passkeyFailed": "通行金鑰登入失敗。",
+      "invalidTotp": "驗證器代碼無效。",
+      "invalidRecovery": "備援碼無效或已使用。",
+      "signOutFailed": "登出失敗。",
+      "csrfUnavailable": "無法取得安全權杖，請重新整理頁面。",
+      "reauthFailed": "密碼驗證失敗。",
+      "passkeyRegisterFailed": "無法新增通行金鑰。",
+      "passkeyDeleteFailed": "無法移除通行金鑰。",
+      "totpInitFailed": "無法啟動 2FA 設定。",
+      "totpMissingUri": "無法產生 2FA 設定金鑰。",
+      "recoveryRegenFailed": "無法重新產生備援碼。",
+      "totpDisableFailed": "無法關閉 2FA。",
+      "sessionRevokeFailed": "無法登出裝置工作階段。",
+      "patScopeRequired": "請至少選擇一項權限範圍。",
+      "patCreateFailed": "無法建立存取權杖。",
+      "patRevokeFailed": "無法撤銷存取權杖。",
+      "emailNotVerified": "請先驗證您的電子郵件再登入。",
+      "registrationCapReached": "目前註冊名額已滿。",
+      "registrationClosed": "新帳號註冊目前已暫停。",
+      "turnstileFailed": "驗證失敗，請再試一次。",
+      "resendVerificationFailed": "無法重新寄送驗證郵件。",
+      "passwordResetRequestFailed": "無法寄送密碼重設郵件。",
+      "passwordResetFailed": "無法重設密碼，連結可能已過期。",
+      "invalidResetToken": "此密碼重設連結無效或已過期。"
+    },
+    "accountStatus": {
+      "title": "帳號與儲存狀態",
+      "statusActive": "使用中",
+      "statusExpiringSoon": "即將到期",
+      "statusExpired": "唯讀寬限期",
+      "statusSuspended": "已暫停",
+      "activeUntil": "有效至 {{date}}",
+      "expiredOn": "已於 {{date}} 到期",
+      "graceUntil": "唯讀存取至 {{date}}",
+      "exportAlwaysAvailable": "完整的可攜式 ZIP 匯出隨時可用。",
+      "exportZipAction": "下載 ZIP 匯出",
+      "storageLabel": "文件儲存空間",
+      "storageUsage": "{{used}} MB / {{limit}} MB",
+      "bannerExpiringSoon": "您的帳號存取將於 {{date}} 到期。完整 ZIP 匯出隨時可用。",
+      "bannerGrace": "目前為唯讀模式。您的資料在 {{date}} 前仍可檢視並匯出為 ZIP。",
+      "bannerGraceNoDate": "目前為唯讀模式。您的資料仍可檢視並匯出為 ZIP。",
+      "bannerSuspended": "工作區寫入已暫停。您仍可檢視記錄並下載完整 ZIP 匯出。",
+      "bannerManageLink": "帳號狀態"
+    },
+    "deleteAccount": {
+      "title": "刪除帳號",
+      "description": "永久移除您的帳號、擁有的工作區、私人資料與加密文件。",
+      "openAction": "刪除帳號",
+      "dialogTitle": "永久刪除您的帳號？",
+      "dialogDescription": "這會立即刪除您擁有的工作區、私人紀錄與儲存的文件。安全稽核紀錄將維持去識別化保存。",
+      "exportReminder": "刪除帳號前，請先下載完整的 ZIP 備份。",
+      "exportAction": "下載 ZIP 備份",
+      "activeWorkspaceExportNote": "此 ZIP 僅匯出目前作用中的工作區（{{workspace}}）。",
+      "otherWorkspacesNote": "刪除前請切換至其他工作區並分別匯出：{{workspaces}}。",
+      "personalWorkspaceFallback": "個人工作區",
+      "householdWorkspaceFallback": "家庭工作區",
+      "businessWorkspaceFallback": "企業工作區",
+      "passwordLabel": "請輸入目前密碼以繼續",
+      "passwordPlaceholder": "目前密碼",
+      "confirmAction": "刪除帳號",
+      "deleting": "刪除中…",
+      "errors": {
+        "ownershipTransferRequired": "刪除帳號前，請先轉移仍有其他活躍成員的共享家庭工作區所有權。",
+        "reauthRequired": "請輸入目前密碼以確認刪除帳號。",
+        "deleteFailed": "無法刪除您的帳號。"
+      }
+    },
+    "blikPreferences": {
+      "title": "用於結算提醒的 BLIK 手機號碼",
+      "description": "在個人借貸中手動撰寫結算提醒時可選附帶的手機號碼。",
+      "label": "你的 BLIK 手機號碼（選填）",
+      "placeholder": "+48 501 234 567",
+      "saveAction": "儲存 BLIK 號碼",
+      "clearAction": "清除",
+      "privacyNote": "僅儲存在你的私密使用者偏好設定中——不與其他成員共享，不儲存於對象資料中，並排除於財務匯出之外。",
+      "savedNotice": "已儲存 BLIK 手機號碼。",
+      "clearedNotice": "已移除 BLIK 手機號碼。",
+      "cardSecretError": "嚴禁輸入信用卡號、CVV 安全碼或 PIN。",
+      "invalidError": "請輸入 9 至 15 位數字，開頭可加「+」（例如 +48501234567）。",
+      "saveError": "無法儲存你的 BLIK 手機號碼，請再試一次。"
+    }
+  },
+  "onboarding": {
+    "badge": "30 秒快速設定",
+    "title": "設定您的 Tresorium 工作區",
+    "subtitle": "選擇您的語言、地區、模組與外觀。之後隨時都能調整，不會遺失任何資料。",
+    "languageLabel": "介面語言",
+    "languageEn": "English",
+    "languagePl": "Polski",
+    "regionSection": "地區與幣別",
+    "countryLabel": "國家／地區",
+    "countryPlaceholder": "選擇國家／地區",
+    "countryPackAvailable": "包含 {{pack}} 國家套件",
+    "timezoneLabel": "時區",
+    "timezonePlaceholder": "選擇時區",
+    "currencyLabel": "基準幣別",
+    "currencyPlaceholder": "選擇幣別",
+    "presetSection": "工作區完整度",
+    "presets": {
+      "simple": {
+        "title": "精簡",
+        "description": "預算功能，若適用則附帶在地國家套件。"
+      },
+      "standard": {
+        "title": "標準",
+        "description": "預算、目標、訂閱、卡片、收據與國家套件。"
+      },
+      "full": {
+        "title": "完整",
+        "description": "所有核心財務、財富與家庭模組（AI 仍維持自願啟用）。"
+      },
+      "custom": {
+        "title": "自訂選擇",
+        "description": "精準挑選您目前想啟用的模組。"
+      }
+    },
+    "customModulesTitle": "選擇啟用的模組",
+    "customModulesHint": "停用模組只會隱藏其工作區工具，絕不會刪除既有資料。",
+    "workspaceKinds": {
+      "personal": "個人",
+      "household": "家庭",
+      "business": "商業"
+    },
+    "moduleDependencies": {
+      "requires": "需要：{{modules}}",
+      "usedBy": "被以下模組相依：{{modules}}",
+      "workspaceKindOnly": "僅限{{kind}}工作區",
+      "disableConfirmTitle": "停用「{{module}}」及相依模組？",
+      "disableConfirmDescription": "關閉「{{module}}」將一併關閉以下相依模組：{{dependents}}。既有資料將會保留。",
+      "disableConfirmAction": "全部停用"
+    },
+    "appearanceSection": "視覺主題與版面",
+    "submit": "完成設定並開啟儀表板",
+    "submitting": "正在儲存工作區…",
+    "errorTitle": "無法儲存偏好設定",
+    "errorFallback": "請確認您的選項後再試一次。",
+    "stepIndicator": "Step {{current}} of {{total}}",
+    "nextStep": "Next",
+    "prevStep": "Back",
+    "finishQuick": "以預設值完成",
+    "steps": {
+      "language": "Language",
+      "region": "Country & currency",
+      "goals": "Your goals",
+      "appearance": "Appearance"
+    },
+    "tresoStep1": "Hi! I'm Treso. Pick the language that feels most natural to you.",
+    "tresoStep2": "選擇國家/地區與基礎貨幣，並確認您的時區。",
+    "tresoStep3": "What do you want to organize first? I'll enable only the tools you need.",
+    "tresoStep4": "Pick the mood of your financial studio — tap any theme to preview it live.",
+    "timezoneAutoSummary": "Auto-detected time zone: {{tz}}",
+    "timezoneChangeToggle": "Change time zone",
+    "goalsSectionTitle": "What would you like to track?",
+    "goalsSectionHint": "Pick any combination of goals or choose a preset below.",
+    "advancedPresetsToggle": "Presets & manual module switches",
+    "lifeGoals": {
+      "everyday": {
+        "title": "Everyday spending & budget",
+        "desc": "Monthly category limits and cashflow pulse."
+      },
+      "savings": {
+        "title": "Cushion & savings goals",
+        "desc": "Build an emergency fund or save for a milestone."
+      },
+      "bills": {
+        "title": "Bills, contracts & receipts",
+        "desc": "Reminders for subscriptions, warranties, and renewals."
+      },
+      "wealth": {
+        "title": "Wealth, investing & retirement",
+        "desc": "Portfolios, bonds, metals, property, and retirement limits."
+      },
+      "household": {
+        "title": "Shared household finances",
+        "desc": "Shared budgets and calm household settlements."
+      },
+      "local": {
+        "title": "Local country pack",
+        "desc": "Official FX rates, local bank parsers, and tax limits."
+      }
+    },
+    "revisitBadge": "工作區設定",
+    "revisitTitle": "編輯工作區設定",
+    "saveSettings": "儲存設定",
+    "allLanguagesLabel": "全部 22 種語言",
+    "showAllLanguages": "顯示全部 {{count}} 種語言",
+    "showPopularLanguages": "顯示常用語言",
+    "timezoneDeviceSummary": "從此裝置偵測：{{tz}}",
+    "timezoneCountrySummary": "依所選國家/地區建議：{{tz}}",
+    "timezoneSavedSummary": "已儲存時區：{{tz}}",
+    "timezoneManualSummary": "已選時區：{{tz}}",
+    "countryPackNames": {
+      "PL": "波蘭（NBP 匯率、PIT-38、IKE/IKZE）"
+    },
+    "previewSampleLabel": "範例金庫餘額",
+    "previewLiquidBadge": "現金與帳戶",
+    "previewGoalBadge": "緊急預備金",
+    "layoutDesktopHint": "側邊欄與頂部導覽版面適用於平板與桌機寬螢幕。"
+  },
+  "accounts": {
+    "title": "帳戶",
+    "subtitle": "以精確最小貨幣單位追蹤活存、儲蓄、現金、信用、支付帳戶與巢狀子帳戶餘額。",
+    "addAccount": "新增帳戶",
+    "showArchived": "顯示已封存",
+    "asOfDate": "截至 {{day}}",
+    "activeCount": "啟用中 {{count}} 個",
+    "summaryTitle": "依幣別統計總餘額",
+    "loadingTitle": "正在載入帳戶…",
+    "loadingDescription": "正在讀取可見的工作區帳戶與精確餘額。",
+    "errorTitle": "無法載入帳戶",
+    "errorDescription": "伺服器未回傳您的帳戶清單，請再試一次。",
+    "emptyTitle": "尚無帳戶",
+    "emptyDescription": "建立您的第一個活存、儲蓄、現金或支付帳戶並設定期初餘額，即可開始記錄帳本。",
+    "createFirst": "建立第一個帳戶",
+    "kinds": {
+      "checking": "活期存款",
+      "savings": "儲蓄帳戶",
+      "cash": "現金",
+      "credit": "信用帳戶",
+      "payment": "支付帳戶",
+      "subaccount": "子帳戶"
+    },
+    "scopes": {
+      "shared": "共同",
+      "private": "私人"
+    },
+    "archivedBadge": "已封存",
+    "openingInfo": "期初餘額 {{amount}}（{{day}}）",
+    "parentInfo": "{{parent}} 的子帳戶",
+    "edit": "編輯",
+    "archive": "封存",
+    "unarchive": "還原",
+    "archiveHistoryHint": "封存會將帳戶自啟用檢視中隱藏，同時完整保留其歷史帳本紀錄。",
+    "dialog": {
+      "createTitle": "建立帳戶",
+      "createDescription": "設定帳戶類型、幣別、範圍以及特定日期的期初餘額。",
+      "editTitle": "編輯帳戶",
+      "editDescription": "更新帳戶中繼資料或期初餘額。建立後範圍即固定不可變更。",
+      "nameLabel": "帳戶名稱",
+      "namePlaceholder": "例如：主要活存帳戶",
+      "kindLabel": "帳戶類型",
+      "currencyLabel": "幣別",
+      "scopeLabel": "範圍",
+      "scopeImmutableHint": "建立後無法變更範圍。",
+      "parentLabel": "父帳戶（選填）",
+      "parentNone": "無（頂層帳戶）",
+      "openingBalanceLabel": "期初餘額",
+      "openingBalanceHint": "請使用小數點格式（{{currency}} 支援 {{scale}} 位小數）。",
+      "openingDateLabel": "期初餘額日期",
+      "submitCreate": "建立帳戶",
+      "submitEdit": "儲存變更",
+      "submitting": "儲存中…",
+      "errors": {
+        "nameRequired": "請輸入帳戶名稱（1–120 個字元）。",
+        "invalidAmount": "請輸入有效的 {{currency}} 小數金額（最多 {{scale}} 位小數）。",
+        "overflow": "金額超出帳本支援的最大整數範圍。",
+        "dateRequired": "請選擇有效的期初餘額日期。",
+        "revisionConflict": "此帳戶已在其他地方被修改，請重新整理後再試。",
+        "currencyConflict": "此帳戶已有入帳交易，無法再變更幣別。",
+        "forbidden": "您的工作區角色無權修改帳戶。",
+        "generic": "無法儲存帳戶，請檢查欄位後再試。"
+      }
+    }
+  },
+  "quickEntry": {
+    "title": "快速記帳與帳本",
+    "subtitle": "數秒內以精確最小貨幣單位記錄收支、跨分類拆分金額，或在不遺失歷史的情況下作廢交易。",
+    "expense": "支出",
+    "income": "收入",
+    "amountLabel": "金額",
+    "amountPlaceholder": "0.00",
+    "accountLabel": "帳戶",
+    "dateLabel": "日期",
+    "categoryLabel": "分類",
+    "uncategorized": "未分類",
+    "addCategory": "新增分類",
+    "newCategoryPlaceholder": "分類名稱",
+    "createCategory": "新增",
+    "payeeLabel": "交易對象（選填）",
+    "payeePlaceholder": "例如：麵包店、超市",
+    "noteLabel": "備註（選填）",
+    "notePlaceholder": "簡短說明",
+    "taxDeductibleLabel": "可抵稅比例 (%)",
+    "costCenterLabel": "成本中心",
+    "submit": "儲存紀錄",
+    "submitting": "儲存中…",
+    "savedToast": "交易已記錄。",
+    "noAccountsTitle": "請先建立帳戶",
+    "noAccountsDescription": "請先新增至少一個啟用中的帳戶，才能開始記帳。",
+    "goToAccounts": "前往帳戶",
+    "loadingTitle": "正在載入帳本…",
+    "loadingDescription": "正在讀取啟用中的帳戶、分類與近期交易紀錄。",
+    "errorTitle": "無法載入帳本",
+    "errorDescription": "伺服器未回傳您的帳本資料，請再試一次。",
+    "listTitle": "近期交易",
+    "filteredTitle": "篩選後的交易",
+    "activeFiltersLabel": "目前套用的分析篩選條件",
+    "filterRangeBadge": "期間：[{{from}}, {{to}})",
+    "filterViewBadge": "檢視：{{view}}",
+    "filterCategoryBadge": "分類：{{category}}",
+    "filterUncategorizedBadge": "僅未分類",
+    "filterDirectionInflow": "僅流入 (+)",
+    "filterDirectionOutflow": "僅流出 (−)",
+    "clearFilters": "清除篩選",
+    "showVoided": "顯示已作廢",
+    "emptyTitle": "尚無交易紀錄",
+    "emptyDescription": "使用上方的快速表單記錄您的第一筆交易。",
+    "loadMore": "載入更多",
+    "loadingMore": "載入中…",
+    "splitButton": "拆分",
+    "tagsButton": "標籤",
+    "voidButton": "作廢",
+    "voidedBadge": "已作廢",
+    "splitBadge": "已拆分 ({{count}})",
+    "baseConverted": "基準幣別：{{amount}}",
+    "changeCategoryLabel": "變更分類",
+    "learnBanner": {
+      "titleCreate": "要為「{{match}}」建立自動規則嗎？",
+      "titleUpdate": "要更新「{{match}}」的規則嗎？",
+      "categoryArrow": "指派至 {{category}}",
+      "hitsSummary": "符合 {{total}} 筆交易（其中 {{uncategorized}} 筆未分類）。既有交易不會被覆寫。",
+      "saveButton": "儲存規則",
+      "updateButton": "更新規則",
+      "saving": "正在儲存規則…",
+      "savedToast": "規則已儲存，將套用於未來交易。",
+      "updatedToast": "既有規則已更新，將套用於未來交易。",
+      "unchangedToast": "此規則目前已啟用。",
+      "dismiss": "略過"
+    },
+    "tagsDialog": {
+      "title": "交易標籤",
+      "description": "為此交易所在範圍附加或移除標籤。",
+      "empty": "此範圍尚無標籤，請先至「分類與規則」建立標籤。",
+      "submit": "儲存標籤",
+      "submitting": "儲存中…"
+    },
+    "splitDialog": {
+      "title": "拆分交易",
+      "description": "將精確總額分配至各分類，零頭尾數依最大餘數法分配。",
+      "totalLabel": "目標金額",
+      "allocatedLabel": "已分配",
+      "remainingLabel": "剩餘",
+      "balanced": "已平衡",
+      "categoryLabel": "分類",
+      "toggleSign": "切換正負號",
+      "amountLabel": "金額",
+      "noteLabel": "備註",
+      "notePlaceholder": "選填備註",
+      "addRow": "新增拆分列",
+      "removeRow": "移除此列",
+      "submit": "儲存拆分",
+      "submitting": "儲存中…",
+      "privacyHiddenNotice": "隱私模式已開啟——拆分金額已隱藏，以避免洩露交易金額。",
+      "revealToEdit": "顯示金額以編輯拆分"
+    },
+    "errors": {
+      "accountRequired": "請選擇一個啟用中的帳戶。",
+      "amountRequired": "請輸入有效的非零 {{currency}} 金額（最多 {{scale}} 位小數）。",
+      "dateRequired": "請選擇有效的入帳日期。",
+      "categoryNameRequired": "請輸入分類名稱（1–80 個字元）。",
+      "splitPartsInvalid": "每一拆分列都需要指定分類與有效的小數金額。",
+      "splitSumMismatch": "各拆分列的總和必須與交易總額完全一致。",
+      "revisionConflict": "此交易已在其他地方被修改，請重新整理後再試。",
+      "voidedConflict": "已作廢的交易無法修改。",
+      "missingFx": "此日期尚無官方匯率資料。",
+      "overflow": "金額超出帳本支援的最大整數範圍。",
+      "forbidden": "您的工作區角色無權新增或修改交易。",
+      "generic": "無法儲存交易，請再試一次。",
+      "transferTargetRequired": "請在同一範圍內選擇不同的目標帳戶。"
+    },
+    "transfer": "轉帳",
+    "transferFromAccount": "轉出帳戶",
+    "transferToAccount": "轉入帳戶",
+    "transferNoTargetAccount": "在此範圍內新增第二個啟用帳戶即可記錄內部轉帳。",
+    "transferTargetAmountLabel": "入帳金額 ({{currency}})",
+    "transferDefaultTitle": "內部轉帳",
+    "saveExpense": "儲存支出",
+    "saveIncome": "儲存收入",
+    "saveTransfer": "儲存轉帳",
+    "addAccountAndReturn": "新增帳戶並返回記帳",
+    "filterQueryBadge": "搜尋：「{{query}}」",
+    "filterAccountBadge": "帳戶：{{account}}"
+  },
+  "dashboard": {
+    "greeting": "工作區總覽",
+    "loadingTitle": "正在載入工作區…",
+    "loadingDescription": "正在讀取您的偏好設定、主題與啟用模組。",
+    "errorTitle": "無法載入工作區偏好設定",
+    "errorDescription": "伺服器未回傳您的工作區設定，請嘗試重新整理。"
+  },
+  "cashflow": {
+    "loadingTitle": "正在載入現金流分析…",
+    "loadingDescription": "正在計算精確最小單位金流、分類階層與餘額。"
+  },
+  "import": {
+    "loadingTitle": "正在載入匯入精靈…",
+    "loadingDescription": "正在讀取啟用中的帳戶、已儲存的欄位對照範本與銀行解析器。"
+  },
+  "banks": {
+    "loadingTitle": "正在載入銀行連線…",
+    "loadingDescription": "正在讀取可見的銀行連線與 Enable Banking 設定狀態。"
+  },
+  "rules": {
+    "loadingTitle": "正在載入分類與規則…",
+    "loadingDescription": "正在讀取您的工作區分類、標籤與自動分類規則。"
+  },
+  "export": {
+    "loadingTitle": "正在載入匯出工具…",
+    "loadingDescription": "正在準備壓縮檔匯出控制項與 OpenAPI 3.0.3 中繼資料。"
+  },
+  "budgets": {
+    "loadingTitle": "正在載入預算…",
+    "loadingDescription": "正在計算分類支出、結轉餘額與啟用中的門檻警示。",
+    "disabledTitle": "預算模組已停用",
+    "disabledDescription": "請於「工作區設定」啟用「預算」模組以檢視及管理支出信封。停用時絕不會刪除歷史預算資料。",
+    "enableModuleAction": "開啟工作區設定"
+  },
+  "goals": {
+    "loadingTitle": "正在載入目標…",
+    "loadingDescription": "正在計算基準幣別進度、每月所需儲蓄與 3 個月進度預估完成時間。"
+  },
+  "subscriptions": {
+    "loadingTitle": "正在載入訂閱…",
+    "loadingDescription": "正在讀取目前範圍內的訂閱、偵測提案與警示。"
+  },
+  "methods": {
+    "loadingTitle": "正在載入付款方式…",
+    "loadingDescription": "正在讀取目前範圍內可見的卡片與付款方式。"
+  },
+  "forecast": {
+    "loadingTitle": "正在載入財務預測…",
+    "loadingDescription": "正在計算餘額走勢與變動支出基準線。"
+  },
+  "capture": {
+    "loadingTitle": "正在載入收據拍攝…",
+    "loadingDescription": "正在準備相機拍攝與上傳前暫存遮蔽工具。"
+  },
+  "receipt": {
+    "loadingTitle": "正在載入單據明細…",
+    "loadingDescription": "正在讀取中繼資料、排序後的交易建議、關聯項目與收據明細列。"
+  },
+  "archive": {
+    "loadingTitle": "正在載入單據歸檔…",
+    "loadingDescription": "正在查詢可見單據、全文檢索結果與保固提醒。"
+  },
+  "household": {
+    "loadingTitle": "正在載入工作區與成員…",
+    "loadingDescription": "正在讀取啟用中的工作區、家庭成員與待確認邀請。"
+  },
+  "settlements": {
+    "loadingTitle": "正在載入共同拆帳結算…",
+    "loadingDescription": "正在開啟此工作區的加密家庭結算快照。"
+  },
+  "aiSettings": {
+    "loadingTitle": "正在載入 AI 設定…",
+    "loadingDescription": "正在讀取您的私人自願同意狀態與供應商狀態。"
+  },
+  "suggestions": {
+    "loadingTitle": "正在載入 AI 草稿…",
+    "loadingDescription": "正在讀取待審核建議、同意狀態與可見分類。"
+  },
+  "assistant": {
+    "loadingTitle": "正在載入 AI 助理…",
+    "loadingDescription": "正在準備透明的 Agent Skills、待審核提案與唯讀 MCP 資訊。"
+  },
+  "portfolio": {
+    "loadingTitle": "正在載入投資組合",
+    "loadingDescription": "正在讀取券商帳戶、未平倉部位與交易帳本…"
+  },
+  "crypto": {
+    "loadingTitle": "正在載入加密貨幣持倉…",
+    "loadingDescription": "正在讀取僅觀察地址、手動部位與現貨估值。"
+  },
+  "metals": {
+    "loadingTitle": "正在載入貴金屬",
+    "loadingDescription": "正在準備精確重量估值與市場圖表。"
+  },
+  "property": {
+    "loadingTitle": "正在載入資產與貸款…",
+    "loadingDescription": "正在計算精確貸款餘額與清償模擬。"
+  },
+  "netWorth": {
+    "loadingTitle": "正在載入淨資產歷史",
+    "loadingDescription": "正在讀取已發布的每日估值紀錄。"
+  },
+  "retirement": {
+    "loadingTitle": "正在載入退休額度",
+    "loadingDescription": "正在評估稅務優惠帳戶額度與提撥紀錄。"
+  },
+  "bonds": {
+    "loadingTitle": "正在載入公債",
+    "loadingDescription": "正在評估持有期別與總體經濟定盤利率。"
+  },
+  "taxReport": {
+    "loadingTitle": "正在計算 PIT-38",
+    "loadingDesc": "正在彙總一般 FIFO 配對、海外股利與排除項目。"
+  },
+  "techNote": {
+    "legalSource": "法律依據與詳情",
+    "securityDetails": "安全技術詳情",
+    "details": "技術詳情"
+  },
+  "pickers": {
+    "transactionSearchPlaceholder": "搜尋交易…",
+    "transactionUntitled": "交易",
+    "transactionSelected": "已選交易",
+    "clearSelection": "清除選擇",
+    "noTransactionsFound": "找不到相符的交易",
+    "splitSelectLabel": "選擇分拆項目（選填）",
+    "splitSelectTransactionFirst": "請先選擇一筆交易",
+    "splitNoneAvailable": "整筆交易（無分拆）",
+    "splitWholeTransaction": "整筆交易（選填分拆）",
+    "splitCategoryFallback": "分拆",
+    "memberSearchPlaceholder": "選擇家庭成員…",
+    "householdMember": "家庭成員",
+    "noMembersFound": "找不到相符的成員",
+    "selectedCategory": "已選分類",
+    "unknownAccount": "帳戶",
+    "untitledDocument": "文件",
+    "untitledAsset": "資產",
+    "untitledSubscription": "訂閱",
+    "unknownParty": "借款"
+  },
+  "issues": {
+    "actions": {
+      "addSalary": "新增薪資",
+      "openSetup": "開啟設定",
+      "signIn": "登入"
+    },
+    "missingPayroll": {
+      "title": "計算 PPK 需要稅前月薪",
+      "explanation": "若參與 PPK 請輸入稅前月薪，否則可隱藏 PPK。"
+    },
+    "missingLimit": {
+      "title": "年度限額尚未公布",
+      "explanation": "此年度的官方標準限額尚未發布。"
+    },
+    "limitExceeded": {
+      "title": "已超過年度繳費限額",
+      "explanation": "已記錄的繳費超過法定年度上限。"
+    },
+    "moduleDisabled": {
+      "title": "此區塊已關閉",
+      "explanation": "您隨時可在工作區設定中重新開啟，不會遺失資料。"
+    },
+    "conflict": {
+      "title": "資料已在其他畫面更新",
+      "explanation": "儲存前請重新整理並檢視最新數值。"
+    },
+    "inconsistent": {
+      "title": "紀錄需要核對",
+      "explanation": "兩筆關聯紀錄尚未一致。"
+    },
+    "forbidden": {
+      "title": "目前角色無此權限",
+      "explanation": "您的角色僅具唯讀權限。"
+    },
+    "unauthorized": {
+      "title": "工作階段已過期",
+      "explanation": "請重新登入以繼續。"
+    },
+    "notFound": {
+      "title": "找不到此項目",
+      "explanation": "該紀錄可能已刪除或屬於其他範圍。"
+    },
+    "networkError": {
+      "title": "連線問題",
+      "explanation": "無法連線至伺服器，請檢查網路後重試。"
+    },
+    "validationError": {
+      "title": "請檢查輸入內容",
+      "explanation": "部分欄位不完整或超出允許範圍。"
+    },
+    "rateLimited": {
+      "title": "請求過於頻繁",
+      "explanation": "請稍候再試。"
+    },
+    "aiConsentRequired": {
+      "title": "AI 存取已關閉",
+      "explanation": "請先在 AI 設定中啟用此功能。"
+    },
+    "aiKeyRotationRequired": {
+      "title": "切換供應商需要新的 API 金鑰",
+      "explanation": "切換 AI 供應商時請輸入新的 API 金鑰。"
+    },
+    "aiCapabilityUnsupported": {
+      "title": "此 AI 設定檔不支援",
+      "explanation": "此供應商不支援原生 PDF 擷取，請改用 CSV/XLSX 匯入。"
+    },
+    "generic": {
+      "title": "需要您的留意",
+      "explanation": "暫時無法載入或處理此資料，請稍後重試。"
+    }
+  },
+  "wealthHub": {
+    "heroLabel": "資產總覽",
+    "heroDescription": "在清爽的畫面中掌握現金帳戶、投資組合、債券、退休額度與實體資產。",
+    "noBalancesYet": "新增第一個帳戶即可查看總資產。",
+    "manageAccounts": "管理帳戶",
+    "enableInvestmentsTitle": "追蹤投資、債券與退休額度",
+    "enableInvestmentsDescription": "隨時開啟「投資與淨資產」模組以管理投資組合、公債、加密資產、貴金屬與不動產。",
+    "enableInvestmentsAction": "啟用投資模組",
+    "tiles": {
+      "accountsDesc": "{{count}} 個使用中帳戶。",
+      "netWorthDesc": "每日淨資產走勢與組成。",
+      "investmentsDesc": "券商組合、持倉批次與股利。",
+      "bondsDesc": "政府公債與累計利息。",
+      "retirementDesc": "年度法定額度與提撥紀錄。",
+      "cryptoDesc": "觀察錢包與手動持倉。",
+      "metalsDesc": "實體黃金與白銀。",
+      "propertyDesc": "不動產、車輛與負債。",
+      "taxDesc": "年度資本利得稅務彙總。",
+      "valuationsDesc": "批次更新股票、ETF、加密資產與貴金屬價格。"
+    },
+    "updateValuations": "更新估值",
+    "dataConnections": "連線與資料源",
+    "heroCashOnlyLabel": "僅帳戶現金餘額 ({{currency}})",
+    "statusComplete": "截至 {{day}} 的完整估值",
+    "statusPartial": "部分估值 ({{day}}) — 缺少 {{count}} 項價格或匯率",
+    "statusCashOnlyNoSnapshot": "僅含 {{currency}} 現金 — 尚無淨資產快照",
+    "statusCashOnlyModuleOff": "僅含 {{currency}} 現金 — 啟用「投資與淨資產」模組以取得完整估值",
+    "statusNetWorthError": "淨資產估值暫不可用 — 僅顯示 {{currency}} 現金",
+    "statusForeignExcluded": "{{count}} 個外幣帳戶未計入本幣現金合計",
+    "tileNoValuation": "尚無估值",
+    "tilePartialBadge": "部分估值",
+    "day0Title": "您想從哪裡開始？",
+    "day0Subtitle": "新增首個帳戶、投資或不動產後，其餘資產總覽將自動補齊。",
+    "showAllTools": "顯示全部資產工具（{{count}}）",
+    "hideAllTools": "隱藏其他資產工具",
+    "toolsHeading": "財富與資產模組"
+  },
+  "cmdk": {
+    "button": "搜尋",
+    "title": "命令面板",
+    "description": "快速跳轉頁面、執行操作、搜尋交易或向 Treso 提問。",
+    "placeholder": "搜尋頁面、操作、帳戶或交易…",
+    "empty": "找不到符合項目。",
+    "footerHints": "↑↓ 選擇 · ↵ 開啟 · Esc 關閉",
+    "askTreso": "向 Treso 求助",
+    "askTresoWithQuery": "詢問 Treso：{{query}}",
+    "groups": {
+      "actions": "快捷操作",
+      "destinations": "前往",
+      "transactions": "交易"
+    },
+    "actions": {
+      "addExpense": "記一筆支出",
+      "addIncome": "記一筆收入",
+      "importStatement": "匯入對帳單",
+      "scanReceipt": "掃描收據",
+      "toggleThemeMode": "切換淺色 / 深色模式",
+      "toggleNavMode": "切換簡潔 / 完整導覽",
+      "togglePrivacy": "隱藏金額（隱私模式）",
+      "showAmounts": "顯示金額"
+    },
+    "txSearching": "搜尋交易中…",
+    "txSearchError": "目前無法搜尋交易，請檢查連線後重試。",
+    "txSearchEmpty": "找不到符合「{{query}}」的交易。"
+  },
+  "mobileDock": {
+    "quickAdd": "記帳",
+    "sheetTitle": "新增至金庫",
+    "sheetDescription": "記錄收支、掃描收據或匯入銀行對帳單。",
+    "expense": "支出",
+    "income": "收入",
+    "receipt": "收據",
+    "import": "匯入",
+    "transfer": "內部轉帳"
+  },
+  "treso": {
+    "drawerTitle": "Treso",
+    "modeABadge": "本地模式（無 AI）",
+    "modeASubtitle": "Local contextual guide — zero external data sent",
+    "privacyActiveSubtitle": "Privacy Mode — amounts hidden",
+    "openLabel": "Open Treso guide",
+    "openHint": "Guide · ⌘J",
+    "mutedRestore": "Show Treso",
+    "searchPlaceholder": "Search tips (e.g. PPK, CSV, shortcuts)…",
+    "privacyHide": "隱藏金額",
+    "privacyShow": "顯示金額",
+    "privacyToggle": "Toggle amount privacy mask",
+    "dismissTip": "Dismiss tip",
+    "restoreTips": "Restore tips",
+    "noTipsTitle": "No matching tips",
+    "noTipsDescription": "Try another keyword or restore dismissed tips.",
+    "upgradeTitle": "Want to chat with Treso about your numbers?",
+    "upgradeDescription": "Right now I run 100% locally. You can optionally connect your own key (Claude, ChatGPT, Gemini, OpenRouter) or local Ollama with explicit per-purpose consent.",
+    "upgradeCta": "Configure optional AI",
+    "zeroAiFooter": "本地模式（無 AI）",
+    "muteCta": "靜音 Treso",
+    "unmuteCta": "Unmute Treso",
+    "snapHalf": "Half height",
+    "snapFull": "Full height",
+    "privacyAmountHidden": "金額已隱藏",
+    "openHintShortcut": "指南 · {{shortcut}}",
+    "footerHint": "每項變更僅在您確認後才會儲存",
+    "pendingReviewBadge": "待審核 ({{count}})",
+    "pendingReviewTitle": "等待您確認的項目",
+    "pendingProposalsLabel": "操作與規則 (Treso)",
+    "pendingProposalsHint": "交易、預算、目標與規則",
+    "pendingDraftsLabel": "文件與 AI 建議",
+    "pendingDraftsHint": "收據 OCR、分類建議與 PDF 預覽",
+    "searchPlaceholderGlobal": "搜尋提示（例如 CSV、預算、快捷鍵）…",
+    "footerHintMobile": "僅於確認後儲存",
+    "pendingReviewSplitBoth": "操作 ({{ops}}) · 單據與建議 ({{drafts}})",
+    "pendingReviewSplitOps": "操作 ({{count}})",
+    "pendingReviewSplitDrafts": "單據與建議 ({{count}})"
+  },
+  "confirm": {
+    "deleting": "刪除中…",
+    "archiving": "封存中…",
+    "revoking": "撤銷中…",
+    "processing": "處理中…",
+    "budgetDeleteTitle": "刪除預算「{{name}}」？",
+    "budgetDeleteDesc": "將永久移除此預算與其警示，您的交易紀錄不會被刪除。",
+    "budgetArchiveInstead": "改為封存",
+    "ruleDeleteTitle": "刪除分類規則？",
+    "ruleDeleteDesc": "未來交易將不再由「{{name}}」自動分類。",
+    "ruleDisableInstead": "改為停用",
+    "tagDeleteTitle": "刪除標籤「{{name}}」？",
+    "tagDeleteDesc": "將移除該標籤並從交易解除關聯，交易本身會保留。",
+    "txVoidTitle": "作廢此筆交易？",
+    "txVoidDesc": "{{label}}（{{amount}}）將不計入餘額與報表，但仍留存於稽核紀錄。",
+    "txVoidAction": "作廢交易",
+    "accountArchiveTitle": "封存帳戶「{{name}}」？",
+    "accountArchiveDesc": "封存帳戶將不顯示於活躍總額，但保留完整歷史且隨時可還原。",
+    "accountArchiveAction": "封存帳戶",
+    "inboxRejectTitle": "拒絕此收件項目？",
+    "inboxRejectDesc": "「{{label}}」將標記為已拒絕且不會入帳。",
+    "inboxRejectAction": "拒絕項目",
+    "projectPartDetachTitle": "從專案解除交易關聯？",
+    "projectPartDetachDesc": "「{{label}}」將自專案移除，原交易在帳本中保持不變。",
+    "projectPartDeleteTitle": "刪除專案計畫項目？",
+    "projectPartDeleteDesc": "「{{label}}」將自計畫成本永久刪除。",
+    "projectPartDetachAction": "從專案解除關聯",
+    "retirementDeleteTitle": "刪除退休提撥紀錄？",
+    "retirementDeleteDesc": "移除 {{day}} 的 {{amount}} 提撥？年度額度將立即重算。",
+    "retirementDeleteAria": "刪除 {{day}} 的提撥紀錄",
+    "energyDeleteTitle": "刪除加油/充電紀錄？",
+    "energyDeleteDesc": "移除 {{day}} 的紀錄（{{amount}}）？能耗統計將立即重算。",
+    "energyDeleteAria": "刪除 {{day}} 的能源紀錄",
+    "securitySessionRevokeTitle": "登出此裝置？",
+    "securitySessionRevokeDesc": "遠端工作階段（{{device}}）將立即登出。",
+    "securityCurrentSessionRevokeTitle": "登出目前裝置？",
+    "securityCurrentSessionRevokeDesc": "您將撤銷此瀏覽器目前的工作階段並返回登入頁。",
+    "securityPatRevokeTitle": "撤銷存取權杖「{{name}}」？",
+    "securityPatRevokeDesc": "使用此權杖的腳本或 MCP 整合將立即失去存取權。",
+    "securityInboxPatRevokeTitle": "撤銷收件匣權杖「{{name}}」？",
+    "securityInboxPatRevokeDesc": "使用此權杖的轉寄將停止送達項目。",
+    "securityPasskeyRemoveTitle": "移除通行金鑰「{{name}}」？",
+    "securityPasskeyRemoveDesc": "移除後需重新註冊才能使用此金鑰登入。",
+    "securityTotpDisableTitle": "關閉雙重驗證（2FA）？",
+    "securityTotpDisableDesc": "您的帳戶將僅依賴密碼或通行金鑰，不再需要 6 位驗證碼。",
+    "methodArchiveTitle": "封存付款方式「{{name}}」？",
+    "methodArchiveDesc": "到期提醒將停止，歷史交易會保留。",
+    "methodArchiveLinkedWarning": "有 {{count}} 筆活躍訂閱使用此方式——請記得更新付款設定。",
+    "methodArchiveViewSubs": "檢視訂閱",
+    "methodArchiveAction": "封存方式",
+    "contractNoticeTitle": "標記解約通知已寄出？",
+    "contractNoticeDesc": "請確認寄出「{{name}}」解約通知的實際日期。",
+    "contractNoticeDateLabel": "通知寄出日期",
+    "contractNoticeAction": "記錄已寄出",
+    "contractCancelConfirmTitle": "確認合約已取消？",
+    "contractCancelConfirmDesc": "請確認「{{name}}」的取消確認日期。",
+    "contractCancelConfirmDateLabel": "取消確認日期",
+    "contractCancelConfirmAction": "確認取消"
+  }
+}

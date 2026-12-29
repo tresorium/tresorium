@@ -1,0 +1,410 @@
+{
+  "wealth-overview-exclusive": {
+    "title": "Centrum majątku — jak połączyć wyceny i podsumowanie",
+    "body": "Ekran Majątek zbiera inwestycje, obligacje, metale, krypto i nieruchomości w jednym miejscu. Odśwież darmowe kursy walut i złota w Wycenach, aby wszystkie klasy aktywów przeliczały się spójnie na walutę bazową przestrzeni.",
+    "actionLabel": "Otwórz Wyceny i kursy",
+    "keywords": [
+      "majątek",
+      "centrum majątku",
+      "wyceny",
+      "kursy",
+      "waluta bazowa",
+      "klasy aktywów"
+    ]
+  },
+  "ret-ppk-calm": {
+    "title": "Jak działa limit PPK?",
+    "body": "PPK zależy procentowo od Twojego miesięcznego wynagrodzenia brutto (do 4% pracownik + do 4% pracodawca). Jeśli nie korzystasz z PPK, kliknij „Ukryj” na karcie — nic nie stracisz.",
+    "actionLabel": "Przejdź do limitów",
+    "keywords": [
+      "ppk",
+      "pensja",
+      "wynagrodzenie",
+      "brutto",
+      "limit"
+    ]
+  },
+  "ret-wrappers-guide": {
+    "title": "IKE, IKZE, PPK, PPE i OIPE — czym się różnią?",
+    "body": "IKE i OIPE dają zwolnienie z podatku Belki na emeryturze (limit 3× przec. wynagr.). IKZE daje ulgę w PIT już teraz (1,2× etat lub 1,8× JDG). Zaznacz u góry tylko konta, które faktycznie posiadasz.",
+    "keywords": [
+      "ike",
+      "ikze",
+      "ppk",
+      "ppe",
+      "oipe",
+      "emerytura",
+      "belka",
+      "pit"
+    ]
+  },
+  "wealth-hub-guide": {
+    "title": "Cały majątek w jednym hubie",
+    "body": "Hub Majątek łączy konta bieżące, akcje/ETF, obligacje skarbowe, metale, krypto i nieruchomości w jednej wycenie. Moduły inwestycyjne możesz włączyć w każdej chwili w Konfiguracji.",
+    "actionLabel": "Zarządzaj kontami",
+    "keywords": [
+      "majątek",
+      "inwestycje",
+      "obligacje",
+      "złoto",
+      "nieruchomości"
+    ]
+  },
+  "valuations-batch-guide": {
+    "title": "Aktualizuj wszystkie wyceny bez klucza API",
+    "body": "Na ekranie Wyceny zbiorcze wpiszesz bieżące ceny akcji, ETF-ów, krypto i metali za jednym razem — pozycje prywatne i wspólne pozostają oddzielone, skoki powyżej 50% wymagają potwierdzenia, a zapis natychmiast przelicza historię majątku netto.",
+    "actionLabel": "Otwórz Wyceny zbiorcze",
+    "keywords": [
+      "wyceny",
+      "ceny",
+      "ręczne",
+      "zbiorcze",
+      "etf",
+      "akcje",
+      "krypto",
+      "metale",
+      "csv",
+      "majątek netto"
+    ]
+  },
+  "valuations-missing-prices": {
+    "title": "Część pozycji nie ma jeszcze wyceny",
+    "body": "Przynajmniej jedna pozycja nie ma jeszcze ceny rynkowej. Otwórz Wyceny zbiorcze, aby wpisać aktualne kursy albo odświeżyć darmowe źródła — majątek netto przeliczy się od razu.",
+    "actionLabel": "Otwórz Wyceny zbiorcze",
+    "keywords": [
+      "wyceny",
+      "brak",
+      "cena",
+      "majątek netto",
+      "zbiorcze"
+    ]
+  },
+  "valuations-stale-prices": {
+    "title": "Odśwież nieaktualne wyceny rynkowe",
+    "body": "Część kursów ma starszą datę niż próg świeżości. Użyj darmowego odświeżania NBP/ECB, złota i obligacji albo wpisz bieżące ceny w Wycenach zbiorczych.",
+    "actionLabel": "Otwórz Połączenia i dane",
+    "keywords": [
+      "nieaktualne",
+      "kursy",
+      "odśwież",
+      "nbp",
+      "ecb",
+      "wyceny"
+    ]
+  },
+  "tax-pit38-guide": {
+    "title": "Jak powstaje roboczy raport PIT-38?",
+    "body": "Tresorium paruje zamknięte transakcje metodą FIFO z oficjalnymi kursami NBP z dnia D-1. Zawsze sprawdź kompletność i ewentualne braki kursów przed złożeniem zeznania.",
+    "actionLabel": "Przewodnik PIT-38",
+    "keywords": [
+      "pit38",
+      "pit-38",
+      "podatek",
+      "fifo",
+      "dywidendy",
+      "nbp"
+    ]
+  },
+  "tax-oki-guide": {
+    "title": "Jak działa roczne podsumowanie OKI?",
+    "body": "Wyliczenia OKI działają wyłącznie w zakresie prywatnym i pilnują luk wycen, prowizorycznego mianownika oraz uzgodnień ze sprawozdaniami bez mieszania danych wspólnych.",
+    "actionLabel": "Przewodnik OKI (5 statusów)",
+    "keywords": [
+      "oki",
+      "podatek",
+      "roczne",
+      "symulacja",
+      "uzgodnienie"
+    ]
+  },
+  "investments-holdings-guide": {
+    "title": "Otwarte pozycje i kody giełdowe MIC",
+    "body": "Sprawdź, czy każda akcja i ETF ma przypisany poprawny kod MIC oraz walutę notowania — przyspieszy to wyceny zbiorcze i zapobiegnie błędom w kursach.",
+    "actionLabel": "Otwórz Wyceny zbiorcze",
+    "keywords": [
+      "pozycje",
+      "inwestycje",
+      "portfel",
+      "mic",
+      "etf",
+      "akcje"
+    ]
+  },
+  "investments-trades-fifo": {
+    "title": "Transakcje portfelowe zasilają partie FIFO",
+    "body": "Kompletna historia kupna, sprzedaży i prowizji pozwala Tresorium wyliczyć dokładny koszt nabycia (FIFO) w walucie transakcji i w walucie bazowej.",
+    "actionLabel": "Przejdź do księgi portfela",
+    "keywords": [
+      "transakcje",
+      "fifo",
+      "partie",
+      "koszt nabycia",
+      "prowizje"
+    ]
+  },
+  "investments-dividends-wht": {
+    "title": "Rejestruj dywidendy brutto razem z podatkiem WHT",
+    "body": "Przy dywidendach zagranicznych wpisuj zarówno kwotę brutto, jak i podatek pobrany u źródła (WHT) — ułatwi to spójne zestawienie dochodów kapitałowych.",
+    "actionLabel": "Przejdź do księgi portfela",
+    "keywords": [
+      "dywidendy",
+      "wht",
+      "podatek u źródła",
+      "brutto",
+      "netto"
+    ]
+  },
+  "investments-planning-rebalance": {
+    "title": "Plan alokacji bez przymusu sprzedaży",
+    "body": "Ustaw docelowe wagi klas aktywów i sprawdzaj, jak skierować kolejne dopłaty, aby wracać do docelowego portfela bez generowania zbędnego podatku.",
+    "keywords": [
+      "alokacja",
+      "rebalancing",
+      "planowanie",
+      "portfel",
+      "wagi"
+    ]
+  },
+  "investments-broker-file-only": {
+    "title": "Import z brokera wyłącznie z plików — bez kluczy API",
+    "body": "Wgrywaj raporty CSV/XLSX pobrane z panelu brokera. Tresorium świadomie nigdy nie prosi o hasła ani klucze API do rachunków maklerskich.",
+    "actionLabel": "Przewodnik importu od brokera",
+    "keywords": [
+      "broker",
+      "import",
+      "plik",
+      "csv",
+      "xlsx",
+      "ibkr",
+      "xtb",
+      "bez kluczy"
+    ]
+  },
+  "investments-fx-missing-help": {
+    "title": "Brakuje kursów walut dla części pozycji",
+    "body": "Odśwież darmowe kursy NBP/ECB albo wpisz brakujące wyceny, aby portfel w walucie bazowej był policzony bez luk.",
+    "actionLabel": "Otwórz Wyceny zbiorcze",
+    "keywords": [
+      "kursy",
+      "waluty",
+      "fx",
+      "nbp",
+      "inwestycje"
+    ]
+  },
+  "tax-pit38-rules-mismatch": {
+    "title": "Uwaga: rok raportu różni się od zestawu reguł PIT-38",
+    "body": "Traktuj to zestawienie wyłącznie jako orientacyjny szkic roboczy i zweryfikuj aktualne stawki oraz formularz przed złożeniem zeznania.",
+    "actionLabel": "Przewodnik PIT-38 krok po kroku",
+    "keywords": [
+      "pit-38",
+      "reguły",
+      "ostrzeżenie",
+      "roboczy",
+      "podatek"
+    ]
+  },
+  "tax-oki-provisional-help": {
+    "title": "Mianownik OKI jest jeszcze prowizoryczny",
+    "body": "Dopóki rok podatkowy lub oficjalne wskaźniki nie zostaną zamknięte, kwota OKI ma charakter szacunkowy i może ulec zmianie.",
+    "actionLabel": "Znaczenie 5 statusów OKI",
+    "keywords": [
+      "oki",
+      "prowizoryczny",
+      "mianownik",
+      "status",
+      "podatek"
+    ]
+  },
+  "net-worth-overview-twr": {
+    "title": "Dzienna historia majątku netto oraz stopy zwrotu TWR i XIRR",
+    "body": "Dzienne wyceny łączą gotówkę, portfel maklerski, obligacje, metale, krypto i nieruchomości pomniejszone o kredyty. TWR mierzy wynik samego portfela niezależnie od wpłat, a XIRR Twój realny zwrot ważony gotówką.",
+    "keywords": [
+      "wartość netto",
+      "majątek",
+      "twr",
+      "xirr",
+      "historia"
+    ]
+  },
+  "net-worth-fire-tab": {
+    "title": "Symulator niezależności finansowej (FIRE)",
+    "body": "Zasymuluj kapitał docelowy, stopę wypłat, konta emerytalne i pomost płynności potrzebny przed wiekiem emerytalnym — wszystko liczone deterministycznie w walucie bazowej.",
+    "keywords": [
+      "fire",
+      "niezależność finansowa",
+      "pomost",
+      "emerytura",
+      "wypłata"
+    ]
+  },
+  "net-worth-diagnostics-tab": {
+    "title": "Uzupełnianie luk w historii wycen",
+    "body": "Diagnostyka wskazuje dokładne dni z brakującymi kursami walut, notowaniami lub saldami otwarcia. Uzupełnij wyceny i uruchom przeliczenie, aby historia była w 100% kompletna.",
+    "actionLabel": "Otwórz Kondycję danych",
+    "keywords": [
+      "wartość netto",
+      "diagnostyka",
+      "luki",
+      "przeliczenie"
+    ]
+  },
+  "net-worth-incomplete-signal": {
+    "title": "Część dni w historii majątku ma brakujące wyceny",
+    "body": "Przejdź do zakładki Diagnostyka albo Wycen zbiorczych, aby uzupełnić brakujące kursy i ceny historyczne.",
+    "actionLabel": "Otwórz Wyceny zbiorcze",
+    "keywords": [
+      "wartość netto",
+      "niekompletna",
+      "wyceny",
+      "luki"
+    ]
+  },
+  "bonds-polish-treasury-guide": {
+    "title": "Polskie obligacje skarbowe i symulator wcześniejszego wykupu",
+    "body": "Śledź serie OTS, ROR, DOR, TOS, COI, EDO, ROS i ROD z dokładną indeksacją inflacją/stopą NBP i podatkiem Belki. Symulator porównuje wykup w terminie z wcześniejszym wykupem po opłacie.",
+    "keywords": [
+      "obligacje",
+      "edo",
+      "coi",
+      "tos",
+      "skarbowe",
+      "wykup",
+      "belka"
+    ]
+  },
+  "bonds-maturing-signal": {
+    "title": "Seria obligacji zapada w ciągu 90 dni",
+    "body": "Sprawdź, czy chcesz przeznaczyć środki na zamianę na nową emisję z niższą ceną zamiany, czy wypłacić je na konto.",
+    "keywords": [
+      "obligacje",
+      "zapadalność",
+      "zamiana",
+      "wykup"
+    ]
+  },
+  "crypto-public-addresses-only": {
+    "title": "Wyłącznie publiczne adresy (watch-only) i import CSV z giełd",
+    "body": "Śledź salda on-chain po publicznym adresie albo importuj historię CSV z giełd. Frazy seed, klucze prywatne i sekrety API giełd są bezwzględnie zakazane i blokowane.",
+    "actionLabel": "Przewodnik CoinGecko",
+    "keywords": [
+      "krypto",
+      "portfel",
+      "adres publiczny",
+      "csv",
+      "coingecko"
+    ]
+  },
+  "crypto-reconciliation-signal": {
+    "title": "Uzgodnij rozbieżność salda krypto",
+    "body": "Saldo obserwowane na blockchainie różni się od ręcznych wpisów lub CSV. Wskaż jawnie źródło prawdy albo dopisz brakujący transfer lub prowizję sieciową.",
+    "keywords": [
+      "krypto",
+      "uzgodnienie",
+      "rozbieżność",
+      "saldo"
+    ]
+  },
+  "metals-purity-spread-nbp": {
+    "title": "Metale szlachetne: czysta masa, spread skupu i złoto NBP",
+    "body": "Zapisuj monety i sztabki z wagą brutto, próbą (np. 999,9‰) i spreadem dilera. Dzienna cena złota NBP działa darmowo bez klucza API, a MetalpriceAPI możesz dodać opcjonalnie dla srebra, platyny i palladu.",
+    "actionLabel": "Przewodnik MetalpriceAPI",
+    "keywords": [
+      "metale",
+      "złoto",
+      "srebro",
+      "nbp",
+      "próba",
+      "spread",
+      "uncja"
+    ]
+  },
+  "metals-no-lots-signal": {
+    "title": "Dodaj pierwszą monetę lub sztabkę",
+    "body": "Podaj masę w gramach lub uncjach trojańskich, próbę i cenę zakupu, aby widzieć wycenę spot oraz realną wartość skupu po spreadzie.",
+    "keywords": [
+      "metale",
+      "moneta",
+      "sztabka",
+      "złoto"
+    ]
+  },
+  "property-equity-loans": {
+    "title": "Nieruchomości, pojazdy, wyceny i kapitał własny",
+    "body": "Śledź wyceny rynkowe nieruchomości i pojazdów wraz z powiązanymi kredytami, aby znać swój realny kapitał własny (equity). Rozwiń dowolną kartę składnika, aby sprawdzić koszty, TCO lub wynik wynajmu.",
+    "keywords": [
+      "nieruchomości",
+      "pojazdy",
+      "equity",
+      "wycena",
+      "kredyty"
+    ]
+  },
+  "property-loan-actual-vs-forecast": {
+    "title": "Rzeczywiste raty w księdze a symulacja harmonogramu nadpłat",
+    "body": "Zakładka Rzeczywiste pokazuje zapłacone już raty, a Prognoza symuluje oszczędność odsetek przy nadpłatach i porównuje strategie lawiny oraz kuli śnieżnej.",
+    "keywords": [
+      "kredyt",
+      "hipoteka",
+      "rzeczywiste",
+      "prognoza",
+      "nadpłata",
+      "lawina"
+    ]
+  },
+  "property-vehicle-tco-tab": {
+    "title": "Całkowity koszt pojazdu (TCO) i dziennik paliwa / ładowań",
+    "body": "TCO rozdziela wypływ gotówki, eksploatację, koszt finansowania i utratę wartości na ekonomiczne TCO oraz koszt za kilometr. Wpisuj przebieg i tankowania lub ładowania EV, aby zwiększyć dokładność.",
+    "keywords": [
+      "pojazd",
+      "samochód",
+      "tco",
+      "paliwo",
+      "ev",
+      "przebieg",
+      "kilometr"
+    ]
+  },
+  "property-rental-tab": {
+    "title": "Opłacalność wynajmu: NOI, cashflow, ROI i XIRR",
+    "body": "Analiza wynajmu oddziela dochód operacyjny netto (NOI), finansowanie, nakłady remontowe, podatki i zmianę wartości nieruchomości, pokazując realny zwrot z gotówki.",
+    "keywords": [
+      "wynajem",
+      "noi",
+      "roi",
+      "cashflow",
+      "nieruchomość",
+      "rentowność"
+    ]
+  },
+  "retirement-neutral-overview": {
+    "title": "Planowanie emerytalne i pakiety krajowe",
+    "body": "Automatyczne limity ulg emerytalnych aktywują się dla obsługiwanych pakietów krajowych przestrzeni. Poza nimi możesz nadal śledzić cele długoterminowe, portfele inwestycyjne i historię majątku netto.",
+    "keywords": [
+      "emerytura",
+      "pakiet krajowy",
+      "oszczędności",
+      "długoterminowe"
+    ]
+  },
+  "bonds-neutral-overview": {
+    "title": "Ewidencja obligacji i instrumentów stałodochodowych",
+    "body": "Dedykowany katalog obligacji detalicznych aktywuje się dla obsługiwanych pakietów krajowych. W pozostałych krajach możesz prowadzić obligacje i fundusze dłużne w module Inwestycje i Wyceny.",
+    "keywords": [
+      "obligacje",
+      "stały dochód",
+      "pakiet krajowy",
+      "wyceny"
+    ]
+  },
+  "tax-report-neutral-overview": {
+    "title": "Zestawienia podatkowe zależą od kraju przestrzeni",
+    "body": "Krajowe arkusze podatkowe włączają się wyłącznie wtedy, gdy kraj Twojej przestrzeni roboczej ma aktywny pakiet krajowy. Niezależnie od kraju możesz eksportować historię transakcji i księgę portfela.",
+    "keywords": [
+      "podatek",
+      "pakiet krajowy",
+      "eksport",
+      "portfel"
+    ]
+  }
+}

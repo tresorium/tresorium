@@ -1,0 +1,39 @@
+{
+  "title": "Enable Banking (Open Banking PSD2)",
+  "badge": "Free personal mode · Read-only",
+  "summary": "Connect your European bank accounts in personal Restricted Mode — Tresorium reads balances and history only, with zero payment permissions.",
+  "steps": {
+    "open_panel": {
+      "title": "Sign in to Enable Banking Control Panel",
+      "body": "Create a free personal Restricted Mode application designed for connecting your own bank accounts."
+    },
+    "register_callback": {
+      "title": "Whitelist the Redirect URL above and download RSA key",
+      "body": "Copy the fixed callback URL shown above in this guide, add it to allowed redirect URLs in Enable Banking, then generate and download the RSA private key (PEM) file."
+    },
+    "save_credentials": {
+      "title": "Seal Application ID and PEM key in vault",
+      "body": "Paste both values into the Enable Banking card in Tresorium, save to the encrypted vault, and connect your banks on the Bank connections screen."
+    }
+  },
+  "copyBoxes": {
+    "enable_banking_callback": {
+      "label": "Fixed Redirect URL"
+    }
+  },
+  "externalLinks": {
+    "signup": "Open Enable Banking Control Panel"
+  },
+  "caveat": "PSD2 access is strictly read-only and requires periodic bank consent renewal (typically every 90–180 days). In production, register your Tresorium instance's public HTTPS domain.",
+  "primaryCtaLabel": "Jump to Enable Banking form",
+  "keywords": [
+    "enable banking",
+    "psd2",
+    "open banking",
+    "bank",
+    "callback",
+    "redirect",
+    "rsa",
+    "pem"
+  ]
+}

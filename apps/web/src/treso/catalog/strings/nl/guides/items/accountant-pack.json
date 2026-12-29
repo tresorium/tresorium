@@ -1,0 +1,51 @@
+{
+  "title": "Boekhoudpakket: standaard ZIP vs. versleutelde .zip.age",
+  "badge": "Herauthenticatie · Veilige levering",
+  "summary": "Exporteer een compleet maandpakket met facturen en CSV-/PDF-overzichten en kies tussen een gewone ZIP of end-to-end versleutelde .zip.age.",
+  "steps": {
+    "select_period": {
+      "title": "Kies de boekmaand of het kwartaal",
+      "body": "Selecteer de exacte boekhoudperiode die je wilt aanleveren — Tresorium verzamelt bijbehorende facturen en overzichtslijsten automatisch."
+    },
+    "verify_invoices": {
+      "title": "Controleer volledigheid en totalen van facturen",
+      "body": "Kijk na of elke verkoop- en inkoopfactuur voor de gekozen periode is bijgevoegd met juiste datums en bedragen."
+    },
+    "choose_encryption": {
+      "title": "Kies gewone ZIP of versleutelde .zip.age",
+      "body": "Kies .zip.age zodra je het bestand via e-mail of chat verstuurt, versleuteld met de publieke age-sleutel van je boekhouder. Gebruik een gewone ZIP alleen voor directe upload naar een versleuteld boekhoudportaal."
+    },
+    "reauthenticate": {
+      "title": "Bevestig opnieuw je identiteit vóór het downloaden",
+      "body": "Het aanmaken van het pakket vereist een verse bevestiging met wachtwoord of Passkey om zakelijke documenten op ontgrendelde sessies te beschermen."
+    },
+    "deliver_safely": {
+      "title": "Verstuur via een veilig kanaal",
+      "body": "Stuur het gedownloade archief naar je boekhouder en deel sleutels of wachtwoorden nooit in hetzelfde bericht als het bestand."
+    }
+  },
+  "copyBoxes": {
+    "accountant_checklist": {
+      "label": "Vergelijking ZIP vs. .zip.age",
+      "content": "• ZIP — alleen voor directe upload in het HTTPS-portaal van je boekhouder\n• .zip.age — end-to-end versleuteld met de publieke age-sleutel van de ontvanger (zelfs veilig via gewone e-mail)"
+    }
+  },
+  "conditionalWarnings": {
+    "zip_vs_age": {
+      "title": "Wanneer kies je ZIP en wanneer versleutelde .zip.age?",
+      "body": "Standaard ZIP is niet versleuteld — upload het alleen naar een betrouwbaar HTTPS-boekhoudportaal. Kies voor e-mailbijlagen altijd .zip.age versleuteld met de publieke age-sleutel van je boekhouder."
+    }
+  },
+  "caveat": "Pakketten worden op aanvraag samengesteld uit de huidige gegevens in je Zakelijke werkruimte — controleer de totaalbedragen vóór verzending.",
+  "primaryCtaLabel": "Naar periodekeuze van pakket",
+  "keywords": [
+    "boekhouder",
+    "pakket",
+    "zip",
+    "age",
+    "versleuteling",
+    "facturen",
+    "herauthenticatie",
+    "exporteren"
+  ]
+}

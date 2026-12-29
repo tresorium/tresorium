@@ -1,0 +1,268 @@
+{
+  "dash-day0-start": {
+    "title": "Kezdés 2 perc alatt",
+    "body": "Add hozzá a fő bankszámládat, vagy tölts fel egy CSV-kivonatot — a trezorod azonnal kiszámolja a pontos egyenlegeket, kategóriákat és a havi pénzügyi ritmust.",
+    "actionLabel": "CSV-kivonat importálása",
+    "keywords": [
+      "kezdés",
+      "számla",
+      "csv",
+      "import",
+      "első lépések"
+    ]
+  },
+  "dash-vault-overview": {
+    "title": "A trezorod egyetlen nyugodt pillantással",
+    "body": "A felső trezorkártya mutatja a pontos nettó egyenlegedet és a 12 havi trendet. A függőben lévő tételek rendezetten, egyetlen jóváhagyási gomb mögött várnak.",
+    "actionLabel": "Vagyon nézet megnyitása",
+    "keywords": [
+      "áttekintés",
+      "trezor",
+      "nettó vagyon",
+      "trend"
+    ]
+  },
+  "tx-quick-entry": {
+    "title": "Gyors rögzítés és automatikus szabályok",
+    "body": "Amikor kategóriát rendelsz egy partnerhez, a Tresorium elmenthet egy szabályt, így a jövőbeli tranzakciók automatikusan besorolásra kerülnek.",
+    "actionLabel": "Kategóriák és szabályok",
+    "keywords": [
+      "tranzakciók",
+      "kiadás",
+      "bevétel",
+      "szabályok",
+      "kategóriák"
+    ]
+  },
+  "import-banks-guide": {
+    "title": "Biztonságos előnézet importálás előtt",
+    "body": "Minden CSV-import teljes előnézetet készít és megjelöli a lehetséges duplikátumokat, mielőtt bármi bekerülne a főkönyvedbe.",
+    "actionLabel": "CSV-import útmutató",
+    "keywords": [
+      "import",
+      "csv",
+      "bank",
+      "duplikátumok",
+      "kivonat"
+    ]
+  },
+  "dash-day0-first-tx": {
+    "title": "A számla kész — adj hozzá első tranzakciót vagy CSV-t",
+    "body": "A számlád már létre van hozva, de a főkönyv még üres. Tölts fel egy friss CSV-kivonatot, vagy írj be egy kiadást Tresóban (pl. „45,50 Pékség”), hogy életre keljenek a grafikonok.",
+    "actionLabel": "CSV-import lépésről lépésre",
+    "keywords": [
+      "kezdés",
+      "első",
+      "tranzakció",
+      "csv",
+      "import"
+    ]
+  },
+  "accounts-opening-balance": {
+    "title": "Nyitó egyenleg és a Saját / Közös hatókör határa",
+    "body": "Adj meg pontos nyitó egyenleget a követés kezdőnapjára, hogy a Tresorium fillérre egyezzen a bankoddal. A Saját és Közös hatókör szabályozza a háztartási láthatóságot.",
+    "actionLabel": "Hogyan működik a háztartási adatvédelem",
+    "keywords": [
+      "számlák",
+      "számla",
+      "nyitó egyenleg",
+      "egyenleg",
+      "saját",
+      "közös"
+    ]
+  },
+  "accounts-opening-unknown": {
+    "title": "Pótold a hiányzó nyitó egyenleget",
+    "body": "Egy vagy több számlának még nincs nyitó egyenlege. Enélkül a számított egyenleg csak az importált tételeket tükrözi, nem a teljes banki egyenlegedet.",
+    "actionLabel": "Számlák megnyitása",
+    "keywords": [
+      "nyitó egyenleg",
+      "egyenleg",
+      "hiányzó",
+      "számla"
+    ]
+  },
+  "tx-transfer-vs-expense": {
+    "title": "A saját számlák közötti utalás nem kiadás",
+    "body": "Ha saját számláid között mozgatsz pénzt (pl. megtakarításra vagy hitelkártya-törlesztésre), válassz Átutalást Kiadás helyett, hogy a havi költés pontos maradjon.",
+    "actionLabel": "Ugrás a kategória mezőhöz",
+    "keywords": [
+      "átutalás",
+      "kiadás",
+      "tranzakciók",
+      "dupla számolás",
+      "kategória"
+    ]
+  },
+  "import-conflicts-help": {
+    "title": "Oldd fel a megjelölt ütközéseket mentés előtt",
+    "body": "Az előnézet olyan sorokat talált, amelyek meglévő főkönyvi tételekre hasonlítanak. Nézd át az ütközéseket, és válaszd a Kihagyás vagy az Importálás mindenképp opciót a mentés előtt.",
+    "actionLabel": "CSV-útmutató megnyitása",
+    "keywords": [
+      "import",
+      "ütközések",
+      "duplikátumok",
+      "csv",
+      "előnézet"
+    ]
+  },
+  "import-invalid-rows-help": {
+    "title": "Javítsd a hibás sorokat a CSV-fájlban",
+    "body": "Néhány sorban érvénytelen a dátum, az összeg vagy a pénznem. Ellenőrizd az oszlop-hozzárendelést az előnézetben — a hibás sorok soha nem kerülnek be csendben.",
+    "actionLabel": "Minta CSV-felépítés megtekintése",
+    "keywords": [
+      "import",
+      "érvénytelen",
+      "sorok",
+      "csv",
+      "formátum",
+      "elválasztó"
+    ]
+  },
+  "inbox-automation-overview": {
+    "title": "Beérkező: biztonságos sor a telefonos értesítéseknek",
+    "body": "A MacroDroid, Tasker vagy Apple Shortcuts által küldött fizetési értesítések először ide kerülnek ellenőrzésre. Semmi nem jut a főkönyvbe jóváhagyásod nélkül.",
+    "actionLabel": "Telefonos beállítás lépésről lépésre",
+    "keywords": [
+      "beérkező",
+      "telefon",
+      "macrodroid",
+      "tasker",
+      "apple shortcuts",
+      "automatizálás",
+      "értesítések"
+    ]
+  },
+  "inbox-review-queue-help": {
+    "title": "Függő beérkező események várnak döntésre",
+    "body": "Hagyd jóvá a valódi fizetési értesítéseket, rendelj hozzájuk kategóriát, vagy vesd el a duplikátumokat. Az azonos idempotenciakulccsal elvetett események nem jelennek meg újra.",
+    "actionLabel": "Hogyan működik a Beérkező",
+    "keywords": [
+      "beérkező",
+      "sor",
+      "függőben",
+      "ellenőrzés"
+    ]
+  },
+  "cashflow-sankey-overview": {
+    "title": "A Sankey cashflow-diagram olvasása",
+    "body": "Az ábra bal oldalon a bevételeket, jobb oldalon a kiadásokat és megtakarításokat bontja szét. A saját számláid közötti megerősített belső átutalások automatikusan kimaradnak, így nem torzítják a végösszegeket.",
+    "actionLabel": "Tranzakciók vizsgálata",
+    "keywords": [
+      "cashflow",
+      "sankey",
+      "bevétel",
+      "kiadások",
+      "megtakarítás",
+      "átutalások"
+    ]
+  },
+  "cashflow-bars-mobile": {
+    "title": "Kategóriacsíkok és gyors lebontás",
+    "body": "Koppints bármelyik kategóriacsíkra, hogy azonnal a kiválasztott időszak mögöttes tranzakcióira ugorj. Bármikor válthatsz a kompakt sávnézet és a teljes Sankey-diagram között.",
+    "keywords": [
+      "cashflow",
+      "sávok",
+      "mobil",
+      "kategóriák",
+      "részletezés"
+    ]
+  },
+  "cashflow-compare-yearly": {
+    "title": "Hónapok összehasonlítása és éves trendek",
+    "body": "Az Összehasonlítás nézet pontosan mutatja a hónapról hónapra bekövetkező kategóriaeltéréseket, az Éves nézet pedig mind a 12 hónapot egymás mellett jeleníti meg pontos legkisebb pénzegységben.",
+    "keywords": [
+      "cashflow",
+      "összehasonlítás",
+      "éves",
+      "trend",
+      "hónap"
+    ]
+  },
+  "cashflow-uncategorized-signal": {
+    "title": "Kategorizálatlan tételek vannak ebben az időszakban",
+    "body": "Néhány tranzakciónak még nincs kategóriája ebben a tartományban. Sorold be őket, vagy adj hozzá determinisztikus szabályt, hogy a jövőbeli riportok automatikusan tiszták maradjanak.",
+    "actionLabel": "Kategóriák és szabályok megnyitása",
+    "keywords": [
+      "kategorizálatlan",
+      "szabályok",
+      "kategóriák",
+      "cashflow"
+    ]
+  },
+  "banks-ais-readonly": {
+    "title": "Csak olvasható nyílt bankolás (AIS) és 90 napos engedély",
+    "body": "A bankkapcsolatok csak olvasható PSD2 AIS hozzáférést használnak — a Tresorium soha nem indíthat fizetést. A banki hozzájárulások általában 90 napig érvényesek, és bármikor megújíthatók vagy visszavonhatók.",
+    "actionLabel": "Enable Banking útmutató",
+    "keywords": [
+      "bankok",
+      "enable banking",
+      "ais",
+      "psd2",
+      "hozzájárulás",
+      "csak olvasható"
+    ]
+  },
+  "banks-consent-expiring-signal": {
+    "title": "Egy banki hozzájárulás 14 napon belül lejár",
+    "body": "Újítsd meg a banki engedélyezést lejárat előtt, hogy az automatikus tranzakció-importálás megszakítás nélkül folytatódjon.",
+    "keywords": [
+      "bank",
+      "hozzájárulás",
+      "lejár",
+      "megújítás",
+      "90 nap"
+    ]
+  },
+  "banks-connection-expired-signal": {
+    "title": "Egy bankkapcsolat lejárt",
+    "body": "Kapcsold újra a bankot az új kivonatok lekérésének folytatásához. A korábban szinkronizált tranzakciók biztonságban megmaradnak a főkönyvedben.",
+    "keywords": [
+      "bank",
+      "lejárt",
+      "újracsatlakozás",
+      "szinkron"
+    ]
+  },
+  "rules-priority-order": {
+    "title": "Hogyan működik a szabályok prioritási sorrendje",
+    "body": "A determinisztikus szabályok mindig minden opcionális AI-javaslat előtt futnak, prioritási sorrendben (az alacsonyabb szám nyer először). Bármikor tesztelhetsz regex mintákat vagy telepíthetsz regionális kezdőcsomagot.",
+    "keywords": [
+      "szabályok",
+      "prioritás",
+      "regex",
+      "kategorizálás",
+      "szabálycsomag"
+    ]
+  },
+  "rules-categories-hierarchy": {
+    "title": "Kétszintű kategóriák és biztonságos archiválás",
+    "body": "Tartsd áttekinthetően a fő kategóriákat (pl. Lakhatás, Élelmiszer, Közlekedés) opcionális alkategóriákkal. Egy kategória archiválása elrejti a választókból, de megőrzi a múltbeli riportokat.",
+    "keywords": [
+      "kategóriák",
+      "hierarchia",
+      "archiválás",
+      "alkategóriák"
+    ]
+  },
+  "rules-tags-crosscut": {
+    "title": "Átívelő címkék kategóriák duplikálása nélkül",
+    "body": "Használj címkéket több kategóriát érintő témákhoz — például utazáshoz, adólevonáshoz vagy elszámolható kiadáshoz — ahelyett, hogy feleslegesen bővítenéd a kategóriafát.",
+    "keywords": [
+      "címkék",
+      "jelölők",
+      "szűrő",
+      "kategóriák"
+    ]
+  },
+  "rules-empty-signal": {
+    "title": "Még nincs aktív kategorizálási szabályod",
+    "body": "Hozz létre egy első szabályt egy visszatérő partnerhez, vagy alkalmazz egy kezdő szabálycsomagot, hogy az importált tételek automatikusan besorolódjanak.",
+    "keywords": [
+      "szabályok",
+      "kezdő",
+      "üres",
+      "automatizálás"
+    ]
+  }
+}

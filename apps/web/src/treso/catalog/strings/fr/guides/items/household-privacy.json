@@ -1,0 +1,65 @@
+{
+  "title": "Confidentialité du foyer : Moi, Nous et Tout",
+  "badge": "Isolation stricte entre membres",
+  "summary": "Comprenez exactement qui voit quoi dans un espace familial partagé et comment coordonner vos dépenses communes sans jamais exposer vos comptes privés.",
+  "steps": {
+    "check_role": {
+      "title": "Vérifiez les rôles des membres du foyer",
+      "body": "Les Propriétaires gèrent la configuration de l'espace, les Membres éditent les données partagées en plus de leur espace privé Moi, et les Lecteurs disposent d'un accès en lecture seule aux données partagées."
+    },
+    "pick_view": {
+      "title": "Comprenez le sélecteur de vue en haut",
+      "body": "Basculez ci-dessous entre Moi, Nous et Tout pour visualiser la frontière exacte de chaque périmètre."
+    },
+    "check_target_visibility": {
+      "title": "Vérifiez toujours le périmètre cible à la création",
+      "body": "Dans la vue Tout, les formulaires indiquent explicitement si les nouvelles écritures sont enregistrées dans Moi ou Nous — Tresorium ne change jamais de périmètre silencieusement."
+    },
+    "preview_settlement": {
+      "title": "Les règlements n'exposent jamais les comptes privés",
+      "body": "Les règlements du foyer ne lisent que les opérations partagées ou les montants explicitement sélectionnés pour le partage."
+    },
+    "republish_or_revoke": {
+      "title": "Révoquez une invitation ou quittez l'espace à tout moment",
+      "body": "La révocation d'accès coupe immédiatement la visibilité sur l'espace partagé tout en préservant l'isolation privée."
+    }
+  },
+  "copyBoxes": {
+    "privacy_checklist": {
+      "label": "3 règles d'or de la confidentialité familiale",
+      "content": "• Moi = strictement vos comptes, opérations et documents privés\n• Nous = comptes, budgets et reçus partagés du foyer\n• Tout = votre Moi + Nous (n'affiche JAMAIS les données privées d'un autre membre)"
+    }
+  },
+  "variants": {
+    "mine": {
+      "label": "Vue : Moi",
+      "body": "Affiche strictement vos comptes, opérations, documents et portefeuilles privés. Aucun autre membre du foyer ne peut accéder à ce périmètre."
+    },
+    "ours": {
+      "label": "Vue : Nous",
+      "body": "Affiche les comptes, budgets, factures et reçus partagés du foyer visibles par les membres autorisés."
+    },
+    "all": {
+      "label": "Vue : Tout",
+      "body": "Combine votre propre périmètre Moi avec le périmètre partagé Nous pour votre vue globale personnelle — sans jamais exposer les finances privées d'autrui."
+    }
+  },
+  "conditionalWarnings": {
+    "all_never_exposes_others": {
+      "title": "La vue Tout n'expose jamais les finances privées d'un autre membre",
+      "body": "Chaque membre consultant Tout voit uniquement ses propres données Moi combinées aux données partagées Nous."
+    }
+  },
+  "caveat": "L'isolation privé/partagé est appliquée côté serveur sur chaque requête API, y compris pour les actions rapides et le chat Treso.",
+  "primaryCtaLabel": "Aller à la carte confidentialité du foyer",
+  "keywords": [
+    "foyer",
+    "famille",
+    "moi",
+    "nous",
+    "tout",
+    "confidentialité",
+    "visibilité",
+    "rôles"
+  ]
+}

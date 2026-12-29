@@ -1,0 +1,253 @@
+{
+  "export-backup-guide": {
+    "title": "Backup completo del caveau sempre disponibile",
+    "body": "Esporta localmente l'intero libro mastro, i documenti e lo schema OpenAPI senza vincoli. Conserva una copia offline insieme al kit di ripristino.",
+    "actionLabel": "Backup e ripristino sicuro",
+    "keywords": [
+      "esporta",
+      "backup",
+      "copia",
+      "openapi"
+    ]
+  },
+  "connections-test-failed-help": {
+    "title": "Test di connessione fallito — controlla piano e chiave",
+    "body": "La maggior parte degli errori deriva da un piano non corrispondente (es. CoinGecko Demo vs Pro) o da spazi indesiderati nella chiave. Apri la guida alla configurazione sulla scheda del provider.",
+    "actionLabel": "Guida Enable Banking",
+    "keywords": [
+      "errore",
+      "test",
+      "connessione",
+      "api",
+      "chiave",
+      "coingecko",
+      "twelvedata"
+    ]
+  },
+  "security-passkeys-2fa": {
+    "title": "Passkeys, 2FA, sessioni e token PAT a privilegi minimi",
+    "body": "Aggiungi una Passkey o un autenticatore 2FA TOTP, controlla le sessioni attive e limita ogni Personal Access Token solo alla funzione che lo richiede.",
+    "actionLabel": "Guida alias e Posta in arrivo",
+    "keywords": [
+      "sicurezza",
+      "passkey",
+      "2fa",
+      "totp",
+      "sessioni",
+      "pat",
+      "token",
+      "alias"
+    ]
+  },
+  "security-2fa-off-help": {
+    "title": "Attiva la 2FA (TOTP) o registra una Passkey",
+    "body": "Il tuo account usa al momento solo la password. Aggiungere un secondo fattore o una Passkey rafforza sensibilmente l'accesso al tuo caveau finanziario.",
+    "keywords": [
+      "2fa",
+      "totp",
+      "passkey",
+      "password",
+      "sicurezza"
+    ]
+  },
+  "emergency-age-bundle": {
+    "title": "Kit di ripristino cifrato .zip.age offline per i tuoi cari",
+    "body": "Prepara una mappa di conti, polizze e contatti cifrata con la chiave pubblica age della persona fidata — decifrabile offline senza dipendere da alcun server.",
+    "actionLabel": "Guida al ripristino con age",
+    "keywords": [
+      "emergenza",
+      "cassaforte",
+      "age",
+      "ripristino",
+      "familiari",
+      "offline"
+    ]
+  },
+  "emergency-no-secrets-rule": {
+    "title": "Tieni password, PIN e seed cripto fuori dalla Cassaforte di emergenza",
+    "body": "Non salvare mai qui chiavi private age, password bancarie o frasi di recupero da 12/24 parole — annota solo dove sono custodite in sicurezza.",
+    "actionLabel": "Vai al pacchetto di emergenza",
+    "keywords": [
+      "emergenza",
+      "segreti",
+      "seed",
+      "password",
+      "chiave privata",
+      "sicurezza"
+    ]
+  },
+  "emergency-review-due-help": {
+    "title": "È ora di rivedere periodicamente la Cassaforte di emergenza",
+    "body": "È passato un po' di tempo dall'ultimo controllo. Verifica istituti, destinatari age ed esegui una breve prova di decifratura offline.",
+    "actionLabel": "Guida alla decifratura offline",
+    "keywords": [
+      "revisione",
+      "emergenza",
+      "cassaforte",
+      "prova",
+      "age"
+    ]
+  },
+  "data-health-fix-priority": {
+    "title": "Cosa sistemare prima in Salute dei dati",
+    "body": "Parti da lacune rosse negli estratti, saldi iniziali e conflitti di importazione — incidono direttamente su saldi e prospetti fiscali. Le quotazioni mancanti restano raggruppate sotto così non nascondono mai i problemi principali del libro mastro.",
+    "actionLabel": "Vai all'elenco anomalie",
+    "keywords": [
+      "salute dei dati",
+      "lacune",
+      "estratti",
+      "saldo iniziale",
+      "conflitti"
+    ]
+  },
+  "data-health-critical-signal": {
+    "title": "Anomalie critiche influiscono sulla completezza dei report",
+    "body": "Segui il link Correggi su ciascuna voce critica per chiudere lacune di estratti o riconciliare saldi prima di fare affidamento sui totali annuali o sul patrimonio netto.",
+    "actionLabel": "Esamina problemi principali",
+    "keywords": [
+      "salute dei dati",
+      "critico",
+      "errore",
+      "correggi"
+    ]
+  },
+  "ai-settings-byok-local": {
+    "title": "IA 100% opzionale: cloud BYOK o Ollama locale",
+    "body": "Tresorium resta rigorosamente locale finché non scegli un provider e concedi consensi per singola funzione. Le chiavi cloud sono cifrate nel caveau e puoi revocare tutti i consensi con un clic.",
+    "actionLabel": "Guida configurazione IA",
+    "keywords": [
+      "ia",
+      "impostazioni",
+      "byok",
+      "ollama",
+      "consenso",
+      "privacy"
+    ]
+  },
+  "ai-settings-local-unavailable-signal": {
+    "title": "Il motore IA locale non è raggiungibile su questo server",
+    "body": "Tresorium non ripiega mai in silenzio su API cloud. Passa a un provider BYOK cloud oppure chiedi all'operatore del server di configurare l'endpoint Ollama locale.",
+    "keywords": [
+      "ollama",
+      "locale",
+      "non disponibile",
+      "impostazioni ia"
+    ]
+  },
+  "assistant-proposals-workflow": {
+    "title": "Strumenti in sola lettura, proposte inline e chat effimera",
+    "body": "Ogni cifra arriva da strumenti deterministici in sola lettura nella vista attiva. La chat vive solo nella memoria del browser, mentre movimenti, budget, regole o obiettivi proposti attendono sotto la tua conferma con 1 clic.",
+    "actionLabel": "Vai alle proposte",
+    "keywords": [
+      "assistente",
+      "treso",
+      "proposte",
+      "argomenti",
+      "chat",
+      "mcp"
+    ]
+  },
+  "assistant-disabled-mode-a-signal": {
+    "title": "Usa Treso in locale senza attivare l'IA",
+    "body": "Apri il pannello Treso in qualsiasi momento per lanciare report istantanei di spese e budget, registrare movimenti, allegare scontrini in locale e leggere guide contestuali senza alcuna chiamata IA.",
+    "actionLabel": "Guida configurazione IA",
+    "keywords": [
+      "assistente",
+      "locale",
+      "senza ia",
+      "treso"
+    ]
+  },
+  "suggestions-vs-assistant-queue": {
+    "title": "Bozze di documenti e categorie rispetto alle proposte Treso",
+    "body": "Questa coda raccoglie bozze IA opzionali per OCR scontrini, movimenti senza categoria e anteprime PDF bancarie — le regole deterministiche girano sempre prima. Le proposte di azioni da chat o comandi rapidi si trovano in /assistant.",
+    "actionLabel": "Apri operazioni Treso",
+    "keywords": [
+      "suggerimenti",
+      "bozze",
+      "ocr",
+      "categorie",
+      "coda",
+      "approvazione"
+    ]
+  },
+  "suggestions-pending-signal": {
+    "title": "Bozze IA in attesa della tua revisione",
+    "body": "Modifica esercente, importo o categoria direttamente prima di approvare. Nulla cambia nel registro o nei documenti finché non clicchi Approva e salva.",
+    "actionLabel": "Esamina bozze",
+    "keywords": [
+      "suggerimenti",
+      "in sospeso",
+      "revisione",
+      "approva"
+    ]
+  },
+  "export-restore-verify": {
+    "title": "Verifica sempre l'anteprima del piano di ripristino prima di confermare",
+    "body": "Seleziona il backup ZIP e gli ambiti di destinazione per generare un'anteprima in sola lettura con impronta SHA-256 e conteggi per tabella. Applicare il ripristino richiede una nuova autenticazione con password del Proprietario.",
+    "actionLabel": "Guida backup e ripristino",
+    "keywords": [
+      "esporta",
+      "ripristino",
+      "anteprima",
+      "impronta",
+      "riautenticazione"
+    ]
+  },
+  "export-scope-warning-signal": {
+    "title": "Il backup completo esporta tutti gli ambiti accessibili",
+    "body": "Anche se la vista attiva è filtrata su Miei o Nostri, l'esportazione ZIP portatile include tutti i dati a cui hai accesso in questo spazio di lavoro.",
+    "actionLabel": "Guida backup e ripristino",
+    "keywords": [
+      "esporta",
+      "ambito",
+      "tutti",
+      "backup",
+      "privacy"
+    ]
+  },
+  "onboarding-step-1-locale": {
+    "title": "Passo 1: Lingua, paese e valuta base",
+    "body": "Scegli lingua dello spazio, paese (che controlla i pacchetti nazionali attivi), fuso orario e valuta base. Puoi tornare su questa schermata in qualsiasi momento.",
+    "keywords": [
+      "configurazione",
+      "lingua",
+      "paese",
+      "valuta",
+      "fuso orario"
+    ]
+  },
+  "onboarding-step-2-goals": {
+    "title": "Passo 2: Scegli obiettivi o un profilo essenziale",
+    "body": "Inizia con Semplice o Standard per mantenere una navigazione pulita — attivi solo le funzioni che usi davvero oggi.",
+    "keywords": [
+      "configurazione",
+      "profilo",
+      "obiettivi",
+      "semplice",
+      "standard"
+    ]
+  },
+  "onboarding-step-3-modules": {
+    "title": "Passo 3: Attiva o nascondi i moduli opzionali in sicurezza",
+    "body": "Attivare un modulo aggiunge schermata e widget; disattivarlo lo nasconde con ordine senza mai eliminare i tuoi dati storici.",
+    "keywords": [
+      "configurazione",
+      "moduli",
+      "impostazioni",
+      "attiva",
+      "disattiva"
+    ]
+  },
+  "onboarding-step-4-appearance": {
+    "title": "Passo 4: Tema, layout e pacchetto regole opzionale",
+    "body": "Prova dal vivo modalità chiara o scura e barra laterale o superiore prima di salvare. Puoi anche applicare un pacchetto iniziale di regole per categorizzare più in fretta fin dal primo giorno.",
+    "keywords": [
+      "configurazione",
+      "tema",
+      "aspetto",
+      "layout",
+      "pacchetto regole"
+    ]
+  }
+}

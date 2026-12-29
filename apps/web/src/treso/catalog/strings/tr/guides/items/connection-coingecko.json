@@ -1,0 +1,40 @@
+{
+  "title": "CoinGecko (Kripto piyasa fiyatları)",
+  "badge": "Ücretsiz kayıtla Demo planı veya Pro",
+  "summary": "Kripto fiyatlarını kendi BYOK anahtarınızla otomatik yenileyin — anahtar olmadan da Toplu değerlemeler üzerinden fiyatları elle veya CSV ile güncelleyebilirsiniz.",
+  "steps": {
+    "open_dashboard": {
+      "title": "CoinGecko Developer Dashboard'u açın",
+      "body": "CoinGecko hesabınızda oturum açın ve ücretsiz Demo API planını ya da ücretli Pro planını seçin."
+    },
+    "generate_key": {
+      "title": "Yeni bir API anahtarı oluşturun",
+      "body": "API Keys sekmesini açın, yeni bir anahtar oluşturun ve doğrudan Tresorium'a kopyalayın."
+    },
+    "select_tier_test": {
+      "title": "Demo veya Pro seviyesini eşleştirip test edin",
+      "body": "CoinGecko planınızla eşleşen seviyeyi seçin, bağlantı testini çalıştırın ve anahtarı çalışma alanı kasanızda mühürleyin."
+    }
+  },
+  "copyBoxes": {
+    "coingecko_checklist": {
+      "label": "Test öncesi hızlı kontrol",
+      "content": "• Plan seviyesini eşleştirin: Demo API veya Pro API\n• Yapıştırırken başta veya sonda boşluk kalmadığından emin olun\n• Manuel Toplu değerlemeler ve CSV her zaman anahtarsız çalışır"
+    }
+  },
+  "externalLinks": {
+    "signup": "CoinGecko Developer Dashboard'u aç"
+  },
+  "caveat": "API anahtarınız çalışma alanı kasanızda mühürlenir ve yalnızca herkese açık fiyat kurları için kullanılır — asla borsa veya cüzdan erişimi için kullanılmaz.",
+  "primaryCtaLabel": "CoinGecko formuna git",
+  "keywords": [
+    "coingecko",
+    "kripto",
+    "bitcoin",
+    "eth",
+    "api",
+    "anahtar",
+    "demo",
+    "pro"
+  ]
+}

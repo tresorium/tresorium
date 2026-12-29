@@ -1,0 +1,254 @@
+{
+  "export-backup-guide": {
+    "title": "随时导出可迁移的完整保险库备份",
+    "body": "无需绑定平台即可在本地导出完整账本、文档与 OpenAPI 架构。建议将离线副本与应急恢复包一同妥善保存。",
+    "actionLabel": "备份与恢复指南",
+    "keywords": [
+      "导出",
+      "备份",
+      "归档",
+      "openapi",
+      "zip",
+      "副本"
+    ]
+  },
+  "connections-test-failed-help": {
+    "title": "连接测试失败 — 请检查套餐级别与密钥",
+    "body": "绝大多数失败源于套餐级别不匹配（如 CoinGecko Demo 与 Pro）或密钥前后带有多余空格。请打开服务商卡片上的配置指南排查。",
+    "actionLabel": "Enable Banking 指南",
+    "keywords": [
+      "错误",
+      "测试",
+      "连接",
+      "api",
+      "密钥",
+      "coingecko",
+      "twelvedata"
+    ]
+  },
+  "security-passkeys-2fa": {
+    "title": "Passkeys、2FA、会话管理与最小权限 PAT",
+    "body": "添加 Passkeys 或 TOTP 2FA 验证器，定期审计活跃会话，并把个人访问令牌 (PAT) 的权限严格限定在所需功能范围内。",
+    "actionLabel": "别名与收件箱设置指南",
+    "keywords": [
+      "安全",
+      "passkey",
+      "2fa",
+      "totp",
+      "会话",
+      "pat",
+      "令牌",
+      "别名"
+    ]
+  },
+  "security-2fa-off-help": {
+    "title": "启用 2FA (TOTP) 或注册 Passkeys",
+    "body": "您的账号目前仅依靠密码保护。添加两步验证或 Passkeys 可大幅提升财务保险库的访问安全性。",
+    "keywords": [
+      "2fa",
+      "totp",
+      "passkey",
+      "密码",
+      "安全"
+    ]
+  },
+  "emergency-age-bundle": {
+    "title": "给亲友的离线加密 .zip.age 应急恢复包",
+    "body": "准备一份涵盖账户、保单和联系人的指引清单，并用受信人的 age 公钥加密 — 无需 Tresorium 服务器即可完全离线解密。",
+    "actionLabel": "age 恢复分步指南",
+    "keywords": [
+      "应急档案",
+      "应急",
+      "age",
+      "恢复",
+      "亲友",
+      "离线"
+    ]
+  },
+  "emergency-no-secrets-rule": {
+    "title": "请勿在应急档案中存放密码、PIN 或助记词",
+    "body": "切勿在此填写 age 私钥、银行密码或 12/24 词加密助记词 — 仅记录它们安全存放的位置即可。",
+    "actionLabel": "跳转到应急包",
+    "keywords": [
+      "应急档案",
+      "机密",
+      "助记词",
+      "密码",
+      "私钥",
+      "安全"
+    ]
+  },
+  "emergency-review-due-help": {
+    "title": "该进行应急档案定期复核了",
+    "body": "距离您上次检查已过去一段时间。建议核对金融机构清单和 age 接收人，并做一次简短的离线解密演练。",
+    "actionLabel": "离线解密指南",
+    "keywords": [
+      "复核",
+      "应急档案",
+      "演练",
+      "age"
+    ]
+  },
+  "data-health-fix-priority": {
+    "title": "数据健康中应优先修复哪些问题",
+    "body": "优先处理标红的对账单断档、缺失期初余额和导入冲突 — 它们会直接影响余额与税务报表。行情报价缺口已单独归类在下方，不会掩盖核心账本问题。",
+    "actionLabel": "跳转到问题列表",
+    "keywords": [
+      "数据健康",
+      "缺口",
+      "对账单",
+      "期初余额",
+      "冲突"
+    ]
+  },
+  "data-health-critical-signal": {
+    "title": "严重完整性问题正在影响报表完整度",
+    "body": "在参考年度税务报告或净资产总额前，请点击每项严重问题旁的“修复”链接补齐断档或完成余额对账。",
+    "actionLabel": "查看优先问题",
+    "keywords": [
+      "数据健康",
+      "严重",
+      "错误",
+      "修复"
+    ]
+  },
+  "ai-settings-byok-local": {
+    "title": "100% 自主授权 AI：自有云端 BYOK 或本地 Ollama",
+    "body": "在您选择服务商并按功能逐项授权前，Tresorium 始终严格运行在纯本地模式。云端 API 密钥加密封装在工作区保险库内，随时可一键撤销全部授权。",
+    "actionLabel": "AI 配置指南",
+    "keywords": [
+      "ai",
+      "设置",
+      "byok",
+      "ollama",
+      "授权",
+      "隐私"
+    ]
+  },
+  "ai-settings-local-unavailable-signal": {
+    "title": "当前服务器无法连接本地 AI 引擎",
+    "body": "Tresorium 绝不会静默回退到云端 API。请切换为 BYOK 云端服务商，或请服务器管理员配置本地 Ollama 端点。",
+    "keywords": [
+      "ollama",
+      "本地",
+      "不可用",
+      "ai设置"
+    ]
+  },
+  "assistant-proposals-workflow": {
+    "title": "只读工具、内联提案与临时会话",
+    "body": "每个数字都由当前视图下的确定性只读工具算得。聊天轮次仅驻留在浏览器内存中，所有待创建的交易、预算、规则或目标都会在下方等待您核对并一键确认。",
+    "actionLabel": "跳转到提案列表",
+    "keywords": [
+      "助手",
+      "treso",
+      "提案",
+      "技能",
+      "对话",
+      "mcp"
+    ]
+  },
+  "assistant-disabled-mode-a-signal": {
+    "title": "不开启 AI 也能畅用本地 Treso",
+    "body": "随时打开 Treso 抽屉即可零 AI 调用运行即时收支/预算报表、快速记账、本地附加收据以及阅读随屏指南。",
+    "actionLabel": "AI 配置指南",
+    "keywords": [
+      "助手",
+      "本地",
+      "无ai",
+      "treso"
+    ]
+  },
+  "suggestions-vs-assistant-queue": {
+    "title": "文档与分类 AI 草稿 vs Treso 操作提案",
+    "body": "本队列汇总了可选的收据 OCR、未分类交易与银行 PDF 预览 AI 草稿（确定性规则始终优先运行）。来自对话或快捷命令的操作提案位于 /assistant。",
+    "actionLabel": "打开 Treso 操作队列",
+    "keywords": [
+      "ai建议",
+      "草稿",
+      "ocr",
+      "分类",
+      "队列",
+      "审批"
+    ]
+  },
+  "suggestions-pending-signal": {
+    "title": "有待您审核的 AI 草稿",
+    "body": "批准前可直接在线修改商户、金额或分类。在您点击“批准并保存”前，账本与文档不会发生任何变动。",
+    "actionLabel": "审核草稿",
+    "keywords": [
+      "ai建议",
+      "待处理",
+      "审核",
+      "批准"
+    ]
+  },
+  "export-restore-verify": {
+    "title": "提交恢复前务必先预览恢复计划",
+    "body": "选择 ZIP 备份文件和目标范围后，系统会先生成包含 SHA-256 摘要及各表记录数的只读恢复预览。正式写入需要工作区所有者重新验证密码。",
+    "actionLabel": "备份与恢复指南",
+    "keywords": [
+      "导出",
+      "恢复",
+      "预览",
+      "摘要",
+      "二次验证"
+    ]
+  },
+  "export-scope-warning-signal": {
+    "title": "完整备份会导出您可访问的全部范围",
+    "body": "即使当前视图切换在“个人”或“共同”，可迁移 ZIP 备份依然会包含您在此工作区内拥有访问权限的全部数据。",
+    "actionLabel": "备份与恢复指南",
+    "keywords": [
+      "导出",
+      "范围",
+      "全部",
+      "备份",
+      "隐私"
+    ]
+  },
+  "onboarding-step-1-locale": {
+    "title": "第 1 步：语言、国家与基准币种",
+    "body": "选择工作区语言、国家（决定启用的国家包）、时区与基准币种。以后随时可以回到此页面调整。",
+    "keywords": [
+      "引导",
+      "语言",
+      "国家",
+      "币种",
+      "时区"
+    ]
+  },
+  "onboarding-step-2-goals": {
+    "title": "第 2 步：选择生活目标或简洁预设",
+    "body": "建议从“简洁”或“标准”预设起步，保持导航清爽，只开启您当前真正用到的功能模块。",
+    "keywords": [
+      "引导",
+      "预设",
+      "目标",
+      "简洁",
+      "标准"
+    ]
+  },
+  "onboarding-step-3-modules": {
+    "title": "第 3 步：安全开关可选模块",
+    "body": "启用模块会显示对应页面与组件；关闭模块仅会将其整洁隐藏，绝不会删除任何历史记录。",
+    "keywords": [
+      "引导",
+      "模块",
+      "设置",
+      "启用",
+      "停用"
+    ]
+  },
+  "onboarding-step-4-appearance": {
+    "title": "第 4 步：主题外观、布局与可选规则包",
+    "body": "保存前可实时预览浅色/深色主题以及侧边栏或顶部导航。您也可以顺手应用入门分类规则包，第一天就体验自动归类。",
+    "keywords": [
+      "引导",
+      "主题",
+      "外观",
+      "布局",
+      "规则包"
+    ]
+  }
+}

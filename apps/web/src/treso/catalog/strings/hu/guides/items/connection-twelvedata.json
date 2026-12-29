@@ -1,0 +1,39 @@
+{
+  "title": "Twelve Data (részvények és ETF-ek)",
+  "badge": "Ingyenes Basic csomag főként amerikai tőzsdékre",
+  "summary": "Opcionális kulcs részvény- és ETF-árfolyamok frissítéséhez. A csomagszinteden kívüli értékpapíroknál a Tresorium soha nem találgat árakat — másodpercek alatt frissítheted őket a Tömeges értékelésekben.",
+  "steps": {
+    "create_account": {
+      "title": "Hozz létre Twelve Data fiókot",
+      "body": "Regisztrálj a Twelve Data oldalon — az ingyenes Basic csomag napi keretet ad főként amerikai tőzsdékre."
+    },
+    "copy_key": {
+      "title": "Másold ki a fő kulcsodat az API Keys menüből",
+      "body": "Nyisd meg a Twelve Data irányítópultját, lépj az API Keys szakaszba, és másold ki a személyes kulcsodat."
+    },
+    "test_or_manual": {
+      "title": "Válassz szintet, tesztelj, vagy használj Tömeges értékeléseket",
+      "body": "Illeszd be a kulcsot a Twelve Data kártyára, válaszd ki a csomagod szintjét és teszteld. Az API-csomagon kívüli eszközök mindig frissíthetők kézzel vagy CSV-vel."
+    }
+  },
+  "copyBoxes": {
+    "twelvedata_checklist": {
+      "label": "Tipp részvényekhez és ETF-ekhez",
+      "content": "• Rendeld hozzá a tőzsdei MIC-kódot minden eszközhöz a Befektetésekben\n• Az ingyenes Basic csomag főként az amerikai piacokat fedi le\n• Az európai tőzsdék (GPW / XETRA) könnyen frissíthetők a Tömeges értékelésekkel"
+    }
+  },
+  "externalLinks": {
+    "signup": "Twelve Data regisztráció megnyitása"
+  },
+  "caveat": "Az ingyenes Basic csomag napi kéréskorláttal főként amerikai tőzsdéket fed le. Európai ETF-ekhez és varsói jegyzésekhez (XETR/XWAR) fizetős csomag vagy tömeges kézi értékelés szükséges.",
+  "primaryCtaLabel": "Ugrás a Twelve Data űrlaphoz",
+  "keywords": [
+    "twelvedata",
+    "twelve data",
+    "részvények",
+    "etf",
+    "tőzsde",
+    "mic",
+    "árfolyamok"
+  ]
+}

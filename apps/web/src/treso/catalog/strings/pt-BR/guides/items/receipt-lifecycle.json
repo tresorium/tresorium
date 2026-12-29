@@ -1,0 +1,55 @@
+{
+  "title": "Ciclo de recibos e faturas: captura, vínculo e garantia",
+  "badge": "Local sem IA · Arquivo criptografado",
+  "summary": "Acompanhe um documento da foto ou PDF, passando pelo tarjamento seguro e conferência de campos até o vínculo com uma transação bancária e o controle de garantia.",
+  "steps": {
+    "choose_file": {
+      "title": "Envie uma foto de recibo ou fatura em PDF",
+      "body": "Anexe uma imagem nítida JPEG, PNG ou WebP ou um documento PDF de até 20 MB. Os arquivos ficam criptografados no cofre do seu espaço."
+    },
+    "redact_scope": {
+      "title": "Escolha o escopo Meu/Nosso e tarje áreas sensíveis",
+      "body": "Em imagens, cubra finais de cartão ou endereços pessoais antes de salvar e confirme o escopo de visibilidade."
+    },
+    "verify_fields": {
+      "title": "Confira estabelecimento, data, total e itens",
+      "body": "Verifique o valor total e os itens opcionais. Se a soma dos itens divergir do total do documento, o Tresorium destaca a diferença."
+    },
+    "link_transactions": {
+      "title": "Vincule a uma transação existente ou crie uma despesa",
+      "body": "Se a transação bancária já existe, vincule o recibo em vez de duplicar a despesa — ou guarde apenas no Arquivo."
+    },
+    "warranty": {
+      "title": "Adicione prazo de garantia e tags",
+      "body": "Para eletrônicos, eletrodomésticos ou serviços, registre os meses de garantia para localizar o comprovante em uma única busca."
+    }
+  },
+  "copyBoxes": {
+    "receipt_checklist": {
+      "label": "Checklist de documentos no Arquivo",
+      "content": "1. Escopo de visibilidade correto (Meu / Nosso)\n2. Áreas sensíveis tarjadas nas fotos\n3. Data e valor total conferidos\n4. Vinculado à transação bancária (sem duplicidade)\n5. Prazo de garantia preenchido para bens duráveis"
+    }
+  },
+  "conditionalWarnings": {
+    "pdf_no_redaction": {
+      "title": "Arquivos PDF não suportam tarja de pixels",
+      "body": "Diferentemente de imagens, PDFs são armazenados intactos. Confirme que o documento não contém dados sensíveis desnecessários antes de enviar."
+    },
+    "items_mismatch": {
+      "title": "A soma dos itens difere do total do documento",
+      "body": "Confira descontos, taxas ou erros de digitação nos itens do recibo para que as categorias rateadas permaneçam exatas."
+    }
+  },
+  "caveat": "A preparação padrão de recibos funciona 100% localmente sem enviar arquivos para IA externa, a menos que você ative explicitamente o consentimento de OCR.",
+  "primaryCtaLabel": "Ir para vínculos do documento",
+  "keywords": [
+    "recibo",
+    "fatura",
+    "arquivo",
+    "captura",
+    "tarjar",
+    "garantia",
+    "pdf",
+    "vincular"
+  ]
+}

@@ -1,0 +1,539 @@
+{
+  "description": "Anonymized 2023-2026 multi-asset round-trip acceptance fixture (including leap day 2024-02-29) for M3-17 wealth.v1 export, replay reconciliation, and multi-tenant isolation",
+  "range": {
+    "from": "2023-01-01",
+    "to": "2026-03-15",
+    "leapDay": "2024-02-29"
+  },
+  "workspaceAlpha": {
+    "name": "Alpha Multi-Year Household",
+    "baseCurrency": "PLN",
+    "timezone": "Europe/Warsaw",
+    "country": "PL",
+    "preferences": {
+      "locale": "pl",
+      "theme": "nordic",
+      "colorMode": "light",
+      "layout": "sidebar",
+      "onboardingCompleted": true
+    },
+    "vaultCanary": {
+      "recordId": "00000000-0000-4000-8000-000000000901",
+      "plaintext": "alpha-vault-canary-2026-iban-PL61109010140000071219812874"
+    },
+    "accounts": [
+      {
+        "key": "alpha_shared_checking",
+        "name": "Alpha Shared Checking",
+        "kind": "checking",
+        "currency": "PLN",
+        "visibility": "shared",
+        "openingBalanceMinor": "5000000",
+        "openingBalanceOn": "2022-12-01"
+      },
+      {
+        "key": "alpha_shared_emergency",
+        "name": "Alpha Shared Emergency",
+        "kind": "savings",
+        "currency": "PLN",
+        "visibility": "shared",
+        "openingBalanceMinor": "1000000",
+        "openingBalanceOn": "2023-01-01"
+      },
+      {
+        "key": "alpha_shared_eur",
+        "name": "Alpha Shared EUR Reserve",
+        "kind": "savings",
+        "currency": "EUR",
+        "visibility": "shared",
+        "openingBalanceMinor": "200000",
+        "openingBalanceOn": "2023-01-01"
+      },
+      {
+        "key": "alpha_owner_private",
+        "name": "OWNER_PRIVATE_CHECK_CANARY",
+        "kind": "checking",
+        "currency": "PLN",
+        "visibility": "private",
+        "openingBalanceMinor": "850000",
+        "openingBalanceOn": "2023-01-01"
+      },
+      {
+        "key": "alpha_member_private",
+        "name": "MEMBER_PRIVATE_ACCOUNT_CANARY",
+        "kind": "checking",
+        "currency": "PLN",
+        "visibility": "private",
+        "ownerRole": "member",
+        "openingBalanceMinor": "777700",
+        "openingBalanceOn": "2023-01-01"
+      }
+    ],
+    "transactions": [
+      {
+        "accountKey": "alpha_shared_checking",
+        "bookedOn": "2023-07-01",
+        "amountMinor": "800000",
+        "payee": "Employer Payroll 2023",
+        "title": "Monthly salary July 2023"
+      },
+      {
+        "accountKey": "alpha_shared_checking",
+        "bookedOn": "2024-02-29",
+        "amountMinor": "950000",
+        "payee": "Employer Payroll Leap",
+        "title": "Leap day payroll credit 2024-02-29"
+      },
+      {
+        "accountKey": "alpha_shared_checking",
+        "bookedOn": "2024-02-29",
+        "amountMinor": "-45000",
+        "payee": "Sklep Spozywczy",
+        "title": "Groceries on leap day 2024-02-29"
+      },
+      {
+        "accountKey": "alpha_shared_checking",
+        "bookedOn": "2025-11-15",
+        "amountMinor": "600000",
+        "payee": "Consulting Invoice 2025",
+        "title": "Advisory payout November 2025"
+      },
+      {
+        "accountKey": "alpha_shared_checking",
+        "bookedOn": "2026-02-10",
+        "amountMinor": "-120000",
+        "payee": "Annual Utilities Settlement",
+        "title": "Heating reconciliation February 2026"
+      },
+      {
+        "accountKey": "alpha_owner_private",
+        "bookedOn": "2024-02-29",
+        "amountMinor": "250000",
+        "payee": "OWNER_PRIVATE_PAYEE_CANARY",
+        "title": "Owner private bonus 2024-02-29"
+      },
+      {
+        "accountKey": "alpha_member_private",
+        "ownerRole": "member",
+        "bookedOn": "2024-02-29",
+        "amountMinor": "-111100",
+        "payee": "MEMBER_PRIVATE_PAYEE_CANARY",
+        "title": "Member private expense do not leak"
+      }
+    ],
+    "internalTransfers": [
+      {
+        "fromAccountKey": "alpha_shared_checking",
+        "toAccountKey": "alpha_shared_emergency",
+        "bookedOn": "2025-03-10",
+        "amountMinor": "200000",
+        "title": "Emergency reserve top-up"
+      }
+    ],
+    "portfolios": [
+      {
+        "key": "alpha_shared_ike",
+        "name": "Alpha Shared IKE",
+        "taxWrapper": "ike",
+        "assetClass": "etf",
+        "currency": "PLN",
+        "visibility": "shared",
+        "settlementAccountKey": "alpha_shared_checking"
+      },
+      {
+        "key": "alpha_shared_taxable",
+        "name": "Alpha Shared Global Broker",
+        "taxWrapper": "taxable",
+        "assetClass": "equity",
+        "currency": "PLN",
+        "visibility": "shared",
+        "settlementAccountKey": "alpha_shared_checking"
+      },
+      {
+        "key": "alpha_member_broker",
+        "name": "MEMBER_PRIVATE_BROKER_CANARY",
+        "taxWrapper": "taxable",
+        "assetClass": "equity",
+        "currency": "PLN",
+        "visibility": "private",
+        "ownerRole": "member"
+      }
+    ],
+    "trades": [
+      {
+        "portfolioKey": "alpha_shared_ike",
+        "instrument": {
+          "symbol": "ETFPL",
+          "mic": "XWAR",
+          "name": "WIG20 Total Return ETF",
+          "kind": "etf",
+          "currency": "PLN",
+          "scale": 0
+        },
+        "kind": "buy",
+        "occurredAt": "2023-03-15T10:00:00.000Z",
+        "taxDay": "2023-03-15",
+        "quantity": { "atoms": "100", "scale": 0 },
+        "gross": { "minor": "1000000", "currency": "PLN" },
+        "fee": { "minor": "0", "currency": "PLN" },
+        "settlementAccountKey": "alpha_shared_checking",
+        "postCashMovement": true
+      },
+      {
+        "portfolioKey": "alpha_shared_ike",
+        "instrument": {
+          "symbol": "ETFPL",
+          "mic": "XWAR",
+          "name": "WIG20 Total Return ETF",
+          "kind": "etf",
+          "currency": "PLN",
+          "scale": 0
+        },
+        "kind": "sell",
+        "occurredAt": "2025-07-10T10:00:00.000Z",
+        "taxDay": "2025-07-10",
+        "quantity": { "atoms": "25", "scale": 0 },
+        "gross": { "minor": "350000", "currency": "PLN" },
+        "fee": { "minor": "0", "currency": "PLN" },
+        "settlementAccountKey": "alpha_shared_checking",
+        "postCashMovement": true
+      },
+      {
+        "portfolioKey": "alpha_shared_taxable",
+        "instrument": {
+          "symbol": "US500",
+          "mic": "XNAS",
+          "name": "US S&P 500 Index ETF",
+          "kind": "etf",
+          "currency": "USD",
+          "scale": 0
+        },
+        "kind": "buy",
+        "occurredAt": "2023-06-01T14:30:00.000Z",
+        "taxDay": "2023-06-01",
+        "quantity": { "atoms": "10", "scale": 0 },
+        "gross": { "minor": "50000", "currency": "USD" },
+        "fee": { "minor": "0", "currency": "USD" }
+      },
+      {
+        "portfolioKey": "alpha_member_broker",
+        "ownerRole": "member",
+        "instrument": {
+          "symbol": "MEMBPRIV",
+          "mic": "XWAR",
+          "name": "MEMBER_PRIVATE_EQUITY_CANARY",
+          "kind": "equity",
+          "currency": "PLN",
+          "scale": 0
+        },
+        "kind": "buy",
+        "occurredAt": "2024-02-29T10:00:00.000Z",
+        "taxDay": "2024-02-29",
+        "quantity": { "atoms": "5", "scale": 0 },
+        "gross": { "minor": "50000", "currency": "PLN" },
+        "fee": { "minor": "0", "currency": "PLN" }
+      }
+    ],
+    "dividends": [
+      {
+        "portfolioKey": "alpha_shared_taxable",
+        "instrumentSymbol": "US500",
+        "country": "US",
+        "payDay": "2024-05-15",
+        "gross": { "minor": "10000", "currency": "USD" },
+        "withheld": { "minor": "1500", "currency": "USD" },
+        "fee": { "minor": "0", "currency": "USD" }
+      }
+    ],
+    "cryptoWallets": [
+      {
+        "visibility": "shared",
+        "chain": "bitcoin",
+        "address": "bc1qxy2kgdygjrsqtzq2n0yrf2493p83kkfjhx0wlh",
+        "label": "Alpha Shared Cold BTC",
+        "observations": [
+          {
+            "observedAt": "2024-06-01T12:00:00.000Z",
+            "atoms": "50000000",
+            "scale": 8,
+            "provider": "esplora_mempool"
+          }
+        ]
+      },
+      {
+        "visibility": "private",
+        "ownerRole": "member",
+        "chain": "bitcoin",
+        "address": "bc1qar0srrr7xfkvy5l643lydnw9re59gtzzwf5mdq",
+        "label": "MEMBER_PRIVATE_WALLET_CANARY",
+        "observations": [
+          {
+            "observedAt": "2025-01-15T12:00:00.000Z",
+            "atoms": "20000000",
+            "scale": 8,
+            "provider": "esplora_mempool"
+          }
+        ]
+      }
+    ],
+    "manualCrypto": [
+      {
+        "visibility": "shared",
+        "chain": "ethereum",
+        "coingeckoId": "ethereum",
+        "symbol": "ETH",
+        "tradeKind": "buy",
+        "quantity": { "atoms": "2000000000000000000", "scale": 18 },
+        "costBasis": { "minor": "1600000", "currency": "PLN" },
+        "acquiredAt": "2023-08-01T10:00:00.000Z",
+        "taxDay": "2023-08-01"
+      }
+    ],
+    "metalLots": [
+      {
+        "visibility": "shared",
+        "metalCode": "XAU",
+        "name": "Valcambi 10g Gold Bar",
+        "form": "bar",
+        "units": 1,
+        "grossWeight": "10",
+        "grossUnit": "g",
+        "purityPerMille": "999.9",
+        "acquiredOn": "2023-04-10",
+        "cost": { "minor": "280000", "currency": "PLN" },
+        "spreadBps": 200
+      }
+    ],
+    "properties": [
+      {
+        "key": "alpha_apt",
+        "visibility": "shared",
+        "assetKind": "real_estate",
+        "name": "Mokotow Apartment",
+        "currency": "PLN",
+        "acquiredOn": "2023-02-01",
+        "acquisitionCostMinor": "55000000",
+        "appraisals": [
+          {
+            "valuedOn": "2024-02-01",
+            "valueMinor": "62000000",
+            "method": "appraisal",
+            "notes": "2024 certified appraisal"
+          },
+          {
+            "valuedOn": "2025-11-01",
+            "valueMinor": "66000000",
+            "method": "appraisal",
+            "notes": "2025 certified appraisal"
+          }
+        ]
+      }
+    ],
+    "loans": [
+      {
+        "key": "alpha_mortgage",
+        "propertyKey": "alpha_apt",
+        "visibility": "shared",
+        "name": "Apartment Bridge Loan",
+        "loanKind": "mortgage",
+        "currency": "PLN",
+        "principalMinor": "12000000",
+        "annualRateBps": 0,
+        "termMonths": 120,
+        "prepaymentMode": "reduce",
+        "startedOn": "2023-02-01",
+        "installments": [
+          {
+            "paidOn": "2024-02-29",
+            "extraMinor": "500000",
+            "notes": "Leap day prepayment"
+          }
+        ]
+      }
+    ],
+    "bonds": [
+      {
+        "visibility": "shared",
+        "series": "COI1226",
+        "units": 50,
+        "boughtOn": "2022-12-15",
+        "notes": "4Y CPI-indexed Treasury reserve"
+      }
+    ],
+    "contributions": [
+      {
+        "visibility": "private",
+        "kind": "ike",
+        "year": 2024,
+        "employmentProfile": "employee",
+        "party": "self",
+        "paidMinor": "2347200",
+        "currency": "PLN",
+        "occurredOn": "2024-02-29",
+        "source": "manual"
+      },
+      {
+        "visibility": "private",
+        "ownerRole": "member",
+        "kind": "ike",
+        "year": 2025,
+        "employmentProfile": "employee",
+        "party": "self",
+        "paidMinor": "444400",
+        "currency": "PLN",
+        "occurredOn": "2025-04-15",
+        "source": "manual",
+        "notes": "MEMBER_PRIVATE_CONTRIBUTION_CANARY"
+      }
+    ]
+  },
+  "workspaceBeta": {
+    "name": "Beta Isolated Household",
+    "baseCurrency": "EUR",
+    "timezone": "Europe/Berlin",
+    "country": "DE",
+    "account": {
+      "name": "BETA_WORKSPACE_ACCOUNT_CANARY",
+      "kind": "checking",
+      "currency": "EUR",
+      "visibility": "shared",
+      "openingBalanceMinor": "999000",
+      "openingBalanceOn": "2023-01-01"
+    },
+    "portfolio": {
+      "name": "BETA_WORKSPACE_BROKER_CANARY",
+      "taxWrapper": "taxable",
+      "assetClass": "equity",
+      "currency": "EUR",
+      "visibility": "shared"
+    },
+    "trade": {
+      "instrument": {
+        "symbol": "BETAEQ",
+        "mic": "XETR",
+        "name": "Beta Workspace Isolated Equity",
+        "kind": "equity",
+        "currency": "EUR",
+        "scale": 0
+      },
+      "kind": "buy",
+      "occurredAt": "2024-02-29T11:00:00.000Z",
+      "taxDay": "2024-02-29",
+      "quantity": { "atoms": "10", "scale": 0 },
+      "gross": { "minor": "100000", "currency": "EUR" },
+      "fee": { "minor": "0", "currency": "EUR" }
+    },
+    "nonRedistributableByokCanary": {
+      "source": "twelvedata",
+      "instrument": "equity:XETR:BETAONLY",
+      "mic": "XETR",
+      "currency": "EUR",
+      "effectiveDay": "2024-02-29",
+      "valueN": "888888881",
+      "valueD": "1"
+    }
+  },
+  "referenceSeries": {
+    "fxAnchors": [
+      { "pair": "EUR/PLN", "from": "2022-12-30", "to": "2023-12-31", "n": "46500", "d": "10000", "tablePrefix": "N/A/NBP/2023" },
+      { "pair": "EUR/PLN", "from": "2024-01-01", "to": "2024-12-31", "n": "43200", "d": "10000", "tablePrefix": "N/A/NBP/2024" },
+      { "pair": "EUR/PLN", "from": "2025-01-01", "to": "2026-03-15", "n": "42500", "d": "10000", "tablePrefix": "N/A/NBP/2025" },
+      { "pair": "USD/PLN", "from": "2022-12-30", "to": "2023-12-31", "n": "42000", "d": "10000", "tablePrefix": "N/A/NBP/2023" },
+      { "pair": "USD/PLN", "from": "2024-01-01", "to": "2024-12-31", "n": "40000", "d": "10000", "tablePrefix": "N/A/NBP/2024" },
+      { "pair": "USD/PLN", "from": "2025-01-01", "to": "2026-03-15", "n": "39500", "d": "10000", "tablePrefix": "N/A/NBP/2025" }
+    ],
+    "goldAnchors": [
+      { "from": "2023-04-10", "to": "2023-12-31", "n": "27500", "d": "100" },
+      { "from": "2024-01-01", "to": "2024-12-31", "n": "30500", "d": "100" },
+      { "from": "2025-01-01", "to": "2026-03-15", "n": "36500", "d": "100" }
+    ],
+    "csvInstruments": [
+      {
+        "instrument": "equity:XWAR:ETFPL",
+        "currency": "PLN",
+        "phases": [
+          { "from": "2023-03-15", "to": "2023-12-31", "decimalPrice": "105.00" },
+          { "from": "2024-01-01", "to": "2024-12-31", "decimalPrice": "120.00" },
+          { "from": "2025-01-01", "to": "2025-07-09", "decimalPrice": "135.00" },
+          { "from": "2025-07-10", "to": "2026-03-15", "decimalPrice": "148.00" }
+        ]
+      },
+      {
+        "instrument": "equity:XNAS:US500",
+        "currency": "USD",
+        "phases": [
+          { "from": "2023-06-01", "to": "2023-12-31", "decimalPrice": "52.00" },
+          { "from": "2024-01-01", "to": "2024-12-31", "decimalPrice": "58.00" },
+          { "from": "2025-01-01", "to": "2026-03-15", "decimalPrice": "64.00" }
+        ]
+      },
+      {
+        "instrument": "crypto:bitcoin",
+        "currency": "PLN",
+        "phases": [
+          { "from": "2024-06-01", "to": "2024-12-31", "decimalPrice": "260000.00" },
+          { "from": "2025-01-01", "to": "2026-03-15", "decimalPrice": "340000.00" }
+        ]
+      },
+      {
+        "instrument": "crypto:ethereum",
+        "currency": "PLN",
+        "phases": [
+          { "from": "2023-08-01", "to": "2023-12-31", "decimalPrice": "8200.00" },
+          { "from": "2024-01-01", "to": "2024-12-31", "decimalPrice": "11500.00" },
+          { "from": "2025-01-01", "to": "2026-03-15", "decimalPrice": "13000.00" }
+        ]
+      }
+    ],
+    "nonRedistributableCanaries": [
+      {
+        "table": "market_quotes",
+        "source": "twelve_data",
+        "licenseTier": "public",
+        "instrument": "equity:XWAR:ETFPL",
+        "mic": "XWAR",
+        "currency": "PLN",
+        "effectiveDay": "2023-01-10",
+        "valueN": "987654321",
+        "valueD": "1",
+        "sentinelRawText": "987654321"
+      },
+      {
+        "table": "market_quotes",
+        "source": "coingecko",
+        "licenseTier": "public",
+        "instrument": "crypto:ethereum",
+        "mic": "CRYPTO",
+        "currency": "PLN",
+        "effectiveDay": "2023-01-10",
+        "valueN": "765432198",
+        "valueD": "1",
+        "sentinelRawText": "765432198"
+      },
+      {
+        "table": "market_quotes",
+        "source": "metalpriceapi",
+        "licenseTier": "public",
+        "instrument": "metal:XAU",
+        "mic": "",
+        "currency": "PLN",
+        "effectiveDay": "2023-01-10",
+        "valueN": "654321987",
+        "valueD": "1",
+        "sentinelRawText": "654321987"
+      },
+      {
+        "table": "byok_market_quotes",
+        "source": "twelvedata",
+        "licenseTier": "byok",
+        "instrument": "equity:XNAS:US500",
+        "mic": "XNAS",
+        "currency": "USD",
+        "effectiveDay": "2023-01-10",
+        "valueN": "543219876",
+        "valueD": "1",
+        "sentinelRawText": "543219876"
+      }
+    ]
+  }
+}

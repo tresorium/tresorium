@@ -1,0 +1,1191 @@
+{
+  "brand": {
+    "name": "Tresorium",
+    "subtitle": "Sistem de finanțe personale și avere"
+  },
+  "common": {
+    "cancel": "Anulează",
+    "close": "Închide",
+    "save": "Salvează",
+    "saving": "Se salvează…",
+    "retry": "Încearcă din nou",
+    "signOut": "Deconectare",
+    "skipToContent": "Sari la conținutul principal",
+    "navigation": "Navigare principală",
+    "toggleMenu": "Comută meniul de navigare",
+    "switchLanguage": "Schimbă limba interfeței",
+    "optIn": "Opțional",
+    "active": "Activ",
+    "enabledCount": "{{count}} active",
+    "delete": "Șterge",
+    "loading": "Se încarcă…"
+  },
+  "nav": {
+    "dashboard": "Tablou de bord",
+    "cashflow": "Flux și Sankey",
+    "budgets": "Bugete",
+    "goals": "Obiective",
+    "investments": "Investiții",
+    "netWorth": "Avere netă",
+    "crypto": "Solduri cripto",
+    "metals": "Metale prețioase",
+    "property": "Imobile și datorii",
+    "retirement": "Limite pensie",
+    "bonds": "Obligațiuni de stat",
+    "taxReport": "Raport fiscal (PIT-38)",
+    "capture": "Bonuri și captură",
+    "archive": "Arhivă și garanții",
+    "subscriptions": "Abonamente",
+    "methods": "Carduri și metode",
+    "forecast": "Prognoză",
+    "household": "Gospodărie",
+    "settlements": "Decontări",
+    "transactions": "Introducere rapidă",
+    "import": "Import extrase",
+    "banks": "Conexiuni bancare",
+    "accounts": "Conturi",
+    "rules": "Categorii și reguli",
+    "export": "Backup complet",
+    "onboarding": "Configurare spațiu",
+    "assistant": "Asistent AI și MCP",
+    "suggestions": "Sugestii AI",
+    "aiSettings": "AI și consimțământ",
+    "security": "Securitate și acces",
+    "workspacesSwitch": "Spații și părăsire",
+    "activeModulesTitle": "Module active",
+    "groups": {
+      "daily": "Zilnic",
+      "planning": "Planificare",
+      "wealth": "Avere",
+      "system": "Sistem"
+    },
+    "start": "Start",
+    "transactionsShort": "Tranzacții",
+    "wealthHub": "Avere",
+    "moreGroup": "Mai mult",
+    "modeSimple": "Mod simplu",
+    "modeFull": "Mod complet",
+    "modeSwitchLabel": "Schimbă modul de navigare",
+    "businessIncome": "Venituri",
+    "businessCosts": "Costuri și taxe",
+    "businessDocuments": "Documente",
+    "businessAccountant": "Pentru contabil",
+    "connections": "Conexiuni și date",
+    "valuations": "Evaluări"
+  },
+  "viewSwitcher": {
+    "label": "Vizualizare domeniu",
+    "mine": "Ale mele",
+    "ours": "Ale noastre",
+    "all": "Toate",
+    "hintMine": "Doar conturile, tranzacțiile, bugetele și rapoartele tale private",
+    "hintOurs": "Doar conturile, tranzacțiile, bugetele și rapoartele partajate ale gospodăriei",
+    "hintAll": "Toate datele vizibile pentru tine: înregistrările partajate ale gospodăriei plus propriile înregistrări private"
+  },
+  "appearance": {
+    "button": "Aspect",
+    "title": "Temă și aspect",
+    "description": "Previzualizează și salvează tema vizuală, modul de culoare și aspectul navigării.",
+    "themeLabel": "Temă vizuală",
+    "modeLabel": "Mod de culoare",
+    "layoutLabel": "Aspect navigare",
+    "save": "Salvează aspectul",
+    "saving": "Se salvează…",
+    "saveError": "Nu s-au putut salva preferințele de aspect.",
+    "themes": {
+      "emerald": "Smarald Neo",
+      "cobalt": "Sticlă Cobalt",
+      "swiss": "Bancă privată elvețiană",
+      "nordic": "Nordic calm",
+      "terminal": "Fintech Pro",
+      "organic": "Artizanal organic"
+    },
+    "modes": {
+      "light": "Luminos",
+      "dark": "Întunecat",
+      "system": "Sistem"
+    },
+    "layouts": {
+      "sidebar": "Bară laterală",
+      "top-nav": "Meniu sus"
+    },
+    "motionLabel": "Animații",
+    "motion": {
+      "full": "Complete",
+      "reduced": "Reduse",
+      "off": "Oprite"
+    }
+  },
+  "countries": {
+    "PL": "Polonia (PL)",
+    "DE": "Germania (DE)",
+    "GB": "Regatul Unit (GB)",
+    "US": "Statele Unite (US)",
+    "FR": "Franța (FR)",
+    "CZ": "Cehia (CZ)",
+    "CH": "Elveția (CH)",
+    "NL": "Țările de Jos (NL)",
+    "SE": "Suedia (SE)",
+    "CA": "Canada (CA)"
+  },
+  "modules": {
+    "budgets": {
+      "title": "Bugete",
+      "description": "Plicuri lunare pe categorii, plafoane și alerte de prag."
+    },
+    "goals": {
+      "title": "Obiective de economisire",
+      "description": "Fond de urgență și ținte dedicate de economisire."
+    },
+    "subscriptions_cards": {
+      "title": "Abonamente și carduri",
+      "description": "Facturi recurente, urmărirea expirării cardurilor și prognoza fluxului de numerar."
+    },
+    "receipts_invoices": {
+      "title": "Bonuri și facturi",
+      "description": "Seif criptat pentru bonuri, garanții și facturi VAT."
+    },
+    "investments_net_worth": {
+      "title": "Investiții și avere netă",
+      "description": "Portofolii, obligațiuni, lingouri și avere netă consolidată."
+    },
+    "household": {
+      "title": "Gospodărie și împărțiri",
+      "description": "Bugete partajate și decontări echitabile între parteneri."
+    },
+    "country_packs": {
+      "title": "Pachete de țară",
+      "description": "Parsere bancare locale, cursuri FX oficiale și instrumente fiscale."
+    },
+    "ai_assistant": {
+      "title": "Asistent AI",
+      "description": "Copilot financiar local sau BYOK activat opțional (oprit implicit)."
+    },
+    "data_health": {
+      "title": "Sănătatea datelor",
+      "description": "Diagnosticare pentru categorii lipsă, goluri FX și igiena registrului."
+    },
+    "inbox": {
+      "title": "Inbox financiar",
+      "description": "Schițe primite și elemente în așteptare verificate înainte de înregistrare."
+    },
+    "projects": {
+      "title": "Proiecte și evenimente",
+      "description": "Bugete multianuale sau multi-perioadă pentru renovări, călătorii și proiecte speciale."
+    },
+    "personal_loans": {
+      "title": "Împrumuturi personale",
+      "description": "Împrumuturi private și datorii între familie sau prieteni."
+    },
+    "contracts": {
+      "title": "Contracte și reînnoiri",
+      "description": "Termene contractuale, perioade de preaviz și mementouri de reînnoire."
+    },
+    "asset_costs": {
+      "title": "Costuri de deținere a activelor",
+      "description": "Costul total de deținere (TCO) pentru proprietăți și vehicule (necesită Investiții și avere netă)."
+    },
+    "personal_inflation": {
+      "title": "Inflație personală",
+      "description": "Inflația cheltuielilor gospodăriei comparată cu indicele oficial al prețurilor de consum."
+    },
+    "portfolio_planning": {
+      "title": "Planificarea portofoliului",
+      "description": "Alocări țintă, verificări de deviere și reechilibrare prin contribuții (necesită Investiții și avere netă)."
+    },
+    "broker_sync": {
+      "title": "Sincronizare brokeri",
+      "description": "Sincronizare opțională doar-citire cu brokerii (necesită Investiții și avere netă)."
+    },
+    "emergency_vault": {
+      "title": "Seif de urgență",
+      "description": "Listă de continuitate protejată prin re-autentificare și mementouri periodice de revizuire."
+    },
+    "family_allowances": {
+      "title": "Alocații de familie",
+      "description": "Bani de buzunar pentru copii și programe de alocații (necesită Gospodărie și împărțiri)."
+    },
+    "business": {
+      "title": "Afaceri",
+      "description": "Instrumente de flux de numerar și pregătire fiscală disponibile doar într-un spațiu de lucru de tip afacere."
+    }
+  },
+  "offline": {
+    "badge": "Mod offline",
+    "title": "Ești offline",
+    "description": "Datele financiare rămân ascunse cât timp ești offline și nu sunt niciodată stocate pe acest dispozitiv. Reconectează-te la rețea pentru a verifica sesiunea și a continua.",
+    "privacyNote": "Spațiu exclusiv online · Zero stocare financiară locală",
+    "retry": "Reîncearcă conexiunea",
+    "retrying": "Se verifică conexiunea…"
+  },
+  "security": {
+    "patScopes": {
+      "legend": "Permisiuni",
+      "readFinance": "Finanțe doar-citire (Asistent și MCP)",
+      "readTransactions": "Citire tranzacții",
+      "writeTransactions": "Scriere tranzacții",
+      "readAccounts": "Citire conturi",
+      "writeAccounts": "Scriere conturi",
+      "readBudgets": "Citire bugete",
+      "readReports": "Citire rapoarte",
+      "readDocuments": "Citire documente",
+      "readReceipts": "Citire bonuri",
+      "writeReceipts": "Scriere bonuri"
+    },
+    "never": "Niciodată",
+    "copy": "Copiază",
+    "copyAll": "Copiază tot",
+    "copied": "Copiat",
+    "header": {
+      "subtitle": "Identitate și securitate",
+      "protectedBadge": "Autentificare protejată"
+    },
+    "auth": {
+      "heroTitle": "Securitate privată și calmă pentru finanțele familiei.",
+      "heroDescription": "Conectează-te cu parolă, passkey sau verificare în doi pași.",
+      "bulletPasskey": "Autentificare rapidă, rezistentă la phishing cu passkey",
+      "bulletTwoFactor": "Aplicație de autentificare (2FA) și coduri de rezervă unice",
+      "bulletPrivacy": "Izolare strictă a spațiului și stocare criptată",
+      "techArchitecture": "Protejat cu Argon2id, WebAuthn, TOTP criptat și PostgreSQL RLS.",
+      "backToSignIn": "Înapoi la conectare",
+      "twoFactorTitle": "Verificare în doi pași",
+      "twoFactorDescription": "Introdu codul din aplicație sau un cod de recuperare.",
+      "totpModeTab": "Cod aplicație",
+      "recoveryModeTab": "Cod de recuperare",
+      "totpCodeLabel": "Cod din 6 cifre",
+      "verifyTotpAction": "Verifică codul",
+      "recoveryCodeLabel": "Cod unic de recuperare",
+      "verifyRecoveryAction": "Verifică codul",
+      "signInTab": "Conectare",
+      "signUpTab": "Creează cont",
+      "emailLabel": "Adresă de e-mail",
+      "emailPlaceholder": "tu@exemplu.ro",
+      "passwordLabel": "Parolă",
+      "passwordPlaceholder": "Introdu parola",
+      "signInPasswordAction": "Conectare cu parolă",
+      "orSeparator": "sau",
+      "signInPasskeyAction": "Conectare cu passkey",
+      "fullNameLabel": "Nume complet",
+      "fullNamePlaceholder": "Andrei Popescu",
+      "newPasswordLabel": "Parolă (minim 8 caractere)",
+      "newPasswordPlaceholder": "Frază de acces puternică",
+      "createAccountAction": "Creează cont",
+      "signInHeading": "Conectare la Tresorium",
+      "signUpHeading": "Creează contul Tresorium",
+      "heroTitleSignUp": "Deschide seiful tău financiar privat în 30 de secunde.",
+      "heroDescriptionSignUp": "Creează un cont cu o parolă puternică. Poți adăuga passkey sau 2FA oricând din Securitate.",
+      "authTabsLabel": "Conectare sau creare cont",
+      "twoFactorTabsLabel": "Metodă de verificare în doi pași",
+      "showPassword": "Arată parola",
+      "hidePassword": "Ascunde parola",
+      "signingIn": "Conectare…",
+      "signingInPasskey": "Se așteaptă passkey…",
+      "creatingAccount": "Creare cont…",
+      "verifyingCode": "Verificare…",
+      "validation": {
+        "emailRequired": "Introdu o adresă de e-mail validă.",
+        "passwordRequired": "Introdu parola.",
+        "nameRequired": "Introdu numele tău.",
+        "passwordTooShort": "Folosește cel puțin 8 caractere pentru parolă.",
+        "codeRequired": "Introdu codul de verificare.",
+        "termsRequired": "Acceptă Termenii și condițiile pentru a crea un cont.",
+        "turnstileRequired": "Finalizează verificarea înainte de a continua.",
+        "passwordMismatch": "Parolele nu coincid."
+      },
+      "forgotPasswordLink": "Ai uitat parola?",
+      "termsAcceptPrefix": "Accept",
+      "termsLinkLabel": "Termenii și condițiile",
+      "termsAndSeparator": "și",
+      "privacyLinkLabel": "Politica de confidențialitate",
+      "updatesOptInLabel": "Primește ocazional noutăți despre produs prin e-mail (opțional)",
+      "verification": {
+        "title": "Verifică-ți căsuța de e-mail",
+        "description": "Am trimis un link de verificare la {{email}}. Deschide-l în 24 de ore pentru a activa contul.",
+        "resendAction": "Retrimite e-mailul de verificare",
+        "resending": "Se trimite…",
+        "resentStatus": "E-mailul de verificare a fost retrimis. Verifică-ți căsuța de e-mail."
+      },
+      "forgot": {
+        "title": "Resetează parola",
+        "description": "Introdu adresa de e-mail a contului și îți vom trimite un link de resetare.",
+        "submitAction": "Trimite link de resetare",
+        "submitting": "Se trimite…",
+        "sentStatus": "Dacă există un cont cu acest e-mail, am trimis un link de resetare a parolei."
+      },
+      "reset": {
+        "title": "Setează o parolă nouă",
+        "description": "Alege o parolă nouă puternică. Toate sesiunile active vor fi deconectate.",
+        "newPasswordLabel": "Parolă nouă (minim 8 caractere)",
+        "confirmPasswordLabel": "Confirmă parola nouă",
+        "submitAction": "Actualizează parola",
+        "submitting": "Se salvează…",
+        "successStatus": "Parola a fost actualizată. Conectează-te cu noua parolă."
+      }
+    },
+    "session": {
+      "checking": "Se verifică sesiunea…",
+      "authenticated": "Autentificat",
+      "totpEnabled": "2FA activ",
+      "totpOff": "2FA inactiv",
+      "title": "Securitate și conectare",
+      "signedInAs": "Conectat ca {{email}}",
+      "accountIdDetails": "Identificator cont"
+    },
+    "reauth": {
+      "title": "Confirmă parola pentru modificări de securitate",
+      "description": "Modificările sensibile necesită o confirmare recentă.",
+      "passwordPlaceholder": "Parola curentă",
+      "passwordAria": "Parola curentă pentru confirmare",
+      "confirmAction": "Confirmă identitatea"
+    },
+    "passkeys": {
+      "title": "Passkeys",
+      "description": "Conectare rapidă cu Face ID, Touch ID, Windows Hello sau cheie hardware.",
+      "label": "Nume passkey",
+      "defaultDeviceName": "Dispozitiv principal",
+      "defaultName": "Passkey Tresorium",
+      "placeholder": "Nume dispozitiv (ex. Laptop Touch ID)",
+      "registerAction": "Adaugă passkey",
+      "registeredCount": "Passkeys înregistrate ({{count}})",
+      "empty": "Niciun passkey înregistrat încă.",
+      "synced": "Passkey sincronizat",
+      "deviceBound": "Doar acest dispozitiv",
+      "removeAction": "Elimină"
+    },
+    "totp": {
+      "title": "Aplicație 2FA și coduri de recuperare",
+      "description": "Adaugă codul din 6 cifre și păstrează codurile de rezervă.",
+      "enablePasswordLabel": "Confirmă parola pentru a activa 2FA",
+      "enableAction": "Activează 2FA",
+      "setupKeyTitle": "Cheie de configurare",
+      "recoveryCodesSaveTitle": "Coduri unice de recuperare (păstrează-le sigur)",
+      "confirmCodeLabel": "Introdu codul din 6 cifre din aplicație",
+      "confirmAction": "Confirmă 2FA",
+      "activeRecoveryCodes": "Coduri de recuperare active",
+      "managePasswordLabel": "Confirmă parola pentru modificări 2FA",
+      "regenerateAction": "Generează coduri noi",
+      "disableAction": "Dezactivează 2FA"
+    },
+    "sessions": {
+      "title": "Dispozitive și sesiuni active",
+      "description": "Verifică browserele conectate și deconectează dispozitive de la distanță.",
+      "refreshAria": "Reîmprospătează sesiunile active",
+      "refresh": "Reîmprospătează",
+      "activeCount": "Sesiuni active ({{count}})",
+      "empty": "Nu există sesiuni active.",
+      "browserFallback": "Sesiune browser",
+      "currentDevice": "Acest dispozitiv",
+      "ipAndActive": "IP: {{ip}} · Activă {{activeAt}}",
+      "unknownIp": "necunoscut",
+      "expiresAt": "Expiră {{expiresAt}}",
+      "revokeAction": "Deconectează",
+      "technicalDetails": "Technical details"
+    },
+    "pat": {
+      "title": "Tokenuri personale de acces",
+      "description": "Tokenuri cu permisiuni limitate pentru scripturi și backupuri.",
+      "createdTitle": "Copiază tokenul acum — se afișează o singură dată",
+      "createdMeta": "{{name}} · expiră {{expiresAt}}",
+      "dismissAria": "Închide tokenul",
+      "nameLabel": "Nume token",
+      "namePlaceholder": "Script backup / Sincronizare citire",
+      "expirationLabel": "Expirare",
+      "daysOption": "{{count}} zile",
+      "createAction": "Creează token",
+      "activeCount": "Tokenuri active ({{count}})",
+      "empty": "Nu există tokenuri active.",
+      "expiresAndUsed": "Expiră {{expiresAt}} · Ultima utilizare {{lastUsedAt}}",
+      "revokeAction": "Revocă"
+    },
+    "status": {
+      "accountCreated": "Cont creat și spațiul personal este gata.",
+      "twoFactorRequired": "Parolă acceptată. Finalizează verificarea în doi pași.",
+      "signedIn": "Conectare reușită.",
+      "signedInPasskey": "Conectat cu passkey.",
+      "twoFactorVerified": "Verificare în doi pași finalizată.",
+      "signedInRecovery": "Conectat cu cod unic de recuperare.",
+      "signedOut": "Deconectat.",
+      "reauthSuccess": "Identitate confirmată.",
+      "passkeyRegistered": "Passkey adăugat.",
+      "passkeyRemoved": "Passkey eliminat.",
+      "totpPendingConfirm": "Salvează codurile și introdu codul din 6 cifre.",
+      "totpEnabled": "Autentificarea 2FA este activă.",
+      "recoveryRegenerated": "Coduri noi generate.",
+      "totpDisabled": "Autentificarea 2FA a fost dezactivată.",
+      "currentSessionRevoked": "Sesiunea curentă a fost închisă.",
+      "sessionRevoked": "Sesiunea dispozitivului a fost închisă.",
+      "patCreated": "Token creat. Copiază-l acum.",
+      "patRevoked": "Token revocat."
+    },
+    "errors": {
+      "signUpFailed": "Nu s-a putut crea contul.",
+      "invalidCredentials": "E-mail sau parolă incorecte.",
+      "signInFailed": "Conectarea a eșuat.",
+      "passkeyFailed": "Conectarea cu passkey a eșuat.",
+      "invalidTotp": "Cod invalid.",
+      "invalidRecovery": "Cod de recuperare invalid sau folosit.",
+      "signOutFailed": "Deconectarea a eșuat.",
+      "csrfUnavailable": "Token de securitate indisponibil. Reîncarcă pagina.",
+      "reauthFailed": "Verificarea parolei a eșuat.",
+      "passkeyRegisterFailed": "Nu s-a putut adăuga passkey.",
+      "passkeyDeleteFailed": "Nu s-a putut elimina passkey.",
+      "totpInitFailed": "Nu s-a putut inițializa 2FA.",
+      "totpMissingUri": "Cheia 2FA nu a putut fi generată.",
+      "recoveryRegenFailed": "Nu s-au putut genera coduri noi.",
+      "totpDisableFailed": "Nu s-a putut dezactiva 2FA.",
+      "sessionRevokeFailed": "Nu s-a putut închide sesiunea.",
+      "patScopeRequired": "Selectează cel puțin o permisiune.",
+      "patCreateFailed": "Nu s-a putut crea tokenul.",
+      "patRevokeFailed": "Nu s-a putut revoca tokenul.",
+      "emailNotVerified": "Confirmă mai întâi adresa de e-mail pentru a te conecta.",
+      "registrationCapReached": "Capacitatea de înregistrare este momentan plină.",
+      "registrationClosed": "Înregistrarea de conturi noi este momentan închisă.",
+      "turnstileFailed": "Verificarea a eșuat. Încearcă din nou.",
+      "resendVerificationFailed": "Nu am putut retrimite e-mailul de verificare.",
+      "passwordResetRequestFailed": "Nu am putut trimite e-mailul de resetare a parolei.",
+      "passwordResetFailed": "Nu am putut reseta parola. Linkul ar putea fi expirat.",
+      "invalidResetToken": "Acest link de resetare este invalid sau a expirat."
+    },
+    "accountStatus": {
+      "title": "Starea contului și a spațiului",
+      "statusActive": "Activ",
+      "statusExpiringSoon": "Expiră curând",
+      "statusExpired": "Doar citire",
+      "statusSuspended": "Suspendat",
+      "activeUntil": "Activ până la {{date}}",
+      "expiredOn": "Expirat pe {{date}}",
+      "graceUntil": "Acces doar citire până la {{date}}",
+      "exportAlwaysAvailable": "Exportul complet ZIP rămâne disponibil în orice moment.",
+      "exportZipAction": "Descarcă exportul ZIP",
+      "storageLabel": "Stocare documente",
+      "storageUsage": "{{used}} MB / {{limit}} MB",
+      "bannerExpiringSoon": "Accesul contului expiră pe {{date}}. Exportul complet ZIP este mereu disponibil.",
+      "bannerGrace": "Mod doar citire activ. Datele rămân vizibile și exportabile ca ZIP până la {{date}}.",
+      "bannerGraceNoDate": "Mod doar citire activ. Datele rămân vizibile și exportabile ca ZIP.",
+      "bannerSuspended": "Modificările în spațiu sunt suspendate. Poți consulta datele și descărca un export ZIP complet.",
+      "bannerManageLink": "Starea contului"
+    },
+    "deleteAccount": {
+      "title": "Șterge contul",
+      "description": "Elimină definitiv contul, spațiile deținute, datele private și documentele criptate.",
+      "openAction": "Șterge contul",
+      "dialogTitle": "Ștergi definitiv contul?",
+      "dialogDescription": "Aceasta elimină imediat spațiile deținute, înregistrările private și documentele stocate. Înregistrările de audit de securitate rămân pseudonimizate.",
+      "exportReminder": "Descarcă o copie de rezervă ZIP înainte de a șterge contul.",
+      "exportAction": "Descarcă copia ZIP",
+      "activeWorkspaceExportNote": "Această arhivă ZIP exportă doar spațiul de lucru activ în prezent ({{workspace}}).",
+      "otherWorkspacesNote": "Comutați la celelalte spații de lucru și exportați-le separat înainte de ștergere: {{workspaces}}.",
+      "personalWorkspaceFallback": "Spațiu personal",
+      "householdWorkspaceFallback": "Spațiu de familie",
+      "businessWorkspaceFallback": "Spațiu de afaceri",
+      "passwordLabel": "Confirmă parola actuală pentru a continua",
+      "passwordPlaceholder": "Parola actuală",
+      "confirmAction": "Șterge contul",
+      "deleting": "Se șterge…",
+      "errors": {
+        "ownershipTransferRequired": "Transferă proprietatea spațiilor de familie partajate cu alți membri activi înainte de a șterge contul.",
+        "reauthRequired": "Introdu parola actuală pentru a confirma ștergerea contului.",
+        "deleteFailed": "Nu am putut șterge contul."
+      }
+    },
+    "blikPreferences": {
+      "title": "Telefon BLIK pentru mementouri de decontare",
+      "description": "Număr opțional inclus atunci când compui manual mementouri în Împrumuturi personale.",
+      "label": "Numărul tău de telefon BLIK (opțional)",
+      "placeholder": "+48 501 234 567",
+      "saveAction": "Salvează numărul BLIK",
+      "clearAction": "Șterge",
+      "privacyNote": "Stocat strict în preferințele tale private — niciodată partajat cu alți membri, niciodată atașat contrapărților și exclus din exporturile financiare.",
+      "savedNotice": "Numărul de telefon BLIK a fost salvat.",
+      "clearedNotice": "Numărul de telefon BLIK a fost eliminat.",
+      "cardSecretError": "Numerele de card, CVV și PIN sunt strict interzise.",
+      "invalidError": "Introdu între 9 și 15 cifre cu '+' opțional la început (ex. +48501234567).",
+      "saveError": "Nu s-a putut salva numărul BLIK. Încearcă din nou."
+    }
+  },
+  "onboarding": {
+    "badge": "Configurare în 30 de secunde",
+    "title": "Configurează spațiul tău Tresorium",
+    "subtitle": "Alege limba, regiunea, modulele și aspectul. Poți schimba totul oricând mai târziu fără a pierde date.",
+    "languageLabel": "Limba interfeței",
+    "languageEn": "English",
+    "languagePl": "Polski",
+    "regionSection": "Regiune și monedă",
+    "countryLabel": "Țară",
+    "countryPlaceholder": "Selectează țara",
+    "countryPackAvailable": "Include pachetul de țară {{pack}}",
+    "timezoneLabel": "Fus orar",
+    "timezonePlaceholder": "Selectează fusul orar",
+    "currencyLabel": "Monedă de bază",
+    "currencyPlaceholder": "Selectează moneda",
+    "presetSection": "Complexitatea spațiului",
+    "presets": {
+      "simple": {
+        "title": "Simplu",
+        "description": "Bugete plus pachetul local de țară atunci când este disponibil."
+      },
+      "standard": {
+        "title": "Standard",
+        "description": "Bugete, obiective, abonamente, carduri, bonuri și pachetul de țară."
+      },
+      "full": {
+        "title": "Complet",
+        "description": "Toate modulele de finanțe, avere și gospodărie (AI rămâne opțional)."
+      },
+      "custom": {
+        "title": "Selecție personalizată",
+        "description": "Alege exact modulele pe care le vrei active acum."
+      }
+    },
+    "customModulesTitle": "Selectează modulele active",
+    "customModulesHint": "Dezactivarea unui modul îi ascunde doar instrumentele din spațiul de lucru și nu șterge niciodată date.",
+    "workspaceKinds": {
+      "personal": "Personal",
+      "household": "Gospodărie",
+      "business": "Afaceri"
+    },
+    "moduleDependencies": {
+      "requires": "Necesită: {{modules}}",
+      "usedBy": "Necesar pentru: {{modules}}",
+      "workspaceKindOnly": "Doar pentru spațiu {{kind}}",
+      "disableConfirmTitle": "Dezactivezi {{module}} și modulele dependente?",
+      "disableConfirmDescription": "Dezactivarea {{module}} va dezactiva și următoarele module dependente: {{dependents}}. Datele existente vor fi păstrate.",
+      "disableConfirmAction": "Dezactivează toate cele enumerate"
+    },
+    "appearanceSection": "Temă vizuală și aspect",
+    "submit": "Finalizează și deschide tabloul de bord",
+    "submitting": "Se salvează spațiul…",
+    "errorTitle": "Nu s-au putut salva preferințele",
+    "errorFallback": "Verifică selecțiile și încearcă din nou.",
+    "stepIndicator": "Step {{current}} of {{total}}",
+    "nextStep": "Next",
+    "prevStep": "Back",
+    "finishQuick": "Finalizează cu valorile implicite",
+    "steps": {
+      "language": "Language",
+      "region": "Country & currency",
+      "goals": "Your goals",
+      "appearance": "Appearance"
+    },
+    "tresoStep1": "Hi! I'm Treso. Pick the language that feels most natural to you.",
+    "tresoStep2": "Alege țara și moneda de bază, apoi confirmă fusul orar.",
+    "tresoStep3": "What do you want to organize first? I'll enable only the tools you need.",
+    "tresoStep4": "Pick the mood of your financial studio — tap any theme to preview it live.",
+    "timezoneAutoSummary": "Auto-detected time zone: {{tz}}",
+    "timezoneChangeToggle": "Change time zone",
+    "goalsSectionTitle": "What would you like to track?",
+    "goalsSectionHint": "Pick any combination of goals or choose a preset below.",
+    "advancedPresetsToggle": "Presets & manual module switches",
+    "lifeGoals": {
+      "everyday": {
+        "title": "Everyday spending & budget",
+        "desc": "Monthly category limits and cashflow pulse."
+      },
+      "savings": {
+        "title": "Cushion & savings goals",
+        "desc": "Build an emergency fund or save for a milestone."
+      },
+      "bills": {
+        "title": "Bills, contracts & receipts",
+        "desc": "Reminders for subscriptions, warranties, and renewals."
+      },
+      "wealth": {
+        "title": "Wealth, investing & retirement",
+        "desc": "Portfolios, bonds, metals, property, and retirement limits."
+      },
+      "household": {
+        "title": "Shared household finances",
+        "desc": "Shared budgets and calm household settlements."
+      },
+      "local": {
+        "title": "Local country pack",
+        "desc": "Official FX rates, local bank parsers, and tax limits."
+      }
+    },
+    "revisitBadge": "Setări spațiu de lucru",
+    "revisitTitle": "Editează configurarea spațiului",
+    "saveSettings": "Salvează setările",
+    "allLanguagesLabel": "Toate cele 22 de limbi",
+    "showAllLanguages": "Arată toate cele {{count}} limbi",
+    "showPopularLanguages": "Arată limbile populare",
+    "timezoneDeviceSummary": "Detectat de pe acest dispozitiv: {{tz}}",
+    "timezoneCountrySummary": "Sugerat pentru țara aleasă: {{tz}}",
+    "timezoneSavedSummary": "Fus orar salvat: {{tz}}",
+    "timezoneManualSummary": "Fus orar selectat: {{tz}}",
+    "countryPackNames": {
+      "PL": "Polonia (cursuri NBP, PIT-38, IKE/IKZE)"
+    },
+    "previewSampleLabel": "Sold exemplu al seifului",
+    "previewLiquidBadge": "Numerar și conturi",
+    "previewGoalBadge": "Fond de urgență",
+    "layoutDesktopHint": "Bara laterală și bara de sus se aplică pe ecrane de tabletă și desktop."
+  },
+  "accounts": {
+    "title": "Conturi",
+    "subtitle": "Urmărește conturi curente, de economii, numerar, credit, plăți și subconturi imbricate cu solduri exacte la nivel de subdiviziune.",
+    "addAccount": "Cont nou",
+    "showArchived": "Arată arhivate",
+    "asOfDate": "La data de {{day}}",
+    "activeCount": "{{count}} active",
+    "summaryTitle": "Sold total pe monede",
+    "loadingTitle": "Se încarcă conturile…",
+    "loadingDescription": "Se preiau conturile vizibile ale spațiului și soldurile exacte.",
+    "errorTitle": "Nu s-au putut încărca conturile",
+    "errorDescription": "Serverul nu a returnat lista de conturi. Încearcă din nou.",
+    "emptyTitle": "Încă nu există conturi",
+    "emptyDescription": "Creează primul tău cont curent, de economii, numerar sau de plăți cu un sold inițial pentru a începe evidența.",
+    "createFirst": "Creează primul cont",
+    "kinds": {
+      "checking": "Curent",
+      "savings": "Economii",
+      "cash": "Numerar",
+      "credit": "Credit",
+      "payment": "Plăți",
+      "subaccount": "Subcont"
+    },
+    "scopes": {
+      "shared": "Partajat",
+      "private": "Privat"
+    },
+    "archivedBadge": "Arhivat",
+    "openingInfo": "Sold inițial {{amount}} la {{day}}",
+    "parentInfo": "Subcont al {{parent}}",
+    "edit": "Editează",
+    "archive": "Arhivează",
+    "unarchive": "Restaurează",
+    "archiveHistoryHint": "Arhivarea ascunde contul din vizualizările active, păstrând întregul său istoric din registru.",
+    "dialog": {
+      "createTitle": "Creează cont",
+      "createDescription": "Setează tipul contului, moneda, domeniul și soldul inițial la o anumită dată.",
+      "editTitle": "Editează contul",
+      "editDescription": "Actualizează metadatele contului sau soldul inițial. Domeniul rămâne fix după creare.",
+      "nameLabel": "Numele contului",
+      "namePlaceholder": "ex. Cont curent principal",
+      "kindLabel": "Tip cont",
+      "currencyLabel": "Monedă",
+      "scopeLabel": "Domeniu",
+      "scopeImmutableHint": "Domeniul nu poate fi schimbat după creare.",
+      "parentLabel": "Cont părinte (opțional)",
+      "parentNone": "Niciunul (cont principal)",
+      "openingBalanceLabel": "Sold inițial",
+      "openingBalanceHint": "Folosește punctul zecimal (precizie: {{scale}} zecimale pentru {{currency}}).",
+      "openingDateLabel": "Data soldului inițial",
+      "submitCreate": "Creează cont",
+      "submitEdit": "Salvează modificările",
+      "submitting": "Se salvează…",
+      "errors": {
+        "nameRequired": "Introdu un nume de cont (1–120 caractere).",
+        "invalidAmount": "Introdu o sumă zecimală validă pentru {{currency}} (maxim {{scale}} zecimale).",
+        "overflow": "Suma depășește intervalul maxim întreg acceptat de registru.",
+        "dateRequired": "Selectează o dată validă pentru soldul inițial.",
+        "revisionConflict": "Acest cont a fost modificat în altă parte. Reîncarcă și încearcă din nou.",
+        "currencyConflict": "Moneda nu poate fi schimbată după ce există tranzacții înregistrate pe acest cont.",
+        "forbidden": "Rolul tău în spațiul de lucru nu permite modificarea conturilor.",
+        "generic": "Nu s-a putut salva contul. Verifică câmpurile și încearcă din nou."
+      }
+    }
+  },
+  "quickEntry": {
+    "title": "Introducere rapidă și registru",
+    "subtitle": "Înregistrează o cheltuială sau un venit în câteva secunde cu subdiviziuni exacte, împarte pe categorii sau anulează fără a pierde istoricul.",
+    "expense": "Cheltuială",
+    "income": "Venit",
+    "amountLabel": "Sumă",
+    "amountPlaceholder": "0.00",
+    "accountLabel": "Cont",
+    "dateLabel": "Dată",
+    "categoryLabel": "Categorie",
+    "uncategorized": "Necategorizat",
+    "addCategory": "Categorie nouă",
+    "newCategoryPlaceholder": "Nume categorie",
+    "createCategory": "Adaugă",
+    "payeeLabel": "Beneficiar (opțional)",
+    "payeePlaceholder": "ex. Brutărie, Supermarket",
+    "noteLabel": "Notă (opțional)",
+    "notePlaceholder": "Descriere scurtă",
+    "taxDeductibleLabel": "Deductibil fiscal (%)",
+    "costCenterLabel": "Centru de cost",
+    "submit": "Salvează",
+    "submitting": "Se salvează…",
+    "savedToast": "Tranzacție înregistrată.",
+    "noAccountsTitle": "Creează mai întâi un cont",
+    "noAccountsDescription": "Adaugă cel puțin un cont activ pentru a începe să înregistrezi tranzacții.",
+    "goToAccounts": "Deschide conturile",
+    "loadingTitle": "Se încarcă registrul…",
+    "loadingDescription": "Se preiau conturile active, categoriile și înregistrările recente.",
+    "errorTitle": "Nu s-a putut încărca registrul",
+    "errorDescription": "Serverul nu a returnat datele registrului. Încearcă din nou.",
+    "listTitle": "Tranzacții recente",
+    "filteredTitle": "Tranzacții filtrate",
+    "activeFiltersLabel": "Filtre de analiză active",
+    "filterRangeBadge": "Perioadă: [{{from}}, {{to}})",
+    "filterViewBadge": "Vizualizare: {{view}}",
+    "filterCategoryBadge": "Categorie: {{category}}",
+    "filterUncategorizedBadge": "Doar necategorizate",
+    "filterDirectionInflow": "Doar intrări (+)",
+    "filterDirectionOutflow": "Doar ieșiri (−)",
+    "clearFilters": "Șterge filtrele",
+    "showVoided": "Arată anulate",
+    "emptyTitle": "Încă nu există tranzacții",
+    "emptyDescription": "Folosește formularul rapid de mai sus pentru a înregistra prima tranzacție.",
+    "loadMore": "Încarcă mai multe",
+    "loadingMore": "Se încarcă…",
+    "splitButton": "Împarte",
+    "tagsButton": "Etichete",
+    "voidButton": "Anulează",
+    "voidedBadge": "Anulată",
+    "splitBadge": "Împărțită ({{count}})",
+    "baseConverted": "Bază: {{amount}}",
+    "changeCategoryLabel": "Schimbă categoria",
+    "learnBanner": {
+      "titleCreate": "Creezi o regulă automată pentru „{{match}}”?",
+      "titleUpdate": "Actualizezi regula pentru „{{match}}”?",
+      "categoryArrow": "Atribuie la {{category}}",
+      "hitsSummary": "Se potrivește cu {{total}} tranzacții ({{uncategorized}} necategorizate). Tranzacțiile existente nu vor fi suprascrise.",
+      "saveButton": "Salvează regula",
+      "updateButton": "Actualizează regula",
+      "saving": "Se salvează regula…",
+      "savedToast": "Regulă salvată pentru tranzacțiile viitoare.",
+      "updatedToast": "Regula existentă a fost actualizată pentru tranzacțiile viitoare.",
+      "unchangedToast": "Regula este deja activă.",
+      "dismiss": "Respinge"
+    },
+    "tagsDialog": {
+      "title": "Etichete tranzacție",
+      "description": "Atașează sau elimină etichete din domeniul acestei tranzacții.",
+      "empty": "Nu există încă etichete în acest domeniu. Creează etichete în Categorii și reguli.",
+      "submit": "Salvează etichetele",
+      "submitting": "Se salvează…"
+    },
+    "splitDialog": {
+      "title": "Împarte tranzacția",
+      "description": "Alocă exact suma totală pe categorii. Resturile de subdiviziuni valutare se distribuie prin metoda celui mai mare rest.",
+      "totalLabel": "Țintă",
+      "allocatedLabel": "Alocat",
+      "remainingLabel": "Rămas",
+      "balanced": "Echilibrat",
+      "categoryLabel": "Categorie",
+      "toggleSign": "Inversează semnul",
+      "amountLabel": "Sumă",
+      "noteLabel": "Notă",
+      "notePlaceholder": "Notă opțională",
+      "addRow": "Adaugă linie",
+      "removeRow": "Elimină linia",
+      "submit": "Salvează împărțirea",
+      "submitting": "Se salvează…",
+      "privacyHiddenNotice": "Modul Confidențialitate este activ — sumele împărțirii sunt ascunse pentru a nu dezvălui valoarea tranzacției.",
+      "revealToEdit": "Afișează sumele pentru a edita împărțirea"
+    },
+    "errors": {
+      "accountRequired": "Selectează un cont activ.",
+      "amountRequired": "Introdu o sumă validă diferită de zero pentru {{currency}} (maxim {{scale}} zecimale).",
+      "dateRequired": "Selectează o dată validă de înregistrare.",
+      "categoryNameRequired": "Introdu un nume de categorie (1–80 caractere).",
+      "splitPartsInvalid": "Fiecare linie împărțită necesită o categorie și o sumă zecimală validă.",
+      "splitSumMismatch": "Liniile împărțite trebuie să însumeze exact valoarea tranzacției.",
+      "revisionConflict": "Această tranzacție a fost modificată în altă parte. Reîncarcă și încearcă din nou.",
+      "voidedConflict": "Tranzacțiile anulate nu pot fi modificate.",
+      "missingFx": "Nu există încă un curs FX oficial disponibil pentru această dată.",
+      "overflow": "Suma depășește intervalul maxim întreg acceptat de registru.",
+      "forbidden": "Rolul tău în spațiul de lucru nu permite înregistrarea sau modificarea tranzacțiilor.",
+      "generic": "Nu s-a putut salva tranzacția. Încearcă din nou.",
+      "transferTargetRequired": "Selectează un alt cont de destinație din același domeniu."
+    },
+    "transfer": "Transfer",
+    "transferFromAccount": "Din contul",
+    "transferToAccount": "În contul",
+    "transferNoTargetAccount": "Adaugă un al doilea cont activ în acest domeniu pentru a înregistra un transfer intern.",
+    "transferTargetAmountLabel": "Sumă primită ({{currency}})",
+    "transferDefaultTitle": "Transfer intern",
+    "saveExpense": "Salvează cheltuiala",
+    "saveIncome": "Salvează venitul",
+    "saveTransfer": "Salvează transferul",
+    "addAccountAndReturn": "Adaugă cont și înregistrează",
+    "filterQueryBadge": "Căutare: „{{query}}”",
+    "filterAccountBadge": "Cont: {{account}}"
+  },
+  "dashboard": {
+    "greeting": "Prezentare generală spațiu",
+    "loadingTitle": "Se încarcă spațiul…",
+    "loadingDescription": "Se preiau preferințele, tema și modulele active.",
+    "errorTitle": "Nu s-au putut încărca preferințele spațiului",
+    "errorDescription": "Serverul nu a returnat setările spațiului de lucru. Încearcă o reîmprospătare."
+  },
+  "cashflow": {
+    "loadingTitle": "Se încarcă analiza fluxului de numerar…",
+    "loadingDescription": "Se calculează fluxurile exacte în subdiviziuni monetare, ierarhia categoriilor și soldurile."
+  },
+  "import": {
+    "loadingTitle": "Se încarcă asistentul de import…",
+    "loadingDescription": "Se preiau conturile active, șabloanele de mapare salvate și parserele bancare."
+  },
+  "banks": {
+    "loadingTitle": "Se încarcă conexiunile bancare…",
+    "loadingDescription": "Se citesc conexiunile bancare vizibile și starea configurării Enable Banking."
+  },
+  "rules": {
+    "loadingTitle": "Se încarcă categoriile și regulile…",
+    "loadingDescription": "Se preiau categoriile, etichetele și regulile de categorisire ale spațiului."
+  },
+  "export": {
+    "loadingTitle": "Se încarcă instrumentele de export…",
+    "loadingDescription": "Se pregătesc controalele pentru arhiva de export și metadatele OpenAPI 3.0.3."
+  },
+  "budgets": {
+    "loadingTitle": "Se încarcă bugetele…",
+    "loadingDescription": "Se calculează cheltuielile pe categorii, reportul și alertele de prag active.",
+    "disabledTitle": "Modulul Bugete este dezactivat",
+    "disabledDescription": "Activează modulul Bugete în Configurare spațiu pentru a vizualiza și gestiona plicurile de cheltuieli. Datele istorice de buget nu sunt șterse niciodată la dezactivare.",
+    "enableModuleAction": "Deschide configurarea spațiului"
+  },
+  "goals": {
+    "loadingTitle": "Se încarcă obiectivele…",
+    "loadingDescription": "Se calculează progresul în moneda de bază, economisirea lunară necesară și estimarea la ritmul pe 3 luni."
+  },
+  "subscriptions": {
+    "loadingTitle": "Se încarcă abonamentele…",
+    "loadingDescription": "Se preiau abonamentele, propunerile și alertele din domeniul activ."
+  },
+  "methods": {
+    "loadingTitle": "Se încarcă metodele de plată…",
+    "loadingDescription": "Se preiau cardurile și metodele de plată vizibile în domeniul activ."
+  },
+  "forecast": {
+    "loadingTitle": "Se încarcă prognoza…",
+    "loadingDescription": "Se calculează traiectoria soldului și baza cheltuielilor variabile."
+  },
+  "capture": {
+    "loadingTitle": "Se încarcă captura de bonuri…",
+    "loadingDescription": "Se pregătesc captura cu camera și instrumentele efemere de cenzurare înainte de încărcare."
+  },
+  "receipt": {
+    "loadingTitle": "Se încarcă detaliile documentului…",
+    "loadingDescription": "Se preiau metadatele, sugestiile ordonate de tranzacții, asocierile și pozițiile de pe bon."
+  },
+  "archive": {
+    "loadingTitle": "Se încarcă arhiva de documente…",
+    "loadingDescription": "Se interoghează documentele vizibile, potrivirile full-text și mementourile de garanție."
+  },
+  "household": {
+    "loadingTitle": "Se încarcă spațiile și membrii…",
+    "loadingDescription": "Se preiau spațiile de lucru active, membrii gospodăriei și invitațiile în așteptare."
+  },
+  "settlements": {
+    "loadingTitle": "Se încarcă decontările partajate…",
+    "loadingDescription": "Se deschid instantaneele criptate de decontare ale gospodăriei pentru acest spațiu."
+  },
+  "aiSettings": {
+    "loadingTitle": "Se încarcă setările AI…",
+    "loadingDescription": "Se preia starea privată a consimțământului opțional și starea furnizorului."
+  },
+  "suggestions": {
+    "loadingTitle": "Se încarcă schițele AI…",
+    "loadingDescription": "Se preiau sugestiile în așteptare, starea consimțământului și categoriile vizibile."
+  },
+  "assistant": {
+    "loadingTitle": "Se încarcă asistentul AI…",
+    "loadingDescription": "Se pregătesc abilitățile transparente de agent, propunerile în așteptare și detaliile MCP doar-citire."
+  },
+  "portfolio": {
+    "loadingTitle": "Se încarcă portofoliile",
+    "loadingDescription": "Se citesc conturile de brokeraj, pozițiile deschise și registrul tranzacțiilor..."
+  },
+  "crypto": {
+    "loadingTitle": "Se încarcă deținerile cripto…",
+    "loadingDescription": "Se preiau adresele doar-monitorizare, pozițiile manuale și evaluările spot."
+  },
+  "metals": {
+    "loadingTitle": "Se încarcă metalele prețioase",
+    "loadingDescription": "Se pregătesc evaluarea exactă a masei și graficul pieței."
+  },
+  "property": {
+    "loadingTitle": "Se încarcă activele și împrumuturile…",
+    "loadingDescription": "Se calculează soldurile exacte ale împrumuturilor și simulările de rambursare."
+  },
+  "netWorth": {
+    "loadingTitle": "Se încarcă istoricul averii nete",
+    "loadingDescription": "Se preiau rândurile zilnice de evaluare publicate."
+  },
+  "retirement": {
+    "loadingTitle": "Se încarcă limitele de pensie",
+    "loadingDescription": "Se evaluează limitele și contribuțiile conturilor fiscale."
+  },
+  "bonds": {
+    "loadingTitle": "Se încarcă obligațiunile",
+    "loadingDescription": "Se evaluează seriile deținute și valorile macroeconomice."
+  },
+  "taxReport": {
+    "loadingTitle": "Se calculează PIT-38",
+    "loadingDesc": "Se agregă potrivirile ordinare FIFO, dividendele din străinătate și excluderile."
+  },
+  "techNote": {
+    "legalSource": "Bază legală și detalii",
+    "securityDetails": "Detalii tehnice de securitate",
+    "details": "Detalii tehnice"
+  },
+  "pickers": {
+    "transactionSearchPlaceholder": "Caută tranzacție…",
+    "transactionUntitled": "Tranzacție",
+    "transactionSelected": "Tranzacție selectată",
+    "clearSelection": "Șterge selecția",
+    "noTransactionsFound": "Nicio tranzacție găsită",
+    "splitSelectLabel": "Alege împărțirea (opțional)",
+    "splitSelectTransactionFirst": "Alege mai întâi o tranzacție",
+    "splitNoneAvailable": "Întreaga tranzacție (fără împărțiri)",
+    "splitWholeTransaction": "Întreaga tranzacție (împărțire opțională)",
+    "splitCategoryFallback": "Împărțire",
+    "memberSearchPlaceholder": "Selectează membru al gospodăriei…",
+    "householdMember": "Membru al gospodăriei",
+    "noMembersFound": "Niciun membru găsit",
+    "selectedCategory": "Categorie selectată",
+    "unknownAccount": "Cont",
+    "untitledDocument": "Document",
+    "untitledAsset": "Activ",
+    "untitledSubscription": "Abonament",
+    "unknownParty": "Împrumut"
+  },
+  "issues": {
+    "actions": {
+      "addSalary": "Adaugă salariul",
+      "openSetup": "Deschide configurarea",
+      "signIn": "Conectare"
+    },
+    "missingPayroll": {
+      "title": "Salariul brut este necesar pentru PPK",
+      "explanation": "Adaugă salariul brut lunar dacă folosești PPK sau ascunde PPK."
+    },
+    "missingLimit": {
+      "title": "Plafonul anual nu a fost încă anunțat",
+      "explanation": "Limitele oficiale pentru acest an nu au fost publicate încă."
+    },
+    "limitExceeded": {
+      "title": "Plafon anual depășit",
+      "explanation": "Contribuțiile înregistrate depășesc limita legală anuală."
+    },
+    "moduleDisabled": {
+      "title": "Această secțiune este oprită",
+      "explanation": "O poți porni oricând din configurare fără a pierde date."
+    },
+    "conflict": {
+      "title": "Datele s-au modificat în altă fereastră",
+      "explanation": "Reîmprospătează și verifică ultimele valori înainte de salvare."
+    },
+    "inconsistent": {
+      "title": "Înregistrările necesită verificare",
+      "explanation": "Două intrări legate nu coincid încă."
+    },
+    "forbidden": {
+      "title": "Acțiune nepermisă pentru rolul tău",
+      "explanation": "Rolul tău actual are doar acces de citire."
+    },
+    "unauthorized": {
+      "title": "Sesiune expirată",
+      "explanation": "Conectează-te din nou pentru a continua."
+    },
+    "notFound": {
+      "title": "Element negăsit",
+      "explanation": "Înregistrarea poate fi ștearsă sau aparține altui domeniu."
+    },
+    "networkError": {
+      "title": "Problemă de conexiune",
+      "explanation": "Serverul nu poate fi contactat. Verifică conexiunea."
+    },
+    "validationError": {
+      "title": "Verifică datele introduse",
+      "explanation": "Unul sau mai multe câmpuri sunt incomplete sau invalide."
+    },
+    "rateLimited": {
+      "title": "Prea multe solicitări",
+      "explanation": "Așteaptă un moment înainte de a încerca din nou."
+    },
+    "aiConsentRequired": {
+      "title": "Accesul AI este dezactivat",
+      "explanation": "Activează mai întâi opțiunea în setările AI."
+    },
+    "aiKeyRotationRequired": {
+      "title": "Este necesară o nouă cheie API",
+      "explanation": "Introdu o cheie API nouă când schimbi furnizorul."
+    },
+    "aiCapabilityUnsupported": {
+      "title": "Neacceptat de acest profil AI",
+      "explanation": "Acest furnizor nu suportă extragere PDF nativă. Folosește CSV/XLSX."
+    },
+    "generic": {
+      "title": "Necesită atenția ta",
+      "explanation": "Datele nu au putut fi încărcate acum. Încearcă din nou imediat."
+    }
+  },
+  "wealthHub": {
+    "heroLabel": "Privire de ansamblu asupra averii",
+    "heroDescription": "Conturi, investiții, obligațiuni, pensii și bunuri fizice într-o singură vedere calmă.",
+    "noBalancesYet": "Adaugă primul cont pentru a vedea averea totală.",
+    "manageAccounts": "Gestionează conturile",
+    "enableInvestmentsTitle": "Urmărește investițiile și averea",
+    "enableInvestmentsDescription": "Activează modulul Investiții și avere netă pentru portofolii, obligațiuni, cripto, metale și proprietăți.",
+    "enableInvestmentsAction": "Activează modulul Investiții",
+    "tiles": {
+      "accountsDesc": "{{count}} conturi active.",
+      "netWorthDesc": "Istoric zilnic consolidat și structură.",
+      "investmentsDesc": "Portofolii, loturi și dividende.",
+      "bondsDesc": "Obligațiuni de stat și dobânzi.",
+      "retirementDesc": "Limite anuale și contribuții.",
+      "cryptoDesc": "Portofele urmărite și poziții manuale.",
+      "metalsDesc": "Aur și argint fizic.",
+      "propertyDesc": "Proprietăți, vehicule și datorii.",
+      "taxDesc": "Rezumat fiscal anual.",
+      "valuationsDesc": "Actualizare în bloc pentru acțiuni, ETF-uri, cripto și metale."
+    },
+    "updateValuations": "Actualizează evaluări",
+    "dataConnections": "Conexiuni și date",
+    "heroCashOnlyLabel": "Doar solduri în numerar ({{currency}})",
+    "statusComplete": "Evaluare completă la data {{day}}",
+    "statusPartial": "Evaluare parțială ({{day}}) — lipsesc {{count}} cotații sau cursuri",
+    "statusCashOnlyNoSnapshot": "Doar numerar în {{currency}} — încă fără evaluare a averii nete",
+    "statusCashOnlyModuleOff": "Doar numerar în {{currency}} — activează Investiții și avere netă pentru evaluare completă",
+    "statusNetWorthError": "Evaluarea averii nete indisponibilă — se afișează doar numerarul în {{currency}}",
+    "statusForeignExcluded": "{{count}} conturi în valută nu sunt incluse în această sumă",
+    "tileNoValuation": "Fără evaluare",
+    "tilePartialBadge": "Evaluare parțială",
+    "day0Title": "De unde dorești să începi?",
+    "day0Subtitle": "Adaugă primul cont, investiție sau proprietate — restul se completează automat.",
+    "showAllTools": "Arată toate instrumentele de avere ({{count}})",
+    "hideAllTools": "Ascunde instrumentele suplimentare",
+    "toolsHeading": "Module de avere și active"
+  },
+  "cmdk": {
+    "button": "Caută",
+    "title": "Paletă de comenzi",
+    "description": "Sari la orice ecran, rulează acțiuni sau întreabă Treso.",
+    "placeholder": "Caută ecrane, acțiuni, conturi sau tranzacții…",
+    "empty": "Niciun rezultat găsit.",
+    "footerHints": "↑↓ selectează · ↵ deschide · Esc închide",
+    "askTreso": "Întreabă Treso",
+    "askTresoWithQuery": "Întreabă Treso: {{query}}",
+    "groups": {
+      "actions": "Acțiuni rapide",
+      "destinations": "Mergi la",
+      "transactions": "Tranzacții"
+    },
+    "actions": {
+      "addExpense": "Adaugă cheltuială",
+      "addIncome": "Adaugă venit",
+      "importStatement": "Importă extras",
+      "scanReceipt": "Scanează bon",
+      "toggleThemeMode": "Comută mod luminos / întunecat",
+      "toggleNavMode": "Comută mod simplu / complet",
+      "togglePrivacy": "Ascunde sumele",
+      "showAmounts": "Arată sumele"
+    },
+    "txSearching": "Se caută tranzacții…",
+    "txSearchError": "Nu s-au putut căuta tranzacțiile acum. Verifică conexiunea.",
+    "txSearchEmpty": "Nicio tranzacție găsită pentru „{{query}}”."
+  },
+  "mobileDock": {
+    "quickAdd": "Adaugă",
+    "sheetTitle": "Adaugă în seif",
+    "sheetDescription": "Înregistrează o tranzacție, scanează un bon sau importă un extras.",
+    "expense": "Cheltuială",
+    "income": "Venit",
+    "receipt": "Bon",
+    "import": "Import",
+    "transfer": "Transfer propriu"
+  },
+  "treso": {
+    "drawerTitle": "Treso",
+    "modeABadge": "Mod local (fără AI)",
+    "modeASubtitle": "Local contextual guide — zero external data sent",
+    "privacyActiveSubtitle": "Privacy Mode — amounts hidden",
+    "openLabel": "Open Treso guide",
+    "openHint": "Guide · ⌘J",
+    "mutedRestore": "Show Treso",
+    "searchPlaceholder": "Search tips (e.g. PPK, CSV, shortcuts)…",
+    "privacyHide": "Ascunde sumele",
+    "privacyShow": "Afișează sumele",
+    "privacyToggle": "Toggle amount privacy mask",
+    "dismissTip": "Dismiss tip",
+    "restoreTips": "Restore tips",
+    "noTipsTitle": "No matching tips",
+    "noTipsDescription": "Try another keyword or restore dismissed tips.",
+    "upgradeTitle": "Want to chat with Treso about your numbers?",
+    "upgradeDescription": "Right now I run 100% locally. You can optionally connect your own key (Claude, ChatGPT, Gemini, OpenRouter) or local Ollama with explicit per-purpose consent.",
+    "upgradeCta": "Configure optional AI",
+    "zeroAiFooter": "Mod local (fără AI)",
+    "muteCta": "Oprește Treso",
+    "unmuteCta": "Unmute Treso",
+    "snapHalf": "Half height",
+    "snapFull": "Full height",
+    "privacyAmountHidden": "Sumă ascunsă",
+    "openHintShortcut": "Ghid · {{shortcut}}",
+    "footerHint": "Fiecare modificare se salvează doar după confirmarea dvs.",
+    "pendingReviewBadge": "De aprobat ({{count}})",
+    "pendingReviewTitle": "Elemente care așteaptă aprobarea dvs.",
+    "pendingProposalsLabel": "Operațiuni și reguli (Treso)",
+    "pendingProposalsHint": "Tranzacții, bugete, obiective și reguli",
+    "pendingDraftsLabel": "Documente și sugestii AI",
+    "pendingDraftsHint": "OCR bonuri, categorii și extrase PDF",
+    "searchPlaceholderGlobal": "Caută sfaturi (ex. CSV, buget, scurtături)…",
+    "footerHintMobile": "Salvat doar după confirmare",
+    "pendingReviewSplitBoth": "Operațiuni ({{ops}}) · Documente și sugestii ({{drafts}})",
+    "pendingReviewSplitOps": "Operațiuni ({{count}})",
+    "pendingReviewSplitDrafts": "Documente și sugestii ({{count}})"
+  },
+  "confirm": {
+    "deleting": "Ștergere…",
+    "archiving": "Arhivare…",
+    "revoking": "Revocare…",
+    "processing": "Procesare…",
+    "budgetDeleteTitle": "Ștergi bugetul „{{name}}”?",
+    "budgetDeleteDesc": "Elimină definitiv bugetul și alertele sale. Tranzacțiile tale nu sunt șterse.",
+    "budgetArchiveInstead": "Arhivează în schimb",
+    "ruleDeleteTitle": "Ștergi regula de categorisire?",
+    "ruleDeleteDesc": "Tranzacțiile viitoare nu vor mai fi clasificate automat de „{{name}}”.",
+    "ruleDisableInstead": "Dezactivează în schimb",
+    "tagDeleteTitle": "Ștergi eticheta „{{name}}”?",
+    "tagDeleteDesc": "Elimină eticheta și o detașează de tranzacții fără a le șterge.",
+    "txVoidTitle": "Anulezi această tranzacție?",
+    "txVoidDesc": "{{label}} ({{amount}}) va fi exclusă din solduri și rapoarte, rămânând în istoricul de audit.",
+    "txVoidAction": "Anulează tranzacția",
+    "accountArchiveTitle": "Arhivezi contul „{{name}}”?",
+    "accountArchiveDesc": "Conturile arhivate sunt ascunse din totalurile active. Istoricul este păstrat și poate fi restaurat oricând.",
+    "accountArchiveAction": "Arhivează contul",
+    "inboxRejectTitle": "Respingi elementul primit?",
+    "inboxRejectDesc": "„{{label}}” va fi marcat ca respins și nu va fi înregistrat.",
+    "inboxRejectAction": "Respinge",
+    "projectPartDetachTitle": "Detașezi tranzacția de proiect?",
+    "projectPartDetachDesc": "„{{label}}” va fi scoasă din proiect, rămânând intactă în registru.",
+    "projectPartDeleteTitle": "Ștergi elementul planificat al proiectului?",
+    "projectPartDeleteDesc": "„{{label}}” va fi eliminat definitiv din costurile planificate.",
+    "projectPartDetachAction": "Detașează de proiect",
+    "retirementDeleteTitle": "Ștergi contribuția de pensie?",
+    "retirementDeleteDesc": "Elimini contribuția de {{amount}} din {{day}}? Limita anuală se recalculează imediat.",
+    "retirementDeleteAria": "Șterge contribuția din {{day}}",
+    "energyDeleteTitle": "Ștergi alimentarea / încărcarea?",
+    "energyDeleteDesc": "Elimini înregistrarea din {{day}} ({{amount}})? Statisticile de consum se recalculează.",
+    "energyDeleteAria": "Șterge înregistrarea de energie din {{day}}",
+    "securitySessionRevokeTitle": "Deconectezi acest dispozitiv?",
+    "securitySessionRevokeDesc": "Sesiunea ({{device}}) va fi deconectată imediat.",
+    "securityCurrentSessionRevokeTitle": "Deconectezi acest dispozitiv curent?",
+    "securityCurrentSessionRevokeDesc": "Vei revoca sesiunea activă din acest browser și vei reveni la conectare.",
+    "securityPatRevokeTitle": "Revoci tokenul „{{name}}”?",
+    "securityPatRevokeDesc": "Scripturile sau integrările MCP care folosesc acest token își pierd accesul imediat.",
+    "securityInboxPatRevokeTitle": "Revoci tokenul inbox „{{name}}”?",
+    "securityInboxPatRevokeDesc": "Redirecționările care folosesc acest token nu vor mai livra elemente.",
+    "securityPasskeyRemoveTitle": "Elimini passkey „{{name}}”?",
+    "securityPasskeyRemoveDesc": "Nu te vei mai putea conecta cu această passkey până nu o înregistrezi din nou.",
+    "securityTotpDisableTitle": "Dezactivezi autentificarea în doi pași (2FA)?",
+    "securityTotpDisableDesc": "Contul se va baza doar pe parolă sau passkeys, fără coduri din 6 cifre.",
+    "methodArchiveTitle": "Arhivezi metoda de plată „{{name}}”?",
+    "methodArchiveDesc": "Mementourile de expirare se opresc. Istoricul tranzacțiilor este păstrat.",
+    "methodArchiveLinkedWarning": "{{count}} abonament(e) activ(e) folosesc această metodă — actualizează plata acolo.",
+    "methodArchiveViewSubs": "Vezi abonamentele",
+    "methodArchiveAction": "Arhivează metoda",
+    "contractNoticeTitle": "Marchezi notificarea de reziliere ca trimisă?",
+    "contractNoticeDesc": "Confirmă data reală la care ai trimis notificarea pentru „{{name}}”.",
+    "contractNoticeDateLabel": "Data trimiterii notificării",
+    "contractNoticeAction": "Salvează data trimiterii",
+    "contractCancelConfirmTitle": "Confirmi rezilierea contractului?",
+    "contractCancelConfirmDesc": "Verifică data confirmării pentru „{{name}}”.",
+    "contractCancelConfirmDateLabel": "Data confirmării rezilierii",
+    "contractCancelConfirmAction": "Confirmă rezilierea"
+  }
+}

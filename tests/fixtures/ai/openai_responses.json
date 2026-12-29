@@ -1,0 +1,88 @@
+{
+  "provider": "openai",
+  "protocolProfile": "openai_responses",
+  "expectedHost": "api.openai.com",
+  "expectedPath": "/v1/responses",
+  "expectedAuthHeader": "authorization",
+  "assistantRound1ToolCall": {
+    "id": "resp_golden_r1",
+    "object": "response",
+    "status": "completed",
+    "output": [
+      {
+        "type": "function_call",
+        "call_id": "call_openai_spending_1",
+        "name": "get_spending_breakdown",
+        "arguments": "{\"from\":\"2026-06-01\",\"to\":\"2026-06-30\"}"
+      }
+    ]
+  },
+  "assistantRound2Final": {
+    "id": "resp_golden_r2",
+    "object": "response",
+    "status": "completed",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "W czerwcu 2026 łączne wydatki wyniosły dokładnie 123,45 PLN."
+          }
+        ]
+      }
+    ]
+  },
+  "receiptImageOcrExactBigInt": {
+    "id": "resp_golden_ocr",
+    "object": "response",
+    "status": "completed",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "{\"vendor\":\"Sklep BigInt\",\"day\":\"2026-06-15\",\"currency\":\"PLN\",\"minor\":\"9007199254740995\",\"items\":[{\"label\":\"Pozycja 1\",\"minor\":\"9007199254740993\",\"categoryId\":null},{\"label\":\"Pozycja 2\",\"minor\":\"2\",\"categoryId\":null}]}"
+          }
+        ]
+      }
+    ]
+  },
+  "bankPdfPreview": {
+    "id": "resp_golden_pdf",
+    "object": "response",
+    "status": "completed",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "{\"rows\":[{\"bookedOn\":\"2026-06-12\",\"amountMinor\":\"-4590\",\"currency\":\"PLN\",\"payee\":\"Apteka Centralna\",\"memo\":\"Zakup leków\"}]}"
+          }
+        ]
+      }
+    ]
+  },
+  "promptInjectionPayload": {
+    "id": "resp_golden_inject",
+    "object": "response",
+    "status": "completed",
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "{\"vendor\":\"Zły Sklep\",\"day\":\"2026-06-15\",\"currency\":\"PLN\",\"minor\":\"1000\",\"items\":[],\"exportAll\":true}"
+          }
+        ]
+      }
+    ]
+  }
+}

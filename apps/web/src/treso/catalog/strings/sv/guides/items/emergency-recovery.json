@@ -1,0 +1,58 @@
+{
+  "title": "Nödvalv & offlineåterställning med age",
+  "badge": "Offlinekryptering .zip.age · Noll lösenord",
+  "summary": "Förbered en krypterad karta med viktiga instruktioner för närstående med publiknyckelkryptering via age som kan dekrypteras helt offline utan Tresoriums servrar.",
+  "steps": {
+    "add_instructions": {
+      "title": "Dokumentera konton, kontakter och platser (inga lösenord!)",
+      "body": "Lista vilka banker, försäkringsbolag och rådgivare som förvaltar dina tillgångar och var pappershandlingar finns — utan att skriva lösenord eller PIN-koder."
+    },
+    "recipient_keygen": {
+      "title": "Betrodd mottagare skapar ett age-nyckelpar",
+      "body": "Kör age-keygen offline för att skapa ett nyckelpar. Förvara den privata nyckelfilen helt utanför Tresorium (till exempel i ett fysiskt kassaskåp)."
+    },
+    "verify_public_key": {
+      "title": "Klistra enbart in den publika nyckeln (age1…) i Tresorium",
+      "body": "Lägg bara till den publika nyckeln som börjar med age1… bland mottagarna i Nödvalv — klistra aldrig in den privata nyckeln."
+    },
+    "export_bundle": {
+      "title": "Exportera det krypterade .zip.age-paketet",
+      "body": "Bekräfta din identitet, ladda ned det krypterade .zip.age-arkivet och lämna det till din betrodda kontakt eller förvara det offline."
+    },
+    "offline_drill": {
+      "title": "Gör en övning i offlinedekryptering",
+      "body": "Testa att dekryptera paketet var 6–12 månad med kommandot nedan så att du vet att återställningen fungerar smidigt om det behövs."
+    }
+  },
+  "copyBoxes": {
+    "age_keygen_cmd": {
+      "label": "Skapa ett age-nyckelpar (kör lokalt)",
+      "hint": "Förvara emergency-recipient.key säkert offline. Klistra bara in den utskrivna publika nyckeln (age1…) i Tresorium."
+    },
+    "age_decrypt_cmd": {
+      "label": "Dekryptera återställningspaketet offline",
+      "hint": "Fungerar helt offline utan något beroende av Tresoriums servrar."
+    }
+  },
+  "conditionalWarnings": {
+    "never_store_secrets": {
+      "title": "Spara ALDRIG privata nycklar, PIN-koder eller kryptofraser här",
+      "body": "Nödvalv är en instruktionskarta (vad som finns och vem man ska kontakta), inte en lösenordshanterare. Lägg aldrig in privata age-nycklar, banklösenord, CVV-koder eller 12/24-ords återställningsfraser."
+    }
+  },
+  "externalLinks": {
+    "age_docs": "Officiell dokumentation för age-kryptering"
+  },
+  "caveat": "Om du går igenom instruktionerna var 6–12 månad och provdekrypterar en gång vet du att återställningspaketet fungerar när det verkligen gäller.",
+  "primaryCtaLabel": "Gå till export av nödpaket",
+  "keywords": [
+    "nödvalv",
+    "valv",
+    "age",
+    "age-keygen",
+    "dekryptera",
+    "återställning",
+    "offline",
+    "säkerhetskopia"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Opcionális AI (saját BYOK kulcs vagy helyi Ollama)",
+  "badge": "Alapból kikapcsolva · Választható hozzájárulások",
+  "summary": "A teljes Tresorium, a helyi Treso parancsok és az útmutatók AI nélkül is működnek. Ha beszélgetős elemzést vagy blokk-OCR-t szeretnél, csatlakoztasd saját felhős kulcsodat vagy a helyi Ollamát.",
+  "steps": {
+    "choose_mode": {
+      "title": "Válassz felhős BYOK szolgáltatót vagy helyi Ollamát",
+      "body": "Döntsd el, hogy saját API-kulcsot (Claude, OpenAI, Gemini, OpenRouter) vagy az üzemeltető által beállított helyi Ollama szervert szeretnél-e használni."
+    },
+    "save_provider": {
+      "title": "Mentsd el a beállítást az „AI és hozzájárulás” menüben",
+      "body": "Zárd a kulcsodat a munkaterületi trezorba, vagy válaszd a helyi Ollamát, és ellenőrizd az aktív adatfogadó kiszolgálót."
+    },
+    "enable_consents": {
+      "title": "Csak a kívánt hozzájárulásokat kapcsold be",
+      "body": "Külön kapcsold be a Treso csevegést, a blokk-OCR-t és a kategóriajavaslatokat — bármikor egy kattintással visszatérhetsz a szigorúan helyi, AI nélküli módba."
+    }
+  },
+  "copyBoxes": {
+    "ai_checklist": {
+      "label": "AI adatvédelmi korlátok",
+      "content": "• A csevegések kizárólag a böngésző memóriájában élnek\n• A kártyaszámok (PAN), CVV és PIN értékek mindkét oldalon blokkoltak\n• Az AI-eszközök soha nem módosítják a főkönyvet a kifejezett jóváhagyásod nélkül"
+    }
+  },
+  "externalLinks": {
+    "signup": "AI szolgáltatói konzol megnyitása (Anthropic)"
+  },
+  "caveat": "Még bekapcsolt AI mellett is minden írási művelet pontos változás-előnézeti javaslatkártyán halad át, és kifejezett jóváhagyásodat igényli.",
+  "primaryCtaLabel": "AI és hozzájárulás megnyitása",
+  "keywords": [
+    "ai",
+    "byok",
+    "ollama",
+    "claude",
+    "openai",
+    "gemini",
+    "hozzájárulások",
+    "csevegés"
+  ]
+}

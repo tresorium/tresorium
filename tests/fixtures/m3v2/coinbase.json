@@ -1,0 +1,52 @@
+{
+  "provider": "coinbase",
+  "docsUrl": "https://docs.cdp.coinbase.com/api-reference/advanced-trade-api/rest-api/data-api/get-api-key-permissions",
+  "verifiedDate": "2026-12-22",
+  "authMethod": "api",
+  "account": "CB-PORTFOLIO-1",
+  "expectedAccounts": ["CB-PORTFOLIO-1"],
+  "expectedFills": 2,
+  "expectedPages": 2,
+  "expectedGaps": 0,
+  "keyPermissions": {
+    "can_view": true,
+    "can_trade": false,
+    "can_transfer": false,
+    "portfolio_uuid": "CB-PORTFOLIO-1",
+    "portfolio_type": "DEFAULT"
+  },
+  "pages": {
+    "page1": {
+      "fills": [
+        {
+          "entry_id": "FILL-CB-1",
+          "trade_id": "TRD-CB-1",
+          "order_id": "ORD-SAME-1",
+          "trade_time": "2026-06-15T12:00:00Z",
+          "product_id": "BTC-EUR",
+          "side": "BUY",
+          "size": "0.01000000",
+          "price": "50000.00",
+          "commission": "2.50"
+        }
+      ],
+      "cursor": "cb-cur-2"
+    },
+    "page2": {
+      "fills": [
+        {
+          "entry_id": "FILL-CB-2",
+          "trade_id": "TRD-CB-2",
+          "order_id": "ORD-SAME-1",
+          "trade_time": "2026-06-15T12:00:05Z",
+          "product_id": "BTC-EUR",
+          "side": "BUY",
+          "size": "0.01500000",
+          "price": "50000.00",
+          "commission": "3.75"
+        }
+      ],
+      "cursor": ""
+    }
+  }
+}

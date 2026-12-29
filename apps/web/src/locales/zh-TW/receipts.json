@@ -1,0 +1,320 @@
+{
+  "capture": {
+    "title": "相機拍攝與安全單據匯入",
+    "subtitle": "拍攝收據照片或上傳 JPEG、PNG、WebP 或 PDF（上限 20 MiB）。圖片將自動校正方向並重新編碼為 WebP，同時徹底清除 EXIF、GPS 與相機中繼資料。",
+    "badgeExifStrip": "已清除 EXIF 與 GPS",
+    "badgeMaxSize": "上限 20 MiB · 30 MP",
+    "disabledTitle": "收據與發票模組已停用",
+    "disabledDescription": "請於「工作區設定」啟用「收據與發票」模組，即可拍攝或上傳收據與發票。",
+    "enableModuleAction": "開啟工作區設定",
+    "privacyWarning": {
+      "title": "上傳前請檢查敏感資訊（無自動 OCR 或 AI）",
+      "body": "在未啟用 OCR 的情況下，Tresorium 無法保證偵測圖片像素或掃描 PDF 中的卡號 (PAN)、CVV/CVC 或其他敏感文字。請於上傳前在下方塗黑敏感區域或捨棄檔案。",
+      "noAutoAi": "未經您明確自願同意，系統絕不會自動啟用 AI 掃描或檢視任何單據。"
+    },
+    "stage": {
+      "title": "拍攝或選擇檔案",
+      "description": "僅接受單影格 JPEG、PNG、WebP 或不受信任的 PDF 附件。已封鎖 SVG、動態 WebP/APNG 與偽造副檔名。",
+      "emptyTitle": "尚未選擇檔案",
+      "emptyHint": "使用後置鏡頭拍攝，或挑選 20 MiB 以內的 JPEG、PNG、WebP 或 PDF 檔案。上傳前可在圖片上拖曳繪製黑色遮蔽框以隱藏敏感區域。",
+      "ephemeralMemoryNote": "預覽畫面僅暫存於記憶體中，於捨棄、上傳、關閉、切換工作區、登出或離線時會立即清除。"
+    },
+    "actions": {
+      "takePhoto": "拍攝照片",
+      "chooseFile": "選擇檔案",
+      "discard": "捨棄檔案",
+      "verifyAndUpload": "淨化並驗證檔案",
+      "verifying": "淨化處理中…",
+      "verifyAndUploadPrivate": "儲存為私密",
+      "verifyAndUploadShared": "儲存為共享"
+    },
+    "redaction": {
+      "hint": "在下方圖片上拖曳繪製黑色遮蔽框，於上傳前永久遮蓋卡號、地址或個人資訊。",
+      "canvasAria": "上傳前圖片遮蔽畫布",
+      "countBadge": "{{count}} 處遮蔽",
+      "undo": "復原",
+      "clear": "清除"
+    },
+    "pdf": {
+      "untrustedNotice": "僅供下載的不受信任附件：Tresorium 絕不內嵌渲染 PDF、不執行 PDF 指令碼，也不會將 PDF 解析為銀行對帳單。若檔案含敏感卡號，請立即捨棄。"
+    },
+    "metadata": {
+      "title": "單據資訊",
+      "description": "選擇單據類型與選填的發票／帳單中繼資料，系統嚴格封鎖卡片機密資訊。",
+      "docTypeLabel": "單據類型",
+      "scopeLabel": "範圍",
+      "notesLabel": "備註（選填）",
+      "notesPlaceholder": "簡短說明（切勿輸入完整卡號或 CVV）"
+    },
+    "docTypes": {
+      "receipt": "收據（家庭）",
+      "invoice": "發票（B2B / VAT）",
+      "bill": "帳單／公用事業"
+    },
+    "scopes": {
+      "shared": "共同（家庭）",
+      "private": "私人（我的）",
+      "privateHint": "僅自己可見",
+      "sharedHint": "家庭成員可見"
+    },
+    "b2b": {
+      "heading": "選填 B2B / VAT 欄位",
+      "hint": "儲存於可空欄位；一般家庭收據保持空白即可。",
+      "taxIdLabel": "交易對象統編／稅號 (NIP / VAT)",
+      "taxIdPlaceholder": "例如：PL5261040828",
+      "netLabel": "未稅金額 ({{currency}})",
+      "vatLabel": "VAT 稅額 ({{currency}})",
+      "vatRateLabel": "VAT 稅率 (%)"
+    },
+    "result": {
+      "title": "單據已淨化並通過驗證",
+      "mime": "輸出 MIME",
+      "size": "淨化後大小",
+      "dimensions": "校正後尺寸",
+      "exif": "中繼資料",
+      "exifStrippedYes": "已清除 EXIF / GPS / ICC",
+      "pdfUntrusted": "不受信任 PDF（僅供下載）",
+      "sha256": "SHA-256",
+      "memoryCleared": "原始預覽與檔案緩衝區已從瀏覽器記憶體中抹除。",
+      "openDetails": "開啟收據明細"
+    },
+    "errors": {
+      "noFile": "請先選擇或拍攝檔案。",
+      "empty": "所選檔案為空。",
+      "tooLarge": "檔案大小超過 20 MiB 上限。",
+      "unsupportedType": "不支援的檔案類型。僅允許單影格 JPEG、PNG、WebP 與 PDF（已封鎖 SVG 與 GIF）。",
+      "spoofedType": "副檔名或 MIME 類型與實際二進位檔案簽章不符。",
+      "animatedNotAllowed": "不允許動態 PNG (APNG) 與動態 WebP 圖片，請上傳單影格圖片。",
+      "pixelLimitExceeded": "圖片超過 3,000 萬像素 (30 MP) 的安全上限。",
+      "decodeTimeout": "圖片解碼超過安全時間上限。",
+      "decodeFailed": "無法安全解碼圖片，檔案可能已損毀。",
+      "invalidPdf": "PDF 檔案格式異常或遭截斷。",
+      "cardSecretForbidden": "檔名、稅號與備註中嚴禁出現完整卡號 (PAN)、CVV/CVC 或 PIN。",
+      "invalidB2bAmount": "請輸入符合幣別精度的有效金額。",
+      "invalidVatRate": "請輸入 0 至 100% 之間的有效 VAT 稅率（最多 2 位小數）。",
+      "moduleDisabled": "請先至「工作區設定」啟用「收據與發票」模組。",
+      "forbidden": "您的角色或權杖無權上傳收據（需要 write:receipts 權限）。",
+      "generic": "單據驗證失敗，請再試一次。"
+    },
+    "privacyShortNote": "於您的伺服器本地處理；儲存前會移除 EXIF/GPS 中繼資料。"
+  },
+  "receipt": {
+    "untitled": "未命名單據",
+    "subtitle": "將此收據或發票配對至已入帳交易、編輯 N:M 關聯分配金額，並拆分類別明細列而不重複扣款。",
+    "backToCapture": "返回拍攝",
+    "readOnlyBadge": "唯讀",
+    "moduleDisabledReadonly": "「收據與發票」模組目前已停用。您仍可檢視並下載既有單據，但編輯功能已鎖定。",
+    "errorTitle": "無法載入單據",
+    "errorDescription": "此單據可能已被刪除，或屬於您無權存取的範圍。",
+    "actions": {
+      "download": "下載已驗證檔案",
+      "downloading": "驗證並下載中…",
+      "saveMetadata": "儲存中繼資料",
+      "runAiOcr": "產生 AI OCR 草稿",
+      "runningAiOcr": "正在建立 AI 草稿…",
+      "viewSuggestions": "AI 建議",
+      "openAiSettings": "開啟 AI 與同意權"
+    },
+    "metadata": {
+      "title": "中繼資料與保固",
+      "description": "編輯商家、日期、總額、保固期限與備註。儲存後全文檢索索引會立即更新。",
+      "vendorLabel": "商家／供應商",
+      "vendorPlaceholder": "例如：生鮮超市、電器行",
+      "dateLabel": "單據日期",
+      "totalLabel": "單據總額",
+      "currencyLabel": "幣別",
+      "warrantyHeading": "保固與法定保固日期",
+      "warrantyUntilLabel": "原廠保固到期日",
+      "statutoryWarrantyLabel": "法定保固到期日"
+    },
+    "matching": {
+      "title": "交易配對與關聯",
+      "description": "候選交易依完全相同的金額與幣別篩選，並按日期距離排序。未經您明確確認，絕不會自動建立關聯。",
+      "suggestionsHeading": "排序後的候選配對",
+      "noAutoLinkBadge": "零自動連結",
+      "noCandidates": "±7 天內找不到相同金額與幣別的已入帳交易。",
+      "unnamedTx": "未命名交易",
+      "sameDay": "同一天",
+      "dayDistance": "±{{days}} 天",
+      "remainingHint": "未分配：{{amount}}",
+      "confirmLink": "確認關聯",
+      "linkedBadge": "已關聯",
+      "createNewTx": "新增交易"
+    },
+    "createTx": {
+      "title": "建立並關聯新的支出交易",
+      "expenseAmountLabel": "支出金額",
+      "submit": "入帳並建立關聯"
+    },
+    "links": {
+      "heading": "已關聯交易（N:M 分配）",
+      "allocatedTotal": "已分配：{{amount}}",
+      "empty": "尚未關聯任何交易。請確認上方的建議配對、選擇既有交易或建立新交易。",
+      "allocatedLabel": "分配金額",
+      "remove": "移除關聯",
+      "addExistingLabel": "選擇同範圍交易",
+      "addExistingPlaceholder": "選擇要關聯的交易…",
+      "addButton": "新增關聯",
+      "saveAtomic": "原子化儲存關聯",
+      "noRedebitNote": "編輯或替換關聯會在單一原子化資料庫交易中執行，絕不會修改帳戶餘額。"
+    },
+    "items": {
+      "title": "手動收據明細與拆分",
+      "description": "手動輸入品項、折扣與分類。套用拆分至關聯交易前，系統會嚴格驗證完整淨額加總。",
+      "netSumBadge": "品項淨額：{{amount}}",
+      "balancedBadge": "完全相符",
+      "mismatchBadge": "差額：{{delta}}",
+      "empty": "尚無明細品項。請於下方新增品項以追蹤細項消費、折扣與分類拆分。",
+      "colLabel": "品項名稱",
+      "labelPlaceholder": "例如：有機麵包",
+      "colQty": "數量",
+      "colGross": "原價",
+      "colDiscount": "折扣",
+      "notesPlaceholder": "選填品項備註",
+      "removeRow": "移除此列",
+      "addRow": "新增明細列",
+      "saveItems": "儲存品項",
+      "applySplits": "將品項套用至交易拆分",
+      "splitInvariantNote": "套用收據品項會透過 M1-11 split() 更新交易分類拆分，絕不會重複扣款或改變帳戶餘額。",
+      "moreFields": "折扣 / 資產 / 備註",
+      "hideMoreFields": "隱藏更多欄位"
+    },
+    "toasts": {
+      "metadataSaved": "單據中繼資料與搜尋索引已儲存。",
+      "linksSaved": "交易關聯已完成原子化更新。",
+      "transactionCreated": "新交易已入帳並完成關聯。",
+      "itemsSaved": "收據明細已儲存。",
+      "splitsApplied": "已將 {{count}} 筆拆分列套用至關聯交易。",
+      "aiDraftCreated": "AI OCR 草稿已建立 — 儲存任何變更前，請先至「AI 建議」檢視並核准。"
+    },
+    "errors": {
+      "itemsSumMismatch": "收據品項總和與單據或關聯交易總額不符 (422)。",
+      "itemsEmpty": "套用拆分前請至少新增一筆明細品項。",
+      "notLinked": "套用拆分前請先將此單據關聯至已入帳交易。",
+      "multipleLinks": "此單據已關聯多筆交易；套用收據品項拆分前需為 1:1 完整關聯。",
+      "categoryRequired": "套用拆分前請為每筆收據品項指定分類。",
+      "exceedsTransaction": "分配金額總和將超過該筆交易總額。",
+      "exceedsDocument": "分配金額總和將超過此單據總額。",
+      "scopeMismatch": "單據、帳戶、分類與交易必須屬於完全相同的範圍。",
+      "currencyMismatch": "單據幣別必須與關聯交易或帳戶幣別一致。",
+      "transferForbidden": "內部轉帳交易不可關聯至收據或發票。",
+      "cardSecretForbidden": "嚴禁輸入完整卡號 (PAN)、CVV/CVC 與 PIN。",
+      "moduleDisabled": "請於「工作區設定」啟用「收據與發票」模組以進行變更。",
+      "accountRequired": "請選擇此單據範圍內啟用中的帳戶。",
+      "itemLabelRequired": "每筆收據明細皆須填寫品項名稱。",
+      "invalidAmount": "請輸入符合幣別精度的有效小數金額。",
+      "downloadFailed": "無法驗證並下載加密單據。",
+      "forbidden": "您的工作區角色無權修改收據。",
+      "aiConsentRequired": "AI 收據 OCR 目前已停用。請先至「AI 與同意權」設定開啟收據 OCR 同意並設定供應商。",
+      "aiLocalUnavailable": "本機維運商 AI 引擎無法使用，或不相容於嚴格 Responses OCR。",
+      "aiExtractionInvalid": "AI 回應未通過嚴格結構或安全驗證，未儲存任何變更。",
+      "itemInBasketError": "此收據品項正用於您的個人通膨籃子，請先從籃子中移除後再刪除此列。",
+      "resourceInUse": "此收據品項目前使用中，無法移除。",
+      "generic": "操作失敗，請檢查輸入內容後再試。"
+    },
+    "unsavedBadge": "未儲存的變更",
+    "backToArchive": "返回文件封存",
+    "tabs": {
+      "summary": "摘要與關聯",
+      "items": "明細（{{count}}）",
+      "metadata": "中繼資料與保固"
+    },
+    "summaryKpi": {
+      "total": "單據總額",
+      "date": "開立日期",
+      "links": "關聯交易",
+      "items": "明細項",
+      "unset": "未設定",
+      "itemsSum": "明細合計："
+    },
+    "dirtyNavDialog": {
+      "title": "放棄未儲存的變更？",
+      "description": "此文件有未儲存的變更。如果現在離開，未儲存的編輯將會遺失。",
+      "stay": "留在此頁",
+      "discard": "放棄並離開"
+    }
+  },
+  "archive": {
+    "title": "單據歸檔與保固",
+    "subtitle": "針對可見商家、收據品項、備註與稅號進行全文檢索。私人單據與數量絕不會跨成員外洩。",
+    "readOnlyBadge": "唯讀",
+    "moduleDisabledReadonly": "「收據與發票」模組目前已停用。您仍可搜尋、檢視與下載既有單據，但警示操作已鎖定。",
+    "enableModuleAction": "開啟工作區設定",
+    "errorTitle": "無法載入單據歸檔",
+    "errorDescription": "伺服器未回傳您的歸檔查詢結果，請再試一次。",
+    "actions": {
+      "captureNew": "拍攝或上傳",
+      "openDocument": "開啟明細",
+      "download": "下載"
+    },
+    "alerts": {
+      "title": "保固與法定保固提醒",
+      "description": "原廠保固與法定保固到期前 30 天與 7 天自動提醒，每條連結皆開啟受權限保護的單據檢視。",
+      "checkNow": "檢查保固警示",
+      "showAcknowledged": "顯示已確認",
+      "hideAcknowledged": "隱藏已確認",
+      "loading": "正在載入保固警示…",
+      "empty": "此檢視中目前無啟用中的 30 天或 7 天保固提醒。",
+      "windowBadge": "{{days}} 天提醒",
+      "acknowledgedBadge": "已確認",
+      "acknowledge": "確認已知",
+      "acknowledgedToast": "保固提醒已確認。",
+      "evaluatedToast": "保固提醒已重新整理（新增 {{count}} 筆）。",
+      "compactEmptyTitle": "尚無即將到期的保固提醒",
+      "expandToggle": "顯示詳情",
+      "collapseToggle": "隱藏"
+    },
+    "warranty": {
+      "kind": {
+        "warranty": "原廠保固",
+        "statutory": "法定保固"
+      },
+      "today": "今日到期",
+      "inDays": "{{count}} 天後到期",
+      "expiredDaysAgo": "已過期 {{count}} 天",
+      "warrantyDateBadge": "保固至 {{date}}（{{remaining}}）",
+      "statutoryDateBadge": "法定保固至 {{date}}（{{remaining}}）"
+    },
+    "search": {
+      "title": "搜尋歸檔",
+      "description": "嚴格於目前範圍檢視內搜尋商家名稱、手動收據明細、備註、檔名與稅號。",
+      "label": "搜尋單據",
+      "placeholder": "搜尋商家、品項、備註或稅號…",
+      "submit": "搜尋",
+      "clear": "清除"
+    },
+    "filters": {
+      "docTypeLabel": "單據類型",
+      "docTypeAll": "所有類型",
+      "warrantyLabel": "保固狀態",
+      "warrantyAll": "所有保固狀態",
+      "warrantyActive": "保固中 ({{count}})",
+      "warrantyExpiring30": "30 天內到期 ({{count}})",
+      "warrantyExpiring7": "7 天內到期 ({{count}})",
+      "warrantyExpired": "已過期 ({{count}})",
+      "fromLabel": "單據起始日",
+      "toLabel": "單據結束日",
+      "reset": "重設篩選"
+    },
+    "results": {
+      "heading": "單據 ({{count}})",
+      "queryActive": "符合「{{query}}」",
+      "emptyTitle": "此檢視中尚無單據",
+      "emptyDescription": "拍攝或上傳收據、發票或帳單，即可開始建立可搜尋的加密歸檔庫。",
+      "noMatchTitle": "找不到符合的單據",
+      "noMatchDescription": "請調整搜尋關鍵字、單據類型、保固篩選或日期區間。",
+      "dateLabel": "日期：{{date}}",
+      "taxIdLabel": "稅號：{{taxId}}",
+      "itemsCount": "{{count}} 筆明細",
+      "activeAlertsBadge": "{{count}} 項警示",
+      "limitNotice": "已顯示前 {{shown}} 份（共 {{total}} 份文件）。請縮小搜尋或日期條件。"
+    },
+    "errors": {
+      "invalidDateRange": "結束日期不可早於開始日期。",
+      "moduleDisabled": "請於「工作區設定」啟用「收據與發票」模組以更新保固警示。",
+      "forbidden": "您的工作區角色無權更新保固警示。",
+      "downloadFailed": "無法驗證並下載加密單據。",
+      "generic": "歸檔操作失敗，請再試一次。"
+    }
+  }
+}

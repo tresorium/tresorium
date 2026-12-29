@@ -1,0 +1,259 @@
+{
+  "csv-import": {
+    "title": "Import sécurisé de relevés CSV",
+    "badge": "Local sans IA · Aperçu avant enregistrement",
+    "summary": "Importez vos opérations bancaires sans risque de doublon. Tresorium génère d'abord un aperçu complet, vérifie dates et montants et signale les conflits avant toute écriture dans le grand livre.",
+    "keywords": [
+      "csv",
+      "import",
+      "relevé",
+      "banque",
+      "doublons",
+      "conflits",
+      "mappage",
+      "colonnes"
+    ]
+  },
+  "inbox-automation": {
+    "title": "Automatisation mobile vers la Boîte",
+    "badge": "Local sans IA · Alias + jeton uniquement",
+    "summary": "Transférez vos alertes de paiement depuis Android ou iOS directement dans la file de validation de la Boîte Tresorium. Les événements entrants attendent votre confirmation avant d'entrer dans le grand livre.",
+    "keywords": [
+      "boîte",
+      "macrodroid",
+      "tasker",
+      "apple shortcuts",
+      "shortcuts",
+      "alias",
+      "téléphone",
+      "automatisation",
+      "jeton"
+    ]
+  },
+  "tax-pit38": {
+    "title": "Rapport fiscal de travail PIT-38 (Pologne)",
+    "badge": "Pologne (PL) · Brouillon de travail uniquement",
+    "summary": "Découvrez comment Tresorium associe les lots clôturés selon FIFO, convertit les devises au taux NBP D-1 et signale les lacunes avant le dépôt de votre déclaration officielle.",
+    "keywords": [
+      "pit-38",
+      "pit38",
+      "fiscalité",
+      "fifo",
+      "nbp",
+      "dividendes",
+      "wht",
+      "pit-8c"
+    ]
+  },
+  "tax-oki": {
+    "title": "Récapitulatif annuel OKI (Pologne)",
+    "badge": "Pologne (PL) · Périmètre privé uniquement",
+    "summary": "Comprenez les cinq statuts de calcul OKI, l'importance des valorisations quotidiennes et la manière de rapprocher l'estimation Tresorium du relevé annuel officiel de votre établissement.",
+    "keywords": [
+      "oki",
+      "fiscalité",
+      "annuel",
+      "simulation",
+      "provisoire",
+      "estimé",
+      "final",
+      "valorisations"
+    ]
+  },
+  "receipt-lifecycle": {
+    "title": "Cycle de vie des reçus et factures : capture, lien, garantie",
+    "badge": "Local sans IA · Archives chiffrées",
+    "summary": "Suivez un document de la capture photo ou PDF au masquage sécurisé et à la vérification des champs, jusqu'à la liaison avec une opération bancaire et le suivi de garantie.",
+    "keywords": [
+      "reçu",
+      "facture",
+      "archives",
+      "capture",
+      "masquage",
+      "garantie",
+      "pdf",
+      "lien"
+    ]
+  },
+  "family-allowances": {
+    "title": "Argent de poche familial et bocaux enfants",
+    "badge": "Géré par les parents · Sans compte enfant",
+    "summary": "Configurez un argent de poche récurrent, une répartition en bocaux (dépenser, épargner, donner) et un suivi transparent sans créer d'identifiants de connexion pour les enfants.",
+    "keywords": [
+      "argent de poche",
+      "bocaux",
+      "enfants",
+      "famille",
+      "responsables",
+      "historique",
+      "répartition"
+    ]
+  },
+  "household-privacy": {
+    "title": "Confidentialité du foyer : Moi, Nous et Tout",
+    "badge": "Isolation stricte entre membres",
+    "summary": "Comprenez exactement qui voit quoi dans un espace familial partagé et comment coordonner vos dépenses communes sans jamais exposer vos comptes privés.",
+    "keywords": [
+      "foyer",
+      "famille",
+      "moi",
+      "nous",
+      "tout",
+      "confidentialité",
+      "visibilité",
+      "rôles"
+    ]
+  },
+  "business-jdg": {
+    "title": "Entreprise individuelle (JDG) : ZUS, PIT, VAT et charges",
+    "badge": "Espace professionnel dédié",
+    "summary": "Maintenez une frontière nette entre la trésorerie totale de votre activité et les fonds réellement disponibles après mise en réserve mensuelle des charges ZUS, PIT et VAT.",
+    "keywords": [
+      "entreprise",
+      "jdg",
+      "zus",
+      "pit",
+      "vat",
+      "réserves",
+      "charges",
+      "factures",
+      "trésorerie"
+    ]
+  },
+  "accountant-pack": {
+    "title": "Dossier comptable : ZIP standard vs .zip.age chiffré",
+    "badge": "Réauthentification · Envoi sécurisé",
+    "summary": "Exportez un dossier mensuel complet de factures et de récapitulatifs CSV/PDF, en choisissant entre un ZIP standard et un fichier .zip.age chiffré de bout en bout.",
+    "keywords": [
+      "comptable",
+      "dossier",
+      "zip",
+      "age",
+      "chiffrement",
+      "factures",
+      "réauthentification",
+      "export"
+    ]
+  },
+  "broker-file-import": {
+    "title": "Import d'historique courtier (fichiers uniquement)",
+    "badge": "Fichiers CSV/XLSX uniquement · Zéro clé API courtier",
+    "summary": "Importez vos ordres boursiers, dividendes et mouvements d'espèces depuis les relevés de votre courtier sans jamais partager vos mots de passe ni clés API.",
+    "keywords": [
+      "courtier",
+      "import",
+      "fichier",
+      "csv",
+      "xlsx",
+      "ibkr",
+      "xtb",
+      "trading212",
+      "isin",
+      "mic",
+      "portefeuille"
+    ]
+  },
+  "emergency-recovery": {
+    "title": "Coffre d'urgence et récupération hors ligne age",
+    "badge": "Chiffrement .zip.age hors ligne · Zéro mot de passe",
+    "summary": "Préparez une carte chiffrée d'instructions essentielles pour vos proches à l'aide du chiffrement par clé publique age, déchiffrable totalement hors ligne sans les serveurs Tresorium.",
+    "keywords": [
+      "urgence",
+      "coffre",
+      "age",
+      "age-keygen",
+      "déchiffrer",
+      "récupération",
+      "hors ligne",
+      "sauvegarde"
+    ]
+  },
+  "connection-enable-banking": {
+    "title": "Enable Banking (PSD2)",
+    "badge": "Personnel (Restricted Mode)",
+    "summary": "Lecture directe des soldes et transactions des banques européennes via l'open banking (AIS uniquement).",
+    "keywords": [
+      "enable banking",
+      "psd2",
+      "open banking",
+      "banque",
+      "callback",
+      "redirection",
+      "rsa",
+      "pem"
+    ]
+  },
+  "connection-coingecko": {
+    "title": "CoinGecko",
+    "badge": "Forfait Demo ou Pro",
+    "summary": "Cours automatisés des cryptomonnaies pour portefeuilles observés et positions manuelles.",
+    "keywords": [
+      "coingecko",
+      "crypto",
+      "bitcoin",
+      "eth",
+      "api",
+      "clé",
+      "demo",
+      "pro"
+    ]
+  },
+  "connection-twelvedata": {
+    "title": "Twelve Data",
+    "badge": "Forfait Basic (US) ou payant",
+    "summary": "Cotations automatiques d'actions et d'ETF pour vos portefeuilles titres.",
+    "keywords": [
+      "twelvedata",
+      "twelve data",
+      "actions",
+      "etf",
+      "bourse",
+      "mic",
+      "cotations"
+    ]
+  },
+  "connection-metalpriceapi": {
+    "title": "MetalpriceAPI",
+    "badge": "Quota gratuit ou forfait payant",
+    "summary": "Cours spot mondiaux de l'argent (XAG), du platine (XPT), du palladium (XPD) et de l'or à l'once troy.",
+    "keywords": [
+      "metalpriceapi",
+      "métaux",
+      "or",
+      "argent",
+      "platine",
+      "once",
+      "nbp"
+    ]
+  },
+  "connection-ai": {
+    "title": "Assistant IA et Treso (Mode B)",
+    "badge": "Clé API personnelle ou Ollama local",
+    "summary": "Chat Treso optionnel, OCR de reçus et suggestions de catégories avec votre clé (Claude, OpenAI, Gemini, OpenRouter) ou Ollama local.",
+    "keywords": [
+      "ia",
+      "byok",
+      "ollama",
+      "claude",
+      "openai",
+      "gemini",
+      "consentements",
+      "chat"
+    ]
+  },
+  "backup-restore": {
+    "title": "Sauvegarde et restauration sécurisée",
+    "badge": "Local sans IA · Aperçu avant écriture",
+    "summary": "Téléchargez une archive complète portable (CSV, JSON, pièces jointes et manifeste SHA-256) ou lancez d'abord un aperçu de restauration à blanc pour vérifier chaque table avant toute écriture.",
+    "keywords": [
+      "sauvegarde",
+      "export",
+      "restauration",
+      "zip",
+      "archive",
+      "sha256",
+      "manifeste",
+      "récupération"
+    ]
+  }
+}

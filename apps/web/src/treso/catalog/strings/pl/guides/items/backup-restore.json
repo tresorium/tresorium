@@ -1,0 +1,56 @@
+{
+  "title": "Kopia zapasowa i bezpieczne przywracanie danych",
+  "badge": "Lokalnie bez AI · Podgląd przed zapisem",
+  "summary": "Pobierz pełne archiwum przestrzeni roboczej (CSV, JSON, załączniki i manifest SHA-256) albo przetestuj przywracanie z podglądem rekordów przed jakimkolwiek nadpisaniem danych.",
+  "steps": {
+    "choose_archive_type": {
+      "title": "Wybierz właściwy rodzaj archiwum",
+      "body": "Kopia aplikacji na tym ekranie służy do pełnego eksportu i odtworzenia danych w Tresorium. Paczka księgowej (/business/accountant) zawiera wyłącznie dokumenty JDG za wybrany miesiąc, a Teczka awaryjna (/emergency-vault) przekazuje zaszyfrowany plan odzyskiwania dla bliskich."
+    },
+    "download_zip_verify": {
+      "title": "Pobierz pełną kopię ZIP i sprawdź sumy kontrolne",
+      "body": "Kliknij Pobierz kopię danych — archiwum domyślnie obejmuje wszystkie dostępne dla Ciebie dane w przestrzeni (zakres Wszystkie), niezależnie od aktualnie wybranego widoku Moje / Nasze, wraz z manifestem SHA-256."
+    },
+    "store_offline": {
+      "title": "Przechowuj kopię w bezpiecznym miejscu (odszyfrowane pliki)",
+      "body": "Kopia zawiera Twoje odszyfrowane dokumenty i paragony, dlatego trzymaj plik ZIP na zaszyfrowanym nośniku lub w bezpiecznym archiwum. Sekrety logowania, klucze API dostawców (BYOK) oraz dane rynkowe objęte zakazem redystrybucji nie trafiają do eksportu."
+    },
+    "preview_restore": {
+      "title": "Uruchom podgląd przywracania bez zapisu",
+      "body": "W sekcji Przywracanie wskaż plik ZIP oraz zakres (prywatny / wspólny) i kliknij Podgląd planu — zobaczysz skrót SHA-256, liczbę rekordów per tabela i listę pominiętych danych rynkowych, zanim cokolwiek zapiszesz."
+    },
+    "reauth_commit": {
+      "title": "Potwierdź tożsamość i wykonaj przywracanie",
+      "body": "Przywracanie wymaga roli Właściciela i świeżego potwierdzenia hasła (reautoryzacji). Dopiero po podglądzie planu i potwierdzeniu hasła kliknij Przywróć dane."
+    }
+  },
+  "copyBoxes": {
+    "backup_restore_checklist": {
+      "label": "Checklista kopii i przywracania",
+      "content": "• Kopia aplikacji (/export): pełny backup CSV + JSON + załączniki + manifest SHA-256\n• Paczka księgowej (/business/accountant): dokumenty i zestawienie JDG za jeden okres\n• Teczka awaryjna (/emergency-vault): zaszyfrowana paczka age dla zaufanej osoby\n• Przed przywróceniem zawsze sprawdź podgląd rekordów i przygotuj hasło do reautoryzacji"
+    }
+  },
+  "conditionalWarnings": {
+    "archive_vs_packs": {
+      "title": "Kopia aplikacji ≠ Paczka księgowej ≠ Teczka awaryjna",
+      "body": "Ten eksport służy do pełnej archiwizacji i przywracania Twojego sejfu. Do rozliczeń z biurem rachunkowym używaj Paczki księgowej, a dla bliskich na wypadek zdarzeń losowych — zaszyfrowanej Teczki awaryjnej. Klucze API oraz licencjonowane notowania komercyjne są pomijane w eksporcie."
+    },
+    "scope_all_default": {
+      "title": "Kopia obejmuje wszystkie dostępne dane (nie tylko aktywną zakładkę)",
+      "body": "Mimo że w aplikacji masz wybrany widok Moje lub Nasze, pełna kopia ZIP eksportuje cały Twój dostępny zakres w przestrzeni. Prywatne dane innych domowników nadal pozostają ściśle odizolowane."
+    }
+  },
+  "caveat": "Przywracanie nigdy nie modyfikuje danych przed Twoim kliknięciem Przywróć dane po podglądzie planu i wymaga potwierdzenia hasła Właściciela.",
+  "primaryCtaLabel": "Przejdź do sekcji Przywracanie",
+  "keywords": [
+    "kopia",
+    "backup",
+    "eksport",
+    "przywracanie",
+    "restore",
+    "zip",
+    "archiwum",
+    "sha256",
+    "manifest"
+  ]
+}

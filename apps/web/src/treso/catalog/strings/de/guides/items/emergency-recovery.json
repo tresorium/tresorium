@@ -1,0 +1,58 @@
+{
+  "title": "Notfalltresor & Offline-Wiederherstellung mit age",
+  "badge": "Offline-.zip.age-Verschlüsselung · Ohne Passwörter",
+  "summary": "Erstelle eine verschlüsselte Übersicht wichtiger Hinweise für Angehörige mit öffentlicher age-Schlüsselverschlüsselung, die komplett offline ohne Tresorium-Server entschlüsselt werden kann.",
+  "steps": {
+    "add_instructions": {
+      "title": "Konten, Kontakte und Ablageorte dokumentieren (keine Passwörter!)",
+      "body": "Liste auf, bei welchen Banken, Versicherern und Beratern deine Werte liegen und wo Papierunterlagen verwahrt sind — ganz ohne Passwörter oder PINs."
+    },
+    "recipient_keygen": {
+      "title": "Vertrauensperson erzeugt ein age-Schlüsselpaar",
+      "body": "Führe age-keygen offline aus, um ein Schlüsselpaar zu erstellen. Bewahre die private Schlüsseldatei strikt außerhalb von Tresorium auf (z. B. in einem physischen Tresor)."
+    },
+    "verify_public_key": {
+      "title": "Nur den öffentlichen Schlüssel (age1…) in Tresorium einfügen",
+      "body": "Füge bei den Empfängern im Notfalltresor ausschließlich den öffentlichen Schlüssel mit Präfix age1… hinzu — niemals den privaten Schlüssel."
+    },
+    "export_bundle": {
+      "title": "Verschlüsseltes .zip.age-Paket exportieren",
+      "body": "Bestätige die erneute Authentifizierung, lade das verschlüsselte .zip.age-Archiv herunter und übergib es deiner Vertrauensperson oder lagere es offline."
+    },
+    "offline_drill": {
+      "title": "Offline-Entschlüsselung regelmäßig testen",
+      "body": "Teste alle 6–12 Monate die Entschlüsselung mit dem Befehl unten, damit die Wiederherstellung im Ernstfall reibungslos funktioniert."
+    }
+  },
+  "copyBoxes": {
+    "age_keygen_cmd": {
+      "label": "age-Schlüsselpaar erzeugen (lokal ausführen)",
+      "hint": "Bewahre emergency-recipient.key sicher offline auf. Füge nur den ausgegebenen öffentlichen Schlüssel (age1…) in Tresorium ein."
+    },
+    "age_decrypt_cmd": {
+      "label": "Notfallpaket offline entschlüsseln",
+      "hint": "Funktioniert komplett offline und ohne jede Abhängigkeit von Tresorium-Servern."
+    }
+  },
+  "conditionalWarnings": {
+    "never_store_secrets": {
+      "title": "NIEMALS private Schlüssel, PINs oder Krypto-Seeds hier speichern",
+      "body": "Der Notfalltresor ist eine Orientierungskarte (was existiert und wer Ansprechpartner ist), kein Passwortmanager. Lege hier niemals private age-Schlüssel, Bankpasswörter, CVV-Codes oder 12/24-Wort-Seed-Phrasen ab."
+    }
+  },
+  "externalLinks": {
+    "age_docs": "Offizielle Dokumentation zur age-Verschlüsselung"
+  },
+  "caveat": "Eine Durchsicht alle 6–12 Monate und eine kurze Entschlüsselungsprobe stellen sicher, dass dein Notfallpaket im Ernstfall zuverlässig funktioniert.",
+  "primaryCtaLabel": "Zum Export des Notfallpakets",
+  "keywords": [
+    "notfall",
+    "tresor",
+    "age",
+    "age-keygen",
+    "entschlüsseln",
+    "wiederherstellung",
+    "offline",
+    "backup"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "title": "Safe CSV Statement Import",
+  "badge": "Local without AI · Preview before saving",
+  "summary": "Import bank transactions without duplicate risk. Tresorium builds a complete preview first, checks dates and amounts, and surfaces conflicts before anything touches your ledger.",
+  "steps": {
+    "select_file": {
+      "title": "Choose the target account and CSV file",
+      "body": "Pick one exact account in the chosen scope (Mine or Ours) and upload the CSV statement exported from your bank (UTF-8 or Windows-1250)."
+    },
+    "mapping": {
+      "title": "Verify column mapping and separator",
+      "body": "Confirm that date, amount, currency, and payee columns match your statement layout. See the minimal sample layout below."
+    },
+    "preview": {
+      "title": "Run the import preview",
+      "body": "Click Preview — nothing is written to the ledger yet. Review new rows, potential duplicates, and any rows with formatting errors."
+    },
+    "conflicts": {
+      "title": "Resolve conflicts and invalid rows",
+      "body": "For each flagged duplicate choose Skip or Import anyway. Fix malformed dates or amounts in your file or leave invalid rows excluded."
+    },
+    "verify": {
+      "title": "Commit the batch and verify balance",
+      "body": "After committing, compare the resulting balance with your bank statement. If earlier history is missing, set an opening balance on the Accounts screen."
+    }
+  },
+  "copyBoxes": {
+    "csv_sample": {
+      "label": "Minimal sample CSV layout",
+      "hint": "Use this header layout if you prepare a custom spreadsheet before uploading.",
+      "content": "date,amount,currency,payee,title\n2026-12-10,-42.50,PLN,Bakery,Bread\n2026-12-11,4500.00,PLN,Employer,Salary"
+    }
+  },
+  "conditionalWarnings": {
+    "conflicts": {
+      "title": "Potential duplicates detected in preview",
+      "body": "Some rows match transactions already present in your ledger. Review conflicts before committing so expenses are not double-counted."
+    },
+    "invalid_rows": {
+      "title": "Some rows contain formatting errors",
+      "body": "Check decimal separators, YYYY-MM-DD dates, and currencies in highlighted rows — invalid records are never imported silently."
+    }
+  },
+  "caveat": "CSV import never modifies existing transactions without your approval and always writes strictly inside the selected account's scope.",
+  "primaryCtaLabel": "Jump to import preview",
+  "keywords": [
+    "csv",
+    "import",
+    "statement",
+    "bank",
+    "duplicates",
+    "conflicts",
+    "mapping",
+    "columns"
+  ]
+}

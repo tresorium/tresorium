@@ -1,0 +1,67 @@
+{
+  "title": "Yıllık OKI Özeti (Polonya)",
+  "badge": "Polonya (PL) · Yalnızca özel kapsam",
+  "summary": "Beş OKI hesaplama durumunu, günlük değerlemelerin neden önemli olduğunu ve Tresorium tahminini kurumunuzun resmî yıllık ekstresiyle nasıl mutabık kılacağınızı anlayın.",
+  "steps": {
+    "account_classification": {
+      "title": "OKI hesap sınıflandırmasını doğrulayın",
+      "body": "Özel kapsamınız içinde yalnızca uygun hesapları işaretleyin — ortak hane verileri asla OKI hesaplamalarına karıştırılmaz."
+    },
+    "daily_valuations": {
+      "title": "Günlük değerlemelerdeki boşlukları kapatın",
+      "body": "Vergi matrahı ortalama günlük varlık değerine dayanır. Yılın bir bölümündeki eksik fiyatlar değerleme boşluğu uyarısı tetikler."
+    },
+    "denominator_compare": {
+      "title": "Geçici paydaları kontrol edin",
+      "body": "Yıl ortasında veya yasal parametreler kesinleşmeden önce payda geçici kalır ve nihai tutar hâlâ değişebilir."
+    },
+    "statements": {
+      "title": "Kurumunuzun yıllık ekstresiyle mutabakat yapın",
+      "body": "Tresorium'un olası mutabakat farklarını anında göstermesi için kurumun resmî yıllık rakamını girin."
+    },
+    "forecast_payment": {
+      "title": "Vergi nakit karşılığınızı planlayın",
+      "body": "Simülasyon ve tahmini durumların resmî vergi belgelerinin yerini almadığını unutmadan nakit karşılıklarını planlamak için durum rozetini kullanın."
+    }
+  },
+  "copyBoxes": {
+    "oki_checklist": {
+      "label": "Yıllık OKI kontrol listesi",
+      "content": "1. Yalnızca özel kapsamlı hesaplar dahil edildi\n2. Fiyatlanan varlıklarda değerleme boşluğu yok\n3. Durum kontrol edildi: simülasyon / eksik / geçici / tahmini / kesin\n4. Resmî kurum ekstresiyle mutabık kılındı"
+    }
+  },
+  "conditionalWarnings": {
+    "simulation": {
+      "title": "Durum: Simülasyon",
+      "body": "Bir önizleme senaryosu için veya nihai yasal parametreler yürürlüğe girmeden önce çalıştırılan örnek hesaplama."
+    },
+    "incomplete": {
+      "title": "Durum: Eksik (veri boşlukları)",
+      "body": "Eksik günlük değerlemeler, döviz kurları veya işlemler tam tahmini engelliyor — önce Toplu değerlemeleri güncelleyin."
+    },
+    "provisional": {
+      "title": "Durum: Geçici (açık yıl)",
+      "body": "Takvim paydası veya yasal oran tüm vergi yılı için henüz kesinleşmedi."
+    },
+    "estimated": {
+      "title": "Durum: Tahmini",
+      "body": "Yerel veriler eksiksizdir ancak tutar henüz kurumun resmî yıllık ekstresiyle mutabık kılınmamıştır."
+    },
+    "final": {
+      "title": "Durum: Kesin (mutabık)",
+      "body": "Tam değerleme kapsamı mevcuttur ve resmî yıllık ekstreyle mutabık kılınmıştır."
+    }
+  },
+  "caveat": "OKI hesaplamaları kesinlikle özel kapsamınızda kalır; resmî beyannamelerin yerini almak yerine takip ve mutabakata yardımcı olur.",
+  "primaryCtaLabel": "Yıllık OKI özetine git",
+  "keywords": [
+    "oki",
+    "vergi",
+    "yıllık",
+    "simülasyon",
+    "geçici",
+    "tahmini",
+    "kesin",
+    "değerlemeler"
+  ]
+}

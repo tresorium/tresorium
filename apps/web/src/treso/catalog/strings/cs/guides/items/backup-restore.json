@@ -1,0 +1,55 @@
+{
+  "title": "Záloha pracovního prostoru a bezpečné obnovení",
+  "badge": "Lokálně bez AI · Nejprve zkušební náhled",
+  "summary": "Stáhněte kompletní přenosný archiv (CSV, JSON, přílohy a manifest SHA-256) nebo spusťte zkušební náhled obnovení a ověřte počty záznamů v každé tabulce dříve, než se cokoli zapíše.",
+  "steps": {
+    "choose_archive_type": {
+      "title": "Vyberte správný typ archivu pro daný účel",
+      "body": "Plná záloha dat zde exportuje a obnovuje celý váš pracovní prostor Tresorium. Balíček Pro účetní (/business/accountant) exportuje měsíční firemní faktury a souhrny pro účetní, zatímco Nouzový trezor (/emergency-vault) vytváří balíček pro blízké šifrovaný pomocí age."
+    },
+    "download_zip_verify": {
+      "title": "Stáhněte úplný archiv ZIP a ověřte jeho manifest",
+      "body": "Klikněte na Stáhnout zálohu dat — archiv ve výchozím nastavení zahrnuje všechna data, ke kterým máte v prostoru přístup (rozsah Vše), bez ohledu na aktivní přepínač Moje / Naše, včetně manifestu SHA-256."
+    },
+    "store_offline": {
+      "title": "Uložte archiv bezpečně (obsahuje dešifrované dokumenty)",
+      "body": "Záložní ZIP obsahuje dešifrované účtenky a dokumenty, proto jej uchovávejte na šifrovaném úložišti. Přihlašovací údaje, BYOK API klíče poskytovatelů a nepřenositelná komerční tržní data jsou z exportů vyloučeny."
+    },
+    "preview_restore": {
+      "title": "Nejprve spusťte zkušební náhled obnovení",
+      "body": "V sekci Obnovení níže vyberte soubor ZIP a cílové rozsahy (soukromý / sdílený) a klikněte na Náhled plánu obnovení — před zápisem tak ověříte kontrolní součet SHA-256, počty záznamů i případně vynechané komerční tržní zdroje."
+    },
+    "reauth_commit": {
+      "title": "Znovu se ověřte a potvrďte obnovení",
+      "body": "Obnovení dat vyžaduje roli Vlastníka prostoru a čerstvé opětovné ověření heslem. Zápis potvrďte až po kontrole počtů v náhledu."
+    }
+  },
+  "copyBoxes": {
+    "backup_restore_checklist": {
+      "label": "Kontrolní seznam zálohy a obnovení",
+      "content": "• Záloha aplikace (/export): kompletní přenosné CSV + JSON + přílohy + manifest SHA-256\n• Balíček pro účetní (/business/accountant): měsíční firemní faktury a souhrn pro účetní\n• Nouzový trezor (/emergency-vault): nouzový balíček šifrovaný přes age pro důvěryhodné blízké\n• Vždy nejprve spusťte Náhled plánu obnovení a mějte připravené heslo Vlastníka k ověření"
+    }
+  },
+  "conditionalWarnings": {
+    "archive_vs_packs": {
+      "title": "Záloha aplikace ≠ Balíček pro účetní ≠ Nouzový trezor",
+      "body": "Tuto obrazovku používejte pro plné přenosné zálohy a obnovení prostoru. Pro předání účetní slouží sekce Pro účetní a pro šifrované rodinné instrukce Nouzový trezor. API klíče poskytovatelů a komerční tržní zdroje jsou z návrhu vyloučeny."
+    },
+    "scope_all_default": {
+      "title": "Záloha obsahuje všechna vám dostupná data v prostoru",
+      "body": "I když máte přepínač pohledu nastavený na Moje nebo Naše, plný záložní ZIP exportuje všechny rozsahy, ke kterým máte přístup. Soukromá data ostatních členů domácnosti zůstávají přísně oddělená."
+    }
+  },
+  "caveat": "Obnovení nikdy nezapisuje záznamy, dokud jej výslovně nepotvrdíte po kontrole náhledu plánu a opětovném ověření heslem Vlastníka.",
+  "primaryCtaLabel": "Přejít do sekce Obnovení",
+  "keywords": [
+    "záloha",
+    "export",
+    "obnovení",
+    "zip",
+    "archiv",
+    "sha-256",
+    "manifest",
+    "obnova"
+  ]
+}

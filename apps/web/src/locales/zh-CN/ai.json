@@ -1,0 +1,978 @@
+{
+  "aiSettings": {
+    "title": "AI 传输与授权控制",
+    "subtitle": "AI 默认处于关闭状态。只需 3 个简单步骤即可连接您自己的 API 密钥或本地 Ollama，选择允许 AI 协助的任务，或一键全部关闭。",
+    "errorTitle": "无法加载 AI 设置",
+    "errorDescription": "服务器未返回您的私有 AI 授权配置，请重试。",
+    "viewerReadOnlyBadge": "只读成员",
+    "viewerReadOnlyNotice": "您的工作区角色为只读。只读成员可以查看 AI 隐私披露，但无法开启 AI 传输或保存 API 密钥。",
+    "status": {
+      "disabled": "已禁用 · 零出站流量",
+      "cloudByok": "云端 BYOK 已启用",
+      "localOperator": "本地运维引擎已启用"
+    },
+    "disclosure": {
+      "recipientTitle": "数据接收方 / 主机",
+      "recipientNone": "无（AI 已禁用）",
+      "recipientRemoteHint": "仅向此服务商发起加密的直接 HTTPS 连接。",
+      "recipientLocalHint": "严格由服务器运维人员配置。您的云端 BYOK 密钥绝不会发送给本地引擎。",
+      "recipientDisabledHint": "禁用状态下不会进行任何 DNS 解析或 AI 出站请求。",
+      "transmissionTitle": "传输范围",
+      "activePurposesCount": "已授权 {{count}} / 4 项用途",
+      "transmissionZeroByDefault": "除非同时显式开启下方传输模式与对应具体任务授权，否则任何数据都不会离开 Tresorium。",
+      "costTitle": "服务商费用政策",
+      "costCloudByok": "云端 BYOK 使用您自己的 API 密钥，费用由您所选的 AI 服务商按 Token 用量直接向您计费。",
+      "costLocalOperator": "本地运维引擎运行在服务器运维人员配置的基础设施上，无云端 API 计费。",
+      "previewDraftLabel": "草稿预览（未保存）",
+      "savedActiveLabel": "已保存的生效配置",
+      "currentlySavedSummary": "当前已保存：{{status}} · 主机：{{host}} · 授权项：{{count}}"
+    },
+    "consents": {
+      "heading": "按用途逐项授权",
+      "description": "每项用途默认关闭且严格归属于您的个人账号。仅勾选您明确希望启用的任务。",
+      "lastUpdated": "授权偏好最近更新于：{{date}}",
+      "receiptOcr": {
+        "title": "收据与发票 OCR 草稿",
+        "scope": "仅传输所选已净化的收据或发票文件，以提取商户、日期、总额及明细草稿供您审核。"
+      },
+      "categorySuggestions": {
+        "title": "分类建议",
+        "scope": "仅传输脱敏后的交易对方、标题、金额及您的分类列表以建议草稿分类。绝不发送卡号或凭证。"
+      },
+      "bankPdfPreview": {
+        "title": "银行 PDF 对账单预览",
+        "scope": "传输所选的完整 PDF 对账单文件，在手动导入前生成可编辑草稿预览。"
+      },
+      "assistant": {
+        "title": "财务 AI 助手",
+        "scope": "仅传输您显式输入的提问及回答问题或创建限时草稿提案所需的最小范围指标。"
+      }
+    },
+    "provider": {
+      "heading": "提供商与 BYOK 密钥库",
+      "description": "在零出站 AI、自有 HTTPS BYOK 服务商或运维配置的本地引擎之间选择。",
+      "modeLabel": "传输模式",
+      "modes": {
+        "disabled": "已禁用 — 零出站 AI 流量",
+        "cloudByok": "云端 BYOK — 自有 HTTPS 服务商与 API 密钥",
+        "localOperatorAvailable": "本地运维引擎 ({{host}})",
+        "localOperatorUnavailable": "本地运维引擎（服务器运维人员尚未配置）"
+      },
+      "localOperatorNotice": "本地 AI 引擎源地址严格由服务器运维人员通过 TRESORIUM_LOCAL_AI_ORIGIN 配置，终端用户无法自行指定。",
+      "cloudProviderLabel": "云端服务商格式",
+      "cloudProviders": {
+        "openai": "OpenAI (https://api.openai.com/v1)",
+        "openaiCompatible": "兼容 OpenAI 的 HTTPS 主机"
+      },
+      "modelLabel": "远程模型名称",
+      "modelPlaceholder": "例如：gpt-4.1-mini",
+      "baseUrlLabel": "远程 HTTPS 基础 URL",
+      "baseUrlHint": "仅限 HTTPS、443 端口公共 DNS 主机名，禁止裸 IP 地址、禁止 URL 中携带凭据且禁止重定向。",
+      "apiKeyLabel": "您的 API 密钥",
+      "apiKeyStored": "密钥已封存 ({{hint}})",
+      "apiKeyNotSet": "未保存密钥",
+      "apiKeyPlaceholder": "粘贴您的服务商 API 密钥…",
+      "apiKeyReplacePlaceholder": "输入新密钥以轮换已封存的密钥…",
+      "removeKey": "删除密钥",
+      "removingKey": "删除中…",
+      "apiKeySecurityHint": "您的密钥将使用私有范围 DEK 以 AES-256-GCM 加密保存，绝不会在 API 响应或导出包中返回，并在保存后立即从浏览器内存中清除。",
+      "localConfiguredTitle": "运维本地引擎就绪：{{host}}",
+      "localUnconfiguredTitle": "本地运维引擎尚未配置",
+      "localNoCloudKeyHint": "调用本地运维引擎时，Tresorium 会剥离所有云端 Authorization 请求头。",
+      "localModelLabel": "本地模型名称",
+      "localModelPlaceholder": "例如：llama3.2-vision"
+    },
+    "actions": {
+      "save": "保存 AI 设置",
+      "discardDraft": "放弃草稿"
+    },
+    "revoke": {
+      "heading": "撤销全部 AI 授权",
+      "description": "一键立即关闭全部四项 AI 用途并停用 AI 传输。",
+      "wipeKeyLabel": "同时永久删除我保存的 BYOK API 密钥",
+      "guarantee": "立即生效 — 撤销后将彻底阻断所有出站 AI 请求。",
+      "button": "撤销全部 AI 授权",
+      "revoking": "撤销中…"
+    },
+    "notices": {
+      "saved": "AI 设置与私有授权偏好已保存。",
+      "keyRemoved": "已封存的 BYOK API 密钥已永久删除。",
+      "consentRevoked": "已撤销全部 AI 授权并停用 AI 传输。"
+    },
+    "errors": {
+      "urlForbidden": "远程基础 URL 必须是 443 端口上的有效公共 HTTPS 主机名，不得包含凭据、IP 字面量或本地地址。",
+      "localUnconfigured": "服务器运维人员尚未在此实例上配置本地 AI 引擎。",
+      "cardSecretForbidden": "设置字段中严禁输入银行卡号 (PAN)、CVV/CVC 或 PIN 码。",
+      "revisionConflict": "您的设置已在其他标签页发生变更，请刷新后重试。",
+      "forbidden": "您的工作区角色无权修改 AI 设置。",
+      "keyTooShort": "BYOK API 密钥长度至少需要 8 个字符。",
+      "generic": "无法更新 AI 设置，请重试。",
+      "keyRotationRequired": "切换到其他 AI 服务商或服务器时，必须在同一次保存中提供新的 API 密钥。",
+      "capabilityUnsupported": "当前选择的服务商或连接格式不支持此类文档（例如完整 PDF 银行对账单）。"
+    },
+    "steps": {
+      "step1Title": "第 1 步 · 选择 AI 服务商",
+      "step1Desc": "Tresorium 无需 AI 即可完整运行。您可以选择自带密钥的云服务商、本地 Ollama，或保持 AI 关闭。",
+      "step2Title": "第 2 步 · 密钥、模型与连接",
+      "step2Desc": "输入您的 API 密钥并选择模型。密钥会安全保存，之后不会再次显示。",
+      "step3Title": "第 3 步 · 选择 AI 可协助的功能",
+      "step3Desc": "每项功能均有独立开关。AI 始终先生成草稿供您审核确认。",
+      "step2LocalTitle": "2. 本地引擎状态（无需云端密钥）",
+      "step2LocalDesc": "此模式使用管理员配置的自托管本地引擎，无需外部 API 密钥。"
+    },
+    "cards": {
+      "disabledTitle": "关闭 AI",
+      "disabledDesc": "零外部请求。Tresorium 完全不连接 AI。",
+      "anthropicTitle": "Anthropic Claude",
+      "anthropicDesc": "出色的财务分析、小票 OCR 及完整 PDF 对账单预览。",
+      "openaiTitle": "OpenAI ChatGPT",
+      "openaiDesc": "快速助手、小票识别与 PDF 银行对账单预览。",
+      "geminiTitle": "Google Gemini",
+      "geminiDesc": "快速高性价比模型，支持小票 OCR 与原生 PDF 解析。",
+      "openaiCompatibleTitle": "OpenRouter / 自定义服务器",
+      "openaiCompatibleDesc": "任意兼容的 HTTPS 服务器，如 OpenRouter、Groq 或 Mistral。",
+      "localOperatorTitle": "本地 Ollama",
+      "localOperatorDesc": "由服务器管理员配置的私有引擎，无 Token 费用。",
+      "selectedBadge": "已选择",
+      "pinnedHostBadge": "官方地址：{{host}}",
+      "unavailableBadge": "未配置",
+      "pdfSupportedTag": "小票 + PDF",
+      "imageOnlyTag": "小票（图片）"
+    },
+    "protocol": {
+      "label": "连接格式",
+      "chatCompletions": "标准对话（OpenRouter / Groq / Mistral）",
+      "responses": "OpenAI Responses（同时支持 PDF 对账单）",
+      "hint": "OpenRouter 等大多数第三方服务商使用标准对话格式。",
+      "suggestedModels": "推荐模型："
+    },
+    "recipientChange": {
+      "title": "您正在更换 AI 数据接收方",
+      "description": "您正在从 {{from}} 切换到 {{to}}。为确保安全，请粘贴新服务商的 API 密钥并确认权限迁移。",
+      "confirmLabel": "我确认使用此新密钥将所选任务发送至 {{host}}",
+      "freshKeyRequiredHint": "请在上方粘贴适用于 {{host}} 的新 API 密钥以保存更改。"
+    },
+    "capabilities": {
+      "bankPdfUnsupportedBadge": "此格式不支持",
+      "bankPdfUnsupportedNote": "当前连接格式支持助手、分类建议和小票图片，但不支持完整 PDF 对账单。如需 PDF 预览，请选择 Anthropic Claude、OpenAI 或 Google Gemini。"
+    },
+    "disabledCardHint": "AI 当前已关闭。可在第 1 步选择服务商启用 AI，或直接保存保持离线。",
+    "techNote": {
+      "summary": "安全与隐私技术细节",
+      "encryption": "您的 API 密钥通过私有保险库密钥以 AES-256-GCM 加密存储，不会出现在导出或日志中，并在保存后立即从浏览器内存中清除。",
+      "network": "云端请求严格通过 443 端口 HTTPS 发送，启用 DNS 固定、TLS/SNI 校验、拦截私有 IP 与重定向，且忽略环境代理。"
+    },
+    "unsavedBannerTitle": "有未保存的草稿更改",
+    "unsavedBannerDesc": "在您点击保存之前，当前生效配置不会改变。"
+  },
+  "suggestions": {
+    "title": "AI 建议与审核队列",
+    "subtitle": "所有 AI 提取结果都以待审草稿形式存在，直至您审阅、编辑并显式批准。确定性 M1 规则始终零 AI 调用优先运行。",
+    "humanInLoopBadge": "AI 草稿 · 需人工批准",
+    "readOnlyBadge": "只读",
+    "errorTitle": "无法加载 AI 建议",
+    "errorDescription": "请重试加载您工作区的 AI 建议队列。",
+    "emptyTitle": "没有符合筛选条件的 AI 草稿",
+    "emptyDescription": "开启您的私有 AI 授权后，可在收据页生成可选 AI OCR 草稿或请求分类建议。",
+    "modulePartialNotice": "一个或多个可选模块（收据与发票或 AI 助手）已禁用。您可查阅草稿，但对应禁用模块的审批操作已锁定。",
+    "untitledReceipt": "收据 OCR 草稿",
+    "bankPdfTitle": "银行 PDF 对账单预览（{{count}} 行）",
+    "expiresAt": "过期于：{{date}}",
+    "optInBanner": {
+      "offTitle": "AI 建议默认关闭（零出站流量）",
+      "offDescription": "Tresorium 100% 无需 AI 即可正常运行。如需生成草稿，请按用途开启授权并配置您的 BYOK 服务商或本地运维引擎。",
+      "configureCta": "配置 AI 与授权",
+      "activeLabel": "私有 AI 授权：",
+      "on": "已开启",
+      "off": "已关闭",
+      "partialOffTitle": "文档与分类自动建议已关闭",
+      "partialOffDescription": "AI 对话仍处于开启状态，但收据 OCR、分类建议与 PDF 对账单预览授权当前已关闭。如需在此队列中生成草稿，请在“AI 与授权”设置中开启对应授权。"
+    },
+    "badges": {
+      "aiDraftRequiresApproval": "AI 建议（草稿 — 需批准）"
+    },
+    "kinds": {
+      "receipt_ocr": "收据 OCR",
+      "category_suggestion": "分类建议",
+      "bank_pdf_preview": "银行 PDF 预览"
+    },
+    "kindDescriptions": {
+      "receipt_ocr": "保存至文档前请编辑商户、日期、总额及明细行。系统不会自动关联或记账。",
+      "category_suggestion": "仅在无确定性规则命中时建议。批准前请选择或确认同一范围内的分类。",
+      "bank_pdf_preview": "从 PDF 银行对账单提取的可编辑预览行。批准仅确认预览行，绝不会自动入账交易。"
+    },
+    "statuses": {
+      "pending": "待审核",
+      "approved": "已批准",
+      "rejected": "已拒绝",
+      "expired": "已过期"
+    },
+    "providers": {
+      "cloud_byok": "云端 BYOK",
+      "local_operator": "本地运维"
+    },
+    "filters": {
+      "statusLabel": "草稿状态",
+      "allStatuses": "全部状态",
+      "kindLabel": "建议类型",
+      "allKinds": "全部类型",
+      "documentScoped": "按文档筛选",
+      "clearDocument": "显示全部文档"
+    },
+    "receipt": {
+      "vendorLabel": "商户 / 供应商",
+      "vendorPlaceholder": "例如：药店、超市",
+      "dayLabel": "收据日期",
+      "totalLabel": "总金额",
+      "currencyLabel": "币种",
+      "itemsHeading": "提取的商品明细 ({{count}})",
+      "addItem": "添加明细",
+      "noItems": "未提取到明细行。您可仅批准元数据或手动添加商品明细。",
+      "itemLabel": "商品名称",
+      "itemAmount": "金额",
+      "itemCategory": "分类",
+      "noCategory": "无分类",
+      "removeItem": "移除商品",
+      "sumMismatchHint": "保存前，明细合计 ({{itemsSum}}) 必须与收据总额完全一致。",
+      "suggestedHints": "发现 {{count}} 笔匹配的已入账候选交易（只读提示）。",
+      "suggestedHintsNote": "候选项绝不会自动关联 — 请在收据详情页显式复核并关联。",
+      "applySplitsLabel": "同时将商品明细作为分类拆分应用至关联交易（不改动账户余额）"
+    },
+    "category": {
+      "rationaleLabel": "模型推理说明",
+      "selectLabel": "批准后分配的分类"
+    },
+    "bankPdf": {
+      "noAutoPostNote": "批准仅确认这些用于手动导入的可编辑预览行 — 绝不会自动向账本记账。",
+      "emptyRows": "未提取到对账单流水行。",
+      "bookedOn": "记账日期",
+      "amount": "金额",
+      "payee": "交易对方",
+      "memo": "摘要 / 附言",
+      "removeRow": "移除此行",
+      "openImport": "打开账单导入"
+    },
+    "actions": {
+      "refresh": "刷新",
+      "openAiSettings": "AI 与授权",
+      "openSetup": "工作区设置",
+      "openDocument": "打开文档",
+      "reject": "拒绝草稿",
+      "approveAndSave": "批准并保存",
+      "saving": "保存中…",
+      "openAssistantQueue": "Treso 操作队列",
+      "showAllDrafts": "显示全部状态",
+      "addReceiptCta": "添加收据",
+      "openTransactionsCta": "打开交易"
+    },
+    "notices": {
+      "approved": "AI 草稿已批准，更改已保存。",
+      "bankPdfApproved": "银行 PDF 预览行已批准供手动导入（未自动记账任何交易）。",
+      "rejected": "AI 草稿已拒绝，您的数据未作任何更改。"
+    },
+    "errors": {
+      "cardSecretForbidden": "严禁包含银行卡号 (PAN)、CVV/CVC 或 PIN 码。",
+      "draftExpired": "此 AI 草稿已过期，如仍需使用请重新生成。",
+      "alreadyDecided": "此 AI 草稿已被批准或拒绝。",
+      "settlementManaged": "由结算托管的文档不可通过 AI OCR 草稿修改。",
+      "splitCategoryConflict": "该交易已存在拆分项，无法分配单一分类。",
+      "transferCategoryForbidden": "已确认的内部转账不可分配分类。",
+      "moduleDisabled": "批准此草稿前，请先在工作区设置中启用所需模块。",
+      "invalidDraft": "草稿数值未通过严格校验（请检查总额、日期和分类）。",
+      "invalidCategory": "请选择完全属于同一范围的活跃分类。",
+      "itemLabelRequired": "每条收据明细都必须填写非空名称。",
+      "invalidAmount": "请输入符合币种精度的有效小数金额。",
+      "sumMismatch": "批准前明细合计必须严格等于收据总额。",
+      "forbidden": "您的工作区角色无权批准或拒绝 AI 草稿。",
+      "generic": "无法处理此 AI 草稿，请检查条目后重试。"
+    },
+    "emptyQueueTitle": "建议队列为空"
+  },
+  "assistant": {
+    "loadErrorTitle": "无法加载助手工作区",
+    "loadErrorDescription": "请检查网络连接后重试。",
+    "retry": "重试",
+    "eyebrow": "只读工具 · 一键提案 · 内置 MCP",
+    "title": "AI 助手与开放技能",
+    "subtitle": "在当前视图下提出财务问题，所有数字均由最小货币单位确定性工具算出。助手无法直接修改账户、交易、预算、规则或目标。",
+    "viewBadge": "当前视图：{{view}}",
+    "moduleDisabledTitle": "AI 助手模块已关闭",
+    "moduleDisabledDescription": "请在工作区设置中启用“AI 助手与 MCP”模块以发起提问、审核提案或连接外部 MCP 客户端。关闭时零 AI 请求。",
+    "openSetup": "打开工作区设置",
+    "optInRequiredTitle": "使用 AI 助手需要您的显式授权",
+    "optInRequiredDescription": "在您选择服务商（云端 BYOK 或本地运维 Ollama）并在“AI 与授权”设置中勾选 AI 助手授权前，所有 AI 调用均严格禁用。当前未发送任何请求。",
+    "localUnavailableTitle": "本服务器未配置本地 AI 引擎",
+    "localUnavailableDescription": "您的配置设为本地运维引擎，但当前不可用。Tresorium 绝不会静默降级至云端 API — 请切换服务商或联系服务器运维人员。",
+    "openAiSettings": "打开 AI 与授权设置",
+    "providerBadgeLocal": "本地运维 · {{model}}",
+    "providerBadgeCloud": "云端 BYOK · {{model}}",
+    "providerBadgeOff": "AI 已禁用",
+    "skillsTitle": "开放 Agent Skills (SKILL.md)",
+    "skillsDescription": "Tresorium 内置的可审阅分析剧本。每项技能仅调用白名单内的确定性工具，零外部隐蔽调用。",
+    "skillGeneral": "自由提问",
+    "skillGeneralDescription": "自由提问，最多可调用此工作区已启用的 {{count}} 项确定性只读财务工具。",
+    "skillToolsLabel": "允许的工具",
+    "skillSelectedBadge": "已选中",
+    "skillCatalog": {
+      "subscription-audit": {
+        "title": "订阅审计",
+        "description": "按支付方式汇总活跃周期订阅、测算年化支出，并按需起草预算或规则提案。"
+      },
+      "monthly-review": {
+        "title": "月度财务复盘",
+        "description": "汇总月度收支、分类构成、预算执行进度与匹配收据，并按需起草规则或预算提案。"
+      },
+      "lifestyle-creep": {
+        "title": "消费膨胀检测",
+        "description": "将近期消费与历史基线对比，排查周期订阅攀升与预算压力，并起草限额或储蓄提案。"
+      },
+      "big-purchase": {
+        "title": "大额消费模拟器",
+        "description": "在确定性现金流预测中模拟计划中的大额支出，并按需建议储蓄目标信封。"
+      },
+      "debt-payoff": {
+        "title": "债务清偿规划",
+        "description": "对比雪崩法与雪球法在可见贷款上的确定性还清进度，并自动滚存释放后的月供。"
+      },
+      "pl-ike-ikze-year-end": {
+        "title": "波兰 IKE / IKZE 年末额度核查",
+        "description": "通过只读工具核查波兰 IKE、IKZE、OIPE、PPE 与 PPK 年度剩余缴款额度，并审阅 PIT-38 草稿税负。"
+      },
+      "pl-mortgage-vs-edo": {
+        "title": "波兰房贷提前还款 vs EDO 国债",
+        "description": "将确定性房贷提前还款节省的利息，与 10 年期通胀挂钩波兰 EDO 国债（含 19% 资本利得税/Belka 税影响）进行对比。"
+      },
+      "vehicle-tco": {
+        "title": "车辆总持有成本 (TCO)",
+        "description": "拆分现金流出、运维成本、融资利息、资产价值变动、经济 TCO 与每公里成本，看清真实用车成本。"
+      },
+      "rental-performance": {
+        "title": "出租房产绩效复核",
+        "description": "评估出租房产的净营业收入 (NOI)、融税后现金流、ROI、现金回报率、XIRR、本金偿还与资产增值。"
+      },
+      "contribution-rebalance": {
+        "title": "增量资金再平衡规划",
+        "description": "在不触发卖出的前提下，结合目标权重、整手份额与券商手续费，为新投入资金计算精确的纯买入方案。"
+      },
+      "financial-independence": {
+        "title": "财务自由 (FIRE) 模拟器",
+        "description": "模拟财务自由目标资本、覆盖率、预计达标年份、额外月储蓄需求、流动性桥梁与实际购买力路径。"
+      },
+      "pl-oki-year-end": {
+        "title": "波兰 OKI 年末复核",
+        "description": "复核波兰 OKI 年度储蓄与投资免税门槛、资产价值税预测、境外预扣税、对账差异及与 PIT-38 的隔离。"
+      },
+      "contract-deadlines": {
+        "title": "合同解约与续签复核",
+        "description": "盘点即将到来的合同解约通知窗口、最晚解约日、续签成本及其对近期家庭现金流的影响。"
+      },
+      "accountant-checklist": {
+        "title": "会计交接发票完整性核查",
+        "description": "在准备手动会计交接前，核查企业工作区流动性、未缴 ZUS/PIT/VAT 准备金及待确认发票数量。"
+      },
+      "receipt-intake": {
+        "title": "Receipt intake & companion actions",
+        "description": "Inspect a staged receipt or invoice, match accounts, categories, and assets, and draft optional split, loan, or cost proposals."
+      },
+      "quick-ledger-entry": {
+        "title": "Quick ledger entry & edit",
+        "description": "Look up visible accounts, categories, and recent transactions, then prepare a draft proposal to add or update an entry."
+      },
+      "inbox-triage": {
+        "title": "Inbox notification triage",
+        "description": "Review pending private inbox events, match them with visible accounts and categories, and draft booking proposals for approval."
+      },
+      "wealth-valuation-checkup": {
+        "title": "Wealth valuation checkup",
+        "description": "Inspect FX, gold, portfolio, and asset valuations for staleness and draft free quote refreshes or manual valuation updates."
+      },
+      "household-split-helper": {
+        "title": "Household & shared split helper",
+        "description": "Inspect visible accounts, shared transactions, personal loans, and subscriptions to draft settlements, IOUs, or split subscriptions."
+      },
+      "workspace-setup-coach": {
+        "title": "Workspace setup coach",
+        "description": "Review enabled workspace modules and help workspace owners draft safe proposals to enable or disable optional domain modules."
+      }
+    },
+    "skillStarterPrompts": {
+      "subscription-audit": "按银行卡审计我所有的周期订阅，标出重复或高额套餐。",
+      "monthly-review": "为我生成本月的确定性消费与预算执行复盘。",
+      "lifestyle-creep": "对比我近期的支出分类与周期性承诺，找出消费膨胀的苗头。",
+      "big-purchase": "在未来 6 个月现金流预测中模拟一笔大额消费，检查余额是否始终为正。",
+      "debt-payoff": "在每月追加额外还款的情况下，对比我现有贷款采用雪崩法与雪球法的还清时间线。",
+      "pl-ike-ikze-year-end": "核查我今年波兰 IKE、IKZE、OIPE、PPE 和 PPK 的剩余额度，并汇总 PIT-38 草稿税负。",
+      "pl-mortgage-vs-edo": "对比房贷提前还款省下的利息与扣除 19% Belka 税后的 10 年期波兰 EDO 通胀挂钩国债收益。",
+      "vehicle-tco": "本期我的车辆在现金流出、经济 TCO 和每公里成本上的真实花费是多少？",
+      "rental-performance": "拆分运维费用、融资、资本支出、税费与估值变动后，我的出租房是否依然划算？",
+      "contribution-rebalance": "考虑最小交易单位与手续费且不卖出持仓，我的下一笔投入应如何按目标权重分配？",
+      "financial-independence": "按当前假设我何时能实现财务自由？退休解锁前需要多大的流动性桥梁？",
+      "pl-oki-year-end": "给我一份波兰 OKI 年末复核，涵盖免税门槛、资产价值税、境外预扣税及对账差异。",
+      "contract-deadlines": "近期有哪些合同解约窗口和最晚取消日？续签对现金流有什么影响？",
+      "accountant-checklist": "交给会计的企业发票是否都已确认？本期的 ZUS、PIT 和 VAT 准备金是否充足？",
+      "receipt-intake": "Review my latest staged receipt and prepare a matching expense, asset cost, or shared split proposal.",
+      "quick-ledger-entry": "Help me draft a new transaction or update an existing uncategorized entry in my ledger.",
+      "inbox-triage": "Review my pending inbox notifications and draft booking proposals with matching accounts and categories.",
+      "wealth-valuation-checkup": "Check which asset valuations or market quotes are stale and draft a free refresh or manual valuation update.",
+      "household-split-helper": "Review recent shared expenses and subscriptions, and draft a household settlement or personal loan split proposal.",
+      "workspace-setup-coach": "Review which workspace modules are enabled and suggest safe optional modules I might enable or turn off."
+    },
+    "composerTitle": "向助手提问",
+    "composerDescription": "所有汇总均由 Tresorium 以最小货币单位确定性算得。交易文本被隔离为不可信数据，防止提示词注入触发写入。",
+    "promptLabel": "您的财务问题",
+    "promptPlaceholder": "例如：我每张卡每月在流媒体订阅上花多少钱？如果下个月支出 2,000 PLN，未来 6 个月余额会怎样？",
+    "submitButton": "提问助手",
+    "submittingButton": "正在确定性分析…",
+    "clearSkill": "清除技能",
+    "safetyNote": "零直接数据库写入 · store=false · 切勿粘贴银行卡号 PAN、CVV 或 PIN。",
+    "answerTitle": "助手回答",
+    "answerMeta": "{{provider}} · {{model}} · 视图：{{view}}",
+    "answerUntrustedReminder": "批准任何提案变更前，请先核实建议内容。",
+    "toolCitationsTitle": "已执行的确定性工具 ({{count}})",
+    "toolCitationReadonly": "只读",
+    "toolCitationProposal": "草稿提案",
+    "toolCitationError": "已拦截 / 出错",
+    "proposalsCreatedBanner": "下方已起草 {{count}} 项待审提案 — 核对后可一键显式批准。",
+    "proposalsTitle": "待审提案（一键批准）",
+    "proposalsDescription": "助手仅可创建临时草稿提案（TTL <= 7 天）。在您显式批准前，账本、规则、预算与目标均不会发生任何变动。",
+    "proposalsEmptyTitle": "暂无提案",
+    "proposalsEmptyDescription": "当助手建议新建分类规则、预算上限或储蓄目标时，草稿将出现在此处供您一键审阅。",
+    "viewerReadOnlyNote": "您的工作区角色为只读成员。仅所有者与成员可批准或拒绝提案。",
+    "proposalKinds": {
+      "propose_rule": "规则提案",
+      "propose_budget": "预算提案",
+      "propose_goal": "储蓄目标提案",
+      "propose_transaction": "Transaction proposal",
+      "propose_transaction_update": "Transaction update",
+      "propose_receipt_commit": "Receipt commit",
+      "propose_refresh_free_quotes": "Free quote refresh",
+      "propose_account": "Account proposal",
+      "propose_account_archive": "Archive / restore account",
+      "propose_category": "Category proposal",
+      "propose_tag": "Tag proposal",
+      "propose_subscription": "Subscription proposal",
+      "propose_subscription_update": "Subscription update",
+      "propose_contract": "Contract proposal",
+      "propose_contract_update": "Contract update",
+      "propose_project": "Project proposal",
+      "propose_personal_loan": "Personal loan / split proposal",
+      "propose_household_settlement": "Household settlement share",
+      "propose_inbox_book": "Inbox item booking",
+      "propose_manual_valuation": "Manual valuation",
+      "propose_crypto_holding": "Crypto holding proposal",
+      "propose_metal_holding": "Precious metal holding",
+      "propose_bond_lot": "Treasury bond lot",
+      "propose_portfolio_trade": "Portfolio trade",
+      "propose_property_asset": "Property / vehicle asset",
+      "propose_asset_cost": "Asset cost allocation",
+      "propose_business_cost": "Business cost allocation",
+      "propose_budget_update": "Budget update",
+      "propose_goal_update": "Goal update",
+      "propose_rule_update": "Rule update",
+      "propose_workspace_modules": "Workspace module change"
+    },
+    "proposalStatus": {
+      "pending": "待审核",
+      "approved": "已批准",
+      "rejected": "已拒绝",
+      "expired": "已过期",
+      "applying": "Applying…"
+    },
+    "proposalFields": {
+      "rationale": "理由",
+      "scope": "范围",
+      "scopePrivate": "私有",
+      "scopeShared": "共享",
+      "pattern": "匹配模式",
+      "matchField": "匹配字段",
+      "priority": "优先级",
+      "categoryId": "分类 ID",
+      "limit": "月度限额",
+      "month": "起始月份",
+      "goalName": "目标名称",
+      "target": "目标金额",
+      "targetDate": "目标日期",
+      "notes": "备注",
+      "expiresAt": "过期于：{{time}}",
+      "appliedResource": "已生效资源 ID：{{id}}",
+      "matchFieldValues": {
+        "payee": "收款方",
+        "title": "标题",
+        "both": "收款方与标题"
+      }
+    },
+    "approveButton": "批准并应用",
+    "approvingButton": "应用中…",
+    "rejectButton": "拒绝",
+    "rejectingButton": "处理中…",
+    "refreshProposals": "刷新",
+    "mcpTitle": "内置只读 MCP 服务器",
+    "mcpDescription": "使用带权限范围的个人访问令牌 (PAT)，通过 Streamable HTTP 连接外部 AI 客户端（Claude Desktop、Cursor、OpenAI Agents）。严格只读 — 零写入或提案工具暴露。",
+    "mcpEndpointLabel": "Streamable HTTP 端点",
+    "mcpCopyEndpoint": "复制 URL",
+    "mcpCopiedEndpoint": "已复制",
+    "mcpAuthRequirement": "必需请求头：Authorization: Bearer <PAT> 且具备 read:finance 权限（拒绝 Cookie 会话；每次调用均记录审计日志）。",
+    "mcpToolsHeading": "只读工具目录（按工作区已启用模块与国家自动过滤，最多 {{count}} 项）",
+    "mcpCreatePatButton": "在“安全与权限”中管理 read:finance 令牌",
+    "feedback": {
+      "approved": "提案已批准并应用至您的工作区。",
+      "rejected": "提案已拒绝，您的数据未作任何更改。"
+    },
+    "errors": {
+      "cardSecretForbidden": "严禁包含银行卡号 (PAN)、CVV/CVC 或 PIN 码。",
+      "moduleDisabled": "请先在工作区设置中启用“AI 助手”模块。",
+      "consentRequired": "请先在“AI 与授权”设置中开启 AI 助手授权。",
+      "localUnavailable": "本服务器未配置本地 AI 运维引擎。",
+      "proposalExpired": "此提案已过期，无法再应用。",
+      "alreadyDecided": "此提案已被批准或拒绝。",
+      "forbidden": "您的工作区角色无权执行此操作。",
+      "queryFailed": "无法完成助手查询，请检查您的 AI 服务商设置后重试。",
+      "decisionFailed": "无法更新此提案，请刷新后重试。"
+    },
+    "openLocalTreso": "打开本地 Treso（无 AI）",
+    "disabledSkillsHint": "启用 AI 后可用（{{count}} 项技能）",
+    "mcpAdvancedTitle": "高级用户（MCP）",
+    "mcpExpandToggle": "显示 MCP 详情",
+    "mcpCollapseToggle": "隐藏 MCP 详情",
+    "reviewInQueueBelow": "在下方审核",
+    "openSuggestionsQueue": "文档与分类草稿",
+    "proposalsHistoryTitle": "提案历史 ({{count}})",
+    "proposalsHistoryShow": "显示历史",
+    "proposalsHistoryHide": "隐藏历史",
+    "skillOperationalBadge": "Action"
+  },
+  "tresoChat": {
+    "modeBBadge": "AI 对话",
+    "modeBSubtitle": "财务分析师 · 仅存于内存的临时会话",
+    "tabChat": "AI 对话",
+    "tabGuide": "指南",
+    "expandFullView": "打开完整助手视图",
+    "clearConversation": "清空对话",
+    "privacyShieldButton": "发送了什么？",
+    "privacyShieldTitle": "当前离开 Tresorium 的数据",
+    "privacyShieldRecipient": "当前接收方：{{host}}",
+    "privacyShieldScope": "仅发送您的问题、内存中最多最近 6 轮对话以及回答所需的最小精确数据。银行卡号和凭据会被严格拦截。",
+    "privacyShieldEphemeralNote": "此对话仅保留在内存中，永不写入数据库或浏览器存储；登出、切换工作区/视图、更换服务商或离线时会立即清空。",
+    "privacyShieldDisableAi": "关闭 AI",
+    "privacyShieldDisablingAi": "正在关闭…",
+    "privacyShieldTechSummary": "技术安全详情",
+    "privacyShieldTechBody": "请求通过 Tresorium 固定 HTTPS 通道发出（DNS/TLS 校验、禁止重定向、store=false）。工具仅限只读，提案需您明确批准。",
+    "contextScreenLabel": "页面：{{screen}}",
+    "topicsHeading": "推荐主题",
+    "topicsShowAll": "全部主题（{{count}}）",
+    "topicsShowLess": "收起",
+    "emptyGreetingTitle": "向 Treso 询问您的财务数字",
+    "emptyGreetingBody": "选择上方主题或直接用日常语言提问。所有金额均来自当前视图的精确账本计算。",
+    "composerPlaceholder": "询问支出、订阅、限额或现金流预测…",
+    "sendButton": "发送",
+    "citationsSummary": "已调用精确工具（{{count}}）",
+    "inFlightError": "Treso 仍在处理上一条消息，请稍候再试。",
+    "offlineClearedNotice": "网络已断开 — 为保护隐私，已从内存清空对话。",
+    "providerPills": {
+      "anthropic": "Claude · 云端",
+      "openai": "GPT · 云端",
+      "gemini": "Gemini · 云端",
+      "openai_compatible": "自定义服务器 · 云端",
+      "local_operator": "Ollama · 本地"
+    },
+    "thinkingStages": {
+      "stage1": "正在检查您的交易记录…",
+      "stage2": "正在对比预算与分类…",
+      "stage3": "正在整理总结…"
+    },
+    "receiptAttachedUserMessage": "Attached receipt: {{filename}}",
+    "receiptStagedAssistantMessage": "Receipt staged safely. Review the fields below and confirm how to save it.",
+    "receiptWithPromptPlaceholder": "Optional note for Treso about this receipt (or press Send to review)…",
+    "multiProposalHeading": "变更提案 ({{count}})",
+    "multiProposalReview": "查看",
+    "multiProposalCollapse": "收起",
+    "multiProposalMaskedItem": "提案 #{{index}}（金额已隐藏）",
+    "multiProposalStatusPending": "待确认",
+    "multiProposalStatusApproved": "已确认",
+    "multiProposalStatusRejected": "已拒绝",
+    "multiProposalStatusExpired": "已过期",
+    "privacyShieldAttachmentsNote": "附带的收据均在本地加密保存；仅当开启 OCR 同意且关闭纯本地模式时，图片才会发送给 AI 提供方。",
+    "privacyShieldRevokeDetail": "点击关闭全部 AI 功能会立即撤销所有 AI 同意（对话、收据 OCR、分类建议与 PDF 预览）。您也可在 AI 设置中删除 API 密钥。",
+    "privacyShieldMaskNote": "隐藏金额仅保护屏幕显示，不会改变您的 AI 数据处理同意。",
+    "partialProposalFailure": "已保存 {{saved}} 条提案 · 有 {{failed}} 条未能准备就绪。请检查缺失信息或重试。",
+    "allProposalsFailed": "未能准备 {{failed}} 条提案 — 未保存任何更改。"
+  },
+  "tresoProposal": {
+    "affectedCount": "匹配当前范围内的 {{count}} 笔可见交易",
+    "approveAction": "批准",
+    "editAction": "编辑",
+    "rejectAction": "拒绝",
+    "approvedTitle": "已批准并应用 — 视图已更新",
+    "rejectedTitle": "已忽略，未作任何更改",
+    "editingHintBanner": "已根据 Treso 建议预填。保存后将替换待处理提案。",
+    "categoryLabel": "分类"
+  },
+  "tresoAction": {
+    "deterministicImpactLabel": "Exact change preview",
+    "cautionBanner": "High-impact action — verify amounts, accounts, and scope carefully before confirming.",
+    "confirmAction": "Confirm",
+    "reviewInApp": "Open view",
+    "conflictBanner": "This record was modified elsewhere while you were reviewing it. Refresh to load the latest version before trying again.",
+    "cooldownBanner": "Free quotes were refreshed recently. Wait {{seconds}} seconds and try again.",
+    "diffField": "Field",
+    "diffBefore": "Before",
+    "diffAfter": "After",
+    "pickAccount": "Select account",
+    "transactionKindLabel": "Entry type",
+    "fromAccountLabel": "From account",
+    "toAccountLabel": "To account",
+    "counterAmountLabel": "Destination amount",
+    "refreshHint": "Refreshes free NBP/ECB exchange rates, NBP gold price, and local Polish retail bond valuations.",
+    "refreshSummary": "Updated {{fx}} FX rates and {{bonds}} bond series.",
+    "txKinds": {
+      "expense": "Expense",
+      "income": "Income",
+      "transfer": "Transfer"
+    },
+    "receipt": {
+      "thumbnailAlt": "Staged receipt preview",
+      "ocrBadgeActive": "OCR extracted",
+      "ocrBadgeLocal": "Local staging",
+      "ocrFallbackNotice": "Automatic reading was unavailable — enter the amount manually or link this file to an existing bank transaction.",
+      "commitModeLabel": "How to save this receipt",
+      "modes": {
+        "create_transaction": "Expense + Archive",
+        "link_existing": "Link to transaction",
+        "archive_only": "Archive only"
+      },
+      "linkTransactionLabel": "Matching transaction",
+      "linkTransactionPlaceholder": "Choose a transaction to link",
+      "noCandidatesHint": "No recent unlinked transactions found in this scope — create a new expense or archive only.",
+      "docTypeLabel": "Document type",
+      "docTypes": {
+        "receipt": "Receipt",
+        "invoice": "Invoice",
+        "bill": "Bill"
+      },
+      "warrantyMonthsLabel": "Warranty (months)",
+      "warrantyPlaceholder": "e.g. 24"
+    },
+    "validation": {
+      "accountRequired": "Select an account matching the chosen scope.",
+      "counterAccountRequired": "Select a different destination account in the same scope.",
+      "amountRequired": "Enter a valid positive amount.",
+      "counterAmountRequired": "Enter a valid positive destination amount.",
+      "dateRequired": "Select a valid date.",
+      "categoryRequired": "Select a category matching the chosen scope.",
+      "patternRequired": "Enter a matching pattern.",
+      "nameRequired": "Enter a name.",
+      "linkTransactionRequired": "Choose a transaction to link this receipt to.",
+      "warrantyInvalid": "Enter a warranty duration between 0 and 240 months.",
+      "moduleRequired": "Keep at least one module to enable or disable.",
+      "splitAmountInvalid": "订阅金额与已配置的费用分摊不兼容。"
+    },
+    "errors": {
+      "scopeMismatch": "Selected account or category does not match the chosen scope. Pick a matching item and confirm again."
+    },
+    "modifiedBadge": "审批前已修改",
+    "fieldModifiedTag": "已编辑",
+    "invalidDraftSummary": "请修正高亮字段以重新计算精确影响并确认。",
+    "applyingBanner": "正在应用此操作。若连接中断，请稍后刷新状态。",
+    "applyingRefreshAction": "刷新状态",
+    "fields": {
+      "name": "Name",
+      "kind": "Type",
+      "currency": "Currency",
+      "openingBalance": "Opening balance",
+      "color": "Color",
+      "cadence": "Cadence",
+      "nextDueOn": "Next due date",
+      "status": "Status",
+      "paymentMethod": "Payment method",
+      "noneSelected": "None",
+      "provider": "Provider",
+      "decision": "Decision",
+      "endsOn": "End date",
+      "renewalAmount": "Renewal amount",
+      "noticePeriod": "Notice period",
+      "noticeUnit": "Unit",
+      "autoRenew": "Auto-renew",
+      "budget": "Budget",
+      "party": "Person / counterparty",
+      "dueOn": "Due date",
+      "label": "Label",
+      "includeReceipt": "Include attached receipt",
+      "price": "Unit price",
+      "valuationDay": "Valuation date",
+      "quantityAtoms": "Quantity (base units)",
+      "costBasis": "Acquisition cost",
+      "form": "Form",
+      "units": "Units",
+      "weight": "Gross weight",
+      "weightUnit": "Weight unit",
+      "series": "Bond series",
+      "portfolio": "Portfolio",
+      "postCashMovement": "Post settlement cash movement",
+      "asset": "Asset",
+      "netAmount": "Net amount",
+      "vatAmount": "VAT amount",
+      "costCenter": "Cost center",
+      "period": "Period",
+      "rollover": "Carry over unused balance",
+      "fundingMode": "Funding mode",
+      "ruleEnabled": "Rule active",
+      "enableModules": "Modules to enable",
+      "disableModules": "Modules to disable",
+      "autoAddedParents": "Also enables required: {{modules}}",
+      "subscriptionSplitTitle": "定期费用分摊",
+      "dueOffsetBadge": "到期 +{{days}}天",
+      "autoAccrueOn": "自动计提",
+      "autoAccrueOff": "手动计提",
+      "splitDisabled": "分摊已禁用",
+      "ownShareBadge": "你的份额：{{amount}}",
+      "shareToHousehold": "同时发布到家庭共享结算",
+      "shareToHouseholdWarning": "警告：确认后会将此私人交易发布到所有成员可见的共享家庭账本。",
+      "shareLabelPlaceholder": "可选的共享结算标签",
+      "forcePostNew": "强制作为新交易入账（跳过匹配）",
+      "matchTransactionDisclosure": "将关联到现有匹配交易，而不是创建新交易。",
+      "unlinkTransaction": "清除关联"
+    },
+    "archiveActions": {
+      "archive": "Archive account",
+      "restore": "Restore account"
+    },
+    "accountKinds": {
+      "checking": "Checking",
+      "savings": "Savings",
+      "cash": "Cash",
+      "credit": "Credit card",
+      "payment": "Payment wallet",
+      "subaccount": "Sub-account"
+    },
+    "cadences": {
+      "weekly": "Weekly",
+      "monthly": "Monthly",
+      "quarterly": "Quarterly",
+      "yearly": "Yearly",
+      "custom": "Custom"
+    },
+    "subscriptionStatuses": {
+      "active": "Active",
+      "paused": "Paused",
+      "cancelled": "Cancelled"
+    },
+    "contractKinds": {
+      "life_insurance": "Life insurance",
+      "home_insurance": "Home insurance",
+      "auto_insurance": "Auto insurance",
+      "telecom": "Internet & telecom",
+      "utilities": "Utilities",
+      "lease": "Lease / rental",
+      "loyalty": "Membership",
+      "other": "Other"
+    },
+    "contractDecisions": {
+      "undecided": "Undecided",
+      "keep": "Keep",
+      "cancel": "Cancel",
+      "renewed": "Renewed"
+    },
+    "noticeUnits": {
+      "days": "Days",
+      "months": "Months",
+      "manual": "Manual date"
+    },
+    "projectStatuses": {
+      "planned": "Planned",
+      "active": "Active",
+      "completed": "Completed"
+    },
+    "loanKinds": {
+      "expense": "Shared expense",
+      "lent": "Lent",
+      "borrowed": "Borrowed"
+    },
+    "inboxActions": {
+      "book": "Book to ledger",
+      "dismiss": "Dismiss without booking"
+    },
+    "inboxDismissNote": "Marks the inbox notification dismissed with zero ledger entries.",
+    "metalForms": {
+      "coin": "Coin",
+      "bar": "Bar",
+      "other": "Other"
+    },
+    "propertyKinds": {
+      "real_estate": "Real estate",
+      "vehicle": "Vehicle"
+    },
+    "assetCostKinds": {
+      "fuel": "Fuel",
+      "charging": "EV charging",
+      "insurance": "Insurance",
+      "service": "Service",
+      "tires": "Tires",
+      "parking_tolls": "Parking & tolls",
+      "inspection": "Inspection",
+      "wash_other": "Wash & other",
+      "financing_fee": "Financing fee",
+      "utilities": "Utilities",
+      "admin_hoa": "HOA / admin",
+      "property_tax": "Property tax",
+      "maintenance": "Maintenance",
+      "renovation": "Renovation",
+      "capex": "Capital expenditure",
+      "other": "Other"
+    },
+    "goalFundingModes": {
+      "envelope": "Virtual envelope",
+      "dedicated_account": "Dedicated account"
+    },
+    "visibility": {
+      "private": "私人",
+      "shared": "共享"
+    }
+  },
+  "tresoWorkbench": {
+    "tabWorkbench": "Actions",
+    "commandPlaceholder": "48.20 Coffee · +5000 salary · spending…",
+    "commandSubmit": "Run local command",
+    "attachReceipt": "Attach receipt or PDF",
+    "scopeToggleLabel": "Switch scope between Mine and Ours",
+    "noAiToggle": "仅本地（无 AI）",
+    "stagingReceiptStatus": "Encrypting and preparing receipt…",
+    "receiptsDisabledNotice": "The Receipts & invoices module is turned off for this workspace. Enable it in Workspace setup to attach and archive receipts.",
+    "quickActionsHeading": "Quick actions & instant reports",
+    "zeroLlmBadge": "本地模式（无 AI）",
+    "localDraftRationale": "Prepared locally in Mode A — review fields and confirm to save.",
+    "transferTemplate": "transfer 100 ",
+    "defaultGoalName": "Savings goal",
+    "quickActions": {
+      "new_expense": "+ Expense",
+      "new_income": "+ Income",
+      "new_transfer": "+ Transfer",
+      "attach_receipt": "Receipt / PDF",
+      "new_budget": "+ Budget",
+      "new_goal": "+ Goal",
+      "refresh_free_quotes": "Refresh free quotes",
+      "report_spending": "Spending",
+      "report_budgets": "Budgets",
+      "report_forecast": "Forecast"
+    },
+    "reports": {
+      "get_spending_breakdown": "Spending summary",
+      "get_budget_status": "Budget progress",
+      "run_cashflow_forecast": "Cashflow forecast",
+      "get_subscriptions_by_card": "Recurring subscriptions",
+      "get_data_health": "Data health",
+      "generic": "Instant report"
+    },
+    "reportLabels": {
+      "expenses": "Expenses",
+      "income": "Income",
+      "net": "Net",
+      "noBudgets": "No active budgets in this view yet.",
+      "closingBalance": "Projected closing",
+      "lowestBalance": "Lowest point",
+      "forecastNegativeWarning": "Projected balance dips below zero during this horizon.",
+      "readySummary": "Report calculated locally from your ledger.",
+      "uncategorizedCategory": "未分类"
+    },
+    "ambiguous": {
+      "defaultHint": "I could not match that phrase locally. Pick one of the quick actions below or connect optional AI for natural language.",
+      "accountNotFound": "No matching active account found in this currency and scope. Create an account or pick a quick action below.",
+      "transferAccountsNotFound": "Could not match two accounts in the same scope for this transfer. Try the transfer quick action below.",
+      "crossCurrencyTransfer": "Cross-currency transfers need the destination amount — open the transfer card below to fill both currencies.",
+      "categoryNotFound": "Could not match that category in this scope. Pick a quick action below.",
+      "ambiguousAccount": "当前范围内匹配到多个账户，请输入更完整的账户名或手动选择。",
+      "ambiguousTransferAccounts": "此转账匹配到多组账户，请提供更精确的账户名称。",
+      "ambiguousCategory": "当前范围内匹配到多个分类，请输入更完整的分类名称。"
+    },
+    "errors": {
+      "fileTooLarge": "File exceeds the 20 MB limit. Choose a smaller image or PDF.",
+      "unsupportedFile": "Unsupported file format. Attach a JPEG, PNG, WebP image, or PDF document.",
+      "generic": "Could not complete this local action. Please check your input and try again."
+    },
+    "targetVisibilityToggle": "新条目将保存为：{{scope}}（点击切换）",
+    "targetVisibilityReadonly": "新条目将保存为：{{scope}}",
+    "localOnlyReceiptBadge": "仅本地处理（0 AI OCR）",
+    "scopeMissing": {
+      "noAccountInScope": "所选范围（{{scope}}）中没有可用账户，系统不会自动切换范围。",
+      "noTransferAccountsInScope": "在 {{scope}} 范围内至少需要 2 个可用账户才能起草转账。",
+      "noCategoryInScope": "所选范围（{{scope}}）中没有可用的支出分类，系统不会自动切换范围。",
+      "switchScopeCta": "切换到范围：{{scope}}",
+      "openAccountsCta": "添加账户",
+      "openRulesCta": "添加分类"
+    },
+    "quickForm": {
+      "title_new_expense": "新增支出",
+      "title_new_income": "新增收入",
+      "title_new_transfer": "新增转账",
+      "title_new_budget": "新增预算",
+      "title_new_goal": "新增储蓄目标",
+      "hint": "请输入真实金额 — 只有在点击“生成提案”后才会创建提案。",
+      "amountLabel": "金额 ({{currency}})",
+      "amountPlaceholder": "例如 45.50",
+      "counterAmountLabel": "目标金额 ({{currency}})",
+      "limitLabel": "月度上限 ({{currency}})",
+      "targetLabel": "目标金额 ({{currency}})",
+      "accountLabel": "账户",
+      "fromAccountLabel": "转出账户",
+      "toAccountLabel": "转入账户",
+      "categoryLabel": "分类",
+      "payeeLabel": "商户或备注（可选）",
+      "payeePlaceholder": "例如 超市、咖啡、房租",
+      "goalNameLabel": "目标名称",
+      "goalNamePlaceholder": "例如 应急储备金",
+      "dateLabel": "日期",
+      "submitAction": "生成提案",
+      "cancelAction": "取消",
+      "privacyBlockedHint": "隐私模式已开启，请先显示表单再输入金额。"
+    },
+    "securityScreenHelpHint": "您正在安全页面 — 此处优先展示本地指南。",
+    "commandPlaceholderMasked": "输入命令（如：支出、预算、报表）…",
+    "showQuickActions": "显示快捷操作",
+    "hideQuickActions": "隐藏快捷操作",
+    "receiptsDisabledMemberNotice": "The Receipts & invoices module is turned off for this workspace. Ask a workspace owner to enable it in Workspace setup.",
+    "enableReceiptsQuickProposal": "Prepare proposal to enable Receipts",
+    "enableReceiptsProposalTitle": "Enable Receipts & invoices module",
+    "enableReceiptsProposalRationale": "Owner requested enabling the Receipts & invoices module to attach and archive receipts in Treso.",
+    "enableReceiptsProposalChatMessage": "I prepared a workspace module proposal below. Confirm it to enable Receipts & invoices."
+  },
+  "tresoPrivacy": {
+    "maskedNotice": "隐私模式已隐藏当前屏幕中的金额。",
+    "revealAction": "显示金额",
+    "hideAction": "重新隐藏",
+    "confirmBlockedHint": "请先显示此卡片中的金额，核对后再确认操作。",
+    "receiptThumbnailHidden": "隐私模式下已隐藏凭证预览",
+    "chatMaskedPlaceholder": "隐私模式下已隐藏消息内容",
+    "chatRevealAction": "显示对话",
+    "chatHideAction": "隐藏对话",
+    "attachmentHidden": "附件已隐藏",
+    "amountPlaceholderNeutral": "输入金额"
+  },
+  "tresoGuide": {
+    "stripHeading": "当前页面指南",
+    "openTopic": "打开指南",
+    "collapseStrip": "收起指南栏",
+    "expandStrip": "显示当前页面指南",
+    "focusedTopicBadge": "已选主题",
+    "howItWorksButton": "如何使用？",
+    "interactiveBadge": "分步指南",
+    "loopbackCallbackWarning": "此地址指向本地开发环境 (localhost/127.0.0.1)。生产环境请使用您的 Tresorium 公开 HTTPS 地址。",
+    "copyFailedManualHint": "自动复制被阻止 — 请选中上方文本并手动复制 (Ctrl/Cmd+C)。",
+    "copyTemplateLabel": "可复制模板",
+    "copyButton": "复制",
+    "stepsHeadingCount": "{{count}} 个配置步骤",
+    "variantsHeading": "选择方案",
+    "statusMeaningsHeading": "状态说明",
+    "sectionActiveSignals": "当前生效提示",
+    "sectionForScreen": "当前页面",
+    "sectionInteractiveGuides": "分步指南",
+    "sectionRelated": "相关主题",
+    "sectionGeneral": "通用",
+    "openInteractiveGuide": "打开指南",
+    "hiddenTipsHeading": "已隐藏提示 ({{count}})",
+    "restoreSingleTip": "恢复",
+    "restoreScreenTips": "恢复当前页面提示",
+    "dragHandleLabel": "展开或收起 Treso 面板",
+    "moduleDisabledTitle": "此模块当前已关闭",
+    "moduleDisabledBody": "关闭可选模块仅隐藏界面，不会删除任何历史数据。您可随时在工作区设置中重新启用。",
+    "readOnlyFallbackNote": "您当前角色为查看者（只读）。指南仅展示安全浏览提示，不含写入操作。"
+  }
+}

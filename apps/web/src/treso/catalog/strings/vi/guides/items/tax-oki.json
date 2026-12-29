@@ -1,0 +1,67 @@
+{
+  "title": "Tóm tắt OKI hằng năm (Ba Lan)",
+  "badge": "Ba Lan (PL) · Chỉ phạm vi riêng tư",
+  "summary": "Hiểu rõ năm trạng thái tính toán OKI, lý do định giá hằng ngày rất quan trọng và cách đối chiếu ước tính của Tresorium với sao kê năm chính thức từ tổ chức tài chính.",
+  "steps": {
+    "account_classification": {
+      "title": "Kiểm tra phân loại tài khoản OKI",
+      "body": "Chỉ đánh dấu các tài khoản đủ điều kiện trong phạm vi riêng tư của bạn — dữ liệu chung của hộ gia đình không bao giờ bị trộn vào phép tính OKI."
+    },
+    "daily_valuations": {
+      "title": "Lấp đầy khoảng trống định giá hằng ngày",
+      "body": "Cơ sở tính thuế dựa trên giá trị tài sản trung bình theo ngày. Thiếu giá thị trường trong một giai đoạn của năm sẽ kích hoạt cảnh báo thiếu định giá."
+    },
+    "denominator_compare": {
+      "title": "Kiểm tra các mẫu số tạm tính",
+      "body": "Khi đang ở giữa năm hoặc trước khi chốt các thông số luật định, mẫu số vẫn ở trạng thái tạm tính và con số cuối cùng có thể còn thay đổi."
+    },
+    "statements": {
+      "title": "Đối chiếu với sao kê năm của tổ chức tài chính",
+      "body": "Nhập con số chính thức trên sao kê năm từ đơn vị cung cấp để Tresorium chỉ rõ ngay mọi khoản chênh lệch đối chiếu."
+    },
+    "forecast_payment": {
+      "title": "Lập kế hoạch quỹ tiền mặt nộp thuế",
+      "body": "Dựa vào huy hiệu trạng thái để chủ động chuẩn bị tiền mặt, đồng thời lưu ý rằng trạng thái mô phỏng và ước tính không thay thế chứng từ thuế chính thức."
+    }
+  },
+  "copyBoxes": {
+    "oki_checklist": {
+      "label": "Danh sách kiểm tra OKI hằng năm",
+      "content": "1. Chỉ đưa vào các tài khoản thuộc phạm vi riêng tư\n2. Không còn khoảng trống định giá ở các vị thế cần định giá\n3. Kiểm tra trạng thái: mô phỏng / chưa đầy đủ / tạm tính / ước tính / hoàn tất\n4. Đã đối chiếu với sao kê chính thức của tổ chức tài chính"
+    }
+  },
+  "conditionalWarnings": {
+    "simulation": {
+      "title": "Trạng thái: Mô phỏng",
+      "body": "Phép tính mang tính minh họa cho kịch bản xem trước hoặc chạy trước khi các thông số luật định chính thức có hiệu lực."
+    },
+    "incomplete": {
+      "title": "Trạng thái: Chưa đầy đủ (thiếu dữ liệu)",
+      "body": "Thiếu định giá theo ngày, bản ghi tỷ giá hoặc phát sinh giao dịch khiến chưa thể tính trọn vẹn — hãy cập nhật Định giá hàng loạt trước."
+    },
+    "provisional": {
+      "title": "Trạng thái: Tạm tính (năm chưa khép sổ)",
+      "body": "Mẫu số theo lịch năm hoặc mức thuế suất luật định cho cả năm tính thuế vẫn chưa được chốt chính thức."
+    },
+    "estimated": {
+      "title": "Trạng thái: Ước tính",
+      "body": "Dữ liệu nội bộ đã đầy đủ nhưng con số này chưa được đối chiếu với sao kê năm chính thức từ đơn vị cung cấp."
+    },
+    "final": {
+      "title": "Trạng thái: Hoàn tất (đã đối chiếu)",
+      "body": "Độ phủ định giá đã đầy đủ và đã được đối chiếu khớp với sao kê năm chính thức."
+    }
+  },
+  "caveat": "Phép tính OKI luôn nằm hoàn toàn trong phạm vi riêng tư của bạn, hỗ trợ theo dõi và đối chiếu chứ không thay thế tờ khai thuế chính thức.",
+  "primaryCtaLabel": "Đi tới tóm tắt OKI hằng năm",
+  "keywords": [
+    "oki",
+    "thuế",
+    "hằng năm",
+    "mô phỏng",
+    "tạm tính",
+    "ước tính",
+    "hoàn tất",
+    "định giá"
+  ]
+}

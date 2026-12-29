@@ -1,0 +1,79 @@
+{
+  "title": "Automação da Caixa de entrada pelo celular",
+  "badge": "Local sem IA · Apenas apelido e token",
+  "summary": "Encaminhe alertas de pagamento do Android ou iOS direto para a fila de revisão da Caixa de entrada no Tresorium. Os eventos recebidos aguardam sua confirmação antes de entrar no livro-razão.",
+  "steps": {
+    "enable_module": {
+      "title": "Confirme que o módulo Caixa de entrada está ativado",
+      "body": "Verifique em Configuração do espaço se o módulo Caixa de entrada financeira está ligado no espaço desejado."
+    },
+    "create_alias": {
+      "title": "Crie um apelido de conta em Segurança",
+      "body": "Na tela Segurança e acesso, adicione um apelido curto (ex.: cartao-pessoal) vinculado a uma conta — seu celular nunca envia IBANs reais nem IDs internos."
+    },
+    "create_token": {
+      "title": "Gere um token de dispositivo com privilégio mínimo",
+      "body": "Crie um token PAT dedicado com permissão exclusiva para gravação na Caixa de entrada e copie-o uma única vez direto para seu app de automação no celular."
+    },
+    "configure_device": {
+      "title": "Configure a requisição HTTP POST no celular",
+      "body": "Use os modelos de cabeçalho e corpo JSON abaixo (com uma chave de idempotência única por evento) e escolha a variante do seu app de automação."
+    },
+    "test_event": {
+      "title": "Envie um evento de teste e aprove na Caixa de entrada",
+      "body": "Envie uma notificação pequena de teste, abra a Caixa de entrada no Tresorium e aprove ou descarte — reenvios com a mesma chave de idempotência são deduplicados com segurança."
+    }
+  },
+  "copyBoxes": {
+    "inbox_json_template": {
+      "label": "Modelo de payload JSON (sem segredos)",
+      "hint": "Unidades mínimas negativas representam uma despesa (ex.: -4299 = -42,99). Substitua accountAlias pelo apelido criado em Segurança."
+    },
+    "inbox_headers_template": {
+      "label": "Modelo de cabeçalhos HTTP",
+      "hint": "Substitua <device-inbox-token> pelo seu PAT somente dentro do app no celular — nunca cole tokens ativos em notas ou chats."
+    }
+  },
+  "variants": {
+    "macrodroid": {
+      "label": "MacroDroid (Android)",
+      "body": "Gatilho: Notificação recebida do seu app bancário. Ação: Requisição HTTP (POST) com application/json, cabeçalho Authorization Bearer e um Idempotency-Key formado por data/hora + valor."
+    },
+    "tasker": {
+      "label": "Tasker (Android)",
+      "body": "Perfil: Evento → UI → Notificação (app do banco). Tarefa: Requisição HTTP POST com o payload JSON acima usando variáveis locais para valor e estabelecimento."
+    },
+    "apple_shortcuts": {
+      "label": "Apple Shortcuts (iOS)",
+      "body": "Automação: Transação do Apple Pay (Carteira). Ação: Obter Conteúdo do URL usando POST, defina os cabeçalhos Authorization e Idempotency-Key e envie o valor e o estabelecimento da transação."
+    },
+    "custom": {
+      "label": "Script personalizado / webhook",
+      "body": "Envie um HTTPS POST para /api/v1/inbox na sua instância Tresorium com um cabeçalho Idempotency-Key único para que novas tentativas de rede nunca criem duplicidades."
+    }
+  },
+  "conditionalWarnings": {
+    "no_sensitive_payload": {
+      "title": "Nunca envie números completos de cartão ou códigos SMS",
+      "body": "Inclua apenas valor, moeda, data/hora, estabelecimento e apelido no corpo JSON. Números de cartão (PAN), CVV/CVC e códigos descartáveis de segurança são estritamente proibidos."
+    },
+    "no_aliases": {
+      "title": "Nenhum apelido de conta configurado ainda",
+      "body": "Você ainda não criou um apelido da Caixa de entrada em Segurança. Adicione pelo menos um apelido antes de enviar eventos do celular."
+    }
+  },
+  "caveat": "Todo evento da Caixa de entrada cai primeiro na fila de revisão — o Tresorium nunca contabiliza notificações externas sem sua aprovação ou uma regra explícita.",
+  "primaryCtaLabel": "Ir para apelidos em Segurança",
+  "keywords": [
+    "caixa de entrada",
+    "inbox",
+    "macrodroid",
+    "tasker",
+    "apple shortcuts",
+    "shortcuts",
+    "apelido",
+    "celular",
+    "automação",
+    "token"
+  ]
+}

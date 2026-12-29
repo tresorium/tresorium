@@ -1,0 +1,54 @@
+{
+  "title": "Import istoric de la broker (politică exclusiv prin fișiere)",
+  "badge": "Doar fișiere CSV/XLSX · Fără chei API broker",
+  "summary": "Importă tranzacții cu acțiuni, dividende și mișcări de numerar din extrasele brokerului, fără să oferi vreodată parole de brokeraj sau chei API.",
+  "steps": {
+    "choose_portfolio": {
+      "title": "Selectează portofoliul țintă și domeniul",
+      "body": "Alege exact portofoliul de investiții înainte de încărcare, astfel încât conturile de brokeraj impozabile să nu se amestece cu regimurile de pensie."
+    },
+    "upload_file": {
+      "title": "Exportă extrasul de la broker și încarcă-l",
+      "body": "Descarcă istoricul tranzacțiilor în format CSV sau XLSX direct din portalul brokerului (ex. IBKR, XTB, Trading 212) și încarcă-l în Tresorium."
+    },
+    "resolve_instruments": {
+      "title": "Verifică instrumentele potrivite (ISIN, simbol, MIC)",
+      "body": "Confirmă codul MIC al bursei și moneda de listare pentru fiecare titlu, ca evaluările și loturile fiscale să se calculeze exact."
+    },
+    "check_cash_fees": {
+      "title": "Verifică comisioanele, dividendele și impozitul reținut",
+      "body": "Confirmă că comisioanele, conversiile valutare și impozitul reținut la sursă (WHT) pe dividende arată corect înainte de salvare."
+    },
+    "verify_lots": {
+      "title": "Salvează și verifică pozițiile deschise",
+      "body": "Compară numărul final de unități din portofoliu cu extrasul brokerului — importurile suprapuse omit automat duplicatele în siguranță."
+    }
+  },
+  "copyBoxes": {
+    "broker_checklist": {
+      "label": "Listă de verificare import fișier broker",
+      "content": "1. Portofoliul corect selectat (impozabil vs. pensie)\n2. Extras exportat ca CSV/XLSX direct de la broker\n3. ISIN, MIC și moneda de listare verificate\n4. Numărul final de dețineri coincide cu raportul brokerului"
+    }
+  },
+  "conditionalWarnings": {
+    "file_only_policy": {
+      "title": "Politică intenționată exclusiv prin fișiere (fără chei API broker)",
+      "body": "Tresorium nu solicită NICIODATĂ chei API de brokeraj, tokenuri Flex sau date de conectare la contul de tranzacționare. Importul exclusiv din fișiere elimină riscul expunerii credențialelor."
+    }
+  },
+  "caveat": "Importurile din fișiere pot fi repetate în siguranță — nu oferi niciodată parole de brokeraj sau tokenuri API de tranzacționare.",
+  "primaryCtaLabel": "Mergi la importul din fișier",
+  "keywords": [
+    "broker",
+    "import",
+    "fișier",
+    "csv",
+    "xlsx",
+    "ibkr",
+    "xtb",
+    "trading212",
+    "isin",
+    "mic",
+    "portofoliu"
+  ]
+}

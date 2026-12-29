@@ -1,0 +1,55 @@
+{
+  "title": "Fiş ve Fatura Yaşam Döngüsü: Tarama, Bağlama, Garanti",
+  "badge": "Yapay zekasız yerel · Şifreli Arşiv",
+  "summary": "Bir belgeyi fotoğraf veya PDF yüklemesinden güvenli sansürleme ve alan doğrulamasına, oradan banka işlemine bağlama ve garanti takibine kadar izleyin.",
+  "steps": {
+    "choose_file": {
+      "title": "Bir fiş fotoğrafı veya PDF faturası yükleyin",
+      "body": "En fazla 20 MB boyutunda net bir JPEG, PNG, WebP görseli veya PDF belgesi ekleyin. Dosyalar çalışma alanı kasanızın içinde şifrelenir."
+    },
+    "redact_scope": {
+      "title": "Benim/Bizim kapsamını seçin ve hassas alanları sansürleyin",
+      "body": "Görsellerde kaydetmeden önce kart son hanelerini veya kişisel adresleri maskeleyin ve görünürlük kapsamını iki kez kontrol edin."
+    },
+    "verify_fields": {
+      "title": "Satıcı, tarih, toplam ve satır kalemlerini kontrol edin",
+      "body": "Toplam tutarı ve isteğe bağlı satır kalemlerini doğrulayın. Kalem toplamları belge toplamından saparsa Tresorium farkı vurgular."
+    },
+    "link_transactions": {
+      "title": "Mevcut bir işleme bağlayın veya gider oluşturun",
+      "body": "Banka işlemi zaten mevcutsa gideri yinelemek yerine fişi ona bağlayın — ya da yalnızca Arşiv olarak saklayın."
+    },
+    "warranty": {
+      "title": "Garanti süresini ve etiketleri ekleyin",
+      "body": "Elektronik, beyaz eşya veya hizmetlerde satın alma belgesinin tek aramada bulunabilmesi için garanti ay sayısını kaydedin."
+    }
+  },
+  "copyBoxes": {
+    "receipt_checklist": {
+      "label": "Arşiv belgesi kontrol listesi",
+      "content": "1. Doğru görünürlük kapsamı (Benim / Bizim)\n2. Fotoğraflardaki hassas alanlar sansürlendi\n3. Tarih ve toplam tutar doğrulandı\n4. Banka işlemine bağlandı (yinelenen yok)\n5. Dayanıklı ürünler için garanti süresi eklendi"
+    }
+  },
+  "conditionalWarnings": {
+    "pdf_no_redaction": {
+      "title": "PDF dosyaları piksel sansürlemeyi desteklemez",
+      "body": "Görsellerden farklı olarak PDF dosyaları bütün hâlde saklanır. Yüklemeden önce belgenin gereksiz hassas bilgiler içermediğini doğrulayın."
+    },
+    "items_mismatch": {
+      "title": "Kalem toplamı belge toplamından farklı",
+      "body": "Bölünmüş kategorilerin tam eşleşmesi için fiş kalemlerindeki indirimleri, depozitoları veya yazım hatalarını kontrol edin."
+    }
+  },
+  "caveat": "Varsayılan fiş hazırlama akışı, siz açıkça OCR izni vermedikçe dosyaları dış yapay zekaya göndermeden %100 yerel çalışır.",
+  "primaryCtaLabel": "Belge bağlantılarına git",
+  "keywords": [
+    "fiş",
+    "fatura",
+    "arşiv",
+    "tarama",
+    "sansür",
+    "garanti",
+    "pdf",
+    "bağlantı"
+  ]
+}

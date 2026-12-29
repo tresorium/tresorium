@@ -1,0 +1,60 @@
+{
+  "title": "Entreprise individuelle (JDG) : ZUS, PIT, VAT et charges",
+  "badge": "Espace professionnel dédié",
+  "summary": "Maintenez une frontière nette entre la trésorerie totale de votre activité et les fonds réellement disponibles après mise en réserve mensuelle des charges ZUS, PIT et VAT.",
+  "steps": {
+    "workspace_month": {
+      "title": "Vérifiez que vous êtes dans un espace Professionnel",
+      "body": "Les outils professionnels fonctionnent uniquement dans un espace Professionnel dédié afin que factures et réserves fiscales restent séparées du budget du foyer."
+    },
+    "profile_or_manual": {
+      "title": "Configurez votre profil fiscal ou des réserves manuelles",
+      "body": "Définissez votre régime d'imposition, votre statut VAT et vos cotisations sociales par défaut dans Profil — ou saisissez manuellement vos objectifs de réserve mensuels."
+    },
+    "invoices_costs": {
+      "title": "Saisissez vos factures de vente et confirmez vos charges",
+      "body": "Joignez les factures d'achat dans l'onglet Charges et marquez-les comme confirmées — les brouillons en attente apparaissent séparément."
+    },
+    "check_reserves": {
+      "title": "Contrôlez la trésorerie libre après réserves fiscales",
+      "body": "La vue Réserves déduit les montants ZUS, PIT et VAT en attente de votre trésorerie professionnelle afin d'indiquer ce qui est disponible en toute sécurité."
+    },
+    "record_payment": {
+      "title": "Marquez les paiements fiscaux réglés et exportez pour le comptable",
+      "body": "Une fois les virements effectués, marquez les réserves comme payées et générez le dossier mensuel dans l'onglet Pour comptable."
+    }
+  },
+  "copyBoxes": {
+    "jdg_checklist": {
+      "label": "Rythme mensuel de gestion JDG",
+      "content": "1. Saisir toutes les factures de ventes et d'achats du mois\n2. Confirmer les factures dans l'onglet Charges\n3. Vérifier les réserves ZUS / PIT / VAT et la trésorerie libre\n4. Marquer les virements réglementaires payés\n5. Exporter le Dossier comptable"
+    }
+  },
+  "conditionalWarnings": {
+    "workspace_required": {
+      "title": "Espace Professionnel dédié requis",
+      "body": "Vous êtes actuellement dans un espace personnel ou familial. Basculez vers un espace Professionnel ou créez-en un pour utiliser les outils JDG."
+    },
+    "unpaid_reserves": {
+      "title": "Vous avez des réserves ZUS / PIT / VAT impayées",
+      "body": "Conservez les fonds réservés aux impôts bien séparés avant de transférer un excédent vers votre compte personnel."
+    },
+    "unconfirmed_invoices": {
+      "title": "Certaines factures attendent confirmation",
+      "body": "Confirmez les factures d'achat en attente dans l'onglet Charges avant de générer le dossier comptable mensuel."
+    }
+  },
+  "caveat": "Les estimations de réserves sécurisent votre trésorerie — les déclarations officielles doivent toujours être validées avec votre comptable.",
+  "primaryCtaLabel": "Aller aux réserves professionnelles",
+  "keywords": [
+    "entreprise",
+    "jdg",
+    "zus",
+    "pit",
+    "vat",
+    "réserves",
+    "charges",
+    "factures",
+    "trésorerie"
+  ]
+}

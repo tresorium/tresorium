@@ -1,0 +1,656 @@
+{
+  "synthetic": true,
+  "verifiedOnRealSample": false,
+  "notice": "All fixtures in this file are strictly anonymized synthetic samples modeled on documented Polish and generic broker export schemas. verifiedOnRealSample remains false until validated against real anonymized customer statements.",
+  "brokers": [
+    {
+      "brokerKey": "xtb",
+      "parserId": "pl-xtb",
+      "brokerName": "XTB",
+      "exportVersion": "xtb-cash-operations-v1",
+      "synthetic": true,
+      "verifiedOnRealSample": false,
+      "encoding": "utf-8",
+      "delimiter": ";",
+      "dateFormat": "YYYY-MM-DD",
+      "decimalSeparator": ",",
+      "confirmedHeaders": [
+        "ID",
+        "Typ",
+        "Czas",
+        "Data rozliczenia",
+        "Symbol",
+        "ISIN",
+        "Rynek",
+        "Wolumen",
+        "Cena",
+        "Kwota",
+        "Prowizja",
+        "Waluta",
+        "Komentarz"
+      ],
+      "columnMap": {
+        "externalId": "ID",
+        "kind": "Typ",
+        "occurredAt": "Czas",
+        "taxDay": "Data rozliczenia",
+        "symbol": "Symbol",
+        "isin": "ISIN",
+        "mic": "Rynek",
+        "quantity": "Wolumen",
+        "unitPrice": "Cena",
+        "gross": "Kwota",
+        "fee": "Prowizja",
+        "currency": "Waluta",
+        "comment": "Komentarz"
+      },
+      "rawCsv": "XTB S.A.;Account Statement;Version: xtb-cash-operations-v1\nID;Typ;Czas;Data rozliczenia;Symbol;ISIN;Rynek;Wolumen;Cena;Kwota;Prowizja;Waluta;Komentarz\nXTB-9001;Wpłata;2026-03-01 08:15:00;2026-03-01;;;;;;5 000,00;0,00;PLN;Przelew bankowy\nXTB-9002;Kupno akcji;2026-03-10 09:31:15;2026-03-12;EUNL.DE;IE00B4L5Y983;XETR;10;95,50;-955,00;-4,90;EUR;OPEN BUY 10 EUNL ETF\nXTB-9003;Dywidenda;2026-03-15 14:00:00;2026-03-15;AAPL.US;US0378331005;XNAS;;;24,50;3,68;USD;Dividend AAPL\nXTB-9004;Sprzedaż akcji;2026-03-20 15:45:10;2026-03-24;EUNL.DE;IE00B4L5Y983;XETR;4;98,25;393,00;-2,50;EUR;CLOSE SELL 4 EUNL ETF\n",
+      "expectedControlTotals": {
+        "tradeCount": 4,
+        "grossByCurrency": {
+          "PLN": "500000",
+          "EUR": "134800",
+          "USD": "2450"
+        },
+        "feeByCurrency": {
+          "PLN": "0",
+          "EUR": "740",
+          "USD": "368"
+        },
+        "netCashByCurrency": {
+          "PLN": "500000",
+          "EUR": "-56940",
+          "USD": "2082"
+        }
+      },
+      "expectedTrades": [
+        {
+          "portfolioId": "00000000-0000-0000-0000-000000000000",
+          "instrument": null,
+          "kind": "deposit",
+          "occurredAt": "2026-03-01T08:15:00.000Z",
+          "sequence": 0,
+          "taxDay": "2026-03-01",
+          "quantity": null,
+          "gross": {
+            "minor": "500000",
+            "currency": "PLN"
+          },
+          "fee": {
+            "minor": "0",
+            "currency": "PLN"
+          },
+          "splitRatio": null,
+          "externalId": "brk:pl-xtb:id:XTB-9001:1"
+        },
+        {
+          "portfolioId": "00000000-0000-0000-0000-000000000000",
+          "instrument": {
+            "isin": "IE00B4L5Y983",
+            "mic": "XETR",
+            "symbol": "EUNL.DE",
+            "name": "EUNL.DE",
+            "kind": "etf",
+            "currency": "EUR",
+            "scale": 8
+          },
+          "kind": "buy",
+          "occurredAt": "2026-03-10T09:31:15.000Z",
+          "sequence": 0,
+          "taxDay": "2026-03-12",
+          "quantity": {
+            "atoms": "1000000000",
+            "scale": 8
+          },
+          "gross": {
+            "minor": "95500",
+            "currency": "EUR"
+          },
+          "fee": {
+            "minor": "490",
+            "currency": "EUR"
+          },
+          "splitRatio": null,
+          "externalId": "brk:pl-xtb:id:XTB-9002:1"
+        },
+        {
+          "portfolioId": "00000000-0000-0000-0000-000000000000",
+          "instrument": {
+            "isin": "US0378331005",
+            "mic": "XNAS",
+            "symbol": "AAPL.US",
+            "name": "AAPL.US",
+            "kind": "equity",
+            "currency": "USD",
+            "scale": 8
+          },
+          "kind": "dividend",
+          "occurredAt": "2026-03-15T14:00:00.000Z",
+          "sequence": 0,
+          "taxDay": "2026-03-15",
+          "quantity": null,
+          "gross": {
+            "minor": "2450",
+            "currency": "USD"
+          },
+          "fee": {
+            "minor": "368",
+            "currency": "USD"
+          },
+          "splitRatio": null,
+          "externalId": "brk:pl-xtb:id:XTB-9003:1"
+        },
+        {
+          "portfolioId": "00000000-0000-0000-0000-000000000000",
+          "instrument": {
+            "isin": "IE00B4L5Y983",
+            "mic": "XETR",
+            "symbol": "EUNL.DE",
+            "name": "EUNL.DE",
+            "kind": "etf",
+            "currency": "EUR",
+            "scale": 8
+          },
+          "kind": "sell",
+          "occurredAt": "2026-03-20T15:45:10.000Z",
+          "sequence": 0,
+          "taxDay": "2026-03-24",
+          "quantity": {
+            "atoms": "400000000",
+            "scale": 8
+          },
+          "gross": {
+            "minor": "39300",
+            "currency": "EUR"
+          },
+          "fee": {
+            "minor": "250",
+            "currency": "EUR"
+          },
+          "splitRatio": null,
+          "externalId": "brk:pl-xtb:id:XTB-9004:1"
+        }
+      ]
+    },
+    {
+      "brokerKey": "bossa",
+      "parserId": "pl-bossa",
+      "brokerName": "BOSSA (DM BOŚ)",
+      "exportVersion": "bossa-history-v1",
+      "synthetic": true,
+      "verifiedOnRealSample": false,
+      "encoding": "utf-8",
+      "delimiter": ";",
+      "dateFormat": "DD.MM.YYYY",
+      "decimalSeparator": ",",
+      "confirmedHeaders": [
+        "Data zawarcia",
+        "Godzina",
+        "Data rozliczenia",
+        "Nr zlecenia",
+        "Papier",
+        "ISIN",
+        "Rynek",
+        "Kierunek",
+        "Liczba",
+        "Kurs",
+        "Wartość",
+        "Prowizja",
+        "Waluta"
+      ],
+      "columnMap": {
+        "occurredDate": "Data zawarcia",
+        "occurredTime": "Godzina",
+        "taxDay": "Data rozliczenia",
+        "externalId": "Nr zlecenia",
+        "symbol": "Papier",
+        "isin": "ISIN",
+        "mic": "Rynek",
+        "kind": "Kierunek",
+        "quantity": "Liczba",
+        "unitPrice": "Kurs",
+        "gross": "Wartość",
+        "fee": "Prowizja",
+        "currency": "Waluta"
+      },
+      "rawCsv": "Data zawarcia;Godzina;Data rozliczenia;Nr zlecenia;Papier;ISIN;Rynek;Kierunek;Liczba;Kurs;Wartość;Prowizja;Waluta\n10.04.2026;09:15:42;14.04.2026;BOS-2026-101;PKOBP;PLPKO0000016;XWAR;K;100;54,20;5 420,00;19,00;PLN\n15.04.2026;14:05:11;17.04.2026;BOS-2026-102;PKOBP;PLPKO0000016;XWAR;S;40;56,50;2 260,00;8,59;PLN\n20.04.2026;16:00:00;20.04.2026;BOS-2026-103;PKOBP;PLPKO0000016;XWAR;Dywidenda;;;120,00;22,80;PLN\n",
+      "expectedControlTotals": {
+        "tradeCount": 3,
+        "grossByCurrency": {
+          "PLN": "780000"
+        },
+        "feeByCurrency": {
+          "PLN": "5039"
+        },
+        "netCashByCurrency": {
+          "PLN": "-309039"
+        }
+      },
+      "expectedTrades": [
+        {
+          "portfolioId": "00000000-0000-0000-0000-000000000000",
+          "instrument": {
+            "isin": "PLPKO0000016",
+            "mic": "XWAR",
+            "symbol": "PKOBP",
+            "name": "PKOBP",
+            "kind": "equity",
+            "currency": "PLN",
+            "scale": 8
+          },
+          "kind": "buy",
+          "occurredAt": "2026-04-10T09:15:42.000Z",
+          "sequence": 0,
+          "taxDay": "2026-04-14",
+          "quantity": {
+            "atoms": "10000000000",
+            "scale": 8
+          },
+          "gross": {
+            "minor": "542000",
+            "currency": "PLN"
+          },
+          "fee": {
+            "minor": "1900",
+            "currency": "PLN"
+          },
+          "splitRatio": null,
+          "externalId": "brk:pl-bossa:id:BOS-2026-101:1"
+        },
+        {
+          "portfolioId": "00000000-0000-0000-0000-000000000000",
+          "instrument": {
+            "isin": "PLPKO0000016",
+            "mic": "XWAR",
+            "symbol": "PKOBP",
+            "name": "PKOBP",
+            "kind": "equity",
+            "currency": "PLN",
+            "scale": 8
+          },
+          "kind": "sell",
+          "occurredAt": "2026-04-15T14:05:11.000Z",
+          "sequence": 0,
+          "taxDay": "2026-04-17",
+          "quantity": {
+            "atoms": "4000000000",
+            "scale": 8
+          },
+          "gross": {
+            "minor": "226000",
+            "currency": "PLN"
+          },
+          "fee": {
+            "minor": "859",
+            "currency": "PLN"
+          },
+          "splitRatio": null,
+          "externalId": "brk:pl-bossa:id:BOS-2026-102:1"
+        },
+        {
+          "portfolioId": "00000000-0000-0000-0000-000000000000",
+          "instrument": {
+            "isin": "PLPKO0000016",
+            "mic": "XWAR",
+            "symbol": "PKOBP",
+            "name": "PKOBP",
+            "kind": "equity",
+            "currency": "PLN",
+            "scale": 8
+          },
+          "kind": "dividend",
+          "occurredAt": "2026-04-20T16:00:00.000Z",
+          "sequence": 0,
+          "taxDay": "2026-04-20",
+          "quantity": null,
+          "gross": {
+            "minor": "12000",
+            "currency": "PLN"
+          },
+          "fee": {
+            "minor": "2280",
+            "currency": "PLN"
+          },
+          "splitRatio": null,
+          "externalId": "brk:pl-bossa:id:BOS-2026-103:1"
+        }
+      ]
+    },
+    {
+      "brokerKey": "mbank_emakler",
+      "parserId": "pl-mbank-emakler",
+      "brokerName": "mBank eMakler",
+      "exportVersion": "mbank-emakler-csv-v1",
+      "synthetic": true,
+      "verifiedOnRealSample": false,
+      "encoding": "utf-8",
+      "delimiter": ";",
+      "dateFormat": "DD-MM-YYYY",
+      "decimalSeparator": ",",
+      "confirmedHeaders": [
+        "Data transakcji",
+        "Czas",
+        "Data rozliczenia",
+        "Papier",
+        "ISIN",
+        "Giełda",
+        "Transakcja",
+        "Liczba",
+        "Cena",
+        "Wartość",
+        "Prowizja",
+        "Waluta",
+        "Nr transakcji"
+      ],
+      "columnMap": {
+        "occurredDate": "Data transakcji",
+        "occurredTime": "Czas",
+        "taxDay": "Data rozliczenia",
+        "symbol": "Papier",
+        "isin": "ISIN",
+        "mic": "Giełda",
+        "kind": "Transakcja",
+        "quantity": "Liczba",
+        "unitPrice": "Cena",
+        "gross": "Wartość",
+        "fee": "Prowizja",
+        "currency": "Waluta",
+        "externalId": "Nr transakcji"
+      },
+      "rawCsv": "#mBank S.A. - Biuro Maklerskie eMakler;\n#Wersja eksportu;mbank-emakler-csv-v1;\n#Okres;2026-04-01;2026-04-30;\nData transakcji;Czas;Data rozliczenia;Papier;ISIN;Giełda;Transakcja;Liczba;Cena;Wartość;Prowizja;Waluta;Nr transakcji\n11-04-2026;10:12:05;13-04-2026;CDR;PLOPTTC00011;GPW;Kupno;25;125,00;3 125,00 PLN;12,19 PLN;PLN;EM-7701\n12-04-2026;11:30:00;14-04-2026;VWCE;IE00BK5BQT80;XETRA;Kupno;10;118,40;1 184,00 EUR;4,95 EUR;EUR;EM-7702\n18-04-2026;13:45:20;22-04-2026;CDR;PLOPTTC00011;GPW;Sprzedaż;10;132,00;1 320,00 PLN;5,15 PLN;PLN;EM-7703\n",
+      "expectedControlTotals": {
+        "tradeCount": 3,
+        "grossByCurrency": {
+          "PLN": "444500",
+          "EUR": "118400"
+        },
+        "feeByCurrency": {
+          "PLN": "1734",
+          "EUR": "495"
+        },
+        "netCashByCurrency": {
+          "PLN": "-182234",
+          "EUR": "-118895"
+        }
+      },
+      "expectedTrades": [
+        {
+          "portfolioId": "00000000-0000-0000-0000-000000000000",
+          "instrument": {
+            "isin": "PLOPTTC00011",
+            "mic": "XWAR",
+            "symbol": "CDR",
+            "name": "CDR",
+            "kind": "equity",
+            "currency": "PLN",
+            "scale": 8
+          },
+          "kind": "buy",
+          "occurredAt": "2026-04-11T10:12:05.000Z",
+          "sequence": 0,
+          "taxDay": "2026-04-13",
+          "quantity": {
+            "atoms": "2500000000",
+            "scale": 8
+          },
+          "gross": {
+            "minor": "312500",
+            "currency": "PLN"
+          },
+          "fee": {
+            "minor": "1219",
+            "currency": "PLN"
+          },
+          "splitRatio": null,
+          "externalId": "brk:pl-mbank-emakler:id:EM-7701:1"
+        },
+        {
+          "portfolioId": "00000000-0000-0000-0000-000000000000",
+          "instrument": {
+            "isin": "IE00BK5BQT80",
+            "mic": "XETR",
+            "symbol": "VWCE",
+            "name": "VWCE",
+            "kind": "equity",
+            "currency": "EUR",
+            "scale": 8
+          },
+          "kind": "buy",
+          "occurredAt": "2026-04-12T11:30:00.000Z",
+          "sequence": 0,
+          "taxDay": "2026-04-14",
+          "quantity": {
+            "atoms": "1000000000",
+            "scale": 8
+          },
+          "gross": {
+            "minor": "118400",
+            "currency": "EUR"
+          },
+          "fee": {
+            "minor": "495",
+            "currency": "EUR"
+          },
+          "splitRatio": null,
+          "externalId": "brk:pl-mbank-emakler:id:EM-7702:1"
+        },
+        {
+          "portfolioId": "00000000-0000-0000-0000-000000000000",
+          "instrument": {
+            "isin": "PLOPTTC00011",
+            "mic": "XWAR",
+            "symbol": "CDR",
+            "name": "CDR",
+            "kind": "equity",
+            "currency": "PLN",
+            "scale": 8
+          },
+          "kind": "sell",
+          "occurredAt": "2026-04-18T13:45:20.000Z",
+          "sequence": 0,
+          "taxDay": "2026-04-22",
+          "quantity": {
+            "atoms": "1000000000",
+            "scale": 8
+          },
+          "gross": {
+            "minor": "132000",
+            "currency": "PLN"
+          },
+          "fee": {
+            "minor": "515",
+            "currency": "PLN"
+          },
+          "splitRatio": null,
+          "externalId": "brk:pl-mbank-emakler:id:EM-7703:1"
+        }
+      ]
+    },
+    {
+      "brokerKey": "generic",
+      "parserId": "generic",
+      "brokerName": "Generic CSV",
+      "exportVersion": "generic-broker-csv-v1",
+      "synthetic": true,
+      "verifiedOnRealSample": false,
+      "encoding": "utf-8",
+      "delimiter": ",",
+      "dateFormat": "YYYY-MM-DD",
+      "decimalSeparator": ".",
+      "confirmedHeaders": [
+        "occurred_at",
+        "tax_day",
+        "kind",
+        "symbol",
+        "isin",
+        "mic",
+        "name",
+        "instrument_kind",
+        "quantity",
+        "price",
+        "gross",
+        "fee",
+        "currency",
+        "external_id",
+        "split_ratio"
+      ],
+      "columnMap": {
+        "occurredAt": "occurred_at",
+        "taxDay": "tax_day",
+        "kind": "kind",
+        "symbol": "symbol",
+        "isin": "isin",
+        "mic": "mic",
+        "name": "name",
+        "instrumentKind": "instrument_kind",
+        "quantity": "quantity",
+        "unitPrice": "price",
+        "gross": "gross",
+        "fee": "fee",
+        "currency": "currency",
+        "externalId": "external_id",
+        "splitRatio": "split_ratio"
+      },
+      "rawCsv": "occurred_at,tax_day,kind,symbol,isin,mic,name,instrument_kind,quantity,price,gross,fee,currency,external_id,split_ratio\n2026-05-01T08:00:00Z,2026-05-01,deposit,,,,,,,,10000.00,0.00,USD,GEN-DEP-1,\n2026-05-02T14:30:00Z,2026-05-05,buy,MSFT,US5949181045,XNAS,Microsoft Corp,equity,5,420.50,2102.50,1.25,USD,GEN-BUY-1,\n2026-05-03T15:00:00Z,2026-05-03,split,MSFT,US5949181045,XNAS,Microsoft Corp,equity,,,,,USD,GEN-SPLIT-1,2:1\n2026-05-06T15:30:00Z,2026-05-08,sell,MSFT,US5949181045,XNAS,Microsoft Corp,equity,2.5,215.00,537.50,1.00,USD,GEN-SELL-1,\n",
+      "expectedControlTotals": {
+        "tradeCount": 4,
+        "grossByCurrency": {
+          "USD": "1264000"
+        },
+        "feeByCurrency": {
+          "USD": "225"
+        },
+        "netCashByCurrency": {
+          "USD": "843275"
+        }
+      },
+      "expectedTrades": [
+        {
+          "portfolioId": "00000000-0000-0000-0000-000000000000",
+          "instrument": null,
+          "kind": "deposit",
+          "occurredAt": "2026-05-01T08:00:00.000Z",
+          "sequence": 0,
+          "taxDay": "2026-05-01",
+          "quantity": null,
+          "gross": {
+            "minor": "1000000",
+            "currency": "USD"
+          },
+          "fee": {
+            "minor": "0",
+            "currency": "USD"
+          },
+          "splitRatio": null,
+          "externalId": "brk:generic:id:GEN-DEP-1:1"
+        },
+        {
+          "portfolioId": "00000000-0000-0000-0000-000000000000",
+          "instrument": {
+            "isin": "US5949181045",
+            "mic": "XNAS",
+            "symbol": "MSFT",
+            "name": "Microsoft Corp",
+            "kind": "equity",
+            "currency": "USD",
+            "scale": 8
+          },
+          "kind": "buy",
+          "occurredAt": "2026-05-02T14:30:00.000Z",
+          "sequence": 0,
+          "taxDay": "2026-05-05",
+          "quantity": {
+            "atoms": "500000000",
+            "scale": 8
+          },
+          "gross": {
+            "minor": "210250",
+            "currency": "USD"
+          },
+          "fee": {
+            "minor": "125",
+            "currency": "USD"
+          },
+          "splitRatio": null,
+          "externalId": "brk:generic:id:GEN-BUY-1:1"
+        },
+        {
+          "portfolioId": "00000000-0000-0000-0000-000000000000",
+          "instrument": {
+            "isin": "US5949181045",
+            "mic": "XNAS",
+            "symbol": "MSFT",
+            "name": "Microsoft Corp",
+            "kind": "equity",
+            "currency": "USD",
+            "scale": 8
+          },
+          "kind": "split",
+          "occurredAt": "2026-05-03T15:00:00.000Z",
+          "sequence": 0,
+          "taxDay": "2026-05-03",
+          "quantity": null,
+          "gross": null,
+          "fee": null,
+          "splitRatio": {
+            "n": "2",
+            "d": "1"
+          },
+          "externalId": "brk:generic:id:GEN-SPLIT-1:1"
+        },
+        {
+          "portfolioId": "00000000-0000-0000-0000-000000000000",
+          "instrument": {
+            "isin": "US5949181045",
+            "mic": "XNAS",
+            "symbol": "MSFT",
+            "name": "Microsoft Corp",
+            "kind": "equity",
+            "currency": "USD",
+            "scale": 8
+          },
+          "kind": "sell",
+          "occurredAt": "2026-05-06T15:30:00.000Z",
+          "sequence": 0,
+          "taxDay": "2026-05-08",
+          "quantity": {
+            "atoms": "250000000",
+            "scale": 8
+          },
+          "gross": {
+            "minor": "53750",
+            "currency": "USD"
+          },
+          "fee": {
+            "minor": "100",
+            "currency": "USD"
+          },
+          "splitRatio": null,
+          "externalId": "brk:generic:id:GEN-SELL-1:1"
+        }
+      ]
+    }
+  ],
+  "edgeCases": {
+    "intradayConflictNoTime": {
+      "brokerKey": "bossa",
+      "rawCsv": "Data zawarcia;Godzina;Data rozliczenia;Nr zlecenia;Papier;ISIN;Rynek;Kierunek;Liczba;Kurs;Wartość;Prowizja;Waluta\n15.04.2026;;17.04.2026;BOS-IC-1;PKOBP;PLPKO0000016;XWAR;S;20;55,00;1 100,00;5,00;PLN\n15.04.2026;;17.04.2026;BOS-IC-2;PKOBP;PLPKO0000016;XWAR;K;30;54,00;1 620,00;6,00;PLN\n"
+    },
+    "ambiguousTaxDay": {
+      "brokerKey": "xtb",
+      "rawCsv": "ID;Typ;Czas;Data rozliczenia;Symbol;ISIN;Rynek;Wolumen;Cena;Kwota;Prowizja;Waluta;Komentarz\nXTB-TAX-1;Kupno akcji;2025-12-30 11:00:00;2026-01-02;EUNL.DE;IE00B4L5Y983;XETR;2;100,00;-200,00;-1,00;EUR;Cross-year T+2\nXTB-TAX-2;Kupno akcji;2026-02-10 11:00:00;;EUNL.DE;IE00B4L5Y983;XETR;1;101,00;-101,00;-1,00;EUR;Missing settlement date\n"
+    },
+    "missingIsinAndErrors": {
+      "brokerKey": "mbank_emakler",
+      "rawCsv": "Data transakcji;Czas;Data rozliczenia;Papier;ISIN;Giełda;Transakcja;Liczba;Cena;Wartość;Prowizja;Waluta;Nr transakcji\n12-04-2026;10:00:00;14-04-2026;PKN;;GPW;Kupno;10;65,00;650,00 PLN;3,00 PLN;PLN;EM-NOISIN-1\n32-04-2026;10:00:00;14-04-2026;PKN;PLPKN0000018;GPW;Kupno;10;65,00;650,00 PLN;3,00 PLN;PLN;EM-BADDATE-1\n13-04-2026;10:00:00;15-04-2026;PKN;PLPKN0000018;GPW;Kupno;10;65,00;999,00 PLN;3,00 PLN;PLN;EM-MISMATCH-1\n"
+    },
+    "duplicateIntradayFillsWithoutId": {
+      "brokerKey": "generic",
+      "rawCsv": "occurred_at,tax_day,kind,symbol,isin,mic,name,instrument_kind,quantity,price,gross,fee,currency,external_id\n2026-06-01T10:00:00Z,2026-06-03,buy,ORLEN,PLPKN0000018,XWAR,ORLEN SA,equity,10,68.50,685.00,2.50,PLN,\n2026-06-01T10:00:00Z,2026-06-03,buy,ORLEN,PLPKN0000018,XWAR,ORLEN SA,equity,10,68.50,685.00,2.50,PLN,\n"
+    },
+    "customFormattedCsv": {
+      "brokerKey": "generic",
+      "rawCsv": "TradeDate|SettleDate|Side|Ticker|Code|Venue|Shares|UnitPx|Total|Commission|Ccy\n04/05/2026|06/05/2026|BUY|DNP|PLDINPL00011|XWAR|3|395.50|1,186.50|4.50|PLN\n"
+    }
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "projects": {
+    "title": "प्रोजेक्ट्स व इवेंट्स",
+    "description": "अपने वास्तविक लेजर नकदी प्रवाह को बिगाड़े बिना तीन मुद्राओं में बहु-मासिक नवीनीकरण, यात्राओं और विशेष पहलों को ट्रैक करें।",
+    "emptyTitle": "अभी कोई प्रोजेक्ट नहीं",
+    "emptyDescription": "निपटान मुद्रा में खर्च, नियोजित चरण और रिफ़ंड ट्रैक करने के लिए कोई प्रोजेक्ट या यात्रा बजट बनाएं।",
+    "activeCount": "{{count}} सक्रिय प्रोजेक्ट",
+    "loadingTitle": "प्रोजेक्ट्स लोड हो रहे हैं",
+    "loadingDescription": "आपके प्रोजेक्ट बजट और त्रि-मुद्रा आवंटन पढ़े जा रहे हैं।",
+    "errorTitle": "प्रोजेक्ट्स लोड नहीं हो सके",
+    "errorDescription": "प्रोजेक्ट्स लोड करते समय कुछ त्रुटि हुई। पुनः प्रयास करें।",
+    "createButton": "नया प्रोजेक्ट",
+    "editButton": "प्रोजेक्ट संपादित करें",
+    "addPlannedButton": "नियोजित आइटम जोड़ें",
+    "assignTxButton": "प्रोजेक्ट में असाइन करें",
+    "openProjectsButton": "प्रोजेक्ट्स खोलें",
+    "showArchived": "संग्रहीत दिखाएं",
+    "statuses": {
+      "planned": "नियोजित",
+      "active": "सक्रिय",
+      "completed": "पूर्ण",
+      "archived": "संग्रहीत"
+    },
+    "partKinds": {
+      "expense": "खर्च",
+      "refund": "रिफ़ंड",
+      "planned_expense": "नियोजित खर्च",
+      "expected_refund": "अपेक्षित रिफ़ंड"
+    },
+    "kpi": {
+      "budget": "बजट",
+      "spent": "खर्च हुआ",
+      "baseSpent": "आधार मुद्रा खर्च",
+      "received": "प्राप्त रिफ़ंड",
+      "planned": "नियोजित लागत",
+      "expected": "अपेक्षित रिफ़ंड",
+      "remaining": "शेष बजट",
+      "estimate": "अनुमानित अंतिम लागत",
+      "incompleteValue": "अधूरा (FX अनुपलब्ध)"
+    },
+    "flags": {
+      "excludedFromTypical": "सामान्य मासिक खर्च से बहिष्कृत",
+      "includedInTypical": "सामान्य मासिक खर्च में शामिल",
+      "linkedAsset": "संपत्ति से लिंक"
+    },
+    "provenance": {
+      "trigger": "यह संख्या कहां से आई?",
+      "period": "विश्लेषण अवधि: {{from}} – {{to}}",
+      "asOf": "मूल्यांकन तिथि: {{day}}",
+      "currency": "प्रोजेक्ट मुद्रा: {{currency}}",
+      "version": "फ़ॉर्मूला संस्करण: {{version}}",
+      "sourcesTitle": "डेटा व FX स्रोत",
+      "assumptionsTitle": "अनुमान",
+      "incompleteTitle": "अधूरा FX डेटा — कोई मूक शून्य नहीं",
+      "incompleteDescription": "एक या अधिक नियोजित विदेशी-मुद्रा आइटम में परिदृश्य या फिक्सिंग FX दर नहीं है: {{missing}}"
+    },
+    "overruns": {
+      "title": "श्रेणी सीमाएं व अधिक खर्च",
+      "empty": "इस प्रोजेक्ट के लिए कोई श्रेणी-वार सीमा सेट नहीं की गई है।",
+      "colCategory": "श्रेणी",
+      "colLimit": "सीमा",
+      "colSpent": "शुद्ध खर्च",
+      "colStatus": "स्थिति",
+      "overrunBadge": "{{amount}} अधिक",
+      "withinLimitBadge": "सीमा के भीतर"
+    },
+    "topExpenses": {
+      "title": "सबसे बड़े खर्च आइटम",
+      "empty": "इस प्रोजेक्ट में अभी कोई वास्तविक खर्च आवंटित नहीं है।",
+      "colItem": "आइटम",
+      "colDate": "तिथि",
+      "colOriginal": "मूल",
+      "colProject": "प्रोजेक्ट मूल्य",
+      "colBase": "आधार मूल्य",
+      "colFx": "FX स्रोत"
+    },
+    "parts": {
+      "title": "प्रोजेक्ट प्रविष्टियां व नियोजित चरण",
+      "empty": "अभी कोई प्रविष्टि लिंक या नियोजित नहीं है।",
+      "colKind": "प्रकार",
+      "colLabel": "विवरण",
+      "colDate": "तिथि",
+      "colOriginal": "मूल",
+      "colProject": "प्रोजेक्ट मूल्य",
+      "colFx": "FX / परिदृश्य",
+      "colActions": "क्रियाएं",
+      "removeButton": "हटाएं",
+      "scenarioTag": "परिदृश्य: {{source}}",
+      "frozenTag": "स्थिर: {{source}}",
+      "cachedTag": "कैश्ड फिक्सिंग: {{source}}",
+      "filterLabel": "Filter project items",
+      "filterAll": "All",
+      "filterLargest": "Largest expenses",
+      "filterPlanned": "Planned"
+    },
+    "documents": {
+      "title": "प्रोजेक्ट दस्तावेज़",
+      "empty": "इस प्रोजेक्ट से अभी कोई दस्तावेज़ संलग्न नहीं है।"
+    },
+    "typical": {
+      "title": "सामान्य मासिक खर्च तुलना",
+      "description": "बहिष्कृत के रूप में चिह्नित प्रोजेक्ट्स सामान्य उपभोग, पूर्वानुमान आधाररेखा और डिफ़ॉल्ट FIRE से बाहर रखे जाते हैं — जबकि ऐतिहासिक नकदी प्रवाह, बैलेंस और वार्षिक योग अपरिवर्तित रहते हैं।",
+      "withoutExcluded": "सामान्य खर्च (बहिष्कृत प्रोजेक्ट्स के बिना)",
+      "withProjects": "कुल खर्च (सभी प्रोजेक्ट्स सहित)",
+      "delta": "अवधि में बहिष्कृत प्रोजेक्ट खर्च"
+    },
+    "form": {
+      "createTitle": "प्रोजेक्ट बजट बनाएं",
+      "editTitle": "प्रोजेक्ट बजट संपादित करें",
+      "nameLabel": "प्रोजेक्ट का नाम",
+      "namePlaceholder": "उदा. जयपुर यात्रा या घर का नवीनीकरण",
+      "currencyLabel": "प्रोजेक्ट मुद्रा",
+      "budgetLabel": "कुल बजट ({{currency}})",
+      "statusLabel": "स्थिति",
+      "startsOnLabel": "आरंभ तिथि (वैकल्पिक)",
+      "endsOnLabel": "समाप्ति तिथि (वैकल्पिक)",
+      "visibilityLabel": "स्कोप",
+      "visibilityPrivate": "निजी",
+      "visibilityShared": "साझा",
+      "excludeTypicalLabel": "सामान्य मासिक खर्च से बाहर रखें",
+      "excludeTypicalHint": "ऐतिहासिक नकदी प्रवाह या खाता बैलेंस बदले बिना इस प्रोजेक्ट को सामान्य खर्च औसत और पूर्वानुमान आधाररेखा से बाहर रखता है।",
+      "saveButton": "प्रोजेक्ट सहेजें",
+      "saving": "सहेजा जा रहा है…",
+      "cancelButton": "रद्द करें",
+      "plannedTitle": "नियोजित आइटम या अपेक्षित रिफ़ंड जोड़ें",
+      "plannedKindLabel": "प्रविष्टि प्रकार",
+      "plannedLabel": "विवरण",
+      "plannedLabelPlaceholder": "उदा. होटल शेष राशि या फ़्लाइट डिपॉज़िट रिफ़ंड",
+      "plannedDateLabel": "अपेक्षित तिथि",
+      "plannedCurrencyLabel": "मुद्रा",
+      "plannedAmountLabel": "राशि",
+      "scenarioFxLabel": "{{currency}} के लिए परिदृश्य FX दर (वैकल्पिक, उदा. 0.04)",
+      "scenarioFxHint": "केवल भविष्य के नियोजित आइटम पर लागू होता है; ऐतिहासिक खर्च कभी नहीं बदलता।",
+      "addPlannedSubmit": "नियोजित प्रविष्टि जोड़ें",
+      "quickAssignLabel": "प्रोजेक्ट (वैकल्पिक)",
+      "quickAssignNone": "कोई प्रोजेक्ट नहीं"
+    },
+    "errors": {
+      "overAllocation": "आवंटन स्रोत लेन-देन की शेष अआवंटित राशि से अधिक है।",
+      "notFound": "आपके दृश्यमान स्कोप में प्रोजेक्ट या स्रोत आइटम नहीं मिला।",
+      "revisionConflict": "यह प्रोजेक्ट किसी अन्य टैब में बदल गया था। रीफ़्रेश करें और पुनः प्रयास करें।",
+      "invalidAmount": "{{currency}} के लिए मान्य राशि दर्ज करें।",
+      "nameRequired": "प्रोजेक्ट का नाम दर्ज करें।",
+      "quickAssignFailed": "लेन-देन सहेजा गया, लेकिन प्रोजेक्ट में असाइन नहीं हो सका। इसे प्रोजेक्ट्स से असाइन करें।",
+      "generic": "कार्रवाई विफल रही। कृपया पुनः प्रयास करें।"
+    },
+    "fxSources": {
+      "identity": "No FX conversion",
+      "scenarioUser": "Custom rate"
+    }
+  }
+}

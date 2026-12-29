@@ -1,0 +1,54 @@
+{
+  "title": "Brokerhistorie importeren (alleen bestanden)",
+  "badge": "Alleen CSV/XLSX-bestanden · Nul broker-API-sleutels",
+  "summary": "Importeer aandelentransacties, dividenden en kasmutaties uit brokeroverzichten zonder ooit brokerwachtwoorden of API-sleutels te delen.",
+  "steps": {
+    "choose_portfolio": {
+      "title": "Kies de doelportefeuille en het bereik",
+      "body": "Selecteer eerst de juiste beleggingsportefeuille vóór het uploaden, zodat belaste brokerrekeningen nooit vermengd raken met pensioenregelingen."
+    },
+    "upload_file": {
+      "title": "Exporteer het overzicht bij je broker en upload het",
+      "body": "Download je transactiehistorie als CSV of XLSX rechtstreeks uit je brokerportaal (bijv. IBKR, XTB, Trading 212) en sleep het bestand naar Tresorium."
+    },
+    "resolve_instruments": {
+      "title": "Controleer gekoppelde instrumenten (ISIN, ticker, MIC)",
+      "body": "Bevestig van elk effect de beurs-MIC en noteringsvaluta, zodat waarderingen en fiscale lots zuiver worden berekend."
+    },
+    "check_cash_fees": {
+      "title": "Controleer kosten, dividenden en bronbelasting",
+      "body": "Kijk na of provisies, valutaomrekeningen en dividend-WHT kloppen voordat je opslaat."
+    },
+    "verify_lots": {
+      "title": "Sla op en controleer je open posities",
+      "body": "Vergelijk de aantallen aandelen op het tabblad Posities met je brokeroverzicht — overlappende imports slaan duplicaten veilig over."
+    }
+  },
+  "copyBoxes": {
+    "broker_checklist": {
+      "label": "Checklist brokerimport via bestand",
+      "content": "1. Juiste portefeuille gekozen (regulier vs. pensioen)\n2. Overzicht rechtstreeks als CSV/XLSX bij je broker geëxporteerd\n3. ISIN, MIC en noteringsvaluta gecontroleerd\n4. Eindaantal posities komt overeen met je brokeroverzicht"
+    }
+  },
+  "conditionalWarnings": {
+    "file_only_policy": {
+      "title": "Bewust alleen-bestandenbeleid (geen broker-API-sleutels)",
+      "body": "Tresorium vraagt bewust NOOIT om broker-API-sleutels, Flex-geheimen of handelswachtwoorden. Importeren via bestanden voorkomt elk risico op blootstelling van inloggegevens."
+    }
+  },
+  "caveat": "Bestandsimports zijn veilig herhaalbaar — geef nooit brokerwachtwoorden of handels-API-tokens af.",
+  "primaryCtaLabel": "Naar brokerimport via bestand",
+  "keywords": [
+    "broker",
+    "importeren",
+    "bestand",
+    "csv",
+    "xlsx",
+    "ibkr",
+    "xtb",
+    "trading212",
+    "isin",
+    "mic",
+    "portefeuille"
+  ]
+}

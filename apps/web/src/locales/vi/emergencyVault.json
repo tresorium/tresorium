@@ -1,0 +1,126 @@
+{
+  "emergencyVault": {
+    "title": "Kho dự phòng khẩn cấp",
+    "description": "Danh sách kiểm tra duy trì liên tục được bảo vệ bằng xác thực lại và hướng dẫn thiết yếu cho người thân tin cậy.",
+    "emptyTitle": "Kho dự phòng khẩn cấp đang trống",
+    "emptyDescription": "Lưu thông tin tham chiếu tổ chức quan trọng và nhắc rà soát định kỳ sau lớp xác thực lại mới.",
+    "reviewInterval": "Rà soát định kỳ mỗi {{days}} ngày",
+    "reviewNeeded": "Nên rà soát lại",
+    "upToDate": "Đã cập nhật",
+    "reviewReasonsTitle": "Lý do cần rà soát",
+    "reviewReasons": {
+      "empty_vault": "Chưa lưu mục duy trì liên tục nào",
+      "review_date_due": "Đã đến ngày rà soát theo lịch",
+      "wealth_changed": "Tài khoản hoặc tài sản đã thay đổi từ lần cập nhật kho gần nhất"
+    },
+    "forbiddenTitle": "Nghiêm cấm lưu mật khẩu, mã PIN, số thẻ đầy đủ, CVV, khóa bí mật 2FA, mã khôi phục, API token, khóa riêng và cụm từ hạt giống (seed phrase).",
+    "limitationNotice": "Bộ kiểm tra mẫu chặn các định dạng thông tin đăng nhập, số thẻ, khóa riêng, seed và token đã biết, nhưng không thể đảm bảo phát hiện mật khẩu tùy ý viết bằng từ thông thường. Không bao giờ nhập mật khẩu hoặc bí mật; ghi chú thô và văn bản tệp đính kèm không bao giờ được tự động nhập.",
+    "addItemTitle": "Thêm mục duy trì liên tục có kiểm soát",
+    "editItemTitle": "Cập nhật mục duy trì liên tục",
+    "formHint": "Mô tả ngắn tối đa 240 ký tự. Chỉ chấp nhận 4 số cuối và địa chỉ tiền mã hóa công khai hợp lệ theo mạng.",
+    "itemsTitle": "Các mục duy trì liên tục đã lưu",
+    "itemsDescription": "Được mã hóa bằng DEK phạm vi của bạn; không bao giờ đưa vào bản sao lưu ZIP tiêu chuẩn.",
+    "inventoryTitle": "Tham chiếu tài sản & hợp đồng phát hiện được",
+    "inventoryDescription": "Tham chiếu cấp cao từ các phạm vi hiển thị của bạn (không gồm ghi chú thô hay văn bản tệp đính kèm).",
+    "inventoryCount": "{{count}} mục hiển thị",
+    "actions": "Thao tác",
+    "saveBtn": "Lưu mục",
+    "updateBtn": "Cập nhật mục",
+    "saving": "Đang lưu...",
+    "editBtn": "Sửa",
+    "cancelEdit": "Hủy",
+    "savedNotice": "Đã mã hóa và lưu mục duy trì liên tục.",
+    "updatedNotice": "Đã cập nhật mục duy trì liên tục.",
+    "loadError": "Không thể tải các mục trong Kho dự phòng khẩn cấp.",
+    "saveError": "Không thể lưu mục trong Kho dự phòng khẩn cấp.",
+    "visibility": {
+      "private": "Riêng tư (chỉ tôi)",
+      "shared": "Chung (hộ gia đình)"
+    },
+    "fields": {
+      "section": "Phân mục",
+      "visibility": "Phạm vi",
+      "label": "Tên tổ chức hoặc mục",
+      "contact": "Kênh liên hệ",
+      "instruction": "Hướng dẫn duy trì liên tục",
+      "last4": "4 số cuối (tùy chọn)",
+      "location": "Vị trí giấy tờ hoặc thiết bị (tùy chọn)",
+      "publicAddress": "Địa chỉ tiền mã hóa công khai (tùy chọn)",
+      "reviewOn": "Ngày rà soát kế tiếp (tùy chọn)"
+    },
+    "placeholders": {
+      "label": "VD: Tài khoản thanh toán ngân hàng chính",
+      "contact": "VD: Đường dây nóng di sản hoặc số tư vấn viên",
+      "instruction": "VD: Mang giấy tờ tới chi nhánh; không ghi mật khẩu hay mã PIN",
+      "location": "VD: Kệ hồ sơ ngăn 2 tại nhà",
+      "publicAddress": "VD: bc1... hoặc 0x... hoặc solana:..."
+    },
+    "sections": {
+      "banks": "Ngân hàng",
+      "brokers": "Sàn giao dịch & môi giới",
+      "bonds": "Trái phiếu kho bạc",
+      "crypto": "Tiền mã hóa",
+      "metals": "Kim loại quý",
+      "real_estate": "Bất động sản",
+      "vehicles": "Phương tiện",
+      "loans": "Khoản vay & nợ phải trả",
+      "policies": "Bảo hiểm & hợp đồng",
+      "business": "Kinh doanh & kế toán",
+      "instructions": "Hướng dẫn & liên hệ"
+    },
+    "export": {
+      "title": "Xuất HTML/PDF để in có xác thực lại",
+      "description": "Tạo tệp HTML ngoại tuyến độc lập để in ra PDF cục bộ, không tài nguyên ngoài, không bộ nhớ đệm PWA và cách ly phạm vi nghiêm ngặt.",
+      "scopeLabel": "Phạm vi tài sản đưa vào",
+      "views": {
+        "mine": "Tài sản của tôi (Chỉ riêng tư)",
+        "ours": "Chung (Chỉ hộ gia đình)",
+        "all": "Của tôi + Chung (Không bao giờ gồm phần riêng của người khác)"
+      },
+      "amountsLabel": "Mức hiển thị số tiền",
+      "amounts": {
+        "none": "Không hiện số tiền (mặc định)",
+        "approximate": "Xấp xỉ (làm tròn theo hàng nghìn)",
+        "full": "Đầy đủ số tiền chính xác"
+      },
+      "includeLocations": "Bao gồm vị trí vật lý của tài sản quý & thiết bị",
+      "includeAddresses": "Bao gồm địa chỉ tiền mã hóa công khai",
+      "selectCol": "Đưa vào",
+      "selectionModeLabel": "Chế độ chọn mục xuất",
+      "selectionModes": {
+        "explicit": "Chỉ các mục được đánh dấu rõ ràng ({{items}} mục kho, {{inventory}} tham chiếu tài sản)",
+        "allInView": "Mọi thứ hiển thị trong phạm vi đã chọn (xác nhận rõ ràng)"
+      },
+      "selectionRequired": "Hãy chọn ít nhất một mục kho hoặc tham chiếu tài sản ở trên, hoặc chủ động đổi chế độ chọn để xuất toàn bộ phạm vi.",
+      "reauthPasswordLabel": "Xác nhận mật khẩu để cấp quyền cho lần xuất dùng một lần này",
+      "noAutoDeliveryNotice": "Tresorium không bao giờ tự động gửi tệp Kho dự phòng khẩn cấp và không dùng cơ chế kích hoạt tự động khi vắng mặt. Mỗi thành viên tự xác nhận và xuất phần riêng của mình.",
+      "downloadHtmlBtn": "Xác nhận & tải HTML để in",
+      "exporting": "Đang xác thực và xuất...",
+      "downloadedNotice": "Đã tải tệp HTML Kho dự phòng khẩn cấp về máy. Hãy mở ngoại tuyến và in ra PDF nếu muốn.",
+      "passwordRequired": "Nhập mật khẩu hiện tại của bạn để xác nhận lần xuất này.",
+      "reauthFailed": "Xác thực lại thất bại. Kiểm tra mật khẩu và thử lại.",
+      "failed": "Xuất Kho dự phòng khẩn cấp thất bại hoặc bị chặn.",
+      "outOfScopeBadge": "Ngoài phạm vi xuất",
+      "summaryTitle": "Tóm tắt xuất dữ liệu",
+      "summaryIncluded": "Sẽ xuất {{total}} mục ({{items}} mục két sắt, {{inventory}} mục kiểm kê) trong phạm vi: {{scope}}.",
+      "scopeMismatchWarning": "{{excluded}} mục đã chọn nằm ngoài phạm vi hiện tại ({{scope}}) và sẽ bị bỏ qua. Hãy mở rộng phạm vi sang Tất cả hoặc bỏ chọn các mục ngoài phạm vi trước khi xuất.",
+      "expandScopeAction": "Bao gồm tất cả phạm vi",
+      "pruneExcludedAction": "Bỏ chọn mục ngoài phạm vi",
+      "scopeSyncing": "Đang đồng bộ tóm tắt cho phạm vi đã chọn…",
+      "scopeSyncError": "Không thể tải các mục cho phạm vi xuất đã chọn. Vui lòng thử lại."
+    },
+    "bundle": {
+      "recipientLabel": "Khóa công khai age ngoại tuyến (tùy chọn, cho gói .zip.age)",
+      "recipientPlaceholder": "age1pq1... hoặc age1...",
+      "separateChannelHint": "CHỈ dán khóa công khai age (không bao giờ dán AGE-SECRET-KEY-...). Chuyển khóa giải mã riêng qua kênh vật lý hoặc kênh độc lập khác và kiểm thử giải mã ngoại tuyến một lần.",
+      "downloadAgeBtn": "Xác nhận & tải gói mã hóa .zip.age",
+      "recipientRequired": "Nhập khóa công khai age hợp lệ (age1pq1... hoặc age1...) để tạo gói mã hóa.",
+      "downloadedNotice": "Đã tải gói Kho dự phòng khẩn cấp mã hóa .zip.age. Hãy thử giải mã ngoại tuyến bằng age v1.4.0 chính thức và kiểm tra mã băm SHA-256 trong manifest.json.",
+      "failed": "Xuất gói mã hóa Kho dự phòng khẩn cấp thất bại hoặc bị chặn."
+    },
+    "statusChecking": "Đang kiểm tra...",
+    "statusError": "Không rõ trạng thái",
+    "statusEmpty": "Chưa cấu hình",
+    "closeFormBtn": "Ẩn biểu mẫu"
+  }
+}

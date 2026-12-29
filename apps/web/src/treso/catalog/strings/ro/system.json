@@ -1,0 +1,253 @@
+{
+  "export-backup-guide": {
+    "title": "Copie de siguranță completă oricând",
+    "body": "Exportă local întregul registru, documentele și schema OpenAPI fără dependență de furnizor. Păstrează o copie offline lângă kitul de recuperare.",
+    "actionLabel": "Backup și restaurare sigură",
+    "keywords": [
+      "export",
+      "backup",
+      "copie",
+      "openapi"
+    ]
+  },
+  "connections-test-failed-help": {
+    "title": "Testul de conexiune a eșuat — verifică planul și cheia",
+    "body": "Cele mai multe erori apar din nepotrivirea planului (ex. CoinGecko Demo vs. Pro) sau din spații copiate accidental în cheie. Deschide ghidul de configurare pe cardul furnizorului.",
+    "actionLabel": "Ghid Enable Banking",
+    "keywords": [
+      "eroare",
+      "test",
+      "conexiune",
+      "api",
+      "cheie",
+      "coingecko",
+      "twelvedata"
+    ]
+  },
+  "security-passkeys-2fa": {
+    "title": "Passkeys, 2FA, sesiuni și tokenuri PAT cu privilegii minime",
+    "body": "Adaugă o cheie Passkey sau un autentificator TOTP 2FA, verifică sesiunile active și limitează permisiunile fiecărui token personal de acces (PAT) strict la funcția care are nevoie de el.",
+    "actionLabel": "Ghid aliasuri și configurare Inbox",
+    "keywords": [
+      "securitate",
+      "passkey",
+      "2fa",
+      "totp",
+      "sesiuni",
+      "pat",
+      "token",
+      "aliasuri"
+    ]
+  },
+  "security-2fa-off-help": {
+    "title": "Activează 2FA (TOTP) sau înregistrează un Passkey",
+    "body": "Contul tău se bazează momentan doar pe parolă. Adăugarea unui al doilea factor sau a unei chei Passkey întărește semnificativ protecția seifului tău financiar.",
+    "keywords": [
+      "2fa",
+      "totp",
+      "passkey",
+      "parolă",
+      "securitate"
+    ]
+  },
+  "emergency-age-bundle": {
+    "title": "Kit de recuperare .zip.age criptat offline pentru cei dragi",
+    "body": "Pregătește o hartă cu conturi, polițe și contacte criptată cu cheia publică age a destinatarului — decriptabilă complet offline, fără nicio dependență de server.",
+    "actionLabel": "Ghid pas cu pas recuperare age",
+    "keywords": [
+      "urgență",
+      "seif",
+      "age",
+      "recuperare",
+      "familie",
+      "offline"
+    ]
+  },
+  "emergency-no-secrets-rule": {
+    "title": "Păstrează parolele, PIN-urile și frazele seed în afara Seifului de urgență",
+    "body": "Nu salva niciodată aici chei private age, parole bancare sau fraze de recuperare de 12/24 de cuvinte — notează doar locul în care sunt păstrate în siguranță.",
+    "actionLabel": "Mergi la pachetul de urgență",
+    "keywords": [
+      "urgență",
+      "secrete",
+      "seed",
+      "parolă",
+      "cheie privată",
+      "securitate"
+    ]
+  },
+  "emergency-review-due-help": {
+    "title": "Este momentul unei revizuiri periodice a Seifului de urgență",
+    "body": "A trecut ceva timp de la ultima verificare. Revizuiește instituțiile, destinatarii age și fă un scurt exercițiu de decriptare offline.",
+    "actionLabel": "Ghid decriptare offline",
+    "keywords": [
+      "revizuire",
+      "urgență",
+      "seif",
+      "exercițiu",
+      "age"
+    ]
+  },
+  "data-health-fix-priority": {
+    "title": "Ce să repari mai întâi în Sănătatea datelor",
+    "body": "Începe cu golurile roșii din extrase, soldurile inițiale și conflictele de import — acestea afectează direct soldurile și rapoartele fiscale. Lipsurile de cotații de piață sunt grupate separat mai jos, ca să nu acopere problemele esențiale ale registrului.",
+    "actionLabel": "Mergi la lista de probleme",
+    "keywords": [
+      "sănătatea datelor",
+      "goluri",
+      "extrase",
+      "sold inițial",
+      "conflicte"
+    ]
+  },
+  "data-health-critical-signal": {
+    "title": "Problemele critice de integritate afectează completitudinea rapoartelor",
+    "body": "Urmează linkul direct de remediere de pe fiecare element critic pentru a închide golurile din extrase sau a reconcilia soldurile înainte de a te baza pe totalurile fiscale sau de avere netă.",
+    "actionLabel": "Verifică problemele prioritare",
+    "keywords": [
+      "sănătatea datelor",
+      "critic",
+      "eroare",
+      "remediere"
+    ]
+  },
+  "ai-settings-byok-local": {
+    "title": "AI 100% opțional: cloud BYOK sau Ollama local",
+    "body": "Tresorium rămâne strict local până când alegi un furnizor și acorzi consimțăminte separate pe fiecare funcție. Cheile API cloud sunt criptate în seiful spațiului, iar toate consimțămintele pot fi revocate dintr-un singur clic.",
+    "actionLabel": "Ghid configurare AI",
+    "keywords": [
+      "ai",
+      "setări",
+      "byok",
+      "ollama",
+      "consimțământ",
+      "confidențialitate"
+    ]
+  },
+  "ai-settings-local-unavailable-signal": {
+    "title": "Motorul AI local nu răspunde pe acest server",
+    "body": "Tresorium nu trece niciodată tacit la API-uri cloud. Comută la un furnizor cloud BYOK sau solicită operatorului serverului să configureze punctul final Ollama local.",
+    "keywords": [
+      "ollama",
+      "local",
+      "indisponibil",
+      "setări ai"
+    ]
+  },
+  "assistant-proposals-workflow": {
+    "title": "Instrumente doar-citire, propuneri inline și chat efemer",
+    "body": "Fiecare cifră provine din instrumente deterministe doar-citire din vederea ta activă. Schimburile din chat există doar în memoria browserului, iar tranzacțiile, bugetele, regulile sau obiectivele propuse așteaptă mai jos verificarea ta și confirmarea cu 1 clic.",
+    "actionLabel": "Mergi la propuneri",
+    "keywords": [
+      "asistent",
+      "treso",
+      "propuneri",
+      "abilități",
+      "chat",
+      "mcp"
+    ]
+  },
+  "assistant-disabled-mode-a-signal": {
+    "title": "Folosește Treso local fără a activa AI",
+    "body": "Deschide panoul Treso oricând pentru rapoarte instant de cheltuieli și bugete, adăugare de tranzacții, atașare locală de bonuri și ghiduri contextuale, fără niciun apel AI.",
+    "actionLabel": "Ghid configurare AI",
+    "keywords": [
+      "asistent",
+      "local",
+      "fără ai",
+      "treso"
+    ]
+  },
+  "suggestions-vs-assistant-queue": {
+    "title": "Schițe AI pentru documente și categorii vs. propuneri Treso",
+    "body": "Această coadă strânge schițele AI opționale pentru OCR bonuri, tranzacții necategorizate și previzualizări PDF bancare — regulile deterministe rulează întotdeauna primele. Propunerile de acțiuni din chat sau comenzi rapide se află în /assistant.",
+    "actionLabel": "Deschide operațiunile Treso",
+    "keywords": [
+      "sugestii",
+      "schițe",
+      "ocr",
+      "categorii",
+      "coadă",
+      "aprobare"
+    ]
+  },
+  "suggestions-pending-signal": {
+    "title": "Schițe AI în așteptare pentru verificarea ta",
+    "body": "Editează direct orice comerciant, sumă sau categorie înainte de aprobare. Nimic nu se modifică în registru sau documente până nu apeși Aprobă și salvează.",
+    "actionLabel": "Verifică schițele",
+    "keywords": [
+      "sugestii",
+      "așteptare",
+      "verificare",
+      "aprobare"
+    ]
+  },
+  "export-restore-verify": {
+    "title": "Previzualizează întotdeauna planul de restaurare înainte de aplicare",
+    "body": "Selectează arhiva ZIP și domeniile țintă pentru a genera o previzualizare doar-citire cu amprenta SHA-256 și numărul de înregistrări pe tabel. Aplicarea necesită re-autentificarea cu parola de Proprietar.",
+    "actionLabel": "Ghid backup și restaurare",
+    "keywords": [
+      "export",
+      "restaurare",
+      "previzualizare",
+      "amprentă",
+      "reautentificare"
+    ]
+  },
+  "export-scope-warning-signal": {
+    "title": "Backupul complet exportă toate domeniile accesibile ție",
+    "body": "Chiar dacă vederea activă este filtrată pe Ale mele sau Ale noastre, exportul ZIP portabil include toate datele la care ai acces în acest spațiu de lucru.",
+    "actionLabel": "Ghid backup și restaurare",
+    "keywords": [
+      "export",
+      "domeniu",
+      "toate",
+      "backup",
+      "confidențialitate"
+    ]
+  },
+  "onboarding-step-1-locale": {
+    "title": "Pasul 1: Limbă, țară și monedă de bază",
+    "body": "Alege limba spațiului, țara (care determină pachetele locale active), fusul orar și moneda de bază. Poți reveni oricând pe acest ecran.",
+    "keywords": [
+      "configurare",
+      "limbă",
+      "țară",
+      "monedă",
+      "fus orar"
+    ]
+  },
+  "onboarding-step-2-goals": {
+    "title": "Pasul 2: Alege obiectivele sau un profil calm",
+    "body": "Începe cu Simplu sau Standard pentru o navigare aerisită — activezi doar instrumentele pe care le folosești efectiv acum.",
+    "keywords": [
+      "configurare",
+      "profil",
+      "obiective",
+      "simplu",
+      "standard"
+    ]
+  },
+  "onboarding-step-3-modules": {
+    "title": "Pasul 3: Activează și dezactivează modulele opționale în siguranță",
+    "body": "Activarea unui modul îi adaugă ecranul și widgeturile; dezactivarea îl ascunde curat, fără să șteargă vreodată înregistrările istorice.",
+    "keywords": [
+      "configurare",
+      "module",
+      "setări",
+      "activare",
+      "dezactivare"
+    ]
+  },
+  "onboarding-step-4-appearance": {
+    "title": "Pasul 4: Temă, aspect și pachet opțional de reguli",
+    "body": "Previzualizează live modurile luminos/întunecat și bara laterală vs. meniul de sus înainte să salvezi. Poți aplica și un pachet inițial de reguli pentru categorisire rapidă din prima zi.",
+    "keywords": [
+      "configurare",
+      "temă",
+      "aspect",
+      "navigare",
+      "pachet reguli"
+    ]
+  }
+}

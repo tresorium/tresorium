@@ -1,0 +1,901 @@
+{
+  "crypto": {
+    "title": "Solduri cripto",
+    "watchOnlyBadge": "Doar monitorizare",
+    "subtitle": "Monitorizare adrese publice, dețineri manuale, importuri CSV de pe burse și reconciliere de solduri.",
+    "includeArchived": "Arată arhivate",
+    "disabledTitle": "Modulul Investiții este dezactivat",
+    "disabledDescription": "Activează Investiții și avere netă în Configurare spațiu pentru a urmări soldurile cripto.",
+    "enableModuleAction": "Deschide Configurare spațiu",
+    "errorTitle": "Nu s-au putut încărca datele cripto",
+    "errorDescription": "Verifică conexiunea și încearcă o reîmprospătare.",
+    "securityNoticeTitle": "Doar adrese publice — nu lipi niciodată chei private sau fraze seed",
+    "securityNoticeBody": "Adăugarea unei adrese publice divulgă acea adresă furnizorului blockchain RPC/Esplora configurat la verificarea soldurilor. Cheile private (WIF, hex, xprv, perechi de chei Solana), fișierele keystore și frazele seed de 12–24 cuvinte sunt respinse strict.",
+    "actions": {
+      "addAddress": "Adaugă adresă publică",
+      "addManual": "Adaugă poziție manuală",
+      "importCsv": "Importă CSV bursă",
+      "refreshBalance": "Actualizează soldul",
+      "archive": "Arhivează",
+      "retry": "Încearcă din nou",
+      "cancel": "Anulează",
+      "save": "Salvează",
+      "updateValuations": "Actualizează evaluări",
+      "openConnections": "Surse de date"
+    },
+    "toasts": {
+      "addressAdded": "Adresa publică doar-monitorizare a fost salvată.",
+      "balanceRefreshed": "Instantaneul soldului observat a fost înregistrat.",
+      "addressArchived": "Adresa a fost arhivată; istoricul observațiilor este păstrat.",
+      "manualAdded": "Poziția cripto manuală a fost salvată.",
+      "csvImported": "S-au importat {{imported}} rânduri ({{duplicates}} duplicate omise).",
+      "reconciled": "Decizia de reconciliere a fost înregistrată."
+    },
+    "addresses": {
+      "title": "Adrese publice monitorizate",
+      "description": "Solduri spot native doar-citire interogate direct de la noduri blockchain publice.",
+      "emptyTitle": "Încă nu există adrese monitorizate",
+      "emptyDescription": "Adaugă o adresă publică Bitcoin, EVM sau Solana după confirmarea informării privind furnizorul.",
+      "archived": "Arhivată",
+      "neverObserved": "Neinterogată încă",
+      "observedAt": "Observată {{time}}",
+      "historyCount": "Istoric ({{count}})",
+      "showEmpty": "Adaugă adresă doar-citire",
+      "hideEmpty": "Ascunde"
+    },
+    "manual": {
+      "title": "Poziții manuale și CSV bursă",
+      "description": "Dețineri înregistrate manual păstrate separat de instantaneele observate de pe noduri.",
+      "emptyTitle": "Încă nu există poziții manuale",
+      "emptyDescription": "Adaugă un lot cripto manual sau importă un extras CSV de pe o bursă.",
+      "costBasis": "Bază de cost",
+      "source": {
+        "manual": "Manual",
+        "exchange_csv": "CSV bursă"
+      }
+    },
+    "reconciliation": {
+      "title": "Reconciliere solduri",
+      "description": "Deținerile din registrul manual și soldurile observate pe blockchain diverg când apar transferuri sau taxe noi.",
+      "conflictCount": "{{count}} conflict(e)",
+      "manualVsObserved": "Manual: {{manual}} {{symbol}} · Observat: {{observed}} {{symbol}} · Diferență: {{delta}} {{symbol}}",
+      "preferObserved": "Preferă observat",
+      "preferManual": "Preferă manual",
+      "status": {
+        "aligned": "Aliniat",
+        "conflict": "Conflict",
+        "resolved": "Rezolvat",
+        "pending_observation": "Așteaptă observare",
+        "manual_only": "Doar introducere manuală"
+      },
+      "manualOnlyDetail": "Nicio adresă on-chain urmărită — sold manual: {{manual}} {{symbol}}"
+    },
+    "prices": {
+      "title": "Cotații spot și istoric CoinGecko",
+      "description": "Evaluări în cache pentru activele tale urmărite.",
+      "points": "{{count}} punct(e) de preț",
+      "spotAt": "Cotat {{time}} · {{source}}",
+      "dayCol": "Zi",
+      "timestampCol": "Cotat la",
+      "priceCol": "Preț",
+      "noHistory": "Încă nu există puncte istorice de preț.",
+      "stale": "Cache învechit",
+      "entitlementMissing": "Actualizarea cotațiilor necesită drept de acces",
+      "sources": {
+        "manual_entry": "Manual entry"
+      }
+    },
+    "addressDialog": {
+      "title": "Adaugă adresă publică doar-monitorizare",
+      "description": "Introdu doar o adresă publică de primire. Nu lipi niciodată chei sau fraze de recuperare.",
+      "secretWarning": "Verificare de securitate: cheile WIF, cheile private hex de 64 caractere, xprv, keystore-urile și frazele seed de 12–24 cuvinte sunt blocate înainte de orice cerere RPC.",
+      "labelPlaceholder": "ex. Portofel hardware BTC la rece",
+      "addressPlaceholder": "bc1q..., 0x... sau adresă Solana",
+      "disclosureCheckbox": "Înțeleg că interogarea acestui sold divulgă adresa publică furnizorului extern RPC/Esplora.",
+      "fetchInitial": "Preia imediat soldul curent on-chain"
+    },
+    "manualDialog": {
+      "title": "Adaugă poziție cripto manuală",
+      "description": "Înregistrează o deținere fără a modifica instantaneele RPC observate."
+    },
+    "csvDialog": {
+      "title": "Importă CSV de pe bursă",
+      "description": "Parsează determinist cumpărări spot, vânzări, depuneri, retrageri și comisioane.",
+      "useTemplate": "Completează CSV exemplu"
+    },
+    "fields": {
+      "chain": "Rețea",
+      "visibility": "Vizibilitate",
+      "label": "Etichetă",
+      "address": "Adresă publică",
+      "symbol": "Simbol activ",
+      "tradeKind": "Sens",
+      "quantity": "Cantitate",
+      "acquiredAt": "Marcaj timp",
+      "costBasis": "Bază de cost",
+      "currency": "Monedă",
+      "externalId": "ID extern (opțional)",
+      "notes": "Note (opțional)",
+      "csvText": "Conținut CSV"
+    },
+    "errors": {
+      "secretForbidden": "Cheile private, frazele seed și keystore-urile sunt strict interzise.",
+      "cardSecretForbidden": "Secretele de card sunt interzise.",
+      "disclosureRequired": "Confirmă mai întâi informarea privind divulgarea adresei publice către furnizorul RPC/Esplora.",
+      "invalidAddress": "Introdu o adresă publică validă pentru rețeaua selectată.",
+      "unsupportedChain": "Rețea blockchain neacceptată.",
+      "duplicateAddress": "Această adresă publică este deja înregistrată în acest domeniu.",
+      "chainMismatch": "Nodul RPC a raportat un ID de rețea diferit de cel așteptat.",
+      "duplicateExternalId": "Există deja o poziție cu acest ID extern.",
+      "coingeckoMismatch": "ID-ul de activ CoinGecko trebuie să corespundă monedei native a rețelei.",
+      "invalidCsv": "Nu s-au putut parsa rândurile CSV ale bursei.",
+      "invalidQuantity": "Verifică formatarea cantității, prețului și datei.",
+      "moduleDisabled": "Activează mai întâi Investiții și avere netă în Configurare spațiu.",
+      "forbidden": "Rolul tău în spațiul de lucru nu permite această acțiune.",
+      "generic": "Cererea cripto nu a putut fi finalizată. Încearcă din nou."
+    },
+    "summary": {
+      "holdingsValue": "Valoare cripto deținute",
+      "observedValue": "Valoare portofele urmărite",
+      "manualValue": "Valoare intrări manuale",
+      "observedAlso": "Portofele urmărite: {{amount}}",
+      "noValuationYet": "Încă fără evaluare de piață",
+      "valuedCount": "{{valued}} poziții evaluate",
+      "positionsCount": "Poziții urmărite",
+      "positionsSub": "{{manual}} manuale · {{addresses}} urmărite",
+      "observedAlsoLabel": "Portofele monitorizate:",
+      "closedManualPositions": "Toate pozițiile manuale sunt închise",
+      "partialValuation": "Evaluare parțială: {{valued}} din {{open}} active deschise"
+    },
+    "chains": {
+      "other": "Other network"
+    },
+    "tradeKinds": {
+      "buy": "Buy",
+      "sell": "Sell",
+      "deposit": "Deposit",
+      "withdrawal": "Withdrawal",
+      "fee": "Fee"
+    }
+  },
+  "metals": {
+    "title": "Metale prețioase fizice",
+    "subtitle": "Monede, lingouri, masă pură exactă, evaluare cu spread de răscumpărare și curs oficial NBP.",
+    "refresh": "Actualizează cotațiile",
+    "refreshing": "Se actualizează…",
+    "addLot": "Adaugă lot metal",
+    "disabled": {
+      "title": "Investiții și avere netă este dezactivat",
+      "description": "Activează Investiții și avere netă în Configurare spațiu pentru a urmări aur, argint, platină și paladiu fizic.",
+      "action": "Deschide configurarea spațiului"
+    },
+    "controls": {
+      "unitLabel": "Unitate afișată",
+      "unitGrams": "Grame (g)",
+      "unitOunces": "Uncii troy (t oz)",
+      "currencyLabel": "Monedă",
+      "metalLabel": "Metal grafic",
+      "includeArchived": "Arată arhivate"
+    },
+    "metalNames": {
+      "XAU": "Aur (XAU)",
+      "XAG": "Argint (XAG)",
+      "XPT": "Platină (XPT)",
+      "XPD": "Paladiu (XPD)"
+    },
+    "forms": {
+      "coin": "Monedă",
+      "bar": "Lingou",
+      "other": "Altele"
+    },
+    "visibility": {
+      "shared": "Partajat",
+      "private": "Privat"
+    },
+    "summary": {
+      "costLabel": "Cost de achiziție",
+      "spotLabel": "Valoare spot",
+      "buybackLabel": "Valoare răscumpărare (după spread)",
+      "spreadCostLabel": "Cost spread dealer",
+      "spotGainLabel": "vs spot",
+      "buybackGainLabel": "vs răscumpărare",
+      "lotsCount": "{{valued}} din {{total}} lot(uri) evaluate",
+      "pureMassLabel": "Masă pură",
+      "fxOrQuoteMissing": "Se așteaptă cotația sau cursul FX",
+      "byMetalTitle": "Dețineri pe metal"
+    },
+    "chart": {
+      "title": "Spot internațional și istoric",
+      "description": "Unitatea de afișare ({{unit}}) și moneda ({{currency}}) convertesc doar prețurile; masa pură stocată nu se modifică niciodată.",
+      "spotNow": "Spot: {{price}}",
+      "delayedNotice": "Întârziere flux: ~{{seconds}} s ({{tier}} · {{source}})",
+      "delayLive": "Sursă flux: {{tier}} · {{source}}",
+      "stale": "Cache învechit",
+      "entitlementMissing": "Actualizarea live necesită drept de acces la cotații; se afișează date din cache sau manuale.",
+      "pollHint": "Actualizare automată la fiecare {{seconds}} s cât fila este activă.",
+      "tradingViewNotice": "Grafic interactiv susținut de TradingView Lightweight Charts™ (Apache-2.0, Copyright TradingView, Inc.).",
+      "tradingViewLinkLabel": "TradingView",
+      "noHistory": "Nu există încă puncte istorice de preț în cache pentru metalul selectat.",
+      "tableCaption": "Tabel accesibil al istoricului prețurilor corespunzător seriei graficului",
+      "colDay": "Zi",
+      "colQuotedAt": "Cotat la",
+      "colPricePerUnit": "Preț ({{currency}} / {{unit}})",
+      "colSource": "Sursă",
+      "scopeLabel": "Domeniul seriei de prețuri"
+    },
+    "nbp": {
+      "title": "Referință oficială NBP aur (PLN/g)",
+      "badge": "goldPL:XAU · Fixing",
+      "description": "Curs oficial separat Narodowy Bank Polski pentru gramul de aur pur (1000‰), niciodată amestecat cu fluxurile internaționale XAU spot.",
+      "noQuote": "Nu există încă un curs oficial NBP pentru aur în cache.",
+      "rateLabel": "Curs oficial fixing",
+      "effectiveDayLabel": "Zi efectivă: {{day}}",
+      "separationNote": "Doar ca referință — deținerile internaționale spot de mai sus rămân pe {{instrument}}.",
+      "colDay": "Zi efectivă",
+      "colRate": "Curs NBP (PLN/g)"
+    },
+    "lots": {
+      "title": "Loturi de metale fizice",
+      "description": "Masa brută rațională exactă, puritatea (‰) și masa pură sunt păstrate imuabil la schimbarea unităților și monedelor.",
+      "emptyTitle": "Încă nu există loturi de metale înregistrate",
+      "emptyDescription": "Adaugă o monedă, un lingou sau alt lot fizic de metal prețios pentru a urmări masa pură și valoarea de răscumpărare.",
+      "viewerNotice": "Accesul de vizualizator este doar-citire. Solicită unui proprietar sau editor al spațiului să adauge sau să actualizeze loturi.",
+      "pureLabel": "Masă pură",
+      "grossLabel": "Brut × puritate",
+      "spreadLabel": "Spread răscumpărare",
+      "acquiredLabel": "Achiziționat",
+      "costLabel": "Cost",
+      "spotLabel": "Spot",
+      "buybackLabel": "Răscumpărare",
+      "archivedBadge": "Arhivat",
+      "edit": "Editează",
+      "archive": "Arhivează",
+      "archiveConfirmTitle": "Arhivezi lotul de metal?",
+      "archiveConfirmDescription": "Arhivarea elimină {{name}} din totalurile active, păstrând înregistrarea istorică.",
+      "archiveConfirmAction": "Arhivează lotul"
+    },
+    "dialog": {
+      "createTitle": "Adaugă lot de metal fizic",
+      "createDescription": "Înregistrează greutatea monedei sau lingoului, puritatea la mie (‰), costul de achiziție și spread-ul de răscumpărare al dealerului.",
+      "editTitle": "Editează lotul de metal",
+      "editDescription": "Actualizează greutatea, puritatea, costul de achiziție sau spread-ul dealerului.",
+      "unitMassNote": "Masa pură se calculează o singură dată ca număr rațional exact din masa brută și puritate."
+    },
+    "fields": {
+      "visibility": "Vizibilitate",
+      "metalCode": "Metal",
+      "form": "Formă",
+      "name": "Denumire lot",
+      "namePlaceholder": "ex. Monedă de aur Britannia 1 oz",
+      "units": "Unități",
+      "grossWeight": "Greutate brută per unitate",
+      "grossUnit": "Unitate greutate introdusă",
+      "purityPerMille": "Puritate (‰)",
+      "acquiredOn": "Data achiziției",
+      "costAmount": "Cost total de achiziție",
+      "costCurrency": "Moneda costului",
+      "spreadPercent": "Spread răscumpărare (%)",
+      "notes": "Note (opțional)"
+    },
+    "errors": {
+      "moduleDisabled": "Activează mai întâi Investiții și avere netă în Configurare spațiu.",
+      "forbidden": "Rolul tău în spațiul de lucru nu permite modificarea loturilor de metale.",
+      "notFound": "Acest lot de metal nu a fost găsit în domeniul activ.",
+      "cardSecretForbidden": "Secretele de card sunt strict interzise.",
+      "invalidLot": "Verifică greutatea, puritatea (0 < ‰ ≤ 1000), costul și spread-ul (0–100%).",
+      "generic": "Nu s-au putut încărca sau actualiza datele pentru metale prețioase. Încearcă din nou."
+    },
+    "actions": {
+      "updateValuations": "Actualizează evaluări",
+      "openConnections": "Surse de date"
+    }
+  },
+  "property": {
+    "title": "Imobile, vehicule și datorii",
+    "subtitle": "Evaluări imobiliare și auto, grafice exacte de împrumut și planificarea rambursării datoriilor.",
+    "errorTitle": "Nu s-au putut încărca datele despre imobile și datorii",
+    "moduleDisabledTitle": "Investiții și avere netă este dezactivat",
+    "moduleDisabledDescription": "Activează modulul în Configurare spațiu pentru a urmări proprietăți, împrumuturi și planuri de rambursare a datoriilor.",
+    "openSetup": "Deschide Configurare spațiu",
+    "refresh": "Actualizează",
+    "addProperty": "Adaugă activ",
+    "editProperty": "Editează activul",
+    "propertyDialogDesc": "Urmărește achiziția, încasările opționale din vânzare și detaliile activului.",
+    "addAppraisal": "Evaluare",
+    "addLoan": "Adaugă împrumut",
+    "editLoan": "Editează împrumutul",
+    "loanDialogDesc": "Amortizare rațională exactă; modificările de dobândă sau mod recalculează ratele viitoare.",
+    "recordPayment": "Înregistrează plată",
+    "kpiAssets": "Valoare active",
+    "kpiAssetsSub": "{{active}} active · {{disposed}} înstrăinate",
+    "kpiDebt": "Datorie rămasă",
+    "kpiDebtSub": "{{active}} active · {{closed}} închise",
+    "kpiEquity": "Capital propriu imobiliar net",
+    "fxMissingNote": "{{count}} element(e) fără curs FX către moneda de bază",
+    "assetsTitle": "Imobile și vehicule",
+    "assetsDescription": "Datele de achiziție/vânzare și cronologia evaluărilor periodice.",
+    "assetsEmptyTitle": "Încă nu există imobile sau vehicule",
+    "assetsEmptyDescription": "Adaugă o proprietate sau un vehicul pentru a înregistra evaluări și datoriile asociate.",
+    "disposedBadge": "Înstrăinat {{day}}",
+    "acquiredMeta": "Achiziționat {{day}} · Cost {{cost}}",
+    "proceedsMeta": "Încasări {{amount}}",
+    "gainLossLabel": "P&L {{amount}}",
+    "equityLabel": "Capital net {{amount}}",
+    "appraisalTimelineTitle": "Istoric evaluări",
+    "loansTitle": "Împrumuturi și ipoteci",
+    "loansDescription": "Rambursările efective înregistrate rămân strict separate de graficele viitoare prognozate.",
+    "loansEmptyTitle": "Încă nu există împrumuturi înregistrate",
+    "loansEmptyDescription": "Adaugă un credit ipotecar, auto sau de nevoi personale pentru a urmări ratele și rambursările anticipate.",
+    "closedBadge": "Achitat",
+    "loanMeta": "{{rate}} p.a. · Rată {{payment}} · {{remaining}}/{{term}} luni rămase",
+    "principalMeta": "Inițial {{amount}}",
+    "actualTab": "Efective ({{count}})",
+    "forecastTab": "Prognoză ({{months}} luni)",
+    "actualSummary": "Plătit {{total}} (dobândă {{interest}})",
+    "forecastSummary": "Dobândă rămasă prognozată {{interest}}",
+    "actualEmpty": "Încă nu există rate efective înregistrate.",
+    "forecastEmpty": "Nicio rată rămasă programată.",
+    "plannerTitle": "Planificator rambursare datorii",
+    "plannerDescription": "Compară metoda avalanșă vs bulgăre de zăpadă cu reportarea automată a ratelor eliberate.",
+    "extraMonthlyLabel": "Buget lunar suplimentar ({{currency}})",
+    "simulate": "Simulează",
+    "simulating": "Se simulează…",
+    "plannerEmpty": "Adaugă un împrumut activ cu sold pozitiv pentru a simula strategiile de rambursare.",
+    "baselineCard": "Doar rate minime",
+    "monthsCount": "{{months}} luni",
+    "totalInterestLabel": "Dobândă {{amount}}",
+    "debtFreeDateLabel": "Fără datorii: {{date}}",
+    "recommendedBadge": "Cea mai mică dobândă",
+    "savedSummary": "Economisești {{interest}} · mai rapid cu {{months}} luni",
+    "visPrivate": "Privat",
+    "visShared": "Partajat",
+    "noneProperty": "Niciunul",
+    "colDate": "Dată",
+    "colMethod": "Metodă",
+    "colValue": "Valoare",
+    "colNotes": "Note",
+    "colOpening": "Inițial",
+    "colPrincipal": "Principal",
+    "colInterest": "Dobândă",
+    "colExtra": "Suplimentar",
+    "colTotal": "Total",
+    "colOutstanding": "Sold",
+    "colLoan": "Împrumut",
+    "colBalance": "Sold",
+    "colRate": "Dobândă",
+    "colPayoffMonth": "Lună",
+    "colDebtFreeDate": "Fără datorii",
+    "assetKinds": {
+      "real_estate": "Imobil",
+      "vehicle": "Vehicul"
+    },
+    "methods": {
+      "manual": "Manual",
+      "appraisal": "Evaluare",
+      "market_index": "Indice de piață",
+      "purchase": "Achiziție",
+      "disposal": "Vânzare"
+    },
+    "loanKinds": {
+      "mortgage": "Ipotecar",
+      "auto": "Auto",
+      "personal": "Nevoi personale",
+      "credit_card": "Card de credit",
+      "student": "Studii",
+      "other": "Altele"
+    },
+    "modes": {
+      "shorten": "Scade perioada",
+      "reduce": "Scade rata"
+    },
+    "strategies": {
+      "avalanche": "Avalanșă (dobânda cea mai mare)",
+      "snowball": "Bulgăre de zăpadă (soldul cel mai mic)"
+    },
+    "fields": {
+      "visibility": "Vizibilitate",
+      "currency": "Monedă",
+      "kind": "Tip",
+      "name": "Nume",
+      "lender": "Creditor (opțional)",
+      "acquiredOn": "Data achiziției",
+      "acquisitionCost": "Cost de achiziție",
+      "disposedOn": "Data vânzării",
+      "disposalProceeds": "Încasări din vânzare",
+      "notes": "Note",
+      "prepaymentMode": "Efect plată anticipată",
+      "principal": "Principal",
+      "ratePct": "Dobândă anuală (%)",
+      "termMonths": "Durată (luni)",
+      "remainingMonths": "Rămase (luni)",
+      "linkedProperty": "Activ asociat",
+      "startedOn": "Data de început",
+      "extraPrepayment": "Rambursare anticipată",
+      "extraOnly": "Doar rambursare anticipată (în afara scadenței lunare)",
+      "paymentOverride": "Suprascriere rată (opțional)"
+    },
+    "errors": {
+      "moduleDisabled": "Activează mai întâi Investiții și avere netă în Configurare spațiu.",
+      "forbidden": "Rolul tău nu permite modificarea activelor sau împrumuturilor.",
+      "notFound": "Activul sau împrumutul nu a fost găsit în domeniul activ.",
+      "cardSecretForbidden": "Secretele de card sunt strict interzise.",
+      "conflict": "Această operațiune intră în conflict cu starea curentă a activului sau împrumutului.",
+      "invalidInput": "Verifică datele, sumele, dobânzile și durata.",
+      "generic": "Nu s-au putut încărca sau actualiza datele despre imobile și împrumuturi."
+    },
+    "plannerToggle": "Deschide simulatorul",
+    "acquiredDayPrefix": "Achiziționat {{day}} · Cost",
+    "proceedsPrefix": "Încasări",
+    "gainLossPrefix": "Câștig/pierdere",
+    "equityPrefix": "Capital propriu"
+  },
+  "netWorth": {
+    "title": "Istoric avere netă",
+    "subtitle": "Reconstrucție zilnică multi-activ a averii, fără date din viitor sau antedatare a portofelelor.",
+    "recompute": "Recalculează istoricul",
+    "recomputing": "Se recalculează…",
+    "openSetup": "Deschide configurarea spațiului",
+    "disabledTitle": "Investiții și avere netă este dezactivat",
+    "disabledDescription": "Activează modulul în Configurare spațiu pentru a vizualiza istoricul zilnic al averii nete.",
+    "errorTitle": "Nu s-a putut încărca istoricul averii nete",
+    "emptyTitle": "Încă nu există istoric al averii nete",
+    "emptyDescription": "Rulează o recalculare pentru a reconstrui zilnic activele, datoriile și averea netă.",
+    "kpi": {
+      "total": "Avere netă",
+      "assets": "Total active",
+      "liabilities": "Datorii",
+      "status": "Completitudine",
+      "change": "Variație în interval: {{delta}}",
+      "generation": "Generația #{{gen}}",
+      "twr": "Randament ponderat în timp (TWR)",
+      "xirr": "Randament ponderat cu fluxurile (XIRR)",
+      "twrSub": "{{count}} sub-perioadă/sub-perioade",
+      "xirrSub": "{{flows}} flux(uri) externe, {{transfers}} transfer(uri) excluse",
+      "unavailable": "Indisponibil",
+      "changeIncludesContributions": "Variație (incl. depuneri): {{delta}}"
+    },
+    "perfWarn": {
+      "EMPTY_PERIODS": "Sunt necesare cel puțin 2 zile",
+      "MISSING_BOUNDARY_VALUATION": "Lipsește evaluarea la capăt de interval",
+      "NON_POSITIVE_START": "Sold inițial nepozitiv",
+      "INSUFFICIENT_FLOWS": "Sunt necesare fluxuri de sens opus",
+      "NO_SIGN_CHANGE": "Nicio schimbare de semn a fluxurilor",
+      "MULTIPLE_SIGN_CHANGES": "Rădăcini multiple — analizează manual",
+      "UNRESOLVED_BRACKET": "În afara limitelor solverului",
+      "UNRESOLVED_CONVERGENCE": "Nu a convers"
+    },
+    "status": {
+      "complete": "Complet",
+      "gaps": "{{count}} cotație/cotații lipsă"
+    },
+    "chart": {
+      "title": "Evoluția averii nete în timp",
+      "attribution": "Grafice realizate cu TradingView",
+      "partialNotice": "Graficul folosește evaluări parțiale: {{instruments}} instrument(e) fără cotații complete ({{gaps}} lipsuri).",
+      "insufficientHistory": "Sunt necesare cel puțin 2 instantanee zilnice pentru a desena tendința.",
+      "includesContributionsNote": "Variația averii nete include atât piața, cât și depunerile și retragerile tale."
+    },
+    "breakdown": {
+      "title": "Structura activelor și datoriilor",
+      "cash": "Numerar și depozite",
+      "broker": "Valori mobiliare broker",
+      "wallet": "Portofele monitorizate",
+      "walletUnobserved": "Neobservat încă",
+      "manualCrypto": "Cripto manual",
+      "metals": "Metale prețioase",
+      "property": "Imobile și vehicule",
+      "bonds": "Obligațiuni",
+      "receivables": "Creanțe personale",
+      "loans": "Împrumuturi",
+      "payables": "Datorii personale",
+      "unvalued": "Fără evaluare",
+      "partial": "Evaluare parțială"
+    },
+    "gaps": {
+      "title": "Goluri de evaluare",
+      "description": "{{count}} cotație/cotații de piață lipsă detectate fără substituire cu zero.",
+      "noneDescription": "Toate activele evaluate au cotații la zi în intervalul selectat.",
+      "groupedDescription": "{{instruments}} instrument(e) au {{count}} cotații zilnice lipsă.",
+      "fixInValuations": "Actualizează evaluări",
+      "lastKnown": "Ultimul cunoscut: {{day}}",
+      "daysMissing": "Lipsesc {{count}} z"
+    },
+    "table": {
+      "title": "Instantanee zilnice",
+      "day": "Zi"
+    },
+    "errors": {
+      "moduleDisabled": "Activează mai întâi Investiții și avere netă în Configurare spațiu.",
+      "forbidden": "Rolul tău nu permite recalcularea averii nete.",
+      "staleEpoch": "Apartenența la spațiul de lucru s-a schimbat în timpul recalculării. Reîncearcă.",
+      "staleRevision": "Înregistrările de bază s-au modificat în timpul recalculării. Reîncearcă.",
+      "generic": "Nu s-a putut încărca sau recalcula istoricul averii nete."
+    },
+    "tabs": {
+      "overview": "Prezentare și grafic",
+      "daily": "Detaliu zilnic",
+      "fire": "Simulator FIRE",
+      "diagnostics": "Diagnostic"
+    },
+    "ranges": {
+      "1M": "1L",
+      "6M": "6L",
+      "1Y": "1A",
+      "3Y": "3A",
+      "ALL": "Tot"
+    }
+  },
+  "connections": {
+    "title": "Conexiuni și surse de date",
+    "subtitle": "Reîmprospătează cursurile oficiale gratuite dintr-un clic sau conectează propriile chei API (BYOK) — sigilate în seiful spațiului tău.",
+    "byokBadge": "Chei proprii (BYOK)",
+    "refreshPage": "Reîmprospătează starea",
+    "loadingTitle": "Se încarcă sursele de date",
+    "loadingDescription": "Se verifică fluxurile oficiale și starea furnizorilor…",
+    "errorTitle": "Nu s-au putut încărca sursele de date",
+    "errorDescription": "Verifică conexiunea la Tresorium și încearcă din nou.",
+    "readOnlyBannerTitle": "Starea conexiunilor doar în citire",
+    "readOnlyBannerMember": "Doar proprietarul spațiului poate salva, testa sau elimina chei API. Poți reîmprospăta în continuare sursele oficiale gratuite.",
+    "readOnlyBannerViewer": "Ai rol de vizualizator — vezi starea furnizorilor fără acces la chei sau reîmprospătări.",
+    "free": {
+      "title": "Surse oficiale gratuite (fără cheie API)",
+      "description": "Funcționează imediat în orice spațiu — fără cont extern.",
+      "badge": "Fără cheie API",
+      "refreshButton": "Reîmprospătează sursele gratuite",
+      "refreshing": "Se reîmprospătează…",
+      "viewerDisabledHint": "Reîmprospătarea surselor necesită rol de membru sau proprietar.",
+      "fxTitle": "Cursuri valutare NBP / BCE",
+      "fxLatest": "Ultimul curs: {{date}}",
+      "fxCurrencies": "Valute: {{currencies}}",
+      "fxNone": "Fără valute străine în conturile active",
+      "goldTitle": "Preț aur NBP (PLN/g)",
+      "goldLatest": "{{price}} PLN/g ({{date}})",
+      "goldPending": "Gata de reîmprospătare de la NBP",
+      "walletsTitle": "Portofele cripto on-chain",
+      "walletsCount": "Adrese active doar citire: {{count}}",
+      "bondsTitle": "Titluri de stat poloneze",
+      "bondsCount": "Calculate local (EDO/COI/TOS/ROR/DOR): {{count}}",
+      "refreshedOk": "Surse gratuite actualizate (valute: {{fxCount}}, portofele: {{walletsCount}}).",
+      "refreshedPartial": "Surse gratuite actualizate parțial (valute: {{fxCount}}, portofele: {{walletsCount}}). Valorile din cache au fost păstrate.",
+      "cooldownError": "Reîmprospătarea gratuită este limitată temporar. Încearcă din nou în {{seconds}} s."
+    },
+    "byok": {
+      "sectionTitle": "Chei API personale opționale (BYOK)",
+      "sectionDescription": "Conectează doar sursele de care ai nevoie. Fiecare cheie este sigilată sub DEK-ul spațiului și nu este returnată niciodată în clar."
+    },
+    "status": {
+      "connected": "Conectat",
+      "envConnected": "Mediu server",
+      "notConfigured": "Neconfigurat",
+      "keyHint": "Cheie: {{hint}}",
+      "tierLabel": "Plan: {{tier}}",
+      "lastTestedOk": "Ultimul test: OK ({{date}})",
+      "lastTestedError": "Ultimul test: eșuat ({{date}})"
+    },
+    "tiers": {
+      "demo": "Demo (api.coingecko.com)",
+      "coingeckoPro": "Pro (pro-api.coingecko.com)",
+      "free": "Basic / Gratuit",
+      "paid": "Plătit",
+      "pro": "Pro"
+    },
+    "actions": {
+      "connectWithTreso": "Ghid de configurare ({{minutes}} min)",
+      "rotateKey": "Schimbă cheia",
+      "saveKey": "Sigilează și salvează",
+      "testKey": "Testează conexiunea",
+      "testing": "Se testează…",
+      "deleteKey": "Elimină cheia",
+      "deleting": "Se elimină…",
+      "openBanks": "Deschide conexiuni bancare",
+      "openAiSettings": "Deschide setări AI",
+      "openValuations": "Evaluări în bloc",
+      "copyCallbackUrl": "Copiază URL de redirecționare",
+      "copied": "Copiat",
+      "configure": "Configurează",
+      "copiedNotice": "Copiat în clipboard.",
+      "copyFailedNotice": "Nu s-a putut copia — copiază manual."
+    },
+    "form": {
+      "apiKeyLabel": "Cheia ta API",
+      "apiKeyPlaceholder": "Lipește cheia API…",
+      "tierSelectLabel": "Nivel plan API",
+      "missingApiKey": "Lipește o cheie API înainte de salvare.",
+      "envManagedNote": "Acest furnizor folosește variabila de mediu a serverului. Salvarea unei chei de spațiu o suprascrie în seiful criptat.",
+      "enableAppIdLabel": "Enable Banking Application ID",
+      "enableAppIdPlaceholder": "Lipește ID-ul aplicației…",
+      "enablePrivateKeyLabel": "Cheie privată RSA (PEM)",
+      "enablePrivateKeyPlaceholder": "-----BEGIN PRIVATE KEY-----",
+      "enableRedirectLabel": "URL de callback fix (Redirect URL)",
+      "enableMissingFields": "Introdu atât Application ID cât și cheia privată RSA (PEM)."
+    },
+    "notices": {
+      "keySaved": "Cheia pentru {{provider}} a fost sigilată în seiful spațiului.",
+      "keyDeleted": "Cheia pentru {{provider}} a fost eliminată. Cotațiile deja salvate în cache au fost păstrate.",
+      "bankConfigSaved": "Datele Enable Banking au fost sigilate în seif.",
+      "bankConfigDeleted": "Configurația Enable Banking a fost eliminată din seif.",
+      "testOk": "{{provider}} conectat ({{latencyMs}} ms · {{instrument}}: {{price}} {{currency}}).",
+      "testOkUnsaved": "Cheia {{provider}} a fost verificată ({{latencyMs}} ms · {{instrument}}: {{price}} {{currency}}). Apasă „Sigilează și salvează” pentru a o păstra.",
+      "testRateLimited": "Limită de teste atinsă pentru {{provider}}. Așteaptă {{seconds}} s și încearcă din nou."
+    },
+    "deleteDialog": {
+      "title": "Elimini credențialele {{provider}}?",
+      "marketDescription": "Cheia va fi eliminată definitiv din seiful spațiului. Cotațiile istorice deja salvate în cache sunt păstrate.",
+      "bankDescription": "Eliminarea Enable Banking este permisă doar fără conexiuni bancare active sau autorizări în așteptare.",
+      "confirm": "Elimină din seif"
+    },
+    "techNote": {
+      "summary": "Cum îți protejează Tresorium cheile API și cache-ul de cotații",
+      "encryptionBody": "Fiecare cheie este criptată în plic (AES-256-GCM) sub DEK-ul partajat al spațiului înainte de stocarea în PostgreSQL cu RLS forțat. Cheile în clar nu revin niciodată în browser sau jurnale, iar ciornele nesalvate se șterg automat la schimbare sau deconectare.",
+      "isolationBody": "Cotațiile descărcate cu cheia ta BYOK sunt stocate strict în cache-ul izolat al spațiului și domeniului (privat vs comun) — niciodată partajate între conturi sau incluse în exporturi ZIP redistribuibile."
+    },
+    "errors": {
+      "notConfigured": "Nu există cheie API configurată pentru acest furnizor. Lipește o cheie înainte de test.",
+      "rateLimited": "Limită de cereri atinsă la furnizor sau pauză de siguranță activă. Așteaptă puțin și încearcă din nou.",
+      "invalidApiKey": "Furnizorul a respins această cheie API (HTTP 401). Verifică cheia și planul selectat.",
+      "entitlementDenied": "Această cheie nu oferă acces la planul sau piața cerută (de ex. burse din afara SUA pe Basic, ori cheie Demo testată ca Pro).",
+      "timeout": "Furnizorul nu a răspuns la timp. Încearcă din nou în curând.",
+      "providerError": "Furnizorul a returnat o eroare tehnică la testare. Încearcă mai târziu.",
+      "invalidTier": "Nivelul de plan selectat nu este valid pentru acest furnizor.",
+      "credentialIntegrity": "Verificarea integrității datelor din seif a eșuat. Salvează cheia din nou.",
+      "bankConfigInUse": "Enable Banking nu poate fi modificat sau șters cât timp există conexiuni bancare active, autorizări deschise sau revocări de sesiune.",
+      "bankConfigChanged": "Configurația Enable Banking s-a schimbat în timpul operației. Reîncarcă pagina și încearcă din nou.",
+      "invalidRsaKey": "Furnizează o cheie privată RSA validă în format PEM (PKCS#1 sau PKCS#8).",
+      "invalidRedirectUrl": "Redirect URL trebuie să fie o adresă HTTPS validă.",
+      "forbidden": "Această operațiune necesită permisiuni de proprietar al spațiului.",
+      "generic": "Operațiunea a eșuat. Încearcă din nou."
+    },
+    "providers": {
+      "enable_banking": {
+        "name": "Enable Banking (PSD2)",
+        "shortDescription": "Citire directă a soldurilor și tranzacțiilor din bănci europene prin open banking (doar AIS).",
+        "planLabel": "Personal (Restricted Mode)",
+        "caveat": "Durata consimțământului PSD2 depinde de bancă și necesită reînnoire periodică. Restricted Mode conectează propriile conturi personale exclusiv în citire.",
+        "signupLabel": "Deschide panoul Enable Banking"
+      },
+      "coingecko": {
+        "name": "CoinGecko",
+        "shortDescription": "Prețuri automate pentru criptomonede în portofele observate și poziții manuale.",
+        "planLabel": "Plan Demo sau Pro",
+        "caveat": "Alege nivelul potrivit cheii tale: Demo (api.coingecko.com) sau Pro plătit (pro-api.coingecko.com). Soldurile on-chain se actualizează și fără cheie.",
+        "signupLabel": "Deschide CoinGecko Developer Dashboard"
+      },
+      "twelvedata": {
+        "name": "Twelve Data",
+        "shortDescription": "Cotații automate de acțiuni și ETF-uri pentru portofoliile de broker.",
+        "planLabel": "Plan Basic (US) sau plătit",
+        "caveat": "Planul gratuit Basic acoperă în principal bursele din SUA cu limită zilnică. ETF-urile europene și Varșovia (XETR/XWAR) cer plan plătit sau evaluare manuală în bloc.",
+        "signupLabel": "Creează cont Twelve Data"
+      },
+      "metalpriceapi": {
+        "name": "MetalpriceAPI",
+        "shortDescription": "Cotații spot globale pentru argint (XAG), platină (XPT), paladiu (XPD) și aur pe uncie troy.",
+        "planLabel": "Cotă gratuită sau plan plătit",
+        "caveat": "Aurul oficial NBP (PLN/g) funcționează deja fără cheie API. MetalpriceAPI este opțional pentru argint, platină, paladiu sau cotații USD/EUR pe uncie troy.",
+        "signupLabel": "Creează cont MetalpriceAPI"
+      },
+      "ai_byok": {
+        "name": "Asistent AI și Treso (Modul B)",
+        "shortDescription": "Chat opțional cu Treso, OCR bonuri și sugestii de categorii cu propria cheie (Claude, OpenAI, Gemini, OpenRouter) sau Ollama local.",
+        "planLabel": "Cheie API proprie sau Ollama local",
+        "caveat": "AI este oprit implicit (Modul fără AI). Fiecare funcție necesită consimțământ separat, iar conversațiile rămân doar în memoria browserului.",
+        "signupLabel": "Deschide consola furnizorului AI",
+        "activeStatus": "Activ (BYOK)",
+        "localStatus": "Local (Ollama)",
+        "disabledStatus": "Oprit (Modul fără AI)",
+        "unknownStatus": "Stare AI indisponibilă"
+      }
+    },
+    "guide": {
+      "subtitle": "Pas cu pas · Modul fără AI (zero date trimise la AI)",
+      "backToTreso": "Înapoi la Treso",
+      "estimatedTime": "Aprox. {{minutes}} min",
+      "stepsHeading": "3 pași de configurare",
+      "copyCallbackHeading": "Redirect URL fix",
+      "copyCallbackHint": "Copiază această adresă și adaug-o la URL-urile de redirecționare permise în Enable Banking Control Panel.",
+      "caveatHeading": "Bine de știut",
+      "focusFormButton": "Mergi la formularul cheii",
+      "openAiSettingsButton": "Deschide setări AI",
+      "statusTesting": "Se testează conexiunea la furnizor…",
+      "statusOk": "Excelent! Cheia furnizorului a răspuns corect.",
+      "statusError": "Testul a raportat o eroare — verifică mesajul de pe card sau planul ales.",
+      "zeroAiNotice": "Acest ghid rulează 100 % local, fără AI. Nicio cheie sau dată financiară nu ajunge la chatul AI.",
+      "enable_banking": {
+        "step1": {
+          "title": "Autentifică-te în Enable Banking Control Panel",
+          "body": "Creează o aplicație personală în Restricted Mode — destinată conectării propriilor conturi bancare."
+        },
+        "step2": {
+          "title": "Adaugă Redirect URL și descarcă cheia RSA",
+          "body": "Lipește URL-ul de callback copiat mai sus în setările aplicației, apoi generează și descarcă fișierul cheii private RSA (PEM)."
+        },
+        "step3": {
+          "title": "Sigilează Application ID și cheia PEM în seif",
+          "body": "Lipește ambele valori în Tresorium și salvează — apoi conectează băncile din ecranul „Conexiuni bancare”."
+        }
+      },
+      "coingecko": {
+        "step1": {
+          "title": "Deschide CoinGecko Developer Dashboard",
+          "body": "Conectează-te la CoinGecko și alege planul Demo API (înregistrare gratuită) sau un plan Pro plătit."
+        },
+        "step2": {
+          "title": "Generează o nouă cheie API",
+          "body": "În fila API Keys creează o cheie nouă și copiază tokenul generat."
+        },
+        "step3": {
+          "title": "Selectează Demo sau Pro și testează",
+          "body": "Lipește cheia în Tresorium, potrivește nivelul Demo sau Pro cu planul tău, testează și sigileaz-o în seif."
+        }
+      },
+      "twelvedata": {
+        "step1": {
+          "title": "Creează un cont Twelve Data",
+          "body": "Înregistrează-te la Twelve Data — planul Basic oferă o cotă zilnică gratuită în principal pentru bursele din SUA."
+        },
+        "step2": {
+          "title": "Copiază cheia din API Keys",
+          "body": "Deschide tabloul de bord al contului, intră la API Keys și copiază cheia principală."
+        },
+        "step3": {
+          "title": "Testează conexiunea și salvează în seif",
+          "body": "Lipește cheia pe cardul Twelve Data, alege nivelul (Basic / Plătit / Pro), testează și sigileaz-o în spațiu."
+        }
+      },
+      "metalpriceapi": {
+        "step1": {
+          "title": "Creează un cont MetalpriceAPI",
+          "body": "Înregistrează-te dacă dorești cotații automate pentru argint, platină, paladiu sau aur în USD/EUR pe uncie troy."
+        },
+        "step2": {
+          "title": "Copiază cheia API din panou",
+          "body": "După autentificare, găsește cheia API pe tabloul principal MetalpriceAPI și copiaz-o."
+        },
+        "step3": {
+          "title": "Lipește, testează și sigilează în Tresorium",
+          "body": "Lipește cheia pe cardul MetalpriceAPI, testează conexiunea și salveaz-o în seiful spațiului."
+        }
+      },
+      "ai_byok": {
+        "step1": {
+          "title": "Alege furnizorul AI sau Ollama local",
+          "body": "Generează o cheie API de la furnizorul preferat (Anthropic Claude, OpenAI, Google AI Studio, OpenRouter) sau configurează Ollama local."
+        },
+        "step2": {
+          "title": "Salvează cheia în „AI și consimțământ”",
+          "body": "Deschide setările AI, selectează furnizorul și sigilează cheia privat în seif."
+        },
+        "step3": {
+          "title": "Activează doar consimțămintele dorite",
+          "body": "Alege separat chat Treso, OCR bonuri și sugestii — poți reveni la Modul fără AI dintr-un clic."
+        }
+      }
+    }
+  },
+  "valuations": {
+    "title": "Evaluări în bloc",
+    "subtitle": "Actualizează prețurile acțiunilor, ETF-urilor, cripto și metalelor dintr-o singură trecere — fără cheie API. Pozițiile private și comune rămân strict separate.",
+    "readOnlyBadge": "Doar citire",
+    "readOnlyTitle": "Mod vizualizator — evaluări doar în citire",
+    "readOnlyDescription": "Poți vedea pozițiile active și ultimele prețuri din cache, dar salvarea sau actualizarea necesită rol de membru sau proprietar.",
+    "loadingTitle": "Se încarcă evaluările",
+    "loadingDescription": "Se colectează pozițiile active, ultimele prețuri izolate pe domeniu și starea fluxurilor…",
+    "errorTitle": "Nu s-au putut încărca evaluările",
+    "errorDescription": "Verifică conexiunea la Tresorium și încearcă din nou.",
+    "valuationDayLabel": "Data evaluării",
+    "currencyVsBase": "Cotat în {{listing}} (bază: {{base}})",
+    "missingMicHint": "Cod MIC lipsă — atribuie codul MIC instrumentului din Investiții înainte de a introduce prețuri.",
+    "fixMicAction": "Editează în Investiții",
+    "staleDays": "acum {{days}} z",
+    "staleNever": "Fără preț încă",
+    "inputLabel": "Preț nou pentru {{name}} ({{currency}}, {{unit}})",
+    "outlierConfirmLabel": "Prețul diferă cu {{percent}} față de ultimul — confirm că valoarea este intenționată",
+    "autoAvailableBadge": "Actualizare auto disponibilă",
+    "manualOnlyBadge": "Introducere manuală",
+    "actions": {
+      "refreshFree": "Reîmprospătează surse gratuite",
+      "refreshByok": "Actualizează cu cheia mea API",
+      "refreshingByok": "Se actualizează BYOK…",
+      "importCsv": "Importă CSV cotații",
+      "openConnections": "Conexiuni și chei",
+      "clearDrafts": "Șterge ciornele",
+      "saveBatch": "Salvează toate evaluările"
+    },
+    "summary": {
+      "holdingsCount": "{{count}} poziții",
+      "staleCount": "{{count}} de actualizat",
+      "skippedCount": "{{count}} nemapate omise",
+      "pendingEdits": "{{count}} editate"
+    },
+    "filters": {
+      "label": "Filtrează după clasa de active",
+      "all": "Toate",
+      "equity": "Acțiuni și ETF",
+      "crypto": "Cripto",
+      "metal": "Metale",
+      "emptyFiltered": "Nicio poziție nu corespunde filtrului activ.",
+      "clearFilter": "Șterge filtrul"
+    },
+    "list": {
+      "title": "Poziții active evaluate",
+      "description": "Lasă goale rândurile neschimbate. Prețurile manuale au prioritate față de sursele automate pentru ziua aleasă și recalculează imediat averea netă."
+    },
+    "columns": {
+      "asset": "Activ și domeniu",
+      "holding": "Poziție deschisă",
+      "lastPrice": "Ultimul preț",
+      "newPrice": "Preț nou",
+      "status": "Mod sursă"
+    },
+    "units": {
+      "perUnit": "pe unitate / acțiune",
+      "troyOz": "pe uncie troy (t oz)",
+      "nbpGram": "PLN / g (fixing NBP)"
+    },
+    "saveBar": {
+      "idleHint": "Introdu cel puțin un preț nou mai sus pentru salvarea în bloc.",
+      "readySummary": "Gata de salvat {{count}} evaluare/evaluări pentru {{day}}."
+    },
+    "empty": {
+      "title": "Nicio poziție evaluată încă",
+      "description": "După ce adaugi acțiuni, ETF-uri, cripto sau metale fizice, le poți actualiza prețurile aici în câteva secunde fără cheie API.",
+      "openInvestments": "Deschide Investiții"
+    },
+    "sources": {
+      "none": "Fără cotație",
+      "manualEntry": "Introducere manuală",
+      "manualCsv": "Cotații CSV",
+      "nbpGold": "Aur NBP",
+      "twelvedata": "Twelve Data",
+      "coingecko": "CoinGecko",
+      "metalpriceapi": "MetalpriceAPI",
+      "marketFeed": "Flux de piață"
+    },
+    "byokStatus": {
+      "refreshed": "Actualizat",
+      "skippedNoKey": "Fără cheie",
+      "entitlementLimited": "În afara planului API — introdu manual",
+      "rateLimited": "Limită atinsă",
+      "missingMic": "MIC lipsă",
+      "deadlineExceeded": "Timp expirat",
+      "failed": "Actualizare eșuată"
+    },
+    "notices": {
+      "batchSaved": "S-au salvat {{saved}} evaluări pentru {{day}} (neschimbate: {{unchanged}}). Istoricul averii nete a fost recalculat.",
+      "byokRefreshedOk": "S-au actualizat {{refreshed}} poziții folosind cheile tale BYOK.",
+      "byokRefreshedPartial": "S-au actualizat {{refreshed}} poziții (în afara planului: {{limited}}, erori sau limite: {{failed}}). Poți completa manual restul rândurilor.",
+      "byokCooldownError": "Actualizarea BYOK este limitată temporar. Încearcă din nou în {{seconds}} s.",
+      "csvImported": "S-au importat {{imported}} cotații CSV (neschimbate: {{unchanged}})."
+    },
+    "csvDialog": {
+      "title": "Importă cotații CSV",
+      "description": "Lipește rânduri de prețuri de închidere (day, instrument, currency, price, basis) în depozitul izolat al spațiului tău.",
+      "visibilityLabel": "Domeniu țintă",
+      "csvLabel": "Conținut CSV",
+      "fillSample": "Completează exemplu",
+      "placeholder": "day,instrument,currency,price,basis",
+      "emptyError": "Lipește cel puțin un rând CSV înainte de import.",
+      "submit": "Importă cotații"
+    },
+    "errors": {
+      "invalidDate": "Selectează o dată validă de evaluare.",
+      "futureDate": "Data evaluării nu poate fi în viitor.",
+      "invalidDecimal": "Introdu un număr zecimal valid (de ex. 412,50 sau 412.50).",
+      "nonPositive": "Prețul trebuie să fie mai mare decât zero.",
+      "invalidRows": "Corectează prețurile nevalide înainte de salvare.",
+      "duplicateEntries": "S-au detectat intrări duplicate pentru același domeniu, instrument, MIC și valută.",
+      "confirmOutliersFirst": "Confirmă fiecare variație de preț peste 50 % înainte de salvare.",
+      "noEntries": "Introdu cel puțin un preț înainte de salvare.",
+      "invalidBatchSize": "Poți salva cel mult 200 de evaluări într-un lot.",
+      "instrumentNotHeld": "Unul sau mai multe instrumente cerute nu sunt poziții active în domeniile vizibile.",
+      "missingMic": "Atribuie un cod MIC valid înainte de a salva sau actualiza această acțiune/ETF.",
+      "invalidCurrency": "Valuta nu corespunde valutei de cotare a instrumentului.",
+      "moduleDisabled": "Activează Investiții și avere în configurare pentru a importa cotații CSV.",
+      "forbidden": "Rolul tău nu permite salvarea sau actualizarea evaluărilor.",
+      "rateLimited": "Prea multe cereri de actualizare. Așteaptă puțin și încearcă din nou.",
+      "writerUnavailable": "Serviciul public de scriere a cotațiilor este temporar indisponibil.",
+      "generic": "Nu s-a putut finaliza operațiunea de evaluare. Încearcă din nou."
+    },
+    "inputLabelWithScope": "Price for {{name}} ({{scope}}, {{currency}} / {{unit}})"
+  }
+}

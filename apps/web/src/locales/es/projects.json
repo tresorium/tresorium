@@ -1,0 +1,152 @@
+{
+  "projects": {
+    "title": "Proyectos y eventos",
+    "description": "Controla reformas, viajes e iniciativas puntuales de varios meses en hasta tres divisas sin distorsionar el flujo de caja real del libro mayor.",
+    "emptyTitle": "Aún no hay proyectos",
+    "emptyDescription": "Crea un presupuesto de proyecto o viaje para seguir gastos, hitos planificados y reembolsos en su divisa de liquidación.",
+    "activeCount": "{{count}} proyecto(s) activo(s)",
+    "loadingTitle": "Cargando proyectos",
+    "loadingDescription": "Leyendo presupuestos de proyectos y asignaciones en tres divisas.",
+    "errorTitle": "No se pudieron cargar los proyectos",
+    "errorDescription": "Ocurrió un error al cargar los proyectos. Inténtalo de nuevo.",
+    "createButton": "Nuevo proyecto",
+    "editButton": "Editar proyecto",
+    "addPlannedButton": "Añadir previsto",
+    "assignTxButton": "Asignar a proyecto",
+    "openProjectsButton": "Abrir proyectos",
+    "showArchived": "Mostrar archivados",
+    "statuses": {
+      "planned": "Planificado",
+      "active": "Activo",
+      "completed": "Completado",
+      "archived": "Archivado"
+    },
+    "partKinds": {
+      "expense": "Gasto",
+      "refund": "Reembolso",
+      "planned_expense": "Gasto previsto",
+      "expected_refund": "Reembolso esperado"
+    },
+    "kpi": {
+      "budget": "Presupuesto",
+      "spent": "Gastado",
+      "baseSpent": "Gastado en divisa base",
+      "received": "Reembolsos recibidos",
+      "planned": "Costes previstos",
+      "expected": "Reembolsos esperados",
+      "remaining": "Presupuesto restante",
+      "estimate": "Coste final proyectado",
+      "incompleteValue": "Incompleto (falta FX)"
+    },
+    "flags": {
+      "excludedFromTypical": "Excluido del gasto mensual habitual",
+      "includedInTypical": "Incluido en el gasto mensual habitual",
+      "linkedAsset": "Vinculado a un activo"
+    },
+    "provenance": {
+      "trigger": "¿De dónde sale esta cifra?",
+      "period": "Periodo de análisis: {{from}} – {{to}}",
+      "asOf": "Valorado a fecha: {{day}}",
+      "currency": "Divisa del proyecto: {{currency}}",
+      "version": "Versión de fórmula: {{version}}",
+      "sourcesTitle": "Fuentes de datos y FX",
+      "assumptionsTitle": "Supuestos",
+      "incompleteTitle": "Datos FX incompletos: sin ceros silenciosos",
+      "incompleteDescription": "Uno o más elementos planificados en divisa extranjera carecen de tipo de cambio de escenario o fijación oficial: {{missing}}"
+    },
+    "overruns": {
+      "title": "Límites y excesos por categoría",
+      "empty": "No hay límites por categoría configurados para este proyecto.",
+      "colCategory": "Categoría",
+      "colLimit": "Límite",
+      "colSpent": "Gasto neto",
+      "colStatus": "Estado",
+      "overrunBadge": "Excedido en {{amount}}",
+      "withinLimitBadge": "Dentro del límite"
+    },
+    "topExpenses": {
+      "title": "Mayores partidas de gasto",
+      "empty": "Aún no hay gastos reales asignados a este proyecto.",
+      "colItem": "Concepto",
+      "colDate": "Fecha",
+      "colOriginal": "Original",
+      "colProject": "Valor proyecto",
+      "colBase": "Valor base",
+      "colFx": "Fuente FX"
+    },
+    "parts": {
+      "title": "Apuntes del proyecto e hitos previstos",
+      "empty": "Aún no hay apuntes vinculados ni previstos.",
+      "colKind": "Tipo",
+      "colLabel": "Descripción",
+      "colDate": "Fecha",
+      "colOriginal": "Original",
+      "colProject": "Valor proyecto",
+      "colFx": "FX / Escenario",
+      "colActions": "Acciones",
+      "removeButton": "Quitar",
+      "scenarioTag": "Escenario: {{source}}",
+      "frozenTag": "Congelado: {{source}}",
+      "cachedTag": "Fijación en caché: {{source}}",
+      "filterLabel": "Filter project items",
+      "filterAll": "All",
+      "filterLargest": "Largest expenses",
+      "filterPlanned": "Planned"
+    },
+    "documents": {
+      "title": "Documentos del proyecto",
+      "empty": "Aún no hay documentos adjuntos a este proyecto."
+    },
+    "typical": {
+      "title": "Comparativa de gasto mensual habitual",
+      "description": "Los proyectos marcados como excluidos se omiten del consumo típico, de la base de previsión y del FIRE predeterminado, sin alterar el flujo de caja histórico, los saldos ni los totales anuales.",
+      "withoutExcluded": "Gasto habitual (sin proyectos excluidos)",
+      "withProjects": "Gasto total (con todos los proyectos)",
+      "delta": "Gasto de proyectos excluidos en el periodo"
+    },
+    "form": {
+      "createTitle": "Crear presupuesto de proyecto",
+      "editTitle": "Editar presupuesto de proyecto",
+      "nameLabel": "Nombre del proyecto",
+      "namePlaceholder": "p. ej., Viaje a Praga o Reforma del baño",
+      "currencyLabel": "Divisa del proyecto",
+      "budgetLabel": "Presupuesto total ({{currency}})",
+      "statusLabel": "Estado",
+      "startsOnLabel": "Fecha de inicio (opcional)",
+      "endsOnLabel": "Fecha de fin (opcional)",
+      "visibilityLabel": "Ámbito",
+      "visibilityPrivate": "Privado",
+      "visibilityShared": "Compartido",
+      "excludeTypicalLabel": "Excluir del gasto mensual habitual",
+      "excludeTypicalHint": "Excluye este proyecto de las medias de gasto habitual y de la línea base de previsión sin cambiar el flujo histórico ni los saldos.",
+      "saveButton": "Guardar proyecto",
+      "saving": "Guardando…",
+      "cancelButton": "Cancelar",
+      "plannedTitle": "Añadir gasto previsto o reembolso esperado",
+      "plannedKindLabel": "Tipo de apunte",
+      "plannedLabel": "Descripción",
+      "plannedLabelPlaceholder": "p. ej., Resto del hotel o devolución de fianza",
+      "plannedDateLabel": "Fecha prevista",
+      "plannedCurrencyLabel": "Divisa",
+      "plannedAmountLabel": "Importe",
+      "scenarioFxLabel": "Tipo FX de escenario a {{currency}} (opcional, p. ej., 0.04)",
+      "scenarioFxHint": "Se aplica solo a elementos futuros planificados; nunca altera gastos históricos.",
+      "addPlannedSubmit": "Añadir apunte previsto",
+      "quickAssignLabel": "Proyecto (opcional)",
+      "quickAssignNone": "Sin proyecto"
+    },
+    "errors": {
+      "overAllocation": "La asignación supera el importe sin asignar restante de la transacción de origen.",
+      "notFound": "No se encontró el proyecto o el elemento de origen en tu ámbito visible.",
+      "revisionConflict": "Este proyecto cambió en otra pestaña. Actualiza e inténtalo de nuevo.",
+      "invalidAmount": "Introduce un importe válido para {{currency}}.",
+      "nameRequired": "Introduce un nombre para el proyecto.",
+      "quickAssignFailed": "La transacción se guardó, pero falló su asignación al proyecto. Asígnala desde Proyectos.",
+      "generic": "La acción falló. Inténtalo de nuevo."
+    },
+    "fxSources": {
+      "identity": "No FX conversion",
+      "scenarioUser": "Custom rate"
+    }
+  }
+}

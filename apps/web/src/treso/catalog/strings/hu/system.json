@@ -1,0 +1,255 @@
+{
+  "export-backup-guide": {
+    "title": "Teljes, hordozható biztonsági mentés bármikor",
+    "body": "Exportáld a teljes főkönyvedet, a dokumentumokat és az OpenAPI sémát helyben, gyártói kötöttség nélkül. Tárolj offline másolatot a helyreállító csomagod mellett.",
+    "actionLabel": "Biztonsági mentés és visszaállítás útmutató",
+    "keywords": [
+      "export",
+      "mentés",
+      "archívum",
+      "openapi",
+      "zip",
+      "másolat"
+    ]
+  },
+  "connections-test-failed-help": {
+    "title": "A kapcsolatteszt sikertelen — ellenőrizd a csomagot és a kulcsot",
+    "body": "A legtöbb hibát eltérő csomagszint (pl. CoinGecko Demo vs. Pro) vagy a kulcsban maradt szóköz okozza. Nyisd meg a beállítási útmutatót a szolgáltató kártyáján.",
+    "actionLabel": "Enable Banking útmutató",
+    "keywords": [
+      "hiba",
+      "teszt",
+      "kapcsolat",
+      "api",
+      "kulcs",
+      "coingecko",
+      "twelvedata"
+    ]
+  },
+  "security-passkeys-2fa": {
+    "title": "Passkey-k, 2FA, munkamenetek és korlátozott PAT-tokenek",
+    "body": "Adj hozzá Passkey-t vagy TOTP 2FA hitelesítőt, ellenőrizd az aktív munkameneteket, és a személyes hozzáférési tokeneket (PAT) szigorúan a szükséges funkcióra korlátozd.",
+    "actionLabel": "Aliasok és Beérkező beállítási útmutató",
+    "keywords": [
+      "biztonság",
+      "passkey",
+      "2fa",
+      "totp",
+      "munkamenetek",
+      "pat",
+      "token",
+      "aliasok"
+    ]
+  },
+  "security-2fa-off-help": {
+    "title": "Kapcsold be a 2FA-t (TOTP), vagy regisztrálj Passkey-t",
+    "body": "A fiókod jelenleg csak jelszóval védett. Egy második hitelesítési faktor vagy Passkey hozzáadása jelentősen megerősíti a pénzügyi trezorod védelmét.",
+    "keywords": [
+      "2fa",
+      "totp",
+      "passkey",
+      "jelszó",
+      "biztonság"
+    ]
+  },
+  "emergency-age-bundle": {
+    "title": "Offline titkosított .zip.age helyreállító csomag szeretteidnek",
+    "body": "Készíts számla-, biztosítási és kapcsolati térképet a címzett nyilvános age kulcsával titkosítva — szerverfüggőség nélkül, teljesen offline visszafejthető.",
+    "actionLabel": "age helyreállítási útmutató",
+    "keywords": [
+      "vészhelyzeti",
+      "trezor",
+      "age",
+      "helyreállítás",
+      "szerettek",
+      "offline"
+    ]
+  },
+  "emergency-no-secrets-rule": {
+    "title": "Ne tárolj jelszavakat, PIN-eket vagy kripto-seedeket a Vészhelyzeti trezorban",
+    "body": "Soha ne tegyél ide privát age kulcsokat, banki jelszavakat vagy 12/24 szavas helyreállító kifejezéseket — csak azt jegyezd fel, hol találhatók biztonságosan.",
+    "actionLabel": "Ugrás a vészhelyzeti csomaghoz",
+    "keywords": [
+      "vészhelyzeti",
+      "titkok",
+      "seed",
+      "jelszó",
+      "privát kulcs",
+      "biztonság"
+    ]
+  },
+  "emergency-review-due-help": {
+    "title": "Ideje a Vészhelyzeti trezor időszakos felülvizsgálatának",
+    "body": "Régóta volt az utolsó ellenőrzés. Nézd át az intézményeket, az age címzetteket, és futtass egy gyors offline visszafejtési próbát.",
+    "actionLabel": "Offline visszafejtési útmutató",
+    "keywords": [
+      "felülvizsgálat",
+      "vészhelyzeti",
+      "trezor",
+      "próba",
+      "age"
+    ]
+  },
+  "data-health-fix-priority": {
+    "title": "Mit javíts először az Adatminőség képernyőn",
+    "body": "Kezdd a piros kivonathiányokkal, nyitó egyenlegekkel és importütközésekkel — ezek közvetlenül hatnak az egyenlegekre és adóriportokra. A piaci árfolyamhiányok külön csoportban szerepelnek lent, hogy sose rejtsék el az alap főkönyvi hibákat.",
+    "actionLabel": "Ugrás a hibalistához",
+    "keywords": [
+      "adatminőség",
+      "hiányok",
+      "kivonatok",
+      "nyitó egyenleg",
+      "ütközések"
+    ]
+  },
+  "data-health-critical-signal": {
+    "title": "Kritikus integritási hibák rontják a riportok teljességét",
+    "body": "Kövesd a közvetlen Javítás hivatkozást minden kritikus tételnél a kivonathiányok lezárásához vagy az egyenlegek egyeztetéséhez, mielőtt az éves adó- vagy nettó vagyon összegekre támaszkodnál.",
+    "actionLabel": "Kiemelt hibák áttekintése",
+    "keywords": [
+      "adatminőség",
+      "kritikus",
+      "hiba",
+      "javítás"
+    ]
+  },
+  "ai-settings-byok-local": {
+    "title": "100%-ban választható AI: felhős BYOK vagy helyi Ollama",
+    "body": "A Tresorium szigorúan helyben marad, amíg nem választasz szolgáltatót és nem adsz célonkénti hozzájárulást. A felhős API-kulcsok a munkaterületi trezorban titkosítva vannak, és egy kattintással minden hozzájárulást visszavonhatsz.",
+    "actionLabel": "AI beállítási útmutató",
+    "keywords": [
+      "ai",
+      "beállítások",
+      "byok",
+      "ollama",
+      "hozzájárulás",
+      "adatvédelem"
+    ]
+  },
+  "ai-settings-local-unavailable-signal": {
+    "title": "A helyi AI-motor nem érhető el ezen a szerveren",
+    "body": "A Tresorium soha nem vált át csendben felhős API-kra. Válts felhős BYOK szolgáltatóra, vagy kérd meg a szerver üzemeltetőjét a helyi Ollama végpont beállítására.",
+    "keywords": [
+      "ollama",
+      "helyi",
+      "nem elérhető",
+      "ai beállítások"
+    ]
+  },
+  "assistant-proposals-workflow": {
+    "title": "Csak olvasható eszközök, beágyazott javaslatok és átmeneti csevegés",
+    "body": "Minden szám az aktív nézeted determinisztikus, csak olvasható eszközeiből származik. A csevegési fordulók kizárólag a böngésző memóriájában élnek, míg a javasolt tranzakciók, költségvetések, szabályok vagy célok lent várnak a jóváhagyásodra és 1 kattintásos megerősítésedre.",
+    "actionLabel": "Ugrás a javaslatokhoz",
+    "keywords": [
+      "asszisztens",
+      "treso",
+      "javaslatok",
+      "képességek",
+      "csevegés",
+      "mcp"
+    ]
+  },
+  "assistant-disabled-mode-a-signal": {
+    "title": "Használd a helyi Tresót AI bekapcsolása nélkül is",
+    "body": "Nyisd meg bármikor a Treso panelt azonnali költési és költségvetési riportokhoz, tranzakciók felviteléhez, helyi blokkok csatolásához és kontextuális útmutatókhoz — AI-hívások nélkül.",
+    "actionLabel": "AI beállítási útmutató",
+    "keywords": [
+      "asszisztens",
+      "helyi",
+      "ai nélkül",
+      "treso"
+    ]
+  },
+  "suggestions-vs-assistant-queue": {
+    "title": "Dokumentum- és kategóriavázlatok vs. Treso-javaslatok",
+    "body": "Ez a sor az opcionális AI-vázlatokat gyűjti blokk-OCR-hez, kategorizálatlan tételekhez és PDF bankkivonat-előnézetekhez — a determinisztikus szabályok mindig elsőként futnak. A csevegésből vagy gyorsparancsokból készülő műveleti javaslatok az /assistant oldalon élnek.",
+    "actionLabel": "Treso műveletek megnyitása",
+    "keywords": [
+      "javaslatok",
+      "vázlatok",
+      "ocr",
+      "kategóriák",
+      "sor",
+      "jóváhagyás"
+    ]
+  },
+  "suggestions-pending-signal": {
+    "title": "Függő AI-vázlatok várnak ellenőrzésre",
+    "body": "Jóváhagyás előtt helyben szerkesztheted a kereskedőt, az összeget vagy a kategóriát. Semmi nem változik a főkönyvedben vagy dokumentumaidban, amíg rá nem kattintasz a Jóváhagyás és mentés gombra.",
+    "actionLabel": "Vázlatok áttekintése",
+    "keywords": [
+      "javaslatok",
+      "függőben",
+      "ellenőrzés",
+      "jóváhagyás"
+    ]
+  },
+  "export-restore-verify": {
+    "title": "Véglegesítés előtt mindig nézd meg a visszaállítási terv előnézetét",
+    "body": "Válaszd ki a ZIP-mentést és a célhatóköröket, hogy csak olvasható visszaállítási előnézet készüljön SHA-256 ellenőrző összeggel és táblánkénti tételszámokkal. A véglegesítéshez Tulajdonosi jelszavas újrahitelesítés szükséges.",
+    "actionLabel": "Biztonsági mentés és visszaállítás útmutató",
+    "keywords": [
+      "export",
+      "visszaállítás",
+      "előnézet",
+      "ellenőrző összeg",
+      "újrahitelesítés"
+    ]
+  },
+  "export-scope-warning-signal": {
+    "title": "A teljes mentés minden számodra elérhető hatókört exportál",
+    "body": "Akkor is, ha az aktív nézeted Saját vagy Közös állásra van szűrve, a hordozható ZIP-export minden olyan adatot tartalmaz, amelyhez hozzáférsz ebben a munkaterületben.",
+    "actionLabel": "Biztonsági mentés és visszaállítás útmutató",
+    "keywords": [
+      "export",
+      "hatókör",
+      "összes",
+      "mentés",
+      "adatvédelem"
+    ]
+  },
+  "onboarding-step-1-locale": {
+    "title": "1. lépés: Nyelv, ország és alappénznem",
+    "body": "Válaszd ki a munkaterület nyelvét, az országot (amely az aktív országcsomagokat vezérli), az időzónát és az alappénznemet. Bármikor visszatérhetsz erre a képernyőre.",
+    "keywords": [
+      "beállítás",
+      "nyelv",
+      "ország",
+      "pénznem",
+      "időzóna"
+    ]
+  },
+  "onboarding-step-2-goals": {
+    "title": "2. lépés: Válassz célokat vagy nyugodt előbeállítást",
+    "body": "Kezdd az Egyszerű vagy Alap csomaggal, hogy a navigáció átlátható maradjon — csak azokat a funkciókat kapcsold be, amelyeket ma valóban használsz.",
+    "keywords": [
+      "beállítás",
+      "előbeállítás",
+      "célok",
+      "egyszerű",
+      "alap"
+    ]
+  },
+  "onboarding-step-3-modules": {
+    "title": "3. lépés: Kapcsold biztonságosan az opcionális modulokat",
+    "body": "Egy modul bekapcsolása hozzáadja a képernyőjét és widgetjeit; kikapcsolása tisztán elrejti őket anélkül, hogy valaha is törölné a múltbeli adataidat.",
+    "keywords": [
+      "beállítás",
+      "modulok",
+      "munkaterület",
+      "bekapcsolás",
+      "kikapcsolás"
+    ]
+  },
+  "onboarding-step-4-appearance": {
+    "title": "4. lépés: Téma, elrendezés és opcionális szabálycsomag",
+    "body": "Mentés előtt élőben megtekintheted a világos/sötét módot és az oldalsávos vagy felső menüs elrendezést. Kezdő kategória-szabálycsomagot is alkalmazhatsz a gyors első napi kategorizáláshoz.",
+    "keywords": [
+      "beállítás",
+      "téma",
+      "megjelenés",
+      "elrendezés",
+      "szabálycsomag"
+    ]
+  }
+}

@@ -1,0 +1,901 @@
+{
+  "crypto": {
+    "title": "가상자산 잔액",
+    "watchOnlyBadge": "조회 전용",
+    "subtitle": "공개 주소 잔액 관찰, 수동 보유 내역, 거래소 CSV 가져오기 및 잔액 대사를 제공합니다.",
+    "includeArchived": "보관된 항목 표시",
+    "disabledTitle": "투자 모듈이 비활성화되어 있습니다",
+    "disabledDescription": "가상자산 잔액을 추적하려면 워크스페이스 설정에서 투자 및 순자산 모듈을 활성화하세요.",
+    "enableModuleAction": "워크스페이스 설정 열기",
+    "errorTitle": "가상자산 데이터를 불러오지 못했습니다",
+    "errorDescription": "연결 상태를 확인하고 새로고침해 보세요.",
+    "securityNoticeTitle": "공개 주소만 입력하세요 — 개인 키나 시드 구문은 절대 붙여 넣지 마세요",
+    "securityNoticeBody": "공개 주소를 추가하면 잔액 조회 시 구성된 블록체인 RPC/Esplora 제공자에 해당 주소가 전달됩니다. 개인 키(WIF, hex, xprv, Solana 키페어), 키스토어 및 12~24단어 시드 구문은 엄격히 차단됩니다.",
+    "actions": {
+      "addAddress": "공개 주소 추가",
+      "addManual": "수동 포지션 추가",
+      "importCsv": "거래소 CSV 가져오기",
+      "refreshBalance": "잔액 새로고침",
+      "archive": "보관",
+      "retry": "다시 시도",
+      "cancel": "취소",
+      "save": "저장",
+      "updateValuations": "평가액 업데이트",
+      "openConnections": "데이터 소스"
+    },
+    "toasts": {
+      "addressAdded": "조회 전용 공개 주소가 저장되었습니다.",
+      "balanceRefreshed": "관찰된 잔액 스냅샷이 기록되었습니다.",
+      "addressArchived": "주소가 보관되었으며 관찰 이력은 유지됩니다.",
+      "manualAdded": "수동 가상자산 포지션이 저장되었습니다.",
+      "csvImported": "{{imported}}행 가져오기 완료 (중복 {{duplicates}}건 건너뜀).",
+      "reconciled": "대사 결정이 기록되었습니다."
+    },
+    "addresses": {
+      "title": "관찰 중인 공개 주소",
+      "description": "공개 체인 노드에서 직접 조회한 읽기 전용 네이티브 현물 잔액입니다.",
+      "emptyTitle": "아직 조회 전용 주소가 없습니다",
+      "emptyDescription": "제공자 고지를 확인한 뒤 Bitcoin, EVM 또는 Solana 공개 주소를 추가하세요.",
+      "archived": "보관됨",
+      "neverObserved": "아직 조회되지 않음",
+      "observedAt": "조회 시각 {{time}}",
+      "historyCount": "이력 ({{count}})",
+      "showEmpty": "관찰 주소 추가",
+      "hideEmpty": "숨기기"
+    },
+    "manual": {
+      "title": "수동 포지션 및 거래소 CSV",
+      "description": "관찰된 노드 스냅샷과 분리해 보관하는 자체 기록 보유 내역입니다.",
+      "emptyTitle": "아직 수동 포지션이 없습니다",
+      "emptyDescription": "수동 가상자산 로트를 추가하거나 거래소 CSV 명세서를 가져오세요.",
+      "costBasis": "취득원가",
+      "source": {
+        "manual": "수동",
+        "exchange_csv": "거래소 CSV"
+      }
+    },
+    "reconciliation": {
+      "title": "잔액 대사",
+      "description": "새로운 전송이나 수수료가 발생하면 수동 장부 보유량과 관찰된 온체인 잔액에 차이가 생길 수 있습니다.",
+      "conflictCount": "충돌 {{count}}건",
+      "manualVsObserved": "수동: {{manual}} {{symbol}} · 조회: {{observed}} {{symbol}} · 차이: {{delta}} {{symbol}}",
+      "preferObserved": "조회 잔액 우선",
+      "preferManual": "수동 잔액 우선",
+      "status": {
+        "aligned": "일치",
+        "conflict": "충돌",
+        "resolved": "해결됨",
+        "pending_observation": "조회 대기 중",
+        "manual_only": "수동 입력만"
+      },
+      "manualOnlyDetail": "관찰 중인 온체인 주소 없음 — 수동 잔액: {{manual}} {{symbol}}"
+    },
+    "prices": {
+      "title": "CoinGecko 현물가 및 이력",
+      "description": "추적 중인 자산의 캐시된 시세 평가입니다.",
+      "points": "시세 포인트 {{count}}개",
+      "spotAt": "시세 기준 {{time}} · {{source}}",
+      "dayCol": "날짜",
+      "timestampCol": "시세 시각",
+      "priceCol": "가격",
+      "noHistory": "아직 과거 시세 포인트가 없습니다.",
+      "stale": "오래된 캐시",
+      "entitlementMissing": "시세 새로고침에는 권한이 필요합니다",
+      "sources": {
+        "manual_entry": "Manual entry"
+      }
+    },
+    "addressDialog": {
+      "title": "조회 전용 공개 주소 추가",
+      "description": "공개 수신 주소만 입력하세요. 개인 키나 복구 시드는 절대 붙여 넣지 마세요.",
+      "secretWarning": "보안 검사: WIF 키, 64자리 16진수 개인 키, xprv, 키스토어 및 12~24단어 시드 구문은 RPC 요청 전에 차단됩니다.",
+      "labelPlaceholder": "예: 하드웨어 지갑 콜드 BTC",
+      "addressPlaceholder": "bc1q..., 0x... 또는 Solana 주소",
+      "disclosureCheckbox": "잔액 조회 시 이 공개 주소가 외부 RPC/Esplora 제공자에게 전달됨을 이해합니다.",
+      "fetchInitial": "현재 온체인 잔액 즉시 조회"
+    },
+    "manualDialog": {
+      "title": "수동 가상자산 포지션 추가",
+      "description": "관찰된 RPC 스냅샷을 변경하지 않고 보유 내역을 기록합니다."
+    },
+    "csvDialog": {
+      "title": "거래소 CSV 가져오기",
+      "description": "현물 매수, 매도, 입금, 출금 및 수수료를 결정론적으로 파싱합니다.",
+      "useTemplate": "샘플 CSV 채우기"
+    },
+    "fields": {
+      "chain": "네트워크",
+      "visibility": "표시 범위",
+      "label": "이름",
+      "address": "공개 주소",
+      "symbol": "자산 심볼",
+      "tradeKind": "구분",
+      "quantity": "수량",
+      "acquiredAt": "타임스탬프",
+      "costBasis": "취득원가",
+      "currency": "통화",
+      "externalId": "외부 ID (선택)",
+      "notes": "메모 (선택)",
+      "csvText": "CSV 내용"
+    },
+    "errors": {
+      "secretForbidden": "개인 키, 시드 구문 및 키스토어 입력은 엄격히 금지됩니다.",
+      "cardSecretForbidden": "카드 비밀정보 입력은 금지됩니다.",
+      "disclosureRequired": "먼저 RPC/Esplora 제공자에 대한 공개 주소 전달 고지에 동의하세요.",
+      "invalidAddress": "선택한 네트워크에 유효한 공개 주소를 입력하세요.",
+      "unsupportedChain": "지원하지 않는 블록체인 네트워크입니다.",
+      "duplicateAddress": "이 공개 주소는 이미 현재 범위에 등록되어 있습니다.",
+      "chainMismatch": "RPC 노드가 예상과 다른 체인 ID를 반환했습니다.",
+      "duplicateExternalId": "이 외부 ID의 포지션이 이미 존재합니다.",
+      "coingeckoMismatch": "CoinGecko 자산 ID는 해당 네트워크의 네이티브 코인과 일치해야 합니다.",
+      "invalidCsv": "거래소 CSV 행을 파싱하지 못했습니다.",
+      "invalidQuantity": "수량, 가격 및 날짜 형식을 확인하세요.",
+      "moduleDisabled": "먼저 워크스페이스 설정에서 투자 및 순자산 모듈을 활성화하세요.",
+      "forbidden": "현재 워크스페이스 역할에는 이 작업을 수행할 권한이 없습니다.",
+      "generic": "가상자산 요청을 완료하지 못했습니다. 다시 시도해 주세요."
+    },
+    "summary": {
+      "holdingsValue": "암호화폐 보유 가치",
+      "observedValue": "관찰 지갑 가치",
+      "manualValue": "수동 보유 가치",
+      "observedAlso": "관찰 지갑: {{amount}}",
+      "noValuationYet": "아직 시장 평가액 없음",
+      "valuedCount": "평가된 포지션 {{valued}}건",
+      "positionsCount": "추적 항목",
+      "positionsSub": "수동 {{manual}} · 관찰 {{addresses}}",
+      "observedAlsoLabel": "관찰 지갑:",
+      "closedManualPositions": "모든 수동 포지션이 종료됨",
+      "partialValuation": "부분 평가: 보유 자산 {{open}}개 중 {{valued}}개 평가됨"
+    },
+    "chains": {
+      "other": "Other network"
+    },
+    "tradeKinds": {
+      "buy": "Buy",
+      "sell": "Sell",
+      "deposit": "Deposit",
+      "withdrawal": "Withdrawal",
+      "fee": "Fee"
+    }
+  },
+  "metals": {
+    "title": "실물 귀금속",
+    "subtitle": "주화, 골드바, 정확한 순중량, 매입 스프레드 평가 및 공식 NBP 금 시세를 관리합니다.",
+    "refresh": "시세 새로고침",
+    "refreshing": "새로고침 중…",
+    "addLot": "귀금속 로트 추가",
+    "disabled": {
+      "title": "투자 및 순자산 모듈이 꺼져 있습니다",
+      "description": "실물 금, 은, 백금 및 팔라듐을 추적하려면 워크스페이스 설정에서 투자 및 순자산 모듈을 활성화하세요.",
+      "action": "워크스페이스 설정 열기"
+    },
+    "controls": {
+      "unitLabel": "표시 단위",
+      "unitGrams": "그램 (g)",
+      "unitOunces": "트로이 온스 (t oz)",
+      "currencyLabel": "통화",
+      "metalLabel": "차트 귀금속",
+      "includeArchived": "보관된 항목 표시"
+    },
+    "metalNames": {
+      "XAU": "금 (XAU)",
+      "XAG": "은 (XAG)",
+      "XPT": "백금 (XPT)",
+      "XPD": "팔라듐 (XPD)"
+    },
+    "forms": {
+      "coin": "주화",
+      "bar": "바(골드바/실버바)",
+      "other": "기타"
+    },
+    "visibility": {
+      "shared": "공동",
+      "private": "개인"
+    },
+    "summary": {
+      "costLabel": "취득 원가",
+      "spotLabel": "현물 평가액",
+      "buybackLabel": "매입가 평가액 (스프레드 차감)",
+      "spreadCostLabel": "딜러 스프레드 비용",
+      "spotGainLabel": "현물 대비",
+      "buybackGainLabel": "매입가 대비",
+      "lotsCount": "총 {{total}}개 중 {{valued}}개 로트 평가됨",
+      "pureMassLabel": "순중량",
+      "fxOrQuoteMissing": "시세 또는 환율 대기 중",
+      "byMetalTitle": "귀금속별 보유 현황"
+    },
+    "chart": {
+      "title": "국제 현물 시세 및 이력",
+      "description": "표시 단위({{unit}})와 통화({{currency}})는 가격 환산에만 적용되며 저장된 순중량은 변하지 않습니다.",
+      "spotNow": "현물가: {{price}}",
+      "delayedNotice": "시세 지연: 약 {{seconds}}초 ({{tier}} · {{source}})",
+      "delayLive": "시세 출처: {{tier}} · {{source}}",
+      "stale": "오래된 캐시",
+      "entitlementMissing": "실시간 새로고침에는 시세 권한이 필요합니다. 캐시 또는 수동 데이터를 표시합니다.",
+      "pollHint": "탭이 활성화된 동안 {{seconds}}초마다 자동 새로고침됩니다.",
+      "tradingViewNotice": "인터랙티브 차트는 TradingView Lightweight Charts™로 구동됩니다(Apache-2.0, Copyright TradingView, Inc.).",
+      "tradingViewLinkLabel": "TradingView",
+      "noHistory": "선택한 귀금속에 캐시된 과거 시세 포인트가 아직 없습니다.",
+      "tableCaption": "차트 시리즈와 동일한 접근성 가격 이력 표",
+      "colDay": "날짜",
+      "colQuotedAt": "시세 시각",
+      "colPricePerUnit": "가격 ({{currency}} / {{unit}})",
+      "colSource": "출처",
+      "scopeLabel": "시세 시리즈 범위"
+    },
+    "nbp": {
+      "title": "공식 NBP 금 기준가 (PLN/g)",
+      "badge": "goldPL:XAU · 고시 시세",
+      "description": "폴란드 중앙은행(NBP) 공식 순금 그램당(1000‰) 고시 가격으로, 국제 XAU 현물 시세와 절대 혼용되지 않습니다.",
+      "noQuote": "아직 캐시된 공식 NBP 금 시세가 없습니다.",
+      "rateLabel": "공식 고시 시세",
+      "effectiveDayLabel": "기준일: {{day}}",
+      "separationNote": "참고 전용 — 위 국제 현물 보유분은 {{instrument}} 기준으로 유지됩니다.",
+      "colDay": "기준일",
+      "colRate": "NBP 시세 (PLN/g)"
+    },
+    "lots": {
+      "title": "실물 귀금속 로트",
+      "description": "정확한 유리수 총중량, 순도(‰) 및 순중량은 단위나 통화를 전환해도 변함없이 유지됩니다.",
+      "emptyTitle": "아직 기록된 귀금속 로트가 없습니다",
+      "emptyDescription": "순중량과 매입 평가액을 추적하려면 주화, 바 또는 기타 실물 귀금속 로트를 추가하세요.",
+      "viewerNotice": "조회자 권한은 읽기 전용입니다. 로트를 추가하거나 수정하려면 워크스페이스 소유자나 편집자에게 요청하세요.",
+      "pureLabel": "순중량",
+      "grossLabel": "총중량 × 순도",
+      "spreadLabel": "매입 스프레드",
+      "acquiredLabel": "취득일",
+      "costLabel": "취득가",
+      "spotLabel": "현물가",
+      "buybackLabel": "매입가",
+      "archivedBadge": "보관됨",
+      "edit": "편집",
+      "archive": "보관",
+      "archiveConfirmTitle": "귀금속 로트를 보관할까요?",
+      "archiveConfirmDescription": "보관하면 과거 기록은 유지된 채 {{name}}이(가) 활성 합계에서 제외됩니다.",
+      "archiveConfirmAction": "로트 보관"
+    },
+    "dialog": {
+      "createTitle": "실물 귀금속 로트 추가",
+      "createDescription": "주화나 바의 중량, 천분율 순도(‰), 매입 원가 및 딜러 매입 스프레드를 기록하세요.",
+      "editTitle": "귀금속 로트 편집",
+      "editDescription": "기록된 중량, 순도, 취득 원가 또는 딜러 스프레드를 수정합니다.",
+      "unitMassNote": "순중량은 총중량과 순도로부터 정확한 유리수로 한 번 계산됩니다."
+    },
+    "fields": {
+      "visibility": "표시 범위",
+      "metalCode": "귀금속",
+      "form": "형태",
+      "name": "로트 이름",
+      "namePlaceholder": "예: 브리타니아 1온스 금화",
+      "units": "수량",
+      "grossWeight": "개당 총중량",
+      "grossUnit": "입력 중량 단위",
+      "purityPerMille": "순도 (‰)",
+      "acquiredOn": "취득일",
+      "costAmount": "총 취득 원가",
+      "costCurrency": "취득 통화",
+      "spreadPercent": "매입 스프레드 (%)",
+      "notes": "메모 (선택)"
+    },
+    "errors": {
+      "moduleDisabled": "먼저 워크스페이스 설정에서 투자 및 순자산 모듈을 활성화하세요.",
+      "forbidden": "현재 워크스페이스 역할에는 귀금속 로트를 수정할 권한이 없습니다.",
+      "notFound": "현재 범위에서 해당 귀금속 로트를 찾을 수 없습니다.",
+      "cardSecretForbidden": "카드 비밀정보 입력은 엄격히 금지됩니다.",
+      "invalidLot": "중량, 순도(0 < ‰ ≤ 1000), 취득 원가 및 스프레드(0~100%)를 확인하세요.",
+      "generic": "귀금속 데이터를 불러오거나 업데이트하지 못했습니다. 다시 시도해 주세요."
+    },
+    "actions": {
+      "updateValuations": "평가액 업데이트",
+      "openConnections": "데이터 소스"
+    }
+  },
+  "property": {
+    "title": "부동산, 차량 및 부채",
+    "subtitle": "부동산 및 차량 시세 평가, 정확한 대출 상환 일정 및 부채 상환 계획을 관리합니다.",
+    "errorTitle": "부동산 및 부채 데이터를 불러오지 못했습니다",
+    "moduleDisabledTitle": "투자 및 순자산 모듈이 비활성화되어 있습니다",
+    "moduleDisabledDescription": "부동산, 대출 및 부채 상환 계획을 추적하려면 워크스페이스 설정에서 모듈을 활성화하세요.",
+    "openSetup": "워크스페이스 설정 열기",
+    "refresh": "새로고침",
+    "addProperty": "자산 추가",
+    "editProperty": "자산 편집",
+    "propertyDialogDesc": "취득 내역, 선택적 처분 대금 및 자산 상세 정보를 추적합니다.",
+    "addAppraisal": "평가 추가",
+    "addLoan": "대출 추가",
+    "editLoan": "대출 편집",
+    "loanDialogDesc": "정확한 유리수 상환 계산을 사용하며 금리나 방식을 변경하면 이후 회차가 재계산됩니다.",
+    "recordPayment": "상환 기록",
+    "kpiAssets": "자산 가치",
+    "kpiAssetsSub": "활성 {{active}}건 · 처분 {{disposed}}건",
+    "kpiDebt": "잔여 부채",
+    "kpiDebtSub": "활성 {{active}}건 · 완납 {{closed}}건",
+    "kpiEquity": "부동산 순자산",
+    "fxMissingNote": "기준 통화 환율이 누락된 항목 {{count}}건",
+    "assetsTitle": "부동산 및 차량",
+    "assetsDescription": "취득/처분 일자와 정기 감정·평가 이력입니다.",
+    "assetsEmptyTitle": "아직 부동산이나 차량이 없습니다",
+    "assetsEmptyDescription": "평가 내역과 연결된 부채를 기록하려면 부동산이나 차량을 추가하세요.",
+    "disposedBadge": "처분일 {{day}}",
+    "acquiredMeta": "취득일 {{day}} · 취득가 {{cost}}",
+    "proceedsMeta": "처분 대금 {{amount}}",
+    "gainLossLabel": "손익 {{amount}}",
+    "equityLabel": "순자산 {{amount}}",
+    "appraisalTimelineTitle": "평가 이력",
+    "loansTitle": "대출 및 주택담보대출",
+    "loansDescription": "실제 기장된 상환 내역은 향후 예측 상환 일정과 엄격하게 분리됩니다.",
+    "loansEmptyTitle": "아직 기록된 대출이 없습니다",
+    "loansEmptyDescription": "상환과 중도상환을 추적하려면 주택담보대출, 자동차 할부 또는 개인 대출을 추가하세요.",
+    "closedBadge": "완납됨",
+    "loanMeta": "연 {{rate}} · 월 상환액 {{payment}} · 잔여 {{remaining}}/{{term}}개월",
+    "principalMeta": "원금 {{amount}}",
+    "actualTab": "실제 ({{count}})",
+    "forecastTab": "예측 ({{months}}개월)",
+    "actualSummary": "납부 총액 {{total}} (이자 {{interest}})",
+    "forecastSummary": "예상 잔여 이자 {{interest}}",
+    "actualEmpty": "아직 기록된 실제 상환 회차가 없습니다.",
+    "forecastEmpty": "예정된 잔여 상환 회차가 없습니다.",
+    "plannerTitle": "부채 상환 플래너",
+    "plannerDescription": "완납된 대출 상환금을 자동 이월해 눈사태 방식과 눈덩이 방식을 비교합니다.",
+    "extraMonthlyLabel": "월 추가 상환 예산 ({{currency}})",
+    "simulate": "시뮬레이션",
+    "simulating": "시뮬레이션 중…",
+    "plannerEmpty": "상환 전략을 시뮬레이션하려면 잔액이 남아 있는 활성 대출을 추가하세요.",
+    "baselineCard": "최소 상환액만 납부",
+    "monthsCount": "{{months}}개월",
+    "totalInterestLabel": "이자 {{amount}}",
+    "debtFreeDateLabel": "완납 예정 {{date}}",
+    "recommendedBadge": "최저 이자",
+    "savedSummary": "이자 {{interest}} 절감 · {{months}}개월 단축",
+    "visPrivate": "개인",
+    "visShared": "공동",
+    "noneProperty": "없음",
+    "colDate": "날짜",
+    "colMethod": "방식",
+    "colValue": "가치",
+    "colNotes": "메모",
+    "colOpening": "기초 잔액",
+    "colPrincipal": "원금",
+    "colInterest": "이자",
+    "colExtra": "추가 상환",
+    "colTotal": "합계",
+    "colOutstanding": "잔액",
+    "colLoan": "대출",
+    "colBalance": "잔액",
+    "colRate": "금리",
+    "colPayoffMonth": "완납 월",
+    "colDebtFreeDate": "완납일",
+    "assetKinds": {
+      "real_estate": "부동산",
+      "vehicle": "차량"
+    },
+    "methods": {
+      "manual": "수동",
+      "appraisal": "감정 평가",
+      "market_index": "시장 지수",
+      "purchase": "취득",
+      "disposal": "처분"
+    },
+    "loanKinds": {
+      "mortgage": "주택담보대출",
+      "auto": "자동차 대출",
+      "personal": "신용/개인 대출",
+      "credit_card": "신용카드",
+      "student": "학자금 대출",
+      "other": "기타"
+    },
+    "modes": {
+      "shorten": "기간 단축",
+      "reduce": "월 상환액 감액"
+    },
+    "strategies": {
+      "avalanche": "눈사태 방식 (최고 금리 우선)",
+      "snowball": "눈덩이 방식 (최소 잔액 우선)"
+    },
+    "fields": {
+      "visibility": "표시 범위",
+      "currency": "통화",
+      "kind": "유형",
+      "name": "이름",
+      "lender": "금융기관 (선택)",
+      "acquiredOn": "취득일",
+      "acquisitionCost": "취득 원가",
+      "disposedOn": "처분일",
+      "disposalProceeds": "처분 대금",
+      "notes": "메모",
+      "prepaymentMode": "중도상환 반영 방식",
+      "principal": "원금",
+      "ratePct": "연이율 (%)",
+      "termMonths": "총 기간 (개월)",
+      "remainingMonths": "잔여 기간 (개월)",
+      "linkedProperty": "연결된 자산",
+      "startedOn": "시작일",
+      "extraPrepayment": "추가 중도상환액",
+      "extraOnly": "중도상환만 기록 (정기 결제일 외)",
+      "paymentOverride": "상환액 직접 지정 (선택)"
+    },
+    "errors": {
+      "moduleDisabled": "먼저 워크스페이스 설정에서 투자 및 순자산 모듈을 활성화하세요.",
+      "forbidden": "현재 역할에는 자산이나 대출을 수정할 권한이 없습니다.",
+      "notFound": "현재 범위에서 자산이나 대출을 찾을 수 없습니다.",
+      "cardSecretForbidden": "카드 비밀정보 입력은 엄격히 금지됩니다.",
+      "conflict": "이 작업이 현재 자산 또는 대출 상태와 충돌합니다.",
+      "invalidInput": "날짜, 금액, 금리 및 기간 항목을 확인하세요.",
+      "generic": "부동산 및 대출 데이터를 불러오거나 업데이트하지 못했습니다."
+    },
+    "plannerToggle": "시뮬레이터 열기",
+    "acquiredDayPrefix": "취득일 {{day}} · 취득가",
+    "proceedsPrefix": "매각 대금",
+    "gainLossPrefix": "손익",
+    "equityPrefix": "순자산"
+  },
+  "netWorth": {
+    "title": "순자산 이력",
+    "subtitle": "미래 데이터 참조나 지갑 소급 적용 없이 일별 다자산 순자산을 재구성합니다.",
+    "recompute": "이력 재계산",
+    "recomputing": "재계산 중…",
+    "openSetup": "워크스페이스 설정 열기",
+    "disabledTitle": "투자 및 순자산 모듈이 비활성화되어 있습니다",
+    "disabledDescription": "일별 순자산 이력을 보려면 워크스페이스 설정에서 모듈을 활성화하세요.",
+    "errorTitle": "순자산 이력을 불러오지 못했습니다",
+    "emptyTitle": "아직 순자산 이력이 없습니다",
+    "emptyDescription": "재계산을 실행해 일별 자산, 부채 및 순자산을 생성하세요.",
+    "kpi": {
+      "total": "순자산",
+      "assets": "총자산",
+      "liabilities": "총부채",
+      "status": "완전성",
+      "change": "기간 변동: {{delta}}",
+      "generation": "생성 회차 #{{gen}}",
+      "twr": "시간가중수익률 (TWR)",
+      "xirr": "금액가중수익률 (XIRR)",
+      "twrSub": "하위 기간 {{count}}개",
+      "xirrSub": "외부 현금흐름 {{flows}}건, 내부 이체 {{transfers}}건 제외",
+      "unavailable": "계산 불가",
+      "changeIncludesContributions": "기간 변동 (입출금 포함): {{delta}}"
+    },
+    "perfWarn": {
+      "EMPTY_PERIODS": "최소 2일 이상 필요",
+      "MISSING_BOUNDARY_VALUATION": "경계 평가액 누락",
+      "NON_POSITIVE_START": "기초 잔액이 0 이하",
+      "INSUFFICIENT_FLOWS": "반대 방향 현금흐름 필요",
+      "NO_SIGN_CHANGE": "현금흐름 부호 변화 없음",
+      "MULTIPLE_SIGN_CHANGES": "복수 해 존재 — 수동 분석 필요",
+      "UNRESOLVED_BRACKET": "해석 범위 초과",
+      "UNRESOLVED_CONVERGENCE": "수렴하지 않음"
+    },
+    "status": {
+      "complete": "완료",
+      "gaps": "누락 시세 {{count}}건"
+    },
+    "chart": {
+      "title": "기간별 순자산 추이",
+      "attribution": "차트 제공: TradingView",
+      "partialNotice": "일부 평가액 사용: {{instruments}}개 종목 시세 누락 ({{gaps}}건).",
+      "insufficientHistory": "추세선을 그리려면 최소 2일의 스냅샷이 필요합니다.",
+      "includesContributionsNote": "순자산 변동에는 시장 변동과 신규 입출금이 모두 포함됩니다."
+    },
+    "breakdown": {
+      "title": "자산 및 부채 구성",
+      "cash": "현금 및 예금",
+      "broker": "증권 계좌 자산",
+      "wallet": "관찰 지갑",
+      "walletUnobserved": "아직 미조회",
+      "manualCrypto": "수동 가상자산",
+      "metals": "귀금속",
+      "property": "부동산 및 차량",
+      "bonds": "채권",
+      "receivables": "개인 채권 (받을 돈)",
+      "loans": "대출",
+      "payables": "개인 채무 (줄 돈)",
+      "unvalued": "미평가",
+      "partial": "부분 평가"
+    },
+    "gaps": {
+      "title": "평가 누락 구간",
+      "description": "0으로 대체하지 않고 누락된 시장 시세 {{count}}건을 감지했습니다.",
+      "noneDescription": "선택 기간의 모든 평가 자산에 최신 시세가 있습니다.",
+      "groupedDescription": "{{instruments}}개 종목에서 총 {{count}}건의 일별 시세가 누락되었습니다.",
+      "fixInValuations": "평가액 업데이트",
+      "lastKnown": "마지막 시세: {{day}}",
+      "daysMissing": "{{count}}일 누락"
+    },
+    "table": {
+      "title": "일별 스냅샷",
+      "day": "날짜"
+    },
+    "errors": {
+      "moduleDisabled": "먼저 워크스페이스 설정에서 투자 및 순자산 모듈을 활성화하세요.",
+      "forbidden": "현재 역할에는 순자산을 재계산할 권한이 없습니다.",
+      "staleEpoch": "재계산 도중 워크스페이스 구성원 정보가 변경되었습니다. 다시 시도해 주세요.",
+      "staleRevision": "재계산 도중 원본 기록이 변경되었습니다. 다시 시도해 주세요.",
+      "generic": "순자산 이력을 불러오거나 재계산하지 못했습니다."
+    },
+    "tabs": {
+      "overview": "개요 및 차트",
+      "daily": "일별 내역",
+      "fire": "FIRE 시뮬레이터",
+      "diagnostics": "진단"
+    },
+    "ranges": {
+      "1M": "1개월",
+      "6M": "6개월",
+      "1Y": "1년",
+      "3Y": "3년",
+      "ALL": "전체"
+    }
+  },
+  "connections": {
+    "title": "연결 및 데이터 소스",
+    "subtitle": "무료 공식 시세를 한 번에 새로고침하거나 본인만의 BYOK API 키를 연결하세요 — 워크스페이스 금고에 암호화되어 보관됩니다.",
+    "byokBadge": "직접 키 연결 (BYOK)",
+    "refreshPage": "상태 새로고침",
+    "loadingTitle": "데이터 소스 불러오는 중",
+    "loadingDescription": "공식 피드와 워크스페이스 공급자 상태를 확인하는 중…",
+    "errorTitle": "데이터 소스를 불러올 수 없습니다",
+    "errorDescription": "Tresorium 연결 상태를 확인한 뒤 다시 시도하세요.",
+    "readOnlyBannerTitle": "읽기 전용 연결 상태",
+    "readOnlyBannerMember": "API 키 저장, 테스트, 삭제는 워크스페이스 소유자만 가능합니다. 무료 공식 데이터 소스는 계속 새로고침할 수 있습니다.",
+    "readOnlyBannerViewer": "뷰어 권한입니다 — 키나 새로고침 권한 없이 공급자 상태만 확인할 수 있습니다.",
+    "free": {
+      "title": "무료 공식 소스 (API 키 불필요)",
+      "description": "별도 가입 없이 모든 워크스페이스에서 바로 작동합니다.",
+      "badge": "API 키 불필요",
+      "refreshButton": "무료 시세 지금 새로고침",
+      "refreshing": "새로고침 중…",
+      "viewerDisabledHint": "시세 새로고침은 멤버 또는 소유자 권한이 필요합니다.",
+      "fxTitle": "NBP / ECB 환율",
+      "fxLatest": "최근 환율: {{date}}",
+      "fxCurrencies": "통화: {{currencies}}",
+      "fxNone": "활성 계좌에 외화가 없습니다",
+      "goldTitle": "NBP 금 시세 (PLN/g)",
+      "goldLatest": "{{price}} PLN/g ({{date}})",
+      "goldPending": "NBP에서 새로고침 준비됨",
+      "walletsTitle": "온체인 암호화폐 지갑",
+      "walletsCount": "활성 관찰 전용 주소: {{count}}",
+      "bondsTitle": "폴란드 국채",
+      "bondsCount": "로컬 계산 (EDO/COI/TOS/ROR/DOR): {{count}}",
+      "refreshedOk": "무료 소스를 새로고침했습니다 (환율: {{fxCount}}, 지갑: {{walletsCount}}).",
+      "refreshedPartial": "무료 소스를 부분 새로고침했습니다 (환율: {{fxCount}}, 지갑: {{walletsCount}}). 캐시된 값은 유지되었습니다.",
+      "cooldownError": "무료 새로고침이 잠시 제한되었습니다. {{seconds}}초 후 다시 시도하세요."
+    },
+    "byok": {
+      "sectionTitle": "선택적 개인 API 키 (BYOK)",
+      "sectionDescription": "필요한 소스만 연결하세요. 모든 키는 워크스페이스 DEK로 암호화되며 평문으로 반환되지 않습니다."
+    },
+    "status": {
+      "connected": "연결됨",
+      "envConnected": "서버 환경변수",
+      "notConfigured": "미설정",
+      "keyHint": "키: {{hint}}",
+      "tierLabel": "등급: {{tier}}",
+      "lastTestedOk": "최근 테스트: 정상 ({{date}})",
+      "lastTestedError": "최근 테스트: 실패 ({{date}})"
+    },
+    "tiers": {
+      "demo": "Demo (api.coingecko.com)",
+      "coingeckoPro": "Pro (pro-api.coingecko.com)",
+      "free": "Basic / 무료",
+      "paid": "유료",
+      "pro": "Pro"
+    },
+    "actions": {
+      "connectWithTreso": "설정 가이드 ({{minutes}}분)",
+      "rotateKey": "키 변경",
+      "saveKey": "암호화 후 저장",
+      "testKey": "연결 테스트",
+      "testing": "테스트 중…",
+      "deleteKey": "키 제거",
+      "deleting": "제거 중…",
+      "openBanks": "은행 연결 열기",
+      "openAiSettings": "AI 설정 열기",
+      "openValuations": "일괄 평가",
+      "copyCallbackUrl": "리디렉션 URL 복사",
+      "copied": "복사됨",
+      "configure": "구성",
+      "copiedNotice": "클립보드에 복사되었습니다.",
+      "copyFailedNotice": "복사하지 못했습니다 — 직접 복사해 주세요."
+    },
+    "form": {
+      "apiKeyLabel": "내 API 키",
+      "apiKeyPlaceholder": "API 키 붙여넣기…",
+      "tierSelectLabel": "API 플랜 등급",
+      "missingApiKey": "저장하기 전에 API 키를 붙여넣으세요.",
+      "envManagedNote": "이 공급자는 서버 환경변수를 사용합니다. 워크스페이스 키를 저장하면 암호화 금고에서 이를 덮어씁니다.",
+      "enableAppIdLabel": "Enable Banking Application ID",
+      "enableAppIdPlaceholder": "애플리케이션 ID 붙여넣기…",
+      "enablePrivateKeyLabel": "RSA 개인 키 (PEM)",
+      "enablePrivateKeyPlaceholder": "-----BEGIN PRIVATE KEY-----",
+      "enableRedirectLabel": "고정 콜백 URL (Redirect URL)",
+      "enableMissingFields": "Application ID와 RSA 개인 키 (PEM)를 모두 입력하세요."
+    },
+    "notices": {
+      "keySaved": "{{provider}} 키가 워크스페이스 금고에 암호화 저장되었습니다.",
+      "keyDeleted": "{{provider}} 키를 제거했습니다. 기존에 캐시된 시세는 보존됩니다.",
+      "bankConfigSaved": "Enable Banking 자격 증명이 금고에 암호화 저장되었습니다.",
+      "bankConfigDeleted": "Enable Banking 구성을 금고에서 제거했습니다.",
+      "testOk": "{{provider}} 연결됨 ({{latencyMs}} ms · {{instrument}}: {{price}} {{currency}}).",
+      "testOkUnsaved": "{{provider}} 키 확인됨 ({{latencyMs}} ms · {{instrument}}: {{price}} {{currency}}). 보관하려면 «암호화 후 저장»을 누르세요.",
+      "testRateLimited": "{{provider}} 테스트 한도에 도달했습니다. {{seconds}}초 후 다시 시도하세요."
+    },
+    "deleteDialog": {
+      "title": "{{provider}} 자격 증명을 제거할까요?",
+      "marketDescription": "키가 워크스페이스 금고에서 영구 삭제됩니다. 이 워크스페이스에 이미 캐시된 과거 시세는 유지됩니다.",
+      "bankDescription": "활성 은행 연결이나 대기 중인 인증이 없을 때만 Enable Banking 구성을 제거할 수 있습니다.",
+      "confirm": "금고에서 제거"
+    },
+    "techNote": {
+      "summary": "Tresorium이 API 키와 시세 캐시를 보호하는 방법",
+      "encryptionBody": "모든 키는 강제 RLS가 적용된 PostgreSQL에 저장되기 전에 워크스페이스 공유 DEK로 봉투 암호화(AES-256-GCM)됩니다. 평문 키는 브라우저나 로그에 반환되지 않으며, 워크스페이스 전환·로그아웃 시 미저장 입력은 즉시 삭제됩니다.",
+      "isolationBody": "BYOK 키로 가져온 시세는 워크스페이스와 범위(개인 vs 공유)별 격리 캐시에만 저장되며 다른 계정과 공유되거나 재배포 가능한 ZIP 내보내기에 포함되지 않습니다."
+    },
+    "errors": {
+      "notConfigured": "이 공급자에 저장된 API 키가 없습니다. 테스트 전에 키를 붙여넣으세요.",
+      "rateLimited": "공급자 요청 한도 또는 보호 대기 상태입니다. 잠시 후 다시 시도하세요.",
+      "invalidApiKey": "공급자가 이 API 키를 거부했습니다 (HTTP 401). 키와 선택한 플랜 등급을 확인하세요.",
+      "entitlementDenied": "이 키에는 선택한 등급 또는 시장 권한이 없습니다 (예: Basic의 비미국 거래소, 또는 Pro로 테스트한 Demo 키).",
+      "timeout": "공급자가 제한 시간 내에 응답하지 않았습니다. 잠시 후 다시 시도하세요.",
+      "providerError": "테스트 중 공급자에서 기술 오류가 발생했습니다. 나중에 다시 시도하세요.",
+      "invalidTier": "선택한 플랜 등급은 이 공급자에 맞지 않습니다.",
+      "credentialIntegrity": "저장된 금고 자격 증명의 무결성 검증에 실패했습니다. 키를 다시 저장하세요.",
+      "bankConfigInUse": "활성 은행 연결, 대기 중인 인증 또는 세션 해지 작업이 있는 동안 Enable Banking을 변경하거나 삭제할 수 없습니다.",
+      "bankConfigChanged": "작업 중 Enable Banking 구성이 변경되었습니다. 페이지를 새로고침하고 다시 시도하세요.",
+      "invalidRsaKey": "유효한 PEM 형식 RSA 개인 키(PKCS#1 또는 PKCS#8)를 입력하세요.",
+      "invalidRedirectUrl": "Redirect URL은 유효한 HTTPS 주소여야 합니다.",
+      "forbidden": "이 작업에는 워크스페이스 소유자 권한이 필요합니다.",
+      "generic": "작업에 실패했습니다. 다시 시도하세요."
+    },
+    "providers": {
+      "enable_banking": {
+        "name": "Enable Banking (PSD2)",
+        "shortDescription": "오픈 뱅킹을 통해 유럽 은행 잔액과 거래를 읽기 전용으로 직접 불러옵니다 (AIS 전용).",
+        "planLabel": "개인용 (Restricted Mode)",
+        "caveat": "PSD2 동의 기간은 은행마다 다르며 주기적 갱신이 필요합니다. Restricted Mode는 본인 개인 계좌를 읽기 전용으로만 연결합니다.",
+        "signupLabel": "Enable Banking 패널 열기"
+      },
+      "coingecko": {
+        "name": "CoinGecko",
+        "shortDescription": "관찰 전용 지갑과 수동 암호화폐 보유분의 자동 시세 조회.",
+        "planLabel": "Demo 또는 Pro 플랜",
+        "caveat": "키에 맞는 등급을 선택하세요: Demo (api.coingecko.com) 또는 유료 Pro (pro-api.coingecko.com). 온체인 잔액은 키 없이도 새로고침됩니다.",
+        "signupLabel": "CoinGecko 개발자 대시보드 열기"
+      },
+      "twelvedata": {
+        "name": "Twelve Data",
+        "shortDescription": "증권사 포트폴리오용 주식·ETF 자동 시세 조회.",
+        "planLabel": "Basic (미국) 또는 유료 플랜",
+        "caveat": "무료 Basic은 일일 한도와 함께 주로 미국 거래소를 지원합니다. 유럽 ETF와 바르샤바(XETR/XWAR)는 유료 플랜이나 일괄 수동 평가가 필요합니다.",
+        "signupLabel": "Twelve Data 가입하기"
+      },
+      "metalpriceapi": {
+        "name": "MetalpriceAPI",
+        "shortDescription": "은(XAG), 백금(XPT), 팔라듐(XPD) 및 트로이 온스 금의 글로벌 현물 시세.",
+        "planLabel": "무료 한도 또는 유료 플랜",
+        "caveat": "공식 NBP 금 시세(PLN/g)는 이미 API 키 없이 작동합니다. MetalpriceAPI는 은·백금·팔라듐 또는 USD/EUR 온스 시세가 필요할 때 선택하세요.",
+        "signupLabel": "MetalpriceAPI 가입하기"
+      },
+      "ai_byok": {
+        "name": "AI 어시스턴트 & Treso (모드 B)",
+        "shortDescription": "본인 키(Claude, OpenAI, Gemini, OpenRouter) 또는 로컬 Ollama로 선택적 Treso 채팅, 영수증 OCR, 카테고리 제안을 사용합니다.",
+        "planLabel": "본인 API 키 또는 로컬 Ollama",
+        "caveat": "AI는 기본 비활성화입니다. 기능마다 별도 동의가 필요하며 대화는 브라우저 메모리에서만 유지됩니다.",
+        "signupLabel": "AI 공급자 콘솔 열기",
+        "activeStatus": "활성 (BYOK)",
+        "localStatus": "로컬 (Ollama)",
+        "disabledStatus": "꺼짐",
+        "unknownStatus": "AI 상태 확인 불가"
+      }
+    },
+    "guide": {
+      "subtitle": "단계별 안내 · AI 미사용 (AI 전송 데이터 없음)",
+      "backToTreso": "Treso로 돌아가기",
+      "estimatedTime": "약 {{minutes}}분",
+      "stepsHeading": "3단계 설정",
+      "copyCallbackHeading": "고정 Redirect URL",
+      "copyCallbackHint": "이 URL을 복사하여 Enable Banking Control Panel의 허용된 리디렉션 URL에 추가하세요.",
+      "caveatHeading": "알아둘 사항",
+      "focusFormButton": "키 입력 양식으로 이동",
+      "openAiSettingsButton": "AI 설정 열기",
+      "statusTesting": "공급자 연결 테스트 중…",
+      "statusOk": "완료! 공급자 키가 정상 응답했습니다.",
+      "statusError": "테스트에서 오류가 발생했습니다 — 카드 메시지나 선택한 플랜 등급을 확인하세요.",
+      "zeroAiNotice": "이 가이드는 100% 로컬에서 실행됩니다. 키나 금융 데이터는 AI 채팅으로 전송되지 않습니다.",
+      "enable_banking": {
+        "step1": {
+          "title": "Enable Banking Control Panel 로그인",
+          "body": "본인 은행 계좌 연결을 위해 Restricted Mode로 개인 앱을 생성하세요."
+        },
+        "step2": {
+          "title": "Redirect URL 등록 및 RSA 키 다운로드",
+          "body": "위에서 복사한 콜백 URL을 앱 설정에 붙여넣고 RSA 개인 키(PEM) 파일을 생성·다운로드하세요."
+        },
+        "step3": {
+          "title": "Application ID와 PEM 키를 금고에 저장",
+          "body": "두 항목을 Tresorium에 붙여넣고 저장한 뒤 «은행 연결» 화면에서 은행을 연결하세요."
+        }
+      },
+      "coingecko": {
+        "step1": {
+          "title": "CoinGecko Developer Dashboard 열기",
+          "body": "CoinGecko에 로그인해 Demo API(무료 가입) 또는 유료 Pro 플랜을 선택하세요."
+        },
+        "step2": {
+          "title": "새 API 키 생성",
+          "body": "API Keys 탭에서 새 키를 만들고 생성된 토큰을 복사하세요."
+        },
+        "step3": {
+          "title": "Demo 또는 Pro 선택 후 테스트",
+          "body": "Tresorium에 키를 붙여넣고 플랜에 맞는 Demo/Pro 등급을 고른 뒤 테스트하고 금고에 저장하세요."
+        }
+      },
+      "twelvedata": {
+        "step1": {
+          "title": "Twelve Data 계정 만들기",
+          "body": "Twelve Data에 가입하세요 — Basic 플랜은 주로 미국 거래소용 무료 일일 한도를 제공합니다."
+        },
+        "step2": {
+          "title": "API Keys에서 키 복사",
+          "body": "계정 대시보드를 열고 API Keys 섹션에서 기본 키를 복사하세요."
+        },
+        "step3": {
+          "title": "연결 테스트 후 금고에 저장",
+          "body": "Twelve Data 카드에 키를 붙여넣고 등급(Basic / 유료 / Pro)을 선택한 뒤 테스트하고 저장하세요."
+        }
+      },
+      "metalpriceapi": {
+        "step1": {
+          "title": "MetalpriceAPI 계정 만들기",
+          "body": "은·백금·팔라듐 또는 USD/EUR 트로이 온스 금의 자동 시세를 원하시면 가입하세요."
+        },
+        "step2": {
+          "title": "대시보드에서 API 키 복사",
+          "body": "로그인 후 MetalpriceAPI 메인 대시보드에서 API 키를 찾아 복사하세요."
+        },
+        "step3": {
+          "title": "Tresorium에 붙여넣고 테스트 및 저장",
+          "body": "MetalpriceAPI 카드에 키를 붙여넣고 연결 테스트 후 워크스페이스 금고에 저장하세요."
+        }
+      },
+      "ai_byok": {
+        "step1": {
+          "title": "AI 공급자 또는 로컬 Ollama 선택",
+          "body": "원하는 공급자(Anthropic Claude, OpenAI, Google AI Studio, OpenRouter)에서 API 키를 발급하거나 로컬 Ollama를 구성하세요."
+        },
+        "step2": {
+          "title": "«AI 및 동의» 화면에서 키 저장",
+          "body": "AI 설정을 열고 공급자를 선택한 뒤 키를 금고에 안전하게 저장하세요."
+        },
+        "step3": {
+          "title": "원하는 동의 항목만 활성화",
+          "body": "Treso 채팅, 영수증 OCR, 카테고리 제안을 개별 선택할 수 있으며 클릭 한 번으로 AI 미사용로 되돌릴 수 있습니다."
+        }
+      }
+    }
+  },
+  "valuations": {
+    "title": "일괄 평가",
+    "subtitle": "API 키 없이 주식, ETF, 암호화폐, 귀금속 가격을 한 번에 업데이트하세요. 개인 보유와 공유 보유는 엄격히 분리됩니다.",
+    "readOnlyBadge": "읽기 전용",
+    "readOnlyTitle": "뷰어 모드 — 평가액 읽기 전용",
+    "readOnlyDescription": "활성 보유 자산과 최신 캐시 가격을 볼 수 있지만, 저장이나 새로고침은 멤버 또는 소유자 권한이 필요합니다.",
+    "loadingTitle": "평가액 불러오는 중",
+    "loadingDescription": "활성 보유 자산, 범위별 최신 가격 및 공식 피드 상태를 불러오는 중…",
+    "errorTitle": "평가액을 불러올 수 없습니다",
+    "errorDescription": "Tresorium 연결을 확인하고 다시 시도하세요.",
+    "valuationDayLabel": "평가 기준일",
+    "currencyVsBase": "상장 통화 {{listing}} (기준: {{base}})",
+    "missingMicHint": "거래소 MIC 누락 — 가격 입력 전에 투자 화면에서 종목 MIC를 지정하세요.",
+    "fixMicAction": "투자에서 편집",
+    "staleDays": "{{days}}일 경과",
+    "staleNever": "가격 없음",
+    "inputLabel": "{{name}} 새 가격 ({{currency}}, {{unit}})",
+    "outlierConfirmLabel": "최근 시세 대비 {{percent}} 차이 — 의도된 값임을 확인합니다",
+    "autoAvailableBadge": "자동 새로고침 가능",
+    "manualOnlyBadge": "수동 입력",
+    "actions": {
+      "refreshFree": "무료 소스 새로고침",
+      "refreshByok": "내 API 키로 새로고침",
+      "refreshingByok": "BYOK 새로고침 중…",
+      "importCsv": "CSV 시세 가져오기",
+      "openConnections": "연결 및 키",
+      "clearDrafts": "입력 초기화",
+      "saveBatch": "모든 평가액 저장"
+    },
+    "summary": {
+      "holdingsCount": "보유 {{count}}건",
+      "staleCount": "업데이트 필요 {{count}}건",
+      "skippedCount": "미매핑 {{count}}건 제외",
+      "pendingEdits": "편집 {{count}}건"
+    },
+    "filters": {
+      "label": "자산군 필터",
+      "all": "전체",
+      "equity": "주식 및 ETF",
+      "crypto": "암호화폐",
+      "metal": "귀금속",
+      "emptyFiltered": "활성 필터와 일치하는 보유 자산이 없습니다.",
+      "clearFilter": "필터 초기화"
+    },
+    "list": {
+      "title": "평가 대상 활성 보유 자산",
+      "description": "변경 없는 행은 비워 두세요. 수동 가격은 선택한 날짜의 자동 시세보다 우선 적용되며 순자산 이력을 즉시 재계산합니다."
+    },
+    "columns": {
+      "asset": "자산 및 범위",
+      "holding": "보유 수량",
+      "lastPrice": "최근 가격",
+      "newPrice": "새 가격",
+      "status": "소스 모드"
+    },
+    "units": {
+      "perUnit": "단위 / 주당",
+      "troyOz": "트로이 온스당 (t oz)",
+      "nbpGram": "PLN / g (NBP 고시)"
+    },
+    "saveBar": {
+      "idleHint": "위에서 하나 이상의 새 가격을 입력하면 일괄 저장할 수 있습니다.",
+      "readySummary": "{{day}} 기준 {{count}}건의 평가액을 저장할 준비가 되었습니다."
+    },
+    "empty": {
+      "title": "평가 대상 보유 자산이 없습니다",
+      "description": "주식, ETF, 암호화폐 또는 실물 귀금속을 추가하면 API 키 없이 여기서 몇 초 만에 모든 가격을 업데이트할 수 있습니다.",
+      "openInvestments": "투자 열기"
+    },
+    "sources": {
+      "none": "시세 없음",
+      "manualEntry": "수동 입력",
+      "manualCsv": "CSV 시세",
+      "nbpGold": "NBP 금",
+      "twelvedata": "Twelve Data",
+      "coingecko": "CoinGecko",
+      "metalpriceapi": "MetalpriceAPI",
+      "marketFeed": "시장 피드"
+    },
+    "byokStatus": {
+      "refreshed": "새로고침됨",
+      "skippedNoKey": "키 없음",
+      "entitlementLimited": "API 플랜 범위 외 — 수동 입력",
+      "rateLimited": "한도 도달",
+      "missingMic": "MIC 누락",
+      "deadlineExceeded": "시간 초과",
+      "failed": "새로고침 실패"
+    },
+    "notices": {
+      "batchSaved": "{{day}} 기준 {{saved}}건 저장됨 (변경 없음: {{unchanged}}). 순자산 이력이 재계산되었습니다.",
+      "byokRefreshedOk": "BYOK 키로 {{refreshed}}건의 보유 자산을 새로고침했습니다.",
+      "byokRefreshedPartial": "{{refreshed}}건 새로고침됨 (플랜 외: {{limited}}, 실패/제한: {{failed}}). 나머지 행은 수동으로 입력할 수 있습니다.",
+      "byokCooldownError": "BYOK 새로고침이 잠시 제한되었습니다. {{seconds}}초 후 다시 시도하세요.",
+      "csvImported": "CSV 시세 {{imported}}건을 가져왔습니다 (변경 없음: {{unchanged}})."
+    },
+    "csvDialog": {
+      "title": "CSV 시세 가져오기",
+      "description": "종가 행(day, instrument, currency, price, basis)을 워크스페이스의 격리된 시세 저장소에 붙여넣으세요.",
+      "visibilityLabel": "대상 범위",
+      "csvLabel": "CSV 내용",
+      "fillSample": "샘플 채우기",
+      "placeholder": "day,instrument,currency,price,basis",
+      "emptyError": "가져오기 전에 최소 한 줄의 CSV 시세를 붙여넣으세요.",
+      "submit": "시세 가져오기"
+    },
+    "errors": {
+      "invalidDate": "유효한 평가 기준일을 선택하세요.",
+      "futureDate": "평가 기준일은 미래 날짜일 수 없습니다.",
+      "invalidDecimal": "유효한 소수 숫자를 입력하세요 (예: 412.50 또는 412,50).",
+      "nonPositive": "가격은 0보다 커야 합니다.",
+      "invalidRows": "저장하기 전에 잘못된 가격 입력을 수정하세요.",
+      "duplicateEntries": "동일한 범위, 종목, MIC 및 통화에 중복 항목이 있습니다.",
+      "confirmOutliersFirst": "저장하기 전에 50% 이상 변동된 모든 가격 확인란을 체크하세요.",
+      "noEntries": "저장하기 전에 최소 하나의 가격을 입력하세요.",
+      "invalidBatchSize": "한 번에 최대 200건의 평가액을 저장할 수 있습니다.",
+      "instrumentNotHeld": "요청한 종목 중 일부가 표시 범위 내 활성 보유 자산이 아닙니다.",
+      "missingMic": "이 주식/ETF를 저장하거나 새로고침하기 전에 유효한 거래소 MIC를 지정하세요.",
+      "invalidCurrency": "통화가 종목의 상장 통화와 일치하지 않습니다.",
+      "moduleDisabled": "CSV 시세를 가져오려면 설정에서 투자 및 순자산 모듈을 활성화하세요.",
+      "forbidden": "현재 역할에서는 평가액을 저장하거나 새로고침할 수 없습니다.",
+      "rateLimited": "새로고침 요청이 너무 많습니다. 잠시 후 다시 시도하세요.",
+      "writerUnavailable": "공개 시세 저장 서비스를 일시적으로 사용할 수 없습니다.",
+      "generic": "평가 요청을 완료하지 못했습니다. 다시 시도하세요."
+    },
+    "inputLabelWithScope": "Price for {{name}} ({{scope}}, {{currency}} / {{unit}})"
+  }
+}

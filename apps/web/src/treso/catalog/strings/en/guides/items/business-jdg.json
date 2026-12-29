@@ -1,0 +1,60 @@
+{
+  "title": "Sole Proprietorship (JDG): ZUS, PIT, VAT & Costs",
+  "badge": "Dedicated business workspace",
+  "summary": "Keep a clear boundary between total business cash and truly available funds after setting aside monthly ZUS, PIT, and VAT reserves.",
+  "steps": {
+    "workspace_month": {
+      "title": "Confirm you are in a Business workspace",
+      "body": "Business tools run strictly inside a dedicated Business workspace so invoices and tax reserves stay separate from household budgets."
+    },
+    "profile_or_manual": {
+      "title": "Configure your tax profile or manual reserves",
+      "body": "Set your taxation form, VAT status, and social contribution defaults in Profile — or enter monthly reserve targets manually."
+    },
+    "invoices_costs": {
+      "title": "Record sales invoices and confirm purchase costs",
+      "body": "Attach purchase invoices in the Costs tab and mark them confirmed — unconfirmed drafts are surfaced separately."
+    },
+    "check_reserves": {
+      "title": "Review free cash after tax reserves",
+      "body": "The Reserves view subtracts pending ZUS, PIT, and VAT obligations from business cash so you see what is safely available."
+    },
+    "record_payment": {
+      "title": "Mark tax payments paid and export for your accountant",
+      "body": "Once transfers are sent, mark reserves paid and generate the monthly bundle in the Accountant tab."
+    }
+  },
+  "copyBoxes": {
+    "jdg_checklist": {
+      "label": "Monthly business rhythm",
+      "content": "1. Record all monthly revenue and purchase invoices\n2. Confirm invoices in the Costs tab\n3. Verify ZUS / PIT / VAT reserves and free cash\n4. Mark paid statutory transfers\n5. Export the Accountant pack"
+    }
+  },
+  "conditionalWarnings": {
+    "workspace_required": {
+      "title": "Dedicated Business workspace required",
+      "body": "You are currently in a personal or household workspace. Switch to or create a Business workspace to use sole-proprietorship tools."
+    },
+    "unpaid_reserves": {
+      "title": "You have unpaid ZUS / PIT / VAT reserves",
+      "body": "Keep reserved tax funds ring-fenced before transferring surplus profit to your personal account."
+    },
+    "unconfirmed_invoices": {
+      "title": "Some invoices await confirmation",
+      "body": "Confirm pending purchase invoices in the Costs tab before generating the monthly accountant bundle."
+    }
+  },
+  "caveat": "Reserve estimates help protect cashflow — official filings should always be confirmed by your accountant.",
+  "primaryCtaLabel": "Jump to business reserves",
+  "keywords": [
+    "business",
+    "jdg",
+    "zus",
+    "pit",
+    "vat",
+    "reserves",
+    "costs",
+    "invoices",
+    "cashflow"
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "capture": {
+    "title": "Captura por câmera e envio seguro de documentos",
+    "subtitle": "Fotografe um recibo ou envie JPEG, PNG, WebP ou PDF (máx. 20 MiB). Imagens são orientadas automaticamente e recodificadas para WebP sem EXIF, GPS nem metadados da câmera.",
+    "badgeExifStrip": "EXIF e GPS removidos",
+    "badgeMaxSize": "Máx. 20 MiB · 30 MP",
+    "disabledTitle": "Módulo Recibos e faturas desativado",
+    "disabledDescription": "Ative o módulo Recibos e faturas em Configuração do espaço para capturar ou enviar recibos e faturas.",
+    "enableModuleAction": "Abrir configuração do espaço",
+    "privacyWarning": {
+      "title": "Revise dados sensíveis antes do envio (sem OCR ou IA automáticos)",
+      "body": "Sem OCR, o Tresorium não garante detectar números de cartão (PAN), CVV/CVC ou outros textos sensíveis em pixels de imagem ou PDFs digitalizados. Tarje áreas sensíveis abaixo ou descarte o arquivo antes de enviar.",
+      "noAutoAi": "A IA nunca é ativada automaticamente para ler ou inspecionar documentos sem seu consentimento explícito."
+    },
+    "stage": {
+      "title": "Capturar ou escolher arquivo",
+      "description": "JPEG, PNG, WebP de quadro único ou anexo PDF não confiável. SVG, WebP/APNG animados e extensões falsificadas são bloqueados.",
+      "emptyTitle": "Nenhum arquivo selecionado",
+      "emptyHint": "Use a câmera traseira ou escolha um arquivo JPEG, PNG, WebP ou PDF de até 20 MiB. Desenhe tarjas pretas sobre áreas sensíveis em imagens antes de enviar.",
+      "ephemeralMemoryNote": "As prévias ficam estritamente em memória RAM efêmera e são apagadas imediatamente ao descartar, enviar, fechar, trocar de espaço, sair ou ficar offline."
+    },
+    "actions": {
+      "takePhoto": "Tirar foto",
+      "chooseFile": "Escolher arquivo",
+      "discard": "Descartar arquivo",
+      "verifyAndUpload": "Sanitizar e verificar arquivo",
+      "verifying": "Sanitizando…",
+      "verifyAndUploadPrivate": "Enviar como Privado",
+      "verifyAndUploadShared": "Enviar como Compartilhado"
+    },
+    "redaction": {
+      "hint": "Arraste sobre a imagem abaixo para cobrir permanentemente números de cartão, endereços ou dados pessoais com tarjas pretas antes do envio.",
+      "canvasAria": "Tela de tarjamento de imagem antes do envio",
+      "countBadge": "{{count}} tarja(s)",
+      "undo": "Desfazer",
+      "clear": "Limpar"
+    },
+    "pdf": {
+      "untrustedNotice": "Anexo não confiável somente para download: o Tresorium nunca renderiza PDFs na página, nunca executa scripts em PDF e nunca analisa PDFs como extratos bancários. Descarte o arquivo se ele contiver números sensíveis de cartão."
+    },
+    "metadata": {
+      "title": "Detalhes do documento",
+      "description": "Escolha o tipo de documento e metadados opcionais da fatura ou conta. Segredos de cartão são estritamente bloqueados.",
+      "docTypeLabel": "Tipo de documento",
+      "scopeLabel": "Escopo",
+      "notesLabel": "Observações (opcional)",
+      "notesPlaceholder": "Descrição curta (nunca informe número completo do cartão ou CVV)"
+    },
+    "docTypes": {
+      "receipt": "Recibo (domicílio)",
+      "invoice": "Fatura (B2B / VAT)",
+      "bill": "Conta / Serviço"
+    },
+    "scopes": {
+      "shared": "Compartilhado (domicílio)",
+      "private": "Privado (meu)",
+      "privateHint": "Visível apenas para você",
+      "sharedHint": "Visível para a família"
+    },
+    "b2b": {
+      "heading": "Campos B2B / VAT opcionais",
+      "hint": "Armazenados em colunas opcionais; mantidos vazios para recibos domésticos.",
+      "taxIdLabel": "ID fiscal da contraparte (NIP / VAT)",
+      "taxIdPlaceholder": "ex.: PL5261040828",
+      "netLabel": "Valor líquido ({{currency}})",
+      "vatLabel": "Valor do VAT ({{currency}})",
+      "vatRateLabel": "Alíquota de VAT (%)"
+    },
+    "result": {
+      "title": "Documento sanitizado e verificado",
+      "mime": "MIME de saída",
+      "size": "Tamanho sanitizado",
+      "dimensions": "Dimensões orientadas",
+      "exif": "Metadados",
+      "exifStrippedYes": "EXIF / GPS / ICC removidos",
+      "pdfUntrusted": "PDF não confiável (somente download)",
+      "sha256": "SHA-256",
+      "memoryCleared": "A prévia original e o buffer do arquivo foram apagados da memória do navegador.",
+      "openDetails": "Abrir detalhes do recibo"
+    },
+    "errors": {
+      "noFile": "Selecione ou capture um arquivo primeiro.",
+      "empty": "O arquivo selecionado está vazio.",
+      "tooLarge": "O arquivo excede o limite máximo de 20 MiB.",
+      "unsupportedType": "Tipo de arquivo sem suporte. Apenas JPEG, PNG, WebP de quadro único e PDF são permitidos (SVG e GIF são bloqueados).",
+      "spoofedType": "A extensão ou o tipo MIME não corresponde à assinatura binária real do arquivo.",
+      "animatedNotAllowed": "Imagens PNG animadas (APNG) e WebP animadas não são permitidas. Envie uma imagem de quadro único.",
+      "pixelLimitExceeded": "A imagem excede o limite de segurança de 30 megapixels (30 MP).",
+      "decodeTimeout": "A decodificação da imagem excedeu o tempo limite de segurança.",
+      "decodeFailed": "Não foi possível decodificar a imagem com segurança; ela pode estar corrompida.",
+      "invalidPdf": "O arquivo PDF parece malformado ou truncado.",
+      "cardSecretForbidden": "Números completos de cartão (PAN), CVV/CVC e PIN são estritamente proibidos em nomes de arquivo, IDs fiscais e observações.",
+      "invalidB2bAmount": "Informe um valor monetário válido compatível com a precisão da moeda.",
+      "invalidVatRate": "Informe uma alíquota de VAT válida entre 0 e 100% (até 2 casas decimais).",
+      "moduleDisabled": "Ative primeiro o módulo Recibos e faturas em Configuração do espaço.",
+      "forbidden": "Seu papel ou token não tem permissão para enviar recibos (requer write:receipts).",
+      "generic": "A verificação do documento falhou. Tente novamente."
+    },
+    "privacyShortNote": "Processado localmente no seu servidor; metadados EXIF/GPS são removidos."
+  },
+  "receipt": {
+    "untitled": "Documento sem título",
+    "subtitle": "Vincule este recibo ou fatura a transações lançadas, edite alocações N:M e divida itens categorizados sem debitar novamente os saldos das contas.",
+    "backToCapture": "Voltar para captura",
+    "readOnlyBadge": "Somente leitura",
+    "moduleDisabledReadonly": "O módulo Recibos e faturas está desativado no momento. Você pode inspecionar e baixar documentos existentes, mas a edição está bloqueada.",
+    "errorTitle": "Não foi possível carregar o documento",
+    "errorDescription": "Este documento pode ter sido excluído ou pertence a um escopo ao qual você não tem acesso.",
+    "actions": {
+      "download": "Baixar arquivo verificado",
+      "downloading": "Verificando e baixando…",
+      "saveMetadata": "Salvar metadados",
+      "runAiOcr": "Gerar rascunho OCR com IA",
+      "runningAiOcr": "Criando rascunho de IA…",
+      "viewSuggestions": "Sugestões de IA",
+      "openAiSettings": "Abrir IA e consentimento"
+    },
+    "metadata": {
+      "title": "Metadados e garantias",
+      "description": "Edite estabelecimento, data, total, garantias e observações. O índice de busca textual é atualizado imediatamente ao salvar.",
+      "vendorLabel": "Estabelecimento / Fornecedor",
+      "vendorPlaceholder": "ex.: Supermercado, Loja de Eletrônicos",
+      "dateLabel": "Data do documento",
+      "totalLabel": "Total do documento",
+      "currencyLabel": "Moeda",
+      "warrantyHeading": "Datas de garantia comercial e legal",
+      "warrantyUntilLabel": "Garantia do fabricante até",
+      "statutoryWarrantyLabel": "Garantia legal até"
+    },
+    "matching": {
+      "title": "Correspondência e vínculos de transações",
+      "description": "Os candidatos combinam valor e moeda exatos ordenados por proximidade de data. Nada é vinculado até você confirmar explicitamente.",
+      "suggestionsHeading": "Candidatos ranqueados",
+      "noAutoLinkBadge": "Zero vínculo automático",
+      "noCandidates": "Nenhuma transação lançada compatível encontrada em ±7 dias para este valor e moeda.",
+      "unnamedTx": "Transação sem título",
+      "sameDay": "Mesmo dia",
+      "dayDistance": "±{{days}}d",
+      "remainingHint": "Não alocado: {{amount}}",
+      "confirmLink": "Confirmar vínculo",
+      "linkedBadge": "Vinculado",
+      "createNewTx": "Nova transação"
+    },
+    "createTx": {
+      "title": "Criar e vincular nova transação de despesa",
+      "expenseAmountLabel": "Valor da despesa",
+      "submit": "Lançar e vincular transação"
+    },
+    "links": {
+      "heading": "Transações vinculadas (alocação N:M)",
+      "allocatedTotal": "Alocado: {{amount}}",
+      "empty": "Nenhuma transação vinculada ainda. Confirme uma sugestão ranqueada, escolha uma transação existente ou crie uma nova.",
+      "allocatedLabel": "Valor alocado",
+      "remove": "Remover vínculo",
+      "addExistingLabel": "Selecionar transação do mesmo escopo",
+      "addExistingPlaceholder": "Selecione a transação para vincular…",
+      "addButton": "Adicionar vínculo",
+      "saveAtomic": "Salvar vínculos atomicamente",
+      "noRedebitNote": "Editar ou substituir vínculos ocorre em uma única transação atômica no banco e nunca altera os saldos das contas."
+    },
+    "items": {
+      "title": "Itens manuais do recibo e rateios",
+      "description": "Informe itens, descontos e categorias manualmente. A soma líquida total é validada rigorosamente antes de aplicar rateios à transação vinculada.",
+      "netSumBadge": "Líquido dos itens: {{amount}}",
+      "balancedBadge": "Soma exata",
+      "mismatchBadge": "Diferença: {{delta}}",
+      "empty": "Nenhum item ainda. Adicione itens abaixo para acompanhar compras detalhadas, descontos e rateios por categoria.",
+      "colLabel": "Item",
+      "labelPlaceholder": "ex.: Pão integral",
+      "colQty": "Qtd.",
+      "colGross": "Bruto",
+      "colDiscount": "Desconto",
+      "notesPlaceholder": "Nota opcional do item",
+      "removeRow": "Remover item",
+      "addRow": "Adicionar item",
+      "saveItems": "Salvar itens",
+      "applySplits": "Aplicar itens ao rateio da transação",
+      "splitInvariantNote": "Aplicar itens do recibo atualiza os rateios por categoria via M1-11 split() sem debitar novamente nem alterar saldos das contas.",
+      "moreFields": "Desconto / ativo / notas",
+      "hideMoreFields": "Ocultar campos extras"
+    },
+    "toasts": {
+      "metadataSaved": "Metadados do documento e índice de busca salvos.",
+      "linksSaved": "Vínculos de transações atualizados atomicamente.",
+      "transactionCreated": "Nova transação lançada e vinculada.",
+      "itemsSaved": "Itens do recibo salvos.",
+      "splitsApplied": "{{count}} linha(s) de rateio aplicada(s) à transação vinculada.",
+      "aiDraftCreated": "Rascunho OCR de IA criado — revise e aprove em Sugestões de IA antes que qualquer alteração seja salva."
+    },
+    "errors": {
+      "itemsSumMismatch": "A soma dos itens do recibo não corresponde ao total do documento ou da transação vinculada (422).",
+      "itemsEmpty": "Adicione pelo menos um item antes de aplicar rateios.",
+      "notLinked": "Vincule este documento a uma transação lançada antes de aplicar rateios.",
+      "multipleLinks": "O documento está vinculado a várias transações; use um vínculo total 1:1 antes de aplicar rateios de itens.",
+      "categoryRequired": "Atribua uma categoria a cada item do recibo antes de aplicar rateios.",
+      "exceedsTransaction": "Os vínculos alocados excederiam o valor total da transação.",
+      "exceedsDocument": "Os vínculos alocados excederiam o valor total do documento.",
+      "scopeMismatch": "Documento, conta, categoria e transação devem pertencer exatamente ao mesmo escopo.",
+      "currencyMismatch": "A moeda do documento deve coincidir com a moeda da transação ou conta vinculada.",
+      "transferForbidden": "Transações de transferência interna não podem ser vinculadas a recibos ou faturas.",
+      "cardSecretForbidden": "Números completos de cartão (PAN), CVV/CVC e PIN são estritamente proibidos.",
+      "moduleDisabled": "Ative o módulo Recibos e faturas em Configuração do espaço para fazer alterações.",
+      "accountRequired": "Selecione uma conta ativa no escopo deste documento.",
+      "itemLabelRequired": "Todo item do recibo precisa ter um nome não vazio.",
+      "invalidAmount": "Informe um valor decimal válido compatível com a precisão da moeda.",
+      "downloadFailed": "Não foi possível verificar e baixar o documento criptografado.",
+      "forbidden": "Seu papel no espaço não permite modificar recibos.",
+      "aiConsentRequired": "O OCR de recibos por IA está desativado. Ative primeiro o consentimento de OCR e um provedor em IA e consentimento.",
+      "aiLocalUnavailable": "O motor local de IA do operador está indisponível ou incompatível com o OCR estrito de Responses.",
+      "aiExtractionInvalid": "A resposta da IA falhou na validação estrita de esquema ou segurança. Nenhuma alteração foi salva.",
+      "itemInBasketError": "Este item do recibo é usado na sua cesta de inflação pessoal. Remova-o da cesta antes de excluir a linha.",
+      "resourceInUse": "Este item do recibo está em uso no momento e não pode ser removido.",
+      "generic": "A operação falhou. Verifique os dados informados e tente novamente."
+    },
+    "unsavedBadge": "Alterações não salvas",
+    "backToArchive": "Voltar ao Arquivo",
+    "tabs": {
+      "summary": "Resumo e vínculos",
+      "items": "Itens ({{count}})",
+      "metadata": "Metadados e garantia"
+    },
+    "summaryKpi": {
+      "total": "Total do documento",
+      "date": "Data de emissão",
+      "links": "Transações vinculadas",
+      "items": "Itens",
+      "unset": "Não definido",
+      "itemsSum": "Soma dos itens:"
+    },
+    "dirtyNavDialog": {
+      "title": "Descartar alterações não salvas?",
+      "description": "Você tem alterações não salvas neste documento. Se sair agora, as edições não salvas serão perdidas.",
+      "stay": "Permanecer na página",
+      "discard": "Descartar e sair"
+    }
+  },
+  "archive": {
+    "title": "Arquivo de documentos e garantias",
+    "subtitle": "Busca textual completa em fornecedores visíveis, itens de recibos, observações e IDs fiscais. Documentos privados e contagens nunca são expostos a outros membros.",
+    "readOnlyBadge": "Somente leitura",
+    "moduleDisabledReadonly": "O módulo Recibos e faturas está desativado no momento. Você ainda pode pesquisar, inspecionar e baixar documentos existentes, enquanto as ações de alertas ficam bloqueadas.",
+    "enableModuleAction": "Abrir configuração do espaço",
+    "errorTitle": "Não foi possível carregar o arquivo de documentos",
+    "errorDescription": "O servidor não retornou os resultados do arquivo. Tente novamente.",
+    "actions": {
+      "captureNew": "Capturar ou enviar",
+      "openDocument": "Abrir detalhes",
+      "download": "Baixar"
+    },
+    "alerts": {
+      "title": "Lembretes de garantia comercial e legal",
+      "description": "Lembretes automáticos de 30 e 7 dias para datas de garantia do fabricante e garantia legal. Cada link abre a visualização autorizada do documento.",
+      "checkNow": "Verificar alertas de garantia",
+      "showAcknowledged": "Mostrar confirmados",
+      "hideAcknowledged": "Ocultar confirmados",
+      "loading": "Carregando alertas de garantia…",
+      "empty": "Nenhum lembrete ativo de garantia de 30 ou 7 dias nesta visão.",
+      "windowBadge": "Janela {{days}}d",
+      "acknowledgedBadge": "Confirmado",
+      "acknowledge": "Confirmar leitura",
+      "acknowledgedToast": "Lembrete de garantia confirmado.",
+      "evaluatedToast": "Lembretes de garantia atualizados ({{count}} novo(s)).",
+      "compactEmptyTitle": "Nenhum alerta de garantia próximo",
+      "expandToggle": "Mostrar detalhes",
+      "collapseToggle": "Ocultar"
+    },
+    "warranty": {
+      "kind": {
+        "warranty": "Garantia",
+        "statutory": "Garantia legal"
+      },
+      "today": "Vence hoje",
+      "inDays": "Em {{count}}d",
+      "expiredDaysAgo": "Venceu há {{count}}d",
+      "warrantyDateBadge": "Garantia {{date}} ({{remaining}})",
+      "statutoryDateBadge": "Legal {{date}} ({{remaining}})"
+    },
+    "search": {
+      "title": "Pesquisar arquivo",
+      "description": "Pesquise nomes de fornecedores, itens manuais de recibos, observações, nomes de arquivos e IDs fiscais estritamente dentro da sua visão ativa.",
+      "label": "Pesquisar documentos",
+      "placeholder": "Buscar fornecedor, item, nota ou ID fiscal…",
+      "submit": "Buscar",
+      "clear": "Limpar"
+    },
+    "filters": {
+      "docTypeLabel": "Tipo de documento",
+      "docTypeAll": "Todos os tipos",
+      "warrantyLabel": "Status da garantia",
+      "warrantyAll": "Todos os status",
+      "warrantyActive": "Ativa ({{count}})",
+      "warrantyExpiring30": "Vence em 30d ({{count}})",
+      "warrantyExpiring7": "Vence em 7d ({{count}})",
+      "warrantyExpired": "Vencida ({{count}})",
+      "fromLabel": "Data do documento de",
+      "toLabel": "Data do documento até",
+      "reset": "Limpar filtros"
+    },
+    "results": {
+      "heading": "Documentos ({{count}})",
+      "queryActive": "Correspondendo a \"{{query}}\"",
+      "emptyTitle": "Nenhum documento nesta visão ainda",
+      "emptyDescription": "Capture ou envie um recibo, fatura ou conta para começar a montar seu arquivo criptografado pesquisável.",
+      "noMatchTitle": "Nenhum documento correspondente",
+      "noMatchDescription": "Ajuste os termos de busca, o tipo de documento, o filtro de garantia ou o intervalo de datas.",
+      "dateLabel": "Data: {{date}}",
+      "taxIdLabel": "ID fiscal: {{taxId}}",
+      "itemsCount": "{{count}} item(ns)",
+      "activeAlertsBadge": "{{count}} alerta(s)",
+      "limitNotice": "Mostrando os primeiros {{shown}} de {{total}} documentos. Refine a busca ou datas."
+    },
+    "errors": {
+      "invalidDateRange": "A data final deve ser igual ou posterior à data inicial.",
+      "moduleDisabled": "Ative Recibos e faturas em Configuração do espaço para atualizar alertas de garantia.",
+      "forbidden": "Seu papel no espaço não permite atualizar alertas de garantia.",
+      "downloadFailed": "Não foi possível verificar e baixar o documento criptografado.",
+      "generic": "A operação no arquivo falhou. Tente novamente."
+    }
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "household": {
+    "title": "Domácnosť a pracovné priestory",
+    "subtitle": "Prepínajte pracovné priestory, vytvorte zdieľaný trezor domácnosti, pozývajte overených členov jednorazovými 48-hodinovými odkazmi a spravujte roly s okamžitým zneplatnením epochy.",
+    "errorTitle": "Nepodarilo sa načítať priestory domácnosti",
+    "errorDescription": "Server nevrátil vaše členstvá v pracovných priestoroch. Skúste to znova.",
+    "kinds": {
+      "personal": "Osobný",
+      "household": "Domácnosť",
+      "business": "Podnikanie"
+    },
+    "roles": {
+      "owner": "Vlastník",
+      "member": "Člen",
+      "viewer": "Pozorovateľ"
+    },
+    "disabledNotice": {
+      "title": "Modul Domácnosť je vypnutý",
+      "description": "Zapnite modul Domácnosť v Nastavení priestoru, aby ste mohli pozývať členov alebo spravovať roly. Prepínanie priestorov, prijímanie pozvánok, export dát a dobrovoľný odchod zostávajú vždy dostupné.",
+      "openSetup": "Otvoriť nastavenie priestoru"
+    },
+    "workspaces": {
+      "title": "Vaše pracovné priestory",
+      "description": "Prepnutie okamžite vymaže finančné zobrazenia z pamäte a znova načíta údaje prísne v rámci cieľového pracovného priestoru.",
+      "createButton": "Nová domácnosť",
+      "current": "Aktuálny",
+      "switch": "Prepnúť",
+      "switching": "Prepínam…",
+      "isolationHint": "Každý pracovný priestor vynucuje nezávislú izoláciu na úrovni riadkov v PostgreSQL. Súkromné záznamy zostávajú striktne viazané na svojho vlastníka."
+    },
+    "createDialog": {
+      "title": "Vytvoriť priestor domácnosti",
+      "description": "Osobné pracovné priestory zostávajú súkromné pre jedného vlastníka. Vytvorte samostatný priestor domácnosti na spoluprácu so zdieľaným aj súkromným rozsahom.",
+      "nameLabel": "Názov domácnosti",
+      "namePlaceholder": "napr. Rodinný trezor",
+      "currencyLabel": "Základná mena",
+      "countryLabel": "Krajina",
+      "timezoneLabel": "Časové pásmo",
+      "nameRequired": "Zadajte názov domácnosti (1–120 znakov).",
+      "submit": "Vytvoriť a prepnúť",
+      "submitting": "Vytváram…",
+      "createdToast": "Priestor domácnosti „{{name}}“ bol vytvorený a aktivovaný."
+    },
+    "accept": {
+      "title": "Prijať pozvánku",
+      "description": "Vložte pozývací odkaz domácnosti alebo token vystavený pre vašu overenú e-mailovú adresu.",
+      "tokenLabel": "Pozývací odkaz alebo token",
+      "tokenPlaceholder": "Vložte odkaz alebo trs_inv_…",
+      "submit": "Prijať pozvánku",
+      "submitting": "Prijímam…",
+      "securityNote": "Pozvánky vypršia po 48 hodinách, platia prísne raz a vyžadujú overený e-mail zhodný s pozvaným príjemcom.",
+      "joinedToast": "Pripojili ste sa k {{workspace}} ako {{role}}."
+    },
+    "members": {
+      "title": "Členovia pracovného priestoru",
+      "description": "Zmeny rolí a odobratia sa prejavia okamžite naprieč reláciami, tokenmi PAT aj úlohami na pozadí.",
+      "count": "{{count}} aktívnych",
+      "youBadge": "Vy",
+      "joinedOn": "Členom od {{date}}",
+      "roleSelectAria": "Zmeniť rolu pre {{member}}",
+      "remove": "Odobrať",
+      "roleUpdatedToast": "Rola člena bola aktualizovaná a epocha zvýšená.",
+      "memberRemovedToast": "Člen bol odobratý a prístup do priestoru odvolaný.",
+      "privateDataGuarantee": "Odobratie alebo zníženie roly člena nikdy nevymaže ani neprenesie jeho súkromné záznamy alebo súkromné šifrovacie kľúče na žiadneho vlastníka."
+    },
+    "invites": {
+      "title": "Pozvánky",
+      "description": "Pozvánky môžu vydávať iba vlastníci pracovného priestoru. V databáze sa ukladá iba hash SHA-256; skopírovaný odkaz odošlite ručne.",
+      "personalOnlyTitle": "Osobné priestory nemôžu pozývať členov",
+      "personalOnlyDescription": "Vytvorte alebo sa prepnite do priestoru domácnosti, aby ste mohli pozvať partnera či členov rodiny so zdieľaným a súkromným rozsahom.",
+      "emailLabel": "E-mail príjemcu",
+      "emailPlaceholder": "partner@example.com",
+      "roleLabel": "Rola",
+      "createButton": "Vytvoriť pozývací odkaz",
+      "creating": "Vytváram…",
+      "generatedTitle": "Jednorazový pozývací odkaz pripravený pre {{email}}",
+      "shownOnceHint": "Skopírujte a odošlite tento odkaz ručne. Z bezpečnostných dôvodov sa celý odkaz zobrazí iba raz a vyprší o 48 hodín.",
+      "linkInputAria": "Vygenerovaný pozývací odkaz",
+      "copyLink": "Kopírovať odkaz",
+      "copied": "Skopírované",
+      "expiresAt": "Vyprší {{time}}",
+      "listTitle": "História pozvánok",
+      "empty": "Pre tento pracovný priestor zatiaľ neboli vydané žiadne pozvánky.",
+      "revoke": "Zrušiť",
+      "statuses": {
+        "pending": "Čakajúca",
+        "accepted": "Prijatá",
+        "revoked": "Zrušená",
+        "expired": "Vypršaná"
+      },
+      "headerInviteCta": "Invite household member"
+    },
+    "removeDialog": {
+      "title": "Odobrať člena priestoru",
+      "description": "Okamžite odvolať prístup člena {{member}} do tohto pracovného priestoru? Jeho aktívna epocha, tokeny priestoru, čakajúce pozvánky aj zaradené úlohy sa okamžite zastavia.",
+      "privacyNote": "Jeho súkromné účty, súkromné transakcie a súkromný DEK rozsahu zostávajú nedotknuté a nedostupné pre ostatných členov.",
+      "confirm": "Odobrať člena"
+    },
+    "leave": {
+      "button": "Opustiť priestor"
+    },
+    "leaveDialog": {
+      "title": "Opustiť tento pracovný priestor",
+      "description": "Pred opustením priestoru {{workspace}} si môžete stiahnuť kompletný prenosný ZIP export všetkých zdieľaných záznamov plus vašich súkromných záznamov.",
+      "exportTitle": "Najprv si exportujte dáta (odporúčané)",
+      "exportDescription": "Stiahnite si archív UTF-8 CSV, bezstratový JSON a manifest SHA-256 ešte pred ukončením vášho členstva.",
+      "exportButton": "Stiahnuť export (.zip)",
+      "exporting": "Pripravujem archív…",
+      "openExportPage": "Otvoriť úplný export",
+      "exportSuccess": "Stiahnuté {{filename}} ({{size}}).",
+      "exportError": "Nepodarilo sa stiahnuť archív. Môžete to skúsiť znova alebo otvoriť stránku Úplný export.",
+      "soleOwnerWarning": "Ste posledným aktívnym vlastníkom tohto priestoru. Pred odchodom povýšte iného člena na Vlastníka.",
+      "confirm": "Opustiť priestor",
+      "leaving": "Opúšťam…",
+      "leftToast": "Opustili ste pracovný priestor a prepli sa späť do predvoleného priestoru."
+    },
+    "errors": {
+      "personalWorkspaceForbidden": "Osobné priestory nemôžu pozývať ďalších členov. Namiesto toho vytvorte priestor domácnosti.",
+      "moduleDisabled": "Pred pozývaním členov alebo zmenou rolí zapnite modul Domácnosť v Nastavení priestoru.",
+      "forbidden": "Nemáte oprávnenie vykonať túto akciu.",
+      "lastOwnerRequired": "Každý pracovný priestor musí mať aspoň jedného aktívneho vlastníka. Najprv povýšte iného vlastníka.",
+      "alreadyMember": "Už ste aktívnym členom tohto pracovného priestoru. Zmeny rolí musí vykonať vlastník v zozname členov.",
+      "emailNotVerified": "Pred prijatím pozvánky overte svoju e-mailovú adresu.",
+      "emailMismatch": "Táto pozvánka bola vystavená pre inú e-mailovú adresu.",
+      "inviteExpired": "Platnosť tejto pozvánky vypršala (48-hodinový limit).",
+      "inviteRevoked": "Táto pozvánka bola zrušená.",
+      "inviteAlreadyUsed": "Táto pozvánka už bola prijatá.",
+      "invalidInvite": "Neplatný pozývací token alebo odkaz.",
+      "invalidEmail": "Zadajte platnú e-mailovú adresu príjemcu.",
+      "memberLimitReached": "Bol dosiahnutý limit počtu členov pracovného priestoru.",
+      "generic": "Akcia zlyhala. Skontrolujte údaje a skúste to znova."
+    },
+    "privacy": {
+      "title": "How family privacy works",
+      "technicalDetails": "Technical security details",
+      "technicalBody": "Each workspace enforces independent PostgreSQL row-level security (RLS) with per-user private encryption keys (DEK) and immediate epoch invalidation on role changes."
+    },
+    "roleConfirmDialog": {
+      "title": "Confirm role change",
+      "description": "Change {{member}}'s role to {{role}}? Owners can manage invitations, shared settings, and member roles.",
+      "confirm": "Update role"
+    }
+  },
+  "settlements": {
+    "title": "Jednopoložkové vyrovnania",
+    "subtitle": "Zdieľajte minimálnu snímku jedného súkromného nákupu (názov, dátum, suma, izolované ID) s členmi domácnosti bez odhalenia ostatných transakcií, súkromných zostatkov účtov či súkromných ID. Nikdy sa nezapočítava dvakrát do zostatkov ani peňažného toku.",
+    "isolationBadge": "Oddelený pohľad · Nulový vplyv na zostatok",
+    "refresh": "Obnoviť",
+    "errorTitle": "Nepodarilo sa načítať vyrovnania",
+    "errorDescription": "Server nevrátil zdieľané snímky vyrovnaní. Skúste to znova.",
+    "disabledNotice": {
+      "title": "Modul Domácnosť je vypnutý",
+      "description": "Zapnite modul Domácnosť v Nastavení priestoru, aby ste mohli zdieľať nové položky alebo znova publikovať zmeny. Prezeranie a rušenie predtým zdieľaných snímok zostáva vždy dostupné.",
+      "openSetup": "Otvoriť nastavenie priestoru"
+    },
+    "shareForm": {
+      "title": "Zdieľať jeden súkromný nákup",
+      "description": "Vyberte jednu súkromnú transakciu a pred publikovaním si prezrite jej presnú 4-poľovú zdieľanú projekciu.",
+      "transactionLabel": "Súkromná transakcia",
+      "transactionPlaceholder": "Vyberte súkromný nákup…",
+      "noPrivateTransactions": "Nie sú dostupné žiadne nezdieľané súkromné transakcie",
+      "labelOverride": "Zdieľaný názov (voliteľné)",
+      "labelPlaceholder": "Predvolene príjemca a popis",
+      "receiptLabel": "Priložiť kópiu dokladu",
+      "receiptOffBadge": "Predvolene vypnuté",
+      "receiptUnavailableHint": "Zdieľanie prílohy dokladu je predvolene vypnuté a sprístupní sa so šifrovaným úložiskom dokumentov (M2-12).",
+      "privacyGuarantee": "Zdrojové mapovanie zostáva prísne vo vašom súkromnom rozsahu; ostatní členovia nikdy nevidia susedné položky ani zostatky účtov.",
+      "personalLoanShareHint": "Potvrdené časti súkromných pôžičiek alebo nárokov zo zdieľaných výdavkov možno selektívne publikovať aj zo Súkromných pôžičiek bez odhalenia lokálnych pseudonymov alebo súkromnej histórie vyrovnaní.",
+      "previewButton": "Náhľad snímky",
+      "previewing": "Pripravujem náhľad…",
+      "selectRequired": "Najprv vyberte súkromnú transakciu na náhľad.",
+      "publishedToast": "Zdieľaná snímka vyrovnania bola publikovaná s izolovaným ID."
+    },
+    "previewDialog": {
+      "title": "Náhľad minimálnej zdieľanej snímky",
+      "description": "Členovia domácnosti uvidia IBA 4 polia nižšie — nič iné z vášho súkromného účtu.",
+      "fieldLabel": "Názov",
+      "fieldDay": "Dátum",
+      "fieldAmount": "Suma",
+      "fieldId": "ID snímky",
+      "newIdAssigned": "Úplne nové izolované UUID priradené pri publikovaní",
+      "receiptOffNote": "Príloha dokladu je vypnutá (predvolene vypnutá až do M2-12).",
+      "noAutoSyncNote": "Úprava pôvodnej súkromnej transakcie túto snímku automaticky neaktualizuje; musíte ju výslovne publikovať znova.",
+      "downloadedCopyCaveat": "Túto snímku môžete kedykoľvek odvolať, ale kópie už stiahnuté alebo uložené inde nemožno stiahnuť späť.",
+      "confirmPublish": "Publikovať snímku",
+      "publishing": "Publikujem…"
+    },
+    "republishDialog": {
+      "title": "Náhľad aktualizovanej zdieľanej snímky",
+      "description": "Pred publikovaním aktualizácie skontrolujte presne tie 4 polia, ktoré uvidia členovia domácnosti. Vlastné upravené názvy zostanú zachované, ak ich tu nezmeníte.",
+      "labelInputLabel": "Zdieľaný názov",
+      "keepCurrentLabel": "Ponechať aktuálny zdieľaný názov",
+      "labelRequired": "Pred opätovným publikovaním zadajte zdieľaný názov (1–240 znakov).",
+      "customLabelPreservedNote": "Výslovne zadané vlastné názvy zostávajú začiernené a nikdy sa neprepíšu vaším súkromným príjemcom alebo popisom, pokiaľ ich nezmeníte.",
+      "confirmRepublish": "Potvrdiť a znova publikovať"
+    },
+    "list": {
+      "title": "Zdieľané snímky vyrovnaní",
+      "description": "Minimálne položky vyrovnania domácnosti uložené oddelene od účtov, rozpočtov a reportov peňažného toku.",
+      "count": "{{count}} zdieľaných",
+      "emptyTitle": "Zatiaľ žiadne zdieľané vyrovnania",
+      "emptyDescription": "Zdieľajte jeden súkromný nákup vyššie na vyrovnanie spoločného výdavku bez odhalenia zvyšku vašej súkromnej evidencie.",
+      "sharedByYou": "Zdieľané vami",
+      "outdatedBadge": "Originál upravený",
+      "sourceVoidedBadge": "Originál stornovaný",
+      "snapshotId": "ID {{id}}…",
+      "republish": "Znova publikovať",
+      "republishing": "Znova publikujem…",
+      "republishedToast": "Zdieľaná snímka bola aktualizovaná z vašej súkromnej transakcie.",
+      "revoke": "Odvolať"
+    },
+    "revokeDialog": {
+      "title": "Odvolať zdieľané vyrovnanie",
+      "description": "Odstrániť zdieľanú snímku „{{label}}“, okamžite zneplatniť jej odkaz a zaradiť vyčistenie všetkých zdieľaných kópií?",
+      "downloadedCopyCaveat": "Po odvolaní zdieľaná kópia aj odkaz okamžite vracajú 404. Kópie už stiahnuté alebo uložené príjemcami nemožno stiahnuť späť.",
+      "confirm": "Odvolať snímku",
+      "revoking": "Odvolávam…",
+      "revokedToast": "Zdieľaná snímka bola odvolaná a odkazy zneplatnené."
+    },
+    "errors": {
+      "moduleDisabled": "Pred zdieľaním alebo opätovným publikovaním vyrovnaní zapnite modul Domácnosť v Nastavení priestoru.",
+      "receiptNotAvailable": "Zdieľanie prílohy dokladu nie je dostupné, kým sa nezapne šifrované úložisko dokumentov (M2-12).",
+      "alreadyShared": "Táto súkromná transakcia je už zdieľaná. Namiesto toho znova publikujte alebo odvolajte existujúcu snímku.",
+      "privateRequired": "Ako snímku vyrovnania možno zdieľať iba súkromné transakcie.",
+      "transactionVoided": "Stornované transakcie nemožno zdieľať ani znova publikovať.",
+      "forbidden": "Upraviť alebo odvolať túto snímku môže iba člen, ktorý ju zdieľal.",
+      "notFound": "Táto zdieľaná snímka vyrovnania už neexistuje alebo bola odvolaná.",
+      "generic": "Akcia vyrovnania zlyhala. Skúste to znova.",
+      "previewStale": "Zdrojová transakcia sa od vygenerovania náhľadu zmenila. Náhľad bol obnovený — pred zverejnením skontrolujte novú sumu, dátum a popis."
+    }
+  }
+}

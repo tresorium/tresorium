@@ -1,0 +1,55 @@
+{
+  "title": "Copia de seguridad y restauración segura",
+  "badge": "Local sin IA · Vista previa antes de escribir",
+  "summary": "Descarga un archivo portátil completo (CSV, JSON, adjuntos y manifiesto SHA-256) o ejecuta primero una vista previa de restauración en seco para comprobar cada tabla antes de escribir datos.",
+  "steps": {
+    "choose_archive_type": {
+      "title": "Elige el archivo adecuado para cada tarea",
+      "body": "La Copia de seguridad aquí exporta y restaura tu espacio completo de Tresorium. El Paquete contable (/business/accountant) exporta facturas mensuales y resúmenes para contabilidad, mientras que la Bóveda de emergencia (/emergency-vault) genera un paquete cifrado con age para tus seres queridos."
+    },
+    "download_zip_verify": {
+      "title": "Descarga el archivo ZIP completo y verifica su manifiesto",
+      "body": "Pulsa Descargar copia de datos — por defecto el archivo incluye todos los datos accesibles en el espacio (ámbito Todo), independientemente de tu pestaña activa Mío / Nuestro, junto con un manifiesto SHA-256."
+    },
+    "store_offline": {
+      "title": "Guarda el archivo en lugar seguro (incluye documentos descifrados)",
+      "body": "El ZIP de copia contiene recibos y documentos descifrados, así que guárdalo en almacenamiento cifrado. Las credenciales de acceso, claves API BYOK y datos de mercado comerciales no redistribuibles quedan excluidos."
+    },
+    "preview_restore": {
+      "title": "Ejecuta primero una vista previa de restauración en seco",
+      "body": "En la sección Restaurar de abajo, selecciona tu archivo ZIP y los ámbitos de destino (privado / compartido) y pulsa Previsualizar plan de restauración para comprobar el resumen SHA-256, los recuentos y los flujos comerciales omitidos antes de confirmar."
+    },
+    "reauth_commit": {
+      "title": "Reautentícate y confirma la restauración",
+      "body": "Restaurar datos exige el rol Propietario y una nueva confirmación de contraseña. Aplica la restauración solo tras revisar los recuentos de la vista previa."
+    }
+  },
+  "copyBoxes": {
+    "backup_restore_checklist": {
+      "label": "Lista de comprobación de copia y restauración",
+      "content": "• Copia de la aplicación (/export): archivo portátil completo CSV + JSON + adjuntos + manifiesto SHA-256\n• Paquete contable (/business/accountant): facturas empresariales mensuales y resumen para tu contable\n• Bóveda de emergencia (/emergency-vault): paquete de recuperación cifrado con age para familiares de confianza\n• Ejecuta siempre la vista previa del plan de restauración y ten lista tu contraseña de Propietario"
+    }
+  },
+  "conditionalWarnings": {
+    "archive_vs_packs": {
+      "title": "Copia de la app ≠ Paquete contable ≠ Bóveda de emergencia",
+      "body": "Usa esta pantalla para copias portátiles completas y restauraciones del espacio. Usa el Paquete contable para entregas a tu contable y la Bóveda de emergencia para recuperación familiar cifrada. Las claves API de proveedores y datos comerciales se excluyen por diseño."
+    },
+    "scope_all_default": {
+      "title": "La copia incluye todos los datos accesibles del espacio",
+      "body": "Aunque tu selector de vista esté en Mío o Nuestro, el ZIP de copia completa exporta todos los ámbitos a los que tienes acceso. Los datos privados de otros miembros del hogar permanecen estrictamente aislados."
+    }
+  },
+  "caveat": "La restauración nunca escribe registros hasta que confirmas explícitamente tras previsualizar el plan y completar la reautenticación con contraseña de Propietario.",
+  "primaryCtaLabel": "Ir a la sección Restaurar",
+  "keywords": [
+    "copia",
+    "exportar",
+    "restaurar",
+    "zip",
+    "archivo",
+    "sha256",
+    "manifiesto",
+    "recuperación"
+  ]
+}

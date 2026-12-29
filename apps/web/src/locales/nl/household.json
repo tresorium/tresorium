@@ -1,0 +1,232 @@
+{
+  "household": {
+    "title": "Huishouden & werkruimten",
+    "subtitle": "Wissel van werkruimte, maak een gedeelde huishoudkluis aan, nodig geverifieerde leden uit met eenmalige 48-uurslinks en beheer rollen met directe ongeldigmaking van sessies.",
+    "errorTitle": "Kan huishoudwerkruimten niet laden",
+    "errorDescription": "De server heeft je werkruimtelidmaatschappen niet geretourneerd. Probeer het opnieuw.",
+    "kinds": {
+      "personal": "Persoonlijk",
+      "household": "Huishouden",
+      "business": "Zakelijk"
+    },
+    "roles": {
+      "owner": "Eigenaar",
+      "member": "Lid",
+      "viewer": "Alleen-lezen"
+    },
+    "disabledNotice": {
+      "title": "Module Huishouden is uitgeschakeld",
+      "description": "Schakel de module Huishouden in bij Werkruimte instellen om leden uit te nodigen of rollen te beheren. Wisselen van werkruimte, uitnodigingen accepteren, data exporteren en vrijwillig vertrekken blijven altijd beschikbaar.",
+      "openSetup": "Werkruimte instellen openen"
+    },
+    "workspaces": {
+      "title": "Jouw werkruimten",
+      "description": "Wisselen wist financiële weergaven direct uit het geheugen en herlaadt strikt binnen de doelwerkruimte.",
+      "createButton": "Nieuw huishouden",
+      "current": "Huidig",
+      "switch": "Wisselen",
+      "switching": "Wisselen…",
+      "isolationHint": "Elke werkruimte dwingt onafhankelijke PostgreSQL-rijisolatie af. Privégegevens blijven strikt gebonden aan hun eigenaar."
+    },
+    "createDialog": {
+      "title": "Huishoudwerkruimte aanmaken",
+      "description": "Persoonlijke werkruimten blijven privé voor één eigenaar. Maak een aparte huishoudwerkruimte aan om samen te werken met gedeelde en privébereiken.",
+      "nameLabel": "Naam huishouden",
+      "namePlaceholder": "bijv. Gezinskluis",
+      "currencyLabel": "Basisvaluta",
+      "countryLabel": "Land",
+      "timezoneLabel": "Tijdzone",
+      "nameRequired": "Voer een naam voor het huishouden in (1–120 tekens).",
+      "submit": "Aanmaken & wisselen",
+      "submitting": "Aanmaken…",
+      "createdToast": "Huishoudwerkruimte \"{{name}}\" aangemaakt en geopend."
+    },
+    "accept": {
+      "title": "Uitnodiging accepteren",
+      "description": "Plak een huishouduitnodigingslink of token uitgegeven voor jouw geverifieerde e-mailadres.",
+      "tokenLabel": "Uitnodigingslink of token",
+      "tokenPlaceholder": "Plak link of trs_inv_…",
+      "submit": "Uitnodiging accepteren",
+      "submitting": "Accepteren…",
+      "securityNote": "Uitnodigingen verlopen na 48 uur, werken exact één keer en vereisen een geverifieerd e-mailadres dat overeenkomt met de ontvanger.",
+      "joinedToast": "Toegetreden tot {{workspace}} als {{role}}."
+    },
+    "members": {
+      "title": "Leden van werkruimte",
+      "description": "Rolwijzigingen en verwijderingen treden direct in werking voor sessies, PAT's en achtergrondtaken.",
+      "count": "{{count}} actief",
+      "youBadge": "Jij",
+      "joinedOn": "Lid sinds {{date}}",
+      "roleSelectAria": "Rol wijzigen voor {{member}}",
+      "remove": "Verwijderen",
+      "roleUpdatedToast": "Rol van lid bijgewerkt en sessie-epoch verhoogd.",
+      "memberRemovedToast": "Lid verwijderd en toegang tot werkruimte ingetrokken.",
+      "privateDataGuarantee": "Het verwijderen of degraderen van een lid wist nooit diens privégegevens en draagt privésleutels nooit over aan een eigenaar."
+    },
+    "invites": {
+      "title": "Uitnodigingen",
+      "description": "Alleen werkruimte-eigenaren kunnen uitnodigingen versturen. Alleen de SHA-256-hash wordt in de database opgeslagen; deel de gekopieerde link handmatig.",
+      "personalOnlyTitle": "Persoonlijke werkruimten kunnen geen leden uitnodigen",
+      "personalOnlyDescription": "Maak een huishoudwerkruimte aan of schakel ernaartoe om partners of gezinsleden uit te nodigen met gedeelde en privébereiken.",
+      "emailLabel": "E-mailadres ontvanger",
+      "emailPlaceholder": "partner@example.com",
+      "roleLabel": "Rol",
+      "createButton": "Uitnodigingslink maken",
+      "creating": "Aanmaken…",
+      "generatedTitle": "Eenmalige uitnodigingslink gereed voor {{email}}",
+      "shownOnceHint": "Kopieer en verstuur deze link handmatig. Uit veiligheidsoverwegingen wordt de volledige link slechts één keer getoond en verloopt deze na 48 uur.",
+      "linkInputAria": "Gegenereerde uitnodigingslink",
+      "copyLink": "Link kopiëren",
+      "copied": "Gekopieerd",
+      "expiresAt": "Verloopt {{time}}",
+      "listTitle": "Uitnodigingshistorie",
+      "empty": "Nog geen uitnodigingen verstuurd voor deze werkruimte.",
+      "revoke": "Intrekken",
+      "statuses": {
+        "pending": "In afwachting",
+        "accepted": "Geaccepteerd",
+        "revoked": "Ingetrokken",
+        "expired": "Verlopen"
+      },
+      "headerInviteCta": "Invite household member"
+    },
+    "removeDialog": {
+      "title": "Werkruimtelid verwijderen",
+      "description": "Toegang van {{member}} tot deze werkruimte direct intrekken? Actieve sessie-epoch, werkruimtetokens, openstaande uitnodigingen en geplande taken stoppen onmiddellijk.",
+      "privacyNote": "Privérekeningen, privétransacties en de privé-DEK blijven onaangetast en ontoegankelijk voor andere leden.",
+      "confirm": "Lid verwijderen"
+    },
+    "leave": {
+      "button": "Werkruimte verlaten"
+    },
+    "leaveDialog": {
+      "title": "Deze werkruimte verlaten",
+      "description": "Voordat je {{workspace}} verlaat, kun je een volledige draagbare ZIP-export downloaden van alle gedeelde gegevens plus je eigen privégegevens.",
+      "exportTitle": "Exporteer eerst je gegevens (aanbevolen)",
+      "exportDescription": "Download je archief met UTF-8 CSV, verliesvrije JSON en SHA-256-manifest voordat je lidmaatschap wordt ingetrokken.",
+      "exportButton": "Export downloaden (.zip)",
+      "exporting": "Archief voorbereiden…",
+      "openExportPage": "Volledige export openen",
+      "exportSuccess": "{{filename}} gedownload ({{size}}).",
+      "exportError": "Kan archief niet downloaden. Probeer het opnieuw of open de volledige Exportpagina.",
+      "soleOwnerWarning": "Je bent de laatste actieve eigenaar van deze werkruimte. Maak eerst een ander lid Eigenaar voordat je vertrekt.",
+      "confirm": "Werkruimte verlaten",
+      "leaving": "Verlaten…",
+      "leftToast": "Je hebt de werkruimte verlaten en bent teruggeschakeld naar je standaardwerkruimte."
+    },
+    "errors": {
+      "personalWorkspaceForbidden": "Persoonlijke werkruimten kunnen geen extra leden uitnodigen. Maak in plaats daarvan een huishoudwerkruimte aan.",
+      "moduleDisabled": "Schakel de module Huishouden in bij Werkruimte instellen voordat je leden uitnodigt of rollen wijzigt.",
+      "forbidden": "Je hebt geen rechten om deze actie uit te voeren.",
+      "lastOwnerRequired": "Elke werkruimte moet minimaal één actieve eigenaar behouden. Wijs eerst een andere eigenaar aan.",
+      "alreadyMember": "Je bent al een actief lid van deze werkruimte. Rolwijzigingen moeten door een eigenaar in de ledenlijst worden gedaan.",
+      "emailNotVerified": "Verifieer je e-mailadres voordat je een uitnodiging accepteert.",
+      "emailMismatch": "Deze uitnodiging is uitgegeven voor een ander e-mailadres.",
+      "inviteExpired": "Deze uitnodiging is verlopen (geldigheid 48 uur).",
+      "inviteRevoked": "Deze uitnodiging is ingetrokken.",
+      "inviteAlreadyUsed": "Deze uitnodiging is al geaccepteerd.",
+      "invalidInvite": "Ongeldige uitnodigingslink of ongeldig token.",
+      "invalidEmail": "Voer een geldig e-mailadres voor de ontvanger in.",
+      "memberLimitReached": "Het maximumaantal leden voor deze werkruimte is bereikt.",
+      "generic": "Actie mislukt. Controleer de gegevens en probeer het opnieuw."
+    },
+    "privacy": {
+      "title": "How family privacy works",
+      "technicalDetails": "Technical security details",
+      "technicalBody": "Each workspace enforces independent PostgreSQL row-level security (RLS) with per-user private encryption keys (DEK) and immediate epoch invalidation on role changes."
+    },
+    "roleConfirmDialog": {
+      "title": "Confirm role change",
+      "description": "Change {{member}}'s role to {{role}}? Owners can manage invitations, shared settings, and member roles.",
+      "confirm": "Update role"
+    }
+  },
+  "settlements": {
+    "title": "Verrekeningen per post",
+    "subtitle": "Deel een minimale momentopname van één privé-aankoop (label, datum, bedrag, geïsoleerde ID) met huishoudleden zonder andere transacties, privésaldi of privé-ID's bloot te geven. Telt nooit dubbel mee in saldi of kasstroom.",
+    "isolationBadge": "Aparte weergave · Geen saldocontact",
+    "refresh": "Vernieuwen",
+    "errorTitle": "Kan verrekeningen niet laden",
+    "errorDescription": "De server heeft geen gedeelde verrekeningen geretourneerd. Probeer het opnieuw.",
+    "disabledNotice": {
+      "title": "Module Huishouden is uitgeschakeld",
+      "description": "Schakel de module Huishouden in bij Werkruimte instellen om nieuwe posten te delen of wijzigingen opnieuw te publiceren. Eerder gedeelde momentopnamen bekijken en intrekken blijft altijd mogelijk.",
+      "openSetup": "Werkruimte instellen openen"
+    },
+    "shareForm": {
+      "title": "Eén privé-aankoop delen",
+      "description": "Kies één privétransactie om de exacte gedeelde weergave van 4 velden te bekijken vóór publicatie.",
+      "transactionLabel": "Privétransactie",
+      "transactionPlaceholder": "Selecteer een privé-aankoop…",
+      "noPrivateTransactions": "Geen ongedeelde privétransacties beschikbaar",
+      "labelOverride": "Gedeeld label (optioneel)",
+      "labelPlaceholder": "Standaard tegenpartij & omschrijving",
+      "receiptLabel": "Bonkopie bijvoegen",
+      "receiptOffBadge": "Standaard uit",
+      "receiptUnavailableHint": "Het delen van bonbijlagen staat standaard uit en wordt ontgrendeld met versleutelde documentopslag (M2-12).",
+      "privacyGuarantee": "De bronkoppeling blijft strikt binnen jouw privébereik; andere leden zien nooit naastliggende transacties of rekeningsaldi.",
+      "personalLoanShareHint": "Bevestigde delen van persoonlijke leningen of gedeelde uitgaven kunnen ook selectief vanuit Persoonlijke leningen worden gepubliceerd zonder lokale pseudoniemen of privé-verrekeningshistorie vrij te geven.",
+      "previewButton": "Voorbeeld bekijken",
+      "previewing": "Voorbeeld voorbereiden…",
+      "selectRequired": "Selecteer eerst een privétransactie voor het voorbeeld.",
+      "publishedToast": "Gedeelde verrekening gepubliceerd met een geïsoleerde ID."
+    },
+    "previewDialog": {
+      "title": "Voorbeeld minimale gedeelde opname",
+      "description": "Huishoudleden zien ALLEEN de 4 velden hieronder — niets anders uit jouw privérekening.",
+      "fieldLabel": "Label",
+      "fieldDay": "Datum",
+      "fieldAmount": "Bedrag",
+      "fieldId": "Opname-ID",
+      "newIdAssigned": "Gloednieuwe geïsoleerde UUID toegewezen bij publicatie",
+      "receiptOffNote": "Bonbijlage is uitgeschakeld (standaard uit tot M2-12).",
+      "noAutoSyncNote": "Het bewerken van de oorspronkelijke privétransactie werkt deze opname niet automatisch bij; je moet expliciet opnieuw publiceren.",
+      "downloadedCopyCaveat": "Je kunt deze opname op elk moment intrekken, maar reeds gedownloade of elders opgeslagen kopieën kunnen niet worden teruggehaald.",
+      "confirmPublish": "Opname publiceren",
+      "publishing": "Publiceren…"
+    },
+    "republishDialog": {
+      "title": "Voorbeeld bijgewerkte gedeelde opname",
+      "description": "Controleer de exacte 4 velden die huishoudleden zullen zien voordat je de update publiceert. Aangepaste geanonimiseerde labels blijven behouden tenzij je ze hier wijzigt.",
+      "labelInputLabel": "Gedeeld label",
+      "keepCurrentLabel": "Huidig gedeeld label behouden",
+      "labelRequired": "Voer een gedeeld label in (1–240 tekens) voordat je opnieuw publiceert.",
+      "customLabelPreservedNote": "Expliciet aangepaste labels blijven afgeschermd en worden nooit overschreven met je privé-tegenpartij of titel tenzij je dat zelf aanpast.",
+      "confirmRepublish": "Bevestigen & herpubliceren"
+    },
+    "list": {
+      "title": "Gedeelde verrekeningsopnamen",
+      "description": "Minimale huishoudverrekeningen apart opgeslagen van rekeningen, budgetten en kasstroomrapporten.",
+      "count": "{{count}} gedeeld",
+      "emptyTitle": "Nog geen gedeelde verrekeningen",
+      "emptyDescription": "Deel hierboven één privé-aankoop om een gezamenlijke uitgave te verrekenen zonder de rest van je privégrootboek bloot te geven.",
+      "sharedByYou": "Door jou gedeeld",
+      "outdatedBadge": "Origineel gewijzigd",
+      "sourceVoidedBadge": "Origineel ongeldig",
+      "snapshotId": "ID {{id}}…",
+      "republish": "Herpubliceren",
+      "republishing": "Herpubliceren…",
+      "republishedToast": "Gedeelde opname bijgewerkt vanuit je privétransactie.",
+      "revoke": "Intrekken"
+    },
+    "revokeDialog": {
+      "title": "Gedeelde verrekening intrekken",
+      "description": "De gedeelde opname \"{{label}}\" verwijderen, de deellink direct ongeldig maken en opruiming van eventuele gedeelde kopieën inplannen?",
+      "downloadedCopyCaveat": "Na intrekking geven de gedeelde kopie en link direct 404 terug. Kopieën die ontvangers al hebben gedownload of opgeslagen kunnen niet worden teruggehaald.",
+      "confirm": "Opname intrekken",
+      "revoking": "Intrekken…",
+      "revokedToast": "Gedeelde opname ingetrokken en links ongeldig gemaakt."
+    },
+    "errors": {
+      "moduleDisabled": "Schakel de module Huishouden in bij Werkruimte instellen voordat je verrekeningen deelt of opnieuw publiceert.",
+      "receiptNotAvailable": "Het delen van bonbijlagen is pas beschikbaar wanneer versleutelde documentopslag (M2-12) is ingeschakeld.",
+      "alreadyShared": "Deze privétransactie is al gedeeld. Herpubliceer of trek de bestaande opname in.",
+      "privateRequired": "Alleen privétransacties kunnen als verrekeningsopname worden gedeeld.",
+      "transactionVoided": "Ongeldig gemaakte transacties kunnen niet worden gedeeld of herpubliceerd.",
+      "forbidden": "Alleen het lid dat deze opname heeft gedeeld kan deze wijzigen of intrekken.",
+      "notFound": "Deze gedeelde verrekeningsopname bestaat niet meer of is al ingetrokken.",
+      "generic": "Verrekeningsactie mislukt. Probeer het opnieuw.",
+      "previewStale": "De brontransactie is gewijzigd sinds dit voorbeeld werd gegenereerd. Het voorbeeld is vernieuwd — controleer het nieuwe bedrag, de datum en het label voordat u publiceert."
+    }
+  }
+}

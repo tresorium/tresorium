@@ -1,0 +1,40 @@
+{
+  "title": "Valfri AI (egen BYOK-nyckel eller lokal Ollama)",
+  "badge": "Avstängt som standard · Frivilliga samtycken",
+  "summary": "Hela Tresorium, lokala Treso-kommandon och guider fungerar helt utan AI. Om du vill ha AI-chatt eller kvitto-OCR ansluter du din egen molnnyckel eller lokal Ollama.",
+  "steps": {
+    "choose_mode": {
+      "title": "Välj moln-BYOK eller lokal Ollama",
+      "body": "Välj mellan din egen API-nyckel (Claude, OpenAI, Gemini, OpenRouter) eller en lokal Ollama-server konfigurerad av serveroperatören."
+    },
+    "save_provider": {
+      "title": "Spara konfigurationen under AI & samtycke",
+      "body": "Försegla din API-nyckel i arbetsytans valv eller välj lokal Ollama och kontrollera den aktiva mottagarvärden."
+    },
+    "enable_consents": {
+      "title": "Aktivera bara de samtycken du vill ha",
+      "body": "Slå på Treso-chatt, kvitto-OCR och kategoriförslag var för sig — du kan när som helst återgå till helt lokalt läge med ett enda klick."
+    }
+  },
+  "copyBoxes": {
+    "ai_checklist": {
+      "label": "Skyddsräcken för AI-integritet",
+      "content": "• Chattsamtal finns enbart i webbläsarens minne\n• Kortnummer (PAN), CVV och PIN blockeras i båda ändar\n• AI-verktyg ändrar aldrig poster i huvudboken utan ditt uttryckliga klick på Bekräfta"
+    }
+  },
+  "externalLinks": {
+    "signup": "Öppna AI-leverantörskonsol (Anthropic)"
+  },
+  "caveat": "Även med AI aktiverat går varje skrivåtgärd via ett förslagskort med exakta skillnader och kräver din uttryckliga bekräftelse.",
+  "primaryCtaLabel": "Öppna AI & samtycke",
+  "keywords": [
+    "ai",
+    "byok",
+    "ollama",
+    "claude",
+    "openai",
+    "gemini",
+    "samtycke",
+    "chatt"
+  ]
+}

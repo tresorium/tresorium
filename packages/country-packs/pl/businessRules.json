@@ -1,0 +1,353 @@
+{
+  "schemaVersion": 1,
+  "rulesVersion": "pl-business-2026.1",
+  "verifiedOn": "2026-12-22",
+  "sources": {
+    "zus_social_2026": {
+      "id": "zus_social_2026",
+      "title": "ZUS — Składki na ubezpieczenia społeczne i Fundusz Pracy w 2026 r.",
+      "url": "https://www.zus.pl/pl/firmy/rozliczenia-z-zus/skladki-na-ubezpieczenia",
+      "publishedOn": "2026-02-02",
+      "verifiedOn": "2026-12-22"
+    },
+    "zus_health_2026": {
+      "id": "zus_health_2026",
+      "title": "ZUS — Podstawa wymiaru oraz kwota składki na ubezpieczenie zdrowotne w 2026 r. (M.P. 2026 poz. 117)",
+      "url": "https://www.zus.pl/-/informacja-w-sprawie-podstawy-wymiaru-sk%C5%82adki-oraz-kwoty-sk%C5%82adki-na-ubezpieczenie-zdrowotne-w-2026-r.",
+      "publishedOn": "2026-01-27",
+      "verifiedOn": "2026-12-22"
+    },
+    "mf_pit_rates_2026": {
+      "id": "mf_pit_rates_2026",
+      "title": "Ministerstwo Finansów — Stawki i limity PIT",
+      "url": "https://podatki.gov.pl/podatki-osobiste/pit/stawki-i-limity",
+      "publishedOn": "2025-12-15",
+      "verifiedOn": "2026-12-22"
+    },
+    "mf_ryczalt_2026": {
+      "id": "mf_ryczalt_2026",
+      "title": "Ministerstwo Finansów — Opodatkowanie ryczałtem od przychodów ewidencjonowanych",
+      "url": "https://podatki.gov.pl/podatki-firmowe/pit/informacje-podstawowe/co-jest-opodatkowane/opodatkowanie-ryczaltem-od-przychodow-ewidencjonowanych",
+      "publishedOn": "2025-12-15",
+      "verifiedOn": "2026-12-22"
+    },
+    "mf_social_deduction_2026": {
+      "id": "mf_social_deduction_2026",
+      "title": "Ministerstwo Finansów — Odliczenie składek na ubezpieczenie społeczne w PIT",
+      "url": "https://podatki.gov.pl/ulgi-i-odliczenia/odliczenie-skladek-na-ubezpieczenie-spoleczne-pit",
+      "publishedOn": "2026-11-05",
+      "verifiedOn": "2026-12-22"
+    },
+    "mf_health_deduction_2026": {
+      "id": "mf_health_deduction_2026",
+      "title": "Ministerstwo Finansów — Odliczenie składek na ubezpieczenie zdrowotne w PIT",
+      "url": "https://podatki.gov.pl/ulgi-i-odliczenia/odliczenie-skladek-na-ubezpieczenie-zdrowotne-pit",
+      "publishedOn": "2026-11-30",
+      "verifiedOn": "2026-12-22"
+    }
+  },
+  "zusProfiles": {
+    "duzy_zus_2026": {
+      "year": 2026,
+      "monthlyBaseMinor": "565200",
+      "pensionBps": 1952,
+      "disabilityBps": 800,
+      "accidentDefaultBps": 167,
+      "sicknessBps": 245,
+      "fpFsBps": 245,
+      "fpFsApplies": true,
+      "annualPensionDisabilityBaseCapMinor": "28260000",
+      "statutoryFpFsMinor": "13847",
+      "statutoryTotalWithSicknessMinor": "192676",
+      "statutoryTotalWithoutSicknessMinor": "178829",
+      "ryczaltHealthTiers": [
+        {
+          "maxYtdRevenueMinor": "6000000",
+          "baseMinor": "553718",
+          "rateBps": 900,
+          "monthlyHealthMinor": "49835"
+        },
+        {
+          "maxYtdRevenueMinor": "30000000",
+          "baseMinor": "922864",
+          "rateBps": 900,
+          "monthlyHealthMinor": "83058"
+        },
+        {
+          "maxYtdRevenueMinor": null,
+          "baseMinor": "1661155",
+          "rateBps": 900,
+          "monthlyHealthMinor": "149504"
+        }
+      ],
+      "sourceIds": ["zus_social_2026", "zus_health_2026"]
+    },
+    "preferencyjny_zus_2026": {
+      "year": 2026,
+      "monthlyBaseMinor": "144180",
+      "pensionBps": 1952,
+      "disabilityBps": 800,
+      "accidentDefaultBps": 167,
+      "sicknessBps": 245,
+      "fpFsBps": 0,
+      "fpFsApplies": false,
+      "annualPensionDisabilityBaseCapMinor": "28260000",
+      "statutoryFpFsMinor": "0",
+      "statutoryTotalWithSicknessMinor": "45618",
+      "statutoryTotalWithoutSicknessMinor": "42086",
+      "ryczaltHealthTiers": [
+        {
+          "maxYtdRevenueMinor": "6000000",
+          "baseMinor": "553718",
+          "rateBps": 900,
+          "monthlyHealthMinor": "49835"
+        },
+        {
+          "maxYtdRevenueMinor": "30000000",
+          "baseMinor": "922864",
+          "rateBps": 900,
+          "monthlyHealthMinor": "83058"
+        },
+        {
+          "maxYtdRevenueMinor": null,
+          "baseMinor": "1661155",
+          "rateBps": 900,
+          "monthlyHealthMinor": "149504"
+        }
+      ],
+      "sourceIds": ["zus_social_2026", "zus_health_2026"]
+    },
+    "ulga_na_start_2026": {
+      "year": 2026,
+      "monthlyBaseMinor": "0",
+      "pensionBps": 0,
+      "disabilityBps": 0,
+      "accidentDefaultBps": 0,
+      "sicknessBps": 0,
+      "fpFsBps": 0,
+      "fpFsApplies": false,
+      "annualPensionDisabilityBaseCapMinor": "28260000",
+      "statutoryFpFsMinor": "0",
+      "statutoryTotalWithSicknessMinor": "0",
+      "statutoryTotalWithoutSicknessMinor": "0",
+      "ryczaltHealthTiers": [
+        {
+          "maxYtdRevenueMinor": "6000000",
+          "baseMinor": "553718",
+          "rateBps": 900,
+          "monthlyHealthMinor": "49835"
+        },
+        {
+          "maxYtdRevenueMinor": "30000000",
+          "baseMinor": "922864",
+          "rateBps": 900,
+          "monthlyHealthMinor": "83058"
+        },
+        {
+          "maxYtdRevenueMinor": null,
+          "baseMinor": "1661155",
+          "rateBps": 900,
+          "monthlyHealthMinor": "149504"
+        }
+      ],
+      "sourceIds": ["zus_social_2026", "zus_health_2026"]
+    },
+    "synthetic_test_zus": {
+      "year": 2026,
+      "monthlyBaseMinor": "0",
+      "pensionBps": 0,
+      "disabilityBps": 0,
+      "accidentDefaultBps": 0,
+      "sicknessBps": 0,
+      "fpFsBps": 0,
+      "fpFsApplies": false,
+      "annualPensionDisabilityBaseCapMinor": "0",
+      "statutoryFpFsMinor": "0",
+      "statutoryTotalWithSicknessMinor": "0",
+      "statutoryTotalWithoutSicknessMinor": "0",
+      "ryczaltHealthTiers": [],
+      "sourceIds": []
+    }
+  },
+  "profiles": [
+    {
+      "id": "pl-jdg-ryczalt-12-vat-m-2026",
+      "version": "2026.1",
+      "year": 2026,
+      "periodicity": "monthly",
+      "currency": "PLN",
+      "form": "ryczalt_12",
+      "vatStatus": "monthly",
+      "zusProfile": "duzy_zus_2026",
+      "verified": true,
+      "testOnly": false,
+      "pit": {
+        "kind": "ryczalt",
+        "rateBps": 1200,
+        "deductSocialBps": 10000,
+        "deductFpBps": 0,
+        "deductHealthBps": 5000,
+        "rounding": "ordynacja_art_63_pln"
+      },
+      "vat": {
+        "rounding": "ordynacja_art_63_pln"
+      },
+      "sourceIds": [
+        "zus_social_2026",
+        "zus_health_2026",
+        "mf_pit_rates_2026",
+        "mf_ryczalt_2026",
+        "mf_social_deduction_2026",
+        "mf_health_deduction_2026"
+      ]
+    },
+    {
+      "id": "pl-jdg-ryczalt-85-vat-m-2026",
+      "version": "2026.1",
+      "year": 2026,
+      "periodicity": "monthly",
+      "currency": "PLN",
+      "form": "ryczalt_8_5",
+      "vatStatus": "monthly",
+      "zusProfile": "duzy_zus_2026",
+      "verified": true,
+      "testOnly": false,
+      "pit": {
+        "kind": "ryczalt",
+        "rateBps": 850,
+        "deductSocialBps": 10000,
+        "deductFpBps": 0,
+        "deductHealthBps": 5000,
+        "rounding": "ordynacja_art_63_pln"
+      },
+      "vat": {
+        "rounding": "ordynacja_art_63_pln"
+      },
+      "sourceIds": [
+        "zus_social_2026",
+        "zus_health_2026",
+        "mf_pit_rates_2026",
+        "mf_ryczalt_2026",
+        "mf_social_deduction_2026",
+        "mf_health_deduction_2026"
+      ]
+    },
+    {
+      "id": "pl-jdg-ryczalt-15-vat-m-2026",
+      "version": "2026.1",
+      "year": 2026,
+      "periodicity": "monthly",
+      "currency": "PLN",
+      "form": "ryczalt_15",
+      "vatStatus": "monthly",
+      "zusProfile": "duzy_zus_2026",
+      "verified": true,
+      "testOnly": false,
+      "pit": {
+        "kind": "ryczalt",
+        "rateBps": 1500,
+        "deductSocialBps": 10000,
+        "deductFpBps": 0,
+        "deductHealthBps": 5000,
+        "rounding": "ordynacja_art_63_pln"
+      },
+      "vat": {
+        "rounding": "ordynacja_art_63_pln"
+      },
+      "sourceIds": [
+        "zus_social_2026",
+        "zus_health_2026",
+        "mf_pit_rates_2026",
+        "mf_ryczalt_2026",
+        "mf_social_deduction_2026",
+        "mf_health_deduction_2026"
+      ]
+    },
+    {
+      "id": "pl-jdg-ryczalt-12-pref-vat-m-2026",
+      "version": "2026.1",
+      "year": 2026,
+      "periodicity": "monthly",
+      "currency": "PLN",
+      "form": "ryczalt_12",
+      "vatStatus": "monthly",
+      "zusProfile": "preferencyjny_zus_2026",
+      "verified": true,
+      "testOnly": false,
+      "pit": {
+        "kind": "ryczalt",
+        "rateBps": 1200,
+        "deductSocialBps": 10000,
+        "deductFpBps": 0,
+        "deductHealthBps": 5000,
+        "rounding": "ordynacja_art_63_pln"
+      },
+      "vat": {
+        "rounding": "ordynacja_art_63_pln"
+      },
+      "sourceIds": [
+        "zus_social_2026",
+        "zus_health_2026",
+        "mf_pit_rates_2026",
+        "mf_ryczalt_2026",
+        "mf_social_deduction_2026",
+        "mf_health_deduction_2026"
+      ]
+    },
+    {
+      "id": "pl-jdg-ryczalt-12-exempt-2026",
+      "version": "2026.1",
+      "year": 2026,
+      "periodicity": "monthly",
+      "currency": "PLN",
+      "form": "ryczalt_12",
+      "vatStatus": "exempt",
+      "zusProfile": "duzy_zus_2026",
+      "verified": true,
+      "testOnly": false,
+      "pit": {
+        "kind": "ryczalt",
+        "rateBps": 1200,
+        "deductSocialBps": 10000,
+        "deductFpBps": 0,
+        "deductHealthBps": 5000,
+        "rounding": "ordynacja_art_63_pln"
+      },
+      "vat": {
+        "rounding": "none"
+      },
+      "sourceIds": [
+        "zus_social_2026",
+        "zus_health_2026",
+        "mf_pit_rates_2026",
+        "mf_ryczalt_2026",
+        "mf_social_deduction_2026",
+        "mf_health_deduction_2026"
+      ]
+    },
+    {
+      "id": "pl-test-ryczalt-10-flat",
+      "version": "test-2026.1",
+      "year": 2026,
+      "periodicity": "monthly",
+      "currency": "PLN",
+      "form": "ryczalt_test_10",
+      "vatStatus": "monthly",
+      "zusProfile": "synthetic_test_zus",
+      "verified": true,
+      "testOnly": true,
+      "pit": {
+        "kind": "ryczalt",
+        "rateBps": 1000,
+        "deductSocialBps": 0,
+        "deductFpBps": 0,
+        "deductHealthBps": 0,
+        "rounding": "none"
+      },
+      "vat": {
+        "rounding": "none"
+      },
+      "sourceIds": []
+    }
+  ]
+}

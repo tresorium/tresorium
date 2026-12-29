@@ -1,0 +1,40 @@
+{
+  "title": "CoinGecko（暗号資産マーケット相場）",
+  "badge": "無料 Demo プランまたは Pro",
+  "summary": "ご自身の BYOK キーで暗号資産価格を自動更新 — キーがなくても「評価額一括更新」から手動または CSV で価格を更新できます。",
+  "steps": {
+    "open_dashboard": {
+      "title": "CoinGecko Developer Dashboard を開く",
+      "body": "CoinGecko にログインし、無料の Demo API プランまたは有料 Pro プランを選択します。"
+    },
+    "generate_key": {
+      "title": "新しい API キーを発行",
+      "body": "API Keys タブを開いて新しいキーを作成し、Tresorium へ直接コピーします。"
+    },
+    "select_tier_test": {
+      "title": "Demo / Pro 階層を合わせて接続テスト",
+      "body": "ご契約の CoinGecko プランに一致する階層を選択して接続テストを実行し、ワークスペース保管庫へ暗号化保存します。"
+    }
+  },
+  "copyBoxes": {
+    "coingecko_checklist": {
+      "label": "テスト前のクイックチェック",
+      "content": "• プラン階層を一致させる：Demo API vs Pro API\n• 貼り付け時に前後の空白が入っていないか確認\n• 手動の「評価額一括更新」と CSV はキー不要でいつでも利用可能"
+    }
+  },
+  "externalLinks": {
+    "signup": "CoinGecko Developer Dashboard を開く"
+  },
+  "caveat": "API キーはワークスペース保管庫に暗号化保存され、公開価格の取得のみに使用されます — 取引所やウォレットへのアクセスには一切使われません。",
+  "primaryCtaLabel": "CoinGecko フォームへ移動",
+  "keywords": [
+    "coingecko",
+    "暗号資産",
+    "ビットコイン",
+    "eth",
+    "api",
+    "キー",
+    "demo",
+    "pro"
+  ]
+}

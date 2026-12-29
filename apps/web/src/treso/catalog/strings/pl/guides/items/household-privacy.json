@@ -1,0 +1,65 @@
+{
+  "title": "Prywatność domowa: Moje, Nasze i Całość",
+  "badge": "Ścisła izolacja danych domowników",
+  "summary": "Zobacz dokładnie, kto widzi jakie dane w przestrzeni rodzinnej i jak bezpiecznie dzielić wspólne wydatki bez ujawniania swoich prywatnych kont.",
+  "steps": {
+    "check_role": {
+      "title": "Sprawdź role domowników",
+      "body": "Właściciel zarządza strukturą przestrzeni, Członek edytuje wspólne wpisy i prowadzi własne Moje, a Obserwator ma wyłącznie podgląd wspólnych danych."
+    },
+    "pick_view": {
+      "title": "Zrozum przełącznik widoku u góry ekranu",
+      "body": "Wybierz poniżej wariant Moje, Nasze albo Całość, aby zobaczyć dokładnie, jakie dane są w nim ujmowane."
+    },
+    "check_target_visibility": {
+      "title": "Zawsze sprawdzaj zakres przy dodawaniu wpisu",
+      "body": "W widoku Całość formularze pokazują jawnie, czy nowy wpis zapisze się jako Moje czy Nasze — Tresorium nigdy nie przełącza zakresu po cichu."
+    },
+    "preview_settlement": {
+      "title": "Wspólne rozliczenia nie odkrywają prywatnych kont",
+      "body": "Rozliczenia domowe korzystają wyłącznie ze wspólnych transakcji lub kwot jawnie przypisanych do rozliczenia między domownikami."
+    },
+    "republish_or_revoke": {
+      "title": "W każdej chwili możesz cofnąć zaproszenie lub wyjść",
+      "body": "Odebranie dostępu natychmiast zamyka dostęp do wspólnej przestrzeni, zachowując ścisłą granicę między zakresami prywatnymi."
+    }
+  },
+  "copyBoxes": {
+    "privacy_checklist": {
+      "label": "3 żelazne zasady prywatności w rodzinie",
+      "content": "• Moje = wyłącznie Twoje prywatne konta, transakcje i dokumenty\n• Nasze = wyłącznie wspólne konta, budżety i paragony domowe\n• Całość = Twoje Moje + Nasze (NIGDY nie obejmuje prywatnych danych partnera)"
+    }
+  },
+  "variants": {
+    "mine": {
+      "label": "Widok: Moje",
+      "body": "Pokazuje wyłącznie Twoje prywatne konta, transakcje, dokumenty i portfele. Żaden inny członek gospodarstwa domowego nie ma dostępu do tych danych."
+    },
+    "ours": {
+      "label": "Widok: Nasze",
+      "body": "Pokazuje wspólne konta, wspólne budżety, rachunki i paragony gospodarstwa domowego widoczne dla uprawnionych domowników."
+    },
+    "all": {
+      "label": "Widok: Całość",
+      "body": "Łączy na Twoim ekranie Twoje Moje oraz wspólne Nasze, dając pełny obraz Twojej sytuacji — nigdy nie ujawnia prywatnych finansów drugiej osoby."
+    }
+  },
+  "conditionalWarnings": {
+    "all_never_exposes_others": {
+      "title": "Widok „Całość” nigdy nie pokazuje prywatnych danych innych osób",
+      "body": "Każdy domownik w widoku Całość widzi wyłącznie własny zakres Moje połączony ze wspólnym zakresem Nasze."
+    }
+  },
+  "caveat": "Granica między zakresem prywatnym i wspólnym jest wymuszana po stronie serwera przy każdym zapytaniu — również w szybkich akcjach i czacie Treso.",
+  "primaryCtaLabel": "Przejdź do karty prywatności domowej",
+  "keywords": [
+    "rodzina",
+    "domownicy",
+    "moje",
+    "nasze",
+    "całość",
+    "prywatność",
+    "widoczność",
+    "role"
+  ]
+}

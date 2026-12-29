@@ -1,0 +1,978 @@
+{
+  "aiSettings": {
+    "title": "AI přenos a volitelný souhlas",
+    "subtitle": "AI je ve výchozím nastavení vypnutá. Připojte vlastní klíč poskytovatele nebo lokální Ollama ve 3 krocích, vyberte úkoly nebo vše jedním kliknutím vypněte.",
+    "errorTitle": "Nastavení AI se nepodařilo načíst",
+    "errorDescription": "Server nevrátil vaši soukromou konfiguraci souhlasu s AI. Zkuste to prosím znovu.",
+    "viewerReadOnlyBadge": "Pozorovatel pouze pro čtení",
+    "viewerReadOnlyNotice": "Vaše role v pracovním prostoru je pouze pro čtení. Pozorovatelé mohou prohlížet informace o ochraně soukromí AI, ale nemohou zapnout přenos AI ani ukládat API klíče.",
+    "status": {
+      "disabled": "Vypnuto · Nulový odchozí provoz",
+      "cloudByok": "Cloud BYOK aktivní",
+      "localOperator": "Lokální engine operátora aktivní"
+    },
+    "disclosure": {
+      "recipientTitle": "Příjemce dat / hostitel",
+      "recipientNone": "Žádný (AI vypnuta)",
+      "recipientRemoteHint": "Šifrované přímé HTTPS spojení výhradně s tímto poskytovatelem.",
+      "recipientLocalHint": "Konfigurováno výhradně provozovatelem serveru. Váš cloudový klíč BYOK se lokálnímu enginu nikdy neodesílá.",
+      "recipientDisabledHint": "Když je AI vypnutá, neprovádějí se žádné dotazy DNS ani odchozí požadavky AI.",
+      "transmissionTitle": "Rozsah přenosu",
+      "activePurposesCount": "Povoleno {{count}} ze 4 účelů",
+      "transmissionZeroByDefault": "Z Tresorium nic neodchází, dokud není výslovně zapnut jak režim přenosu, tak souhlas pro konkrétní úlohu níže.",
+      "costTitle": "Cenová politika poskytovatele",
+      "costCloudByok": "Cloud BYOK používá váš vlastní API klíč a je účtován přímo vybraným poskytovatelem AI dle jeho ceníku tokenů.",
+      "costLocalOperator": "Lokální engine operátora běží na infrastruktuře nastavené provozovatelem serveru bez poplatků cloudovým API poskytovatelům.",
+      "previewDraftLabel": "Náhled konceptu (neuloženo)",
+      "savedActiveLabel": "Uložená aktivní konfigurace",
+      "currentlySavedSummary": "Aktuálně uloženo: {{status}} · hostitel: {{host}} · souhlasy: {{count}}"
+    },
+    "consents": {
+      "heading": "Volitelný souhlas podle účelu",
+      "description": "Každý účel je ve výchozím nastavení vypnutý a vázaný výhradně na váš soukromý uživatelský účet. Zapněte jen úlohy, které výslovně chcete.",
+      "lastUpdated": "Předvolby souhlasu naposledy aktualizovány: {{date}}",
+      "receiptOcr": {
+        "title": "Návrhy OCR pro účtenky a faktury",
+        "scope": "Odesílá pouze vybraný vyčištěný soubor účtenky či faktury k extrakci návrhu obchodníka, data, součtů a položek k vaší kontrole."
+      },
+      "categorySuggestions": {
+        "title": "Návrhy kategorií",
+        "scope": "Odesílá pouze vyčištěného příjemce, popis, částku a váš seznam kategorií pro návrh kategorií. Čísla karet ani přihlašovací údaje se nikdy neposílají."
+      },
+      "bankPdfPreview": {
+        "title": "Náhled bankovního výpisu z PDF",
+        "scope": "Odesílá celý vybraný soubor PDF výpisu k vytvoření upravitelného náhledu před ručním importem."
+      },
+      "assistant": {
+        "title": "Finanční AI asistent",
+        "scope": "Odesílá pouze váš výslovný dotaz a minimální rozsahové metriky potřebné k zodpovězení otázek nebo vytvoření časově omezených návrhů."
+      }
+    },
+    "provider": {
+      "heading": "Poskytovatel a trezor klíčů BYOK",
+      "description": "Zvolte mezi nulovým odchozím provozem AI, vlastním poskytovatelem HTTPS BYOK nebo lokálním enginem nastaveným operátorem.",
+      "modeLabel": "Režim přenosu",
+      "modes": {
+        "disabled": "Vypnuto — nulový odchozí provoz AI",
+        "cloudByok": "Cloud BYOK — vlastní poskytovatel HTTPS a API klíč",
+        "localOperatorAvailable": "Lokální engine operátora ({{host}})",
+        "localOperatorUnavailable": "Lokální engine operátora (není nastaven provozovatelem serveru)"
+      },
+      "localOperatorNotice": "Adresy lokálního AI enginu nastavuje výhradně provozovatel serveru (TRESORIUM_LOCAL_AI_ORIGIN) a koncoví uživatelé je nemohou zadávat.",
+      "cloudProviderLabel": "Formát cloudového poskytovatele",
+      "cloudProviders": {
+        "openai": "OpenAI (https://api.openai.com/v1)",
+        "openaiCompatible": "HTTPS hostitel kompatibilní s OpenAI"
+      },
+      "modelLabel": "Název vzdáleného modelu",
+      "modelPlaceholder": "např. gpt-4.1-mini",
+      "baseUrlLabel": "Vzdálená základní HTTPS URL",
+      "baseUrlHint": "Pouze HTTPS, veřejný název hostitele DNS na portu 443, žádné holé IP adresy, žádné přihlašovací údaje v URL a žádná přesměrování.",
+      "apiKeyLabel": "Váš API klíč",
+      "apiKeyStored": "Klíč zapečetěn ({{hint}})",
+      "apiKeyNotSet": "Není uložen žádný klíč",
+      "apiKeyPlaceholder": "Vložte API klíč svého poskytovatele…",
+      "apiKeyReplacePlaceholder": "Zadejte nový klíč pro rotaci zapečetěného klíče…",
+      "removeKey": "Odebrat klíč",
+      "removingKey": "Odebírání…",
+      "apiKeySecurityHint": "Váš klíč je zašifrován pomocí AES-256-GCM pod vaším soukromým rozsahovým DEK, nikdy se nevrací v odpovědích API ani exportech a po uložení se ihned vymaže z paměti prohlížeče.",
+      "localConfiguredTitle": "Lokální engine operátora připraven: {{host}}",
+      "localUnconfiguredTitle": "Lokální engine operátora není nakonfigurován",
+      "localNoCloudKeyHint": "Při volání lokálního enginu operátora Tresorium odstraňuje všechny cloudové hlavičky Authorization.",
+      "localModelLabel": "Název lokálního modelu",
+      "localModelPlaceholder": "např. llama3.2-vision"
+    },
+    "actions": {
+      "save": "Uložit nastavení AI",
+      "discardDraft": "Zahodit změny"
+    },
+    "revoke": {
+      "heading": "Odvolat veškeré souhlasy s AI",
+      "description": "Jedním kliknutím okamžitě vypněte všechny čtyři účely AI a zakažte přenos AI.",
+      "wipeKeyLabel": "Zároveň trvale smazat můj uložený BYOK API klíč",
+      "guarantee": "Účinné okamžitě — po odvolání nejsou povoleny žádné odchozí požadavky AI.",
+      "button": "Odvolat veškeré souhlasy s AI",
+      "revoking": "Odvolávání…"
+    },
+    "notices": {
+      "saved": "Nastavení AI a předvolby soukromého souhlasu byly uloženy.",
+      "keyRemoved": "Zapečetěný BYOK API klíč byl trvale odstraněn.",
+      "consentRevoked": "Veškeré souhlasy s AI byly odvolány a přenos AI byl vypnut."
+    },
+    "errors": {
+      "urlForbidden": "Vzdálená základní URL musí být platný veřejný HTTPS hostitel na portu 443 bez přihlašovacích údajů, IP literálů a lokálních adres.",
+      "localUnconfigured": "Provozovatel serveru na této instanci nenakonfiguroval lokální AI engine.",
+      "cardSecretForbidden": "Čísla karet (PAN), CVV/CVC nebo PIN jsou v polích nastavení přísně zakázány.",
+      "revisionConflict": "Vaše nastavení bylo změněno na jiné kartě. Obnovte stránku a zkuste to znovu.",
+      "forbidden": "Vaše role v pracovním prostoru neumožňuje upravovat nastavení AI.",
+      "keyTooShort": "BYOK API klíč musí mít alespoň 8 znaků.",
+      "generic": "Nastavení AI se nepodařilo aktualizovat. Zkuste to prosím znovu.",
+      "keyRotationRequired": "Přepnutí na jiného poskytovatele nebo server vyžaduje zadání nového API klíče ve stejném uložení.",
+      "capabilityUnsupported": "Vybraný poskytovatel nebo formát připojení nepodporuje tento typ dokumentu (např. celé PDF výpisy)."
+    },
+    "steps": {
+      "step1Title": "Krok 1 · Vyberte poskytovatele AI",
+      "step1Desc": "Tresorium funguje 100 % bez AI. Zvolte cloudového poskytovatele s vlastním klíčem, lokální Ollama nebo nechte AI vypnutou.",
+      "step2Title": "Krok 2 · Klíč, model a připojení",
+      "step2Desc": "Zadejte svůj API klíč a zvolte model. Klíč je bezpečně uložen a už se nikdy znovu nezobrazí.",
+      "step3Title": "Krok 3 · Vyberte, s čím může AI pomáhat",
+      "step3Desc": "Každý úkol má vlastní souhlas. AI vždy nejprve vytvoří koncept k vašemu schválení.",
+      "step2LocalTitle": "2. Stav lokálního enginu (bez cloudového klíče)",
+      "step2LocalDesc": "Tento režim využívá lokální operátor nastavený správcem — externí API klíč není potřeba."
+    },
+    "cards": {
+      "disabledTitle": "AI vypnuto",
+      "disabledDesc": "Žádné odchozí požadavky. Tresorium zůstává zcela bez AI.",
+      "anthropicTitle": "Anthropic Claude",
+      "anthropicDesc": "Silná finanční analýza, čtení účtenek a celých PDF výpisů.",
+      "openaiTitle": "OpenAI ChatGPT",
+      "openaiDesc": "Rychlý asistent, čtení účtenek a náhled PDF bankovních výpisů.",
+      "geminiTitle": "Google Gemini",
+      "geminiDesc": "Rychlý a úsporný model s OCR účtenek a nativní podporou PDF.",
+      "openaiCompatibleTitle": "OpenRouter / vlastní server",
+      "openaiCompatibleDesc": "Jakýkoli kompatibilní HTTPS server, např. OpenRouter, Groq nebo Mistral.",
+      "localOperatorTitle": "Lokální Ollama",
+      "localOperatorDesc": "Soukromý engine nastavený správcem serveru bez poplatků za tokeny.",
+      "selectedBadge": "Vybráno",
+      "pinnedHostBadge": "Oficiální adresa: {{host}}",
+      "unavailableBadge": "Nenastaveno",
+      "pdfSupportedTag": "Účtenky + PDF",
+      "imageOnlyTag": "Účtenky (obrázky)"
+    },
+    "protocol": {
+      "label": "Formát připojení",
+      "chatCompletions": "Standardní chat (OpenRouter / Groq / Mistral)",
+      "responses": "OpenAI Responses (podporuje i PDF výpisy)",
+      "hint": "Většina externích poskytovatelů jako OpenRouter používá standardní formát chatu.",
+      "suggestedModels": "Doporučené modely:"
+    },
+    "recipientChange": {
+      "title": "Měníte příjemce AI dat",
+      "description": "Přepínáte z {{from}} na {{to}}. Z bezpečnostních důvodů vložte nový API klíč a potvrďte přenos souhlasů.",
+      "confirmLabel": "Potvrzuji odesílání vybraných úkolů na {{host}} s tímto novým klíčem",
+      "freshKeyRequiredHint": "Pro uložení změny vložte výše nový API klíč pro {{host}}."
+    },
+    "capabilities": {
+      "bankPdfUnsupportedBadge": "V tomto formátu nedostupné",
+      "bankPdfUnsupportedNote": "Vybraný formát podporuje asistenta, návrhy kategorií a obrázky účtenek, ale nečte celé PDF výpisy. Pro PDF zvolte Anthropic Claude, OpenAI nebo Google Gemini."
+    },
+    "disabledCardHint": "AI je nyní vypnutá. Vyberte poskytovatele v Kroku 1 nebo uložte pro zachování režimu bez AI.",
+    "techNote": {
+      "summary": "Technické podrobnosti zabezpečení a soukromí",
+      "encryption": "Klíč API je šifrován pomocí AES-256-GCM pod vaším soukromým klíčem trezoru, nevkládá se do exportů ani logů a po uložení se ihned vymaže z paměti prohlížeče.",
+      "network": "Cloudové požadavky používají výhradně HTTPS na portu 443 s pevným DNS, ověřením TLS/SNI, blokováním privátních IP a přesměrování bez proxy."
+    },
+    "unsavedBannerTitle": "Máte neuložené změny v konceptu",
+    "unsavedBannerDesc": "Aktivní nastavení se nezmění, dokud nekliknete na Uložit."
+  },
+  "suggestions": {
+    "title": "Návrhy AI a fronta ke kontrole",
+    "subtitle": "Každá extrakce AI zůstává čekajícím návrhem, dokud ji nezkontrolujete, neupravíte a výslovně neschválíte. Deterministická pravidla M1 běží vždy jako první s nulovými voláními AI.",
+    "humanInLoopBadge": "Návrh AI · vyžaduje schválení člověkem",
+    "readOnlyBadge": "Pouze pro čtení",
+    "errorTitle": "Návrhy AI se nepodařilo načíst",
+    "errorDescription": "Zkuste prosím znovu načíst frontu návrhů AI vašeho pracovního prostoru.",
+    "emptyTitle": "Těmto filtrům neodpovídají žádné návrhy AI",
+    "emptyDescription": "Pokud máte zapnutý soukromý souhlas s AI, spusťte volitelný návrh AI OCR z účtenky nebo vyžádejte návrh kategorie.",
+    "modulePartialNotice": "Jeden nebo více volitelných modulů (Účtenky a faktury nebo AI asistent) jsou vypnuty. Návrhy si můžete prohlížet, ale schvalování je pro vypnuté moduly uzamčeno.",
+    "untitledReceipt": "Návrh OCR účtenky",
+    "bankPdfTitle": "Náhled bankovního PDF výpisu ({{count}} řádků)",
+    "expiresAt": "Vyprší: {{date}}",
+    "optInBanner": {
+      "offTitle": "Návrhy AI jsou ve výchozím nastavení vypnuté (nulový odchozí provoz)",
+      "offDescription": "Tresorium funguje na 100 % i bez AI. Pro generování návrhů povolte souhlas pro jednotlivé účely a nastavte poskytovatele BYOK nebo lokální engine operátora.",
+      "configureCta": "Nastavit AI a souhlas",
+      "activeLabel": "Soukromý souhlas AI:",
+      "on": "ZAP",
+      "off": "VYP",
+      "partialOffTitle": "Automatické návrhy dokumentů a kategorií jsou vypnuté",
+      "partialOffDescription": "AI chat zůstává aktivní, zatímco souhlasy pro OCR účtenek, návrhy kategorií a náhledy PDF výpisů jsou vypnuté. Chcete-li v této frontě vytvářet koncepty, zapněte požadované souhlasy v nastavení AI."
+    },
+    "badges": {
+      "aiDraftRequiresApproval": "Návrh AI (koncept — vyžaduje schválení)"
+    },
+    "kinds": {
+      "receipt_ocr": "OCR účtenky",
+      "category_suggestion": "Návrh kategorie",
+      "bank_pdf_preview": "Náhled bankovního PDF"
+    },
+    "kindDescriptions": {
+      "receipt_ocr": "Před uložením do dokumentu upravte obchodníka, datum, celkovou částku a položky. Nic se automaticky nepropojuje ani nezaúčtovává.",
+      "category_suggestion": "Navrženo pouze tehdy, pokud nezabralo žádné deterministické pravidlo. Před schválením vyberte nebo potvrďte kategorii ze stejného rozsahu.",
+      "bank_pdf_preview": "Upravitelné řádky náhledu extrahované z bankovního PDF výpisu. Schválení potvrdí pouze řádky náhledu a nikdy automaticky nezaúčtuje transakce."
+    },
+    "statuses": {
+      "pending": "Čeká na kontrolu",
+      "approved": "Schváleno",
+      "rejected": "Zamítnuto",
+      "expired": "Vypršelo"
+    },
+    "providers": {
+      "cloud_byok": "Cloud BYOK",
+      "local_operator": "Lokální operátor"
+    },
+    "filters": {
+      "statusLabel": "Stav návrhu",
+      "allStatuses": "Všechny stavy",
+      "kindLabel": "Typ návrhu",
+      "allKinds": "Všechny typy",
+      "documentScoped": "Filtrováno dle dokumentu",
+      "clearDocument": "Zobrazit všechny dokumenty"
+    },
+    "receipt": {
+      "vendorLabel": "Obchodník / Dodavatel",
+      "vendorPlaceholder": "např. Lékárna, Potraviny",
+      "dayLabel": "Datum účtenky",
+      "totalLabel": "Celková částka",
+      "currencyLabel": "Měna",
+      "itemsHeading": "Extrahované položky ({{count}})",
+      "addItem": "Přidat položku",
+      "noItems": "Nebyly extrahovány žádné položky. Můžete schválit pouze metadata nebo přidat položky ručně.",
+      "itemLabel": "Název položky",
+      "itemAmount": "Částka",
+      "itemCategory": "Kategorie",
+      "noCategory": "Bez kategorie",
+      "removeItem": "Odebrat položku",
+      "sumMismatchHint": "Součet položek ({{itemsSum}}) se před uložením musí rovnat celkové částce účtenky.",
+      "suggestedHints": "Nalezeno {{count}} odpovídajících kandidátů zaúčtovaných transakcí (pouze informativní nápověda).",
+      "suggestedHintsNote": "Kandidáti se nikdy nepropojují automaticky — zkontrolujte je a propojte výslovně na stránce detailu účtenky.",
+      "applySplitsLabel": "Zároveň uplatnit položky jako rozdělení na propojené transakci (beze změny zůstatku účtu)"
+    },
+    "category": {
+      "rationaleLabel": "Zdůvodnění modelu",
+      "selectLabel": "Kategorie k přiřazení při schválení"
+    },
+    "bankPdf": {
+      "noAutoPostNote": "Schválení potvrdí tyto upravitelné řádky náhledu pro ruční import — automaticky se nezaúčtují žádné transakce v účetní knize.",
+      "emptyRows": "Nebyly extrahovány žádné řádky výpisu.",
+      "bookedOn": "Datum zaúčtování",
+      "amount": "Částka",
+      "payee": "Příjemce",
+      "memo": "Popis / zpráva",
+      "removeRow": "Odebrat řádek",
+      "openImport": "Otevřít import výpisu"
+    },
+    "actions": {
+      "refresh": "Obnovit",
+      "openAiSettings": "AI a souhlas",
+      "openSetup": "Nastavení prostoru",
+      "openDocument": "Otevřít dokument",
+      "reject": "Zamítnout návrh",
+      "approveAndSave": "Schválit a uložit",
+      "saving": "Ukládání…",
+      "openAssistantQueue": "Operace v Treso",
+      "showAllDrafts": "Zobrazit všechny stavy",
+      "addReceiptCta": "Přidat účtenku",
+      "openTransactionsCta": "Otevřít transakce"
+    },
+    "notices": {
+      "approved": "Návrh AI byl schválen a změny uloženy.",
+      "bankPdfApproved": "Řádky náhledu bankovního PDF byly schváleny pro ruční import (automaticky nezaúčtována žádná transakce).",
+      "rejected": "Návrh AI byl zamítnut bez jakékoli změny vašich dat."
+    },
+    "errors": {
+      "cardSecretForbidden": "Čísla karet (PAN), CVV/CVC a PIN jsou přísně zakázány.",
+      "draftExpired": "Platnost tohoto návrhu AI vypršela. Je-li stále potřeba, vygenerujte nový návrh.",
+      "alreadyDecided": "Tento návrh AI již byl schválen nebo zamítnut.",
+      "settlementManaged": "Dokumenty spravované vyúčtováním nelze upravovat pomocí návrhů AI OCR.",
+      "splitCategoryConflict": "Tato transakce již obsahuje rozdělení a nemůže dostat přiřazení jedné kategorie.",
+      "transferCategoryForbidden": "Potvrzeným interním převodům nelze přiřadit kategorii.",
+      "moduleDisabled": "Před schválením tohoto návrhu zapněte požadovaný modul v Nastavení prostoru.",
+      "invalidDraft": "Hodnoty návrhu neprošly přísnou validací (zkontrolujte součty, data a kategorie).",
+      "invalidCategory": "Vyberte aktivní kategorii patřící do zcela stejného rozsahu.",
+      "itemLabelRequired": "Každá položka účtenky musí mít neprázdný název.",
+      "invalidAmount": "Zadejte platnou desetinnou částku odpovídající přesnosti měny.",
+      "sumMismatch": "Součet položek se před schválením musí rovnat celkové částce účtenky.",
+      "forbidden": "Vaše role v pracovním prostoru neumožňuje schvalovat ani zamítat návrhy AI.",
+      "generic": "Tento návrh AI se nepodařilo zpracovat. Zkontrolujte zadané údaje a zkuste to znovu."
+    },
+    "emptyQueueTitle": "Fronta návrhů je prázdná"
+  },
+  "assistant": {
+    "loadErrorTitle": "Pracovní prostor asistenta se nepodařilo načíst",
+    "loadErrorDescription": "Ověřte prosím připojení a zkuste to znovu.",
+    "retry": "Zkusit znovu",
+    "eyebrow": "Nástroje pouze pro čtení · Návrhy na 1 kliknutí · Vestavěné MCP",
+    "title": "AI asistent a otevřené dovednosti",
+    "subtitle": "Pokládejte otázky podložené deterministickými výpočty v nejmenších jednotkách ve vašem aktivním zobrazení. Asistent nemůže přímo upravovat účty, transakce, rozpočty, pravidla ani cíle.",
+    "viewBadge": "Aktivní pohled: {{view}}",
+    "moduleDisabledTitle": "Modul AI asistent je vypnutý",
+    "moduleDisabledDescription": "Pro spouštění dotazů, kontrolu návrhů nebo připojení externích MCP klientů zapněte modul AI asistent a MCP v Nastavení prostoru. Při vypnutí se neposílají žádné požadavky AI.",
+    "openSetup": "Otevřít nastavení prostoru",
+    "optInRequiredTitle": "AI asistent vyžaduje váš výslovný souhlas",
+    "optInRequiredDescription": "Volání AI zůstávají striktně zakázána, dokud nevyberete poskytovatele (cloud BYOK nebo lokální Ollama operátora) a neudělíte souhlas pro AI asistenta v nastavení AI a souhlas. Žádné požadavky nebyly odeslány.",
+    "localUnavailableTitle": "Lokální AI engine není na tomto serveru nakonfigurován",
+    "localUnavailableDescription": "Váš profil je nastaven na Lokální engine operátora, který je momentálně nedostupný. Tresorium nikdy potichu nepřepíná na cloudová API — změňte poskytovatele nebo se obraťte na provozovatele serveru.",
+    "openAiSettings": "Otevřít nastavení AI a souhlasu",
+    "providerBadgeLocal": "Lokální operátor · {{model}}",
+    "providerBadgeCloud": "Cloud BYOK · {{model}}",
+    "providerBadgeOff": "AI vypnuta",
+    "skillsTitle": "Otevřené dovednosti agenta (SKILL.md)",
+    "skillsDescription": "Kontrolovatelné analytické postupy dodávané s Tresorium. Každá dovednost používá výhradně povolené deterministické nástroje bez externích volání.",
+    "skillGeneral": "Obecný dotaz",
+    "skillGeneralDescription": "Ptejte se volně s využitím až {{count}} deterministických finančních nástrojů pouze pro čtení zapnutých pro tento prostor.",
+    "skillToolsLabel": "Povolené nástroje",
+    "skillSelectedBadge": "Vybráno",
+    "skillCatalog": {
+      "subscription-audit": {
+        "title": "Audit předplatných",
+        "description": "Prověřte aktivní opakovaná předplatná seskupená podle platební metody, spočítejte roční náklady a navrhněte volitelná pravidla či rozpočty."
+      },
+      "monthly-review": {
+        "title": "Měsíční přehled",
+        "description": "Shrňte měsíční příjmy, výdaje, rozpad kategorií, čerpání rozpočtů a spárované účtenky s volitelnými návrhy pravidel nebo rozpočtů."
+      },
+      "lifestyle-creep": {
+        "title": "Kontrola plíživého růstu výdajů",
+        "description": "Porovnejte nedávné výdaje s dřívější základnou, prověřte nárůst opakovaných předplatných a tlak na rozpočty a navrhněte limity či spoření."
+      },
+      "big-purchase": {
+        "title": "Simulátor velkého nákupu",
+        "description": "Nasimulujte plánovaný větší nákup v deterministické prognóze peněžního toku a volitelně navrhněte obálku spořicího cíle."
+      },
+      "debt-payoff": {
+        "title": "Plánovač splacení dluhů",
+        "description": "Porovnejte deterministické splátkové plány metodou laviny a sněhové koule s automatickým převodem uvolněných splátek napříč viditelnými úvěry."
+      },
+      "pl-ike-ikze-year-end": {
+        "title": "PL IKE / IKZE kontrola ročních limitů",
+        "description": "Vyhodnoťte zbývající polské roční limity příspěvků IKE, IKZE, OIPE, PPE a PPK a prověřte orientační daňovou expozici PIT-38 pomocí nástrojů pouze pro čtení."
+      },
+      "pl-mortgage-vs-edo": {
+        "title": "PL mimořádná splátka hypotéky vs. dluhopisy EDO",
+        "description": "Porovnejte deterministickou úsporu na úrocích z mimořádné splátky hypotéky se simulovanými 10letými protiinflačními polskými státními dluhopisy EDO a dopadem 19% daně Belka."
+      },
+      "vehicle-tco": {
+        "title": "Celkové náklady na vlastnictví vozidla (TCO)",
+        "description": "Analyzujte skutečné náklady vlastnictví vozidla oddělením peněžního odtoku, provozních nákladů, úroků z financování, změny hodnoty, ekonomického TCO a nákladů na kilometr."
+      },
+      "rental-performance": {
+        "title": "Přehled výkonnosti nájemní nemovitosti",
+        "description": "Vyhodnoťte čistý provozní příjem nájemní nemovitosti, cashflow po financování, ROI, cash-on-cash výnos, XIRR, splácení jistiny a změnu hodnoty."
+      },
+      "contribution-rebalance": {
+        "title": "Plánovač rebalancování příspěvkem",
+        "description": "Spočítejte přesnou alokaci nového příspěvku portfolia pouze nákupy podle cílových vah, velikostí lotů a poplatků brokera bez spuštění prodejů."
+      },
+      "financial-independence": {
+        "title": "Simulátor finanční nezávislosti",
+        "description": "Namodelujte cílový kapitál finanční nezávislosti, míru pokrytí, projektovaný rok dosažení cíle, potřebné měsíční úspory navíc, likviditní most a vývoj reálného jmění."
+      },
+      "pl-oki-year-end": {
+        "title": "PL OKI koncoroční revize",
+        "description": "Zkontrolujte polské roční limity spoření a investic OKI, projekci daně z hodnoty aktiv, zahraniční srážkové daně, rozdíly v odsouhlasení a oddělení od PIT-38."
+      },
+      "contract-deadlines": {
+        "title": "Revize výpovědních lhůt a prodloužení smluv",
+        "description": "Zkontrolujte nadcházející výpovědní okna smluv, konečné termíny zrušení, náklady prodloužení a jejich dopad na blížící se peněžní tok domácnosti."
+      },
+      "accountant-checklist": {
+        "title": "Kontrola úplnosti faktur pro účetní",
+        "description": "Ověřte likviditu podnikatelského prostoru, neuhrazené rezervy na ZUS/PIT/VAT a počet nepotvrzených faktur před ručním předáním účetní."
+      },
+      "receipt-intake": {
+        "title": "Receipt intake & companion actions",
+        "description": "Inspect a staged receipt or invoice, match accounts, categories, and assets, and draft optional split, loan, or cost proposals."
+      },
+      "quick-ledger-entry": {
+        "title": "Quick ledger entry & edit",
+        "description": "Look up visible accounts, categories, and recent transactions, then prepare a draft proposal to add or update an entry."
+      },
+      "inbox-triage": {
+        "title": "Inbox notification triage",
+        "description": "Review pending private inbox events, match them with visible accounts and categories, and draft booking proposals for approval."
+      },
+      "wealth-valuation-checkup": {
+        "title": "Wealth valuation checkup",
+        "description": "Inspect FX, gold, portfolio, and asset valuations for staleness and draft free quote refreshes or manual valuation updates."
+      },
+      "household-split-helper": {
+        "title": "Household & shared split helper",
+        "description": "Inspect visible accounts, shared transactions, personal loans, and subscriptions to draft settlements, IOUs, or split subscriptions."
+      },
+      "workspace-setup-coach": {
+        "title": "Workspace setup coach",
+        "description": "Review enabled workspace modules and help workspace owners draft safe proposals to enable or disable optional domain modules."
+      }
+    },
+    "skillStarterPrompts": {
+      "subscription-audit": "Proveď audit všech opakovaných předplatných podle karet a upozorni na překrývající se nebo drahé tarify.",
+      "monthly-review": "Připrav mi deterministický měsíční přehled výdajů a čerpání rozpočtu za aktuální měsíc.",
+      "lifestyle-creep": "Porovnej mé nedávné výdajové kategorie a pravidelné závazky, zda nerostou plíživé životní náklady.",
+      "big-purchase": "Namodeluj větší plánovaný nákup v 6měsíční prognóze peněžního toku a ověř, zda zůstatek zůstane kladný.",
+      "debt-payoff": "Porovnej harmonogram splacení lavinou vs. sněhovou koulí u mých aktivních úvěrů s mimořádnou měsíční splátkou.",
+      "pl-ike-ikze-year-end": "Zkontroluj mé zbývající polské limity IKE, IKZE, OIPE, PPE a PPK pro tento rok a shrň orientační expozici PIT-38.",
+      "pl-mortgage-vs-edo": "Porovnej úsporu z mimořádné splátky hypotéky oproti 10letým protiinflačním polským dluhopisům EDO po 19% dani Belka.",
+      "vehicle-tco": "Kolik mě skutečně stojí mé vozidlo v peněžním odtoku, ekonomickém TCO a na kilometr v tomto období?",
+      "rental-performance": "Vyplatí se stále moje nájemní nemovitost, když oddělíme provozní náklady, financování, CAPEX, daně a změnu hodnoty?",
+      "contribution-rebalance": "Jak mám rozdělit další příspěvek do portfolia podle cílových vah s ohledem na celé kusy a poplatky bez prodeje?",
+      "financial-independence": "Kdy mohu za současných předpokladů dosáhnout finanční nezávislosti a jaký likviditní most potřebuji?",
+      "pl-oki-year-end": "Připrav mi koncoroční přehled polského OKI včetně limitů, daně z hodnoty aktiv, zahraniční srážkové daně a rozdílů v odsouhlasení.",
+      "contract-deadlines": "Která výpovědní okna a konečné termíny zrušení smluv se blíží a jak jejich prodloužení ovlivní peněžní tok?",
+      "accountant-checklist": "Mám potvrzené všechny firemní faktury pro účetní a jsou za toto období pokryté rezervy na ZUS, PIT a VAT?",
+      "receipt-intake": "Review my latest staged receipt and prepare a matching expense, asset cost, or shared split proposal.",
+      "quick-ledger-entry": "Help me draft a new transaction or update an existing uncategorized entry in my ledger.",
+      "inbox-triage": "Review my pending inbox notifications and draft booking proposals with matching accounts and categories.",
+      "wealth-valuation-checkup": "Check which asset valuations or market quotes are stale and draft a free refresh or manual valuation update.",
+      "household-split-helper": "Review recent shared expenses and subscriptions, and draft a household settlement or personal loan split proposal.",
+      "workspace-setup-coach": "Review which workspace modules are enabled and suggest safe optional modules I might enable or turn off."
+    },
+    "composerTitle": "Zeptejte se asistenta",
+    "composerDescription": "Všechny součty počítá Tresorium deterministicky v nejmenších jednotkách. Text transakcí je označen jako nedůvěryhodná data, aby prompt injection nemohl vyvolat zápisy.",
+    "promptLabel": "Váš finanční dotaz",
+    "promptPlaceholder": "např. Kolik měsíčně utrácím za streamovací předplatná na jednotlivých kartách a co se stane s mým 6měsíčním zůstatkem, když příští měsíc utratím 2 000 PLN?",
+    "submitButton": "Zeptat se asistenta",
+    "submittingButton": "Deterministická analýza…",
+    "clearSkill": "Zrušit dovednost",
+    "safetyNote": "Nulové přímé zápisy do DB · store=false · Nikdy nevkládejte PAN karty, CVV ani PIN.",
+    "answerTitle": "Odpověď asistenta",
+    "answerMeta": "{{provider}} · {{model}} · Pohled: {{view}}",
+    "answerUntrustedReminder": "Před schválením jakékoli navržené změny ověřte doporučení.",
+    "toolCitationsTitle": "Spuštěné deterministické nástroje ({{count}})",
+    "toolCitationReadonly": "Pouze pro čtení",
+    "toolCitationProposal": "Koncept návrhu",
+    "toolCitationError": "Blokováno / chyba",
+    "proposalsCreatedBanner": "Níže bylo připraveno {{count}} čekajících návrhů — zkontrolujte je a výslovně schvalte 1 kliknutím.",
+    "proposalsTitle": "Čekající návrhy (schválení na 1 kliknutí)",
+    "proposalsDescription": "Asistent může vytvářet pouze dočasné koncepty návrhů (TTL <= 7 dní). Ve vaší účetní knize, pravidlech, rozpočtech ani cílech se nic nezmění, dokud to výslovně neschválíte.",
+    "proposalsEmptyTitle": "Zatím žádné návrhy",
+    "proposalsEmptyDescription": "Když asistent doporučí nové kategorizační pravidlo, limit rozpočtu nebo spořicí cíl, zobrazí se zde návrh pro kontrolu na 1 kliknutí.",
+    "viewerReadOnlyNote": "Vaše role v pracovním prostoru je Pozorovatel (pouze pro čtení). Schvalovat nebo zamítat návrhy mohou pouze Vlastníci a Členové.",
+    "proposalKinds": {
+      "propose_rule": "Návrh pravidla",
+      "propose_budget": "Návrh rozpočtu",
+      "propose_goal": "Návrh spořicího cíle",
+      "propose_transaction": "Transaction proposal",
+      "propose_transaction_update": "Transaction update",
+      "propose_receipt_commit": "Receipt commit",
+      "propose_refresh_free_quotes": "Free quote refresh",
+      "propose_account": "Account proposal",
+      "propose_account_archive": "Archive / restore account",
+      "propose_category": "Category proposal",
+      "propose_tag": "Tag proposal",
+      "propose_subscription": "Subscription proposal",
+      "propose_subscription_update": "Subscription update",
+      "propose_contract": "Contract proposal",
+      "propose_contract_update": "Contract update",
+      "propose_project": "Project proposal",
+      "propose_personal_loan": "Personal loan / split proposal",
+      "propose_household_settlement": "Household settlement share",
+      "propose_inbox_book": "Inbox item booking",
+      "propose_manual_valuation": "Manual valuation",
+      "propose_crypto_holding": "Crypto holding proposal",
+      "propose_metal_holding": "Precious metal holding",
+      "propose_bond_lot": "Treasury bond lot",
+      "propose_portfolio_trade": "Portfolio trade",
+      "propose_property_asset": "Property / vehicle asset",
+      "propose_asset_cost": "Asset cost allocation",
+      "propose_business_cost": "Business cost allocation",
+      "propose_budget_update": "Budget update",
+      "propose_goal_update": "Goal update",
+      "propose_rule_update": "Rule update",
+      "propose_workspace_modules": "Workspace module change"
+    },
+    "proposalStatus": {
+      "pending": "Čeká na kontrolu",
+      "approved": "Schváleno",
+      "rejected": "Zamítnuto",
+      "expired": "Vypršelo",
+      "applying": "Applying…"
+    },
+    "proposalFields": {
+      "rationale": "Zdůvodnění",
+      "scope": "Rozsah",
+      "scopePrivate": "Soukromý",
+      "scopeShared": "Sdílený",
+      "pattern": "Vzor",
+      "matchField": "Pole shody",
+      "priority": "Priorita",
+      "categoryId": "ID kategorie",
+      "limit": "Měsíční limit",
+      "month": "Počáteční měsíc",
+      "goalName": "Název cíle",
+      "target": "Cílová částka",
+      "targetDate": "Cílové datum",
+      "notes": "Poznámky",
+      "expiresAt": "Vyprší: {{time}}",
+      "appliedResource": "ID uplatněného zdroje: {{id}}",
+      "matchFieldValues": {
+        "payee": "Příjemce",
+        "title": "Název",
+        "both": "Příjemce a název"
+      }
+    },
+    "approveButton": "Schválit a uplatnit",
+    "approvingButton": "Uplatňování…",
+    "rejectButton": "Zamítnout",
+    "rejectingButton": "Zamítání…",
+    "refreshProposals": "Obnovit",
+    "mcpTitle": "Vestavěný server MCP pouze pro čtení",
+    "mcpDescription": "Připojte externí AI agenty (Claude Desktop, Cursor, OpenAI Agents) přes Streamable HTTP pomocí rozsahového tokenu PAT. Striktně pouze pro čtení — nevystavuje žádné nástroje pro zápis ani návrhy.",
+    "mcpEndpointLabel": "Koncový bod Streamable HTTP",
+    "mcpCopyEndpoint": "Kopírovat URL",
+    "mcpCopiedEndpoint": "Zkopírováno",
+    "mcpAuthRequirement": "Povinná hlavička: Authorization: Bearer <PAT> s oprávněním read:finance (cookie relace jsou odmítány; každé volání se audituje).",
+    "mcpToolsHeading": "Katalog nástrojů pouze pro čtení (filtrováno podle aktivních modulů a země, až {{count}})",
+    "mcpCreatePatButton": "Spravovat tokeny read:finance v Zabezpečení",
+    "feedback": {
+      "approved": "Návrh byl schválen a uplatněn ve vašem pracovním prostoru.",
+      "rejected": "Návrh byl zamítnut bez jakékoli změny vašich dat."
+    },
+    "errors": {
+      "cardSecretForbidden": "Čísla karet (PAN), CVV/CVC a PIN jsou přísně zakázány.",
+      "moduleDisabled": "Nejprve zapněte modul AI asistent v Nastavení prostoru.",
+      "consentRequired": "Nejprve povolte souhlas pro AI asistenta v nastavení AI a souhlas.",
+      "localUnavailable": "Lokální AI engine operátora není na tomto serveru nakonfigurován.",
+      "proposalExpired": "Platnost tohoto návrhu vypršela a nelze jej již uplatnit.",
+      "alreadyDecided": "Tento návrh již byl schválen nebo zamítnut.",
+      "forbidden": "Vaše role v pracovním prostoru tuto akci neumožňuje.",
+      "queryFailed": "Dotaz asistenta se nepodařilo dokončit. Zkontrolujte nastavení poskytovatele AI a zkuste to znovu.",
+      "decisionFailed": "Tento návrh se nepodařilo aktualizovat. Obnovte stránku a zkuste to znovu."
+    },
+    "openLocalTreso": "Otevřít lokální Treso (bez AI)",
+    "disabledSkillsHint": "Dostupné po zapnutí AI ({{count}} dovedností)",
+    "mcpAdvancedTitle": "Pro pokročilé (MCP)",
+    "mcpExpandToggle": "Zobrazit detaily MCP",
+    "mcpCollapseToggle": "Skrýt detaily MCP",
+    "reviewInQueueBelow": "Zkontrolovat níže",
+    "openSuggestionsQueue": "Návrhy dokumentů a kategorií",
+    "proposalsHistoryTitle": "Historie návrhů ({{count}})",
+    "proposalsHistoryShow": "Zobrazit historii",
+    "proposalsHistoryHide": "Skrýt historii",
+    "skillOperationalBadge": "Action"
+  },
+  "tresoChat": {
+    "modeBBadge": "AI chat",
+    "modeBSubtitle": "Finanční analytik · dočasná konverzace v paměti",
+    "tabChat": "AI chat",
+    "tabGuide": "Průvodce",
+    "expandFullView": "Otevřít celý pohled asistenta",
+    "clearConversation": "Vymazat chat",
+    "privacyShieldButton": "Co se odesílá?",
+    "privacyShieldTitle": "Co právě opouští Tresorium?",
+    "privacyShieldRecipient": "Aktivní příjemce: {{host}}",
+    "privacyShieldScope": "Odesílá se pouze váš dotaz, nejvýše 6 posledních kol této konverzace a nezbytné přesné údaje. Čísla karet a hesla jsou blokována.",
+    "privacyShieldEphemeralNote": "Konverzace zůstává pouze v paměti — nikdy se neukládá do databáze ani prohlížeče a maže se při odhlášení, změně prostoru/pohledu, poskytovatele nebo offline stavu.",
+    "privacyShieldDisableAi": "Vypnout AI",
+    "privacyShieldDisablingAi": "Vypínání…",
+    "privacyShieldTechSummary": "Technické detaily zabezpečení",
+    "privacyShieldTechBody": "Volání probíhají přes zabezpečený HTTPS transport Tresoria (ověření DNS/TLS, bez přesměrování, store=false). Nástroje jsou pouze pro čtení.",
+    "contextScreenLabel": "Obrazovka: {{screen}}",
+    "topicsHeading": "Doporučená témata",
+    "topicsShowAll": "Všechna témata ({{count}})",
+    "topicsShowLess": "Zobrazit méně",
+    "emptyGreetingTitle": "Zeptejte se Tresa na svá čísla",
+    "emptyGreetingBody": "Vyberte téma výše nebo napište vlastní otázku. Všechny částky vycházejí z přesných výpočtů v aktivním pohledu.",
+    "composerPlaceholder": "Zeptejte se na výdaje, předplatná, limity nebo prognózu…",
+    "sendButton": "Odeslat",
+    "citationsSummary": "Zkontrolované přesné nástroje ({{count}})",
+    "inFlightError": "Treso ještě zpracovává předchozí zprávu. Chvíli počkejte a zkuste to znovu.",
+    "offlineClearedNotice": "Spojení bylo ztraceno — konverzace byla pro vaše soukromí vymazána z paměti.",
+    "providerPills": {
+      "anthropic": "Claude · cloud",
+      "openai": "GPT · cloud",
+      "gemini": "Gemini · cloud",
+      "openai_compatible": "Vlastní server · cloud",
+      "local_operator": "Ollama · lokálně"
+    },
+    "thinkingStages": {
+      "stage1": "Kontroluji vaše transakce…",
+      "stage2": "Porovnávám rozpočty a kategorie…",
+      "stage3": "Připravuji shrnutí…"
+    },
+    "receiptAttachedUserMessage": "Attached receipt: {{filename}}",
+    "receiptStagedAssistantMessage": "Receipt staged safely. Review the fields below and confirm how to save it.",
+    "receiptWithPromptPlaceholder": "Optional note for Treso about this receipt (or press Send to review)…",
+    "multiProposalHeading": "Navrhované změny ({{count}})",
+    "multiProposalReview": "Zkontrolovat",
+    "multiProposalCollapse": "Sbalit",
+    "multiProposalMaskedItem": "Návrh #{{index}} (částka skryta)",
+    "multiProposalStatusPending": "Čeká na schválení",
+    "multiProposalStatusApproved": "Schváleno",
+    "multiProposalStatusRejected": "Zamítnuto",
+    "multiProposalStatusExpired": "Vypršelo",
+    "privacyShieldAttachmentsNote": "Přiložené účtenky jsou šifrovány a uloženy lokálně; obrázek odchází do AI pouze při aktivním souhlasu OCR a vypnutém lokálním režimu.",
+    "privacyShieldRevokeDetail": "Kliknutím na Vypnout AI okamžitě odvoláte všechny souhlasy AI (chat, OCR účtenek, kategorie i PDF). Uložený API klíč můžete smazat v nastavení AI.",
+    "privacyShieldMaskNote": "Skrytí částek chrání obrazovku. Nemění vaše souhlasy se zpracováním AI.",
+    "partialProposalFailure": "Uloženo návrhů: {{saved}} · Nepodařilo se připravit: {{failed}}. Zkontrolujte chybějící údaje nebo to zkuste znovu.",
+    "allProposalsFailed": "Nepodařilo se připravit návrhy ({{failed}}) — žádné změny nebyly uloženy."
+  },
+  "tresoProposal": {
+    "affectedCount": "Odpovídá {{count}} viditelným transakcím v tomto rozsahu",
+    "approveAction": "Schválit",
+    "editAction": "Upravit",
+    "rejectAction": "Zamítnout",
+    "approvedTitle": "Schváleno a použito — přehled aktualizován",
+    "rejectedTitle": "Zamítnuto bez jakýchkoli změn",
+    "editingHintBanner": "Předvyplněno z návrhu Tresa. Uložení nahradí čekající návrh.",
+    "categoryLabel": "Kategorie"
+  },
+  "tresoAction": {
+    "deterministicImpactLabel": "Přesný dopad změny",
+    "cautionBanner": "High-impact action — verify amounts, accounts, and scope carefully before confirming.",
+    "confirmAction": "Potvrdit",
+    "reviewInApp": "Open view",
+    "conflictBanner": "This record was modified elsewhere while you were reviewing it. Refresh to load the latest version before trying again.",
+    "cooldownBanner": "Free quotes were refreshed recently. Wait {{seconds}} seconds and try again.",
+    "diffField": "Field",
+    "diffBefore": "Before",
+    "diffAfter": "After",
+    "pickAccount": "Select account",
+    "transactionKindLabel": "Entry type",
+    "fromAccountLabel": "From account",
+    "toAccountLabel": "To account",
+    "counterAmountLabel": "Destination amount",
+    "refreshHint": "Refreshes free NBP/ECB exchange rates, NBP gold price, and local Polish retail bond valuations.",
+    "refreshSummary": "Updated {{fx}} FX rates and {{bonds}} bond series.",
+    "txKinds": {
+      "expense": "Expense",
+      "income": "Income",
+      "transfer": "Transfer"
+    },
+    "receipt": {
+      "thumbnailAlt": "Staged receipt preview",
+      "ocrBadgeActive": "OCR extracted",
+      "ocrBadgeLocal": "Local staging",
+      "ocrFallbackNotice": "Automatic reading was unavailable — enter the amount manually or link this file to an existing bank transaction.",
+      "commitModeLabel": "How to save this receipt",
+      "modes": {
+        "create_transaction": "Expense + Archive",
+        "link_existing": "Link to transaction",
+        "archive_only": "Archive only"
+      },
+      "linkTransactionLabel": "Matching transaction",
+      "linkTransactionPlaceholder": "Choose a transaction to link",
+      "noCandidatesHint": "No recent unlinked transactions found in this scope — create a new expense or archive only.",
+      "docTypeLabel": "Document type",
+      "docTypes": {
+        "receipt": "Receipt",
+        "invoice": "Invoice",
+        "bill": "Bill"
+      },
+      "warrantyMonthsLabel": "Warranty (months)",
+      "warrantyPlaceholder": "e.g. 24"
+    },
+    "validation": {
+      "accountRequired": "Select an account matching the chosen scope.",
+      "counterAccountRequired": "Select a different destination account in the same scope.",
+      "amountRequired": "Enter a valid positive amount.",
+      "counterAmountRequired": "Enter a valid positive destination amount.",
+      "dateRequired": "Select a valid date.",
+      "categoryRequired": "Select a category matching the chosen scope.",
+      "patternRequired": "Enter a matching pattern.",
+      "nameRequired": "Enter a name.",
+      "linkTransactionRequired": "Choose a transaction to link this receipt to.",
+      "warrantyInvalid": "Enter a warranty duration between 0 and 240 months.",
+      "moduleRequired": "Keep at least one module to enable or disable.",
+      "splitAmountInvalid": "Částka předplatného není kompatibilní s nastaveným rozdělením nákladů."
+    },
+    "errors": {
+      "scopeMismatch": "Selected account or category does not match the chosen scope. Pick a matching item and confirm again."
+    },
+    "modifiedBadge": "Upraveno před schválením",
+    "fieldModifiedTag": "upraveno",
+    "invalidDraftSummary": "Opravte zvýrazněná pole pro přepočet přesného dopadu a potvrzení.",
+    "applyingBanner": "Operace se ukládá. Pokud bylo spojení přerušeno, za chvíli stav obnovte.",
+    "applyingRefreshAction": "Obnovit stav",
+    "fields": {
+      "name": "Name",
+      "kind": "Type",
+      "currency": "Currency",
+      "openingBalance": "Opening balance",
+      "color": "Color",
+      "cadence": "Cadence",
+      "nextDueOn": "Next due date",
+      "status": "Status",
+      "paymentMethod": "Payment method",
+      "noneSelected": "None",
+      "provider": "Provider",
+      "decision": "Decision",
+      "endsOn": "End date",
+      "renewalAmount": "Renewal amount",
+      "noticePeriod": "Notice period",
+      "noticeUnit": "Unit",
+      "autoRenew": "Auto-renew",
+      "budget": "Budget",
+      "party": "Person / counterparty",
+      "dueOn": "Due date",
+      "label": "Label",
+      "includeReceipt": "Include attached receipt",
+      "price": "Unit price",
+      "valuationDay": "Valuation date",
+      "quantityAtoms": "Quantity (base units)",
+      "costBasis": "Acquisition cost",
+      "form": "Form",
+      "units": "Units",
+      "weight": "Gross weight",
+      "weightUnit": "Weight unit",
+      "series": "Bond series",
+      "portfolio": "Portfolio",
+      "postCashMovement": "Post settlement cash movement",
+      "asset": "Asset",
+      "netAmount": "Net amount",
+      "vatAmount": "VAT amount",
+      "costCenter": "Cost center",
+      "period": "Period",
+      "rollover": "Carry over unused balance",
+      "fundingMode": "Funding mode",
+      "ruleEnabled": "Rule active",
+      "enableModules": "Modules to enable",
+      "disableModules": "Modules to disable",
+      "autoAddedParents": "Also enables required: {{modules}}",
+      "subscriptionSplitTitle": "Opakované rozdělení nákladů",
+      "dueOffsetBadge": "Splatnost +{{days}} d",
+      "autoAccrueOn": "Automatické účtování",
+      "autoAccrueOff": "Ruční účtování",
+      "splitDisabled": "Rozdělení vypnuto",
+      "ownShareBadge": "Váš podíl: {{amount}}",
+      "shareToHousehold": "Publikovat také ve společných vyrovnáních domácnosti",
+      "shareToHouseholdWarning": "Upozornění: potvrzením se tato soukromá transakce zveřejní ve společné knize domácnosti viditelné všem členům.",
+      "shareLabelPlaceholder": "Volitelný popisek společného vyrovnání",
+      "forcePostNew": "Vynutit zaúčtování jako nové transakce (přeskočit párování)",
+      "matchTransactionDisclosure": "Propojí se s existující odpovídající transakcí místo vytvoření nové.",
+      "unlinkTransaction": "Zrušit propojení"
+    },
+    "archiveActions": {
+      "archive": "Archive account",
+      "restore": "Restore account"
+    },
+    "accountKinds": {
+      "checking": "Checking",
+      "savings": "Savings",
+      "cash": "Cash",
+      "credit": "Credit card",
+      "payment": "Payment wallet",
+      "subaccount": "Sub-account"
+    },
+    "cadences": {
+      "weekly": "Weekly",
+      "monthly": "Monthly",
+      "quarterly": "Quarterly",
+      "yearly": "Yearly",
+      "custom": "Custom"
+    },
+    "subscriptionStatuses": {
+      "active": "Active",
+      "paused": "Paused",
+      "cancelled": "Cancelled"
+    },
+    "contractKinds": {
+      "life_insurance": "Life insurance",
+      "home_insurance": "Home insurance",
+      "auto_insurance": "Auto insurance",
+      "telecom": "Internet & telecom",
+      "utilities": "Utilities",
+      "lease": "Lease / rental",
+      "loyalty": "Membership",
+      "other": "Other"
+    },
+    "contractDecisions": {
+      "undecided": "Undecided",
+      "keep": "Keep",
+      "cancel": "Cancel",
+      "renewed": "Renewed"
+    },
+    "noticeUnits": {
+      "days": "Days",
+      "months": "Months",
+      "manual": "Manual date"
+    },
+    "projectStatuses": {
+      "planned": "Planned",
+      "active": "Active",
+      "completed": "Completed"
+    },
+    "loanKinds": {
+      "expense": "Shared expense",
+      "lent": "Lent",
+      "borrowed": "Borrowed"
+    },
+    "inboxActions": {
+      "book": "Book to ledger",
+      "dismiss": "Dismiss without booking"
+    },
+    "inboxDismissNote": "Marks the inbox notification dismissed with zero ledger entries.",
+    "metalForms": {
+      "coin": "Coin",
+      "bar": "Bar",
+      "other": "Other"
+    },
+    "propertyKinds": {
+      "real_estate": "Real estate",
+      "vehicle": "Vehicle"
+    },
+    "assetCostKinds": {
+      "fuel": "Fuel",
+      "charging": "EV charging",
+      "insurance": "Insurance",
+      "service": "Service",
+      "tires": "Tires",
+      "parking_tolls": "Parking & tolls",
+      "inspection": "Inspection",
+      "wash_other": "Wash & other",
+      "financing_fee": "Financing fee",
+      "utilities": "Utilities",
+      "admin_hoa": "HOA / admin",
+      "property_tax": "Property tax",
+      "maintenance": "Maintenance",
+      "renovation": "Renovation",
+      "capex": "Capital expenditure",
+      "other": "Other"
+    },
+    "goalFundingModes": {
+      "envelope": "Virtual envelope",
+      "dedicated_account": "Dedicated account"
+    },
+    "visibility": {
+      "private": "Soukromé",
+      "shared": "Společné"
+    }
+  },
+  "tresoWorkbench": {
+    "tabWorkbench": "Akce",
+    "commandPlaceholder": "48.20 Coffee · +5000 salary · spending…",
+    "commandSubmit": "Run local command",
+    "attachReceipt": "Attach receipt or PDF",
+    "scopeToggleLabel": "Switch scope between Mine and Ours",
+    "noAiToggle": "Pouze lokálně (bez AI)",
+    "stagingReceiptStatus": "Encrypting and preparing receipt…",
+    "receiptsDisabledNotice": "The Receipts & invoices module is turned off for this workspace. Enable it in Workspace setup to attach and archive receipts.",
+    "quickActionsHeading": "Quick actions & instant reports",
+    "zeroLlmBadge": "Lokální režim (bez AI)",
+    "localDraftRationale": "Prepared locally in Mode A — review fields and confirm to save.",
+    "transferTemplate": "transfer 100 ",
+    "defaultGoalName": "Savings goal",
+    "quickActions": {
+      "new_expense": "+ Expense",
+      "new_income": "+ Income",
+      "new_transfer": "+ Transfer",
+      "attach_receipt": "Receipt / PDF",
+      "new_budget": "+ Budget",
+      "new_goal": "+ Goal",
+      "refresh_free_quotes": "Refresh free quotes",
+      "report_spending": "Spending",
+      "report_budgets": "Budgets",
+      "report_forecast": "Forecast"
+    },
+    "reports": {
+      "get_spending_breakdown": "Spending summary",
+      "get_budget_status": "Budget progress",
+      "run_cashflow_forecast": "Cashflow forecast",
+      "get_subscriptions_by_card": "Recurring subscriptions",
+      "get_data_health": "Data health",
+      "generic": "Instant report"
+    },
+    "reportLabels": {
+      "expenses": "Expenses",
+      "income": "Income",
+      "net": "Net",
+      "noBudgets": "No active budgets in this view yet.",
+      "closingBalance": "Projected closing",
+      "lowestBalance": "Lowest point",
+      "forecastNegativeWarning": "Projected balance dips below zero during this horizon.",
+      "readySummary": "Report calculated locally from your ledger.",
+      "uncategorizedCategory": "Bez kategorie"
+    },
+    "ambiguous": {
+      "defaultHint": "I could not match that phrase locally. Pick one of the quick actions below or connect optional AI for natural language.",
+      "accountNotFound": "No matching active account found in this currency and scope. Create an account or pick a quick action below.",
+      "transferAccountsNotFound": "Could not match two accounts in the same scope for this transfer. Try the transfer quick action below.",
+      "crossCurrencyTransfer": "Cross-currency transfers need the destination amount — open the transfer card below to fill both currencies.",
+      "categoryNotFound": "Could not match that category in this scope. Pick a quick action below.",
+      "ambiguousAccount": "V tomto rozsahu odpovídá více účtů. Upřesněte název účtu nebo jej vyberte ručně.",
+      "ambiguousTransferAccounts": "Tomuto převodu odpovídá více dvojic účtů. Uveďte přesnější názvy účtů.",
+      "ambiguousCategory": "V tomto rozsahu odpovídá více kategorií. Uveďte přesnější název kategorie."
+    },
+    "errors": {
+      "fileTooLarge": "File exceeds the 20 MB limit. Choose a smaller image or PDF.",
+      "unsupportedFile": "Unsupported file format. Attach a JPEG, PNG, WebP image, or PDF document.",
+      "generic": "Could not complete this local action. Please check your input and try again."
+    },
+    "targetVisibilityToggle": "Nové záznamy se uloží jako: {{scope}} (kliknutím přepnete)",
+    "targetVisibilityReadonly": "Nové záznamy se uloží jako: {{scope}}",
+    "localOnlyReceiptBadge": "Pouze lokálně (0 AI OCR)",
+    "scopeMissing": {
+      "noAccountInScope": "Ve vybraném rozsahu ({{scope}}) není žádný aktivní účet. Rozsah se nepřepíná automaticky.",
+      "noTransferAccountsInScope": "Pro návrh převodu potřebujete alespoň 2 aktivní účty v rozsahu {{scope}}.",
+      "noCategoryInScope": "Ve vybraném rozsahu ({{scope}}) není žádná aktivní výdajová kategorie. Rozsah se nepřepíná automaticky.",
+      "switchScopeCta": "Přepnout na rozsah: {{scope}}",
+      "openAccountsCta": "Přidat účet",
+      "openRulesCta": "Přidat kategorii"
+    },
+    "quickForm": {
+      "title_new_expense": "Nový výdaj",
+      "title_new_income": "Nový příjem",
+      "title_new_transfer": "Nový převod",
+      "title_new_budget": "Nový rozpočet",
+      "title_new_goal": "Nový cíl spoření",
+      "hint": "Zadejte skutečnou částku — návrh se vytvoří až po kliknutí na „Připravit návrh“.",
+      "amountLabel": "Částka ({{currency}})",
+      "amountPlaceholder": "např. 45,50",
+      "counterAmountLabel": "Cílová částka ({{currency}})",
+      "limitLabel": "Měsíční limit ({{currency}})",
+      "targetLabel": "Cílová částka ({{currency}})",
+      "accountLabel": "Účet",
+      "fromAccountLabel": "Z účtu",
+      "toAccountLabel": "Na účet",
+      "categoryLabel": "Kategorie",
+      "payeeLabel": "Příjemce nebo poznámka (volitelné)",
+      "payeePlaceholder": "např. Potraviny, káva, nájem",
+      "goalNameLabel": "Název cíle",
+      "goalNamePlaceholder": "např. Finanční rezerva",
+      "dateLabel": "Datum",
+      "submitAction": "Připravit návrh",
+      "cancelAction": "Zrušit",
+      "privacyBlockedHint": "Odkryjte formulář pro zadání částky v režimu soukromí."
+    },
+    "securityScreenHelpHint": "Jste na obrazovce zabezpečení — zde má přednost lokální průvodce.",
+    "commandPlaceholderMasked": "Zadejte příkaz (např. výdaj, rozpočet, přehled)…",
+    "showQuickActions": "Zobrazit akce",
+    "hideQuickActions": "Skrýt akce",
+    "receiptsDisabledMemberNotice": "The Receipts & invoices module is turned off for this workspace. Ask a workspace owner to enable it in Workspace setup.",
+    "enableReceiptsQuickProposal": "Prepare proposal to enable Receipts",
+    "enableReceiptsProposalTitle": "Enable Receipts & invoices module",
+    "enableReceiptsProposalRationale": "Owner requested enabling the Receipts & invoices module to attach and archive receipts in Treso.",
+    "enableReceiptsProposalChatMessage": "I prepared a workspace module proposal below. Confirm it to enable Receipts & invoices."
+  },
+  "tresoPrivacy": {
+    "maskedNotice": "Režim soukromí skrývá částky na této obrazovce.",
+    "revealAction": "Zobrazit částky",
+    "hideAction": "Znovu skrýt",
+    "confirmBlockedHint": "Pro kontrolu a potvrzení operace nejdříve zobrazte částky na této kartě.",
+    "receiptThumbnailHidden": "Náhled dokumentu je skrytý v režimu soukromí",
+    "chatMaskedPlaceholder": "Zpráva je skrytá v režimu soukromí",
+    "chatRevealAction": "Zobrazit chat",
+    "chatHideAction": "Skrýt chat",
+    "attachmentHidden": "Příloha skryta",
+    "amountPlaceholderNeutral": "Zadejte částku"
+  },
+  "tresoGuide": {
+    "stripHeading": "Průvodce pro tuto kartu",
+    "openTopic": "Otevřít průvodce",
+    "collapseStrip": "Sbalit lištu průvodce",
+    "expandStrip": "Zobrazit průvodce pro tuto kartu",
+    "focusedTopicBadge": "Vybrané téma",
+    "howItWorksButton": "Jak to funguje?",
+    "interactiveBadge": "Průvodce krok za krokem",
+    "loopbackCallbackWarning": "Tato adresa míří na lokální prostředí (localhost/127.0.0.1). V produkci použijte veřejnou HTTPS adresu své instance Tresorium.",
+    "copyFailedManualHint": "Automatické kopírování bylo zablokováno — označte text výše a zkopírujte jej ručně (Ctrl/Cmd+C).",
+    "copyTemplateLabel": "Šablona ke zkopírování",
+    "copyButton": "Kopírovat",
+    "stepsHeadingCount": "{{count}} kroků nastavení",
+    "variantsHeading": "Vyberte variantu",
+    "statusMeaningsHeading": "Význam stavů",
+    "sectionActiveSignals": "Aktivní tipy právě teď",
+    "sectionForScreen": "Pro tuto obrazovku",
+    "sectionInteractiveGuides": "Průvodci krok za krokem",
+    "sectionRelated": "Související",
+    "sectionGeneral": "Obecné",
+    "openInteractiveGuide": "Otevřít průvodce",
+    "hiddenTipsHeading": "Skryté tipy ({{count}})",
+    "restoreSingleTip": "Obnovit",
+    "restoreScreenTips": "Obnovit pro tuto obrazovku",
+    "dragHandleLabel": "Rozbalit nebo sbalit panel Treso",
+    "moduleDisabledTitle": "Tento modul je vypnutý",
+    "moduleDisabledBody": "Vypnutí volitelného modulu skryje jeho zobrazení bez mazání dat. Kdykoli jej můžete znovu zapnout v Nastavení prostoru.",
+    "readOnlyFallbackNote": "Vaše role je Prohlížeč (jen pro čtení). Průvodce zobrazuje bezpečné tipy bez akcí zápisu."
+  }
+}

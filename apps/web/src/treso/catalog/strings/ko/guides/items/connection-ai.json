@@ -1,0 +1,40 @@
+{
+  "title": "선택적 AI (개인 BYOK 키 또는 로컬 Ollama)",
+  "badge": "기본 비활성화 · 항목별 선택 동의",
+  "summary": "Tresorium의 모든 핵심 기능, 로컬 Treso 명령 및 가이드는 AI 없이도 완벽하게 작동합니다. 대화형 분석이나 영수증 OCR이 필요할 때만 개인 클라우드 키 또는 로컬 Ollama를 연결하세요.",
+  "steps": {
+    "choose_mode": {
+      "title": "클라우드 BYOK 또는 로컬 Ollama 선택",
+      "body": "개인 API 키(Claude, OpenAI, Gemini, OpenRouter) 또는 서버 운영자가 구성한 로컬 Ollama 서버 중 하나를 선택하세요."
+    },
+    "save_provider": {
+      "title": "'AI 및 동의' 설정에 구성 저장",
+      "body": "워크스페이스 금고에 API 키를 암호화 저장하거나 로컬 Ollama를 선택한 뒤 활성 수신 호스트를 확인하세요."
+    },
+    "enable_consents": {
+      "title": "원하는 동의 항목만 활성화",
+      "body": "Treso 채팅, 영수증 OCR, 카테고리 제안을 개별적으로 켜고 끌 수 있으며 클릭 한 번으로 언제든 완전 로컬 모드로 돌아갈 수 있습니다."
+    }
+  },
+  "copyBoxes": {
+    "ai_checklist": {
+      "label": "AI 프라이버시 안전장치",
+      "content": "• 채팅 대화는 엄격히 브라우저 메모리에만 유지\n• 카드 번호(PAN), CVV, PIN은 양방향에서 차단\n• AI 도구는 사용자의 명시적 '확인' 클릭 없이 장부를 절대 수정하지 않음"
+    }
+  },
+  "externalLinks": {
+    "signup": "AI 공급자 콘솔 열기 (Anthropic)"
+  },
+  "caveat": "AI를 활성화하더라도 모든 쓰기 작업은 정확한 변경 내역이 담긴 제안 미리보기 카드를 거치며 사용자의 명시적 확인이 필요합니다.",
+  "primaryCtaLabel": "AI 및 동의 설정 열기",
+  "keywords": [
+    "ai",
+    "byok",
+    "ollama",
+    "claude",
+    "openai",
+    "gemini",
+    "동의",
+    "채팅"
+  ]
+}

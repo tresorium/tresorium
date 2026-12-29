@@ -1,0 +1,255 @@
+{
+  "export-backup-guide": {
+    "title": "Pełna kopia sejfu zawsze pod ręką",
+    "body": "W każdej chwili wyeksportujesz całą księgę, dokumenty i schemat OpenAPI lokalnie, bez uzależnienia od dostawcy. Przechowuj kopię offline razem z zestawem ratunkowym.",
+    "actionLabel": "Przewodnik kopii i przywracania",
+    "keywords": [
+      "eksport",
+      "kopia",
+      "backup",
+      "archiwum",
+      "openapi",
+      "zip"
+    ]
+  },
+  "connections-test-failed-help": {
+    "title": "Test połączenia zgłosił błąd — sprawdź plan i klucz",
+    "body": "Najczęstsza przyczyna to niedopasowany poziom planu (np. Demo vs Pro w CoinGecko) albo spacja w kluczu. Otwórz instrukcję na karcie dostawcy.",
+    "actionLabel": "Przewodnik Enable Banking",
+    "keywords": [
+      "błąd",
+      "test",
+      "połączenie",
+      "api",
+      "klucz",
+      "coingecko",
+      "twelvedata"
+    ]
+  },
+  "security-passkeys-2fa": {
+    "title": "Passkeys, 2FA, sesje i tokeny PAT pod pełną kontrolą",
+    "body": "Dodaj klucz Passkey lub aplikację TOTP 2FA, przeglądaj aktywne urządzenia i twórz osobne tokeny PAT tylko z minimalnym wymaganym zakresem uprawnień.",
+    "actionLabel": "Przewodnik aliasów i Skrzynki",
+    "keywords": [
+      "bezpieczeństwo",
+      "passkey",
+      "2fa",
+      "totp",
+      "sesje",
+      "pat",
+      "token",
+      "aliasy"
+    ]
+  },
+  "security-2fa-off-help": {
+    "title": "Włącz 2FA (TOTP) albo dodaj klucz Passkey",
+    "body": "Twoje konto chroni obecnie tylko hasło. Dodanie drugiego składnika lub klucza Passkey znacząco podnosi bezpieczeństwo sejfu finansowego.",
+    "keywords": [
+      "2fa",
+      "totp",
+      "passkey",
+      "hasło",
+      "bezpieczeństwo"
+    ]
+  },
+  "emergency-age-bundle": {
+    "title": "Zaszyfrowana teczka awaryjna .zip.age dla bliskich",
+    "body": "Przygotuj mapę kont, polis i kontaktów zaszyfrowaną kluczem publicznym age odbiorcy. Bliscy odszyfrują ją lokalnie bez dostępu do serwerów Tresorium.",
+    "actionLabel": "Przewodnik odzyskiwania age",
+    "keywords": [
+      "teczka",
+      "awaryjna",
+      "age",
+      "odzyskiwanie",
+      "bliscy",
+      "offline"
+    ]
+  },
+  "emergency-no-secrets-rule": {
+    "title": "Teczka awaryjna bez haseł, PIN-ów i seedów",
+    "body": "Nigdy nie wpisuj tu kluczy prywatnych age, haseł bankowych ani słów odzyskiwania portfeli krypto — zapisz wyłącznie, gdzie są bezpiecznie przechowywane.",
+    "actionLabel": "Przejdź do pakietu awaryjnego",
+    "keywords": [
+      "teczka",
+      "sekrety",
+      "seed",
+      "hasło",
+      "klucz prywatny",
+      "bezpieczeństwo"
+    ]
+  },
+  "emergency-review-due-help": {
+    "title": "Czas na okresowy przegląd Teczki awaryjnej",
+    "body": "Minęło sporo czasu od ostatniej aktualizacji instrukcji. Sprawdź listę instytucji, odbiorców kluczy age i wykonaj szybki test odszyfrowania offline.",
+    "actionLabel": "Instrukcja testu odszyfrowania",
+    "keywords": [
+      "przegląd",
+      "teczka",
+      "awaryjna",
+      "test",
+      "age"
+    ]
+  },
+  "data-health-fix-priority": {
+    "title": "Od czego zacząć naprawy w Kondycji danych?",
+    "body": "Najpierw zamknij czerwone luki w wyciągach, salda otwarcia i konflikty importu — to one wpływają na salda i podatki. Braki notowań rynkowych są zgrupowane osobno poniżej.",
+    "actionLabel": "Przejdź do listy problemów",
+    "keywords": [
+      "kondycja danych",
+      "luki",
+      "wyciągi",
+      "saldo otwarcia",
+      "konflikty"
+    ]
+  },
+  "data-health-critical-signal": {
+    "title": "Krytyczne braki wpływają na kompletność raportów",
+    "body": "Skorzystaj z bezpośredniego linku Napraw przy każdym błędzie krytycznym przed sprawdzaniem rocznych raportów podatkowych lub historii majątku.",
+    "actionLabel": "Przejdź do najważniejszej naprawy",
+    "keywords": [
+      "kondycja danych",
+      "krytyczne",
+      "błąd",
+      "napraw"
+    ]
+  },
+  "ai-settings-byok-local": {
+    "title": "AI wyłącznie za zgodą: własny klucz BYOK lub lokalna Ollama",
+    "body": "Tresorium działa w 100% lokalnie, dopóki nie wybierzesz dostawcy i nie włączysz konkretnych zgód. Klucze API są szyfrowane w sejfie, a wszystkie zgody możesz wyłączyć jednym kliknięciem.",
+    "actionLabel": "Przewodnik konfiguracji AI",
+    "keywords": [
+      "ai",
+      "ustawienia",
+      "byok",
+      "ollama",
+      "zgody",
+      "prywatność"
+    ]
+  },
+  "ai-settings-local-unavailable-signal": {
+    "title": "Lokalny silnik AI jest niedostępny na tym serwerze",
+    "body": "Tresorium nigdy nie przełącza się po cichu na chmurę. Wybierz własnego dostawcę BYOK albo poproś operatora serwera o uruchomienie lokalnej Ollamy.",
+    "keywords": [
+      "ollama",
+      "lokalny",
+      "niedostępny",
+      "ustawienia ai"
+    ]
+  },
+  "assistant-proposals-workflow": {
+    "title": "Dokładne narzędzia odczytowe, propozycje i ulotny czat",
+    "body": "Każda kwota pochodzi z narzędzi tylko do odczytu w aktywnym widoku. Rozmowa istnieje wyłącznie w pamięci przeglądarki, a zaproponowane transakcje, budżety, reguły i cele czekają poniżej na Twoje zatwierdzenie.",
+    "actionLabel": "Przejdź do propozycji",
+    "keywords": [
+      "asystent",
+      "treso",
+      "propozycje",
+      "tematy",
+      "czat",
+      "mcp"
+    ]
+  },
+  "assistant-disabled-mode-a-signal": {
+    "title": "Korzystaj z lokalnego Treso bez włączania AI",
+    "body": "Otwórz szufladę Treso w dowolnym momencie, aby uruchamiać szybkie raporty wydatków i budżetów, dodawać wpisy, dołączać lokalne paragony i czytać kontekstowe poradniki.",
+    "actionLabel": "Przewodnik konfiguracji AI",
+    "keywords": [
+      "asystent",
+      "lokalny",
+      "bez ai",
+      "treso"
+    ]
+  },
+  "suggestions-vs-assistant-queue": {
+    "title": "Szkice dokumentów i kategorii a propozycje z Treso",
+    "body": "Tutaj trafiają opcjonalne szkice AI z odczytu paragonów, kategorii i wyciągów PDF — Twoje reguły zawsze działają przed AI. Propozycje operacji z czatu i szybkich poleceń znajdziesz na ekranie /assistant.",
+    "actionLabel": "Otwórz operacje Treso",
+    "keywords": [
+      "sugestie",
+      "szkice",
+      "ocr",
+      "kategorie",
+      "kolejka",
+      "akceptacja"
+    ]
+  },
+  "suggestions-pending-signal": {
+    "title": "Masz oczekujące szkice do przejrzenia",
+    "body": "Możesz poprawić sprzedawcę, kwotę lub kategorię przed zapisem. Nic nie zmienia się w księdze ani dokumentach, dopóki nie klikniesz Zatwierdź i zapisz.",
+    "actionLabel": "Przejdź do szkiców",
+    "keywords": [
+      "sugestie",
+      "oczekujące",
+      "przejrzyj",
+      "zatwierdź"
+    ]
+  },
+  "export-restore-verify": {
+    "title": "Zawsze sprawdź podgląd przywracania przed zapisem",
+    "body": "Wybierz plik ZIP i zakres danych, aby wygenerować bezpieczny podgląd ze skrótem SHA-256 i liczbą rekordów per tabela. Zatwierdzenie przywracania wymaga reautoryzacji hasłem Właściciela.",
+    "actionLabel": "Przewodnik kopii i przywracania",
+    "keywords": [
+      "eksport",
+      "przywracanie",
+      "podgląd",
+      "sha256",
+      "reautoryzacja"
+    ]
+  },
+  "export-scope-warning-signal": {
+    "title": "Pełna kopia eksportuje wszystkie dostępne zakresy",
+    "body": "Mimo wybranego filtra widoku Moje lub Nasze, plik ZIP z kopią danych obejmuje cały dostępny dla Ciebie zakres w tej przestrzeni.",
+    "actionLabel": "Przewodnik kopii i przywracania",
+    "keywords": [
+      "eksport",
+      "zakres",
+      "wszystkie",
+      "kopia",
+      "prywatność"
+    ]
+  },
+  "onboarding-step-1-locale": {
+    "title": "Krok 1: Język, kraj i waluta bazowa",
+    "body": "Wybierz język interfejsu, kraj przestrzeni (decyduje o aktywnych pakietach krajowych), strefę czasową oraz walutę bazową. Możesz wrócić tu w każdej chwili.",
+    "keywords": [
+      "konfiguracja",
+      "język",
+      "kraj",
+      "waluta",
+      "strefa czasowa"
+    ]
+  },
+  "onboarding-step-2-goals": {
+    "title": "Krok 2: Wybierz cele albo spokojny preset",
+    "body": "Zacznij od trybu Prosty lub Standard, aby nawigacja była lekka i czytelna — włączaj tylko te funkcje, których faktycznie potrzebujesz dziś.",
+    "keywords": [
+      "konfiguracja",
+      "preset",
+      "cele",
+      "prosty",
+      "standard"
+    ]
+  },
+  "onboarding-step-3-modules": {
+    "title": "Krok 3: Bezpieczne włączanie i wyłączanie modułów",
+    "body": "Włączenie modułu dodaje jego ekran do nawigacji, a wyłączenie jedynie go ukrywa — żadne zapisane wcześniej dane nigdy nie są usuwane.",
+    "keywords": [
+      "konfiguracja",
+      "moduły",
+      "włącz",
+      "wyłącz",
+      "bezpieczne"
+    ]
+  },
+  "onboarding-step-4-appearance": {
+    "title": "Krok 4: Motyw, układ i opcjonalny pakiet reguł",
+    "body": "Podglądaj na żywo tryb jasny/ciemny oraz układ paska bocznego lub górnego przed zapisem. Możesz też od razu włączyć startowy pakiet reguł kategoryzacji.",
+    "keywords": [
+      "konfiguracja",
+      "motyw",
+      "wygląd",
+      "układ",
+      "pakiet reguł"
+    ]
+  }
+}

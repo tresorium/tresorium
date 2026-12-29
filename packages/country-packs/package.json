@@ -1,0 +1,97 @@
+{
+  "name": "@tresorium/country-packs",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "@tresorium/source": "./src/index.ts",
+      "types": "./dist/src/index.d.ts",
+      "import": "./dist/src/index.js"
+    },
+    "./pl": {
+      "@tresorium/source": "./pl/index.ts",
+      "types": "./dist/pl/index.d.ts",
+      "import": "./dist/pl/index.js"
+    },
+    "./pl/banks": {
+      "@tresorium/source": "./pl/banks.ts",
+      "types": "./dist/pl/banks.d.ts",
+      "import": "./dist/pl/banks.js"
+    },
+    "./pl/brokers": {
+      "@tresorium/source": "./pl/brokers.ts",
+      "types": "./dist/pl/brokers.d.ts",
+      "import": "./dist/pl/brokers.js"
+    },
+    "./pl/fx": {
+      "@tresorium/source": "./pl/fx.ts",
+      "types": "./dist/pl/fx.d.ts",
+      "import": "./dist/pl/fx.js"
+    },
+    "./pl/taxFx": {
+      "@tresorium/source": "./pl/taxFx.ts",
+      "types": "./dist/pl/taxFx.d.ts",
+      "import": "./dist/pl/taxFx.js"
+    },
+    "./pl/macro": {
+      "@tresorium/source": "./pl/macro.ts",
+      "types": "./dist/pl/macro.d.ts",
+      "import": "./dist/pl/macro.js"
+    },
+    "./pl/wrappers": {
+      "@tresorium/source": "./pl/wrappers.ts",
+      "types": "./dist/pl/wrappers.d.ts",
+      "import": "./dist/pl/wrappers.js"
+    },
+    "./pl/bonds": {
+      "@tresorium/source": "./pl/bonds.ts",
+      "types": "./dist/pl/bonds.d.ts",
+      "import": "./dist/pl/bonds.js"
+    },
+    "./pl/pit38": {
+      "@tresorium/source": "./pl/pit38.ts",
+      "types": "./dist/pl/pit38.d.ts",
+      "import": "./dist/pl/pit38.js"
+    },
+    "./pl/oki": {
+      "@tresorium/source": "./pl/oki.ts",
+      "types": "./dist/pl/oki.d.ts",
+      "import": "./dist/pl/oki.js"
+    },
+    "./pl/rentalTax": {
+      "@tresorium/source": "./pl/rentalTax.ts",
+      "types": "./dist/pl/rentalTax.d.ts",
+      "import": "./dist/pl/rentalTax.js"
+    },
+    "./pl/business": {
+      "@tresorium/source": "./pl/business.ts",
+      "types": "./dist/pl/business.d.ts",
+      "import": "./dist/pl/business.js"
+    },
+    "./pl/vehicleTax": {
+      "@tresorium/source": "./pl/vehicleTax.ts",
+      "types": "./dist/pl/vehicleTax.d.ts",
+      "import": "./dist/pl/vehicleTax.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node -e \"const fs = require('node:fs'); fs.mkdirSync('dist/pl/data', { recursive: true }); for (const f of ['sources.json', 'cpi.csv', 'reference.csv']) fs.copyFileSync('pl/data/' + f, 'dist/pl/data/' + f);\"",
+    "typecheck": "tsc -p tsconfig.json --emitDeclarationOnly"
+  },
+  "dependencies": {
+    "@tresorium/core": "workspace:*",
+    "@tresorium/imports": "workspace:*",
+    "lossless-json": "4.3.4",
+    "undici": "8.14.1"
+  },
+  "devDependencies": {
+    "typescript": "6.0.3"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "title": "Arbetsunderlag för PIT-38 (Polen)",
+  "badge": "Polen (PL) · Endast arbetsutkast",
+  "summary": "Gå igenom hur Tresorium parar ihop avslutade poster via FIFO, räknar om valutor med NBP D-1-kurser och flaggar luckor innan du lämnar in din officiella deklaration.",
+  "steps": {
+    "year_rules": {
+      "title": "Välj beskattningsår och kontrollera regelverket",
+      "body": "Bekräfta att valt beskattningsår matchar det implementerade regelverket. Om en varning om regelavvikelse visas ska siffrorna ses som vägledande."
+    },
+    "lots_fifo": {
+      "title": "Granska avslutade poster och anskaffningsvärde (FIFO)",
+      "body": "Tresorium matchar försäljningar mot de äldsta inköpsposterna (FIFO) och räknar om likvider och kostnader till PLN med officiell NBP-kurs från föregående bankdag (D-1)."
+    },
+    "dividends_wht": {
+      "title": "Verifiera utländska utdelningar och WHT",
+      "body": "Kontrollera att varje utländsk utdelning har både bruttobelopp och dragen källskatt (WHT) i utbetalningsvalutan så att kvarvarande polsk skatt räknas ut korrekt."
+    },
+    "exclusions": {
+      "title": "Bekräfta undantag för IKE, IKZE, PPK och OIPE",
+      "body": "Skattebefriade polska pensionsskal undantas automatiskt från PIT-38. Kontrollera portföljinställningarna så att varje konto har rätt klassificering."
+    },
+    "reconcile": {
+      "title": "Stäm av mot PIT-8C och mäklarutdrag",
+      "body": "Stäm alltid av utkastets summor mot officiella PIT-8C-underlag eller mäklarens årsbesked innan du skickar in din deklaration."
+    }
+  },
+  "copyBoxes": {
+    "pit38_checklist": {
+      "label": "Kontrollista före deklaration",
+      "content": "1. Beskattningsåret matchar rapportens implementerade regler\n2. Alla köp och försäljningar är registrerade utan luckor\n3. Fullständiga NBP D-1-valutakurser finns för utländska valutor\n4. Utländska utdelningar inkluderar dragen WHT\n5. Avstämd mot PIT-8C / mäklarens årsbesked"
+    }
+  },
+  "conditionalWarnings": {
+    "draft_only": {
+      "title": "Endast arbetsutkast — inte en officiell deklaration",
+      "body": "Tresorium tar fram ett hjälpunderlag, inte en officiell deklaration eller skatterådgivning. Kontrollera alltid siffrorna mot PIT-8C eller en skatterådgivare innan du lämnar in."
+    },
+    "rules_mismatch": {
+      "title": "Avvikelse i beskattningsårets regelverk",
+      "body": "Det valda beskattningsåret matchar inte ett verifierat regelverk för det året — dubbelkolla lagstadgade skattesatser och gränser manuellt."
+    },
+    "incomplete": {
+      "title": "Saknade uppgifter eller NBP-valutakurser hittades",
+      "body": "En eller flera transaktioner saknar växelkurser eller inköpsposter. Komplettera saknade affärer under Investeringar eller uppdatera kostnadsfria NBP-kurser."
+    }
+  },
+  "caveat": "PIT-38 gäller specifikt för skattskyldighet i Polen (PL) och förutsätter fullständig affärs- och utdelningshistorik.",
+  "primaryCtaLabel": "Gå till status för PIT-38",
+  "keywords": [
+    "pit-38",
+    "pit38",
+    "skatt",
+    "fifo",
+    "nbp",
+    "utdelningar",
+    "wht",
+    "pit-8c"
+  ]
+}

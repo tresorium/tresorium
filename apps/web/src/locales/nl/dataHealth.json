@@ -1,0 +1,187 @@
+{
+  "dataHealth": {
+    "title": "Datakwaliteit",
+    "description": "Continuïteit van afschriften, afgestemde saldi, importconflicten, onvolledige documenten, overboekingsparen, kavels en actualiteit van waarderingen.",
+    "emptyTitle": "Geen datakwaliteitsproblemen",
+    "emptyDescription": "Alle gecontroleerde rekeningen, afschriften, documenten en marktgegevens zien er consistent uit voor de gekozen periode.",
+    "issueCount": "{{count}} punt(en) ter controle",
+    "loadingTitle": "Datakwaliteit controleren",
+    "loadingDescription": "Afschriftdekking, saldi, imports, documenten en marktgegevens evalueren.",
+    "errorTitle": "Kan datakwaliteit niet laden",
+    "errorDescription": "Controleer je verbinding en probeer de diagnostiek opnieuw te vernieuwen.",
+    "disabledTitle": "Module Datakwaliteit staat uit",
+    "disabledDescription": "Schakel de module Datakwaliteit in bij Werkruimte instellen om afschriftdekking, saldoafstemming en ontbrekende waarderingen te volgen.",
+    "enableModuleAction": "Werkruimte instellen openen",
+    "refresh": "Vernieuwen",
+    "openFullView": "Datakwaliteit openen",
+    "noScoreNote": "Alleen bruikbare diagnostiek — geen ondoorzichtige numerieke score.",
+    "period": {
+      "from": "Van",
+      "to": "Tot (exclusief)",
+      "range": "{{from}} tot {{to}}"
+    },
+    "summary": {
+      "coverageStatus": "Afschriftdekking",
+      "continuityDate": "Doorlopende data sinds",
+      "statementContinuity": "Afschriften doorlopend sinds {{day}}",
+      "continuityUnknown": "Nog niet vastgesteld",
+      "affectedReports": "Getroffen rapporten",
+      "noAffectedReports": "Geen",
+      "openIssues": "Open bevindingen",
+      "asOf": "Gecontroleerd per {{day}}"
+    },
+    "coverageStatus": {
+      "complete": "Volledig",
+      "gapped": "Hiaten gevonden",
+      "unknown": "Onbekend"
+    },
+    "openingState": {
+      "known": "Bekend beginsaldo",
+      "unknown": "Onbekend beginsaldo"
+    },
+    "categories": {
+      "all": "Alles",
+      "statements": "Afschriften",
+      "balances": "Saldi",
+      "imports": "Imports",
+      "documents": "Documenten",
+      "transfers": "Overboekingen",
+      "lots": "Kavels & kostprijs",
+      "market": "Markt & koersen",
+      "modules": "Modules"
+    },
+    "severity": {
+      "error": "Actie vereist",
+      "warning": "Waarschuwing",
+      "info": "Melding"
+    },
+    "reports": {
+      "accounts": "Rekeningen",
+      "cashflow": "Kasstroom",
+      "budgets": "Budgetten",
+      "documents": "Documenten",
+      "net_worth": "Nettovermogen",
+      "tax_pit38": "PIT-38"
+    },
+    "table": {
+      "coverageTitle": "Afschriftdekking per rekening",
+      "coverageDescription": "Bevestigde definitieve afschriftperioden worden automatisch samengevoegd. Teruggedraaide batches zijn uitgesloten.",
+      "noAccounts": "Geen actieve rekeningen in deze weergave.",
+      "account": "Rekening",
+      "status": "Dekking",
+      "opening": "Beginsaldo",
+      "ranges": "Bevestigde perioden",
+      "gaps": "Hiaten",
+      "completeSince": "Doorlopend sinds",
+      "actions": "Actie",
+      "noRanges": "Niet opgegeven",
+      "noGaps": "Geen",
+      "importAction": "Afschrift importeren",
+      "accountAction": "Rekening openen",
+      "issuesTitle": "Bevindingen met vervolgactie",
+      "issuesDescription": "Elke bevinding linkt rechtstreeks naar het toegestane scherm waar je het kunt oplossen.",
+      "finding": "Bevinding",
+      "periodCol": "Periode",
+      "reportsCol": "Getroffen rapporten",
+      "fixAction": "Bekijken & oplossen",
+      "openSettings": "Module-instellingen openen",
+      "marketGapsGroupTitle": "{{count}} ontbrekende marktwaarderingen",
+      "marketGapsGroupDesc": "Ontbrekende koersen gegroepeerd zodat kritieke fouten bovenaan blijven.",
+      "expandGroup": "Lijst uitklappen",
+      "collapseGroup": "Inklappen",
+      "fixValuations": "Waarderingen bijwerken"
+    },
+    "issues": {
+      "STATEMENT_GAP": {
+        "title": "Ontbrekende afschriftperiode",
+        "detail": "Hiaat tussen bevestigde afschriften ({{from}} tot {{to}}) voor {{currency}}-rekening."
+      },
+      "STATEMENT_COVERAGE_UNKNOWN": {
+        "title": "Afschriftperiode niet bevestigd",
+        "detail": "Rekening heeft activiteit zonder bevestigde afschriftperiode. Hiaten worden nooit gegokt op basis van dagen zonder uitgaven."
+      },
+      "BALANCE_UNRECONCILED": {
+        "title": "Eindsaldo wijkt af van afschrift",
+        "detail": "Per {{asOfDay}} wijkt het grootboeksaldo af van het bevestigde afschrift-eindsaldo (verschil {{delta}} {{currency}})."
+      },
+      "OPENING_BALANCE_UNKNOWN": {
+        "title": "Beginsaldo is onbekend",
+        "detail": "Stel een bekend beginsaldo-anker in (sinds {{day}}) zodat lopende saldi en nettovermogen geverifieerd kunnen worden."
+      },
+      "IMPORT_PARTIAL_ROLLBACK": {
+        "title": "Gedeeltelijk teruggedraaide importbatch",
+        "detail": "Batch bevatte {{reversedCount}} teruggedraaide en {{blockedCount}} vergrendelde regel(s); de afschriftdekking is ongeldig verklaard."
+      },
+      "IMPORT_CONFLICT": {
+        "title": "Onopgelost importconflict",
+        "detail": "{{count}} conflicterende rij(en) gedetecteerd tijdens importafstemming."
+      },
+      "IMPORT_CONFIRMATION_CONFLICT": {
+        "title": "Conflicterende boekingsbevestigingen",
+        "detail": "Transactie heeft {{count}} conflicterende bevestigingsrecord(s) over {{sources}} bron(nen)."
+      },
+      "DOCUMENT_INCOMPLETE": {
+        "title": "Onvolledig of niet-gekoppeld document",
+        "detail": "Document ({{docType}}) mist verplichte metadata of een gekoppelde transactie."
+      },
+      "TRANSFER_PROPOSAL_PENDING": {
+        "title": "Openstaand voorstel overboekingspaar",
+        "detail": "Beoordeel en bevestig of wijs het voorgestelde interne overboekingspaar af."
+      },
+      "TRANSFER_PAIR_INCONSISTENT": {
+        "title": "Inconsistent overboekingspaar",
+        "detail": "Gekoppelde zijden van overboekingspaar bevatten een inconsistentie ({{reason}})."
+      },
+      "LOT_FX_PENDING": {
+        "title": "Ontbrekende valutakoers bij fiscaal kavel",
+        "detail": "Ontbrekende officiële FX-omrekening voor {{symbol}} ({{currency}}) blokkeert volledige belasting- en kostprijsberekening."
+      },
+      "COST_BASIS_GAP": {
+        "title": "Ontbrekende aankoopkostprijs",
+        "detail": "Aankoopgeschiedenis of kostprijs is onvolledig voor {{symbol}} ({{reason}})."
+      },
+      "MARKET_GAP": {
+        "title": "Ontbrekende markt- of FX-koers",
+        "detail": "Koershiaat gemeld door {{source}} ({{status}}) voor {{instrument}}."
+      },
+      "BYOK_MARKET_GAP": {
+        "title": "Ontbrekende BYOK-marktkoers",
+        "detail": "BYOK-koersprovider {{source}} meldde {{status}} voor {{instrument}}."
+      },
+      "VALUATION_STALE": {
+        "title": "Verouderde waardering t.o.v. handelsdag",
+        "detail": "Laatste waardering ({{lastDay}}) ligt vóór de verwachte handelsdag ({{expectedDay}})."
+      },
+      "VALUATION_GAP": {
+        "title": "Waarderingshiaat in nettovermogensrun",
+        "detail": "Ontbrekende {{gapKind}}-prijs voor {{instrument}} ({{daysAffected}} dag(en))."
+      },
+      "SOURCE_MODULE_DISABLED": {
+        "title": "Aanvullende diagnostiek in uitgeschakelde module",
+        "detail": "Schakel de module in bij werkruimte-instellingen om bevindingen uit deze bron te bekijken en op te lossen."
+      }
+    },
+    "inline": {
+      "cleanTitle": "Datakwaliteit oogt volledig",
+      "cleanContinuity": "Doorlopend sinds {{day}}",
+      "issuesTitle": "{{count}} datakwaliteitsbevinding(en)",
+      "unknownCoverage": "Afschriftdekking nog niet bevestigd",
+      "firstAction": "Belangrijkste punt oplossen"
+    },
+    "statementPeriod": {
+      "toggleLabel": "Afschriftdekkingsperiode bevestigen",
+      "toggleHint": "Alleen bevestigde perioden worden gebruikt om afschrifthiaten op te sporen en eindsaldi af te stemmen. CSV-bestanden bevestigen datums nooit automatisch.",
+      "suggestedBadge": "Voorgesteld uit afschriftkoptekst",
+      "fromDayLabel": "Startdatum afschrift",
+      "toDayLabel": "Einddatum afschrift",
+      "closingBalanceLabel": "Eindsaldo afschrift (optioneel)",
+      "closingBalancePlaceholder": "bijv. 1250.00",
+      "confirmedSummary": "Bevestigde afschriftdekking: {{fromDay}} – {{toDay}}"
+    },
+    "topAction": {
+      "badge": "Prioritaire actie"
+    },
+    "emptyFilteredTitle": "No issues in this category",
+    "emptyFilteredDescription": "Switch back to all categories to review the remaining items."
+  }
+}

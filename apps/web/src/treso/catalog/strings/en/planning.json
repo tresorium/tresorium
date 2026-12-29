@@ -1,0 +1,225 @@
+{
+  "budgets-goals-guide": {
+    "title": "Calm budgets & emergency cushion",
+    "body": "Track monthly caps for your 3–5 highest-impact categories and pair them with an emergency cushion goal to see steady monthly momentum.",
+    "actionLabel": "Open goals",
+    "keywords": [
+      "budget",
+      "goal",
+      "cushion",
+      "savings"
+    ]
+  },
+  "budgets-rollover-alerts": {
+    "title": "Monthly budgets, rollover & calm threshold alerts",
+    "body": "Set limits on the 3–5 categories that matter most. Enable rollover to carry unused balance into the next month, and choose custom alert thresholds (e.g. 80% and 100%).",
+    "actionLabel": "Manage categories",
+    "keywords": [
+      "budgets",
+      "rollover",
+      "limit",
+      "alerts",
+      "thresholds"
+    ]
+  },
+  "budgets-over-limit-signal": {
+    "title": "One or more budgets reached 100%",
+    "body": "Review which transactions pushed the category over limit or check whether a one-off project expense should be excluded from typical monthly spend.",
+    "actionLabel": "Inspect transactions",
+    "keywords": [
+      "budget",
+      "over limit",
+      "alert",
+      "overspend"
+    ]
+  },
+  "goals-envelope-vs-account": {
+    "title": "Virtual envelopes vs dedicated savings accounts",
+    "body": "Use an envelope goal to earmark part of an existing account without opening a new bank account, or link a dedicated savings account to track its full balance automatically.",
+    "actionLabel": "Check accounts",
+    "keywords": [
+      "goals",
+      "envelope",
+      "dedicated account",
+      "savings",
+      "emergency fund"
+    ]
+  },
+  "goals-balance-unknown-signal": {
+    "title": "Goal progress needs a known account opening balance",
+    "body": "At least one linked account has an unknown opening balance. Set its opening balance on the Accounts screen so your goal progress and ETA calculate accurately.",
+    "actionLabel": "Open Accounts",
+    "keywords": [
+      "goals",
+      "opening balance",
+      "unknown",
+      "accounts"
+    ]
+  },
+  "subscriptions-recurring-audit": {
+    "title": "Auditing recurring charges per payment card",
+    "body": "Track monthly and annual subscriptions alongside the card they bill. Tresorium also detects recurring transaction patterns automatically so nothing slips under the radar.",
+    "actionLabel": "Manage payment methods",
+    "keywords": [
+      "subscriptions",
+      "recurring",
+      "cards",
+      "audit",
+      "monthly",
+      "annual"
+    ]
+  },
+  "subscriptions-upcoming-signal": {
+    "title": "Upcoming subscription renewals detected",
+    "body": "Check renewals arriving in the next 1, 7, or 30 days to pause or cancel plans you no longer use before the next billing cycle.",
+    "keywords": [
+      "subscriptions",
+      "renewal",
+      "upcoming",
+      "alert"
+    ]
+  },
+  "methods-last4-safety": {
+    "title": "Last 4 digits only & lost-card impact check",
+    "body": "Store only a label, the last 4 digits, and expiry month — full card numbers (PAN), CVV, and PIN are strictly blocked. Use the impact simulator to see every subscription affected if a card is lost or replaced.",
+    "actionLabel": "Open Subscriptions",
+    "keywords": [
+      "methods",
+      "cards",
+      "last4",
+      "expiry",
+      "impact",
+      "pan"
+    ]
+  },
+  "methods-expired-card-signal": {
+    "title": "An active payment card has expired",
+    "body": "Review linked subscriptions and update their payment method so recurring bills do not fail unexpectedly.",
+    "actionLabel": "Review Subscriptions",
+    "keywords": [
+      "card",
+      "expired",
+      "payment method",
+      "subscriptions"
+    ]
+  },
+  "forecast-horizon-whatif": {
+    "title": "Cashflow projection & ephemeral what-if scenarios",
+    "body": "Forecast combines your starting balance, scheduled flows, subscriptions, loans, and historical variable spending over 1–12 months. What-if adjustments stay strictly in memory and never alter your ledger.",
+    "keywords": [
+      "forecast",
+      "projection",
+      "what-if",
+      "horizon",
+      "cashflow"
+    ]
+  },
+  "forecast-insufficient-history-signal": {
+    "title": "Add at least one full month of history for variable spend",
+    "body": "Without a full calendar month of posted transactions, variable spending defaults to zero. Import a recent CSV statement to make the baseline realistic.",
+    "actionLabel": "CSV import guide",
+    "keywords": [
+      "forecast",
+      "history",
+      "baseline",
+      "csv",
+      "import"
+    ]
+  },
+  "projects-envelope-exclude-typical": {
+    "title": "Isolating renovations & trips from monthly budgets",
+    "body": "Group actual transactions, refunds, and planned expenses under one project envelope. Turn on 'Exclude from typical spend' so big one-off projects do not distort your normal monthly averages.",
+    "keywords": [
+      "projects",
+      "renovation",
+      "trip",
+      "typical spend",
+      "envelope"
+    ]
+  },
+  "projects-incomplete-signal": {
+    "title": "Project totals need missing FX rates",
+    "body": "One or more foreign-currency items in this project lack an exchange rate for their date. Refresh free FX rates or record a manual rate so totals compute completely.",
+    "actionLabel": "Open Valuations",
+    "keywords": [
+      "projects",
+      "fx",
+      "incomplete",
+      "currency"
+    ]
+  },
+  "personal-loans-pseudonyms": {
+    "title": "Shared bills & informal IOUs using local nicknames",
+    "body": "Identify friends or family by short local nicknames (never email or phone PII). Toggle between standard and cautious mode to control whether open receivables count toward your net worth.",
+    "keywords": [
+      "personal loans",
+      "iou",
+      "split",
+      "receivables",
+      "pseudonym"
+    ]
+  },
+  "personal-loans-open-signal": {
+    "title": "Settling partial repayments or offsetting balances",
+    "body": "Use Settle on any open claim to record bank transfers, cash repayments, or mutual offsets without altering your original expense transaction.",
+    "keywords": [
+      "personal loans",
+      "settle",
+      "repayment",
+      "offset"
+    ]
+  },
+  "contracts-notice-windows": {
+    "title": "Never miss a contract notice deadline",
+    "body": "Track insurance policies, leases, utilities, and telecom contracts with explicit notice periods. Tresorium calculates the final cancellation date before silent auto-renewal kicks in.",
+    "keywords": [
+      "contracts",
+      "notice",
+      "deadline",
+      "auto-renew",
+      "insurance"
+    ]
+  },
+  "contracts-expiring-signal": {
+    "title": "Contract notice window approaching",
+    "body": "Review contracts with upcoming notice deadlines so you have time to renegotiate, switch providers, or cancel before automatic renewal.",
+    "keywords": [
+      "contracts",
+      "expiring",
+      "deadline",
+      "renewal"
+    ]
+  },
+  "inflation-l1-categories": {
+    "title": "Level 1 personal inflation from recurring spend",
+    "body": "Level 1 compares your real year-over-year spending across recurring categories and subscriptions automatically, separating price effects from quantity shifts.",
+    "keywords": [
+      "inflation",
+      "personal inflation",
+      "yoy",
+      "categories",
+      "level 1"
+    ]
+  },
+  "inflation-l2-basket": {
+    "title": "Level 2 product basket & shrinkflation tracking",
+    "body": "Level 2 tracks exact unit prices (per kg, liter, or piece) from your confirmed receipt line items and flags shrinkflation when pack sizes shrink at the same price.",
+    "keywords": [
+      "inflation",
+      "basket",
+      "shrinkflation",
+      "receipt items",
+      "level 2"
+    ]
+  },
+  "inflation-consent-signal": {
+    "title": "Confirm private basket consent to unlock Level 2",
+    "body": "Your product basket is strictly private to you. Grant explicit consent on this screen to start normalizing receipt items into your personal inflation basket.",
+    "keywords": [
+      "inflation",
+      "consent",
+      "basket",
+      "privacy"
+    ]
+  }
+}

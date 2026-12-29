@@ -1,0 +1,39 @@
+{
+  "title": "Enable Banking (Ngân hàng mở PSD2)",
+  "badge": "Chế độ cá nhân miễn phí · Chỉ đọc",
+  "summary": "Kết nối tài khoản ngân hàng châu Âu ở chế độ cá nhân Restricted Mode — Tresorium chỉ đọc số dư và lịch sử giao dịch, hoàn toàn không có quyền thanh toán.",
+  "steps": {
+    "open_panel": {
+      "title": "Đăng nhập Enable Banking Control Panel",
+      "body": "Tạo ứng dụng cá nhân miễn phí ở chế độ Restricted Mode dành riêng cho việc kết nối tài khoản ngân hàng của chính bạn."
+    },
+    "register_callback": {
+      "title": "Thêm Redirect URL bên trên vào danh sách cho phép và tải khóa RSA",
+      "body": "Sao chép đường dẫn gọi lại cố định hiển thị phía trên trong hướng dẫn này, thêm vào mục URL chuyển hướng được phép trên Enable Banking, rồi tạo và tải tệp khóa riêng RSA (PEM)."
+    },
+    "save_credentials": {
+      "title": "Niêm phong Application ID và khóa PEM vào két",
+      "body": "Dán cả hai giá trị vào thẻ Enable Banking trong Tresorium, lưu vào két mã hóa rồi kết nối các ngân hàng tại màn hình Kết nối ngân hàng."
+    }
+  },
+  "copyBoxes": {
+    "enable_banking_callback": {
+      "label": "Đường dẫn Redirect URL cố định"
+    }
+  },
+  "externalLinks": {
+    "signup": "Mở Enable Banking Control Panel"
+  },
+  "caveat": "Quyền truy cập PSD2 hoàn toàn chỉ đọc và cần gia hạn chấp thuận ngân hàng định kỳ (thường mỗi 90–180 ngày). Trong môi trường vận hành thực tế, hãy đăng ký tên miền HTTPS công khai của máy chủ Tresorium.",
+  "primaryCtaLabel": "Đi tới biểu mẫu Enable Banking",
+  "keywords": [
+    "enable banking",
+    "psd2",
+    "ngân hàng mở",
+    "ngân hàng",
+    "callback",
+    "chuyển hướng",
+    "rsa",
+    "pem"
+  ]
+}

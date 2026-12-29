@@ -1,0 +1,51 @@
+{
+  "title": "Pacchetto commercialista: ZIP standard vs .zip.age cifrato",
+  "badge": "Riautenticazione · Invio sicuro",
+  "summary": "Esporta un pacchetto mensile completo di fatture e riepiloghi CSV/PDF, scegliendo tra ZIP semplice e .zip.age cifrato end-to-end.",
+  "steps": {
+    "select_period": {
+      "title": "Seleziona il mese o il trimestre contabile",
+      "body": "Scegli il periodo contabile esatto da consegnare — Tresorium raccoglie automaticamente le fatture e i registri riepilogativi corrispondenti."
+    },
+    "verify_invoices": {
+      "title": "Verifica completezza e totali delle fatture",
+      "body": "Controlla che tutte le fatture di vendita e di acquisto del periodo scelto siano allegate con date e importi corretti."
+    },
+    "choose_encryption": {
+      "title": "Scegli ZIP semplice o .zip.age cifrato",
+      "body": "Scegli .zip.age ogni volta che invii il file via e-mail o messaggistica usando la chiave pubblica age del commercialista. Usa ZIP semplice solo per il caricamento diretto su un portale contabile cifrato."
+    },
+    "reauthenticate": {
+      "title": "Riautenticati prima di scaricare",
+      "body": "La generazione del pacchetto richiede una nuova conferma tramite password o Passkey per proteggere i documenti aziendali su sessioni sbloccate."
+    },
+    "deliver_safely": {
+      "title": "Consegna attraverso un canale sicuro",
+      "body": "Invia l'archivio scaricato al tuo commercialista e non trasmettere mai chiavi o password nello stesso messaggio del file."
+    }
+  },
+  "copyBoxes": {
+    "accountant_checklist": {
+      "label": "Confronto ZIP vs .zip.age",
+      "content": "• ZIP — solo per il caricamento diretto sul portale HTTPS del tuo commercialista\n• .zip.age — cifrato end-to-end con la chiave pubblica age del destinatario (sicuro anche tramite normale e-mail)"
+    }
+  },
+  "conditionalWarnings": {
+    "zip_vs_age": {
+      "title": "Quando scegliere ZIP o .zip.age cifrato",
+      "body": "Lo ZIP standard non è cifrato — caricalo solo su un portale contabile HTTPS affidabile. Per gli allegati e-mail scegli .zip.age cifrato con la chiave pubblica age del tuo commercialista."
+    }
+  },
+  "caveat": "I pacchetti vengono generati su richiesta dai dati correnti dello spazio Aziendale — verifica sempre i totali riepilogativi prima dell'invio.",
+  "primaryCtaLabel": "Vai al selettore del periodo",
+  "keywords": [
+    "commercialista",
+    "pacchetto",
+    "zip",
+    "age",
+    "cifratura",
+    "fatture",
+    "riautenticazione",
+    "esporta"
+  ]
+}

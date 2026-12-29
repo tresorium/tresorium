@@ -1,0 +1,152 @@
+{
+  "projects": {
+    "title": "專案與活動",
+    "description": "橫跨三種幣別追蹤多月份裝潢、旅遊與一次性專案，絕不扭曲您的實際帳本現金流。",
+    "emptyTitle": "尚無專案",
+    "emptyDescription": "建立專案或旅遊預算，以專案結算幣別追蹤實際支出、計畫里程碑與退款。",
+    "activeCount": "{{count}} 個進行中專案",
+    "loadingTitle": "正在載入專案",
+    "loadingDescription": "正在讀取您的專案預算與三幣別分配紀錄。",
+    "errorTitle": "無法載入專案",
+    "errorDescription": "載入專案時發生錯誤，請再試一次。",
+    "createButton": "新增專案",
+    "editButton": "編輯專案",
+    "addPlannedButton": "新增計畫項目",
+    "assignTxButton": "指派至專案",
+    "openProjectsButton": "開啟專案",
+    "showArchived": "顯示已封存",
+    "statuses": {
+      "planned": "計畫中",
+      "active": "進行中",
+      "completed": "已完成",
+      "archived": "已封存"
+    },
+    "partKinds": {
+      "expense": "支出",
+      "refund": "退款",
+      "planned_expense": "計畫支出",
+      "expected_refund": "預期退款"
+    },
+    "kpi": {
+      "budget": "預算",
+      "spent": "已支出",
+      "baseSpent": "基準幣別支出",
+      "received": "已收退款",
+      "planned": "計畫成本",
+      "expected": "預期退款",
+      "remaining": "剩餘預算",
+      "estimate": "預估最終成本",
+      "incompleteValue": "資料不完整（缺匯率）"
+    },
+    "flags": {
+      "excludedFromTypical": "已自一般月支出排除",
+      "includedInTypical": "計入一般月支出",
+      "linkedAsset": "已關聯至資產"
+    },
+    "provenance": {
+      "trigger": "這個數字是怎麼算出來的？",
+      "period": "分析期間：{{from}} – {{to}}",
+      "asOf": "估值基準日：{{day}}",
+      "currency": "專案幣別：{{currency}}",
+      "version": "公式版本：{{version}}",
+      "sourcesTitle": "資料與匯率來源",
+      "assumptionsTitle": "假設條件",
+      "incompleteTitle": "匯率資料不完整 — 絕不以零填補",
+      "incompleteDescription": "一項或多項計畫外幣項目缺少情境匯率或官方定盤匯率：{{missing}}"
+    },
+    "overruns": {
+      "title": "分類上限與超支",
+      "empty": "此專案尚未設定各分類預算上限。",
+      "colCategory": "分類",
+      "colLimit": "上限",
+      "colSpent": "淨支出",
+      "colStatus": "狀態",
+      "overrunBadge": "超支 {{amount}}",
+      "withinLimitBadge": "在上限內"
+    },
+    "topExpenses": {
+      "title": "最大筆支出項目",
+      "empty": "此專案尚未分配任何實際支出。",
+      "colItem": "項目",
+      "colDate": "日期",
+      "colOriginal": "原幣金額",
+      "colProject": "專案幣值",
+      "colBase": "基準幣值",
+      "colFx": "匯率來源"
+    },
+    "parts": {
+      "title": "專案紀錄與計畫里程碑",
+      "empty": "尚未連結或規劃任何項目。",
+      "colKind": "類型",
+      "colLabel": "說明",
+      "colDate": "日期",
+      "colOriginal": "原幣金額",
+      "colProject": "專案幣值",
+      "colFx": "匯率／情境",
+      "colActions": "操作",
+      "removeButton": "移除",
+      "scenarioTag": "情境：{{source}}",
+      "frozenTag": "凍結：{{source}}",
+      "cachedTag": "快取定盤：{{source}}",
+      "filterLabel": "Filter project items",
+      "filterAll": "All",
+      "filterLargest": "Largest expenses",
+      "filterPlanned": "Planned"
+    },
+    "documents": {
+      "title": "專案單據",
+      "empty": "此專案尚未附加任何單據。"
+    },
+    "typical": {
+      "title": "一般月支出對照",
+      "description": "標記為排除的專案不會納入一般消費、預測基準線與預設 FIRE 計算，同時歷史現金流、餘額與年度總計保持不變。",
+      "withoutExcluded": "一般支出（不含排除專案）",
+      "withProjects": "總支出（含所有專案）",
+      "delta": "期間內已排除的專案支出"
+    },
+    "form": {
+      "createTitle": "建立專案預算",
+      "editTitle": "編輯專案預算",
+      "nameLabel": "專案名稱",
+      "namePlaceholder": "例如：布拉格旅行或浴室翻修",
+      "currencyLabel": "專案幣別",
+      "budgetLabel": "總預算 ({{currency}})",
+      "statusLabel": "狀態",
+      "startsOnLabel": "開始日期（選填）",
+      "endsOnLabel": "結束日期（選填）",
+      "visibilityLabel": "範圍",
+      "visibilityPrivate": "私人",
+      "visibilityShared": "共同",
+      "excludeTypicalLabel": "自一般月支出中排除",
+      "excludeTypicalHint": "將此專案自一般月消費均值與預測基準線排除，不會影響歷史現金流或帳戶餘額。",
+      "saveButton": "儲存專案",
+      "saving": "儲存中…",
+      "cancelButton": "取消",
+      "plannedTitle": "新增計畫項目或預期退款",
+      "plannedKindLabel": "項目類型",
+      "plannedLabel": "說明",
+      "plannedLabelPlaceholder": "例如：飯店尾款或機票押金退款",
+      "plannedDateLabel": "預計日期",
+      "plannedCurrencyLabel": "幣別",
+      "plannedAmountLabel": "金額",
+      "scenarioFxLabel": "對 {{currency}} 情境匯率（選填，例如 0.04）",
+      "scenarioFxHint": "僅套用於未來計畫項目，絕不更動歷史實際支出。",
+      "addPlannedSubmit": "新增計畫項目",
+      "quickAssignLabel": "專案（選填）",
+      "quickAssignNone": "不指派專案"
+    },
+    "errors": {
+      "overAllocation": "分配金額超過來源交易剩餘的未分配金額。",
+      "notFound": "在您可見範圍中找不到該專案或來源項目。",
+      "revisionConflict": "此專案已在其他分頁修改，請重新整理後再試。",
+      "invalidAmount": "請輸入有效的 {{currency}} 金額。",
+      "nameRequired": "請輸入專案名稱。",
+      "quickAssignFailed": "交易已儲存，但指派至專案失敗，請至「專案與活動」手動指派。",
+      "generic": "操作失敗，請再試一次。"
+    },
+    "fxSources": {
+      "identity": "No FX conversion",
+      "scenarioUser": "Custom rate"
+    }
+  }
+}

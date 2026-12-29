@@ -1,0 +1,55 @@
+{
+  "title": "Ciclul de viață al bonurilor și facturilor: Captură, Legătură, Garanție",
+  "badge": "Local fără AI · Arhivă criptată",
+  "summary": "Urmărește un document de la fotografia bonului sau fișierul PDF, prin mascarea sigură și verificarea câmpurilor, până la asocierea cu o tranzacție bancară și urmărirea garanției.",
+  "steps": {
+    "choose_file": {
+      "title": "Încarcă o fotografie de bon sau o factură PDF",
+      "body": "Atașează o imagine clară JPEG, PNG, WebP sau un document PDF de până la 20 MB. Fișierele sunt criptate în seiful spațiului tău."
+    },
+    "redact_scope": {
+      "title": "Alege domeniul Ale mele / Ale noastre și maschează zonele sensibile",
+      "body": "Pe imagini, acoperă ultimele cifre ale cardului sau adresele personale înainte de salvare și verifică din nou domeniul de vizibilitate."
+    },
+    "verify_fields": {
+      "title": "Verifică comerciantul, data, totalul și pozițiile",
+      "body": "Verifică suma totală și pozițiile opționale. Dacă suma articolelor diferă de totalul documentului, Tresorium evidențiază automat diferența."
+    },
+    "link_transactions": {
+      "title": "Asociază la o tranzacție existentă sau creează o cheltuială",
+      "body": "Dacă tranzacția bancară există deja, leagă bonul în loc să dublezi cheltuiala — sau păstrează-l exclusiv în Arhivă."
+    },
+    "warranty": {
+      "title": "Adaugă durata garanției și etichete",
+      "body": "Pentru electronice, electrocasnice sau servicii, notează lunile de garanție ca dovada cumpărării să fie la o căutare distanță."
+    }
+  },
+  "copyBoxes": {
+    "receipt_checklist": {
+      "label": "Listă de verificare pentru documente arhivate",
+      "content": "1. Domeniu corect de vizibilitate (Ale mele / Ale noastre)\n2. Zonele sensibile mascate pe fotografii\n3. Data și suma totală verificate\n4. Asociat la tranzacția bancară (fără duplicat)\n5. Durata garanției adăugată pentru bunuri de durată"
+    }
+  },
+  "conditionalWarnings": {
+    "pdf_no_redaction": {
+      "title": "Fișierele PDF nu suportă mascare pe pixeli",
+      "body": "Spre deosebire de imagini, fișierele PDF sunt stocate intact. Confirmă că documentul nu conține informații sensibile inutile înainte de încărcare."
+    },
+    "items_mismatch": {
+      "title": "Suma pozițiilor diferă de totalul documentului",
+      "body": "Verifică reducerile, garanțiile de ambalaj sau greșelile de tastare din pozițiile bonului ca împărțirea pe categorii să rămână exactă."
+    }
+  },
+  "caveat": "Pregătirea implicită a bonurilor funcționează 100% local, fără a trimite fișiere către un AI extern decât dacă activezi explicit consimțământul OCR.",
+  "primaryCtaLabel": "Mergi la legăturile documentului",
+  "keywords": [
+    "bon",
+    "factură",
+    "arhivă",
+    "captură",
+    "cenzurare",
+    "garanție",
+    "pdf",
+    "legătură"
+  ]
+}

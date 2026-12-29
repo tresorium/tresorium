@@ -1,0 +1,39 @@
+{
+  "title": "Twelve Data (akcie a ETF)",
+  "badge": "Bezplatná tarifa Basic najmä pre americké burzy",
+  "summary": "Voliteľný kľúč na obnovovanie kurzov akcií a ETF. Pri symboloch mimo vášho plánu Tresorium ceny nikdy neháda — aktualizujete ich za pár sekúnd cez Hromadné oceňovanie.",
+  "steps": {
+    "create_account": {
+      "title": "Vytvorte účet Twelve Data",
+      "body": "Zaregistrujte sa na Twelve Data — bezplatný plán Basic poskytuje dennú kvótu pokrývajúcu predovšetkým americké burzy."
+    },
+    "copy_key": {
+      "title": "Skopírujte primárny kľúč z API Keys",
+      "body": "Otvorte prehľad Twelve Data, prejdite do sekcie API Keys a skopírujte svoj osobný kľúč."
+    },
+    "test_or_manual": {
+      "title": "Vyberte tarifu, otestujte alebo použite Hromadné oceňovanie",
+      "body": "Vložte kľúč do karty Twelve Data, vyberte svoju tarifu a otestujte pripojenie. Nástroje mimo vášho API plánu môžete vždy aktualizovať ručne alebo cez CSV."
+    }
+  },
+  "copyBoxes": {
+    "twelvedata_checklist": {
+      "label": "Tip pre akcie a ETF",
+      "content": "• Priraďte kód burzy MIC každému inštrumentu v Investíciách\n• Bezplatný plán Basic pokrýva najmä americké trhy\n• Európske burzy (GPW / XETRA) jednoducho aktualizujete cez Hromadné ocenenia"
+    }
+  },
+  "externalLinks": {
+    "signup": "Otvoriť registráciu Twelve Data"
+  },
+  "caveat": "Bezplatná tarifa Basic pokrýva najmä americké burzy s dennými limitmi požiadaviek. Európske ETF a varšavské tituly (XETR/XWAR) vyžadujú platený plán alebo hromadné ručné oceňovanie.",
+  "primaryCtaLabel": "Prejsť na formulár Twelve Data",
+  "keywords": [
+    "twelvedata",
+    "twelve data",
+    "akcie",
+    "etf",
+    "burza",
+    "mic",
+    "kurzy"
+  ]
+}

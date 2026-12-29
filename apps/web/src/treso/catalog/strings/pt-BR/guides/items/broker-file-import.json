@@ -1,0 +1,54 @@
+{
+  "title": "Importação de histórico de corretoras (somente por arquivo)",
+  "badge": "Apenas arquivos CSV/XLSX · Zero chaves API de corretora",
+  "summary": "Importe operações de bolsa, dividendos e movimentações de caixa a partir de extratos da corretora sem nunca compartilhar senhas nem chaves API.",
+  "steps": {
+    "choose_portfolio": {
+      "title": "Selecione a carteira e o escopo de destino",
+      "body": "Escolha a carteira de investimentos exata antes de enviar o arquivo para que contas tributáveis nunca se misturem com planos previdenciários."
+    },
+    "upload_file": {
+      "title": "Exporte o extrato da corretora e faça o upload",
+      "body": "Baixe seu histórico de operações em CSV ou XLSX direto do portal da corretora (ex.: IBKR, XTB, Trading 212) e solte o arquivo no Tresorium."
+    },
+    "resolve_instruments": {
+      "title": "Confira os ativos identificados (ISIN, ticker, MIC)",
+      "body": "Confirme o código MIC da bolsa e a moeda de negociação de cada ativo para que avaliações e lotes fiscais sejam calculados com precisão."
+    },
+    "check_cash_fees": {
+      "title": "Verifique taxas, dividendos e imposto retido",
+      "body": "Confirme se corretagens, conversões cambiais e retenções de dividendos (WHT) estão corretos antes de finalizar."
+    },
+    "verify_lots": {
+      "title": "Confirme e confira as posições abertas",
+      "body": "Compare as quantidades finais na aba Posições com o extrato da corretora — importações sobrepostas ignoram duplicidades com segurança."
+    }
+  },
+  "copyBoxes": {
+    "broker_checklist": {
+      "label": "Checklist de importação de corretora",
+      "content": "1. Carteira correta selecionada (tributável vs. previdência)\n2. Extrato exportado em CSV/XLSX direto da corretora\n3. ISIN, MIC e moeda de listagem conferidos\n4. Quantidade final de posições bate com o relatório da corretora"
+    }
+  },
+  "conditionalWarnings": {
+    "file_only_policy": {
+      "title": "Política intencional somente por arquivo (sem chaves API de corretora)",
+      "body": "O Tresorium propositalmente NUNCA pede chaves API de corretora, segredos Flex ou senhas de negociação. A importação por arquivo elimina o risco de exposição de credenciais."
+    }
+  },
+  "caveat": "As importações por arquivo podem ser repetidas com segurança — nunca compartilhe senhas de corretora nem tokens de negociação.",
+  "primaryCtaLabel": "Ir para importação de corretora",
+  "keywords": [
+    "corretora",
+    "importar",
+    "arquivo",
+    "csv",
+    "xlsx",
+    "ibkr",
+    "xtb",
+    "trading212",
+    "isin",
+    "mic",
+    "carteira"
+  ]
+}

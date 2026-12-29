@@ -1,0 +1,65 @@
+{
+  "title": "Quyền riêng tư hộ gia đình: Của tôi, Chung và Tất cả",
+  "badge": "Cách ly thành viên nghiêm ngặt",
+  "summary": "Hiểu chính xác ai nhìn thấy dữ liệu nào trong không gian hộ gia đình và cách phối hợp hóa đơn chung mà không lộ tài khoản riêng tư.",
+  "steps": {
+    "check_role": {
+      "title": "Xem lại vai trò thành viên hộ gia đình",
+      "body": "Chủ sở hữu quản lý cấu hình không gian làm việc, Thành viên chỉnh sửa mục chung bên cạnh phạm vi Của tôi riêng tư, còn Người xem chỉ có quyền xem dữ liệu chung."
+    },
+    "pick_view": {
+      "title": "Hiểu bộ chuyển phạm vi hiển thị phía trên",
+      "body": "Chuyển thử giữa Của tôi, Chung và Tất cả bên dưới để thấy rõ ranh giới hiển thị chính xác của từng góc nhìn."
+    },
+    "check_target_visibility": {
+      "title": "Luôn kiểm tra phạm vi đích khi tạo bản ghi mới",
+      "body": "Ở chế độ Tất cả, biểu mẫu luôn hiển thị rõ bản ghi mới sẽ lưu vào Của tôi hay Chung — Tresorium không bao giờ tự ý đổi phạm vi âm thầm."
+    },
+    "preview_settlement": {
+      "title": "Quyết toán không bao giờ làm lộ tài khoản riêng tư",
+      "body": "Tính năng Quyết toán hộ gia đình chỉ đọc các giao dịch chung hoặc những khoản chi được bạn đánh dấu chia sẻ rõ ràng."
+    },
+    "republish_or_revoke": {
+      "title": "Thu hồi lời mời hoặc rời không gian bất cứ lúc nào",
+      "body": "Thu hồi quyền truy cập sẽ ngắt ngay quyền xem không gian chung mà vẫn giữ nguyên vẹn ranh giới dữ liệu riêng tư."
+    }
+  },
+  "copyBoxes": {
+    "privacy_checklist": {
+      "label": "3 nguyên tắc bất di bất dịch về quyền riêng tư hộ gia đình",
+      "content": "• Của tôi = hoàn toàn là tài khoản, giao dịch và chứng từ riêng của bạn\n• Chung = tài khoản, ngân sách và biên lai dùng chung của hộ gia đình\n• Tất cả = Của tôi của bạn + Chung (KHÔNG BAO GIỜ hiện dữ liệu riêng của thành viên khác)"
+    }
+  },
+  "variants": {
+    "mine": {
+      "label": "Góc nhìn: Của tôi",
+      "body": "Chỉ hiển thị các tài khoản, giao dịch, chứng từ và danh mục đầu tư riêng tư của bạn. Không một thành viên nào khác trong gia đình có thể truy cập phạm vi này."
+    },
+    "ours": {
+      "label": "Góc nhìn: Chung",
+      "body": "Hiển thị các tài khoản, ngân sách, hóa đơn và biên lai dùng chung của hộ gia đình cho những thành viên được cấp quyền."
+    },
+    "all": {
+      "label": "Góc nhìn: Tất cả",
+      "body": "Gộp phạm vi Của tôi của chính bạn với dữ liệu Chung để tạo bức tranh tổng hợp cá nhân — không bao giờ làm lộ tài chính riêng của người khác."
+    }
+  },
+  "conditionalWarnings": {
+    "all_never_exposes_others": {
+      "title": "Góc nhìn Tất cả không bao giờ để lộ tài chính riêng của người khác",
+      "body": "Mỗi thành viên khi mở chế độ Tất cả chỉ nhìn thấy dữ liệu Của tôi của chính họ kết hợp với dữ liệu Chung."
+    }
+  },
+  "caveat": "Sự cách ly giữa dữ liệu riêng tư và dùng chung được thực thi trực tiếp ở phía máy chủ trên mọi truy vấn API, kể cả thao tác nhanh và trò chuyện Treso.",
+  "primaryCtaLabel": "Đi tới thẻ quyền riêng tư hộ gia đình",
+  "keywords": [
+    "hộ gia đình",
+    "gia đình",
+    "của tôi",
+    "chung",
+    "tất cả",
+    "riêng tư",
+    "hiển thị",
+    "vai trò"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "title": "Huishoudprivacy: Privé, Samen en Alles",
+  "badge": "Strikte scheiding per lid",
+  "summary": "Begrijp precies wie wat ziet in een gedeelde huishoudwerkruimte en hoe je gezamenlijke rekeningen regelt zonder privérekeningen bloot te geven.",
+  "steps": {
+    "check_role": {
+      "title": "Bekijk de rollen van huishoudleden",
+      "body": "Eigenaren beheren de instellingen van de werkruimte, Leden bewerken gedeelde posten naast hun eigen Privé-bereik, en Alleen-lezen leden hebben enkel inzagerecht op gedeelde gegevens."
+    },
+    "pick_view": {
+      "title": "Begrijp de weergavekeuze bovenaan",
+      "body": "Wissel hieronder tussen Privé, Samen en Alles om de exacte zichtbaarheidsgrens per weergave te bekijken."
+    },
+    "check_target_visibility": {
+      "title": "Controleer altijd het doelbereik bij nieuwe boekingen",
+      "body": "In de weergave Alles tonen formulieren altijd expliciet of nieuwe boekingen worden opgeslagen onder Privé of Samen — Tresorium wisselt nooit stilzwijgend van bereik."
+    },
+    "preview_settlement": {
+      "title": "Verrekeningen geven nooit privérekeningen prijs",
+      "body": "Huishoudverrekeningen lezen uitsluitend gedeelde transacties of bedragen die je expliciet hebt gemarkeerd om samen te delen."
+    },
+    "republish_or_revoke": {
+      "title": "Trek uitnodigingen in of vertrek op elk moment",
+      "body": "Toegang intrekken stopt de zichtbaarheid van de gedeelde werkruimte onmiddellijk, terwijl privégrenzen volledig intact blijven."
+    }
+  },
+  "copyBoxes": {
+    "privacy_checklist": {
+      "label": "3 ijzersterke regels voor huishoudprivacy",
+      "content": "• Privé = strikt jouw eigen privérekeningen, transacties en documenten\n• Samen = gedeelde huishoudrekeningen, budgetten en bonnen\n• Alles = jouw Privé + Samen (toont NOOIT de privégegevens van een ander lid)"
+    }
+  },
+  "variants": {
+    "mine": {
+      "label": "Weergave: Privé",
+      "body": "Toont uitsluitend jouw eigen privérekeningen, transacties, documenten en portefeuilles. Geen enkel ander lid van het huishouden heeft toegang tot dit bereik."
+    },
+    "ours": {
+      "label": "Weergave: Samen",
+      "body": "Toont gedeelde huishoudrekeningen, budgetten, rekeningen en bonnen die zichtbaar zijn voor bevoegde leden van het huishouden."
+    },
+    "all": {
+      "label": "Weergave: Alles",
+      "body": "Combineert jouw eigen Privé-bereik met gedeelde Samen-gegevens voor je persoonlijke totaaloverzicht — laat nooit de privéfinanciën van iemand anders zien."
+    }
+  },
+  "conditionalWarnings": {
+    "all_never_exposes_others": {
+      "title": "De weergave Alles toont nooit andermans privéfinanciën",
+      "body": "Elk lid dat Alles opent, ziet uitsluitend de eigen Privé-gegevens gecombineerd met gedeelde Samen-gegevens."
+    }
+  },
+  "caveat": "De scheiding tussen privé en gedeeld wordt server-side afgedwongen bij elke API-aanvraag, inclusief snelle acties en Treso-chat.",
+  "primaryCtaLabel": "Naar huishoudprivacykaart",
+  "keywords": [
+    "huishouden",
+    "gezin",
+    "privé",
+    "samen",
+    "alles",
+    "privacy",
+    "zichtbaarheid",
+    "rollen"
+  ]
+}

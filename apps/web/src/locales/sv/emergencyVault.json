@@ -1,0 +1,126 @@
+{
+  "emergencyVault": {
+    "title": "Nödvalv",
+    "description": "Kontinuitetschecklista skyddad med ny inloggning samt viktiga instruktioner för betrodda familjekontakter.",
+    "emptyTitle": "Nödvalvet är tomt",
+    "emptyDescription": "Lagra viktiga institutreferenser och återkommande granskningspåminnelser bakom färsk ny inloggning.",
+    "reviewInterval": "Återkommande granskning var {{days}}:e dag",
+    "reviewNeeded": "Granskning rekommenderas",
+    "upToDate": "Uppdaterad",
+    "reviewReasonsTitle": "Skäl för granskning",
+    "reviewReasons": {
+      "empty_vault": "Inga kontinuitetsposter sparade ännu",
+      "review_date_due": "Schemalagt granskningsdatum har nåtts",
+      "wealth_changed": "Konton eller tillgångar har ändrats sedan senaste uppdateringen av valvet"
+    },
+    "forbiddenTitle": "Lösenord, PIN-koder, fullständiga kortnummer, CVV, 2FA-hemligheter, återställningskoder, API-nycklar, privata nycklar och seed-fraser är strikt förbjudna.",
+    "limitationNotice": "Mönstervalidering blockerar kända format för inloggningsuppgifter, kortnummer, privata nycklar, seeds och tokens, men kan inte garantera upptäckt av godtyckliga lösenord skrivna som vanliga ord. Ange aldrig lösenord eller hemligheter; råanteckningar och bilagetext importeras aldrig automatiskt.",
+    "addItemTitle": "Lägg till kontrollerad kontinuitetspost",
+    "editItemTitle": "Uppdatera kontinuitetspost",
+    "formHint": "Korta beskrivningar upp till 240 tecken. Endast sista 4 siffrorna och nätverksvaliderade publika kryptoadresser accepteras.",
+    "itemsTitle": "Sparade kontinuitetsposter",
+    "itemsDescription": "Krypteras med ditt omfångs DEK; inkluderas aldrig i vanliga ZIP-säkerhetskopior.",
+    "inventoryTitle": "Hittade tillgångs- & avtalsreferenser",
+    "inventoryDescription": "Övergripande referenser från dina synliga omfång (inga råanteckningar eller bilagetext).",
+    "inventoryCount": "{{count}} synlig(a) post(er)",
+    "actions": "Åtgärder",
+    "saveBtn": "Spara post",
+    "updateBtn": "Uppdatera post",
+    "saving": "Sparar...",
+    "editBtn": "Redigera",
+    "cancelEdit": "Avbryt",
+    "savedNotice": "Kontinuitetsposten krypterades och sparades.",
+    "updatedNotice": "Kontinuitetsposten uppdaterades.",
+    "loadError": "Det gick inte att läsa in poster från Nödvalvet.",
+    "saveError": "Det gick inte att spara posten i Nödvalvet.",
+    "visibility": {
+      "private": "Privat (bara jag)",
+      "shared": "Delat (hushåll)"
+    },
+    "fields": {
+      "section": "Sektion",
+      "visibility": "Omfång",
+      "label": "Institut eller postnamn",
+      "contact": "Kontaktkanal",
+      "instruction": "Kontinuitetsinstruktion",
+      "last4": "Sista 4 siffrorna (valfritt)",
+      "location": "Plats för dokument eller hårdvara (valfritt)",
+      "publicAddress": "Publik kryptoadress (valfritt)",
+      "reviewOn": "Nästa granskningsdatum (valfritt)"
+    },
+    "placeholders": {
+      "label": "t.ex. Huvudbank lönekonto",
+      "contact": "t.ex. Dödsboavdelning eller rådgivartelefon",
+      "instruction": "t.ex. Visa handlingar på bankkontor; inga lösenord eller PIN",
+      "location": "t.ex. Pärm i bokhylla hyllplan 2",
+      "publicAddress": "t.ex. bc1... eller 0x... eller solana:..."
+    },
+    "sections": {
+      "banks": "Banker",
+      "brokers": "Mäklare",
+      "bonds": "Statsobligationer",
+      "crypto": "Krypto",
+      "metals": "Ädelmetaller",
+      "real_estate": "Fastigheter",
+      "vehicles": "Fordon",
+      "loans": "Lån & skulder",
+      "policies": "Försäkringar & avtal",
+      "business": "Företag & redovisning",
+      "instructions": "Instruktioner & kontakter"
+    },
+    "export": {
+      "title": "Utskriftsvänlig HTML/PDF-export med ny inloggning",
+      "description": "Skapar ett fristående offline-HTML-dokument för lokal utskrift till PDF helt utan externa resurser, utan PWA-cache och med strikt omfångsisolering.",
+      "scopeLabel": "Inkluderat förmögenhetsomfång",
+      "views": {
+        "mine": "Min förmögenhet (endast Privat)",
+        "ours": "Delat (endast Hushåll)",
+        "all": "Mitt + Delat (aldrig partners privata)"
+      },
+      "amountsLabel": "Redovisning av belopp",
+      "amounts": {
+        "none": "Inga belopp (standard)",
+        "approximate": "Ungefärliga (avrundade till tusental)",
+        "full": "Fullständiga exakta belopp"
+      },
+      "includeLocations": "Inkludera fysiska förvaringsplatser för värdesaker & hårdvara",
+      "includeAddresses": "Inkludera publika kryptoadresser",
+      "selectCol": "Inkludera",
+      "selectionModeLabel": "Urvalsläge för export",
+      "selectionModes": {
+        "explicit": "Endast uttryckligen ibockade poster ({{items}} valvpost(er), {{inventory}} tillgångsreferens(er))",
+        "allInView": "Allt synligt i valt omfång (uttrycklig bekräftelse)"
+      },
+      "selectionRequired": "Välj minst en valvpost eller tillgångsreferens ovan, eller byt uttryckligen urvalsläge för att exportera allt i omfånget.",
+      "reauthPasswordLabel": "Bekräfta ditt lösenord för att godkänna denna engångsexport",
+      "noAutoDeliveryNotice": "Tresorium skickar aldrig filer ur Nödvalvet automatiskt och har inga dödmansgrepp. Varje partner bekräftar och exporterar sin egen privata del.",
+      "downloadHtmlBtn": "Bekräfta & ladda ned utskriftsvänlig HTML",
+      "exporting": "Godkänner och exporterar...",
+      "downloadedNotice": "Utskriftsvänlig HTML för Nödvalvet laddades ned lokalt. Öppna den offline och skriv ut till PDF vid behov.",
+      "passwordRequired": "Ange ditt nuvarande lösenord för att bekräfta den här exporten.",
+      "reauthFailed": "Ny inloggning misslyckades. Kontrollera ditt lösenord och försök igen.",
+      "failed": "Exporten av Nödvalvet misslyckades eller blockerades.",
+      "outOfScopeBadge": "Utanför exportomfång",
+      "summaryTitle": "Exportsammanfattning",
+      "summaryIncluded": "{{total}} poster exporteras ({{items}} valvposter, {{inventory}} inventarieposter) i omfånget: {{scope}}.",
+      "scopeMismatchWarning": "{{excluded}} markerade poster ligger utanför omfånget ({{scope}}) och skulle utelämnas. Utöka omfånget till Alla eller ta bort dem före export.",
+      "expandScopeAction": "Inkludera alla omfång",
+      "pruneExcludedAction": "Avmarkera poster utanför omfång",
+      "scopeSyncing": "Synkroniserar sammanfattning för valt omfång…",
+      "scopeSyncError": "Kunde inte läsa in poster för det valda exportomfånget. Försök igen."
+    },
+    "bundle": {
+      "recipientLabel": "Publik offline-mottagare för age (valfritt, för .zip.age-paket)",
+      "recipientPlaceholder": "age1pq1... eller age1...",
+      "separateChannelHint": "Klistra ENDAST in den publika age-mottagaren (aldrig AGE-SECRET-KEY-...). Överlämna den privata dekrypteringsnyckeln via en separat fysisk eller oberoende kanal och testa dekryptering offline en gång.",
+      "downloadAgeBtn": "Bekräfta & ladda ned krypterat .zip.age-paket",
+      "recipientRequired": "Ange en giltig publik age-mottagare (age1pq1... eller age1...) för att skapa ett krypterat paket.",
+      "downloadedNotice": "Krypterat .zip.age-paket för Nödvalvet laddades ned. Testa dekryptering offline med officiell age v1.4.0 och verifiera SHA-256-hasharna i manifest.json.",
+      "failed": "Exporten av krypterat Nödvalvspaket misslyckades eller blockerades."
+    },
+    "statusChecking": "Kontrollerar...",
+    "statusError": "Status ej tillgänglig",
+    "statusEmpty": "Inte konfigurerad ännu",
+    "closeFormBtn": "Dölj formulär"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "title": "Rapport fiscal de travail PIT-38 (Pologne)",
+  "badge": "Pologne (PL) · Brouillon de travail uniquement",
+  "summary": "Découvrez comment Tresorium associe les lots clôturés selon FIFO, convertit les devises au taux NBP D-1 et signale les lacunes avant le dépôt de votre déclaration officielle.",
+  "steps": {
+    "year_rules": {
+      "title": "Sélectionnez l'année fiscale et vérifiez les règles",
+      "body": "Assurez-vous que l'année fiscale choisie correspond au jeu de règles implémenté. Si un avertissement d'écart de règles s'affiche, considérez les montants comme purement indicatifs."
+    },
+    "lots_fifo": {
+      "title": "Vérifiez les lots clôturés et le prix de revient FIFO",
+      "body": "Tresorium associe chaque vente aux lots d'achat les plus anciens (FIFO) et convertit produits et coûts en PLN au taux officiel NBP du jour ouvré précédent (D-1)."
+    },
+    "dividends_wht": {
+      "title": "Contrôlez les dividendes étrangers et la retenue WHT",
+      "body": "Vérifiez que chaque dividende étranger comporte le montant brut et l'impôt retenu à la source (WHT) dans la devise de versement afin de calculer exactement le solde d'impôt polonais."
+    },
+    "exclusions": {
+      "title": "Confirmez les exclusions IKE, IKZE, PPK et OIPE",
+      "body": "Les enveloppes retraite polonaises exonérées sont automatiquement exclues du PIT-38. Vérifiez la classification de vos portefeuilles pour garantir un classement exact."
+    },
+    "reconcile": {
+      "title": "Rapprochez avec le PIT-8C et vos relevés courtiers",
+      "body": "Comparez toujours les totaux du brouillon avec vos formulaires officiels PIT-8C ou relevés annuels de courtier avant de soumettre votre déclaration officielle."
+    }
+  },
+  "copyBoxes": {
+    "pit38_checklist": {
+      "label": "Liste de vérification avant déclaration",
+      "content": "1. Année fiscale alignée avec les règles du rapport\n2. Tous les achats et ventes enregistrés sans lacune\n3. Taux NBP D-1 complets pour les devises étrangères\n4. Retenue WHT saisie sur tous les dividendes étrangers\n5. Rapproché avec le PIT-8C / relevé annuel courtier"
+    }
+  },
+  "conditionalWarnings": {
+    "draft_only": {
+      "title": "Brouillon de travail uniquement — pas une déclaration officielle",
+      "body": "Tresorium fournit un document d'aide au calcul, pas une déclaration officielle ni un conseil fiscal. Vérifiez toujours les chiffres avec votre PIT-8C ou un conseiller qualifié avant dépôt."
+    },
+    "rules_mismatch": {
+      "title": "Écart entre l'année fiscale et le jeu de règles",
+      "body": "L'année sélectionnée ne correspond pas à un jeu de règles vérifié pour cette année — vérifiez manuellement les taux et seuils légaux."
+    },
+    "incomplete": {
+      "title": "Données ou taux NBP manquants détectés",
+      "body": "Au moins une opération manque d'un taux de change ou d'un lot d'achat. Complétez les ordres manquants dans Investissements ou actualisez les taux gratuits NBP."
+    }
+  },
+  "caveat": "Le PIT-38 concerne spécifiquement la résidence fiscale polonaise (PL) et repose sur un historique complet d'ordres et de dividendes.",
+  "primaryCtaLabel": "Aller au statut du rapport PIT-38",
+  "keywords": [
+    "pit-38",
+    "pit38",
+    "fiscalité",
+    "fifo",
+    "nbp",
+    "dividendes",
+    "wht",
+    "pit-8c"
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "title": "Otomatisasi Kotak Masuk Ponsel",
+  "badge": "Lokal tanpa AI · Hanya alias + token",
+  "summary": "Teruskan notifikasi pembayaran dari Android atau iOS langsung ke antrean tinjauan Kotak masuk Tresorium. Kejadian masuk menunggu konfirmasi Anda sebelum masuk ke buku besar.",
+  "steps": {
+    "enable_module": {
+      "title": "Pastikan modul Kotak masuk sudah aktif",
+      "body": "Periksa Pengaturan ruang untuk memastikan modul Kotak masuk diaktifkan pada ruang kerja tujuan."
+    },
+    "create_alias": {
+      "title": "Buat alias rekening di Keamanan",
+      "body": "Di layar Keamanan, tambahkan alias singkat yang mudah dibaca (mis. kartu-pribadi) tertaut ke rekening — ponsel Anda tidak pernah mengirim nomor IBAN mentah atau ID internal."
+    },
+    "create_token": {
+      "title": "Buat token perangkat berizin minimal",
+      "body": "Buat Personal Access Token khusus dengan cakupan ketat untuk penulisan Kotak masuk lalu salin sekali langsung ke aplikasi otomatisasi ponsel Anda."
+    },
+    "configure_device": {
+      "title": "Konfigurasi permintaan HTTP POST di ponsel Anda",
+      "body": "Gunakan templat tajuk dan isi JSON di bawah (dengan kunci idempotensi unik per kejadian) lalu pilih varian aplikasi otomatisasi Anda."
+    },
+    "test_event": {
+      "title": "Kirim kejadian uji dan setujui di Kotak masuk",
+      "body": "Kirim notifikasi uji kecil, buka Kotak masuk di Tresorium, lalu setujui atau tolak — percobaan ulang dengan kunci idempotensi yang sama otomatis dideduplikasi dengan aman."
+    }
+  },
+  "copyBoxes": {
+    "inbox_json_template": {
+      "label": "Templat payload JSON (tanpa rahasia)",
+      "hint": "Satuan terkecil bernilai negatif menandakan pengeluaran (mis. -4299 = -42,99). Ganti accountAlias dengan alias yang dibuat di Keamanan."
+    },
+    "inbox_headers_template": {
+      "label": "Templat tajuk HTTP",
+      "hint": "Ganti <device-inbox-token> dengan PAT Anda hanya di aplikasi ponsel — jangan pernah menempel token aktif ke catatan atau obrolan."
+    }
+  },
+  "variants": {
+    "macrodroid": {
+      "label": "MacroDroid (Android)",
+      "body": "Pemicu: Notifikasi diterima dari aplikasi bank Anda. Aksi: HTTP Request (POST) dengan application/json, tajuk Authorization Bearer, dan Idempotency-Key yang dibentuk dari stempel waktu + nominal."
+    },
+    "tasker": {
+      "label": "Tasker (Android)",
+      "body": "Profil: Event → UI → Notification (aplikasi bank). Tugas: HTTP Request POST dengan payload JSON di atas menggunakan variabel lokal untuk nominal dan pedagang."
+    },
+    "apple_shortcuts": {
+      "label": "Apple Shortcuts (iOS)",
+      "body": "Otomatisasi: Transaksi Apple Pay (Wallet). Aksi: Get Contents of URL memakai POST, atur tajuk Authorization dan Idempotency-Key, lalu teruskan nominal Transaksi dan pedagang."
+    },
+    "custom": {
+      "label": "Skrip kustom / webhook",
+      "body": "Kirim HTTPS POST ke /api/v1/inbox pada instans Tresorium Anda dengan tajuk Idempotency-Key unik agar percobaan ulang jaringan tidak pernah membuat duplikat."
+    }
+  },
+  "conditionalWarnings": {
+    "no_sensitive_payload": {
+      "title": "Jangan pernah kirim nomor kartu penuh atau kode SMS",
+      "body": "Sertakan hanya nominal, mata uang, stempel waktu, pedagang, dan alias pada isi JSON Anda. Nomor kartu (PAN), CVV/CVC, dan kode keamanan sekali pakai dilarang keras."
+    },
+    "no_aliases": {
+      "title": "Belum ada alias rekening yang dikonfigurasi",
+      "body": "Anda belum membuat alias kotak masuk di Keamanan. Tambahkan minimal satu alias sebelum mengirim kejadian dari ponsel."
+    }
+  },
+  "caveat": "Setiap kejadian Kotak masuk mendarat di antrean tinjauan lebih dulu — Tresorium tidak pernah membukukan notifikasi eksternal tanpa persetujuan Anda atau aturan eksplisit.",
+  "primaryCtaLabel": "Ke alias di Keamanan",
+  "keywords": [
+    "kotak masuk",
+    "macrodroid",
+    "tasker",
+    "apple shortcuts",
+    "shortcuts",
+    "alias",
+    "ponsel",
+    "otomatisasi",
+    "token"
+  ]
+}

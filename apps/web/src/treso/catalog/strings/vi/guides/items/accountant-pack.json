@@ -1,0 +1,51 @@
+{
+  "title": "Bộ hồ sơ kế toán: ZIP thường so với .zip.age mã hóa",
+  "badge": "Xác thực lại · Bàn giao an toàn",
+  "summary": "Xuất trọn gói hóa đơn hằng tháng cùng bảng tổng hợp CSV/PDF, linh hoạt chọn giữa tệp ZIP thường và .zip.age mã hóa đầu cuối.",
+  "steps": {
+    "select_period": {
+      "title": "Chọn tháng hoặc quý kế toán",
+      "body": "Chọn đúng kỳ kế toán cần bàn giao — Tresorium tự động gom đầy đủ hóa đơn và sổ tổng hợp tương ứng."
+    },
+    "verify_invoices": {
+      "title": "Kiểm tra độ đầy đủ và tổng số hóa đơn",
+      "body": "Rà lại để chắc chắn mọi hóa đơn bán ra và mua vào trong kỳ đã chọn đều được đính kèm với ngày và số tiền chính xác."
+    },
+    "choose_encryption": {
+      "title": "Chọn ZIP thường hoặc .zip.age mã hóa",
+      "body": "Luôn chọn .zip.age bất cứ khi nào gửi qua email hoặc tin nhắn bằng khóa công khai age của kế toán. Chỉ dùng ZIP thường khi tải trực tiếp lên cổng thông tin kế toán đã mã hóa."
+    },
+    "reauthenticate": {
+      "title": "Xác thực lại trước khi tải xuống",
+      "body": "Thao tác tạo gói hồ sơ yêu cầu xác nhận lại mật khẩu hoặc Passkeys để bảo vệ chứng từ doanh nghiệp trên phiên đang mở khóa."
+    },
+    "deliver_safely": {
+      "title": "Bàn giao qua kênh bảo mật",
+      "body": "Gửi tệp lưu trữ vừa tải cho kế toán và tuyệt đối không gửi kèm khóa hoặc mật khẩu trong cùng một tin nhắn với tệp."
+    }
+  },
+  "copyBoxes": {
+    "accountant_checklist": {
+      "label": "So sánh ZIP và .zip.age",
+      "content": "• ZIP — chỉ dùng để tải trực tiếp lên cổng HTTPS của đơn vị kế toán\n• .zip.age — mã hóa đầu cuối theo khóa công khai age của người nhận (an toàn ngay cả qua email thông thường)"
+    }
+  },
+  "conditionalWarnings": {
+    "zip_vs_age": {
+      "title": "Khi nào chọn ZIP thường và khi nào chọn .zip.age mã hóa",
+      "body": "ZIP tiêu chuẩn không được mã hóa — chỉ tải tệp này lên cổng kế toán HTTPS đáng tin cậy. Khi đính kèm qua email, hãy chọn .zip.age mã hóa bằng khóa công khai age của kế toán."
+    }
+  },
+  "caveat": "Bộ hồ sơ được tạo theo yêu cầu từ dữ liệu hiện tại của Không gian kinh doanh — hãy rà lại bảng tổng hợp trước khi gửi.",
+  "primaryCtaLabel": "Đi tới bộ chọn kỳ hồ sơ",
+  "keywords": [
+    "kế toán",
+    "bộ hồ sơ",
+    "zip",
+    "age",
+    "mã hóa",
+    "hóa đơn",
+    "xác thực lại",
+    "xuất dữ liệu"
+  ]
+}

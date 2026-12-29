@@ -1,0 +1,40 @@
+{
+  "title": "Optionele AI (eigen BYOK-sleutel of lokale Ollama)",
+  "badge": "Standaard uit · Opt-in-toestemmingen",
+  "summary": "Heel Tresorium, lokale Treso-opdrachten en alle gidsen werken zonder AI. Wil je interactieve analyses of bonnen-OCR, koppel dan je eigen cloudsleutel of lokale Ollama.",
+  "steps": {
+    "choose_mode": {
+      "title": "Kies cloud-BYOK of lokale Ollama",
+      "body": "Beslis tussen je eigen API-sleutel (Claude, OpenAI, Gemini, OpenRouter) of een door je beheerder ingestelde lokale Ollama-server."
+    },
+    "save_provider": {
+      "title": "Sla de configuratie op bij AI & toestemming",
+      "body": "Verzegel je API-sleutel in de werkruimtekluis of selecteer lokale Ollama en controleer de actieve ontvangende host."
+    },
+    "enable_consents": {
+      "title": "Schakel alleen de toestemmingen in die je wilt",
+      "body": "Zet Treso-chat, bonnen-OCR en categoriesuggesties los van elkaar aan — je keert op elk moment met één klik terug naar strikt lokale modus."
+    }
+  },
+  "copyBoxes": {
+    "ai_checklist": {
+      "label": "AI-privacyregels",
+      "content": "• Chatgesprekken blijven strikt in het browsergeheugen\n• Kaartnummers (PAN), CVV en PIN worden aan beide kanten geblokkeerd\n• AI-tools wijzigen nooit grootboekgegevens zonder jouw expliciete klik op Bevestigen"
+    }
+  },
+  "externalLinks": {
+    "signup": "AI-providerconsole openen (Anthropic)"
+  },
+  "caveat": "Zelfs met AI ingeschakeld verloopt elke schrijfactie via een voorbeeldkaart met exacte verschillen en vereist deze jouw expliciete bevestiging.",
+  "primaryCtaLabel": "AI & toestemming openen",
+  "keywords": [
+    "ai",
+    "byok",
+    "ollama",
+    "claude",
+    "openai",
+    "gemini",
+    "toestemming",
+    "chat"
+  ]
+}

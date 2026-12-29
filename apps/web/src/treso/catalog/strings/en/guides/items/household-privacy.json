@@ -1,0 +1,65 @@
+{
+  "title": "Household Privacy: Mine, Ours, and All",
+  "badge": "Strict member isolation",
+  "summary": "Understand exactly who sees what in a shared household workspace and how to coordinate shared bills without exposing private accounts.",
+  "steps": {
+    "check_role": {
+      "title": "Review household member roles",
+      "body": "Owners manage workspace setup, Members edit shared items alongside their private Mine scope, and Viewers have read-only access to shared data."
+    },
+    "pick_view": {
+      "title": "Understand the top view switcher",
+      "body": "Toggle between Mine, Ours, and All below to see the exact visibility boundary for each view."
+    },
+    "check_target_visibility": {
+      "title": "Always check target scope when creating entries",
+      "body": "In the All view, forms explicitly display whether new entries save to Mine or Ours — Tresorium never silently switches scope."
+    },
+    "preview_settlement": {
+      "title": "Settlements never expose private accounts",
+      "body": "Household settlements only read shared transactions or amounts explicitly marked for shared splitting."
+    },
+    "republish_or_revoke": {
+      "title": "Revoke invitations or leave anytime",
+      "body": "Revoking access immediately cuts off shared workspace visibility while keeping private boundaries intact."
+    }
+  },
+  "copyBoxes": {
+    "privacy_checklist": {
+      "label": "3 ironclad household privacy rules",
+      "content": "• Mine = strictly your private accounts, transactions, and documents\n• Ours = shared household accounts, budgets, and receipts\n• All = your Mine + Ours (NEVER shows another member's private data)"
+    }
+  },
+  "variants": {
+    "mine": {
+      "label": "View: Mine",
+      "body": "Shows strictly your private accounts, transactions, documents, and portfolios. No other household member can access this scope."
+    },
+    "ours": {
+      "label": "View: Ours",
+      "body": "Shows shared household accounts, budgets, bills, and receipts visible to authorized household members."
+    },
+    "all": {
+      "label": "View: All",
+      "body": "Combines your own Mine scope with shared Ours for your personal overview — never exposes another person's private finances."
+    }
+  },
+  "conditionalWarnings": {
+    "all_never_exposes_others": {
+      "title": "The All view never exposes anyone else's private finances",
+      "body": "Every member viewing All sees only their own Mine data combined with shared Ours data."
+    }
+  },
+  "caveat": "Private vs. shared isolation is enforced server-side on every API query, including quick actions and Treso chat.",
+  "primaryCtaLabel": "Jump to household privacy card",
+  "keywords": [
+    "household",
+    "family",
+    "mine",
+    "ours",
+    "all",
+    "privacy",
+    "visibility",
+    "roles"
+  ]
+}

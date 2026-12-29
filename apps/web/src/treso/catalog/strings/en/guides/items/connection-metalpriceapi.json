@@ -1,0 +1,39 @@
+{
+  "title": "MetalpriceAPI (Precious metals)",
+  "badge": "NBP Gold free · Key optional",
+  "summary": "NBP gold fixing in PLN/g works completely free with zero API key. Add MetalpriceAPI if you want automated silver, platinum, palladium, or USD/EUR troy-ounce gold quotes.",
+  "steps": {
+    "check_free_nbp": {
+      "title": "Check if free NBP gold fixing is enough",
+      "body": "If you only track physical gold valued in PLN, the official NBP feed already works with no external account."
+    },
+    "copy_key": {
+      "title": "Create a MetalpriceAPI account and copy key",
+      "body": "Sign in to MetalpriceAPI and copy your API key from the main account dashboard."
+    },
+    "test_units": {
+      "title": "Test connectivity and check weight units",
+      "body": "Paste your key into Tresorium, test connectivity, and double-check troy ounces (t oz) versus grams (PLN/g)."
+    }
+  },
+  "copyBoxes": {
+    "metalpriceapi_checklist": {
+      "label": "Metal pricing units",
+      "content": "• NBP Gold (free): PLN per 1 gram\n• MetalpriceAPI: USD / EUR per troy ounce (31.1035 g)\n• Manual prices and CSV always work without a key"
+    }
+  },
+  "externalLinks": {
+    "signup": "Open MetalpriceAPI signup"
+  },
+  "caveat": "The free MetalpriceAPI plan has a monthly call quota — refresh quotes only when you want an updated valuation.",
+  "primaryCtaLabel": "Jump to MetalpriceAPI form",
+  "keywords": [
+    "metalpriceapi",
+    "metals",
+    "gold",
+    "silver",
+    "platinum",
+    "ounce",
+    "nbp"
+  ]
+}

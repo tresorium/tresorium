@@ -1,0 +1,39 @@
+{
+  "title": "MetalpriceAPI (Değerli metaller)",
+  "badge": "NBP altını ücretsiz · Anahtar isteğe bağlı",
+  "summary": "PLN/g cinsinden NBP altın sabitlemesi API anahtarı olmadan tamamen ücretsiz çalışır. Otomatik gümüş, platin, paladyum veya USD/EUR troy ons altın fiyatları istiyorsanız MetalpriceAPI ekleyin.",
+  "steps": {
+    "check_free_nbp": {
+      "title": "Ücretsiz NBP altın sabitlemesinin yeterli olup olmadığını kontrol edin",
+      "body": "Yalnızca PLN cinsinden değerlenen fiziksel altını takip ediyorsanız, resmî NBP akışı harici bir hesap gerekmeden zaten çalışır."
+    },
+    "copy_key": {
+      "title": "MetalpriceAPI hesabı oluşturun ve anahtarı kopyalayın",
+      "body": "MetalpriceAPI'de oturum açın ve ana hesap panelinizden API anahtarınızı kopyalayın."
+    },
+    "test_units": {
+      "title": "Bağlantıyı test edin ve ağırlık birimlerini kontrol edin",
+      "body": "Anahtarınızı Tresorium'a yapıştırın, bağlantıyı test edin ve troy ons (t oz) ile gram (PLN/g) birimlerini iki kez kontrol edin."
+    }
+  },
+  "copyBoxes": {
+    "metalpriceapi_checklist": {
+      "label": "Metal fiyatlandırma birimleri",
+      "content": "• NBP Altını (ücretsiz): 1 gram başına PLN\n• MetalpriceAPI: troy ons (31,1035 g) başına USD / EUR\n• Manuel fiyatlar ve CSV her zaman anahtarsız çalışır"
+    }
+  },
+  "externalLinks": {
+    "signup": "MetalpriceAPI kaydını aç"
+  },
+  "caveat": "Ücretsiz MetalpriceAPI planının aylık çağrı kotası vardır — fiyatları yalnızca güncel bir değerleme istediğinizde yenileyin.",
+  "primaryCtaLabel": "MetalpriceAPI formuna git",
+  "keywords": [
+    "metalpriceapi",
+    "metaller",
+    "altın",
+    "gümüş",
+    "platin",
+    "ons",
+    "nbp"
+  ]
+}

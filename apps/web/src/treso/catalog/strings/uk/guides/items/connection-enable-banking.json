@@ -1,0 +1,39 @@
+{
+  "title": "Enable Banking (Відкритий банкінг PSD2)",
+  "badge": "Безкоштовний особистий режим · Лише читання",
+  "summary": "Підключайте європейські банківські рахунки в особистому Restricted Mode — Tresorium читає лише залишки й історію операцій із нульовими правами на платежі.",
+  "steps": {
+    "open_panel": {
+      "title": "Увійдіть в Enable Banking Control Panel",
+      "body": "Створіть безкоштовний особистий застосунок у Restricted Mode, призначений для підключення власних банківських рахунків."
+    },
+    "register_callback": {
+      "title": "Додайте Redirect URL вище та завантажте ключ RSA",
+      "body": "Скопіюйте постійну callback-адресу з цього посібника, додайте її до дозволених Redirect URL в Enable Banking, а потім згенеруйте й завантажте файл приватного ключа RSA (PEM)."
+    },
+    "save_credentials": {
+      "title": "Зашифруйте Application ID і PEM-ключ у сховищі",
+      "body": "Вставте обидва значення в картку Enable Banking у Tresorium, збережіть у зашифрованому сховищі та підключіть банки на екрані «Банківські підключення»."
+    }
+  },
+  "copyBoxes": {
+    "enable_banking_callback": {
+      "label": "Постійна адреса Redirect URL"
+    }
+  },
+  "externalLinks": {
+    "signup": "Відкрити Enable Banking Control Panel"
+  },
+  "caveat": "Доступ PSD2 працює суворо лише на читання й вимагає періодичного оновлення банківської згоди (зазвичай кожні 90–180 днів). У продакшені реєструйте публічний HTTPS-домен вашого екземпляра Tresorium.",
+  "primaryCtaLabel": "Перейти до форми Enable Banking",
+  "keywords": [
+    "enable banking",
+    "psd2",
+    "відкритий банкінг",
+    "банк",
+    "callback",
+    "redirect",
+    "rsa",
+    "pem"
+  ]
+}

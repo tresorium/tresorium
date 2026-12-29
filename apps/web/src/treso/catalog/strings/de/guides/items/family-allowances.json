@@ -1,0 +1,51 @@
+{
+  "title": "Taschengeld & Kinder-Spargläser",
+  "badge": "Von Eltern verwaltet · Ohne Kinderkonten",
+  "summary": "Richte regelmäßiges Taschengeld, prozentuale Spargläser (Ausgeben, Sparen, Teilen) und ein transparentes Buch ein — ganz ohne eigene Logins für Kinder.",
+  "steps": {
+    "create_program": {
+      "title": "Taschengeld-Programm anlegen",
+      "body": "Trage den Namen des Kindes, die Währung und den Bereich ein. Erziehungsberechtigte verwalten das Buch gemeinsam in einer ruhigen Ansicht."
+    },
+    "cadence_amount": {
+      "title": "Rhythmus und festen Betrag festlegen",
+      "body": "Wähle wöchentliche oder monatliche Auszahlungen und einen klaren Basisbetrag für verlässliche Planung."
+    },
+    "jar_split": {
+      "title": "Prozentverteilung der Gläser festlegen (100 % gesamt)",
+      "body": "Verteile jede Auszahlung auf Gläser wie Ausgeben, Sparziel und Teilen. Die Summe aller Prozentsätze muss genau 100 % ergeben."
+    },
+    "record_entry": {
+      "title": "Auszahlungen, Einkäufe oder Umbuchungen erfassen",
+      "body": "Jede Auszahlung, jeder Kauf und jede Umbuchung zwischen Gläsern wird im Tab Verlauf übersichtlich protokolliert."
+    },
+    "guardians": {
+      "title": "Berechtigungen der Betreuer prüfen",
+      "body": "Öffne den Tab Betreuer, um zu prüfen, welche Haushaltsmitglieder Buchungen erfassen dürfen und wer nur mitliest."
+    }
+  },
+  "copyBoxes": {
+    "jar_split_template": {
+      "label": "Klassische 3-Gläser-Aufteilung (60 / 30 / 10)",
+      "hint": "Ein einfacher Startpunkt — passe die Anteile einfach an das Alter deines Kindes an.",
+      "content": "Ausgeben-Glas: 60 %\nSparen / großes Ziel: 30 %\nTeilen / Geschenke: 10 %"
+    }
+  },
+  "conditionalWarnings": {
+    "guardian_managed_only": {
+      "title": "Ausschließlich von Erziehungsberechtigten verwaltet",
+      "body": "Kinder erhalten keine eigenen Zugangsdaten und keinen Zugriff auf Konten von Erwachsenen — schaut euch die Gläser gemeinsam auf dem Gerät eines Elternteils an."
+    }
+  },
+  "caveat": "Taschengeld-Gläser dienen als eigenes Familienbuch und verändern niemals deine echten Bankkontostände, solange du keine separate Bankbuchung erfasst.",
+  "primaryCtaLabel": "Zu den Taschengeld-Gläsern",
+  "keywords": [
+    "taschengeld",
+    "gläser",
+    "kinder",
+    "familie",
+    "betreuer",
+    "verlauf",
+    "aufteilung"
+  ]
+}

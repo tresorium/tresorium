@@ -1,0 +1,268 @@
+{
+  "dash-day0-start": {
+    "title": "Start binnen 2 minuten",
+    "body": "Voeg je belangrijkste bankrekening toe of upload een CSV-afschrift — je kluis berekent direct exacte saldi, categorieën en je maandelijkse ritme.",
+    "actionLabel": "CSV-afschrift importeren",
+    "keywords": [
+      "start",
+      "rekening",
+      "csv",
+      "importeren",
+      "aan de slag"
+    ]
+  },
+  "dash-vault-overview": {
+    "title": "Je kluis in één rustig overzicht",
+    "body": "De bovenste kluiskaart toont je exacte nettosaldo en de trend over 12 maanden. Openstaande items blijven overzichtelijk gebundeld onder één beoordelingsknop.",
+    "actionLabel": "Vermogen openen",
+    "keywords": [
+      "dashboard",
+      "kluis",
+      "nettovermogen",
+      "trendlijn"
+    ]
+  },
+  "tx-quick-entry": {
+    "title": "Snel boeken & automatische regels",
+    "body": "Zodra je een categorie toewijst aan een tegenpartij, kan Tresorium een regel opslaan zodat toekomstige transacties automatisch worden gecategoriseerd.",
+    "actionLabel": "Categorieën & regels",
+    "keywords": [
+      "transacties",
+      "uitgave",
+      "inkomst",
+      "regels",
+      "categorieën"
+    ]
+  },
+  "import-banks-guide": {
+    "title": "Veilig voorbeeld vóór het importeren",
+    "body": "Elke CSV-import toont eerst een volledig voorbeeld en markeert mogelijke duplicaten voordat er iets in je grootboek terechtkomt.",
+    "actionLabel": "Gids CSV-import",
+    "keywords": [
+      "importeren",
+      "csv",
+      "bank",
+      "duplicaten",
+      "afschrift"
+    ]
+  },
+  "dash-day0-first-tx": {
+    "title": "Rekening klaar — voeg je eerste transactie of CSV toe",
+    "body": "Je rekening is ingesteld, maar je grootboek is nog leeg. Upload een recent CSV-afschrift of typ een uitgave in Treso (bijv. '45,50 Bakkerij') om je grafieken tot leven te brengen.",
+    "actionLabel": "Stappenplan CSV-import",
+    "keywords": [
+      "start",
+      "eerste",
+      "transactie",
+      "csv",
+      "importeren"
+    ]
+  },
+  "accounts-opening-balance": {
+    "title": "Beginsaldo & scheiding tussen Privé en Samen",
+    "body": "Stel een nauwkeurig beginsaldo in op de dag waarop je start met bijhouden, zodat Tresorium tot op de cent aansluit op je bank. Privé versus Samen bepaalt de zichtbaarheid in je huishouden.",
+    "actionLabel": "Zo werkt huishoudprivacy",
+    "keywords": [
+      "rekeningen",
+      "rekening",
+      "beginsaldo",
+      "saldo",
+      "privé",
+      "samen"
+    ]
+  },
+  "accounts-opening-unknown": {
+    "title": "Vul het ontbrekende beginsaldo aan",
+    "body": "Een of meer rekeningen hebben nog geen beginsaldo. Zonder beginsaldo toont het berekende saldo alleen geïmporteerde boekingen in plaats van je volledige banksaldo.",
+    "actionLabel": "Rekeningen openen",
+    "keywords": [
+      "beginsaldo",
+      "saldo",
+      "ontbrekend",
+      "rekening"
+    ]
+  },
+  "tx-transfer-vs-expense": {
+    "title": "Eigen overboekingen zijn geen uitgaven",
+    "body": "Wanneer je geld verplaatst tussen eigen rekeningen (zoals sparen of een creditcard aflossen), kies je Overboeking in plaats van Uitgave zodat je maandelijkse uitgaven zuiver blijven.",
+    "actionLabel": "Naar categorieveld",
+    "keywords": [
+      "overboeking",
+      "uitgave",
+      "transacties",
+      "dubbeltelling",
+      "categorie"
+    ]
+  },
+  "import-conflicts-help": {
+    "title": "Los gemarkeerde conflicten op vóór het opslaan",
+    "body": "Het voorbeeld heeft rijen gevonden die overeenkomen met bestaande boekingen. Bekijk elk conflict en kies Overslaan of Toch importeren voordat je de batch opslaat.",
+    "actionLabel": "Stappenplan CSV openen",
+    "keywords": [
+      "importeren",
+      "conflicten",
+      "duplicaten",
+      "csv",
+      "voorbeeld"
+    ]
+  },
+  "import-invalid-rows-help": {
+    "title": "Herstel ongeldige rijen in je CSV-bestand",
+    "body": "Sommige rijen bevatten een ongeldige datum, bedrag of valuta. Controleer de kolomkoppeling in het voorbeeld — ongeldige rijen worden nooit stilzwijgend geïmporteerd.",
+    "actionLabel": "Bekijk voorbeeld-CSV",
+    "keywords": [
+      "importeren",
+      "ongeldig",
+      "rijen",
+      "csv",
+      "formaat",
+      "scheidingsteken"
+    ]
+  },
+  "inbox-automation-overview": {
+    "title": "Financiële inbox: veilige wachtrij voor telefoonmeldingen",
+    "body": "Betaalmeldingen uit MacroDroid, Tasker of Apple Shortcuts komen eerst hier binnen ter controle. Niets belandt in je grootboek zonder jouw goedkeuring.",
+    "actionLabel": "Telefoon stap voor stap instellen",
+    "keywords": [
+      "inbox",
+      "telefoon",
+      "macrodroid",
+      "tasker",
+      "shortcuts",
+      "automatisering",
+      "meldingen"
+    ]
+  },
+  "inbox-review-queue-help": {
+    "title": "Openstaande inboxmeldingen wachten op je keuze",
+    "body": "Keur geldige betaalmeldingen goed, wijs categorieën toe of wijs duplicaten af. Afgewezen meldingen met dezelfde idempotency-sleutel verschijnen niet opnieuw.",
+    "actionLabel": "Zo werkt de Inbox",
+    "keywords": [
+      "inbox",
+      "wachtrij",
+      "openstaand",
+      "beoordelen"
+    ]
+  },
+  "cashflow-sankey-overview": {
+    "title": "Het Sankey-kasstroomdiagram lezen",
+    "body": "Het diagram scheidt je instroom aan de linkerkant van uitgaven en besparingen rechts. Bevestigde interne overboekingen tussen eigen rekeningen worden automatisch uitgesloten zodat totalen nooit vertekend raken.",
+    "actionLabel": "Transacties bekijken",
+    "keywords": [
+      "kasstroom",
+      "sankey",
+      "inkomsten",
+      "uitgaven",
+      "sparen",
+      "overboekingen"
+    ]
+  },
+  "cashflow-bars-mobile": {
+    "title": "Categoriebalken en snel inzoomen",
+    "body": "Tik op een categoriebalk om direct naar de onderliggende transacties van de gekozen periode te springen. Je wisselt op elk moment tussen de compacte balkweergave en de volledige Sankey-stroom.",
+    "keywords": [
+      "kasstroom",
+      "balken",
+      "mobiel",
+      "categorieën",
+      "details"
+    ]
+  },
+  "cashflow-compare-yearly": {
+    "title": "Maanden vergelijken en jaartrends bekijken",
+    "body": "Gebruik Vergelijken om exacte maand-op-maandverschuivingen per categorie te zien, of schakel naar Jaaroverzicht om alle 12 maanden naast elkaar tot op de cent te bekijken.",
+    "keywords": [
+      "kasstroom",
+      "vergelijken",
+      "jaaroverzicht",
+      "trend",
+      "maand"
+    ]
+  },
+  "cashflow-uncategorized-signal": {
+    "title": "Er staan ongecategoriseerde posten in deze periode",
+    "body": "Sommige transacties in deze periode hebben nog geen categorie. Wijs ze toe of voeg een vaste regel toe zodat toekomstige rapporten automatisch netjes blijven.",
+    "actionLabel": "Categorieën & regels openen",
+    "keywords": [
+      "ongecategoriseerd",
+      "regels",
+      "categorieën",
+      "kasstroom"
+    ]
+  },
+  "banks-ais-readonly": {
+    "title": "Alleen-lezen open banking (AIS) & 90 dagen toestemming",
+    "body": "Bankkoppelingen gebruiken alleen-lezen toegang via Account Information Service (AIS) — Tresorium kan nooit betalingen starten. Banktoestemmingen blijven doorgaans 90 dagen geldig en zijn altijd te verlengen of in te trekken.",
+    "actionLabel": "Gids Enable Banking",
+    "keywords": [
+      "banken",
+      "enable banking",
+      "ais",
+      "psd2",
+      "toestemming",
+      "alleen-lezen"
+    ]
+  },
+  "banks-consent-expiring-signal": {
+    "title": "Banktoestemming verloopt binnen 14 dagen",
+    "body": "Verleng je bankmachtiging voordat deze verloopt, zodat automatische transactie-imports zonder gaten blijven doorlopen.",
+    "keywords": [
+      "bank",
+      "toestemming",
+      "verloopt",
+      "verlengen",
+      "90 dagen"
+    ]
+  },
+  "banks-connection-expired-signal": {
+    "title": "Een bankkoppeling is verlopen",
+    "body": "Koppel de bank opnieuw om weer nieuwe afschriften op te halen. Eerder gesynchroniseerde transacties blijven veilig bewaard in je grootboek.",
+    "keywords": [
+      "bank",
+      "verlopen",
+      "opnieuw koppelen",
+      "synchroniseren"
+    ]
+  },
+  "rules-priority-order": {
+    "title": "Zo werkt de prioriteit van vaste regels",
+    "body": "Vaste regels draaien altijd vóór eventuele optionele AI-suggesties, op volgorde van prioriteit (lager nummer wint eerst). Je kunt op elk moment regex-patronen testen of een regionaal startpakket installeren.",
+    "keywords": [
+      "regels",
+      "prioriteit",
+      "regex",
+      "categorisatie",
+      "regelpakket"
+    ]
+  },
+  "rules-categories-hierarchy": {
+    "title": "Categorieën op twee niveaus en veilig archiveren",
+    "body": "Houd hoofdcategorieën overzichtelijk (bijv. Wonen, Boodschappen, Vervoer) met optionele subcategorieën eronder. Een categorie archiveren verbergt haar in keuzelijsten, terwijl historische rapporten intact blijven.",
+    "keywords": [
+      "categorieën",
+      "hiërarchie",
+      "archiveren",
+      "subcategorieën"
+    ]
+  },
+  "rules-tags-crosscut": {
+    "title": "Overkoepelende tags zonder dubbele categorieën",
+    "body": "Gebruik tags voor thema's die meerdere categorieën doorkruisen — zoals een reis, aftrekpost of declarabele kosten — in plaats van je categorieboom onnodig uit te breiden.",
+    "keywords": [
+      "tags",
+      "labels",
+      "filteren",
+      "categorieën"
+    ]
+  },
+  "rules-empty-signal": {
+    "title": "Nog geen actieve categorisatieregels",
+    "body": "Maak je eerste regel aan voor een terugkerende tegenpartij of pas een startpakket toe, zodat geïmporteerde transacties zichzelf automatisch indelen.",
+    "keywords": [
+      "regels",
+      "startpakket",
+      "leeg",
+      "automatisering"
+    ]
+  }
+}

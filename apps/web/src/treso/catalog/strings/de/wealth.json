@@ -1,0 +1,401 @@
+{
+  "wealth-overview-exclusive": {
+    "title": "Vermögens-Hub — Bewertungen und Gesamtsummen abgleichen",
+    "body": "Der Vermögensbereich bündelt Investments, Anleihen, Edelmetalle, Krypto und Immobilien an einem Ort. Aktualisiere kostenlose FX- und Goldkurse unter Bewertungen, damit alle Anlageklassen sauber in die Basiswährung umgerechnet werden.",
+    "actionLabel": "Bewertungen & Kurse öffnen",
+    "keywords": [
+      "vermögen",
+      "bewertungen",
+      "kurse",
+      "basiswährung",
+      "anlageklassen"
+    ]
+  },
+  "ret-ppk-calm": {
+    "title": "Wie funktioniert die polnische PPK-Grenze?",
+    "body": "PPK richtet sich prozentual nach dem monatlichen Bruttogehalt (bis 4 % Arbeitnehmer + bis 4 % Arbeitgeber). Wenn du kein PPK nutzt, blende die Karte einfach aus.",
+    "actionLabel": "Vorsorgelimits prüfen",
+    "keywords": [
+      "ppk",
+      "gehalt",
+      "brutto",
+      "limit",
+      "vorsorge"
+    ]
+  },
+  "ret-wrappers-guide": {
+    "title": "IKE, IKZE, PPK, PPE & OIPE (Polen) erklärt",
+    "body": "IKE und OIPE stellen Kapitalerträge im Ruhestand steuerfrei, während IKZE die laufende Einkommensteuer mindert. Wähle oben nur die Konten aus, die du tatsächlich führst.",
+    "keywords": [
+      "ike",
+      "ikze",
+      "ppk",
+      "ppe",
+      "oipe",
+      "rente",
+      "polen"
+    ]
+  },
+  "wealth-hub-guide": {
+    "title": "Dein gesamtes Vermögen in einem ruhigen Hub",
+    "body": "Der Vermögens-Hub vereint Girokonten, Depots, Anleihen, Edelmetalle, Krypto und Immobilien. Einzelne Vermögensmodule kannst du jederzeit unter Einrichtung ein- oder ausblenden, ohne Historie zu verlieren.",
+    "actionLabel": "Konten verwalten",
+    "keywords": [
+      "vermögen",
+      "investments",
+      "anleihen",
+      "edelmetalle",
+      "immobilien"
+    ]
+  },
+  "valuations-batch-guide": {
+    "title": "Alle Bewertungen ohne API-Schlüssel pflegen",
+    "body": "Unter „Sammelbewertungen“ trägst du aktuelle Kurse für Aktien, ETFs, Krypto und Metalle in einem Schritt ein — private und geteilte Bestände bleiben getrennt, Sprünge über 50 % erfordern eine Bestätigung und das Nettovermögen wird sofort neu berechnet.",
+    "actionLabel": "Sammelbewertungen öffnen",
+    "keywords": [
+      "bewertungen",
+      "kurse",
+      "manuell",
+      "etf",
+      "aktien",
+      "krypto",
+      "metalle",
+      "csv",
+      "nettovermögen"
+    ]
+  },
+  "valuations-missing-prices": {
+    "title": "Einigen Positionen fehlt noch eine Bewertung",
+    "body": "Mindestens eine Position hat noch keinen Marktpreis. Öffne Sammelbewertungen, um aktuelle Kurse einzutragen oder kostenlose offizielle Quellen zu aktualisieren.",
+    "actionLabel": "Sammelbewertungen öffnen",
+    "keywords": [
+      "bewertungen",
+      "preis",
+      "fehlt",
+      "nettovermögen"
+    ]
+  },
+  "valuations-stale-prices": {
+    "title": "Veraltete Marktbewertungen aktualisieren",
+    "body": "Einige Kurse überschreiten die Aktualitätsschwelle. Starte das kostenlose NBP/EZB-Update oder erfasse neue Preise in den Sammelbewertungen.",
+    "actionLabel": "Verbindungen & Daten öffnen",
+    "keywords": [
+      "veraltet",
+      "kurse",
+      "aktualisieren",
+      "bewertungen"
+    ]
+  },
+  "tax-pit38-guide": {
+    "title": "So entsteht der PIT-38-Arbeitsentwurf",
+    "body": "Tresorium ordnet geschlossene Positionen per FIFO und offiziellen D-1-Wechselkursen zu. Prüfe vor der Einreichung stets Vollständigkeit und Kurshinweise.",
+    "actionLabel": "PIT-38-Anleitung öffnen",
+    "keywords": [
+      "pit38",
+      "steuer",
+      "fifo",
+      "dividenden"
+    ]
+  },
+  "tax-oki-guide": {
+    "title": "So funktioniert die OKI-Jahresübersicht",
+    "body": "OKI-Berechnungen bleiben strikt im privaten Bereich und zeigen Bewertungslücken sowie Abgleichsdifferenzen ohne Vermischung gemeinsamer Daten.",
+    "actionLabel": "OKI-Anleitung (5 Status)",
+    "keywords": [
+      "oki",
+      "steuer",
+      "jährlich",
+      "simulation"
+    ]
+  },
+  "investments-holdings-guide": {
+    "title": "Offene Positionen & Börsen-MIC-Codes",
+    "body": "Stelle sicher, dass jede Aktie und jeder ETF den richtigen Börsen-MIC und die passende Handelswährung trägt, damit Sammelbewertungen und FX-Umrechnungen exakt bleiben.",
+    "actionLabel": "Sammelbewertungen öffnen",
+    "keywords": [
+      "positionen",
+      "investments",
+      "depot",
+      "mic",
+      "etf",
+      "aktien"
+    ]
+  },
+  "investments-trades-fifo": {
+    "title": "Handelshistorie steuert exakte FIFO-Lose",
+    "body": "Vollständige Kauf-, Verkaufs- und Provisionsbuchungen ermöglichen Tresorium eine exakte FIFO-Kostenbasis sowohl in Handels- als auch in Basiswährung.",
+    "actionLabel": "Zum Depot-Journal",
+    "keywords": [
+      "trades",
+      "fifo",
+      "lose",
+      "kostenbasis",
+      "provisionen"
+    ]
+  },
+  "investments-dividends-wht": {
+    "title": "Bruttodividenden zusammen mit Quellensteuer (WHT) erfassen",
+    "body": "Erfasse bei ausländischen Ausschüttungen sowohl die Bruttodividende als auch die einbehaltene Quellensteuer (WHT), damit Depot-Ertragsberichte vollständig und genau bleiben.",
+    "actionLabel": "Zum Depot-Journal",
+    "keywords": [
+      "dividenden",
+      "wht",
+      "quellensteuer",
+      "brutto",
+      "netto"
+    ]
+  },
+  "investments-planning-rebalance": {
+    "title": "Zielgewichtung ohne erzwungene Verkäufe",
+    "body": "Lege Zielgewichtungen fest und sieh genau, wohin neue Sparraten fließen sollten, um dein Depot schrittweise auszugleichen, ohne unnötige Verkäufe auszulösen.",
+    "keywords": [
+      "allokation",
+      "rebalancing",
+      "planung",
+      "depot",
+      "gewichtung"
+    ]
+  },
+  "investments-broker-file-only": {
+    "title": "Reiner Datei-Import vom Broker — ohne API-Schlüssel",
+    "body": "Lade CSV/XLSX-Auszüge direkt aus deinem Broker-Portal hoch. Tresorium fragt bewusst niemals nach Broker-Passwörtern oder API-Zugangsdaten.",
+    "actionLabel": "Anleitung Broker-Datei-Import",
+    "keywords": [
+      "broker",
+      "import",
+      "datei",
+      "csv",
+      "xlsx",
+      "ibkr",
+      "xtb",
+      "datei-import"
+    ]
+  },
+  "investments-fx-missing-help": {
+    "title": "Fehlende Wechselkurse für einzelne Positionen",
+    "body": "Aktualisiere kostenlose NBP/EZB-Wechselkurse oder ergänze Bewertungen, damit deine Depot-Gesamtsummen in Basiswährung keine Lücken aufweisen.",
+    "actionLabel": "Sammelbewertungen öffnen",
+    "keywords": [
+      "fx",
+      "wechselkurse",
+      "währung",
+      "nbp",
+      "investments"
+    ]
+  },
+  "tax-pit38-rules-mismatch": {
+    "title": "Hinweis: Berichtsjahr weicht vom PIT-38-Regelsatz ab",
+    "body": "Behandle diese Übersicht ausschließlich als unverbindlichen Arbeitsentwurf und prüfe die gesetzlichen Regeln vor der Abgabe deiner Steuererklärung.",
+    "actionLabel": "PIT-38 Schritt-für-Schritt",
+    "keywords": [
+      "pit-38",
+      "steuerjahr",
+      "entwurf",
+      "regeln"
+    ]
+  },
+  "tax-oki-provisional-help": {
+    "title": "Der OKI-Nenner ist noch vorläufig",
+    "body": "Solange das Steuerjahr und offizielle Kennzahlen nicht abgeschlossen sind, bleibt der OKI-Wert eine vorläufige Schätzung.",
+    "actionLabel": "Bedeutung der 5 OKI-Status",
+    "keywords": [
+      "oki",
+      "vorläufig",
+      "nenner",
+      "schätzung"
+    ]
+  },
+  "net-worth-overview-twr": {
+    "title": "Täglicher Nettovermögensverlauf, TWR- & XIRR-Rendite",
+    "body": "Tages-Snapshots kombinieren Konten, Depots, Anleihen, Edelmetalle, Krypto und Immobilienwerte abzüglich Verbindlichkeiten. TWR trennt die Depot-Performance von Einzahlungen, während XIRR deine geldgewichtete Rendite misst.",
+    "keywords": [
+      "nettovermögen",
+      "twr",
+      "xirr",
+      "verlauf",
+      "täglich"
+    ]
+  },
+  "net-worth-fire-tab": {
+    "title": "Simulator für finanzielle Unabhängigkeit (FIRE)",
+    "body": "Simuliere Zielkapital, sichere Entnahmerate, Vorsorgekonten und die Liquiditätsbrücke bis zum Rentenalter — komplett deterministisch in deiner realen Basiswährung.",
+    "keywords": [
+      "fire",
+      "finanzielle unabhängigkeit",
+      "entnahme",
+      "brücke",
+      "rente"
+    ]
+  },
+  "net-worth-diagnostics-tab": {
+    "title": "Historische Bewertungslücken schließen",
+    "body": "Die Diagnose zeigt genau die Tage mit fehlenden Wechselkursen, Marktpreisen oder Anfangssalden. Ergänze fehlende Werte oder starte eine Neuberechnung für 100 % lückenlose Historie.",
+    "actionLabel": "Datenqualität öffnen",
+    "keywords": [
+      "nettovermögen",
+      "diagnose",
+      "lücken",
+      "nachtrag",
+      "unvollständig"
+    ]
+  },
+  "net-worth-incomplete-signal": {
+    "title": "Einigen Tagen im Nettovermögen fehlen Bewertungen",
+    "body": "Wechsle zur Diagnose oder öffne Sammelbewertungen, um fehlende Kurse und Wechselkurse für diese Daten nachzutragen.",
+    "actionLabel": "Sammelbewertungen öffnen",
+    "keywords": [
+      "nettovermögen",
+      "unvollständig",
+      "bewertungen",
+      "lücken"
+    ]
+  },
+  "bonds-polish-treasury-guide": {
+    "title": "Polnische Staatsanleihen & Vorfälligkeitssimulator",
+    "body": "Verfolge die Serien OTS, ROR, DOR, TOS, COI, EDO, ROS und ROD mit exakter Inflations-/NBP-Indexierung und vergleiche Halten bis Fälligkeit mit vorzeitiger Rückgabe.",
+    "keywords": [
+      "anleihen",
+      "edo",
+      "coi",
+      "tos",
+      "staatsanleihen",
+      "polen"
+    ]
+  },
+  "bonds-maturing-signal": {
+    "title": "Anleiheserie läuft innerhalb von 90 Tagen aus",
+    "body": "Prüfe, ob du den Betrag in eine neue Emission umschichten oder auf dein Konto auszahlen lassen möchtest.",
+    "keywords": [
+      "anleihen",
+      "fälligkeit",
+      "90 tage",
+      "umschichtung"
+    ]
+  },
+  "crypto-public-addresses-only": {
+    "title": "Nur öffentliche Beobachtungsadressen & Börsen-CSV-Lose",
+    "body": "Verfolge On-Chain-Salden über öffentliche Adressen oder importiere CSV-Lose deiner Börse. Seed-Phrasen, private Schlüssel und Börsen-API-Secrets sind strikt verboten und blockiert.",
+    "actionLabel": "CoinGecko-API-Anleitung",
+    "keywords": [
+      "krypto",
+      "wallet",
+      "öffentliche adresse",
+      "csv",
+      "coingecko"
+    ]
+  },
+  "crypto-reconciliation-signal": {
+    "title": "Krypto-Saldenkonflikt auflösen",
+    "body": "Der beobachtete On-Chain-Saldo weicht von manuellen oder CSV-Losen ab. Lege ausdrücklich fest, welcher Saldo für die Bewertung gilt, oder ergänze den fehlenden Transfer bzw. die Gebühr.",
+    "keywords": [
+      "krypto",
+      "abgleich",
+      "konflikt",
+      "saldo"
+    ]
+  },
+  "metals-purity-spread-nbp": {
+    "title": "Edelmetalle: Feingewicht, Ankaufsspread & NBP-Gold",
+    "body": "Erfasse Münzen und Barren mit Bruttogewicht, Feingehalt (z. B. 999,9 ‰) und Händlerspread. Das tägliche NBP-Goldfixing läuft kostenlos ohne API-Schlüssel; MetalpriceAPI ergänzt optional Silber, Platin oder Palladium.",
+    "actionLabel": "MetalpriceAPI-Anleitung",
+    "keywords": [
+      "edelmetalle",
+      "gold",
+      "silber",
+      "nbp",
+      "feingehalt",
+      "spread",
+      "unze"
+    ]
+  },
+  "metals-no-lots-signal": {
+    "title": "Erste Münze oder ersten Barren anlegen",
+    "body": "Trage Gewicht in Gramm oder Feinunzen samt Feingehalt und Kaufpreis ein, um sowohl Spotwert als auch den realistischen Ankaufswert nach Spread zu sehen.",
+    "keywords": [
+      "edelmetalle",
+      "bestand",
+      "münze",
+      "barren",
+      "gold"
+    ]
+  },
+  "property-equity-loans": {
+    "title": "Immobilien, Fahrzeuge, Schätzwerte & Eigenkapital",
+    "body": "Erfasse Marktwerte für Immobilien und Fahrzeuge zusammen mit verknüpften Krediten, um dein echtes Netto-Eigenkapital zu ermitteln. Klappe jede Objektkarte auf für Buchungskosten, TCO oder Mietrendite.",
+    "keywords": [
+      "immobilien",
+      "fahrzeug",
+      "eigenkapital",
+      "schätzwert",
+      "kredite"
+    ]
+  },
+  "property-loan-actual-vs-forecast": {
+    "title": "Tatsächliche Raten vs. Tilgungsprognose",
+    "body": "Tatsächliche Raten zeigen deine gebuchten Kreditraten in der Historie, während der Tab Prognose künftige Zinsersparnisse durch monatliche Sondertilgungen (Lawinen- vs. Schneeballmethode) simuliert.",
+    "keywords": [
+      "kredit",
+      "hypothek",
+      "tatsächlich",
+      "prognose",
+      "sondertilgung",
+      "lawine",
+      "schneeball"
+    ]
+  },
+  "property-vehicle-tco-tab": {
+    "title": "Fahrzeug-TCO & Tank- / E-Ladelogbuch",
+    "body": "Fahrzeug-TCO trennt Liquiditätsabfluss, laufende Kosten, Finanzierungszinsen und Wertverlust in wirtschaftliche TCO und Kosten pro Kilometer. Erfasse Kilometerstände sowie Tank- oder Ladevorgänge für präzise Kennzahlen.",
+    "keywords": [
+      "fahrzeug",
+      "tco",
+      "auto",
+      "kraftstoff",
+      "e-auto",
+      "kilometerstand",
+      "kosten pro km"
+    ]
+  },
+  "property-rental-tab": {
+    "title": "Mietrendite: NOI, Cashflow, ROI & XIRR",
+    "body": "Die Vermietungsanalyse trennt Nettobetriebseinnahmen (NOI), Finanzierungskosten, Investitionen, Steuern und Wertveränderungen, damit du echten Cash-on-Cash-Ertrag und Gesamtrendite siehst.",
+    "keywords": [
+      "vermietung",
+      "noi",
+      "roi",
+      "cashflow",
+      "immobilie",
+      "rendite"
+    ]
+  },
+  "retirement-neutral-overview": {
+    "title": "Altersvorsorge & Länderpakete",
+    "body": "Gesetzliche Vorsorgelimits werden nur aktiviert, wenn dein Arbeitsbereich ein unterstütztes Länderpaket nutzt. Unabhängig davon verfolgst du langfristige Rücklagen über Ziele, Investments und Nettovermögen.",
+    "keywords": [
+      "altersvorsorge",
+      "länderpaket",
+      "sparen",
+      "rente"
+    ]
+  },
+  "bonds-neutral-overview": {
+    "title": "Anleihen & länderspezifische Serien",
+    "body": "Länderspezifische Staatsanleihe-Serien werden nur bei passendem Länderpaket aktiviert. In anderen Ländern verwaltest du Anleihen und Renten-ETFs direkt unter Investments und Bewertungen.",
+    "keywords": [
+      "anleihen",
+      "festverzinslich",
+      "länderpaket",
+      "bewertungen"
+    ]
+  },
+  "tax-report-neutral-overview": {
+    "title": "Steuerberichte richten sich nach dem Land des Bereichs",
+    "body": "Länderspezifische Steuer-Arbeitsblätter werden strikt nur für unterstützte Länderpakete aktiviert. Unabhängig vom Land kannst du jederzeit saubere Transaktions- und Dividendenlisten exportieren.",
+    "keywords": [
+      "steuer",
+      "länderpaket",
+      "export",
+      "depot"
+    ]
+  }
+}

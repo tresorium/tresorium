@@ -1,0 +1,56 @@
+{
+  "title": "Impor Mutasi CSV yang Aman",
+  "badge": "Lokal tanpa AI · Pratinjau sebelum menyimpan",
+  "summary": "Impor transaksi bank tanpa risiko duplikat. Tresorium membuat pratinjau lengkap lebih dulu, memeriksa tanggal dan nominal, lalu menampilkan konflik sebelum menyentuh buku besar.",
+  "steps": {
+    "select_file": {
+      "title": "Pilih rekening tujuan dan berkas CSV",
+      "body": "Pilih satu rekening spesifik di cakupan yang dipilih (Milik saya atau Bersama) lalu unggah mutasi CSV hasil ekspor bank Anda (UTF-8 atau Windows-1250)."
+    },
+    "mapping": {
+      "title": "Verifikasi pemetaan kolom dan pemisah",
+      "body": "Pastikan kolom tanggal, nominal, mata uang, dan penerima sesuai dengan susunan mutasi Anda. Lihat contoh tata letak minimal di bawah."
+    },
+    "preview": {
+      "title": "Jalankan pratinjau impor",
+      "body": "Klik Pratinjau — belum ada data yang ditulis ke buku besar. Tinjau baris baru, potensi duplikat, dan baris dengan kesalahan format."
+    },
+    "conflicts": {
+      "title": "Selesaikan konflik dan baris tidak valid",
+      "body": "Untuk setiap duplikat tertanda, pilih Lewati atau Tetap impor. Perbaiki tanggal atau nominal yang salah format pada berkas Anda atau biarkan baris tidak valid dikecualikan."
+    },
+    "verify": {
+      "title": "Terapkan batch dan periksa saldo",
+      "body": "Setelah diterapkan, bandingkan saldo akhir dengan mutasi bank Anda. Jika riwayat sebelumnya belum ada, atur saldo awal di layar Rekening."
+    }
+  },
+  "copyBoxes": {
+    "csv_sample": {
+      "label": "Contoh tata letak CSV minimal",
+      "hint": "Gunakan susunan tajuk ini jika Anda menyiapkan lembar kerja kustom sebelum mengunggah.",
+      "content": "date,amount,currency,payee,title\n2026-12-10,-42.50,PLN,Toko Roti,Roti\n2026-12-11,4500.00,PLN,Perusahaan,Gaji"
+    }
+  },
+  "conditionalWarnings": {
+    "conflicts": {
+      "title": "Potensi duplikat terdeteksi di pratinjau",
+      "body": "Beberapa baris cocok dengan transaksi yang sudah ada di buku besar Anda. Tinjau konflik sebelum menerapkan agar pengeluaran tidak terhitung dua kali."
+    },
+    "invalid_rows": {
+      "title": "Sebagian baris memiliki kesalahan format",
+      "body": "Periksa pemisah desimal, tanggal YYYY-MM-DD, dan mata uang pada baris yang disorot — catatan tidak valid tidak pernah diimpor diam-diam."
+    }
+  },
+  "caveat": "Impor CSV tidak pernah mengubah transaksi yang sudah ada tanpa persetujuan Anda dan selalu menulis ketat di dalam cakupan rekening terpilih.",
+  "primaryCtaLabel": "Ke pratinjau impor",
+  "keywords": [
+    "csv",
+    "impor",
+    "mutasi",
+    "bank",
+    "duplikat",
+    "konflik",
+    "pemetaan",
+    "kolom"
+  ]
+}

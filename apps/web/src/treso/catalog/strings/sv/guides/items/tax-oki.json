@@ -1,0 +1,67 @@
+{
+  "title": "Årlig OKI-sammanställning (Polen)",
+  "badge": "Polen (PL) · Endast privat omfång",
+  "summary": "Förstå de fem statusarna i OKI-beräkningen, varför dagliga värderingar är viktiga och hur du stämmer av Tresoriums uppskattning mot institutets officiella årsbesked.",
+  "steps": {
+    "account_classification": {
+      "title": "Kontrollera OKI-klassificeringen av konton",
+      "body": "Markera enbart behöriga konton inom ditt privata omfång — delad hushållsdata blandas aldrig in i OKI-beräkningar."
+    },
+    "daily_valuations": {
+      "title": "Täpp till luckor i dagliga värderingar",
+      "body": "Skatteunderlaget bygger på genomsnittligt dagligt tillgångsvärde. Saknade priser under delar av året utlöser en varning om värderingslucka."
+    },
+    "denominator_compare": {
+      "title": "Kontrollera preliminära nämnare",
+      "body": "Under pågående år eller innan lagstadgade parametrar fastställts förblir nämnaren preliminär och slutbeloppet kan fortfarande ändras."
+    },
+    "statements": {
+      "title": "Stäm av mot leverantörens årsbesked",
+      "body": "Ange institutets officiella årsbelopp så att Tresorium direkt visar eventuella avstämningsskillnader."
+    },
+    "forecast_payment": {
+      "title": "Planera din skattereserv",
+      "body": "Använd statusmärket för att planera kassa för skatten, och kom ihåg att simulerade och uppskattade lägen inte ersätter officiella skattehandlingar."
+    }
+  },
+  "copyBoxes": {
+    "oki_checklist": {
+      "label": "Årlig OKI-checklista",
+      "content": "1. Endast konton i privat omfång inkluderade\n2. Inga värderingsluckor i prissatta innehav\n3. Status kontrollerad: simulering / ofullständig / preliminär / uppskattad / slutlig\n4. Avstämd mot institutets officiella årsbesked"
+    }
+  },
+  "conditionalWarnings": {
+    "simulation": {
+      "title": "Status: Simulering",
+      "body": "Vägledande beräkning som körs för ett testscenario eller innan slutliga lagstadgade parametrar har trätt i kraft."
+    },
+    "incomplete": {
+      "title": "Status: Ofullständig (dataluckor)",
+      "body": "Saknade dagliga värderingar, valutakurser eller poster hindrar en fullständig beräkning — uppdatera Massvärderingar först."
+    },
+    "provisional": {
+      "title": "Status: Preliminär (pågående år)",
+      "body": "Kalendernämnaren eller den lagstadgade skattesatsen är ännu inte fastställd för hela beskattningsåret."
+    },
+    "estimated": {
+      "title": "Status: Uppskattad",
+      "body": "Lokal data är komplett, men beloppet har ännu inte stämts av mot leverantörens officiella årsbesked."
+    },
+    "final": {
+      "title": "Status: Slutlig (avstämd)",
+      "body": "Fullständig värderingstäckning finns och beloppet är avstämt mot det officiella årsbeskedet."
+    }
+  },
+  "caveat": "OKI-beräkningar stannar strikt i ditt privata omfång och är ett stöd för uppföljning och avstämning — inte en ersättning för officiella deklarationer.",
+  "primaryCtaLabel": "Gå till OKI-årsöversikten",
+  "keywords": [
+    "oki",
+    "skatt",
+    "årlig",
+    "simulering",
+    "preliminär",
+    "uppskattad",
+    "avstämd",
+    "värderingar"
+  ]
+}

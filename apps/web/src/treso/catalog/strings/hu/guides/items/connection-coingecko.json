@@ -1,0 +1,40 @@
+{
+  "title": "CoinGecko (kripto piaci árfolyamok)",
+  "badge": "Ingyenes Demo csomag regisztrációval vagy Pro",
+  "summary": "Frissítsd automatikusan a kriptoárfolyamokat saját BYOK kulcsoddal — kulcs nélkül továbbra is frissítheted az árakat kézzel vagy CSV-vel a Tömeges értékelésekben.",
+  "steps": {
+    "open_dashboard": {
+      "title": "Nyisd meg a CoinGecko Developer Dashboardot",
+      "body": "Lépj be a CoinGeckóra, és válaszd az ingyenes Demo API csomagot vagy a fizetős Pro csomagot."
+    },
+    "generate_key": {
+      "title": "Generálj új API-kulcsot",
+      "body": "Az API Keys fülön hozz létre új kulcsot, és másold át közvetlenül a Tresoriumba."
+    },
+    "select_tier_test": {
+      "title": "Válaszd ki a Demo vagy Pro szintet és tesztelj",
+      "body": "Igazítsd a szintet a CoinGecko csomagodhoz, futtasd a kapcsolattesztet, és zárd a kulcsot a munkaterületi trezorba."
+    }
+  },
+  "copyBoxes": {
+    "coingecko_checklist": {
+      "label": "Gyors teszt előtti ellenőrzés",
+      "content": "• Igazítsd a csomagszintet: Demo API vs. Pro API\n• Beillesztéskor figyelj, hogy ne maradjon felesleges szóköz az elején vagy végén\n• A kézi Tömeges értékelések és a CSV-import kulcs nélkül is mindig működik"
+    }
+  },
+  "externalLinks": {
+    "signup": "CoinGecko Developer Dashboard megnyitása"
+  },
+  "caveat": "Az API-kulcsod a munkaterületi trezorban titkosítva marad, és kizárólag nyilvános piaci árfolyamok lekérésére szolgál — soha nem tőzsdei vagy tárcahozzáférésre.",
+  "primaryCtaLabel": "Ugrás a CoinGecko űrlaphoz",
+  "keywords": [
+    "coingecko",
+    "kripto",
+    "bitcoin",
+    "eth",
+    "api",
+    "kulcs",
+    "demo",
+    "pro"
+  ]
+}

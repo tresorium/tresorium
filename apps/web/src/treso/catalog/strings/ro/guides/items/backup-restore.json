@@ -1,0 +1,55 @@
+{
+  "title": "Backup și restaurare sigură",
+  "badge": "Local fără AI · Previzualizare înainte de scriere",
+  "summary": "Descarcă o arhivă portabilă completă (CSV, JSON, atașamente și manifest SHA-256) sau rulează o previzualizare de restaurare pentru a verifica numărul de înregistrări din fiecare tabel înainte de a scrie date.",
+  "steps": {
+    "choose_archive_type": {
+      "title": "Alege arhiva potrivită pentru nevoia ta",
+      "body": "Backupul aplicației de aici exportă și restaurează întregul tău spațiu Tresorium. Pachetul pentru contabil (/business/accountant) exportă facturile și rezumatele lunare ale firmei, iar Seiful de urgență (/emergency-vault) creează un pachet de recuperare criptat cu age pentru cei dragi."
+    },
+    "download_zip_verify": {
+      "title": "Descarcă arhiva ZIP completă și verifică manifestul",
+      "body": "Apasă pe descărcarea backupului de date — implicit, arhiva include toate datele la care ai acces în spațiul de lucru (domeniul Toate), indiferent de fila activă Ale mele / Ale noastre, împreună cu un manifest SHA-256."
+    },
+    "store_offline": {
+      "title": "Păstrează arhiva în siguranță (conține documente decriptate)",
+      "body": "Arhiva ZIP de backup conține bonuri și documente decriptate, așa că păstreaz-o pe un mediu criptat. Secretele de conectare, cheile API BYOK ale furnizorilor și datele de piață comerciale neredistribuibile sunt excluse din export."
+    },
+    "preview_restore": {
+      "title": "Rulează mai întâi o previzualizare a restaurării",
+      "body": "În secțiunea Restaurare de mai jos, selectează fișierul ZIP și domeniile țintă (privat / partajat), apoi previzualizează planul de restaurare pentru a verifica amprenta SHA-256, numărul de înregistrări și eventualele fluxuri comerciale omise înainte de aplicare."
+    },
+    "reauth_commit": {
+      "title": "Re-autentifică-te și confirmă restaurarea",
+      "body": "Restaurarea datelor necesită rolul de Proprietar al spațiului și o re-autentificare recentă cu parola. Aplică restaurarea abia după ce verifici totalurile din previzualizare."
+    }
+  },
+  "copyBoxes": {
+    "backup_restore_checklist": {
+      "label": "Listă de verificare backup și restaurare",
+      "content": "• Backup aplicație (/export): arhivă portabilă completă CSV + JSON + atașamente + manifest SHA-256\n• Pachet contabil (/business/accountant): facturi lunare ale firmei și rezumat pentru contabil\n• Seif de urgență (/emergency-vault): pachet de recuperare criptat cu age pentru persoane de încredere\n• Rulează mereu previzualizarea restaurării și pregătește parola de Proprietar pentru re-autentificare"
+    }
+  },
+  "conditionalWarnings": {
+    "archive_vs_packs": {
+      "title": "Backup aplicație ≠ Pachet contabil ≠ Seif de urgență",
+      "body": "Folosește acest ecran pentru backupuri portabile complete și restaurarea spațiului. Folosește Pachetul pentru contabil pentru predarea actelor contabile și Seiful de urgență pentru recuperarea criptată de către familie. Cheile API și fluxurile comerciale sunt excluse prin design."
+    },
+    "scope_all_default": {
+      "title": "Backupul include toate datele accesibile din spațiu",
+      "body": "Chiar dacă selectorul de vedere este pe Ale mele sau Ale noastre, arhiva ZIP de backup exportă toate domeniile la care ai acces. Datele private ale celorlalți membri ai gospodăriei rămân strict izolate."
+    }
+  },
+  "caveat": "Restaurarea nu scrie nicio înregistrare până când nu confirmi explicit după previzualizarea planului și re-autentificarea cu parola de Proprietar.",
+  "primaryCtaLabel": "Mergi la secțiunea Restaurare",
+  "keywords": [
+    "backup",
+    "export",
+    "restaurare",
+    "zip",
+    "arhivă",
+    "sha256",
+    "manifest",
+    "recuperare"
+  ]
+}

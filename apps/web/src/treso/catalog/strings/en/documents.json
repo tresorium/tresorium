@@ -1,0 +1,168 @@
+{
+  "capture-redact-scope": {
+    "title": "Redact sensitive details and confirm scope",
+    "body": "On receipt photos you can mask card tails or addresses before sealing in the vault. Always verify whether the document belongs to Mine or Ours.",
+    "actionLabel": "Full receipt lifecycle guide",
+    "keywords": [
+      "capture",
+      "receipt",
+      "redaction",
+      "mask",
+      "scope",
+      "invoice"
+    ]
+  },
+  "capture-pdf-redaction-note": {
+    "title": "PDF selected — stored without pixel redaction",
+    "body": "PDF files are encrypted intact rather than pixel-masked. Confirm no unwanted sensitive details are inside before uploading.",
+    "actionLabel": "Document handling rules",
+    "keywords": [
+      "pdf",
+      "redaction",
+      "invoice",
+      "receipt",
+      "capture"
+    ]
+  },
+  "archive-filters-warranty": {
+    "title": "Find warranties and proofs of purchase fast",
+    "body": "Filter the Archive by vendor, scope, or link status to locate warranty documents in seconds or spot unlinked receipts.",
+    "actionLabel": "Receipt & Archive guide",
+    "keywords": [
+      "archive",
+      "warranty",
+      "receipts",
+      "invoices",
+      "search"
+    ]
+  },
+  "receipt-summary-linking": {
+    "title": "Link to an existing transaction instead of duplicating",
+    "body": "In Summary, link this document to an existing bank entry so the spend counts once while keeping the encrypted receipt attached.",
+    "actionLabel": "Jump to document links",
+    "keywords": [
+      "receipt",
+      "summary",
+      "link",
+      "transaction",
+      "duplicate"
+    ]
+  },
+  "receipt-items-breakdown": {
+    "title": "Line items split mixed receipts cleanly",
+    "body": "When one store visit mixes groceries and household items, break down line items so split categories match the exact receipt total.",
+    "actionLabel": "Receipt lifecycle guide",
+    "keywords": [
+      "items",
+      "receipt",
+      "split",
+      "categories",
+      "discount"
+    ]
+  },
+  "receipt-items-mismatch-help": {
+    "title": "Line-item sum differs from document total",
+    "body": "Check discounts, deposits, or typos in the item rows until the discrepancy reaches 0.00.",
+    "actionLabel": "Check receipt guide",
+    "keywords": [
+      "mismatch",
+      "items",
+      "sum",
+      "receipt"
+    ]
+  },
+  "receipt-metadata-warranty": {
+    "title": "Track warranty length and document metadata",
+    "body": "Use Metadata to set warranty months and document type (Receipt / Invoice / Bill) so durable purchases stay easy to claim later.",
+    "actionLabel": "Warranty tracking guide",
+    "keywords": [
+      "metadata",
+      "warranty",
+      "invoice",
+      "bill",
+      "receipt"
+    ]
+  },
+  "household-privacy-views": {
+    "title": "Mine, Ours, and All — strict household privacy",
+    "body": "Every member keeps 100% private ownership of Mine accounts. The All view combines only your Mine scope with shared Ours data.",
+    "actionLabel": "Household privacy guide",
+    "keywords": [
+      "household",
+      "family",
+      "mine",
+      "ours",
+      "all",
+      "privacy",
+      "roles"
+    ]
+  },
+  "allowances-jars-guide": {
+    "title": "Split allowances across jars (100% total)",
+    "body": "Assign percentages across spending, saving, and giving jars. Guardians manage everything together — children never need login accounts.",
+    "actionLabel": "Allowances walkthrough",
+    "keywords": [
+      "allowances",
+      "jars",
+      "kids",
+      "split",
+      "savings"
+    ]
+  },
+  "allowances-history-guide": {
+    "title": "Clear history of payouts and jar moves",
+    "body": "Review every payout, purchase, and transfer between jars together as a simple visual money lesson.",
+    "actionLabel": "How allowances work",
+    "keywords": [
+      "allowances",
+      "history",
+      "payouts",
+      "jars"
+    ]
+  },
+  "allowances-guardians-guide": {
+    "title": "Who can manage allowance entries?",
+    "body": "Guardians shows household roles: Owners and Members can post payouts, while Viewers have read-only access.",
+    "actionLabel": "Household privacy rules",
+    "keywords": [
+      "guardians",
+      "allowances",
+      "family",
+      "roles",
+      "permissions"
+    ]
+  },
+  "allowances-empty-start": {
+    "title": "Start your first allowance program in a minute",
+    "body": "Add a child's name, weekly or monthly cadence, and a classic 60 / 30 / 10 jar split.",
+    "actionLabel": "Open step-by-step guide",
+    "keywords": [
+      "allowances",
+      "start",
+      "jars",
+      "child"
+    ]
+  },
+  "settlements-selective-share": {
+    "title": "Selective household sharing without exposing private ledgers",
+    "body": "Share only individual private expenses with your household as a minimal snapshot (date, amount, and custom label). Your remaining private accounts and transactions stay completely hidden.",
+    "actionLabel": "Household privacy guide",
+    "keywords": [
+      "settlements",
+      "household",
+      "share",
+      "privacy",
+      "snapshot"
+    ]
+  },
+  "settlements-outdated-signal": {
+    "title": "A shared settlement snapshot is out of date",
+    "body": "The original private transaction changed or was voided after publishing. Tresorium never updates shared snapshots silently — republish or revoke it explicitly.",
+    "keywords": [
+      "settlements",
+      "outdated",
+      "republish",
+      "revoke"
+    ]
+  }
+}

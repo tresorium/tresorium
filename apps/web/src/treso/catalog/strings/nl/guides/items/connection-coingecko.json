@@ -1,0 +1,40 @@
+{
+  "title": "CoinGecko (Cryptokoersen)",
+  "badge": "Gratis Demo-plan bij aanmelding of Pro",
+  "summary": "Ververs cryptokoersen automatisch met je eigen BYOK-sleutel — zonder sleutel kun je prijzen nog steeds handmatig of via CSV bijwerken in Bulkwaarderingen.",
+  "steps": {
+    "open_dashboard": {
+      "title": "Open het CoinGecko Developer Dashboard",
+      "body": "Log in bij CoinGecko en kies het gratis Demo API-plan of een betaald Pro-plan."
+    },
+    "generate_key": {
+      "title": "Genereer een nieuwe API-sleutel",
+      "body": "Open het tabblad API Keys, maak een nieuwe sleutel aan en kopieer hem rechtstreeks naar Tresorium."
+    },
+    "select_tier_test": {
+      "title": "Kies het Demo- of Pro-plan en test",
+      "body": "Selecteer het niveau dat past bij je CoinGecko-plan, voer de verbindingstest uit en verzegel de sleutel in je werkruimtekluis."
+    }
+  },
+  "copyBoxes": {
+    "coingecko_checklist": {
+      "label": "Snelle check vóór het testen",
+      "content": "• Kies het juiste planniveau: Demo API vs. Pro API\n• Let op dat er geen spaties vóór of achter de geplakte sleutel staan\n• Handmatige Bulkwaarderingen en CSV werken altijd zonder sleutel"
+    }
+  },
+  "externalLinks": {
+    "signup": "CoinGecko Developer Dashboard openen"
+  },
+  "caveat": "Je API-sleutel wordt verzegeld in je werkruimtekluis en uitsluitend gebruikt voor openbare koersen — nooit voor toegang tot exchanges of wallets.",
+  "primaryCtaLabel": "Naar CoinGecko-formulier",
+  "keywords": [
+    "coingecko",
+    "crypto",
+    "bitcoin",
+    "eth",
+    "api",
+    "sleutel",
+    "demo",
+    "pro"
+  ]
+}

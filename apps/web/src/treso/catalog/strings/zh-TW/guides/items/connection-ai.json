@@ -1,0 +1,40 @@
+{
+  "title": "選用 AI（自有 BYOK 金鑰或本機 Ollama）",
+  "badge": "預設關閉 · 分項自願同意",
+  "summary": "Tresorium 全部功能、本機 Treso 指令與指南皆無須 AI 即可完整運作。若想使用對話式分析或收據 OCR，可選配自有雲端金鑰或本機 Ollama。",
+  "steps": {
+    "choose_mode": {
+      "title": "選擇雲端 BYOK 或本機 Ollama",
+      "body": "自行決定使用個人 API 金鑰（Claude、OpenAI、Gemini、OpenRouter）或由維運人員設定的本機 Ollama 伺服器。"
+    },
+    "save_provider": {
+      "title": "於「AI 與同意權」儲存設定",
+      "body": "將 API 金鑰密封儲存於工作區保險庫，或選擇本機 Ollama 並確認啟用中的接收主機。"
+    },
+    "enable_consents": {
+      "title": "僅開啟您需要的同意項目",
+      "body": "可分別切換 Treso 對話、收據 OCR 與分類建議 — 隨時可一鍵切回純本機無 AI 模式。"
+    }
+  },
+  "copyBoxes": {
+    "ai_checklist": {
+      "label": "AI 隱私防護機制",
+      "content": "• 對話紀錄嚴格僅存於瀏覽器記憶體中\n• 信用卡號 (PAN)、CVV 與 PIN 於兩端皆受嚴格攔截\n• 未經您明確點擊「確認」，AI 工具絕不更動任何帳本紀錄"
+    }
+  },
+  "externalLinks": {
+    "signup": "開啟 AI 供應商主控台 (Anthropic)"
+  },
+  "caveat": "即使啟用 AI，每項寫入操作皆須經過附有精確差異對照的提案預覽卡片，並由您明確確認。",
+  "primaryCtaLabel": "開啟 AI 與同意權設定",
+  "keywords": [
+    "ai",
+    "byok",
+    "ollama",
+    "claude",
+    "openai",
+    "gemini",
+    "同意權",
+    "對話"
+  ]
+}

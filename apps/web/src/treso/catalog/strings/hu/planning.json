@@ -1,0 +1,225 @@
+{
+  "budgets-goals-guide": {
+    "title": "Nyugodt költségvetés és vésztartalék",
+    "body": "Kövesd a havi kereteket a 3–5 legnagyobb hatású kategóriádban, és egészítsd ki őket egy vésztartalék céllal, hogy tisztán lásd a havi előrehaladást.",
+    "actionLabel": "Célok megnyitása",
+    "keywords": [
+      "költségvetés",
+      "cél",
+      "vésztartalék",
+      "megtakarítás"
+    ]
+  },
+  "budgets-rollover-alerts": {
+    "title": "Havi költségvetések, átvitel és nyugodt küszöbriasztások",
+    "body": "Állíts be kereteket a 3–5 legfontosabb kategóriára. Kapcsold be az átvitelt, hogy a fel nem használt keret átkerüljön a következő hónapra, és válassz egyéni riasztási küszöböket (pl. 80% és 100%).",
+    "actionLabel": "Kategóriák kezelése",
+    "keywords": [
+      "költségvetés",
+      "átvitel",
+      "limit",
+      "riasztások",
+      "küszöbök"
+    ]
+  },
+  "budgets-over-limit-signal": {
+    "title": "Egy vagy több költségvetés elérte a 100%-ot",
+    "body": "Nézd meg, mely tranzakciók vitték keret fölé a kategóriát, vagy ellenőrizd, hogy egy egyszeri projektkiadást érdemes-e kizárni a szokásos havi költésből.",
+    "actionLabel": "Tranzakciók vizsgálata",
+    "keywords": [
+      "költségvetés",
+      "túllépés",
+      "riasztás",
+      "túlköltés"
+    ]
+  },
+  "goals-envelope-vs-account": {
+    "title": "Virtuális borítékok és dedikált megtakarítási számlák",
+    "body": "Használj borítékcélt egy meglévő számla egy részének elkülönítésére új bankszámla nyitása nélkül, vagy kapcsolj hozzá dedikált megtakarítási számlát a teljes egyenleg automatikus követéséhez.",
+    "actionLabel": "Számlák ellenőrzése",
+    "keywords": [
+      "célok",
+      "boríték",
+      "dedikált számla",
+      "megtakarítás",
+      "vésztartalék"
+    ]
+  },
+  "goals-balance-unknown-signal": {
+    "title": "A cél haladásához ismert nyitó egyenleg szükséges",
+    "body": "Legalább egy kapcsolt számlának ismeretlen a nyitó egyenlege. Add meg a nyitó egyenleget a Számlák képernyőn, hogy a cél állása és várható elérése pontosan számolódjon.",
+    "actionLabel": "Számlák megnyitása",
+    "keywords": [
+      "célok",
+      "nyitó egyenleg",
+      "ismeretlen",
+      "számlák"
+    ]
+  },
+  "subscriptions-recurring-audit": {
+    "title": "Ismétlődő terhelések áttekintése kártyánként",
+    "body": "Kövesd a havi és éves előfizetéseket a hozzájuk tartozó fizetési kártyával együtt. A Tresorium az ismétlődő tranzakciómintákat is automatikusan észleli, így semmi nem marad észrevétlen.",
+    "actionLabel": "Fizetési módok kezelése",
+    "keywords": [
+      "előfizetések",
+      "ismétlődő",
+      "kártyák",
+      "audit",
+      "havi",
+      "éves"
+    ]
+  },
+  "subscriptions-upcoming-signal": {
+    "title": "Közelgő előfizetés-megújítások észlelve",
+    "body": "Ellenőrizd az 1, 7 vagy 30 napon belül esedékes megújításokat, hogy még a következő számlázási ciklus előtt szüneteltethesd vagy lemondhasd a már nem használt csomagokat.",
+    "keywords": [
+      "előfizetések",
+      "megújítás",
+      "közelgő",
+      "riasztás"
+    ]
+  },
+  "methods-last4-safety": {
+    "title": "Csak az utolsó 4 számjegy és elvesztés-hatásvizsgálat",
+    "body": "Csak megnevezést, az utolsó 4 számjegyet és lejárati hónapot tárolunk — a teljes kártyaszám (PAN), CVV és PIN szigorúan tiltott. A hatásvizsgálóval láthatod, mely előfizetéseket érinti egy elveszett vagy cserélt kártya.",
+    "actionLabel": "Előfizetések megnyitása",
+    "keywords": [
+      "fizetési módok",
+      "kártyák",
+      "utolsó 4",
+      "lejárat",
+      "hatás",
+      "pan"
+    ]
+  },
+  "methods-expired-card-signal": {
+    "title": "Egy aktív fizetési kártya lejárt",
+    "body": "Ellenőrizd a hozzá kapcsolt előfizetéseket, és frissítsd a fizetési módjukat, hogy az ismétlődő számlák ne hiúsuljanak meg váratlanul.",
+    "actionLabel": "Előfizetések áttekintése",
+    "keywords": [
+      "kártya",
+      "lejárt",
+      "fizetési mód",
+      "előfizetések"
+    ]
+  },
+  "forecast-horizon-whatif": {
+    "title": "Cashflow-előrejelzés és ideiglenes „mi lenne, ha” forgatókönyvek",
+    "body": "Az Előrejelzés 1–12 hónapra ötvözi a nyitó egyenleget, az ütemezett tételeket, az előfizetéseket, a hiteleket és a múltbeli változó költéseket. A „mi lenne, ha” módosítások kizárólag a memóriában élnek, sosem írják át a főkönyvet.",
+    "keywords": [
+      "előrejelzés",
+      "prognózis",
+      "mi lenne ha",
+      "időtáv",
+      "cashflow"
+    ]
+  },
+  "forecast-insufficient-history-signal": {
+    "title": "Adj hozzá legalább egy teljes hónapnyi előzményt a változó költéshez",
+    "body": "Teljes naptári hónapnyi könyvelt tranzakció nélkül a változó költés alapértelmezése nulla. Importálj egy friss CSV-kivonatot a valósághű kiindulási bázishoz.",
+    "actionLabel": "CSV-import útmutató",
+    "keywords": [
+      "előrejelzés",
+      "előzmény",
+      "bázis",
+      "csv",
+      "import"
+    ]
+  },
+  "projects-envelope-exclude-typical": {
+    "title": "Felújítások és utazások elkülönítése a havi keretektől",
+    "body": "Fogj össze valódi tranzakciókat, visszatérítéseket és tervezett kiadásokat egy projektkeret alatt. Kapcsold be a „Kizárás a szokásos költésből” opciót, hogy a nagy egyszeri projektek ne torzítsák a havi átlagaidat.",
+    "keywords": [
+      "projektek",
+      "felújítás",
+      "utazás",
+      "szokásos költés",
+      "keret"
+    ]
+  },
+  "projects-incomplete-signal": {
+    "title": "A projekt összesítéséhez FX-árfolyamok hiányoznak",
+    "body": "Egy vagy több devizás projekttételhez hiányzik a dátum szerinti árfolyam. Frissítsd az ingyenes FX-árfolyamokat, vagy rögzíts kézi árfolyamot a teljes összesítéshez.",
+    "actionLabel": "Értékelések megnyitása",
+    "keywords": [
+      "projektek",
+      "fx",
+      "hiányos",
+      "pénznem"
+    ]
+  },
+  "personal-loans-pseudonyms": {
+    "title": "Közös számlák és magánkölcsönök helyi becenevekkel",
+    "body": "Barátokat és családtagokat rövid helyi becenevekkel azonosíts (soha ne e-mail-címmel vagy telefonszámmal). A normál és óvatos nézet váltásával szabályozhatod, hogy a nyitott követelések beleszámítsanak-e a nettó vagyonba.",
+    "keywords": [
+      "magánkölcsönök",
+      "tartozás",
+      "megosztás",
+      "követelések",
+      "álnevek"
+    ]
+  },
+  "personal-loans-open-signal": {
+    "title": "Résztörlesztések és egyenlegek beszámítása",
+    "body": "Bármely nyitott tételnél használd a Rendezés funkciót banki utalások, készpénzes visszafizetések vagy kölcsönös beszámítások rögzítéséhez az eredeti kiadási tétel megváltoztatása nélkül.",
+    "keywords": [
+      "magánkölcsönök",
+      "rendezés",
+      "visszafizetés",
+      "beszámítás"
+    ]
+  },
+  "contracts-notice-windows": {
+    "title": "Soha ne maradj le egy szerződés felmondási határidejéről",
+    "body": "Kövesd biztosításaidat, bérleti, közüzemi és telekommunikációs szerződéseidet pontos felmondási időkkel. A Tresorium kiszámolja a végső lemondási dátumot a csendes automatikus megújítás előtt.",
+    "keywords": [
+      "szerződések",
+      "felmondás",
+      "határidő",
+      "automatikus megújítás",
+      "biztosítás"
+    ]
+  },
+  "contracts-expiring-signal": {
+    "title": "Közeledik egy szerződés felmondási ablaka",
+    "body": "Nézd át a közelgő felmondási határidővel rendelkező szerződéseket, hogy maradjon időd újratárgyalni, szolgáltatót váltani vagy lemondani a megújítás előtt.",
+    "keywords": [
+      "szerződések",
+      "lejáró",
+      "határidő",
+      "megújítás"
+    ]
+  },
+  "inflation-l1-categories": {
+    "title": "1. szintű személyes infláció az ismétlődő költésekből",
+    "body": "Az 1. szint automatikusan összehasonlítja a valós éves költésedet az ismétlődő kategóriákban és előfizetéseknél, elválasztva az árhatásokat a mennyiségi változásoktól.",
+    "keywords": [
+      "infláció",
+      "személyes infláció",
+      "éves",
+      "kategóriák",
+      "1. szint"
+    ]
+  },
+  "inflation-l2-basket": {
+    "title": "2. szintű termékkosár és zsugorfláció követése",
+    "body": "A 2. szint a megerősített blokktételekből követi a pontos egységárakat (kg, liter vagy darab szerint), és jelzi a zsugorflációt, ha az ár változatlan marad, miközben a kiszerelés csökken.",
+    "keywords": [
+      "infláció",
+      "kosár",
+      "zsugorfláció",
+      "blokktételek",
+      "2. szint"
+    ]
+  },
+  "inflation-consent-signal": {
+    "title": "Erősítsd meg a privát kosár-hozzájárulást a 2. szinthez",
+    "body": "A termékkosarad szigorúan a tiéd marad. Adj kifejezett hozzájárulást ezen a képernyőn, hogy a blokktételek bekerülhessenek a személyes inflációs kosaradba.",
+    "keywords": [
+      "infláció",
+      "hozzájárulás",
+      "kosár",
+      "adatvédelem"
+    ]
+  }
+}

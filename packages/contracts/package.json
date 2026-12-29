@@ -1,0 +1,42 @@
+{
+  "name": "@tresorium/contracts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "openapi.json"
+  ],
+  "exports": {
+    ".": {
+      "@tresorium/source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./http": {
+      "@tresorium/source": "./src/http.ts",
+      "types": "./dist/http.d.ts",
+      "import": "./dist/http.js"
+    },
+    "./openapi": {
+      "@tresorium/source": "./src/openapi.ts",
+      "types": "./dist/openapi.d.ts",
+      "import": "./dist/openapi.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --emitDeclarationOnly",
+    "generate:openapi": "tsc -b tsconfig.json && node --input-type=module -e \"import fs from 'node:fs'; import { serializeOpenApiDocument } from './dist/openapi.js'; fs.writeFileSync('openapi.json', serializeOpenApiDocument(), 'utf8');\""
+  },
+  "dependencies": {
+    "@tresorium/core": "workspace:*",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "typescript": "6.0.3"
+  }
+}

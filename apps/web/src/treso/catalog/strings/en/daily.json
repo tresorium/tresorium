@@ -1,0 +1,268 @@
+{
+  "dash-day0-start": {
+    "title": "How to start in 2 minutes",
+    "body": "Add your main bank account or upload a CSV statement — your vault immediately calculates exact balances, categories, and monthly pulse.",
+    "actionLabel": "Import CSV statement",
+    "keywords": [
+      "start",
+      "account",
+      "csv",
+      "import",
+      "getting started"
+    ]
+  },
+  "dash-vault-overview": {
+    "title": "Your vault at a calm glance",
+    "body": "The top vault card shows your exact net balance and 12-month trend. Pending items stay neatly tucked inside the single review button.",
+    "actionLabel": "Open Wealth Hub",
+    "keywords": [
+      "dashboard",
+      "vault",
+      "net worth",
+      "sparkline"
+    ]
+  },
+  "tx-quick-entry": {
+    "title": "Fast entry & automatic rules",
+    "body": "Whenever you assign a category to a payee, Tresorium can save a rule so future transactions are categorized automatically.",
+    "actionLabel": "Categories & rules",
+    "keywords": [
+      "transactions",
+      "expense",
+      "income",
+      "rules",
+      "categories"
+    ]
+  },
+  "import-banks-guide": {
+    "title": "Safe preview before importing",
+    "body": "Every CSV import shows a full preview and flags potential duplicates before anything touches your ledger.",
+    "actionLabel": "CSV import guide",
+    "keywords": [
+      "import",
+      "csv",
+      "bank",
+      "duplicates",
+      "statement"
+    ]
+  },
+  "dash-day0-first-tx": {
+    "title": "Account ready — add your first transaction or CSV",
+    "body": "Your account is set up, but the ledger is still empty. Upload a recent CSV statement or type an expense in Treso (e.g. '45.50 Bakery') to bring charts to life.",
+    "actionLabel": "CSV import walkthrough",
+    "keywords": [
+      "start",
+      "first",
+      "transaction",
+      "csv",
+      "import"
+    ]
+  },
+  "accounts-opening-balance": {
+    "title": "Opening balance & Mine / Ours scope boundary",
+    "body": "Set an accurate opening balance for the day you start tracking so Tresorium matches your bank to the cent. Mine vs Ours controls household visibility.",
+    "actionLabel": "How household privacy works",
+    "keywords": [
+      "accounts",
+      "account",
+      "opening",
+      "balance",
+      "mine",
+      "ours"
+    ]
+  },
+  "accounts-opening-unknown": {
+    "title": "Complete missing opening balance",
+    "body": "One or more accounts have no opening balance yet. Without it, the calculated balance reflects only imported entries rather than your full bank balance.",
+    "actionLabel": "Open Accounts",
+    "keywords": [
+      "opening",
+      "balance",
+      "missing",
+      "account"
+    ]
+  },
+  "tx-transfer-vs-expense": {
+    "title": "Own transfers are not expenses",
+    "body": "When moving money between your own accounts (savings or credit card payoff), pick Transfer instead of Expense so monthly spending stays accurate.",
+    "actionLabel": "Focus category field",
+    "keywords": [
+      "transfer",
+      "expense",
+      "transactions",
+      "double count",
+      "category"
+    ]
+  },
+  "import-conflicts-help": {
+    "title": "Resolve flagged conflicts before committing",
+    "body": "Preview detected rows matching existing ledger entries. Review each conflict and pick Skip or Import anyway before saving the batch.",
+    "actionLabel": "Open CSV walkthrough",
+    "keywords": [
+      "import",
+      "conflicts",
+      "duplicates",
+      "csv",
+      "preview"
+    ]
+  },
+  "import-invalid-rows-help": {
+    "title": "Fix malformed rows in your CSV file",
+    "body": "Some rows have an invalid date, amount, or currency. Check column mapping in preview — malformed rows are never imported silently.",
+    "actionLabel": "See sample CSV layout",
+    "keywords": [
+      "import",
+      "invalid",
+      "rows",
+      "csv",
+      "format",
+      "separator"
+    ]
+  },
+  "inbox-automation-overview": {
+    "title": "Inbox: safe phone notification review queue",
+    "body": "Payment alerts from MacroDroid, Tasker, or Apple Shortcuts land here for review first. Nothing hits your ledger until you approve it.",
+    "actionLabel": "Phone setup step-by-step",
+    "keywords": [
+      "inbox",
+      "phone",
+      "macrodroid",
+      "tasker",
+      "shortcuts",
+      "automation",
+      "notifications"
+    ]
+  },
+  "inbox-review-queue-help": {
+    "title": "Pending Inbox events await your decision",
+    "body": "Approve valid payment alerts, assign categories, or dismiss duplicates. Dismissed events sharing the same idempotency key will not reappear.",
+    "actionLabel": "How Inbox works",
+    "keywords": [
+      "inbox",
+      "queue",
+      "pending",
+      "review"
+    ]
+  },
+  "cashflow-sankey-overview": {
+    "title": "Reading the Sankey cashflow diagram",
+    "body": "The flow splits your inflows on the left from expenses and savings on the right. Confirmed internal transfers between your own accounts are automatically excluded so they never inflate totals.",
+    "actionLabel": "Inspect transactions",
+    "keywords": [
+      "cashflow",
+      "sankey",
+      "income",
+      "expenses",
+      "savings",
+      "transfers"
+    ]
+  },
+  "cashflow-bars-mobile": {
+    "title": "Category bars and quick drill-down",
+    "body": "Tap any category bar to jump directly to its underlying transactions for the selected period. You can switch between the compact bar view and the full Sankey flow at any time.",
+    "keywords": [
+      "cashflow",
+      "bars",
+      "mobile",
+      "categories",
+      "drill-down"
+    ]
+  },
+  "cashflow-compare-yearly": {
+    "title": "Comparing months and yearly trends",
+    "body": "Use Compare to spot exact month-over-month shifts by category, or switch to Yearly to review all 12 months side by side in exact minor units.",
+    "keywords": [
+      "cashflow",
+      "compare",
+      "yearly",
+      "trend",
+      "month"
+    ]
+  },
+  "cashflow-uncategorized-signal": {
+    "title": "Uncategorized items appear in this period",
+    "body": "Some transactions in this range have no category yet. Assign them or add a deterministic rule so future reports stay clean automatically.",
+    "actionLabel": "Open Categories & rules",
+    "keywords": [
+      "uncategorized",
+      "rules",
+      "categories",
+      "cashflow"
+    ]
+  },
+  "banks-ais-readonly": {
+    "title": "Read-only open banking (AIS) & 90-day consent",
+    "body": "Bank connections use read-only Account Information Service access — Tresorium can never initiate payments. Bank consents typically remain valid for 90 days and can be renewed or revoked anytime.",
+    "actionLabel": "Enable Banking guide",
+    "keywords": [
+      "banks",
+      "enable banking",
+      "ais",
+      "psd2",
+      "consent",
+      "readonly"
+    ]
+  },
+  "banks-consent-expiring-signal": {
+    "title": "Bank consent expires within 14 days",
+    "body": "Renew your bank authorization before it expires so automatic transaction imports continue without gaps.",
+    "keywords": [
+      "bank",
+      "consent",
+      "expiring",
+      "renew",
+      "90 days"
+    ]
+  },
+  "banks-connection-expired-signal": {
+    "title": "A bank connection has expired",
+    "body": "Reconnect the bank to resume fetching new statements. Existing synced transactions remain safely stored in your ledger.",
+    "keywords": [
+      "bank",
+      "expired",
+      "reconnect",
+      "sync"
+    ]
+  },
+  "rules-priority-order": {
+    "title": "How deterministic rule priority works",
+    "body": "Rules always run before any optional AI suggestion, ordered by priority (lower number wins first). You can test regex patterns or install a regional starter pack anytime.",
+    "keywords": [
+      "rules",
+      "priority",
+      "regex",
+      "categorization",
+      "rule pack"
+    ]
+  },
+  "rules-categories-hierarchy": {
+    "title": "Two-level categories and safe archiving",
+    "body": "Keep top-level categories clear (e.g. Housing, Food, Transport) with optional subcategories underneath. Archiving a category hides it from pickers while preserving historical reports.",
+    "keywords": [
+      "categories",
+      "hierarchy",
+      "archive",
+      "subcategories"
+    ]
+  },
+  "rules-tags-crosscut": {
+    "title": "Cross-cutting tags without duplicating categories",
+    "body": "Use tags for themes that span multiple categories — such as a trip, tax deduction, or reimbursable expense — instead of multiplying your category tree.",
+    "keywords": [
+      "tags",
+      "labels",
+      "filter",
+      "categories"
+    ]
+  },
+  "rules-empty-signal": {
+    "title": "No active categorization rules yet",
+    "body": "Create your first rule for a recurring payee or apply a starter rule pack so imported transactions categorize themselves automatically.",
+    "keywords": [
+      "rules",
+      "starter",
+      "empty",
+      "automation"
+    ]
+  }
+}

@@ -1,0 +1,1191 @@
+{
+  "brand": {
+    "name": "Tresorium",
+    "subtitle": "Személyes pénzügyi és vagyonkezelő OS"
+  },
+  "common": {
+    "cancel": "Mégse",
+    "close": "Bezárás",
+    "save": "Mentés",
+    "saving": "Mentés…",
+    "retry": "Újra",
+    "signOut": "Kijelentkezés",
+    "skipToContent": "Ugrás a fő tartalomra",
+    "navigation": "Fő navigáció",
+    "toggleMenu": "Navigációs menü ki/be",
+    "switchLanguage": "Felület nyelvének váltása",
+    "optIn": "Választható",
+    "active": "Aktív",
+    "enabledCount": "{{count}} aktív",
+    "delete": "Törlés",
+    "loading": "Betöltés…"
+  },
+  "nav": {
+    "dashboard": "Áttekintés",
+    "cashflow": "Cashflow és Sankey",
+    "budgets": "Költségvetés",
+    "goals": "Célok",
+    "investments": "Befektetések",
+    "netWorth": "Nettó vagyon",
+    "crypto": "Kriptoegyenlegek",
+    "metals": "Nemesfémek",
+    "property": "Ingatlan és hitelek",
+    "retirement": "Nyugdíjlimitek",
+    "bonds": "Állampapírok",
+    "taxReport": "Adójelentés (PIT-38)",
+    "capture": "Blokkok rögzítése",
+    "archive": "Archívum és garancia",
+    "subscriptions": "Előfizetések",
+    "methods": "Kártyák és módok",
+    "forecast": "Előrejelzés",
+    "household": "Háztartás",
+    "settlements": "Elszámolások",
+    "transactions": "Gyors rögzítés",
+    "import": "Kivonat import",
+    "banks": "Bankkapcsolatok",
+    "accounts": "Számlák",
+    "rules": "Kategóriák és szabályok",
+    "export": "Teljes adatmentés",
+    "onboarding": "Munkaterület",
+    "assistant": "AI asszisztens és MCP",
+    "suggestions": "AI javaslatok",
+    "aiSettings": "AI és hozzájárulás",
+    "security": "Biztonság és hozzáférés",
+    "workspacesSwitch": "Munkaterületek",
+    "activeModulesTitle": "Aktív modulok",
+    "groups": {
+      "daily": "Napi",
+      "planning": "Tervezés",
+      "wealth": "Vagyon",
+      "system": "Rendszer"
+    },
+    "start": "Kezdőlap",
+    "transactionsShort": "Tranzakciók",
+    "wealthHub": "Vagyon",
+    "moreGroup": "Továbbiak",
+    "modeSimple": "Egyszerű mód",
+    "modeFull": "Teljes mód",
+    "modeSwitchLabel": "Navigációs mód váltása",
+    "businessIncome": "Bevételek",
+    "businessCosts": "Költségek",
+    "businessDocuments": "Dokumentumok",
+    "businessAccountant": "Könyvelőnek",
+    "connections": "Kapcsolatok és adatok",
+    "valuations": "Értékelések"
+  },
+  "viewSwitcher": {
+    "label": "Hatókör nézet",
+    "mine": "Saját",
+    "ours": "Közös",
+    "all": "Összes",
+    "hintMine": "Csak a saját privát számláid, tranzakcióid, költségvetéseid és jelentéseid",
+    "hintOurs": "Csak a közös háztartási számlák, tranzakciók, költségvetések és jelentések",
+    "hintAll": "Minden számodra látható adat: közös háztartási és saját privát tételek együtt"
+  },
+  "appearance": {
+    "button": "Megjelenés",
+    "title": "Téma és megjelenés",
+    "description": "Tekintsd meg és mentsd el a vizuális témát, színmódot és navigációs elrendezést.",
+    "themeLabel": "Vizuális téma",
+    "modeLabel": "Színmód",
+    "layoutLabel": "Navigációs elrendezés",
+    "save": "Megjelenés mentése",
+    "saving": "Mentés…",
+    "saveError": "Nem sikerült menteni a megjelenési beállításokat.",
+    "themes": {
+      "emerald": "Smaragd Neo",
+      "cobalt": "Kobalt Üveg",
+      "swiss": "Svájci Privátbank",
+      "nordic": "Északi Nyugalom",
+      "terminal": "Fintech Pro",
+      "organic": "Organikus Stílus"
+    },
+    "modes": {
+      "light": "Világos",
+      "dark": "Sötét",
+      "system": "Rendszer"
+    },
+    "layouts": {
+      "sidebar": "Oldalsáv",
+      "top-nav": "Felső menü"
+    },
+    "motionLabel": "Animációk",
+    "motion": {
+      "full": "Teljes",
+      "reduced": "Csökkentett",
+      "off": "Kikapcsolva"
+    }
+  },
+  "countries": {
+    "PL": "Lengyelország (PL)",
+    "DE": "Németország (DE)",
+    "GB": "Egyesült Királyság (GB)",
+    "US": "Egyesült Államok (US)",
+    "FR": "Franciaország (FR)",
+    "CZ": "Csehország (CZ)",
+    "CH": "Svájc (CH)",
+    "NL": "Hollandia (NL)",
+    "SE": "Svédország (SE)",
+    "CA": "Kanada (CA)"
+  },
+  "modules": {
+    "budgets": {
+      "title": "Költségvetés",
+      "description": "Havi kategóriaborítékok, limitek és küszöbérték-riasztások."
+    },
+    "goals": {
+      "title": "Megtakarítási célok",
+      "description": "Vésztartalék és elkülönített megtakarítási célok."
+    },
+    "subscriptions_cards": {
+      "title": "Előfizetések és kártyák",
+      "description": "Ismétlődő számlák, kártyalejárat követése és cashflow-előrejelzés."
+    },
+    "receipts_invoices": {
+      "title": "Blokkok és számlák",
+      "description": "Titkosított blokktár, garanciák és VAT számlák."
+    },
+    "investments_net_worth": {
+      "title": "Befektetések és nettó vagyon",
+      "description": "Portfóliók, kötvények, nemesfémek és konszolidált nettó vagyon."
+    },
+    "household": {
+      "title": "Háztartás és elszámolás",
+      "description": "Közös költségvetések és méltányos partneri elszámolások."
+    },
+    "country_packs": {
+      "title": "Országcsomagok",
+      "description": "Helyi banki értelmezők, hivatalos FX árfolyamok és adókeretek."
+    },
+    "ai_assistant": {
+      "title": "AI asszisztens",
+      "description": "Választható helyi vagy BYOK pénzügyi segéd (alapból kikapcsolva)."
+    },
+    "data_health": {
+      "title": "Adatminőség",
+      "description": "Diagnosztika hiányzó kategóriákhoz, FX hiányokhoz és főkönyvi tisztasághoz."
+    },
+    "inbox": {
+      "title": "Pénzügyi beérkező",
+      "description": "Beérkező vázlatok és jóváhagyásra váró tételek könyvelés előtt."
+    },
+    "projects": {
+      "title": "Projektek és események",
+      "description": "Több időszakos keretek felújításra, utazásra és kiemelt projektekre."
+    },
+    "personal_loans": {
+      "title": "Magánkölcsönök",
+      "description": "Családi vagy baráti kölcsönök és tartozások követése."
+    },
+    "contracts": {
+      "title": "Szerződések és megújítás",
+      "description": "Szerződési határidők, felmondási idők és megújítási emlékeztetők."
+    },
+    "asset_costs": {
+      "title": "Eszközfenntartási költségek",
+      "description": "Ingatlanok és járművek teljes fenntartási költsége (Befektetések és nettó vagyon modul szükséges)."
+    },
+    "personal_inflation": {
+      "title": "Személyes infláció",
+      "description": "Háztartási költési infláció összehasonlítása a hivatalos fogyasztói árindexszel."
+    },
+    "portfolio_planning": {
+      "title": "Portfóliótervezés",
+      "description": "Célallokációk, eltérésfigyelés és befizetés-alapú egyensúlyozás (Befektetések és nettó vagyon modul szükséges)."
+    },
+    "broker_sync": {
+      "title": "Bróker szinkron",
+      "description": "Választható, csak olvasható brókerszinkronizálás (Befektetések és nettó vagyon modul szükséges)."
+    },
+    "emergency_vault": {
+      "title": "Vészhelyzeti trezor",
+      "description": "Újrahitelesítéssel védett folytonossági ellenőrzőlista és időszakos felülvizsgálat."
+    },
+    "family_allowances": {
+      "title": "Családi zsebpénz",
+      "description": "Gyermekek zsebpénze és ütemezett juttatásai (Háztartás és elszámolás modul szükséges)."
+    },
+    "business": {
+      "title": "Vállalkozás",
+      "description": "Cashflow és adó-előkészítő eszközök, kizárólag vállalkozási munkaterületen."
+    }
+  },
+  "offline": {
+    "badge": "Offline mód",
+    "title": "Nincs internetkapcsolat",
+    "description": "A pénzügyi adatok offline állapotban rejtve maradnak, és soha nem tárolódnak ezen az eszközön. Csatlakozz újra a hálózathoz a munkamenet ellenőrzéséhez és a folytatáshoz.",
+    "privacyNote": "Csak online munkaterület · Nulla helyi pénzügyi adattárolás",
+    "retry": "Újracsatlakozás",
+    "retrying": "Kapcsolat ellenőrzése…"
+  },
+  "security": {
+    "patScopes": {
+      "legend": "Jogosultságok",
+      "readFinance": "Csak olvasható pénzügyek (Asszisztens és MCP)",
+      "readTransactions": "Tranzakciók olvasása",
+      "writeTransactions": "Tranzakciók írása",
+      "readAccounts": "Számlák olvasása",
+      "writeAccounts": "Számlák írása",
+      "readBudgets": "Költségvetések olvasása",
+      "readReports": "Jelentések olvasása",
+      "readDocuments": "Dokumentumok olvasása",
+      "readReceipts": "Blokkok olvasása",
+      "writeReceipts": "Blokkok írása"
+    },
+    "never": "Soha",
+    "copy": "Másolás",
+    "copyAll": "Összes másolása",
+    "copied": "Másolva",
+    "header": {
+      "subtitle": "Azonosítás és biztonság",
+      "protectedBadge": "Védett bejelentkezés"
+    },
+    "auth": {
+      "heroTitle": "Privát, nyugodt biztonság a családi pénzügyekhez.",
+      "heroDescription": "Lépj be jelszóval, passkey-vel vagy kétlépcsős azonosítással.",
+      "bulletPasskey": "Gyors, adathalászat-elleni belépés passkey-vel",
+      "bulletTwoFactor": "Hitelesítő alkalmazás (2FA) és egyszer használatos helyreállító kódok",
+      "bulletPrivacy": "Szigorú munkaterület-elkülönítés és titkosított tárolás",
+      "techArchitecture": "Argon2id, WebAuthn, titkosított TOTP és PostgreSQL RLS védelemmel.",
+      "backToSignIn": "Vissza a belépéshez",
+      "twoFactorTitle": "Kétlépcsős azonosítás",
+      "twoFactorDescription": "Add meg a hitelesítő kódot vagy egy helyreállító kódot.",
+      "totpModeTab": "Hitelesítő kód",
+      "recoveryModeTab": "Helyreállító kód",
+      "totpCodeLabel": "6 jegyű kód",
+      "verifyTotpAction": "Kód ellenőrzése",
+      "recoveryCodeLabel": "Egyszeri helyreállító kód",
+      "verifyRecoveryAction": "Kód ellenőrzése",
+      "signInTab": "Bejelentkezés",
+      "signUpTab": "Fiók létrehozása",
+      "emailLabel": "E-mail cím",
+      "emailPlaceholder": "te@pelda.hu",
+      "passwordLabel": "Jelszó",
+      "passwordPlaceholder": "Add meg a jelszót",
+      "signInPasswordAction": "Belépés jelszóval",
+      "orSeparator": "vagy",
+      "signInPasskeyAction": "Belépés passkey-vel",
+      "fullNameLabel": "Teljes név",
+      "fullNamePlaceholder": "Kovács Anna",
+      "newPasswordLabel": "Jelszó (legalább 8 karakter)",
+      "newPasswordPlaceholder": "Erős jelmondat",
+      "createAccountAction": "Fiók létrehozása",
+      "signInHeading": "Bejelentkezés a Tresoriumba",
+      "signUpHeading": "Tresorium-fiók létrehozása",
+      "heroTitleSignUp": "Indítsd el privát pénzügyi trezorodat 30 másodperc alatt.",
+      "heroDescriptionSignUp": "Hozz létre fiókot erős jelszóval. Passkey-t vagy 2FA-t bármikor hozzáadhatsz a Biztonság menüben.",
+      "authTabsLabel": "Bejelentkezés vagy regisztráció",
+      "twoFactorTabsLabel": "Kétlépcsős azonosítási mód",
+      "showPassword": "Jelszó megjelenítése",
+      "hidePassword": "Jelszó elrejtése",
+      "signingIn": "Bejelentkezés…",
+      "signingInPasskey": "Várakozás passkey-re…",
+      "creatingAccount": "Fiók létrehozása…",
+      "verifyingCode": "Ellenőrzés…",
+      "validation": {
+        "emailRequired": "Adj meg érvényes e-mail-címet.",
+        "passwordRequired": "Add meg a jelszavad.",
+        "nameRequired": "Add meg a neved.",
+        "passwordTooShort": "Használj legalább 8 karaktert a jelszóhoz.",
+        "codeRequired": "Add meg az ellenőrző kódot.",
+        "termsRequired": "Fiók létrehozásához fogadja el a Felhasználási feltételeket.",
+        "turnstileRequired": "A folytatás előtt fejezze be az ellenőrzést.",
+        "passwordMismatch": "A jelszavak nem egyeznek."
+      },
+      "forgotPasswordLink": "Elfelejtette a jelszavát?",
+      "termsAcceptPrefix": "Elfogadom a",
+      "termsLinkLabel": "Felhasználási feltételeket",
+      "termsAndSeparator": "és az",
+      "privacyLinkLabel": "Adatvédelmi tájékoztatót",
+      "updatesOptInLabel": "Alkalmi termékfrissítések küldése e-mailben (opcionális)",
+      "verification": {
+        "title": "Ellenőrizze a postafiókját",
+        "description": "Megerősítő hivatkozást küldtünk a(z) {{email}} címre. Nyissa meg 24 órán belül a fiók aktiválásához.",
+        "resendAction": "Megerősítő e-mail újraküldése",
+        "resending": "Küldés…",
+        "resentStatus": "A megerősítő e-mailt újra elküldtük. Ellenőrizze a postafiókját."
+      },
+      "forgot": {
+        "title": "Jelszó visszaállítása",
+        "description": "Adja meg a fiókja e-mail-címét, és küldünk egy jelszó-visszaállító hivatkozást.",
+        "submitAction": "Visszaállító link küldése",
+        "submitting": "Küldés…",
+        "sentStatus": "Ha létezik fiók ezzel az e-mail-címmel, elküldtük a visszaállító hivatkozást."
+      },
+      "reset": {
+        "title": "Új jelszó beállítása",
+        "description": "Válasszon erős új jelszót. Minden aktív munkamenet ki lesz jelentkeztetve.",
+        "newPasswordLabel": "Új jelszó (legalább 8 karakter)",
+        "confirmPasswordLabel": "Új jelszó megerősítése",
+        "submitAction": "Jelszó frissítése",
+        "submitting": "Mentés…",
+        "successStatus": "A jelszó frissült. Jelentkezzen be az új jelszóval."
+      }
+    },
+    "session": {
+      "checking": "Munkamenet ellenőrzése…",
+      "authenticated": "Hitelesítve",
+      "totpEnabled": "2FA bekapcsolva",
+      "totpOff": "2FA kikapcsolva",
+      "title": "Biztonság és bejelentkezés",
+      "signedInAs": "Bejelentkezve: {{email}}",
+      "accountIdDetails": "Fiók azonosító"
+    },
+    "reauth": {
+      "title": "Erősítsd meg a jelszavad a biztonsági módosításhoz",
+      "description": "Az érzékeny módosítások friss megerősítést igényelnek.",
+      "passwordPlaceholder": "Jelenlegi jelszó",
+      "passwordAria": "Jelenlegi jelszó a megerősítéshez",
+      "confirmAction": "Azonosság megerősítése"
+    },
+    "passkeys": {
+      "title": "Passkey kulcsok",
+      "description": "Gyors belépés Face ID, Touch ID, Windows Hello vagy biztonsági kulcs segítségével.",
+      "label": "Passkey neve",
+      "defaultDeviceName": "Elsődleges eszköz",
+      "defaultName": "Tresorium passkey",
+      "placeholder": "Eszköznév (pl. Laptop Touch ID)",
+      "registerAction": "Passkey hozzáadása",
+      "registeredCount": "Regisztrált passkey-k ({{count}})",
+      "empty": "Még nincs regisztrált passkey.",
+      "synced": "Szinkronizált kulcs",
+      "deviceBound": "Csak ez az eszköz",
+      "removeAction": "Eltávolítás"
+    },
+    "totp": {
+      "title": "Hitelesítő alkalmazás és helyreállító kódok",
+      "description": "Adj hozzá 6 jegyű védelmet és őrizd meg a tartalék kódokat.",
+      "enablePasswordLabel": "Erősítsd meg a jelszavad a 2FA bekapcsolásához",
+      "enableAction": "2FA bekapcsolása",
+      "setupKeyTitle": "Beállítási kulcs",
+      "recoveryCodesSaveTitle": "Egyszeri helyreállító kódok (őrizd meg)",
+      "confirmCodeLabel": "Add meg az alkalmazás 6 jegyű kódját",
+      "confirmAction": "2FA megerősítése",
+      "activeRecoveryCodes": "Aktív helyreállító kódok",
+      "managePasswordLabel": "Erősítsd meg a jelszavad a 2FA módosításához",
+      "regenerateAction": "Új kódok generálása",
+      "disableAction": "2FA kikapcsolása"
+    },
+    "sessions": {
+      "title": "Aktív eszközök és munkamenetek",
+      "description": "Tekintsd át a bejelentkezett böngészőket és jelentkeztess ki eszközöket távolról.",
+      "refreshAria": "Aktív munkamenetek frissítése",
+      "refresh": "Frissítés",
+      "activeCount": "Aktív munkamenetek ({{count}})",
+      "empty": "Nincs aktív munkamenet.",
+      "browserFallback": "Böngésző munkamenet",
+      "currentDevice": "Ez az eszköz",
+      "ipAndActive": "IP: {{ip}} · Aktív {{activeAt}}",
+      "unknownIp": "ismeretlen",
+      "expiresAt": "Lejár {{expiresAt}}",
+      "revokeAction": "Kijelentkeztetés",
+      "technicalDetails": "Technical details"
+    },
+    "pat": {
+      "title": "Személyes hozzáférési tokenek",
+      "description": "Korlátozott jogosultságú tokenek szkriptekhez és mentésekhez.",
+      "createdTitle": "Másold ki most — csak egyszer jelenik meg",
+      "createdMeta": "{{name}} · lejár {{expiresAt}}",
+      "dismissAria": "Token elrejtése",
+      "nameLabel": "Token neve",
+      "namePlaceholder": "Mentési szkript / Csak olvasható szinkron",
+      "expirationLabel": "Lejárat",
+      "daysOption": "{{count}} nap",
+      "createAction": "Token létrehozása",
+      "activeCount": "Aktív tokenek ({{count}})",
+      "empty": "Még nincs aktív token.",
+      "expiresAndUsed": "Lejár {{expiresAt}} · Utoljára használva {{lastUsedAt}}",
+      "revokeAction": "Visszavonás"
+    },
+    "status": {
+      "accountCreated": "Fiók létrehozva, a személyes munkaterület kész.",
+      "twoFactorRequired": "Jelszó elfogadva. Fejezd be a kétlépcsős azonosítást.",
+      "signedIn": "Sikeres bejelentkezés.",
+      "signedInPasskey": "Bejelentkezés passkey-vel sikeres.",
+      "twoFactorVerified": "Kétlépcsős azonosítás kész.",
+      "signedInRecovery": "Bejelentkezés egyszeri helyreállító kóddal.",
+      "signedOut": "Kijelentkezve.",
+      "reauthSuccess": "Azonosság megerősítve.",
+      "passkeyRegistered": "Passkey hozzáadva.",
+      "passkeyRemoved": "Passkey eltávolítva.",
+      "totpPendingConfirm": "Mentsd el a kódokat és add meg a 6 jegyű kódot.",
+      "totpEnabled": "A 2FA most már aktív.",
+      "recoveryRegenerated": "Új helyreállító kódok generálva.",
+      "totpDisabled": "2FA kikapcsolva.",
+      "currentSessionRevoked": "Jelenlegi munkamenet lezárva.",
+      "sessionRevoked": "Eszköz munkamenete lezárva.",
+      "patCreated": "Token létrehozva. Másold ki most.",
+      "patRevoked": "Token visszavonva."
+    },
+    "errors": {
+      "signUpFailed": "Nem sikerült létrehozni a fiókot.",
+      "invalidCredentials": "Hibás e-mail vagy jelszó.",
+      "signInFailed": "Sikertelen bejelentkezés.",
+      "passkeyFailed": "Passkey belépés sikertelen.",
+      "invalidTotp": "Érvénytelen hitelesítő kód.",
+      "invalidRecovery": "Érvénytelen vagy már felhasznált helyreállító kód.",
+      "signOutFailed": "Kijelentkezés sikertelen.",
+      "csrfUnavailable": "Biztonsági token nem elérhető. Frissítsd az oldalt.",
+      "reauthFailed": "Jelszó ellenőrzése sikertelen.",
+      "passkeyRegisterFailed": "Passkey hozzáadása sikertelen.",
+      "passkeyDeleteFailed": "Passkey eltávolítása sikertelen.",
+      "totpInitFailed": "2FA indítása sikertelen.",
+      "totpMissingUri": "Nem sikerült 2FA kulcsot generálni.",
+      "recoveryRegenFailed": "Új kódok generálása sikertelen.",
+      "totpDisableFailed": "2FA kikapcsolása sikertelen.",
+      "sessionRevokeFailed": "Munkamenet lezárása sikertelen.",
+      "patScopeRequired": "Válassz legalább egy jogosultságot.",
+      "patCreateFailed": "Token létrehozása sikertelen.",
+      "patRevokeFailed": "Token visszavonása sikertelen.",
+      "emailNotVerified": "A bejelentkezéshez először erősítse meg az e-mail-címét.",
+      "registrationCapReached": "A regisztrációs keret jelenleg betelt.",
+      "registrationClosed": "Az új fiókok regisztrációja jelenleg szünetel.",
+      "turnstileFailed": "Az ellenőrzés sikertelen. Próbálja újra.",
+      "resendVerificationFailed": "Nem sikerült újraküldeni a megerősítő e-mailt.",
+      "passwordResetRequestFailed": "Nem sikerült elküldeni a jelszó-visszaállító e-mailt.",
+      "passwordResetFailed": "Nem sikerült visszaállítani a jelszót. A hivatkozás lejárhatott.",
+      "invalidResetToken": "Ez a jelszó-visszaállító hivatkozás érvénytelen vagy lejárt."
+    },
+    "accountStatus": {
+      "title": "Fiók és tárhely állapota",
+      "statusActive": "Aktív",
+      "statusExpiringSoon": "Hamarosan lejár",
+      "statusExpired": "Csak olvasható",
+      "statusSuspended": "Felfüggesztve",
+      "activeUntil": "Aktív eddig: {{date}}",
+      "expiredOn": "Lejárt ekkor: {{date}}",
+      "graceUntil": "Csak olvasható hozzáférés eddig: {{date}}",
+      "exportAlwaysAvailable": "A teljes, hordozható ZIP export bármikor elérhető marad.",
+      "exportZipAction": "ZIP export letöltése",
+      "storageLabel": "Dokumentumtárhely",
+      "storageUsage": "{{used}} MB / {{limit}} MB",
+      "bannerExpiringSoon": "A fiók hozzáférése ekkor jár le: {{date}}. A teljes ZIP export mindig elérhető.",
+      "bannerGrace": "Csak olvasható mód aktív. Adatai olvashatók és ZIP-ben exportálhatók eddig: {{date}}.",
+      "bannerGraceNoDate": "Csak olvasható mód aktív. Adatai olvashatók és ZIP-ben exportálhatók.",
+      "bannerSuspended": "A munkaterület módosítása szünetel. Adatait továbbra is megtekintheti és letöltheti teljes ZIP exportként.",
+      "bannerManageLink": "Fiók állapota"
+    },
+    "deleteAccount": {
+      "title": "Fiók törlése",
+      "description": "Véglegesen törölje fiókját, saját munkaterületeit, privát adatait és titkosított dokumentumait.",
+      "openAction": "Fiók törlése",
+      "dialogTitle": "Véglegesen törli a fiókját?",
+      "dialogDescription": "Ez azonnal eltávolítja saját munkaterületeit, privát bejegyzéseit és tárolt dokumentumait. A biztonsági naplóbejegyzések álnevesítve maradnak.",
+      "exportReminder": "A fiók törlése előtt töltsön le egy hordozható ZIP biztonsági mentést.",
+      "exportAction": "ZIP mentés letöltése",
+      "activeWorkspaceExportNote": "Ez a ZIP-fájl csak az aktuálisan aktív munkaterületet ({{workspace}}) exportálja.",
+      "otherWorkspacesNote": "Törlés előtt váltson át a többi munkaterületre, és exportálja őket külön: {{workspaces}}.",
+      "personalWorkspaceFallback": "Személyes munkaterület",
+      "householdWorkspaceFallback": "Családi munkaterület",
+      "businessWorkspaceFallback": "Üzleti munkaterület",
+      "passwordLabel": "A folytatáshoz erősítse meg jelenlegi jelszavát",
+      "passwordPlaceholder": "Jelenlegi jelszó",
+      "confirmAction": "Fiók törlése",
+      "deleting": "Törlés…",
+      "errors": {
+        "ownershipTransferRequired": "A fiók törlése előtt adja át a más aktív tagokkal megosztott háztartási munkaterületek tulajdonjogát.",
+        "reauthRequired": "Adja meg jelenlegi jelszavát a törlés megerősítéséhez.",
+        "deleteFailed": "Nem sikerült törölni a fiókot."
+      }
+    },
+    "blikPreferences": {
+      "title": "BLIK telefonszám elszámolási emlékeztetőkhöz",
+      "description": "Opcionális telefonszám, amely belekerül a kézzel összeállított magánkölcsön-emlékeztetőkbe.",
+      "label": "Saját BLIK telefonszámod (opcionális)",
+      "placeholder": "+48 501 234 567",
+      "saveAction": "BLIK szám mentése",
+      "clearAction": "Törlés",
+      "privacyNote": "Kizárólag a privát felhasználói beállításaidban tároljuk — más tagok nem látják, nem kapcsolódik partnerekhez, és kimarad a pénzügyi exportokból.",
+      "savedNotice": "BLIK telefonszám elmentve.",
+      "clearedNotice": "BLIK telefonszám eltávolítva.",
+      "cardSecretError": "Bankkártyaszám, CVV és PIN megadása szigorúan tilos.",
+      "invalidError": "Adj meg 9–15 számjegyet opcionális kezdő '+' jellel (pl. +48501234567).",
+      "saveError": "Nem sikerült menteni a BLIK telefonszámot. Próbáld újra."
+    }
+  },
+  "onboarding": {
+    "badge": "30 másodperces beállítás",
+    "title": "Állítsd be a Tresorium munkaterületed",
+    "subtitle": "Válassz nyelvet, régiót, modulokat és megjelenést. Később bármit módosíthatsz adatvesztés nélkül.",
+    "languageLabel": "Felület nyelve",
+    "languageEn": "English",
+    "languagePl": "Polski",
+    "regionSection": "Régió és pénznem",
+    "countryLabel": "Ország",
+    "countryPlaceholder": "Válassz országot",
+    "countryPackAvailable": "Tartalmazza a(z) {{pack}} országcsomagot",
+    "timezoneLabel": "Időzóna",
+    "timezonePlaceholder": "Válassz időzónát",
+    "currencyLabel": "Alappénznem",
+    "currencyPlaceholder": "Válassz pénznemet",
+    "presetSection": "Munkaterület összetettsége",
+    "presets": {
+      "simple": {
+        "title": "Egyszerű",
+        "description": "Költségvetés és a helyi országcsomag, ha elérhető."
+      },
+      "standard": {
+        "title": "Alap",
+        "description": "Költségvetés, célok, előfizetések, kártyák, blokkok és országcsomag."
+      },
+      "full": {
+        "title": "Teljes",
+        "description": "Minden alap pénzügyi, vagyoni és háztartási modul (az AI továbbra is választható)."
+      },
+      "custom": {
+        "title": "Egyéni választás",
+        "description": "Válaszd ki pontosan, mely modulok legyenek most aktívak."
+      }
+    },
+    "customModulesTitle": "Aktív modulok kiválasztása",
+    "customModulesHint": "Egy modul kikapcsolása csak elrejti a felületét, soha nem töröl adatot.",
+    "workspaceKinds": {
+      "personal": "Személyes",
+      "household": "Háztartási",
+      "business": "Vállalkozási"
+    },
+    "moduleDependencies": {
+      "requires": "Szükséges: {{modules}}",
+      "usedBy": "Igényli: {{modules}}",
+      "workspaceKindOnly": "Csak {{kind}} munkaterületen",
+      "disableConfirmTitle": "Kikapcsolod a(z) {{module}} modult és a függő modulokat?",
+      "disableConfirmDescription": "A(z) {{module}} kikapcsolása a következő függő modulokat is kikapcsolja: {{dependents}}. A meglévő adatok megmaradnak.",
+      "disableConfirmAction": "Összes listázott kikapcsolása"
+    },
+    "appearanceSection": "Vizuális téma és elrendezés",
+    "submit": "Beállítás befejezése és indítás",
+    "submitting": "Munkaterület mentése…",
+    "errorTitle": "Nem sikerült menteni a beállításokat",
+    "errorFallback": "Ellenőrizd a kiválasztott értékeket, majd próbáld újra.",
+    "stepIndicator": "Step {{current}} of {{total}}",
+    "nextStep": "Next",
+    "prevStep": "Back",
+    "finishQuick": "Befejezés alapértelmezettel",
+    "steps": {
+      "language": "Language",
+      "region": "Country & currency",
+      "goals": "Your goals",
+      "appearance": "Appearance"
+    },
+    "tresoStep1": "Hi! I'm Treso. Pick the language that feels most natural to you.",
+    "tresoStep2": "Válaszd ki az országot és az alapdevizát, majd ellenőrizd az időzónát.",
+    "tresoStep3": "What do you want to organize first? I'll enable only the tools you need.",
+    "tresoStep4": "Pick the mood of your financial studio — tap any theme to preview it live.",
+    "timezoneAutoSummary": "Auto-detected time zone: {{tz}}",
+    "timezoneChangeToggle": "Change time zone",
+    "goalsSectionTitle": "What would you like to track?",
+    "goalsSectionHint": "Pick any combination of goals or choose a preset below.",
+    "advancedPresetsToggle": "Presets & manual module switches",
+    "lifeGoals": {
+      "everyday": {
+        "title": "Everyday spending & budget",
+        "desc": "Monthly category limits and cashflow pulse."
+      },
+      "savings": {
+        "title": "Cushion & savings goals",
+        "desc": "Build an emergency fund or save for a milestone."
+      },
+      "bills": {
+        "title": "Bills, contracts & receipts",
+        "desc": "Reminders for subscriptions, warranties, and renewals."
+      },
+      "wealth": {
+        "title": "Wealth, investing & retirement",
+        "desc": "Portfolios, bonds, metals, property, and retirement limits."
+      },
+      "household": {
+        "title": "Shared household finances",
+        "desc": "Shared budgets and calm household settlements."
+      },
+      "local": {
+        "title": "Local country pack",
+        "desc": "Official FX rates, local bank parsers, and tax limits."
+      }
+    },
+    "revisitBadge": "Munkaterület beállításai",
+    "revisitTitle": "Munkaterület szerkesztése",
+    "saveSettings": "Beállítások mentése",
+    "allLanguagesLabel": "Mind a 22 nyelv",
+    "showAllLanguages": "Mind a(z) {{count}} nyelv megjelenítése",
+    "showPopularLanguages": "Népszerű nyelvek megjelenítése",
+    "timezoneDeviceSummary": "Erről az eszközről észlelve: {{tz}}",
+    "timezoneCountrySummary": "Az országhoz javasolt: {{tz}}",
+    "timezoneSavedSummary": "Mentett időzóna: {{tz}}",
+    "timezoneManualSummary": "Kiválasztott időzóna: {{tz}}",
+    "countryPackNames": {
+      "PL": "Lengyelország (NBP árfolyamok, PIT-38, IKE/IKZE)"
+    },
+    "previewSampleLabel": "Minta trezoregyenleg",
+    "previewLiquidBadge": "Készpénz és számlák",
+    "previewGoalBadge": "Vésztartalék",
+    "layoutDesktopHint": "Az oldalsáv és felső sáv elrendezés nagyobb képernyőkön érvényes."
+  },
+  "accounts": {
+    "title": "Számlák",
+    "subtitle": "Kezelj folyó-, megtakarítási, készpénz-, hitel-, fizetési és alszámlákat pontos legkisebb pénzegységű egyenlegekkel.",
+    "addAccount": "Új számla",
+    "showArchived": "Archiváltak",
+    "asOfDate": "Állapot: {{day}}",
+    "activeCount": "{{count}} aktív",
+    "summaryTitle": "Összesített egyenleg pénznemenként",
+    "loadingTitle": "Számlák betöltése…",
+    "loadingDescription": "Látható munkaterületi számlák és pontos egyenlegek lekérése.",
+    "errorTitle": "Nem sikerült betölteni a számlákat",
+    "errorDescription": "A szerver nem adta vissza a számlalistát. Próbáld újra.",
+    "emptyTitle": "Még nincs számla",
+    "emptyDescription": "Hozd létre az első folyó-, megtakarítási, készpénz- vagy fizetési számládat nyitó egyenleggel a főkönyv indításához.",
+    "createFirst": "Első számla létrehozása",
+    "kinds": {
+      "checking": "Folyószámla",
+      "savings": "Megtakarítási",
+      "cash": "Készpénz",
+      "credit": "Hitel",
+      "payment": "Fizetési",
+      "subaccount": "Alszámla"
+    },
+    "scopes": {
+      "shared": "Közös",
+      "private": "Privát"
+    },
+    "archivedBadge": "Archivált",
+    "openingInfo": "Nyitó: {{amount}} ({{day}})",
+    "parentInfo": "Alszámla: {{parent}}",
+    "edit": "Szerkesztés",
+    "archive": "Archiválás",
+    "unarchive": "Visszaállítás",
+    "archiveHistoryHint": "Az archiválás elrejti a számlát az aktív nézetekből, de megőrzi a teljes tranzakciós előzményét.",
+    "dialog": {
+      "createTitle": "Számla létrehozása",
+      "createDescription": "Add meg a számlatípust, pénznemet, hatókört és a nyitó egyenleget egy adott dátumra.",
+      "editTitle": "Számla szerkesztése",
+      "editDescription": "Módosítsd a számla adatait vagy nyitó egyenlegét. A hatókör létrehozás után nem változtatható.",
+      "nameLabel": "Számla neve",
+      "namePlaceholder": "pl. Fő folyószámla",
+      "kindLabel": "Számlatípus",
+      "currencyLabel": "Pénznem",
+      "scopeLabel": "Hatókör",
+      "scopeImmutableHint": "A hatókör létrehozás után nem módosítható.",
+      "parentLabel": "Főszámla (opcionális)",
+      "parentNone": "Nincs (felső szintű számla)",
+      "openingBalanceLabel": "Nyitó egyenleg",
+      "openingBalanceHint": "Használj tizedespontot ({{scale}} tizedesjegy a(z) {{currency}} pénznemhez).",
+      "openingDateLabel": "Nyitó egyenleg dátuma",
+      "submitCreate": "Számla létrehozása",
+      "submitEdit": "Módosítások mentése",
+      "submitting": "Mentés…",
+      "errors": {
+        "nameRequired": "Adj meg egy számlanevet (1–120 karakter).",
+        "invalidAmount": "Adj meg érvényes tizedes összeget {{currency}} pénznemben (legfeljebb {{scale}} tizedesjegy).",
+        "overflow": "Az összeg meghaladja a támogatott főkönyvi egész szám tartományt.",
+        "dateRequired": "Válassz érvényes nyitó egyenleg dátumot.",
+        "revisionConflict": "A számlát időközben máshol módosították. Frissíts és próbáld újra.",
+        "currencyConflict": "A pénznem nem módosítható, ha már vannak könyvelt tranzakciók a számlán.",
+        "forbidden": "A munkaterületi szerepköröd nem engedi a számlák módosítását.",
+        "generic": "Nem sikerült menteni a számlát. Ellenőrizd a mezőket és próbáld újra."
+      }
+    }
+  },
+  "quickEntry": {
+    "title": "Gyors rögzítés és főkönyv",
+    "subtitle": "Könyvelj kiadást vagy bevételt másodpercek alatt pontos legkisebb egységekben, bontsd kategóriákra, vagy sztornózd előzményvesztés nélkül.",
+    "expense": "Kiadás",
+    "income": "Bevétel",
+    "amountLabel": "Összeg",
+    "amountPlaceholder": "0.00",
+    "accountLabel": "Számla",
+    "dateLabel": "Dátum",
+    "categoryLabel": "Kategória",
+    "uncategorized": "Kategorizálatlan",
+    "addCategory": "Új kategória",
+    "newCategoryPlaceholder": "Kategória neve",
+    "createCategory": "Hozzáadás",
+    "payeeLabel": "Partner (opcionális)",
+    "payeePlaceholder": "pl. Pékség, Szupermarket",
+    "noteLabel": "Megjegyzés (opcionális)",
+    "notePlaceholder": "Rövid leírás",
+    "taxDeductibleLabel": "Adóból levonható (%)",
+    "costCenterLabel": "Költséghely",
+    "submit": "Tétel mentése",
+    "submitting": "Mentés…",
+    "savedToast": "Tranzakció rögzítve.",
+    "noAccountsTitle": "Előbb hozz létre egy számlát",
+    "noAccountsDescription": "Adj hozzá legalább egy aktív számlát a tranzakciók könyveléséhez.",
+    "goToAccounts": "Számlák megnyitása",
+    "loadingTitle": "Főkönyv betöltése…",
+    "loadingDescription": "Aktív számlák, kategóriák és legutóbbi tételek lekérése.",
+    "errorTitle": "Nem sikerült betölteni a főkönyvet",
+    "errorDescription": "A szerver nem adta vissza a főkönyvi adatokat. Próbáld újra.",
+    "listTitle": "Legutóbbi tranzakciók",
+    "filteredTitle": "Szűrt tranzakciók",
+    "activeFiltersLabel": "Aktív elemzési szűrők",
+    "filterRangeBadge": "Időszak: [{{from}}, {{to}})",
+    "filterViewBadge": "Nézet: {{view}}",
+    "filterCategoryBadge": "Kategória: {{category}}",
+    "filterUncategorizedBadge": "Csak kategorizálatlan",
+    "filterDirectionInflow": "Csak beáramlás (+)",
+    "filterDirectionOutflow": "Csak kiáramlás (−)",
+    "clearFilters": "Szűrők törlése",
+    "showVoided": "Sztornózottak",
+    "emptyTitle": "Még nincs tranzakció",
+    "emptyDescription": "Használd a fenti gyors űrlapot az első tranzakciód rögzítéséhez.",
+    "loadMore": "Több betöltése",
+    "loadingMore": "Betöltés…",
+    "splitButton": "Megosztás",
+    "tagsButton": "Címkék",
+    "voidButton": "Sztornó",
+    "voidedBadge": "Sztornózva",
+    "splitBadge": "Megosztva ({{count}})",
+    "baseConverted": "Alap: {{amount}}",
+    "changeCategoryLabel": "Kategória módosítása",
+    "learnBanner": {
+      "titleCreate": "Automatikus szabály létrehozása erre: „{{match}}”?",
+      "titleUpdate": "Szabály frissítése erre: „{{match}}”?",
+      "categoryArrow": "Hozzárendelés: {{category}}",
+      "hitsSummary": "{{total}} tranzakcióra illeszkedik ({{uncategorized}} kategorizálatlan). A meglévő tranzakciók nem íródnak felül.",
+      "saveButton": "Szabály mentése",
+      "updateButton": "Szabály frissítése",
+      "saving": "Szabály mentése…",
+      "savedToast": "Szabály elmentve a jövőbeli tranzakciókhoz.",
+      "updatedToast": "A meglévő szabály frissült a jövőbeli tranzakciókhoz.",
+      "unchangedToast": "A szabály már aktív.",
+      "dismiss": "Elvetés"
+    },
+    "tagsDialog": {
+      "title": "Tranzakciócímkék",
+      "description": "Adj hozzá vagy távolíts el címkéket ebben a hatókörben.",
+      "empty": "Még nincs címke ebben a hatókörben. Hozz létre újat a Kategóriák és szabályok oldalon.",
+      "submit": "Címkék mentése",
+      "submitting": "Mentés…"
+    },
+    "splitDialog": {
+      "title": "Tranzakció megosztása",
+      "description": "Oszd el a pontos végösszeget kategóriák között. A kerekítési maradék a legnagyobb maradék módszerével oszlik el.",
+      "totalLabel": "Célösszeg",
+      "allocatedLabel": "Felosztva",
+      "remainingLabel": "Hátralévő",
+      "balanced": "Kiegyenlített",
+      "categoryLabel": "Kategória",
+      "toggleSign": "Előjel váltása",
+      "amountLabel": "Összeg",
+      "noteLabel": "Megjegyzés",
+      "notePlaceholder": "Opcionális megjegyzés",
+      "addRow": "Sor hozzáadása",
+      "removeRow": "Sor törlése",
+      "submit": "Megosztás mentése",
+      "submitting": "Mentés…",
+      "privacyHiddenNotice": "Az adatvédelmi mód aktív — a felosztott összegek rejtve vannak, hogy a tranzakció értéke ne legyen látható.",
+      "revealToEdit": "Összegek megjelenítése a felosztás szerkesztéséhez"
+    },
+    "errors": {
+      "accountRequired": "Válassz egy aktív számlát.",
+      "amountRequired": "Adj meg érvényes, nullától eltérő összeget {{currency}} pénznemben (max. {{scale}} tizedesjegy).",
+      "dateRequired": "Válassz érvényes könyvelési dátumot.",
+      "categoryNameRequired": "Adj meg egy kategórianevet (1–80 karakter).",
+      "splitPartsInvalid": "Minden bontási sorhoz kategória és érvényes tizedes összeg szükséges.",
+      "splitSumMismatch": "A bontási sorok összegének pontosan meg kell egyeznie a tranzakció összegével.",
+      "revisionConflict": "A tranzakciót időközben máshol módosították. Frissíts és próbáld újra.",
+      "voidedConflict": "A sztornózott tranzakciók nem módosíthatók.",
+      "missingFx": "Erre a dátumra még nem érhető el hivatalos FX árfolyam.",
+      "overflow": "Az összeg meghaladja a támogatott főkönyvi egész szám tartományt.",
+      "forbidden": "A munkaterületi szerepköröd nem engedi a tranzakciók könyvelését vagy módosítását.",
+      "generic": "Nem sikerült menteni a tranzakciót. Próbáld újra.",
+      "transferTargetRequired": "Válassz egy másik célszámlát ugyanabban a hatókörben."
+    },
+    "transfer": "Átutalás",
+    "transferFromAccount": "Forrásszámla",
+    "transferToAccount": "Célszámla",
+    "transferNoTargetAccount": "Adj hozzá egy második aktív számlát ebben a hatókörben a belső átutaláshoz.",
+    "transferTargetAmountLabel": "Beérkező összeg ({{currency}})",
+    "transferDefaultTitle": "Belső átutalás",
+    "saveExpense": "Kiadás mentése",
+    "saveIncome": "Bevétel mentése",
+    "saveTransfer": "Átutalás mentése",
+    "addAccountAndReturn": "Számla hozzáadása és rögzítés",
+    "filterQueryBadge": "Keresés: „{{query}}”",
+    "filterAccountBadge": "Számla: {{account}}"
+  },
+  "dashboard": {
+    "greeting": "Munkaterület áttekintése",
+    "loadingTitle": "Munkaterület betöltése…",
+    "loadingDescription": "Beállítások, téma és aktív modulok lekérése.",
+    "errorTitle": "Nem sikerült betölteni a munkaterület beállításait",
+    "errorDescription": "A szerver nem adta vissza a munkaterület beállításait. Próbáld újratölteni."
+  },
+  "cashflow": {
+    "loadingTitle": "Cashflow elemzés betöltése…",
+    "loadingDescription": "Pontos pénzáramlások, kategóriahierarchia és egyenlegek számítása."
+  },
+  "import": {
+    "loadingTitle": "Importvarázsló betöltése…",
+    "loadingDescription": "Aktív számlák, mentett sablonok és banki értelmezők lekérése."
+  },
+  "banks": {
+    "loadingTitle": "Bankkapcsolatok betöltése…",
+    "loadingDescription": "Látható bankkapcsolatok és Enable Banking konfiguráció olvasása."
+  },
+  "rules": {
+    "loadingTitle": "Kategóriák és szabályok betöltése…",
+    "loadingDescription": "Munkaterületi kategóriák, címkék és kategorizálási szabályok lekérése."
+  },
+  "export": {
+    "loadingTitle": "Exporteszközök betöltése…",
+    "loadingDescription": "Archívum-export és OpenAPI 3.0.3 metaadatok előkészítése."
+  },
+  "budgets": {
+    "loadingTitle": "Költségvetések betöltése…",
+    "loadingDescription": "Kategóriaköltések, átvitt keretek és aktív küszöbriasztások számítása.",
+    "disabledTitle": "A Költségvetés modul ki van kapcsolva",
+    "disabledDescription": "Kapcsold be a Költségvetés modult a Munkaterület beállításaiban a keretek kezeléséhez. A korábbi költségvetési adatok kikapcsoláskor sem törlődnek.",
+    "enableModuleAction": "Munkaterület beállításai"
+  },
+  "goals": {
+    "loadingTitle": "Célok betöltése…",
+    "loadingDescription": "Alappénznemű haladás, szükséges havi megtakarítás és 3 havi ütem számítása."
+  },
+  "subscriptions": {
+    "loadingTitle": "Előfizetések betöltése…",
+    "loadingDescription": "Előfizetések, javaslatok és riasztások lekérése az aktív hatókörben."
+  },
+  "methods": {
+    "loadingTitle": "Fizetési módok betöltése…",
+    "loadingDescription": "Az aktív hatókörben látható kártyák és fizetési módok lekérése."
+  },
+  "forecast": {
+    "loadingTitle": "Előrejelzés betöltése…",
+    "loadingDescription": "Egyenlegpálya és változó költési bázis számítása."
+  },
+  "capture": {
+    "loadingTitle": "Blokkrögzítés betöltése…",
+    "loadingDescription": "Kamerás rögzítés és feltöltés előtti kitakaró eszközök előkészítése."
+  },
+  "receipt": {
+    "loadingTitle": "Dokumentum adatainak betöltése…",
+    "loadingDescription": "Metaadatok, rangsorolt tranzakciós javaslatok, kapcsolatok és tételek lekérése."
+  },
+  "archive": {
+    "loadingTitle": "Dokumentumarchívum betöltése…",
+    "loadingDescription": "Látható dokumentumok, teljes szöveges találatok és garancia-emlékeztetők lekérdezése."
+  },
+  "household": {
+    "loadingTitle": "Munkaterületek és tagok betöltése…",
+    "loadingDescription": "Aktív munkaterületek, háztartási tagok és függő meghívók lekérése."
+  },
+  "settlements": {
+    "loadingTitle": "Közös elszámolások betöltése…",
+    "loadingDescription": "Titkosított háztartási elszámolási pillanatképek megnyitása ehhez a munkaterülethez."
+  },
+  "aiSettings": {
+    "loadingTitle": "AI beállítások betöltése…",
+    "loadingDescription": "Privát hozzájárulási állapot és szolgáltatói státusz lekérése."
+  },
+  "suggestions": {
+    "loadingTitle": "AI vázlatok betöltése…",
+    "loadingDescription": "Függő javaslatok, hozzájárulási állapot és látható kategóriák lekérése."
+  },
+  "assistant": {
+    "loadingTitle": "AI asszisztens betöltése…",
+    "loadingDescription": "Átlátható Agent Skills, függő javaslatok és csak olvasható MCP adatok előkészítése."
+  },
+  "portfolio": {
+    "loadingTitle": "Portfóliók betöltése",
+    "loadingDescription": "Értékpapírszámlák, nyitott pozíciók és ügyleti főkönyv olvasása…"
+  },
+  "crypto": {
+    "loadingTitle": "Kriptoegyenlegek betöltése…",
+    "loadingDescription": "Csak figyelhető címek, kézi pozíciók és azonnali értékelések lekérése."
+  },
+  "metals": {
+    "loadingTitle": "Nemesfémek betöltése",
+    "loadingDescription": "Pontos tömegalapú értékelés és piaci grafikon előkészítése."
+  },
+  "property": {
+    "loadingTitle": "Eszközök és hitelek betöltése…",
+    "loadingDescription": "Pontos hitelegyenlegek és törlesztési szimulációk számítása."
+  },
+  "netWorth": {
+    "loadingTitle": "Nettó vagyon előzmények betöltése",
+    "loadingDescription": "Közzétett napi értékelési sorok lekérése."
+  },
+  "retirement": {
+    "loadingTitle": "Nyugdíjlimitek betöltése",
+    "loadingDescription": "Adókeretek és befizetések kiértékelése."
+  },
+  "bonds": {
+    "loadingTitle": "Állampapírok betöltése",
+    "loadingDescription": "Tartott sorozatok és makrogazdasági rögzítések értékelése."
+  },
+  "taxReport": {
+    "loadingTitle": "PIT-38 számítása",
+    "loadingDesc": "Normál FIFO párosítások, külföldi osztalékok és kizárások összesítése."
+  },
+  "techNote": {
+    "legalSource": "Jogalap és részletek",
+    "securityDetails": "Biztonsági technikai részletek",
+    "details": "Technikai részletek"
+  },
+  "pickers": {
+    "transactionSearchPlaceholder": "Tranzakció keresése…",
+    "transactionUntitled": "Tranzakció",
+    "transactionSelected": "Kiválasztott tranzakció",
+    "clearSelection": "Kijelölés törlése",
+    "noTransactionsFound": "Nincs egyező tranzakció",
+    "splitSelectLabel": "Bontás kiválasztása (opcionális)",
+    "splitSelectTransactionFirst": "Először válassz tranzakciót",
+    "splitNoneAvailable": "Teljes tranzakció (nincs bontás)",
+    "splitWholeTransaction": "Teljes tranzakció (opcionális bontás)",
+    "splitCategoryFallback": "Bontás",
+    "memberSearchPlaceholder": "Háztartási tag kiválasztása…",
+    "householdMember": "Háztartási tag",
+    "noMembersFound": "Nincs egyező tag",
+    "selectedCategory": "Kiválasztott kategória",
+    "unknownAccount": "Számla",
+    "untitledDocument": "Dokumentum",
+    "untitledAsset": "Eszköz",
+    "untitledSubscription": "Előfizetés",
+    "unknownParty": "Kölcsön"
+  },
+  "issues": {
+    "actions": {
+      "addSalary": "Bér hozzáadása",
+      "openSetup": "Beállítások megnyitása",
+      "signIn": "Bejelentkezés"
+    },
+    "missingPayroll": {
+      "title": "Bruttó bér szükséges a PPK számításhoz",
+      "explanation": "Add meg a havi bruttó béredet, ha PPK-t használsz, vagy rejtsd el a PPK-t."
+    },
+    "missingLimit": {
+      "title": "Az éves keret még nincs kihirdetve",
+      "explanation": "Erre az évre még nem jelentek meg a hivatalos törvényi limitek."
+    },
+    "limitExceeded": {
+      "title": "Éves befizetési limit túllépve",
+      "explanation": "A rögzített befizetések meghaladják a törvényes éves keretet."
+    },
+    "moduleDisabled": {
+      "title": "Ez a szakasz ki van kapcsolva",
+      "explanation": "Bármikor visszakapcsolhatod adatvesztés nélkül."
+    },
+    "conflict": {
+      "title": "Az adatok másik nézetben megváltoztak",
+      "explanation": "Frissítsd a nézetet és ellenőrizd a legújabb értékeket mentés előtt."
+    },
+    "inconsistent": {
+      "title": "A bejegyzések ellenőrzést igényelnek",
+      "explanation": "Két összekapcsolt tétel még nem egyezik."
+    },
+    "forbidden": {
+      "title": "Ez a művelet nem engedélyezett a szerepkörödnek",
+      "explanation": "A jelenlegi szerepköröd csak olvasási jogot ad."
+    },
+    "unauthorized": {
+      "title": "A munkamenet lejárt",
+      "explanation": "A folytatáshoz jelentkezz be újra."
+    },
+    "notFound": {
+      "title": "Elem nem található",
+      "explanation": "Lehet, hogy törölték vagy másik hatókörhöz tartozik."
+    },
+    "networkError": {
+      "title": "Kapcsolati hiba",
+      "explanation": "Nem sikerült elérni a szervert. Ellenőrizd a hálózatot."
+    },
+    "validationError": {
+      "title": "Ellenőrizd a megadott adatokat",
+      "explanation": "Egy vagy több mező hiányos vagy érvénytelen."
+    },
+    "rateLimited": {
+      "title": "Túl sok kérés",
+      "explanation": "Várj egy pillanatot az újrapróbálkozás előtt."
+    },
+    "aiConsentRequired": {
+      "title": "Az AI hozzáférés ki van kapcsolva",
+      "explanation": "Engedélyezd ezt a funkciót előbb az AI beállításokban."
+    },
+    "aiKeyRotationRequired": {
+      "title": "Új API-kulcs szükséges az új szolgáltatóhoz",
+      "explanation": "Szolgáltatóváltáskor adj meg új API-kulcsot."
+    },
+    "aiCapabilityUnsupported": {
+      "title": "Ez az AI-profil nem támogatja",
+      "explanation": "Ez a szolgáltató nem támogatja a közvetlen PDF-olvasást. Használj CSV/XLSX importot."
+    },
+    "generic": {
+      "title": "Figyelmet igényel",
+      "explanation": "Ezek az adatok most nem tölthetők be. Próbáld meg frissíteni kis idő múlva."
+    }
+  },
+  "wealthHub": {
+    "heroLabel": "Vagyonod egy helyen",
+    "heroDescription": "Számlák, befektetések, állampapírok, nyugdíjkeretek és ingatlanok egy nyugodt nézetben.",
+    "noBalancesYet": "Adj hozzá egy számlát a teljes vagyon megjelenítéséhez.",
+    "manageAccounts": "Számlák kezelése",
+    "enableInvestmentsTitle": "Kövesd a befektetéseidet és vagyonodat",
+    "enableInvestmentsDescription": "Kapcsold be a Befektetések modult portfóliók, kötvények, kripto, nemesfémek és ingatlanok követéséhez.",
+    "enableInvestmentsAction": "Befektetések modul bekapcsolása",
+    "tiles": {
+      "accountsDesc": "{{count}} aktív számla.",
+      "netWorthDesc": "Napi konszolidált előzmény és összetétel.",
+      "investmentsDesc": "Portfóliók, tételek és osztalékok.",
+      "bondsDesc": "Állampapírok és kamatok.",
+      "retirementDesc": "Éves nyugdíj- és megtakarítási keretek.",
+      "cryptoDesc": "Figyelt tárcák és kézi pozíciók.",
+      "metalsDesc": "Fizikai arany és ezüst.",
+      "propertyDesc": "Ingatlanok, járművek és hitelek.",
+      "taxDesc": "Éves adóösszesítő.",
+      "valuationsDesc": "Részvények, ETF-ek, kriptók és nemesfémek tömeges árazása."
+    },
+    "updateValuations": "Értékelések frissítése",
+    "dataConnections": "Kapcsolatok és adatok",
+    "heroCashOnlyLabel": "Csak számlaegyenlegek ({{currency}})",
+    "statusComplete": "Teljes értékelés ekkor: {{day}}",
+    "statusPartial": "Részleges értékelés ({{day}}) — {{count}} árfolyam vagy érték hiányzik",
+    "statusCashOnlyNoSnapshot": "Csak {{currency}} egyenleg — még nincs nettó vagyon pillanatkép",
+    "statusCashOnlyModuleOff": "Csak {{currency}} egyenleg — kapcsold be a Befektetések és nettó vagyon modult",
+    "statusNetWorthError": "A nettó vagyon értékelése nem elérhető — csak {{currency}} egyenleg látható",
+    "statusForeignExcluded": "{{count}} devizaszámla nincs benne ebben a készpénzösszegben",
+    "tileNoValuation": "Nincs értékelés",
+    "tilePartialBadge": "Részleges értékelés",
+    "day0Title": "Mivel szeretnéd kezdeni?",
+    "day0Subtitle": "Adj hozzá egy első számlát, befektetést vagy ingatlant — a többi automatikusan feltöltődik.",
+    "showAllTools": "Összes vagyoneszköz megjelenítése ({{count}})",
+    "hideAllTools": "További vagyoneszközök elrejtése",
+    "toolsHeading": "Vagyon- és eszközmodulok"
+  },
+  "cmdk": {
+    "button": "Keresés",
+    "title": "Parancspaletta",
+    "description": "Ugorj bármely képernyőre, futtass gyors műveletet vagy kérdezd Tresót.",
+    "placeholder": "Képernyők, műveletek, számlák vagy tranzakciók…",
+    "empty": "Nincs találat.",
+    "footerHints": "↑↓ választás · ↵ megnyitás · Esc bezárás",
+    "askTreso": "Kérdezd Tresót",
+    "askTresoWithQuery": "Kérdezd Tresót: {{query}}",
+    "groups": {
+      "actions": "Gyors műveletek",
+      "destinations": "Ugrás ide",
+      "transactions": "Tranzakciók"
+    },
+    "actions": {
+      "addExpense": "Kiadás hozzáadása",
+      "addIncome": "Bevétel hozzáadása",
+      "importStatement": "Kivonat importálása",
+      "scanReceipt": "Blokk beolvasása",
+      "toggleThemeMode": "Világos / sötét mód váltása",
+      "toggleNavMode": "Egyszerű / teljes mód váltása",
+      "togglePrivacy": "Összegek elrejtése",
+      "showAmounts": "Összegek megjelenítése"
+    },
+    "txSearching": "Tranzakciók keresése…",
+    "txSearchError": "Most nem sikerült a tranzakciók keresése. Ellenőrizd a kapcsolatot.",
+    "txSearchEmpty": "Nincs találat erre: „{{query}}”."
+  },
+  "mobileDock": {
+    "quickAdd": "Hozzáadás",
+    "sheetTitle": "Hozzáadás a trezorhoz",
+    "sheetDescription": "Rögzíts tételt, olvass be blokkot vagy importálj kivonatot.",
+    "expense": "Kiadás",
+    "income": "Bevétel",
+    "receipt": "Blokk",
+    "import": "Import",
+    "transfer": "Saját utalás"
+  },
+  "treso": {
+    "drawerTitle": "Treso",
+    "modeABadge": "Helyi mód (AI nélkül)",
+    "modeASubtitle": "Local contextual guide — zero external data sent",
+    "privacyActiveSubtitle": "Privacy Mode — amounts hidden",
+    "openLabel": "Open Treso guide",
+    "openHint": "Guide · ⌘J",
+    "mutedRestore": "Show Treso",
+    "searchPlaceholder": "Search tips (e.g. PPK, CSV, shortcuts)…",
+    "privacyHide": "Összegek elrejtése",
+    "privacyShow": "Összegek megjelenítése",
+    "privacyToggle": "Toggle amount privacy mask",
+    "dismissTip": "Dismiss tip",
+    "restoreTips": "Restore tips",
+    "noTipsTitle": "No matching tips",
+    "noTipsDescription": "Try another keyword or restore dismissed tips.",
+    "upgradeTitle": "Want to chat with Treso about your numbers?",
+    "upgradeDescription": "Right now I run 100% locally. You can optionally connect your own key (Claude, ChatGPT, Gemini, OpenRouter) or local Ollama with explicit per-purpose consent.",
+    "upgradeCta": "Configure optional AI",
+    "zeroAiFooter": "Helyi mód (AI nélkül)",
+    "muteCta": "Treso némítása",
+    "unmuteCta": "Unmute Treso",
+    "snapHalf": "Half height",
+    "snapFull": "Full height",
+    "privacyAmountHidden": "Összeg elrejtve",
+    "openHintShortcut": "Útmutató · {{shortcut}}",
+    "footerHint": "Minden módosítás csak az Ön jóváhagyása után mentődik",
+    "pendingReviewBadge": "Jóváhagyásra vár ({{count}})",
+    "pendingReviewTitle": "Jóváhagyásra váró elemek",
+    "pendingProposalsLabel": "Műveletek és szabályok (Treso)",
+    "pendingProposalsHint": "Tranzakciók, költségkeretek, célok és szabályok",
+    "pendingDraftsLabel": "Dokumentumok és AI-javaslatok",
+    "pendingDraftsHint": "Blokk OCR, kategóriák és PDF-előnézet",
+    "searchPlaceholderGlobal": "Tippek keresése (pl. CSV, költségvetés, gyorsbillentyűk)…",
+    "footerHintMobile": "Mentés csak jóváhagyás után",
+    "pendingReviewSplitBoth": "Műveletek ({{ops}}) · Dokumentumok és javaslatok ({{drafts}})",
+    "pendingReviewSplitOps": "Műveletek ({{count}})",
+    "pendingReviewSplitDrafts": "Dokumentumok és javaslatok ({{count}})"
+  },
+  "confirm": {
+    "deleting": "Törlés…",
+    "archiving": "Archiválás…",
+    "revoking": "Visszavonás…",
+    "processing": "Feldolgozás…",
+    "budgetDeleteTitle": "Törlöd a(z) „{{name}}” költségkeretet?",
+    "budgetDeleteDesc": "Véglegesen eltávolítja a keretet és a riasztásokat. A tranzakcióid megmaradnak.",
+    "budgetArchiveInstead": "Inkább archiválás",
+    "ruleDeleteTitle": "Kategorizálási szabály törlése?",
+    "ruleDeleteDesc": "A jövőbeni tranzakciókat már nem sorolja be a(z) „{{name}}” szabály.",
+    "ruleDisableInstead": "Inkább kikapcsolás",
+    "tagDeleteTitle": "Törlöd a(z) „{{name}}” címkét?",
+    "tagDeleteDesc": "Eltávolítja a címkét és leválasztja a tranzakciókról, azok törlése nélkül.",
+    "txVoidTitle": "Érvényteleníted ezt a tranzakciót?",
+    "txVoidDesc": "{{label}} ({{amount}}) kikerül az egyenlegekből és jelentésekből, de az auditnaplóban megmarad.",
+    "txVoidAction": "Tranzakció érvénytelenítése",
+    "accountArchiveTitle": "Archiválod a(z) „{{name}}” számlát?",
+    "accountArchiveDesc": "Az archivált számla nem jelenik meg az aktív összegekben, de az előzményei bármikor visszaállíthatók.",
+    "accountArchiveAction": "Számla archiválása",
+    "inboxRejectTitle": "Beérkező tétel elutasítása?",
+    "inboxRejectDesc": "„{{label}}” elutasítottként lesz megjelölve, és nem kerül könyvelésre.",
+    "inboxRejectAction": "Tétel elutasítása",
+    "projectPartDetachTitle": "Tranzakció leválasztása a projektről?",
+    "projectPartDetachDesc": "„{{label}}” kikerül a projektből, de a főkönyvben megmarad.",
+    "projectPartDeleteTitle": "Tervezett projekttétel törlése?",
+    "projectPartDeleteDesc": "„{{label}}” véglegesen törlődik a projekt tervezett költségei közül.",
+    "projectPartDetachAction": "Leválasztás a projektről",
+    "retirementDeleteTitle": "Nyugdíj-befizetés törlése?",
+    "retirementDeleteDesc": "Törlöd a(z) {{day}} napi {{amount}} befizetést? Az éves keret azonnal újraszámolódik.",
+    "retirementDeleteAria": "{{day}} napi befizetés törlése",
+    "energyDeleteTitle": "Tankolás / töltés törlése?",
+    "energyDeleteDesc": "Törlöd a(z) {{day}} napi bejegyzést ({{amount}})? A fogyasztási statisztikák újraszámolódnak.",
+    "energyDeleteAria": "{{day}} napi energia-bejegyzés törlése",
+    "securitySessionRevokeTitle": "Kijelentkezteted ezt az eszközt?",
+    "securitySessionRevokeDesc": "A munkamenet ({{device}}) azonnal kijelentkeztetésre kerül.",
+    "securityCurrentSessionRevokeTitle": "Kijelentkezel erről a jelenlegi eszközről?",
+    "securityCurrentSessionRevokeDesc": "Visszavonod az aktív böngésző-munkamenetedet, és visszatérsz a bejelentkezéshez.",
+    "securityPatRevokeTitle": "Visszavonod a(z) „{{name}}” tokent?",
+    "securityPatRevokeDesc": "A tokent használó szkriptek és MCP-integrációk azonnal elveszítik a hozzáférést.",
+    "securityInboxPatRevokeTitle": "Visszavonod a(z) „{{name}}” bejövő tokent?",
+    "securityInboxPatRevokeDesc": "Az ezzel a tokennel működő továbbítók nem kézbesítenek több elemet.",
+    "securityPasskeyRemoveTitle": "Eltávolítod a(z) „{{name}}” passkey-t?",
+    "securityPasskeyRemoveDesc": "Ezzel a passkey-vel nem tudsz belépni, amíg újra nem regisztrálod.",
+    "securityTotpDisableTitle": "Kikapcsolod a kétlépcsős azonosítást (2FA)?",
+    "securityTotpDisableDesc": "A fiókod csak jelszóval vagy passkey-vel lesz védve 6 jegyű kódok nélkül.",
+    "methodArchiveTitle": "Archiválod a(z) „{{name}}” fizetési módot?",
+    "methodArchiveDesc": "A lejárati emlékeztetők leállnak. A múltbeli tranzakciók megmaradnak.",
+    "methodArchiveLinkedWarning": "{{count}} aktív előfizetés hivatkozik erre a módra — ne felejtsd el frissíteni ott.",
+    "methodArchiveViewSubs": "Előfizetések megtekintése",
+    "methodArchiveAction": "Mód archiválása",
+    "contractNoticeTitle": "Felmondás elküldöttként jelölése?",
+    "contractNoticeDesc": "Ellenőrizd a(z) „{{name}}” felmondásának tényleges elküldési dátumát.",
+    "contractNoticeDateLabel": "Felmondás elküldésének dátuma",
+    "contractNoticeAction": "Elküldés rögzítése",
+    "contractCancelConfirmTitle": "Szerződés megszűnésének megerősítése?",
+    "contractCancelConfirmDesc": "Ellenőrizd a(z) „{{name}}” visszaigazolási dátumát.",
+    "contractCancelConfirmDateLabel": "Visszaigazolás dátuma",
+    "contractCancelConfirmAction": "Megszűnés megerősítése"
+  }
+}

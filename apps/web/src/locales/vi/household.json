@@ -1,0 +1,232 @@
+{
+  "household": {
+    "title": "Hộ gia đình & không gian làm việc",
+    "subtitle": "Chuyển đổi không gian, tạo kho hộ gia đình chung, mời thành viên đã xác minh bằng liên kết dùng một lần trong 48 giờ và quản lý vai trò với vô hiệu hóa tức thì.",
+    "errorTitle": "Không thể tải không gian hộ gia đình",
+    "errorDescription": "Máy chủ không trả về danh sách thành viên không gian. Vui lòng thử lại.",
+    "kinds": {
+      "personal": "Cá nhân",
+      "household": "Hộ gia đình",
+      "business": "Kinh doanh"
+    },
+    "roles": {
+      "owner": "Chủ sở hữu",
+      "member": "Thành viên",
+      "viewer": "Người xem"
+    },
+    "disabledNotice": {
+      "title": "Mô-đun Hộ gia đình đang tắt",
+      "description": "Bật mô-đun Hộ gia đình trong Thiết lập không gian để mời thành viên hoặc quản lý vai trò. Chuyển không gian, chấp nhận lời mời, xuất dữ liệu và tự nguyện rời đi luôn khả dụng.",
+      "openSetup": "Mở thiết lập không gian"
+    },
+    "workspaces": {
+      "title": "Không gian làm việc của bạn",
+      "description": "Chuyển đổi sẽ xóa ngay chế độ xem tài chính trong bộ nhớ và tải lại nghiêm ngặt trong không gian đích.",
+      "createButton": "Hộ gia đình mới",
+      "current": "Hiện tại",
+      "switch": "Chuyển",
+      "switching": "Đang chuyển…",
+      "isolationHint": "Mỗi không gian thực thi cách ly cấp dòng PostgreSQL độc lập. Bản ghi riêng tư luôn gắn chặt với chủ sở hữu."
+    },
+    "createDialog": {
+      "title": "Tạo không gian hộ gia đình",
+      "description": "Không gian cá nhân luôn riêng tư cho một chủ sở hữu. Tạo không gian hộ gia đình riêng để cộng tác với phạm vi chung và riêng tư.",
+      "nameLabel": "Tên hộ gia đình",
+      "namePlaceholder": "VD: Kho tài chính gia đình",
+      "currencyLabel": "Tiền tệ cơ sở",
+      "countryLabel": "Quốc gia",
+      "timezoneLabel": "Múi giờ",
+      "nameRequired": "Nhập tên hộ gia đình (1–120 ký tự).",
+      "submit": "Tạo & chuyển",
+      "submitting": "Đang tạo…",
+      "createdToast": "Đã tạo và chuyển sang không gian hộ gia đình \"{{name}}\"."
+    },
+    "accept": {
+      "title": "Chấp nhận lời mời",
+      "description": "Dán liên kết hoặc mã mời hộ gia đình được cấp cho địa chỉ email đã xác minh của bạn.",
+      "tokenLabel": "Liên kết hoặc mã mời",
+      "tokenPlaceholder": "Dán liên kết hoặc trs_inv_…",
+      "submit": "Chấp nhận lời mời",
+      "submitting": "Đang chấp nhận…",
+      "securityNote": "Lời mời hết hạn sau 48 giờ, chỉ dùng một lần duy nhất và yêu cầu email đã xác minh khớp với người được mời.",
+      "joinedToast": "Đã tham gia {{workspace}} với vai trò {{role}}."
+    },
+    "members": {
+      "title": "Thành viên không gian",
+      "description": "Cập nhật vai trò và xóa thành viên có hiệu lực ngay lập tức trên mọi phiên, PAT và tác vụ nền.",
+      "count": "{{count}} đang hoạt động",
+      "youBadge": "Bạn",
+      "joinedOn": "Tham gia {{date}}",
+      "roleSelectAria": "Đổi vai trò cho {{member}}",
+      "remove": "Xóa",
+      "roleUpdatedToast": "Đã cập nhật vai trò thành viên và tăng phiên bản quyền.",
+      "memberRemovedToast": "Đã xóa thành viên và thu hồi quyền truy cập không gian.",
+      "privateDataGuarantee": "Xóa hoặc hạ vai trò thành viên không bao giờ xóa hay chuyển giao bản ghi riêng tư hoặc khóa mã hóa riêng của họ cho bất kỳ chủ sở hữu nào."
+    },
+    "invites": {
+      "title": "Lời mời",
+      "description": "Chỉ chủ sở hữu không gian mới có thể tạo lời mời. Chỉ mã băm SHA-256 được lưu trong cơ sở dữ liệu; hãy gửi thủ công liên kết đã sao chép.",
+      "personalOnlyTitle": "Không gian cá nhân không thể mời thành viên",
+      "personalOnlyDescription": "Tạo hoặc chuyển sang không gian hộ gia đình để mời bạn đời hoặc người thân với phạm vi chung và riêng tư.",
+      "emailLabel": "Email người nhận",
+      "emailPlaceholder": "partner@example.com",
+      "roleLabel": "Vai trò",
+      "createButton": "Tạo liên kết mời",
+      "creating": "Đang tạo…",
+      "generatedTitle": "Liên kết mời dùng một lần đã sẵn sàng cho {{email}}",
+      "shownOnceHint": "Sao chép và gửi liên kết này thủ công. Để bảo mật, liên kết đầy đủ chỉ hiển thị một lần và hết hạn sau 48 giờ.",
+      "linkInputAria": "Liên kết lời mời đã tạo",
+      "copyLink": "Sao chép liên kết",
+      "copied": "Đã sao chép",
+      "expiresAt": "Hết hạn {{time}}",
+      "listTitle": "Lịch sử lời mời",
+      "empty": "Chưa có lời mời nào được phát hành cho không gian này.",
+      "revoke": "Thu hồi",
+      "statuses": {
+        "pending": "Đang chờ",
+        "accepted": "Đã chấp nhận",
+        "revoked": "Đã thu hồi",
+        "expired": "Đã hết hạn"
+      },
+      "headerInviteCta": "Invite household member"
+    },
+    "removeDialog": {
+      "title": "Xóa thành viên không gian",
+      "description": "Thu hồi ngay lập tức quyền truy cập của {{member}} vào không gian này? Phiên bản quyền đang hoạt động, token không gian, lời mời chờ xử lý và tác vụ hàng đợi của họ sẽ dừng ngay.",
+      "privacyNote": "Tài khoản riêng tư, giao dịch riêng tư và DEK phạm vi riêng của họ vẫn nguyên vẹn và không thể truy cập bởi thành viên khác.",
+      "confirm": "Xóa thành viên"
+    },
+    "leave": {
+      "button": "Rời không gian"
+    },
+    "leaveDialog": {
+      "title": "Rời khỏi không gian này",
+      "description": "Trước khi rời {{workspace}}, bạn có thể tải bản xuất ZIP di động đầy đủ gồm toàn bộ bản ghi chung cùng bản ghi riêng tư của bạn.",
+      "exportTitle": "Xuất dữ liệu của bạn trước (khuyên dùng)",
+      "exportDescription": "Tải tệp lưu trữ gồm CSV UTF-8, JSON nguyên vẹn và bản kê SHA-256 trước khi tư cách thành viên của bạn bị thu hồi.",
+      "exportButton": "Tải bản xuất (.zip)",
+      "exporting": "Đang chuẩn bị lưu trữ…",
+      "openExportPage": "Mở trang xuất đầy đủ",
+      "exportSuccess": "Đã tải xuống {{filename}} ({{size}}).",
+      "exportError": "Không thể tải kho lưu trữ. Bạn có thể thử lại hoặc mở trang Xuất đầy đủ.",
+      "soleOwnerWarning": "Bạn là chủ sở hữu hoạt động cuối cùng của không gian này. Hãy nâng một thành viên khác lên Chủ sở hữu trước khi rời đi.",
+      "confirm": "Rời không gian",
+      "leaving": "Đang rời…",
+      "leftToast": "Bạn đã rời khỏi không gian và chuyển về không gian mặc định."
+    },
+    "errors": {
+      "personalWorkspaceForbidden": "Không gian cá nhân không thể mời thêm thành viên. Hãy tạo không gian hộ gia đình thay thế.",
+      "moduleDisabled": "Bật mô-đun Hộ gia đình trong Thiết lập không gian trước khi mời thành viên hoặc đổi vai trò.",
+      "forbidden": "Bạn không có quyền thực hiện thao tác này.",
+      "lastOwnerRequired": "Mỗi không gian phải giữ ít nhất một chủ sở hữu đang hoạt động. Hãy nâng người khác lên chủ sở hữu trước.",
+      "alreadyMember": "Bạn đã là thành viên hoạt động của không gian này. Việc đổi vai trò phải do chủ sở hữu thực hiện trong danh sách thành viên.",
+      "emailNotVerified": "Xác minh địa chỉ email của bạn trước khi chấp nhận lời mời.",
+      "emailMismatch": "Lời mời này được cấp cho một địa chỉ email khác.",
+      "inviteExpired": "Lời mời này đã hết hạn (hiệu lực 48 giờ).",
+      "inviteRevoked": "Lời mời này đã bị thu hồi.",
+      "inviteAlreadyUsed": "Lời mời này đã được chấp nhận trước đó.",
+      "invalidInvite": "Mã hoặc liên kết mời không hợp lệ.",
+      "invalidEmail": "Nhập địa chỉ email người nhận hợp lệ.",
+      "memberLimitReached": "Không gian đã đạt giới hạn số lượng thành viên.",
+      "generic": "Thao tác thất bại. Vui lòng kiểm tra chi tiết và thử lại."
+    },
+    "privacy": {
+      "title": "How family privacy works",
+      "technicalDetails": "Technical security details",
+      "technicalBody": "Each workspace enforces independent PostgreSQL row-level security (RLS) with per-user private encryption keys (DEK) and immediate epoch invalidation on role changes."
+    },
+    "roleConfirmDialog": {
+      "title": "Confirm role change",
+      "description": "Change {{member}}'s role to {{role}}? Owners can manage invitations, shared settings, and member roles.",
+      "confirm": "Update role"
+    }
+  },
+  "settlements": {
+    "title": "Quyết toán từng mục",
+    "subtitle": "Chia sẻ ảnh chụp tối giản của một khoản mua riêng tư (nhãn, ngày, số tiền, ID cách ly) với thành viên hộ gia đình mà không lộ giao dịch khác, số dư tài khoản riêng hay ID riêng. Không bao giờ tính trùng vào số dư hay dòng tiền.",
+    "isolationBadge": "Chế độ xem riêng · Không tác động số dư",
+    "refresh": "Làm mới",
+    "errorTitle": "Không thể tải quyết toán",
+    "errorDescription": "Máy chủ không trả về các ảnh chụp quyết toán chung. Vui lòng thử lại.",
+    "disabledNotice": {
+      "title": "Mô-đun Hộ gia đình đang tắt",
+      "description": "Bật mô-đun Hộ gia đình trong Thiết lập không gian để chia sẻ mục mới hoặc phát hành lại thay đổi. Việc xem và thu hồi các ảnh chụp đã chia sẻ luôn khả dụng.",
+      "openSetup": "Mở thiết lập không gian"
+    },
+    "shareForm": {
+      "title": "Chia sẻ một khoản mua riêng tư",
+      "description": "Chọn một giao dịch riêng tư để xem trước chính xác bản chiếu chung gồm 4 trường trước khi phát hành.",
+      "transactionLabel": "Giao dịch riêng tư",
+      "transactionPlaceholder": "Chọn một khoản mua riêng tư…",
+      "noPrivateTransactions": "Không có giao dịch riêng tư nào chưa chia sẻ",
+      "labelOverride": "Nhãn chia sẻ (tùy chọn)",
+      "labelPlaceholder": "Mặc định dùng đối tác & tiêu đề",
+      "receiptLabel": "Đính kèm bản sao biên lai",
+      "receiptOffBadge": "Mặc định tắt",
+      "receiptUnavailableHint": "Chia sẻ tệp đính kèm biên lai mặc định tắt và sẽ mở khóa cùng kho tài liệu mã hóa (M2-12).",
+      "privacyGuarantee": "Ánh xạ nguồn luôn nằm chặt trong phạm vi riêng của bạn; thành viên khác không bao giờ thấy mục khác hay số dư tài khoản.",
+      "personalLoanShareHint": "Phần đã xác nhận của khoản vay cá nhân hoặc yêu cầu chia chi phí cũng có thể phát hành có chọn lọc từ Khoản vay cá nhân mà không lộ bí danh cục bộ hay lịch sử trả nợ riêng.",
+      "previewButton": "Xem trước ảnh chụp",
+      "previewing": "Đang chuẩn bị xem trước…",
+      "selectRequired": "Hãy chọn một giao dịch riêng tư để xem trước.",
+      "publishedToast": "Đã phát hành ảnh chụp quyết toán chung với ID cách ly."
+    },
+    "previewDialog": {
+      "title": "Xem trước ảnh chụp chung tối giản",
+      "description": "Thành viên hộ gia đình sẽ CHỈ thấy 4 trường bên dưới — không thấy gì khác từ tài khoản riêng của bạn.",
+      "fieldLabel": "Nhãn",
+      "fieldDay": "Ngày",
+      "fieldAmount": "Số tiền",
+      "fieldId": "ID ảnh chụp",
+      "newIdAssigned": "UUID cách ly hoàn toàn mới được cấp khi phát hành",
+      "receiptOffNote": "Đính kèm biên lai đang tắt (mặc định tắt cho đến M2-12).",
+      "noAutoSyncNote": "Chỉnh sửa giao dịch riêng tư gốc sẽ không tự động cập nhật ảnh chụp này; bạn phải chủ động phát hành lại.",
+      "downloadedCopyCaveat": "Bạn có thể thu hồi ảnh chụp này bất cứ lúc nào, nhưng các bản sao người khác đã tải xuống hoặc lưu lại không thể thu hồi.",
+      "confirmPublish": "Phát hành ảnh chụp",
+      "publishing": "Đang phát hành…"
+    },
+    "republishDialog": {
+      "title": "Xem trước ảnh chụp chung đã cập nhật",
+      "description": "Rà soát chính xác 4 trường mà thành viên hộ gia đình sẽ thấy trước khi phát hành bản cập nhật. Nhãn đã ẩn thông tin tùy chỉnh vẫn được giữ nguyên trừ khi bạn sửa tại đây.",
+      "labelInputLabel": "Nhãn chia sẻ",
+      "keepCurrentLabel": "Giữ nhãn chia sẻ hiện tại",
+      "labelRequired": "Nhập nhãn chia sẻ (1–240 ký tự) trước khi phát hành lại.",
+      "customLabelPreservedNote": "Nhãn tùy chỉnh rõ ràng luôn được bảo lưu và không bao giờ bị ghi đè bởi đối tác hay tiêu đề riêng tư của bạn trừ khi bạn chủ động đổi.",
+      "confirmRepublish": "Xác nhận & phát hành lại"
+    },
+    "list": {
+      "title": "Ảnh chụp quyết toán chung",
+      "description": "Các mục quyết toán hộ gia đình tối giản được lưu tách biệt khỏi tài khoản, ngân sách và báo cáo dòng tiền.",
+      "count": "{{count}} đã chia sẻ",
+      "emptyTitle": "Chưa có quyết toán chung nào",
+      "emptyDescription": "Chia sẻ một khoản mua riêng tư ở trên để quyết toán chi phí chung mà không lộ phần còn lại của sổ cái riêng.",
+      "sharedByYou": "Bạn đã chia sẻ",
+      "outdatedBadge": "Bản gốc đã sửa",
+      "sourceVoidedBadge": "Bản gốc đã hủy",
+      "snapshotId": "ID {{id}}…",
+      "republish": "Phát hành lại",
+      "republishing": "Đang phát hành lại…",
+      "republishedToast": "Đã cập nhật ảnh chụp chung từ giao dịch riêng tư của bạn.",
+      "revoke": "Thu hồi"
+    },
+    "revokeDialog": {
+      "title": "Thu hồi quyết toán chung",
+      "description": "Xóa ảnh chụp chung \"{{label}}\", vô hiệu hóa liên kết chia sẻ ngay lập tức và xếp hàng dọn dẹp mọi bản sao chung?",
+      "downloadedCopyCaveat": "Sau khi thu hồi, bản sao chung và liên kết lập tức trả về 404. Các bản sao người nhận đã tải xuống hoặc lưu trước đó không thể thu hồi.",
+      "confirm": "Thu hồi ảnh chụp",
+      "revoking": "Đang thu hồi…",
+      "revokedToast": "Đã thu hồi ảnh chụp chung và vô hiệu hóa liên kết."
+    },
+    "errors": {
+      "moduleDisabled": "Bật mô-đun Hộ gia đình trong Thiết lập không gian trước khi chia sẻ hoặc phát hành lại quyết toán.",
+      "receiptNotAvailable": "Chia sẻ tệp đính kèm biên lai chưa khả dụng cho đến khi kho tài liệu mã hóa (M2-12) được bật.",
+      "alreadyShared": "Giao dịch riêng tư này đã được chia sẻ. Hãy phát hành lại hoặc thu hồi ảnh chụp hiện có.",
+      "privateRequired": "Chỉ các giao dịch riêng tư mới có thể chia sẻ làm ảnh chụp quyết toán.",
+      "transactionVoided": "Không thể chia sẻ hoặc phát hành lại giao dịch đã hủy.",
+      "forbidden": "Chỉ thành viên đã chia sẻ ảnh chụp này mới có thể sửa hoặc thu hồi.",
+      "notFound": "Ảnh chụp quyết toán chung này không còn tồn tại hoặc đã bị thu hồi.",
+      "generic": "Thao tác quyết toán thất bại. Vui lòng thử lại.",
+      "previewStale": "Giao dịch nguồn đã thay đổi kể từ khi tạo bản xem trước này. Bản xem trước đã được làm mới — hãy kiểm tra lại số tiền, ngày và nhãn mới trước khi đăng."
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "title": "MetalpriceAPI (nemesfémek)",
+  "badge": "NBP arany ingyenes · Kulcs opcionális",
+  "summary": "Az NBP aranyár (PLN/g) API-kulcs nélkül, teljesen ingyen működik. Add hozzá a MetalpriceAPI-t, ha automatikus ezüst-, platina-, palládium- vagy USD/EUR troy unciás aranyárfolyamokat szeretnél.",
+  "steps": {
+    "check_free_nbp": {
+      "title": "Ellenőrizd, elég-e az ingyenes NBP aranyár",
+      "body": "Ha kizárólag PLN-ben értékelt fizikai aranyat követsz, a hivatalos NBP forrás külső fiók nélkül is működik."
+    },
+    "copy_key": {
+      "title": "Hozz létre MetalpriceAPI fiókot és másold ki a kulcsot",
+      "body": "Lépj be a MetalpriceAPI oldalára, és másold ki az API-kulcsodat a fő fiókpanelen."
+    },
+    "test_units": {
+      "title": "Teszteld a kapcsolatot és ellenőrizd a tömegegységeket",
+      "body": "Illeszd be a kulcsot a Tresoriumba, teszteld a kapcsolatot, és ellenőrizd a troy uncia (t oz) vs. gramm (PLN/g) mértékegységeket."
+    }
+  },
+  "copyBoxes": {
+    "metalpriceapi_checklist": {
+      "label": "Nemesfém-árazási egységek",
+      "content": "• NBP arany (ingyenes): PLN / 1 gramm\n• MetalpriceAPI: USD / EUR / troy uncia (31,1035 g)\n• A kézi árak és a CSV-import kulcs nélkül is mindig működik"
+    }
+  },
+  "externalLinks": {
+    "signup": "MetalpriceAPI regisztráció megnyitása"
+  },
+  "caveat": "Az ingyenes MetalpriceAPI csomag havi lekérdezési kerettel rendelkezik — csak akkor frissíts árfolyamot, amikor friss értékelésre van szükséged.",
+  "primaryCtaLabel": "Ugrás a MetalpriceAPI űrlaphoz",
+  "keywords": [
+    "metalpriceapi",
+    "nemesfémek",
+    "arany",
+    "ezüst",
+    "platina",
+    "uncia",
+    "nbp"
+  ]
+}

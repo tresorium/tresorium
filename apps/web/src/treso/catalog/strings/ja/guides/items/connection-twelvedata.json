@@ -1,0 +1,39 @@
+{
+  "title": "Twelve Data（株式・ETF）",
+  "badge": "無料 Basic 枠（主に米国市場向け）",
+  "summary": "株式・ETF の相場更新用オプションキー。契約枠外の銘柄でも Tresorium が価格を推測することはなく、「評価額一括更新」で数秒のうちに更新できます。",
+  "steps": {
+    "create_account": {
+      "title": "Twelve Data アカウントを作成",
+      "body": "Twelve Data に登録します — 無料の Basic プランでは主に米国取引所向けの日次リクエスト枠が提供されます。"
+    },
+    "copy_key": {
+      "title": "API Keys からメインキーをコピー",
+      "body": "Twelve Data ダッシュボードを開いて API Keys へ進み、ご自身のキーをコピーします。"
+    },
+    "test_or_manual": {
+      "title": "プランを選択してテスト、または評価額一括更新を利用",
+      "body": "Twelve Data カードにキーを貼り付けてプランを選びテストします。API 対象外の銘柄はいつでも手動または CSV で更新できます。"
+    }
+  },
+  "copyBoxes": {
+    "twelvedata_checklist": {
+      "label": "株式・ETF のヒント",
+      "content": "• 「投資」画面で各銘柄に取引所 MIC コードを設定\n• 無料 Basic プランは主に米国市場が対象\n• 欧州取引所（GPW / XETRA）は「評価額一括更新」で手軽に更新可能"
+    }
+  },
+  "externalLinks": {
+    "signup": "Twelve Data に登録する"
+  },
+  "caveat": "無料 Basic 枠は主に米国市場向けで1日のリクエスト上限があります。欧州 ETF やワルシャワ上場銘柄（XETR/XWAR）には有料プランまたは一括手動評価をご利用ください。",
+  "primaryCtaLabel": "Twelve Data フォームへ移動",
+  "keywords": [
+    "twelvedata",
+    "twelve data",
+    "株式",
+    "etf",
+    "取引所",
+    "mic",
+    "相場"
+  ]
+}

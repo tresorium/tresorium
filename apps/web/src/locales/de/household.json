@@ -1,0 +1,232 @@
+{
+  "household": {
+    "title": "Haushalt & Bereiche",
+    "subtitle": "Wechsle Arbeitsbereiche, erstelle einen gemeinsamen Haushaltstresor, lade geprüfte Mitglieder mit 48h-Einmallinks ein und verwalte Rollen mit sofortiger Epochen-Sperre.",
+    "errorTitle": "Haushaltsbereiche konnten nicht geladen werden",
+    "errorDescription": "Der Server hat deine Mitgliedschaften nicht zurückgegeben. Bitte erneut versuchen.",
+    "kinds": {
+      "personal": "Privat",
+      "household": "Haushalt",
+      "business": "Geschäft"
+    },
+    "roles": {
+      "owner": "Eigentümer",
+      "member": "Mitglied",
+      "viewer": "Leser"
+    },
+    "disabledNotice": {
+      "title": "Haushaltsmodul ist deaktiviert",
+      "description": "Aktiviere das Haushaltsmodul in der Einrichtung, um Mitglieder einzuladen oder Rollen zu verwalten. Bereichswechsel, Einladungen annehmen, Export und Austritt bleiben stets verfügbar.",
+      "openSetup": "Einrichtung öffnen"
+    },
+    "workspaces": {
+      "title": "Deine Arbeitsbereiche",
+      "description": "Beim Wechsel werden offene Finanzansichten sofort geleert und strikt im Zielbereich neu geladen.",
+      "createButton": "Neuer Haushalt",
+      "current": "Aktiv",
+      "switch": "Wechseln",
+      "switching": "Wechselt…",
+      "isolationHint": "Jeder Arbeitsbereich erzwingt eine eigene PostgreSQL-Zeilenisolation. Private Einträge bleiben strikt an ihre Eigentümer gebunden."
+    },
+    "createDialog": {
+      "title": "Haushaltsbereich erstellen",
+      "description": "Private Bereiche gehören stets nur einer Person. Erstelle einen eigenen Haushaltsbereich für gemeinsame und private Sichtbarkeiten.",
+      "nameLabel": "Haushaltsname",
+      "namePlaceholder": "z. B. Familientresor",
+      "currencyLabel": "Basiswährung",
+      "countryLabel": "Land",
+      "timezoneLabel": "Zeitzone",
+      "nameRequired": "Gib einen Haushaltsnamen ein (1–120 Zeichen).",
+      "submit": "Erstellen & wechseln",
+      "submitting": "Wird erstellt…",
+      "createdToast": "Haushaltsbereich „{{name}}“ erstellt und geöffnet."
+    },
+    "accept": {
+      "title": "Einladung annehmen",
+      "description": "Füge einen Haushalts-Einladungslink oder ein Token ein, das an deine bestätigte E-Mail ausgestellt wurde.",
+      "tokenLabel": "Einladungslink oder Token",
+      "tokenPlaceholder": "Link oder trs_inv_… einfügen",
+      "submit": "Einladung annehmen",
+      "submitting": "Wird angenommen…",
+      "securityNote": "Einladungen verfallen nach 48 Stunden, gelten genau einmal und erfordern eine bestätigte passende E-Mail-Adresse.",
+      "joinedToast": "{{workspace}} als {{role}} beigetreten."
+    },
+    "members": {
+      "title": "Mitglieder",
+      "description": "Rollenänderungen und Entfernungen greifen sofort über Sitzungen, PATs und Hintergrundjobs hinweg.",
+      "count": "{{count}} aktiv",
+      "youBadge": "Du",
+      "joinedOn": "Beigetreten {{date}}",
+      "roleSelectAria": "Rolle für {{member}} ändern",
+      "remove": "Entfernen",
+      "roleUpdatedToast": "Mitgliederrolle aktualisiert und Epoche erhöht.",
+      "memberRemovedToast": "Mitglied entfernt und Zugriff widerrufen.",
+      "privateDataGuarantee": "Entfernen oder Herabstufen löscht oder überträgt niemals private Daten oder private Schlüssel an Eigentümer."
+    },
+    "invites": {
+      "title": "Einladungen",
+      "description": "Nur Eigentümer können Einladungen erstellen. In der Datenbank steht nur der SHA-256-Hash; teile den kopierten Link manuell.",
+      "personalOnlyTitle": "Private Bereiche erlauben keine Einladungen",
+      "personalOnlyDescription": "Erstelle oder wähle einen Haushaltsbereich, um Partner oder Familie mit gemeinsamen und privaten Bereichen einzuladen.",
+      "emailLabel": "Empfänger-E-Mail",
+      "emailPlaceholder": "partner@example.com",
+      "roleLabel": "Rolle",
+      "createButton": "Einladungslink erstellen",
+      "creating": "Wird erstellt…",
+      "generatedTitle": "Einmal-Einladungslink für {{email}} bereit",
+      "shownOnceHint": "Kopiere und sende diesen Link manuell. Aus Sicherheitsgründen wird er nur einmal angezeigt und verfällt nach 48 Stunden.",
+      "linkInputAria": "Erzeugter Einladungslink",
+      "copyLink": "Link kopieren",
+      "copied": "Kopiert",
+      "expiresAt": "Läuft ab {{time}}",
+      "listTitle": "Einladungsverlauf",
+      "empty": "Noch keine Einladungen für diesen Bereich erstellt.",
+      "revoke": "Widerrufen",
+      "statuses": {
+        "pending": "Offen",
+        "accepted": "Angenommen",
+        "revoked": "Widerrufen",
+        "expired": "Abgelaufen"
+      },
+      "headerInviteCta": "Invite household member"
+    },
+    "removeDialog": {
+      "title": "Mitglied entfernen",
+      "description": "Zugriff von {{member}} auf diesen Bereich sofort widerrufen? Aktive Epoche, Bereichs-Tokens, offene Einladungen und geplante Jobs stoppen sofort.",
+      "privacyNote": "Private Konten, private Buchungen und der private Bereichs-DEK bleiben unberührt und für andere unzugänglich.",
+      "confirm": "Mitglied entfernen"
+    },
+    "leave": {
+      "button": "Bereich verlassen"
+    },
+    "leaveDialog": {
+      "title": "Arbeitsbereich verlassen",
+      "description": "Vor dem Verlassen von {{workspace}} kannst du einen vollständigen portablen ZIP-Export aller gemeinsamen und deiner privaten Daten laden.",
+      "exportTitle": "Daten zuerst exportieren (empfohlen)",
+      "exportDescription": "Lade dein Archiv aus UTF-8-CSV, verlustfreiem JSON und SHA-256-Manifest herunter, bevor deine Mitgliedschaft endet.",
+      "exportButton": "Export laden (.zip)",
+      "exporting": "Archiv wird erstellt…",
+      "openExportPage": "Zum Export",
+      "exportSuccess": "{{filename}} geladen ({{size}}).",
+      "exportError": "Archiv konnte nicht geladen werden. Versuche es erneut oder öffne die Export-Seite.",
+      "soleOwnerWarning": "Du bist der letzte aktive Eigentümer dieses Bereichs. Ernenne zuerst ein anderes Mitglied zum Eigentümer.",
+      "confirm": "Bereich verlassen",
+      "leaving": "Verlässt…",
+      "leftToast": "Du hast den Arbeitsbereich verlassen und bist zurück in deinem Standardbereich."
+    },
+    "errors": {
+      "personalWorkspaceForbidden": "Private Bereiche können keine weiteren Mitglieder einladen. Erstelle stattdessen einen Haushaltsbereich.",
+      "moduleDisabled": "Aktiviere das Haushaltsmodul in der Einrichtung, bevor du Mitglieder einlädst oder Rollen änderst.",
+      "forbidden": "Du hast keine Berechtigung für diese Aktion.",
+      "lastOwnerRequired": "Jeder Arbeitsbereich braucht mindestens einen aktiven Eigentümer. Ernenne zuerst einen weiteren Eigentümer.",
+      "alreadyMember": "Du bist bereits aktives Mitglied dieses Bereichs. Rollenänderungen nimmt ein Eigentümer in der Mitgliederliste vor.",
+      "emailNotVerified": "Bestätige deine E-Mail-Adresse, bevor du eine Einladung annimmst.",
+      "emailMismatch": "Diese Einladung wurde für eine andere E-Mail-Adresse ausgestellt.",
+      "inviteExpired": "Diese Einladung ist abgelaufen (48h Gültigkeit).",
+      "inviteRevoked": "Diese Einladung wurde widerrufen.",
+      "inviteAlreadyUsed": "Diese Einladung wurde bereits angenommen.",
+      "invalidInvite": "Ungültiges Einladungs-Token oder ungültiger Link.",
+      "invalidEmail": "Gib eine gültige Empfänger-E-Mail ein.",
+      "memberLimitReached": "Das Mitgliederlimit dieses Bereichs ist erreicht.",
+      "generic": "Aktion fehlgeschlagen. Prüfe deine Eingaben und versuche es erneut."
+    },
+    "privacy": {
+      "title": "How family privacy works",
+      "technicalDetails": "Technical security details",
+      "technicalBody": "Each workspace enforces independent PostgreSQL row-level security (RLS) with per-user private encryption keys (DEK) and immediate epoch invalidation on role changes."
+    },
+    "roleConfirmDialog": {
+      "title": "Confirm role change",
+      "description": "Change {{member}}'s role to {{role}}? Owners can manage invitations, shared settings, and member roles.",
+      "confirm": "Update role"
+    }
+  },
+  "settlements": {
+    "title": "Einzelposten-Ausgleich",
+    "subtitle": "Teile einen minimalen Snapshot eines privaten Kaufs (Titel, Datum, Betrag, isolierte ID) im Haushalt, ohne andere Buchungen, Kontostände oder private IDs offenzulegen. Zählt nie doppelt in Salden oder Cashflow.",
+    "isolationBadge": "Eigene Ansicht · Kein Saldo-Einfluss",
+    "refresh": "Aktualisieren",
+    "errorTitle": "Ausgleiche konnten nicht geladen werden",
+    "errorDescription": "Der Server hat keine geteilten Ausgleichs-Snapshots geliefert. Bitte erneut versuchen.",
+    "disabledNotice": {
+      "title": "Haushaltsmodul ist deaktiviert",
+      "description": "Aktiviere das Haushaltsmodul in der Einrichtung, um neue Posten zu teilen oder zu aktualisieren. Ansehen und Widerrufen bestehender Snapshots bleiben immer verfügbar.",
+      "openSetup": "Einrichtung öffnen"
+    },
+    "shareForm": {
+      "title": "Einen Privatkauf teilen",
+      "description": "Wähle eine einzelne Privatbuchung aus, um vor dem Teilen die exakte 4-Felder-Vorschau zu prüfen.",
+      "transactionLabel": "Privatbuchung",
+      "transactionPlaceholder": "Privatkauf wählen…",
+      "noPrivateTransactions": "Keine ungeteilten Privatbuchungen verfügbar",
+      "labelOverride": "Gemeinsame Bezeichnung (optional)",
+      "labelPlaceholder": "Standard: Empfänger & Titel",
+      "receiptLabel": "Belegkopie anhängen",
+      "receiptOffBadge": "Standardmäßig aus",
+      "receiptUnavailableHint": "Das Teilen von Belegkopien ist standardmäßig deaktiviert und wird mit verschlüsselter Dokumentenablage (M2-12) freigeschaltet.",
+      "privacyGuarantee": "Die Quellzuordnung bleibt strikt privat; andere Mitglieder sehen niemals weitere Buchungen oder Kontostände.",
+      "personalLoanShareHint": "Bestätigte Teilbeträge aus Privatkrediten oder Auslagen können ebenfalls gezielt unter „Privatkredite“ geteilt werden, ohne Pseudonyme oder Verläufe preiszugeben.",
+      "previewButton": "Vorschau",
+      "previewing": "Vorschau lädt…",
+      "selectRequired": "Wähle zuerst eine Privatbuchung für die Vorschau aus.",
+      "publishedToast": "Ausgleichs-Snapshot mit isolierter ID veröffentlicht."
+    },
+    "previewDialog": {
+      "title": "Vorschau minimaler Snapshot",
+      "description": "Haushaltsmitglieder sehen NUR die 4 Felder unten – sonst nichts aus deinem Privatkonto.",
+      "fieldLabel": "Bezeichnung",
+      "fieldDay": "Datum",
+      "fieldAmount": "Betrag",
+      "fieldId": "Snapshot-ID",
+      "newIdAssigned": "Neue isolierte UUID wird beim Teilen vergeben",
+      "receiptOffNote": "Beleganhang ist deaktiviert (standardmäßig aus bis M2-12).",
+      "noAutoSyncNote": "Änderungen an der Originalbuchung aktualisieren diesen Snapshot nicht automatisch; du musst ausdrücklich neu veröffentlichen.",
+      "downloadedCopyCaveat": "Du kannst diesen Snapshot jederzeit widerrufen, bereits geladene oder gespeicherte Kopien lassen sich jedoch nicht zurückholen.",
+      "confirmPublish": "Snapshot teilen",
+      "publishing": "Wird geteilt…"
+    },
+    "republishDialog": {
+      "title": "Aktualisierten Snapshot prüfen",
+      "description": "Prüfe vor der Aktualisierung genau die 4 sichtbaren Felder. Manuell geschwärzte Bezeichnungen bleiben erhalten, sofern du sie hier nicht änderst.",
+      "labelInputLabel": "Gemeinsame Bezeichnung",
+      "keepCurrentLabel": "Aktuelle Bezeichnung behalten",
+      "labelRequired": "Gib vor dem Neu-Teilen eine Bezeichnung ein (1–240 Zeichen).",
+      "customLabelPreservedNote": "Eigene Bezeichnungen bleiben geschützt und werden nie ungefragt mit privatem Empfänger oder Titel überschrieben.",
+      "confirmRepublish": "Bestätigen & aktualisieren"
+    },
+    "list": {
+      "title": "Geteilte Ausgleichs-Snapshots",
+      "description": "Minimale Haushalts-Ausgleichsposten, getrennt von Konten, Budgets und Cashflow-Berichten gespeichert.",
+      "count": "{{count}} geteilt",
+      "emptyTitle": "Noch keine geteilten Ausgleiche",
+      "emptyDescription": "Teile oben einen Privatkauf, um gemeinsame Kosten abzurechnen, ohne dein restliches Privatjournal offenzulegen.",
+      "sharedByYou": "Von dir geteilt",
+      "outdatedBadge": "Original geändert",
+      "sourceVoidedBadge": "Original storniert",
+      "snapshotId": "ID {{id}}…",
+      "republish": "Neu teilen",
+      "republishing": "Wird aktualisiert…",
+      "republishedToast": "Geteilter Snapshot aus deiner Privatbuchung aktualisiert.",
+      "revoke": "Widerrufen"
+    },
+    "revokeDialog": {
+      "title": "Geteilten Ausgleich widerrufen",
+      "description": "Snapshot „{{label}}“ löschen, Freigabelink sofort ungültig machen und Bereinigung gemeinsamer Kopien anstoßen?",
+      "downloadedCopyCaveat": "Nach dem Widerruf liefern Kopie und Link sofort 404. Bereits heruntergeladene Kopien bei Empfängern können nicht zurückgeholt werden.",
+      "confirm": "Snapshot widerrufen",
+      "revoking": "Wird widerrufen…",
+      "revokedToast": "Geteilter Snapshot widerrufen und Links ungültig gemacht."
+    },
+    "errors": {
+      "moduleDisabled": "Aktiviere das Haushaltsmodul in der Einrichtung, bevor du Ausgleiche teilst oder aktualisierst.",
+      "receiptNotAvailable": "Das Teilen von Beleganhängen ist erst nach Freischaltung der verschlüsselten Dokumentenablage (M2-12) verfügbar.",
+      "alreadyShared": "Diese Privatbuchung ist bereits geteilt. Aktualisiere oder widerrufe stattdessen den bestehenden Snapshot.",
+      "privateRequired": "Nur Privatbuchungen können als Ausgleichs-Snapshot geteilt werden.",
+      "transactionVoided": "Stornierte Buchungen können nicht geteilt oder aktualisiert werden.",
+      "forbidden": "Nur das Mitglied, das diesen Snapshot geteilt hat, darf ihn ändern oder widerrufen.",
+      "notFound": "Dieser Ausgleichs-Snapshot existiert nicht mehr oder wurde bereits widerrufen.",
+      "generic": "Ausgleichsaktion fehlgeschlagen. Bitte erneut versuchen.",
+      "previewStale": "Die Quelltransaktion hat sich seit der Erstellung dieser Vorschau geändert. Die Vorschau wurde aktualisiert — prüfen Sie vor der Veröffentlichung den neuen Betrag, das Datum und die Bezeichnung."
+    }
+  }
+}

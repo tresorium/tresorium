@@ -1,0 +1,39 @@
+{
+  "title": "Twelve Data (akcje i ETF)",
+  "badge": "Darmowy plan Basic głównie dla giełd US",
+  "summary": "Opcjonalny klucz do odświeżania notowań akcji i ETF. Dla giełd spoza planu (np. części ETF-ów europejskich) Tresorium nie zgaduje cen — uzupełnisz je jednym kliknięciem w Wycenach zbiorczych.",
+  "steps": {
+    "create_account": {
+      "title": "Utwórz konto w Twelve Data",
+      "body": "Zarejestruj się w Twelve Data — darmowy plan Basic obejmuje przede wszystkim giełdy amerykańskie z dziennym limitem zapytań."
+    },
+    "copy_key": {
+      "title": "Skopiuj klucz główny z sekcji API Keys",
+      "body": "Otwórz panel konta Twelve Data, przejdź do API Keys i skopiuj swój osobisty klucz."
+    },
+    "test_or_manual": {
+      "title": "Wybierz plan, przetestuj lub użyj Wycen zbiorczych",
+      "body": "Wklej klucz w karcie Twelve Data, dopasuj poziom planu i przetestuj. Instrumenty spoza planu API zaktualizujesz ręcznie lub z CSV bez dodatkowych opłat."
+    }
+  },
+  "copyBoxes": {
+    "twelvedata_checklist": {
+      "label": "Wskazówka dla akcji i ETF",
+      "content": "• Przypisz kod giełdy MIC przy każdym instrumencie w Inwestycjach\n• Plan Basic obejmuje głównie rynek US\n• Pozostałe rynki (GPW / XETRA) łatwo uzupełnisz w Wycenach zbiorczych"
+    }
+  },
+  "externalLinks": {
+    "signup": "Otwórz panel Twelve Data"
+  },
+  "caveat": "Darmowy plan Basic obejmuje przede wszystkim giełdy amerykańskie (US) z limitem zapytań. Europejskie ETF-y i GPW (XETR/XWAR) wymagają płatnego planu albo szybkiej wyceny ręcznej w Wycenach zbiorczych.",
+  "primaryCtaLabel": "Przejdź do formularza Twelve Data",
+  "keywords": [
+    "twelvedata",
+    "twelve data",
+    "akcje",
+    "etf",
+    "giełda",
+    "mic",
+    "wyceny"
+  ]
+}

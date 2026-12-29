@@ -1,0 +1,78 @@
+{
+  "title": "Automatisering av Ekonomisk inkorg från mobilen",
+  "badge": "Lokalt utan AI · Endast alias + token",
+  "summary": "Vidarebefordra betalningsnotiser från Android eller iOS direkt till granskningskön i din Ekonomiska inkorg. Inkommande händelser väntar på ditt godkännande innan de bokförs.",
+  "steps": {
+    "enable_module": {
+      "title": "Kontrollera att modulen Ekonomisk inkorg är aktiverad",
+      "body": "Öppna arbetsytans inställningar och säkerställ att modulen Ekonomisk inkorg är påslagen för rätt arbetsyta."
+    },
+    "create_alias": {
+      "title": "Skapa ett kontoalias under Säkerhet & åtkomst",
+      "body": "Lägg till ett kort läsbart alias (t.ex. personal-card) kopplat till ett konto i vyn Säkerhet & åtkomst — mobilen skickar aldrig råa IBAN-nummer eller interna ID:n."
+    },
+    "create_token": {
+      "title": "Skapa ett begränsat enhetstoken",
+      "body": "Skapa ett dedikerat personligt åtkomsttoken (PAT) begränsat enbart till att skriva till Inkorgen och kopiera det direkt in i din mobilapp."
+    },
+    "configure_device": {
+      "title": "Ställ in HTTP POST-anropet i mobilen",
+      "body": "Använd mallarna för rubriker och JSON-innehåll nedan (med en unik Idempotency-Key per händelse) och välj variant för din automatiseringsapp."
+    },
+    "test_event": {
+      "title": "Skicka en testhändelse och godkänn den i Inkorgen",
+      "body": "Skicka en liten testnotis, öppna Ekonomisk inkorg i Tresorium och godkänn eller avvisa den — omförsök med samma Idempotency-Key dedupliceras automatiskt."
+    }
+  },
+  "copyBoxes": {
+    "inbox_json_template": {
+      "label": "JSON-mall (utan hemligheter)",
+      "hint": "Negativa minsta valutaenheter motsvarar en utgift (t.ex. -4299 = -42,99). Byt ut accountAlias mot aliaset du skapade under Säkerhet & åtkomst."
+    },
+    "inbox_headers_template": {
+      "label": "Mall för HTTP-huvuden",
+      "hint": "Ersätt <device-inbox-token> med ditt PAT-token enbart i mobilappen — klistra aldrig in aktiva token i anteckningar eller chatt."
+    }
+  },
+  "variants": {
+    "macrodroid": {
+      "label": "MacroDroid (Android)",
+      "body": "Utlösare: Avisering mottagen från din bankapp. Åtgärd: HTTP Request (POST) med application/json, huvudet Authorization Bearer och en Idempotency-Key byggd av tidsstämpel + belopp."
+    },
+    "tasker": {
+      "label": "Tasker (Android)",
+      "body": "Profil: Event → UI → Notification (bankapp). Uppgift: HTTP Request POST med JSON-innehållet ovan och lokala variabler för belopp och handlare."
+    },
+    "apple_shortcuts": {
+      "label": "Apple Shortcuts (iOS)",
+      "body": "Automatisering: Apple Pay-transaktion (Plånbok). Åtgärd: Hämta innehåll från URL med POST, ange huvudena Authorization och Idempotency-Key och skicka med belopp och handlare."
+    },
+    "custom": {
+      "label": "Eget skript / webhook",
+      "body": "Skicka ett HTTPS POST-anrop till /api/v1/inbox på din Tresorium-instans med en unik Idempotency-Key i huvudet så att nätverksomförsök aldrig skapar dubbletter."
+    }
+  },
+  "conditionalWarnings": {
+    "no_sensitive_payload": {
+      "title": "Skicka aldrig fullständiga kortnummer eller SMS-koder",
+      "body": "Inkludera enbart belopp, valuta, tidsstämpel, handlare och alias i JSON-innehållet. Kortnummer (PAN), CVV/CVC och engångskoder är strikt förbjudna."
+    },
+    "no_aliases": {
+      "title": "Inga kontoalias konfigurerade ännu",
+      "body": "Du har ännu inte skapat något inkorgsalias under Säkerhet & åtkomst. Lägg till minst ett alias innan du skickar händelser från mobilen."
+    }
+  },
+  "caveat": "Varje inkorgshändelse hamnar först i granskningskön — Tresorium bokför aldrig externa aviseringar utan ditt godkännande eller en uttrycklig regel.",
+  "primaryCtaLabel": "Gå till alias under Säkerhet & åtkomst",
+  "keywords": [
+    "inkorg",
+    "macrodroid",
+    "tasker",
+    "apple shortcuts",
+    "shortcuts",
+    "alias",
+    "mobil",
+    "automatisering",
+    "token"
+  ]
+}

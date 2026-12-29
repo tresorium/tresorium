@@ -1,0 +1,126 @@
+{
+  "emergencyVault": {
+    "title": "Notfalltresor",
+    "description": "Durch erneute Anmeldung geschützte Kontinuitäts-Checkliste und wichtige Hinweise für vertraute Angehörige.",
+    "emptyTitle": "Notfalltresor ist leer",
+    "emptyDescription": "Speichere wichtige Institutsverweise und regelmäßige Prüf-Erinnerungen geschützt durch erneute Anmeldung.",
+    "reviewInterval": "Prüfung alle {{days}} Tag(e)",
+    "reviewNeeded": "Prüfung empfohlen",
+    "upToDate": "Aktuell",
+    "reviewReasonsTitle": "Prüfanlässe",
+    "reviewReasons": {
+      "empty_vault": "Noch keine Kontinuitäts-Einträge gespeichert",
+      "review_date_due": "Geplantes Prüfdatum erreicht",
+      "wealth_changed": "Konten oder Vermögenswerte seit letztem Update geändert"
+    },
+    "forbiddenTitle": "Passwörter, PINs, vollständige Kartennummern, CVVs, 2FA-Geheimnisse, Recovery-Codes, API-Tokens, Private Keys und Seed-Phrasen sind strikt verboten.",
+    "limitationNotice": "Die Musterprüfung blockiert bekannte Zugangsformate, Kartennummern, Private Keys, Seeds und Tokens, kann aber gewöhnliche Wörter als Passwörter nicht sicher erkennen. Gib niemals Passwörter oder Geheimnisse ein; rohe Notizen und Anhangstexte werden nie automatisch importiert.",
+    "addItemTitle": "Kontrollierten Eintrag hinzufügen",
+    "editItemTitle": "Kontinuitäts-Eintrag bearbeiten",
+    "formHint": "Kurze Beschreibungen bis 240 Zeichen. Nur die letzten 4 Ziffern und netzwerkgeprüfte öffentliche Krypto-Adressen sind zulässig.",
+    "itemsTitle": "Gespeicherte Einträge",
+    "itemsDescription": "Verschlüsselt mit deinem Bereichs-DEK; niemals Teil normaler ZIP-Backups.",
+    "inventoryTitle": "Erkannte Vermögens- & Vertragsverweise",
+    "inventoryDescription": "Übersichtsverweise aus deinen sichtbaren Bereichen (ohne rohe Notizen oder Anhangstexte).",
+    "inventoryCount": "{{count}} sichtbare Einträge",
+    "actions": "Aktionen",
+    "saveBtn": "Speichern",
+    "updateBtn": "Aktualisieren",
+    "saving": "Wird gespeichert…",
+    "editBtn": "Bearbeiten",
+    "cancelEdit": "Abbrechen",
+    "savedNotice": "Eintrag verschlüsselt und gespeichert.",
+    "updatedNotice": "Eintrag aktualisiert.",
+    "loadError": "Notfalltresor-Einträge konnten nicht geladen werden.",
+    "saveError": "Notfalltresor-Eintrag konnte nicht gespeichert werden.",
+    "visibility": {
+      "private": "Privat (nur ich)",
+      "shared": "Gemeinsam (Haushalt)"
+    },
+    "fields": {
+      "section": "Bereich",
+      "visibility": "Sichtbarkeit",
+      "label": "Institut oder Bezeichnung",
+      "contact": "Kontaktweg",
+      "instruction": "Handlungsanweisung",
+      "last4": "Letzte 4 Ziffern (optional)",
+      "location": "Ablageort Dokumente / Hardware (optional)",
+      "publicAddress": "Öffentliche Krypto-Adresse (optional)",
+      "reviewOn": "Nächstes Prüfdatum (optional)"
+    },
+    "placeholders": {
+      "label": "z. B. Haupt-Girokonto",
+      "contact": "z. B. Nachlass-Hotline oder Berater-Telefon",
+      "instruction": "z. B. Unterlagen in der Filiale vorlegen; keine Passwörter oder PINs",
+      "location": "z. B. Ordner Regal 2",
+      "publicAddress": "z. B. bc1... oder 0x... oder solana:..."
+    },
+    "sections": {
+      "banks": "Banken",
+      "brokers": "Broker",
+      "bonds": "Staatsanleihen",
+      "crypto": "Krypto",
+      "metals": "Edelmetalle",
+      "real_estate": "Immobilien",
+      "vehicles": "Fahrzeuge",
+      "loans": "Kredite & Schulden",
+      "policies": "Versicherungen & Policen",
+      "business": "Unternehmen & Buchhaltung",
+      "instructions": "Hinweise & Kontakte"
+    },
+    "export": {
+      "title": "Druckbarer HTML/PDF-Export mit Bestätigung",
+      "description": "Erzeugt ein eigenständiges Offline-HTML-Dokument zum lokalen PDF-Druck ohne externe Ressourcen, ohne PWA-Cache und mit strikter Bereichstrennung.",
+      "scopeLabel": "Enthaltener Vermögensbereich",
+      "views": {
+        "mine": "Mein Vermögen (nur Privat)",
+        "ours": "Gemeinsam (nur Haushalt)",
+        "all": "Mein + Gemeinsam (nie Partner-Privat)"
+      },
+      "amountsLabel": "Betragsanzeige",
+      "amounts": {
+        "none": "Keine Beträge (Standard)",
+        "approximate": "Ungefähr (auf Tausender gerundet)",
+        "full": "Volle exakte Beträge"
+      },
+      "includeLocations": "Physische Ablageorte von Werten & Hardware einschließen",
+      "includeAddresses": "Öffentliche Krypto-Adressen einschließen",
+      "selectCol": "Enthalten",
+      "selectionModeLabel": "Auswahlmodus für Export",
+      "selectionModes": {
+        "explicit": "Nur markierte Einträge ({{items}} Tresor-Einträge, {{inventory}} Vermögensverweise)",
+        "allInView": "Alles Sichtbare im gewählten Bereich (ausdrückliche Bestätigung)"
+      },
+      "selectionRequired": "Wähle oben mindestens einen Eintrag oder Vermögensverweis aus oder stelle den Auswahlmodus ausdrücklich auf „Alles Sichtbare“ um.",
+      "reauthPasswordLabel": "Passwort bestätigen, um diesen Einmal-Export freizugeben",
+      "noAutoDeliveryNotice": "Tresorium versendet Notfalltresor-Dateien niemals automatisch und bietet keinen Totmannschalter. Jeder Partner bestätigt und exportiert seinen privaten Teil selbst.",
+      "downloadHtmlBtn": "Bestätigen & HTML laden",
+      "exporting": "Wird autorisiert und exportiert…",
+      "downloadedNotice": "Druckbares Notfalltresor-HTML lokal geladen. Öffne es offline und drucke es bei Bedarf als PDF.",
+      "passwordRequired": "Gib dein aktuelles Passwort ein, um diesen Export zu bestätigen.",
+      "reauthFailed": "Erneute Anmeldung fehlgeschlagen. Prüfe dein Passwort und versuche es erneut.",
+      "failed": "Notfalltresor-Export fehlgeschlagen oder blockiert.",
+      "outOfScopeBadge": "Außerhalb des Exportbereichs",
+      "summaryTitle": "Export-Zusammenfassung",
+      "summaryIncluded": "Es werden {{total}} Einträge exportiert ({{items}} Tresor-Einträge, {{inventory}} Inventarposten) im Bereich: {{scope}}.",
+      "scopeMismatchWarning": "{{excluded}} ausgewählte Einträge liegen außerhalb des Bereichs ({{scope}}) und würden ausgelassen. Erweitere den Bereich auf Alle oder entferne diese Auswahl vor dem Export.",
+      "expandScopeAction": "Alle Bereiche einschließen",
+      "pruneExcludedAction": "Auswahl außerhalb des Bereichs entfernen",
+      "scopeSyncing": "Zusammenfassung für den gewählten Bereich wird synchronisiert…",
+      "scopeSyncError": "Einträge für den gewählten Exportbereich konnten nicht geladen werden. Bitte erneut versuchen."
+    },
+    "bundle": {
+      "recipientLabel": "Öffentlicher age-Empfänger (optional, für .zip.age-Paket)",
+      "recipientPlaceholder": "age1pq1... oder age1...",
+      "separateChannelHint": "Füge NUR den öffentlichen age-Empfänger ein (niemals AGE-SECRET-KEY-...). Übergib den privaten Schlüssel über einen getrennten physischen Kanal und teste die Offline-Entschlüsselung einmal.",
+      "downloadAgeBtn": "Bestätigen & .zip.age laden",
+      "recipientRequired": "Gib einen gültigen öffentlichen age-Empfänger (age1pq1... oder age1...) für ein verschlüsseltes Paket ein.",
+      "downloadedNotice": "Verschlüsseltes .zip.age-Notfallpaket geladen. Teste die Offline-Entschlüsselung mit dem offiziellen age v1.4.0 und prüfe die SHA-256-Hashes in manifest.json.",
+      "failed": "Export des verschlüsselten Notfallpakets fehlgeschlagen oder blockiert."
+    },
+    "statusChecking": "Wird geprüft...",
+    "statusError": "Status nicht verfügbar",
+    "statusEmpty": "Noch nicht eingerichtet",
+    "closeFormBtn": "Formular ausblenden"
+  }
+}

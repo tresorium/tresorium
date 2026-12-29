@@ -1,0 +1,901 @@
+{
+  "crypto": {
+    "title": "Soldes crypto",
+    "watchOnlyBadge": "Observation seule",
+    "subtitle": "Observation d'adresses publiques, positions manuelles, imports CSV d'exchanges et rapprochement des soldes.",
+    "includeArchived": "Afficher archivées",
+    "disabledTitle": "Module Investissements désactivé",
+    "disabledDescription": "Activez Investissements et patrimoine net dans Configuration pour suivre vos soldes crypto.",
+    "enableModuleAction": "Ouvrir la configuration",
+    "errorTitle": "Impossible de charger les données crypto",
+    "errorDescription": "Vérifiez votre connexion et essayez d'actualiser.",
+    "securityNoticeTitle": "Adresses publiques uniquement — ne collez jamais de clés privées ni de phrases de récupération",
+    "securityNoticeBody": "Ajouter une adresse publique communique cette adresse au fournisseur blockchain RPC/Esplora configuré lors de la lecture des soldes. Les clés privées (WIF, hex, xprv, keypairs Solana), keystores et phrases de 12 à 24 mots sont strictement rejetés.",
+    "actions": {
+      "addAddress": "Ajouter une adresse",
+      "addManual": "Ajouter position manuelle",
+      "importCsv": "Importer CSV exchange",
+      "refreshBalance": "Actualiser le solde",
+      "archive": "Archiver",
+      "retry": "Réessayer",
+      "cancel": "Annuler",
+      "save": "Enregistrer",
+      "updateValuations": "Mettre à jour les prix",
+      "openConnections": "Sources de données"
+    },
+    "toasts": {
+      "addressAdded": "Adresse publique en observation enregistrée.",
+      "balanceRefreshed": "Instantané du solde observé enregistré.",
+      "addressArchived": "Adresse archivée ; historique d'observation conservé.",
+      "manualAdded": "Position crypto manuelle enregistrée.",
+      "csvImported": "{{imported}} ligne(s) importée(s) ({{duplicates}} doublon(s) ignoré(s)).",
+      "reconciled": "Décision de rapprochement enregistrée."
+    },
+    "addresses": {
+      "title": "Adresses publiques observées",
+      "description": "Soldes natifs en lecture seule interrogés directement sur les nœuds blockchain publics.",
+      "emptyTitle": "Aucune adresse en observation",
+      "emptyDescription": "Ajoutez une adresse publique Bitcoin, EVM ou Solana après avoir accepté la divulgation au fournisseur.",
+      "archived": "Archivée",
+      "neverObserved": "Pas encore interrogée",
+      "observedAt": "Observé {{time}}",
+      "historyCount": "Historique ({{count}})",
+      "showEmpty": "Ajouter une adresse en lecture seule",
+      "hideEmpty": "Masquer"
+    },
+    "manual": {
+      "title": "Positions manuelles et CSV exchange",
+      "description": "Avoirs auto-déclarés conservés séparément des instantanés observés sur les nœuds.",
+      "emptyTitle": "Aucune position manuelle",
+      "emptyDescription": "Ajoutez un lot crypto manuel ou importez un relevé CSV d'exchange.",
+      "costBasis": "Prix de revient",
+      "source": {
+        "manual": "Manuel",
+        "exchange_csv": "CSV exchange"
+      }
+    },
+    "reconciliation": {
+      "title": "Rapprochement des soldes",
+      "description": "Les avoirs manuels et les soldes observés sur la chaîne divergent lors de nouveaux transferts ou frais.",
+      "conflictCount": "{{count}} conflit(s)",
+      "manualVsObserved": "Manuel : {{manual}} {{symbol}} · Observé : {{observed}} {{symbol}} · Écart : {{delta}} {{symbol}}",
+      "preferObserved": "Privilégier observé",
+      "preferManual": "Privilégier manuel",
+      "status": {
+        "aligned": "Aligné",
+        "conflict": "Conflit",
+        "resolved": "Résolu",
+        "pending_observation": "En attente d'observation",
+        "manual_only": "Saisie manuelle uniquement"
+      },
+      "manualOnlyDetail": "Aucune adresse on-chain suivie — solde manuel : {{manual}} {{symbol}}"
+    },
+    "prices": {
+      "title": "Cours spot et historique CoinGecko",
+      "description": "Valorisations en cache pour vos actifs suivis.",
+      "points": "{{count}} point(s) de cours",
+      "spotAt": "Coté {{time}} · {{source}}",
+      "dayCol": "Jour",
+      "timestampCol": "Horodatage",
+      "priceCol": "Prix",
+      "noHistory": "Aucun point historique de cours pour le moment.",
+      "stale": "Cache obsolète",
+      "entitlementMissing": "L'actualisation des cours requiert un droit actif",
+      "sources": {
+        "manual_entry": "Manual entry"
+      }
+    },
+    "addressDialog": {
+      "title": "Ajouter une adresse publique en observation",
+      "description": "Saisissez uniquement une adresse publique de réception. Ne collez jamais de clés privées ni de phrases seed.",
+      "secretWarning": "Contrôle sécurité : clés WIF, clés privées 64-hex, xprv, keystores et phrases de 12 à 24 mots sont bloqués avant toute requête RPC.",
+      "labelPlaceholder": "ex. Hardware wallet BTC froid",
+      "addressPlaceholder": "bc1q..., 0x... ou adresse Solana",
+      "disclosureCheckbox": "Je comprends que consulter ce solde divulgue l'adresse publique au fournisseur externe RPC/Esplora.",
+      "fetchInitial": "Récupérer immédiatement le solde on-chain actuel"
+    },
+    "manualDialog": {
+      "title": "Ajouter une position crypto manuelle",
+      "description": "Enregistrez une position sans modifier les instantanés RPC observés."
+    },
+    "csvDialog": {
+      "title": "Importer un CSV d'exchange",
+      "description": "Analyse déterministe des achats spot, ventes, dépôts, retraits et frais.",
+      "useTemplate": "Remplir un CSV d'exemple"
+    },
+    "fields": {
+      "chain": "Réseau",
+      "visibility": "Visibilité",
+      "label": "Libellé",
+      "address": "Adresse publique",
+      "symbol": "Symbole de l'actif",
+      "tradeKind": "Sens",
+      "quantity": "Quantité",
+      "acquiredAt": "Horodatage",
+      "costBasis": "Prix de revient",
+      "currency": "Devise",
+      "externalId": "ID externe (optionnel)",
+      "notes": "Notes (optionnel)",
+      "csvText": "Contenu CSV"
+    },
+    "errors": {
+      "secretForbidden": "Les clés privées, phrases de récupération et keystores sont strictement interdits.",
+      "cardSecretForbidden": "Les secrets bancaires de carte sont interdits.",
+      "disclosureRequired": "Acceptez d'abord la divulgation de l'adresse publique au fournisseur RPC/Esplora.",
+      "invalidAddress": "Saisissez une adresse publique valide pour le réseau sélectionné.",
+      "unsupportedChain": "Réseau blockchain non pris en charge.",
+      "duplicateAddress": "Cette adresse publique est déjà enregistrée dans ce périmètre.",
+      "chainMismatch": "Le nœud RPC a renvoyé un identifiant de chaîne différent de celui attendu.",
+      "duplicateExternalId": "Une position portant cet ID externe existe déjà.",
+      "coingeckoMismatch": "L'ID d'actif CoinGecko doit correspondre au jeton natif du réseau.",
+      "invalidCsv": "Impossible d'analyser les lignes CSV de l'exchange.",
+      "invalidQuantity": "Vérifiez la quantité, le prix et le format de date.",
+      "moduleDisabled": "Activez d'abord Investissements et patrimoine net dans Configuration.",
+      "forbidden": "Votre rôle dans l'espace ne permet pas cette action.",
+      "generic": "Impossible de traiter la demande crypto. Veuillez réessayer."
+    },
+    "summary": {
+      "holdingsValue": "Valeur des cryptos",
+      "observedValue": "Valeur des portefeuilles suivis",
+      "manualValue": "Valeur des saisies manuelles",
+      "observedAlso": "Portefeuilles suivis : {{amount}}",
+      "noValuationYet": "Aucune valorisation marché",
+      "valuedCount": "{{valued}} position(s) valorisée(s)",
+      "positionsCount": "Positions suivies",
+      "positionsSub": "{{manual}} manuelles · {{addresses}} suivies",
+      "observedAlsoLabel": "Portefeuilles suivis :",
+      "closedManualPositions": "Toutes les positions manuelles sont clôturées",
+      "partialValuation": "Valorisation partielle : {{valued}} sur {{open}} actifs ouverts"
+    },
+    "chains": {
+      "other": "Other network"
+    },
+    "tradeKinds": {
+      "buy": "Buy",
+      "sell": "Sell",
+      "deposit": "Deposit",
+      "withdrawal": "Withdrawal",
+      "fee": "Fee"
+    }
+  },
+  "metals": {
+    "title": "Métaux précieux physiques",
+    "subtitle": "Pièces, lingots, masse pure exacte, valorisation au rachat après spread et fixing officiel NBP.",
+    "refresh": "Actualiser les cours",
+    "refreshing": "Actualisation…",
+    "addLot": "Ajouter un lot",
+    "disabled": {
+      "title": "Investissements et patrimoine net désactivé",
+      "description": "Activez Investissements et patrimoine net dans Configuration pour suivre or, argent, platine et palladium physiques.",
+      "action": "Ouvrir la configuration"
+    },
+    "controls": {
+      "unitLabel": "Unité d'affichage",
+      "unitGrams": "Grammes (g)",
+      "unitOunces": "Onces troy (t oz)",
+      "currencyLabel": "Devise",
+      "metalLabel": "Métal du graphique",
+      "includeArchived": "Afficher archivés"
+    },
+    "metalNames": {
+      "XAU": "Or (XAU)",
+      "XAG": "Argent (XAG)",
+      "XPT": "Platine (XPT)",
+      "XPD": "Palladium (XPD)"
+    },
+    "forms": {
+      "coin": "Pièce",
+      "bar": "Lingot",
+      "other": "Autre"
+    },
+    "visibility": {
+      "shared": "Partagé",
+      "private": "Privé"
+    },
+    "summary": {
+      "costLabel": "Coût d'acquisition",
+      "spotLabel": "Valeur spot",
+      "buybackLabel": "Valeur de rachat (après spread)",
+      "spreadCostLabel": "Coût du spread négociant",
+      "spotGainLabel": "vs spot",
+      "buybackGainLabel": "vs rachat",
+      "lotsCount": "{{valued}} sur {{total}} lot(s) valorisé(s)",
+      "pureMassLabel": "Masse pure",
+      "fxOrQuoteMissing": "En attente de cours ou taux de change",
+      "byMetalTitle": "Avoirs par métal"
+    },
+    "chart": {
+      "title": "Cours spot international et historique",
+      "description": "L'unité ({{unit}}) et la devise ({{currency}}) ne convertissent que les prix ; la masse pure enregistrée ne change jamais.",
+      "spotNow": "Spot : {{price}}",
+      "delayedNotice": "Délai du flux : ~{{seconds}} s ({{tier}} · {{source}})",
+      "delayLive": "Source du flux : {{tier}} · {{source}}",
+      "stale": "Cache obsolète",
+      "entitlementMissing": "L'actualisation en direct requiert un droit de cotation ; affichage des données en cache ou manuelles.",
+      "pollHint": "Actualisation auto toutes les {{seconds}} s tant que l'onglet est actif.",
+      "tradingViewNotice": "Graphique interactif propulsé par TradingView Lightweight Charts™ (Apache-2.0, Copyright TradingView, Inc.).",
+      "tradingViewLinkLabel": "TradingView",
+      "noHistory": "Aucun point d'historique en cache pour le métal sélectionné.",
+      "tableCaption": "Tableau accessible de l'historique des cours correspondant au graphique",
+      "colDay": "Jour",
+      "colQuotedAt": "Coté à",
+      "colPricePerUnit": "Prix ({{currency}} / {{unit}})",
+      "colSource": "Source",
+      "scopeLabel": "Portée de la série de prix"
+    },
+    "nbp": {
+      "title": "Référence officielle Or NBP (PLN/g)",
+      "badge": "goldPL:XAU · Fixing",
+      "description": "Fixing officiel distinct de la Narodowy Bank Polski pour l'or pur au gramme (1000‰), jamais mélangé aux flux spot internationaux XAU.",
+      "noQuote": "Aucun cours officiel Or NBP en cache pour le moment.",
+      "rateLabel": "Taux de fixing officiel",
+      "effectiveDayLabel": "Date d'effet : {{day}}",
+      "separationNote": "Référence uniquement — les avoirs spot internationaux ci-dessus restent sur {{instrument}}.",
+      "colDay": "Date d'effet",
+      "colRate": "Cours NBP (PLN/g)"
+    },
+    "lots": {
+      "title": "Lots de métaux physiques",
+      "description": "Masse brute rationnelle exacte, titre (‰) et masse pure préservés immuablement lors des changements d'unité ou de devise.",
+      "emptyTitle": "Aucun lot de métal enregistré",
+      "emptyDescription": "Ajoutez une pièce, un lingot ou un autre lot physique pour suivre sa masse pure et sa valeur de rachat.",
+      "viewerNotice": "L'accès lecteur est en lecture seule. Demandez à un propriétaire ou membre d'ajouter ou modifier des lots.",
+      "pureLabel": "Masse pure",
+      "grossLabel": "Brut × titre",
+      "spreadLabel": "Spread rachat",
+      "acquiredLabel": "Acquis le",
+      "costLabel": "Coût",
+      "spotLabel": "Spot",
+      "buybackLabel": "Rachat",
+      "archivedBadge": "Archivé",
+      "edit": "Modifier",
+      "archive": "Archiver",
+      "archiveConfirmTitle": "Archiver ce lot de métal ?",
+      "archiveConfirmDescription": "L'archivage retire {{name}} des totaux actifs tout en conservant son historique.",
+      "archiveConfirmAction": "Archiver le lot"
+    },
+    "dialog": {
+      "createTitle": "Ajouter un lot de métal physique",
+      "createDescription": "Enregistrez le poids de la pièce ou du lingot, le titre en millièmes (‰), le prix d'achat et le spread de rachat.",
+      "editTitle": "Modifier le lot de métal",
+      "editDescription": "Mettez à jour le poids, le titre, le coût d'acquisition ou le spread négociant.",
+      "unitMassNote": "La masse pure est calculée une fois sous forme rationnelle exacte à partir de la masse brute et du titre."
+    },
+    "fields": {
+      "visibility": "Visibilité",
+      "metalCode": "Métal",
+      "form": "Forme",
+      "name": "Nom du lot",
+      "namePlaceholder": "ex. Pièce or Britannia 1 oz",
+      "units": "Unités",
+      "grossWeight": "Poids brut par unité",
+      "grossUnit": "Unité de poids saisie",
+      "purityPerMille": "Titre (‰)",
+      "acquiredOn": "Date d'acquisition",
+      "costAmount": "Coût d'acquisition total",
+      "costCurrency": "Devise d'achat",
+      "spreadPercent": "Spread de rachat (%)",
+      "notes": "Notes (optionnel)"
+    },
+    "errors": {
+      "moduleDisabled": "Activez d'abord Investissements et patrimoine net dans Configuration.",
+      "forbidden": "Votre rôle dans l'espace ne permet pas de modifier les lots de métaux.",
+      "notFound": "Ce lot de métal est introuvable dans le périmètre actif.",
+      "cardSecretForbidden": "Les secrets bancaires de carte sont strictement interdits.",
+      "invalidLot": "Vérifiez le poids, le titre (0 < ‰ ≤ 1000), le coût et le spread (0–100 %).",
+      "generic": "Impossible de charger ou mettre à jour les métaux précieux. Veuillez réessayer."
+    },
+    "actions": {
+      "updateValuations": "Mettre à jour les prix",
+      "openConnections": "Sources de données"
+    }
+  },
+  "property": {
+    "title": "Immobilier, véhicules et dettes",
+    "subtitle": "Valorisations immobilières et véhicules, tableaux d'amortissement exacts et planification de remboursement des dettes.",
+    "errorTitle": "Impossible de charger les biens et dettes",
+    "moduleDisabledTitle": "Investissements et patrimoine net désactivé",
+    "moduleDisabledDescription": "Activez le module dans Configuration pour suivre biens, prêts et plans de remboursement.",
+    "openSetup": "Ouvrir la configuration",
+    "refresh": "Actualiser",
+    "addProperty": "Ajouter un bien",
+    "editProperty": "Modifier le bien",
+    "propertyDialogDesc": "Suivez acquisition, éventuel produit de cession et détails du bien.",
+    "addAppraisal": "Estimation",
+    "addLoan": "Ajouter un prêt",
+    "editLoan": "Modifier le prêt",
+    "loanDialogDesc": "Amortissement rationnel exact ; toute modification de taux ou de mode recalcule les échéances futures.",
+    "recordPayment": "Saisir un paiement",
+    "kpiAssets": "Valeur des biens",
+    "kpiAssetsSub": "{{active}} actif(s) · {{disposed}} cédé(s)",
+    "kpiDebt": "Capital restant dû",
+    "kpiDebtSub": "{{active}} actif(s) · {{closed}} soldé(s)",
+    "kpiEquity": "Actif net immobilier",
+    "fxMissingNote": "{{count}} élément(s) sans taux de change vers la devise de base",
+    "assetsTitle": "Immobilier et véhicules",
+    "assetsDescription": "Dates d'acquisition/cession et chronologie des estimations périodiques.",
+    "assetsEmptyTitle": "Aucun bien immobilier ni véhicule",
+    "assetsEmptyDescription": "Ajoutez un bien immobilier ou un véhicule pour enregistrer des estimations et dettes associées.",
+    "disposedBadge": "Cédé le {{day}}",
+    "acquiredMeta": "Acquis le {{day}} · Coût {{cost}}",
+    "proceedsMeta": "Cession {{amount}}",
+    "gainLossLabel": "P&L {{amount}}",
+    "equityLabel": "Fonds propres {{amount}}",
+    "appraisalTimelineTitle": "Historique des estimations",
+    "loansTitle": "Prêts et crédits immobiliers",
+    "loansDescription": "Les remboursements effectivement comptabilisés restent strictement séparés des échéanciers prévisionnels.",
+    "loansEmptyTitle": "Aucun prêt enregistré",
+    "loansEmptyDescription": "Ajoutez un crédit immobilier, auto ou personnel pour suivre remboursements et anticipés.",
+    "closedBadge": "Soldé",
+    "loanMeta": "{{rate}} / an · Échéance {{payment}} · {{remaining}}/{{term}} m. restants",
+    "principalMeta": "Initial {{amount}}",
+    "actualTab": "Réel ({{count}})",
+    "forecastTab": "Prévision ({{months}} m.)",
+    "actualSummary": "Payé {{total}} (intérêts {{interest}})",
+    "forecastSummary": "Intérêts restants prévus {{interest}}",
+    "actualEmpty": "Aucune échéance réelle enregistrée.",
+    "forecastEmpty": "Aucune échéance restante planifiée.",
+    "plannerTitle": "Planificateur de désendettement",
+    "plannerDescription": "Comparez avalanche et boule de neige avec report automatique des mensualités libérées.",
+    "extraMonthlyLabel": "Effort mensuel supplémentaire ({{currency}})",
+    "simulate": "Simuler",
+    "simulating": "Simulation…",
+    "plannerEmpty": "Ajoutez un prêt actif avec un solde positif pour simuler les stratégies de remboursement.",
+    "baselineCard": "Mensualités minimales",
+    "monthsCount": "{{months}} mois",
+    "totalInterestLabel": "Intérêts {{amount}}",
+    "debtFreeDateLabel": "Sans dette le {{date}}",
+    "recommendedBadge": "Moins d'intérêts",
+    "savedSummary": "Économie {{interest}} · {{months}} m. plus tôt",
+    "visPrivate": "Privé",
+    "visShared": "Partagé",
+    "noneProperty": "Aucun",
+    "colDate": "Date",
+    "colMethod": "Méthode",
+    "colValue": "Valeur",
+    "colNotes": "Notes",
+    "colOpening": "Initial",
+    "colPrincipal": "Capital",
+    "colInterest": "Intérêts",
+    "colExtra": "Anticipé",
+    "colTotal": "Total",
+    "colOutstanding": "Restant dû",
+    "colLoan": "Prêt",
+    "colBalance": "Solde",
+    "colRate": "Taux",
+    "colPayoffMonth": "Mois",
+    "colDebtFreeDate": "Soldé le",
+    "assetKinds": {
+      "real_estate": "Immobilier",
+      "vehicle": "Véhicule"
+    },
+    "methods": {
+      "manual": "Manuel",
+      "appraisal": "Estimation",
+      "market_index": "Indice de marché",
+      "purchase": "Achat",
+      "disposal": "Cession"
+    },
+    "loanKinds": {
+      "mortgage": "Crédit immobilier",
+      "auto": "Auto",
+      "personal": "Personnel",
+      "credit_card": "Carte de crédit",
+      "student": "Étudiant",
+      "other": "Autre"
+    },
+    "modes": {
+      "shorten": "Réduire la durée",
+      "reduce": "Réduire la mensualité"
+    },
+    "strategies": {
+      "avalanche": "Avalanche (taux le plus élevé)",
+      "snowball": "Boule de neige (plus petit solde)"
+    },
+    "fields": {
+      "visibility": "Visibilité",
+      "currency": "Devise",
+      "kind": "Type",
+      "name": "Nom",
+      "lender": "Prêteur (optionnel)",
+      "acquiredOn": "Date d'acquisition",
+      "acquisitionCost": "Coût d'acquisition",
+      "disposedOn": "Date de cession",
+      "disposalProceeds": "Produit de cession",
+      "notes": "Notes",
+      "prepaymentMode": "Effet du remboursement anticipé",
+      "principal": "Capital",
+      "ratePct": "Taux annuel (%)",
+      "termMonths": "Durée (mois)",
+      "remainingMonths": "Restant (mois)",
+      "linkedProperty": "Bien lié",
+      "startedOn": "Date de début",
+      "extraPrepayment": "Remboursement anticipé",
+      "extraOnly": "Remboursement anticipé seul (hors échéance mensuelle)",
+      "paymentOverride": "Montant forcé (optionnel)"
+    },
+    "errors": {
+      "moduleDisabled": "Activez d'abord Investissements et patrimoine net dans Configuration.",
+      "forbidden": "Votre rôle ne permet pas de modifier les biens ou les prêts.",
+      "notFound": "Bien ou prêt introuvable dans le périmètre actif.",
+      "cardSecretForbidden": "Les secrets bancaires de carte sont strictement interdits.",
+      "conflict": "Cette opération entre en conflit avec l'état actuel du bien ou du prêt.",
+      "invalidInput": "Vérifiez les dates, montants, taux et durées.",
+      "generic": "Impossible de charger ou mettre à jour les biens et prêts."
+    },
+    "plannerToggle": "Ouvrir le simulateur",
+    "acquiredDayPrefix": "Acquis le {{day}} · Coût",
+    "proceedsPrefix": "Produit de cession",
+    "gainLossPrefix": "Gain/perte",
+    "equityPrefix": "Capitaux propres"
+  },
+  "netWorth": {
+    "title": "Historique du patrimoine net",
+    "subtitle": "Reconstitution quotidienne multi-actifs sans biais futur ni antidatage de portefeuilles.",
+    "recompute": "Recalculer l'historique",
+    "recomputing": "Recalcul…",
+    "openSetup": "Ouvrir la configuration",
+    "disabledTitle": "Investissements et patrimoine net désactivé",
+    "disabledDescription": "Activez le module dans Configuration pour consulter l'historique quotidien du patrimoine net.",
+    "errorTitle": "Impossible de charger l'historique du patrimoine net",
+    "emptyTitle": "Aucun historique de patrimoine net",
+    "emptyDescription": "Lancez un recalcul pour reconstituer au jour le jour actifs, passifs et patrimoine net.",
+    "kpi": {
+      "total": "Patrimoine net",
+      "assets": "Total actifs",
+      "liabilities": "Passifs",
+      "status": "Complétude",
+      "change": "Variation sur la plage : {{delta}}",
+      "generation": "Génération n°{{gen}}",
+      "twr": "Rendement pondéré dans le temps (TWR)",
+      "xirr": "Rendement pondéré par les flux (XIRR)",
+      "twrSub": "{{count}} sous-période(s)",
+      "xirrSub": "{{flows}} flux externe(s), {{transfers}} virement(s) exclu(s)",
+      "unavailable": "Indisponible",
+      "changeIncludesContributions": "Variation (apports inclus) : {{delta}}"
+    },
+    "perfWarn": {
+      "EMPTY_PERIODS": "Au moins 2 jours requis",
+      "MISSING_BOUNDARY_VALUATION": "Valorisation manquante aux bornes",
+      "NON_POSITIVE_START": "Solde initial nul ou négatif",
+      "INSUFFICIENT_FLOWS": "Flux opposés requis",
+      "NO_SIGN_CHANGE": "Aucun changement de signe des flux",
+      "MULTIPLE_SIGN_CHANGES": "Racines multiples — analyse manuelle",
+      "UNRESOLVED_BRACKET": "Hors bornes du solveur",
+      "UNRESOLVED_CONVERGENCE": "Non convergé"
+    },
+    "status": {
+      "complete": "Complet",
+      "gaps": "{{count}} cours manquant(s)"
+    },
+    "chart": {
+      "title": "Évolution du patrimoine net",
+      "attribution": "Graphique par TradingView",
+      "partialNotice": "Courbe basée sur des valorisations partielles : {{instruments}} instrument(s) sans cours complets ({{gaps}} lacunes).",
+      "insufficientHistory": "Au moins 2 instantanés quotidiens sont requis pour tracer une tendance.",
+      "includesContributionsNote": "La variation du patrimoine inclut les mouvements de marché ainsi que vos apports et retraits."
+    },
+    "breakdown": {
+      "title": "Répartition des actifs et passifs",
+      "cash": "Espèces et dépôts",
+      "broker": "Titres courtier",
+      "wallet": "Portefeuilles observés",
+      "walletUnobserved": "Non encore observé",
+      "manualCrypto": "Crypto manuelle",
+      "metals": "Métaux précieux",
+      "property": "Immobilier et véhicules",
+      "bonds": "Obligations",
+      "receivables": "Créances personnelles",
+      "loans": "Prêts",
+      "payables": "Dettes personnelles",
+      "unvalued": "Non valorisé",
+      "partial": "Valorisation partielle"
+    },
+    "gaps": {
+      "title": "Lacunes de valorisation",
+      "description": "{{count}} cours de marché manquant(s) détecté(s) sans substitution par zéro.",
+      "noneDescription": "Tous les actifs valorisés disposent de cours à jour sur la période.",
+      "groupedDescription": "{{instruments}} instrument(s) comptent {{count}} cours journaliers manquants.",
+      "fixInValuations": "Mettre à jour les valorisations",
+      "lastKnown": "Dernier connu : {{day}}",
+      "daysMissing": "{{count}} j manquants"
+    },
+    "table": {
+      "title": "Instantanés quotidiens",
+      "day": "Jour"
+    },
+    "errors": {
+      "moduleDisabled": "Activez d'abord Investissements et patrimoine net dans Configuration.",
+      "forbidden": "Votre rôle ne permet pas de recalculer le patrimoine net.",
+      "staleEpoch": "L'appartenance à l'espace a changé pendant le recalcul. Réessayez.",
+      "staleRevision": "Les données sous-jacentes ont changé pendant le recalcul. Réessayez.",
+      "generic": "Impossible de charger ou recalculer l'historique du patrimoine net."
+    },
+    "tabs": {
+      "overview": "Aperçu et courbe",
+      "daily": "Détail quotidien",
+      "fire": "Simulateur FIRE",
+      "diagnostics": "Diagnostic"
+    },
+    "ranges": {
+      "1M": "1M",
+      "6M": "6M",
+      "1Y": "1A",
+      "3Y": "3A",
+      "ALL": "Tout"
+    }
+  },
+  "connections": {
+    "title": "Connexions et sources de données",
+    "subtitle": "Actualisez les flux officiels gratuits en un clic ou connectez vos propres clés API (BYOK) — scellées dans le coffre de votre espace.",
+    "byokBadge": "Vos propres clés (BYOK)",
+    "refreshPage": "Actualiser le statut",
+    "loadingTitle": "Chargement des sources de données",
+    "loadingDescription": "Vérification des flux officiels et du statut des fournisseurs…",
+    "errorTitle": "Impossible de charger les sources de données",
+    "errorDescription": "Vérifiez votre connexion à Tresorium et réessayez.",
+    "readOnlyBannerTitle": "Statut des connexions en lecture seule",
+    "readOnlyBannerMember": "Seul le propriétaire de l'espace peut enregistrer, tester ou supprimer des clés API. Vous pouvez toujours actualiser les flux officiels gratuits.",
+    "readOnlyBannerViewer": "Vous disposez d'un accès lecteur — vous voyez le statut des fournisseurs sans accès aux clés ni aux actualisations.",
+    "free": {
+      "title": "Sources officielles gratuites (sans clé API)",
+      "description": "Fonctionnent immédiatement dans chaque espace — aucune inscription externe requise.",
+      "badge": "Sans clé API",
+      "refreshButton": "Actualiser les flux gratuits",
+      "refreshing": "Actualisation…",
+      "viewerDisabledHint": "L'actualisation des flux nécessite le rôle membre ou propriétaire.",
+      "fxTitle": "Taux de change NBP / BCE",
+      "fxLatest": "Dernier taux : {{date}}",
+      "fxCurrencies": "Devises : {{currencies}}",
+      "fxNone": "Aucune devise étrangère dans les comptes actifs",
+      "goldTitle": "Cours de l'or NBP (PLN/g)",
+      "goldLatest": "{{price}} PLN/g ({{date}})",
+      "goldPending": "Prêt à être actualisé depuis la NBP",
+      "walletsTitle": "Portefeuilles crypto on-chain",
+      "walletsCount": "Adresses en lecture seule actives : {{count}}",
+      "bondsTitle": "Obligations d'État polonaises",
+      "bondsCount": "Calculées localement (EDO/COI/TOS/ROR/DOR) : {{count}}",
+      "refreshedOk": "Flux gratuits actualisés (changes : {{fxCount}}, portefeuilles : {{walletsCount}}).",
+      "refreshedPartial": "Flux gratuits partiellement actualisés (changes : {{fxCount}}, portefeuilles : {{walletsCount}}). Les valeurs en cache ont été conservées.",
+      "cooldownError": "L'actualisation gratuite est temporairement limitée. Réessayez dans {{seconds}} s."
+    },
+    "byok": {
+      "sectionTitle": "Clés API personnelles optionnelles (BYOK)",
+      "sectionDescription": "Connectez uniquement les sources dont vous avez besoin. Chaque clé est chiffrée sous la DEK de votre espace et n'est jamais renvoyée en clair."
+    },
+    "status": {
+      "connected": "Connecté",
+      "envConnected": "Variable serveur",
+      "notConfigured": "Non configuré",
+      "keyHint": "Clé : {{hint}}",
+      "tierLabel": "Niveau : {{tier}}",
+      "lastTestedOk": "Dernier test : OK ({{date}})",
+      "lastTestedError": "Dernier test : échec ({{date}})"
+    },
+    "tiers": {
+      "demo": "Demo (api.coingecko.com)",
+      "coingeckoPro": "Pro (pro-api.coingecko.com)",
+      "free": "Basic / Gratuit",
+      "paid": "Payant",
+      "pro": "Pro"
+    },
+    "actions": {
+      "connectWithTreso": "Guide de configuration ({{minutes}} min)",
+      "rotateKey": "Modifier la clé",
+      "saveKey": "Sceller et enregistrer",
+      "testKey": "Tester la connexion",
+      "testing": "Test en cours…",
+      "deleteKey": "Supprimer la clé",
+      "deleting": "Suppression…",
+      "openBanks": "Ouvrir les banques",
+      "openAiSettings": "Ouvrir les paramètres IA",
+      "openValuations": "Valorisations groupées",
+      "copyCallbackUrl": "Copier l'URL de redirection",
+      "copied": "Copié",
+      "configure": "Configurer",
+      "copiedNotice": "Copié dans le presse-papiers.",
+      "copyFailedNotice": "Copie impossible — copiez manuellement."
+    },
+    "form": {
+      "apiKeyLabel": "Votre clé API",
+      "apiKeyPlaceholder": "Collez votre clé API…",
+      "tierSelectLabel": "Niveau du forfait API",
+      "missingApiKey": "Collez une clé API avant d'enregistrer.",
+      "envManagedNote": "Ce fournisseur utilise une variable d'environnement du serveur. L'enregistrement d'une clé d'espace la remplace dans le coffre chiffré.",
+      "enableAppIdLabel": "Enable Banking Application ID",
+      "enableAppIdPlaceholder": "Collez l'identifiant d'application…",
+      "enablePrivateKeyLabel": "Clé privée RSA (PEM)",
+      "enablePrivateKeyPlaceholder": "-----BEGIN PRIVATE KEY-----",
+      "enableRedirectLabel": "URL de rappel fixe (Redirect URL)",
+      "enableMissingFields": "Saisissez l'Application ID et la clé privée RSA (PEM)."
+    },
+    "notices": {
+      "keySaved": "La clé {{provider}} a été scellée dans le coffre de l'espace.",
+      "keyDeleted": "Clé {{provider}} supprimée. Les cours déjà mis en cache ont été conservés.",
+      "bankConfigSaved": "Identifiants Enable Banking scellés dans le coffre.",
+      "bankConfigDeleted": "Configuration Enable Banking supprimée du coffre.",
+      "testOk": "{{provider}} connecté ({{latencyMs}} ms · {{instrument}} : {{price}} {{currency}}).",
+      "testOkUnsaved": "Clé {{provider}} vérifiée ({{latencyMs}} ms · {{instrument}} : {{price}} {{currency}}). Cliquez sur « Sceller et enregistrer » pour la conserver.",
+      "testRateLimited": "Limite de tests atteinte pour {{provider}}. Patientez {{seconds}} s avant de réessayer."
+    },
+    "deleteDialog": {
+      "title": "Supprimer les identifiants {{provider}} ?",
+      "marketDescription": "La clé sera définitivement supprimée du coffre. Les cours historiques déjà mis en cache pour cet espace sont conservés.",
+      "bankDescription": "La suppression de la configuration Enable Banking n'est autorisée que s'il n'existe aucune connexion bancaire active ni autorisation en attente.",
+      "confirm": "Retirer du coffre"
+    },
+    "techNote": {
+      "summary": "Comment Tresorium protège vos clés API et le cache de cours",
+      "encryptionBody": "Chaque clé est chiffrée par enveloppe (AES-256-GCM) sous la DEK partagée de votre espace avant d'être stockée dans PostgreSQL avec RLS forcé. Aucune clé en clair ne revient au navigateur ni aux journaux, et les brouillons non enregistrés sont effacés au changement d'espace ou à la déconnexion.",
+      "isolationBody": "Les cours récupérés avec votre clé BYOK sont stockés strictement dans le cache isolé de votre espace et portée (privé vs partagé) — jamais partagés entre comptes ni inclus dans les exports ZIP redistribuables."
+    },
+    "errors": {
+      "notConfigured": "Aucune clé API n'est configurée pour ce fournisseur. Collez une clé avant de lancer un test.",
+      "rateLimited": "Limite de requêtes atteinte par le fournisseur ou délai de sécurité actif. Patientez un instant et réessayez.",
+      "invalidApiKey": "Le fournisseur a rejeté cette clé API (HTTP 401). Vérifiez la clé et le niveau sélectionné.",
+      "entitlementDenied": "Cette clé ne couvre pas le niveau ou le marché demandé (ex. bourses hors US en Basic, ou clé Demo testée en Pro).",
+      "timeout": "Le fournisseur n'a pas répondu dans le délai imparti. Réessayez bientôt.",
+      "providerError": "Le fournisseur a renvoyé une erreur technique lors du test. Réessayez plus tard.",
+      "invalidTier": "Le niveau de forfait choisi n'est pas valide pour ce fournisseur.",
+      "credentialIntegrity": "La vérification d'intégrité de l'entrée du coffre a échoué. Enregistrez la clé à nouveau.",
+      "bankConfigInUse": "Impossible de modifier ou supprimer la configuration Enable Banking tant que des connexions bancaires actives, des autorisations en attente ou des révocations de session existent.",
+      "bankConfigChanged": "La configuration Enable Banking a changé pendant l'opération. Actualisez la page et réessayez.",
+      "invalidRsaKey": "Fournissez une clé privée RSA valide au format PEM (PKCS#1 ou PKCS#8).",
+      "invalidRedirectUrl": "L'URL de redirection doit être une adresse HTTPS valide.",
+      "forbidden": "Cette opération nécessite les droits de propriétaire de l'espace.",
+      "generic": "L'opération a échoué. Veuillez réessayer."
+    },
+    "providers": {
+      "enable_banking": {
+        "name": "Enable Banking (PSD2)",
+        "shortDescription": "Lecture directe des soldes et transactions des banques européennes via l'open banking (AIS uniquement).",
+        "planLabel": "Personnel (Restricted Mode)",
+        "caveat": "La durée du consentement PSD2 dépend de votre banque et demande un renouvellement périodique. Le mode Restricted Mode connecte vos comptes personnels strictement en lecture seule.",
+        "signupLabel": "Ouvrir le panneau Enable Banking"
+      },
+      "coingecko": {
+        "name": "CoinGecko",
+        "shortDescription": "Cours automatisés des cryptomonnaies pour portefeuilles observés et positions manuelles.",
+        "planLabel": "Forfait Demo ou Pro",
+        "caveat": "Choisissez le niveau correspondant à votre clé : Demo (api.coingecko.com) ou Pro payant (pro-api.coingecko.com). Les soldes on-chain s'actualisent déjà sans clé.",
+        "signupLabel": "Ouvrir CoinGecko Developer Dashboard"
+      },
+      "twelvedata": {
+        "name": "Twelve Data",
+        "shortDescription": "Cotations automatiques d'actions et d'ETF pour vos portefeuilles titres.",
+        "planLabel": "Forfait Basic (US) ou payant",
+        "caveat": "Le forfait gratuit Basic couvre surtout les bourses américaines (US) avec quota quotidien. Les ETF européens et Varsovie (XETR/XWAR) nécessitent un forfait payant ou la valorisation manuelle groupée.",
+        "signupLabel": "Créer un compte Twelve Data"
+      },
+      "metalpriceapi": {
+        "name": "MetalpriceAPI",
+        "shortDescription": "Cours spot mondiaux de l'argent (XAG), du platine (XPT), du palladium (XPD) et de l'or à l'once troy.",
+        "planLabel": "Quota gratuit ou forfait payant",
+        "caveat": "Le cours officiel NBP de l'or (PLN/g) fonctionne déjà sans aucune clé. MetalpriceAPI est optionnel pour l'argent, le platine, le palladium ou les cours en USD/EUR par once troy.",
+        "signupLabel": "Créer un compte MetalpriceAPI"
+      },
+      "ai_byok": {
+        "name": "Assistant IA et Treso (Mode B)",
+        "shortDescription": "Chat Treso optionnel, OCR de reçus et suggestions de catégories avec votre clé (Claude, OpenAI, Gemini, OpenRouter) ou Ollama local.",
+        "planLabel": "Clé API personnelle ou Ollama local",
+        "caveat": "L'IA est désactivée par défaut. Chaque fonction demande un consentement distinct, et les échanges Treso restent uniquement dans la mémoire du navigateur.",
+        "signupLabel": "Ouvrir la console du fournisseur IA",
+        "activeStatus": "Actif (BYOK)",
+        "localStatus": "Local (Ollama)",
+        "disabledStatus": "Désactivé",
+        "unknownStatus": "Statut IA indisponible"
+      }
+    },
+    "guide": {
+      "subtitle": "Étape par étape · sans IA (zéro donnée envoyée à l'IA)",
+      "backToTreso": "Retour à Treso",
+      "estimatedTime": "Env. {{minutes}} min",
+      "stepsHeading": "3 étapes de configuration",
+      "copyCallbackHeading": "URL de redirection fixe",
+      "copyCallbackHint": "Copiez cette URL et ajoutez-la aux adresses de redirection autorisées dans Enable Banking Control Panel.",
+      "caveatHeading": "Bon à savoir",
+      "focusFormButton": "Aller au formulaire de clé",
+      "openAiSettingsButton": "Ouvrir les paramètres IA",
+      "statusTesting": "Test de connexion au fournisseur…",
+      "statusOk": "Parfait ! La clé du fournisseur a répondu correctement.",
+      "statusError": "Le test a signalé une erreur — vérifiez le message sur la carte ou le niveau de forfait choisi.",
+      "zeroAiNotice": "Ce guide fonctionne 100 % en local, sans IA. Aucune clé ni donnée financière n'est envoyée au chat IA.",
+      "enable_banking": {
+        "step1": {
+          "title": "Connectez-vous à Enable Banking Control Panel",
+          "body": "Créez une application personnelle en Restricted Mode — conçue pour connecter vos propres comptes bancaires."
+        },
+        "step2": {
+          "title": "Autorisez la Redirect URL et téléchargez la clé RSA",
+          "body": "Collez l'URL de rappel copiée ci-dessus dans les réglages de votre app, puis générez et téléchargez le fichier de clé privée RSA (PEM)."
+        },
+        "step3": {
+          "title": "Scellez Application ID et clé PEM dans le coffre",
+          "body": "Collez les deux champs dans Tresorium et enregistrez — ensuite, connectez vos banques depuis « Connexions bancaires »."
+        }
+      },
+      "coingecko": {
+        "step1": {
+          "title": "Ouvrez CoinGecko Developer Dashboard",
+          "body": "Connectez-vous à CoinGecko et choisissez le forfait Demo API (inscription gratuite) ou un forfait Pro payant."
+        },
+        "step2": {
+          "title": "Générez une nouvelle clé API",
+          "body": "Dans l'onglet API Keys, créez une nouvelle clé et copiez le jeton généré."
+        },
+        "step3": {
+          "title": "Choisissez Demo ou Pro puis testez",
+          "body": "Collez la clé dans Tresorium, sélectionnez le niveau Demo ou Pro adapté, lancez un test et scellez-la dans le coffre."
+        }
+      },
+      "twelvedata": {
+        "step1": {
+          "title": "Créez un compte Twelve Data",
+          "body": "Inscrivez-vous sur Twelve Data — le forfait Basic offre un quota journalier gratuit principalement pour les bourses US."
+        },
+        "step2": {
+          "title": "Copiez votre clé depuis API Keys",
+          "body": "Ouvrez votre tableau de bord, accédez à API Keys et copiez votre clé principale."
+        },
+        "step3": {
+          "title": "Testez la connexion et enregistrez au coffre",
+          "body": "Collez la clé dans la carte Twelve Data, choisissez votre niveau (Basic / Payant / Pro), testez et scellez-la dans votre espace."
+        }
+      },
+      "metalpriceapi": {
+        "step1": {
+          "title": "Créez un compte MetalpriceAPI",
+          "body": "Inscrivez-vous si vous souhaitez des cours automatisés pour l'argent, le platine, le palladium ou l'or en USD/EUR par once troy."
+        },
+        "step2": {
+          "title": "Copiez votre clé API depuis le tableau de bord",
+          "body": "Une fois connecté, repérez votre clé API sur le tableau de bord MetalpriceAPI et copiez-la."
+        },
+        "step3": {
+          "title": "Collez, testez et scellez dans Tresorium",
+          "body": "Collez la clé dans la carte MetalpriceAPI, testez la connexion et enregistrez-la dans le coffre."
+        }
+      },
+      "ai_byok": {
+        "step1": {
+          "title": "Choisissez votre fournisseur IA ou Ollama local",
+          "body": "Générez une clé API chez votre fournisseur préféré (Anthropic Claude, OpenAI, Google AI Studio, OpenRouter) ou configurez Ollama local."
+        },
+        "step2": {
+          "title": "Enregistrez la clé dans « IA et consentement »",
+          "body": "Ouvrez les paramètres IA, sélectionnez votre fournisseur et scellez la clé en privé dans le coffre."
+        },
+        "step3": {
+          "title": "Activez uniquement les consentements souhaités",
+          "body": "Autorisez séparément le chat Treso, l'OCR de reçus et les suggestions — vous pouvez revenir au mode local en un clic."
+        }
+      }
+    }
+  },
+  "valuations": {
+    "title": "Valorisations groupées",
+    "subtitle": "Mettez à jour vos actions, ETF, cryptos et métaux en une seule passe — sans clé API. Les positions privées et partagées restent strictement isolées.",
+    "readOnlyBadge": "Lecture seule",
+    "readOnlyTitle": "Mode lecteur — valorisations en lecture seule",
+    "readOnlyDescription": "Vous pouvez consulter les positions actives et les derniers cours en cache, mais l'enregistrement et l'actualisation nécessitent le rôle membre ou propriétaire.",
+    "loadingTitle": "Chargement des valorisations",
+    "loadingDescription": "Récupération des positions actives, des derniers prix par portée et du statut des flux…",
+    "errorTitle": "Impossible de charger les valorisations",
+    "errorDescription": "Vérifiez votre connexion à Tresorium et réessayez.",
+    "valuationDayLabel": "Date de valorisation",
+    "currencyVsBase": "Coté en {{listing}} (base : {{base}})",
+    "missingMicHint": "Code MIC manquant — renseignez le MIC de l'instrument dans Investissements avant de saisir un cours.",
+    "fixMicAction": "Modifier dans Investissements",
+    "staleDays": "il y a {{days}} j",
+    "staleNever": "Aucun cours",
+    "inputLabel": "Nouveau prix pour {{name}} ({{currency}}, {{unit}})",
+    "outlierConfirmLabel": "Écart de {{percent}} par rapport au dernier prix — confirmer cette saisie",
+    "autoAvailableBadge": "Actualisation auto disponible",
+    "manualOnlyBadge": "Saisie manuelle",
+    "actions": {
+      "refreshFree": "Actualiser les sources gratuites",
+      "refreshByok": "Actualiser avec ma clé API",
+      "refreshingByok": "Actualisation BYOK…",
+      "importCsv": "Importer un CSV de cours",
+      "openConnections": "Connexions et clés",
+      "clearDrafts": "Effacer les brouillons",
+      "saveBatch": "Enregistrer toutes les valorisations"
+    },
+    "summary": {
+      "holdingsCount": "{{count}} positions",
+      "staleCount": "{{count}} à actualiser",
+      "skippedCount": "{{count}} non mappées ignorées",
+      "pendingEdits": "{{count}} modifiées"
+    },
+    "filters": {
+      "label": "Filtrer par classe d'actifs",
+      "all": "Tous",
+      "equity": "Actions & ETF",
+      "crypto": "Crypto",
+      "metal": "Métaux",
+      "emptyFiltered": "Aucune position ne correspond au filtre actif.",
+      "clearFilter": "Effacer le filtre"
+    },
+    "list": {
+      "title": "Positions actives valorisées",
+      "description": "Laissez vides les lignes inchangées. Les cours manuels priment sur les flux automatiques pour la date choisie et recalculent immédiatement votre patrimoine net."
+    },
+    "columns": {
+      "asset": "Actif et portée",
+      "holding": "Position ouverte",
+      "lastPrice": "Dernier prix",
+      "newPrice": "Nouveau prix",
+      "status": "Mode source"
+    },
+    "units": {
+      "perUnit": "par unité / part",
+      "troyOz": "par once troy (t oz)",
+      "nbpGram": "PLN / g (fixing NBP)"
+    },
+    "saveBar": {
+      "idleHint": "Saisissez au moins un nouveau prix ci-dessus pour activer l'enregistrement groupé.",
+      "readySummary": "Prêt à enregistrer {{count}} valorisation(s) pour le {{day}}."
+    },
+    "empty": {
+      "title": "Aucune position à valoriser",
+      "description": "Dès que vous ajoutez des actions, ETF, cryptos ou métaux physiques, mettez ici tous leurs prix à jour en quelques secondes sans clé API.",
+      "openInvestments": "Ouvrir Investissements"
+    },
+    "sources": {
+      "none": "Aucun cours",
+      "manualEntry": "Saisie manuelle",
+      "manualCsv": "Cours CSV",
+      "nbpGold": "Or NBP",
+      "twelvedata": "Twelve Data",
+      "coingecko": "CoinGecko",
+      "metalpriceapi": "MetalpriceAPI",
+      "marketFeed": "Flux de marché"
+    },
+    "byokStatus": {
+      "refreshed": "Actualisé",
+      "skippedNoKey": "Aucune clé",
+      "entitlementLimited": "Hors forfait API — saisir manuellement",
+      "rateLimited": "Quota atteint",
+      "missingMic": "MIC manquant",
+      "deadlineExceeded": "Délai dépassé",
+      "failed": "Échec d'actualisation"
+    },
+    "notices": {
+      "batchSaved": "{{saved}} valorisation(s) enregistrée(s) pour le {{day}} (inchangées : {{unchanged}}). L'historique du patrimoine net a été recalculé.",
+      "byokRefreshedOk": "{{refreshed}} position(s) actualisée(s) avec vos clés BYOK.",
+      "byokRefreshedPartial": "{{refreshed}} position(s) actualisée(s) (hors forfait : {{limited}}, échecs ou quotas : {{failed}}). Complétez les lignes restantes manuellement.",
+      "byokCooldownError": "L'actualisation BYOK est temporairement limitée. Réessayez dans {{seconds}} s.",
+      "csvImported": "{{imported}} cours CSV importé(s) (inchangés : {{unchanged}})."
+    },
+    "csvDialog": {
+      "title": "Importer des cours CSV",
+      "description": "Collez des lignes de cours de clôture (day, instrument, currency, price, basis) dans le cache isolé de votre espace.",
+      "visibilityLabel": "Portée cible",
+      "csvLabel": "Contenu CSV",
+      "fillSample": "Remplir un exemple",
+      "placeholder": "day,instrument,currency,price,basis",
+      "emptyError": "Collez au moins une ligne de cours CSV avant d'importer.",
+      "submit": "Importer les cours"
+    },
+    "errors": {
+      "invalidDate": "Choisissez une date de valorisation valide.",
+      "futureDate": "La date de valorisation ne peut pas être dans le futur.",
+      "invalidDecimal": "Saisissez un nombre décimal valide (ex. 412,50 ou 412.50).",
+      "nonPositive": "Le prix doit être strictement supérieur à zéro.",
+      "invalidRows": "Corrigez les saisies de prix invalides avant d'enregistrer.",
+      "duplicateEntries": "Doublons détectés pour la même portée, le même instrument, MIC et la même devise.",
+      "confirmOutliersFirst": "Confirmez chaque variation supérieure à 50 % avant d'enregistrer.",
+      "noEntries": "Saisissez au moins un prix avant d'enregistrer.",
+      "invalidBatchSize": "Vous pouvez enregistrer jusqu'à 200 valorisations par lot.",
+      "instrumentNotHeld": "Au moins un instrument demandé n'est pas une position active dans vos portées visibles.",
+      "missingMic": "Attribuez un code MIC valide avant d'enregistrer ou d'actualiser cette action/ETF.",
+      "invalidCurrency": "La devise ne correspond pas à la devise de cotation de l'instrument.",
+      "moduleDisabled": "Activez Investissements et patrimoine dans la configuration pour importer des cours CSV.",
+      "forbidden": "Votre rôle ne permet pas d'enregistrer ni d'actualiser les valorisations.",
+      "rateLimited": "Trop de demandes d'actualisation. Patientez un moment puis réessayez.",
+      "writerUnavailable": "L'écriture des cours publics est temporairement indisponible.",
+      "generic": "Impossible de finaliser l'opération de valorisation. Réessayez."
+    },
+    "inputLabelWithScope": "Price for {{name}} ({{scope}}, {{currency}} / {{unit}})"
+  }
+}

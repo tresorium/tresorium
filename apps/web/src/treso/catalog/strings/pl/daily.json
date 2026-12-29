@@ -1,0 +1,271 @@
+{
+  "dash-day0-start": {
+    "title": "Jak zacząć w 2 minuty?",
+    "body": "Dodaj swoje główne konto bankowe albo wgraj wyciąg CSV z banku — sejf natychmiast policzy saldo, kategorie i trend miesiąca.",
+    "actionLabel": "Importuj wyciąg CSV",
+    "keywords": [
+      "start",
+      "konto",
+      "csv",
+      "import",
+      "początek"
+    ]
+  },
+  "dash-vault-overview": {
+    "title": "Twój sejf na jednym ekranie",
+    "body": "Górna karta pokazuje łączną wartość netto w dokładnych groszach oraz trend 12 miesięcy. Pilne sprawy zbieram w jednym przycisku „Do zrobienia”.",
+    "actionLabel": "Otwórz Majątek",
+    "keywords": [
+      "pulpit",
+      "sejf",
+      "wartość netto",
+      "sparkline"
+    ]
+  },
+  "tx-quick-entry": {
+    "title": "Szybki wpis i automatyczne reguły",
+    "body": "Gdy zmienisz kategorię transakcji, Tresorium może zapamiętać regułę dla przyszłych wpisów od tego samego odbiorcy — bez ręcznego porządkowania co miesiąc.",
+    "actionLabel": "Kategorie i reguły",
+    "keywords": [
+      "transakcje",
+      "wydatek",
+      "przychód",
+      "reguły",
+      "kategorie"
+    ]
+  },
+  "import-banks-guide": {
+    "title": "Bezpieczny podgląd przed importem",
+    "body": "Każdy import CSV najpierw pokazuje pełny podgląd i wykrywa duplikaty, zanim cokolwiek zapisze się w księdze.",
+    "actionLabel": "Przewodnik CSV krok po kroku",
+    "keywords": [
+      "import",
+      "csv",
+      "bank",
+      "duplikaty",
+      "wyciąg"
+    ]
+  },
+  "dash-day0-first-tx": {
+    "title": "Masz już konto — dodaj pierwszą transakcję lub CSV",
+    "body": "Konto jest gotowe, ale księga jest jeszcze pusta. Wgraj ostatni wyciąg CSV albo wpisz wydatek w polu Treso (np. „45,50 Piekarnia”), aby uruchomić wykresy.",
+    "actionLabel": "Przewodnik importu CSV",
+    "keywords": [
+      "start",
+      "pierwsza",
+      "transakcja",
+      "csv",
+      "import"
+    ]
+  },
+  "accounts-opening-balance": {
+    "title": "Saldo otwarcia i granica Moje / Nasze",
+    "body": "Ustaw dokładne saldo otwarcia na dzień startu historii, aby saldo w Tresorium zgadzało się z bankiem co do grosza. Wybór Moje albo Nasze określa widoczność dla domowników.",
+    "actionLabel": "Jak działa prywatność domowa?",
+    "keywords": [
+      "konta",
+      "konto",
+      "saldo",
+      "otwarcia",
+      "moje",
+      "nasze",
+      "korekta"
+    ]
+  },
+  "accounts-opening-unknown": {
+    "title": "Uzupełnij brakujące saldo otwarcia",
+    "body": "Jedno lub więcej kont nie ma wpisanego salda otwarcia. Bez niego bilans konta uwzględnia tylko wpisane operacje, nie stan sprzed startu w Tresorium.",
+    "actionLabel": "Otwórz Konta",
+    "keywords": [
+      "saldo",
+      "otwarcia",
+      "brak",
+      "konto",
+      "bilans"
+    ]
+  },
+  "tx-transfer-vs-expense": {
+    "title": "Przelew własny to nie wydatek",
+    "body": "Gdy przesyłasz pieniądze między własnymi kontami (np. na oszczędnościowe lub spłatę karty), wybierz Przelew zamiast Wydatku — inaczej zawyżysz statystyki kosztów miesiąca.",
+    "actionLabel": "Skup kategorię w formularzu",
+    "keywords": [
+      "przelew",
+      "wydatek",
+      "transakcje",
+      "podwójne",
+      "kategoria"
+    ]
+  },
+  "import-conflicts-help": {
+    "title": "Rozwiąż wykryte konflikty przed zatwierdzeniem",
+    "body": "W podglądzie wykryto wiersze podobne do istniejących transakcji. Sprawdź każdy konflikt i wybierz Pomijaj albo Zaimportuj mimo to przed zapisem paczki.",
+    "actionLabel": "Otwórz instrukcję CSV",
+    "keywords": [
+      "import",
+      "konflikty",
+      "duplikaty",
+      "csv",
+      "podgląd"
+    ]
+  },
+  "import-invalid-rows-help": {
+    "title": "Popraw błędne wiersze w pliku CSV",
+    "body": "Część wierszy ma niepoprawną datę, kwotę lub walutę. Sprawdź kolumny w podglądzie — błędne wiersze są blokowane przed zapisem w księdze.",
+    "actionLabel": "Zobacz przykład CSV",
+    "keywords": [
+      "import",
+      "błędy",
+      "wiersze",
+      "csv",
+      "format",
+      "separator"
+    ]
+  },
+  "inbox-automation-overview": {
+    "title": "Skrzynka: kolejka zdarzeń z telefonu bez ryzyka",
+    "body": "Powiadomienia płatności z MacroDroid, Taskera lub Skrótów Apple trafiają najpierw tutaj do przeglądu. Zanim coś pojawi się w księdze, potwierdzasz lub odrzucasz wpis.",
+    "actionLabel": "Konfiguracja telefonu krok po kroku",
+    "keywords": [
+      "skrzynka",
+      "inbox",
+      "telefon",
+      "macrodroid",
+      "tasker",
+      "shortcuts",
+      "powiadomienia"
+    ]
+  },
+  "inbox-review-queue-help": {
+    "title": "Masz zdarzenia oczekujące na decyzję",
+    "body": "Zatwierdź poprawne powiadomienia, dopnij je do kategorii albo odrzuć duplikaty. Raz odrzucone zdarzenie z tym samym kluczem idempotencji nie wróci ponownie.",
+    "actionLabel": "Jak działa Skrzynka?",
+    "keywords": [
+      "skrzynka",
+      "kolejka",
+      "oczekujące",
+      "przegląd",
+      "inbox"
+    ]
+  },
+  "cashflow-sankey-overview": {
+    "title": "Jak czytać diagram przepływów (Sankey)?",
+    "body": "Po lewej widzisz źródła przychodów, a po prawej kierunki wydatków i nadwyżkę. Potwierdzone przelewy własne między Twoimi kontami są automatycznie wykluczane, więc nie zawyżają sum.",
+    "actionLabel": "Przejdź do transakcji",
+    "keywords": [
+      "przepływy",
+      "cashflow",
+      "sankey",
+      "przychody",
+      "wydatki",
+      "przelewy"
+    ]
+  },
+  "cashflow-bars-mobile": {
+    "title": "Widok pasków i szybkie przejście do wpisów",
+    "body": "Dotknij dowolnego paska kategorii, aby przejść prosto do transakcji z wybranego okresu. W każdej chwili możesz przełączyć widok między paskami a pełnym diagramem Sankey.",
+    "keywords": [
+      "przepływy",
+      "paski",
+      "kategorie",
+      "mobile",
+      "transakcje"
+    ]
+  },
+  "cashflow-compare-yearly": {
+    "title": "Porównanie miesięcy i trend roczny",
+    "body": "Zakładka Porównaj pokazuje dokładne różnice między dwoma miesiącami w rozbiciu na kategorie, a widok Roczny zestawia wszystkie 12 miesięcy obok siebie w dokładnych groszach.",
+    "keywords": [
+      "porównanie",
+      "roczny",
+      "trend",
+      "miesiące",
+      "cashflow"
+    ]
+  },
+  "cashflow-uncategorized-signal": {
+    "title": "W tym okresie są wydatki bez kategorii",
+    "body": "Część transakcji nie ma jeszcze przypisanej kategorii. Nadaj kategorię lub dodaj regułę, aby kolejne miesiące układały się automatycznie.",
+    "actionLabel": "Otwórz Kategorie i reguły",
+    "keywords": [
+      "bez kategorii",
+      "reguły",
+      "kategorie",
+      "przepływy"
+    ]
+  },
+  "banks-ais-readonly": {
+    "title": "Otwarta bankowość tylko do odczytu (AIS) i zgoda 90 dni",
+    "body": "Połączenia bankowe działają wyłącznie w trybie odczytu historii i sald — Tresorium nie ma uprawnień do zlecania przelewów. Zgoda bankowa obowiązuje zwykle 90 dni i możesz ją odnowić lub cofnąć w dowolnej chwili.",
+    "actionLabel": "Przewodnik Enable Banking",
+    "keywords": [
+      "banki",
+      "enable banking",
+      "ais",
+      "psd2",
+      "zgoda",
+      "odczyt"
+    ]
+  },
+  "banks-consent-expiring-signal": {
+    "title": "Zgoda bankowa wygasa w ciągu 14 dni",
+    "body": "Odnów autoryzację połączenia zanim wygaśnie, aby zachować ciągłość pobierania wyciągów bez luk w historii.",
+    "keywords": [
+      "bank",
+      "zgoda",
+      "wygasa",
+      "odnowienie",
+      "90 dni"
+    ]
+  },
+  "banks-connection-expired-signal": {
+    "title": "Połączenie z bankiem wygasło",
+    "body": "Połącz bank ponownie, aby wznowić synchronizację nowych transakcji. Dotychczas pobrana historia pozostaje bezpiecznie w księdze.",
+    "keywords": [
+      "bank",
+      "wygasło",
+      "połącz ponownie",
+      "synchronizacja"
+    ]
+  },
+  "rules-priority-order": {
+    "title": "Jak działa kolejność priorytetów reguł?",
+    "body": "Reguły zawsze działają przed opcjonalnymi sugestiami AI, w kolejności rosnącego priorytetu (niższa liczba wygrywa pierwsza). Możesz korzystać ze wzorców tekstowych, regexów i gotowego pakietu startowego.",
+    "keywords": [
+      "reguły",
+      "priorytet",
+      "regex",
+      "kategoryzacja",
+      "pakiet reguł"
+    ]
+  },
+  "rules-categories-hierarchy": {
+    "title": "Dwupoziomowe kategorie i bezpieczna archiwizacja",
+    "body": "Utrzymuj proste kategorie główne (np. Dom, Zakupy, Transport) z opcjonalnymi podkategoriami. Archiwizacja ukrywa kategorię przy nowych wpisach, ale zachowuje wszystkie dawne raporty.",
+    "keywords": [
+      "kategorie",
+      "podkategorie",
+      "archiwizacja",
+      "drzewo"
+    ]
+  },
+  "rules-tags-crosscut": {
+    "title": "Tagi przekrojowe zamiast mnożenia kategorii",
+    "body": "Używaj tagów dla spraw przechodzących przez wiele kategorii — np. wyjazd, odliczenie podatkowe albo wydatek do zwrotu — bez rozbudowywania drzewa kategorii.",
+    "keywords": [
+      "tagi",
+      "etykiety",
+      "filtry",
+      "kategorie"
+    ]
+  },
+  "rules-empty-signal": {
+    "title": "Brak aktywnych reguł kategoryzacji",
+    "body": "Dodaj pierwszą regułę dla stałego odbiorcy albo włącz pakiet startowy, aby importowane transakcje przypisywały się same.",
+    "keywords": [
+      "reguły",
+      "start",
+      "automatyzacja",
+      "puste"
+    ]
+  }
+}

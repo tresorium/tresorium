@@ -1,0 +1,54 @@
+{
+  "title": "Import av mäklarhistorik (endast filer)",
+  "badge": "Endast CSV/XLSX-filer · Noll mäklar-API-nycklar",
+  "summary": "Importera aktieaffärer, utdelningar och kassaflöden från mäklarutdrag utan att någonsin dela mäklarlösenord eller API-nycklar.",
+  "steps": {
+    "choose_portfolio": {
+      "title": "Välj målportfölj och omfång",
+      "body": "Välj exakt investeringsportfölj före uppladdning så att skattepliktiga depåer aldrig blandas ihop med skattegynnade pensionskonton."
+    },
+    "upload_file": {
+      "title": "Exportera utdraget från din mäklare och ladda upp",
+      "body": "Ladda ned din affärshistorik som CSV eller XLSX direkt från din mäklarportal (t.ex. IBKR, XTB, Trading 212) och släpp filen i Tresorium."
+    },
+    "resolve_instruments": {
+      "title": "Kontrollera matchade instrument (ISIN, ticker, MIC)",
+      "body": "Bekräfta börs-MIC och noteringsvaluta för varje värdepapper så att värderingar och skatteposter räknas ut rent."
+    },
+    "check_cash_fees": {
+      "title": "Granska avgifter, utdelningar och källskatt",
+      "body": "Kontrollera att courtage, valutaväxlingar och dragen källskatt (WHT) på utdelningar ser riktiga ut innan du sparar."
+    },
+    "verify_lots": {
+      "title": "Spara och stäm av öppna innehav",
+      "body": "Jämför antal andelar under fliken Innehav med ditt mäklarutdrag — överlappande importer hoppar över dubbletter på ett säkert sätt."
+    }
+  },
+  "copyBoxes": {
+    "broker_checklist": {
+      "label": "Checklista för filimport från mäklare",
+      "content": "1. Rätt portfölj vald (skattepliktig mot pension)\n2. Utdraget exporterat som CSV/XLSX direkt från mäklaren\n3. ISIN, MIC och noteringsvaluta kontrollerade\n4. Slutligt antal innehav stämmer med mäklarrapporten"
+    }
+  },
+  "conditionalWarnings": {
+    "file_only_policy": {
+      "title": "Medveten filpolicy (inga mäklar-API-nycklar)",
+      "body": "Tresorium ber medvetet ALDRIG om mäklar-API-nycklar, Flex-hemligheter eller inloggningar till handelskonton. Filbaserad import eliminerar risken att läcka inloggningsuppgifter."
+    }
+  },
+  "caveat": "Filimporter kan upprepas tryggt — lämna aldrig ut mäklarlösenord eller handels-API-nycklar.",
+  "primaryCtaLabel": "Gå till filimport för mäklare",
+  "keywords": [
+    "mäklare",
+    "import",
+    "fil",
+    "csv",
+    "xlsx",
+    "ibkr",
+    "xtb",
+    "trading212",
+    "isin",
+    "mic",
+    "portfölj"
+  ]
+}

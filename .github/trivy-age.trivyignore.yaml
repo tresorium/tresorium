@@ -1,0 +1,105 @@
+# Time-bounded Trivy ignorefile scoped strictly to the pinned official
+# FiloSottile/age v1.4.0 CLI binary (/usr/local/bin/age, verified via Sigsum v2
+# proof + exact amd64/arm64 SHA-256) until upstream publishes age v1.4.1+ built
+# with Go >= 1.27.5.
+#
+# Security rationale (verified by symbol inspection of the pinned age v1.4.0 binary):
+# - FiloSottile/age v1.4.0 is an offline stdin/stdout encryption CLI (X25519 /
+#   ML-KEM-768 hybrid + ChaCha20-Poly1305) compiled by upstream with Go 1.27.0.
+# - The binary links ZERO net/http, crypto/tls, or mime/multipart symbols.
+# - Its only linked crypto/x509 symbols are PEM/private-key parsers for agessh
+#   (zero x509.Certificate.Verify / chain-verification symbols), and Tresorium's
+#   apps/api/src/age.ts strictly invokes `/usr/local/bin/age -e -r <age1|age1pq1>`
+#   with native validated public recipients only (rejecting SSH keys and plugins).
+# - Every entry below is scoped to BOTH `paths: [usr/local/bin/age]` AND
+#   `purls: [pkg:golang/stdlib]`, so OS (apk), Node.js (pnpm), and any other
+#   binary in the Tresorium runtime image remain scanned with 0 HIGH / 0 CRITICAL.
+vulnerabilities:
+  - id: CVE-2026-111943
+    paths:
+      - usr/local/bin/age
+    purls:
+      - pkg:golang/stdlib
+    statement: >-
+      Go 1.27.0 crypto/x509 intermediate certificate verification MITM not reachable:
+      age v1.4.0 links zero x509.Certificate.Verify symbols and performs no TLS/X.509
+      certificate verification; Tresorium only runs native age1/age1pq1 encryption.
+    expired_at: 2027-03-31
+
+  - id: CVE-2026-78667
+    paths:
+      - usr/local/bin/age
+    purls:
+      - pkg:golang/stdlib
+    statement: >-
+      Go 1.27.0 net/http Range header DoS not present: age v1.4.0 links zero net/http
+      symbols and never opens network sockets.
+    expired_at: 2027-03-31
+
+  - id: CVE-2026-78669
+    paths:
+      - usr/local/bin/age
+    purls:
+      - pkg:golang/stdlib
+    statement: >-
+      Go 1.27.0 net/http / http2 vulnerability not present: age v1.4.0 links zero
+      net/http symbols and performs no HTTP/HTTP2 I/O.
+    expired_at: 2027-03-31
+
+  - id: CVE-2026-97031
+    paths:
+      - usr/local/bin/age
+    purls:
+      - pkg:golang/stdlib
+    statement: >-
+      Go 1.27.0 crypto/tls DoS not present: age v1.4.0 links zero crypto/tls symbols.
+    expired_at: 2027-03-31
+
+  - id: CVE-2026-97044
+    paths:
+      - usr/local/bin/age
+    purls:
+      - pkg:golang/stdlib
+    statement: >-
+      Go 1.27.0 net/http DoS not present: age v1.4.0 links zero net/http symbols.
+    expired_at: 2027-03-31
+
+  - id: CVE-2026-97048
+    paths:
+      - usr/local/bin/age
+    purls:
+      - pkg:golang/stdlib
+    statement: >-
+      Go 1.27.0 mime Content-Type/Content-Disposition DoS not present: age v1.4.0
+      links zero mime symbols.
+    expired_at: 2027-03-31
+
+  - id: CVE-2026-97049
+    paths:
+      - usr/local/bin/age
+    purls:
+      - pkg:golang/stdlib
+    statement: >-
+      Go 1.27.0 mime Content-Disposition DoS not present: age v1.4.0 links zero mime
+      symbols.
+    expired_at: 2027-03-31
+
+  - id: CVE-2026-97050
+    paths:
+      - usr/local/bin/age
+    purls:
+      - pkg:golang/stdlib
+    statement: >-
+      Go 1.27.0 net/http ReportErrorsWithLegacySemantics issue not present: age v1.4.0
+      links zero net/http symbols.
+    expired_at: 2027-03-31
+
+  - id: CVE-2026-97053
+    paths:
+      - usr/local/bin/age
+    purls:
+      - pkg:golang/stdlib
+    statement: >-
+      Go 1.27.0 net/http HTTPS proxy issue not present: age v1.4.0 links zero net/http
+      symbols and performs no network connections.
+    expired_at: 2027-03-31

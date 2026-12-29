@@ -1,0 +1,40 @@
+{
+  "title": "KI-Assistent & Treso (Modus B)",
+  "badge": "Eigener API-Schlüssel oder lokales Ollama",
+  "summary": "Optionaler Treso-Chat, Beleg-OCR und Kategorievorschläge mit eigenem Schlüssel (Claude, OpenAI, Gemini, OpenRouter) oder lokalem Ollama.",
+  "steps": {
+    "choose_mode": {
+      "title": "Eigenen KI-Anbieter oder lokales Ollama wählen",
+      "body": "Erzeuge einen API-Schlüssel bei deinem Wunschanbieter (Anthropic Claude, OpenAI, Google AI Studio, OpenRouter) oder richte lokales Ollama ein."
+    },
+    "save_provider": {
+      "title": "Schlüssel unter „KI & Einwilligung“ speichern",
+      "body": "Öffne die KI-Einstellungen, wähle deinen Anbieter und versiegle den Schlüssel privat im Tresor."
+    },
+    "enable_consents": {
+      "title": "Nur gewünschte Einwilligungen aktivieren",
+      "body": "Entscheide getrennt über Treso-Chat, Beleg-OCR und Kategorievorschläge — du kannst jederzeit per Klick zum ohne KI zurückkehren."
+    }
+  },
+  "copyBoxes": {
+    "ai_checklist": {
+      "label": "KI-Datenschutzleitplanken",
+      "content": "• Chatverläufe existieren ausschließlich im Arbeitsspeicher des Browsers\n• Kartennummern (PAN), CVV und PIN werden auf beiden Seiten blockiert\n• KI-Werkzeuge ändern niemals Buchungen ohne deinen ausdrücklichen Bestätigen-Klick"
+    }
+  },
+  "externalLinks": {
+    "signup": "KI-Anbieterkonsole öffnen"
+  },
+  "caveat": "KI ist standardmäßig aus. Jede Funktion erfordert eine separate Einwilligung, und Gespräche bleiben ausschließlich im Browser-Arbeitsspeicher.",
+  "primaryCtaLabel": "KI-Einstellungen öffnen",
+  "keywords": [
+    "ki",
+    "byok",
+    "ollama",
+    "claude",
+    "openai",
+    "gemini",
+    "einwilligungen",
+    "chat"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "title": "Munkaterület biztonsági mentése és visszaállítása",
+  "badge": "Helyi, AI nélkül · Előnézet írás előtt",
+  "summary": "Tölts le teljes hordozható archívumot (CSV, JSON, mellékletek és SHA-256 jegyzék), vagy futtass próba visszaállítási előnézetet minden tábla tételszámának ellenőrzéséhez adatírás előtt.",
+  "steps": {
+    "choose_archive_type": {
+      "title": "Válaszd a feladathoz illő archívumot",
+      "body": "Az itteni Teljes adatmentés a teljes Tresorium munkaterületedet exportálja és állítja vissza. A Könyvelői csomag (/business/accountant) a havi üzleti számlákat és összesítőket exportálja a könyvelődnek, míg a Vészhelyzeti trezor (/emergency-vault) age-titkosított helyreállító csomagot készít szeretteidnek."
+    },
+    "download_zip_verify": {
+      "title": "Töltsd le a teljes ZIP archívumot és ellenőrizd a jegyzékét",
+      "body": "Kattints a Teljes archívum letöltése gombra — az archívum alapértelmezés szerint minden számodra elérhető munkaterületi adatot tartalmaz (Összes hatókör), az aktív Saját / Közös nézetfültől függetlenül, SHA-256 jegyzékkel együtt."
+    },
+    "store_offline": {
+      "title": "Tárold biztonságosan az archívumot (visszafejtett dokumentumokkal)",
+      "body": "A biztonsági mentés ZIP-fájlja visszafejtett blokkokat és dokumentumokat tartalmaz, ezért titkosított tárhelyen őrizd. A bejelentkezési titkok, BYOK szolgáltatói API-kulcsok és nem továbbadható kereskedelmi piaci adatok kimaradnak az exportból."
+    },
+    "preview_restore": {
+      "title": "Futtass először próba visszaállítási előnézetet",
+      "body": "Az alábbi Visszaállítás részben válaszd ki a ZIP-fájlt és a célhatóköröket (Privát / Közös), majd kattints a visszaállítási terv előnézetére az SHA-256 ellenőrző összeg, a tételszámok és a kihagyott kereskedelmi piaci források ellenőrzéséhez véglegesítés előtt."
+    },
+    "reauth_commit": {
+      "title": "Hitelesítsd magad újra és véglegesítsd a visszaállítást",
+      "body": "Az adatok visszaállításához munkaterületi Tulajdonos szerepkör és friss jelszavas újrahitelesítés szükséges. Csak az előnézeti darabszámok ellenőrzése után véglegesítsd a visszaállítást."
+    }
+  },
+  "copyBoxes": {
+    "backup_restore_checklist": {
+      "label": "Biztonsági mentés és visszaállítás ellenőrzőlista",
+      "content": "• Alkalmazásmentés (/export): teljes hordozható CSV + JSON + mellékletek + SHA-256 jegyzék\n• Könyvelői csomag (/business/accountant): havi üzleti számlák és összesítő a könyvelődnek\n• Vészhelyzeti trezor (/emergency-vault): age-titkosított helyreállító csomag megbízható családtagoknak\n• Mindig futtasd a visszaállítási terv előnézetét, és tartsd készenlétben a Tulajdonosi jelszavadat az újrahitelesítéshez"
+    }
+  },
+  "conditionalWarnings": {
+    "archive_vs_packs": {
+      "title": "Alkalmazásmentés ≠ Könyvelői csomag ≠ Vészhelyzeti trezor",
+      "body": "Ezt a képernyőt teljes hordozható mentésekhez és munkaterület-visszaállításhoz használd. A könyvelői átadáshoz a Könyvelői csomagot, a titkosított családi helyreállításhoz a Vészhelyzeti trezort használd. A szolgáltatói API-kulcsok és kereskedelmi piaci források tervezetten kimaradnak."
+    },
+    "scope_all_default": {
+      "title": "A mentés minden számodra elérhető munkaterületi adatot tartalmaz",
+      "body": "Akkor is, ha a nézetváltód Saját vagy Közös állásban van, a teljes biztonsági mentés ZIP minden számodra elérhető hatókört exportál. Más háztartási tagok privát adatai szigorúan elszigetelve maradnak."
+    }
+  },
+  "caveat": "A visszaállítás soha nem ír rekordokat, amíg a terv előnézetének áttekintése és a Tulajdonosi jelszavas újrahitelesítés után kifejezetten nem véglegesíted.",
+  "primaryCtaLabel": "Ugrás a Visszaállítás részhez",
+  "keywords": [
+    "biztonsági mentés",
+    "export",
+    "visszaállítás",
+    "zip",
+    "archívum",
+    "sha256",
+    "jegyzék",
+    "helyreállítás"
+  ]
+}

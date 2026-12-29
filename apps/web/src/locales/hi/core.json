@@ -1,0 +1,1191 @@
+{
+  "brand": {
+    "name": "Tresorium",
+    "subtitle": "व्यक्तिगत वित्त एवं संपत्ति OS"
+  },
+  "common": {
+    "cancel": "रद्द करें",
+    "close": "बंद करें",
+    "save": "सहेजें",
+    "saving": "सहेजा जा रहा है…",
+    "retry": "पुनः प्रयास करें",
+    "signOut": "साइन आउट",
+    "skipToContent": "मुख्य सामग्री पर जाएं",
+    "navigation": "मुख्य नेविगेशन",
+    "toggleMenu": "नेविगेशन मेनू टॉगल करें",
+    "switchLanguage": "इंटरफ़ेस भाषा बदलें",
+    "optIn": "वैकल्पिक",
+    "active": "सक्रिय",
+    "enabledCount": "{{count}} सक्रिय",
+    "delete": "हटाएं",
+    "loading": "लोड हो रहा है…"
+  },
+  "nav": {
+    "dashboard": "डैशबोर्ड",
+    "cashflow": "नकदी प्रवाह व सैंकी",
+    "budgets": "बजट",
+    "goals": "लक्ष्य",
+    "investments": "निवेश",
+    "netWorth": "शुद्ध संपत्ति",
+    "crypto": "क्रिप्टो बैलेंस",
+    "metals": "कीमती धातुएं",
+    "property": "संपत्ति व कर्ज",
+    "retirement": "रिटायरमेंट सीमाएं",
+    "bonds": "सरकारी बॉन्ड",
+    "taxReport": "कर रिपोर्ट (PIT-38)",
+    "capture": "रसीदें व कैप्चर",
+    "archive": "संग्रह व वारंटी",
+    "subscriptions": "सदस्यताएं",
+    "methods": "कार्ड व माध्यम",
+    "forecast": "पूर्वानुमान",
+    "household": "परिवार",
+    "settlements": "निपटान",
+    "transactions": "त्वरित प्रविष्टि",
+    "import": "स्टेटमेंट आयात",
+    "banks": "बैंक कनेक्शन",
+    "accounts": "खाते",
+    "rules": "श्रेणियां व नियम",
+    "export": "पूर्ण डेटा बैकअप",
+    "onboarding": "वर्कस्पेस सेटअप",
+    "assistant": "AI सहायक व MCP",
+    "suggestions": "AI सुझाव",
+    "aiSettings": "AI व सहमति",
+    "security": "सुरक्षा व एक्सेस",
+    "workspacesSwitch": "वर्कस्पेस व निकास",
+    "activeModulesTitle": "सक्रिय मॉड्यूल",
+    "groups": {
+      "daily": "दैनिक",
+      "planning": "योजना",
+      "wealth": "संपत्ति",
+      "system": "सिस्टम"
+    },
+    "start": "होम",
+    "transactionsShort": "लेन-देन",
+    "wealthHub": "संपत्ति",
+    "moreGroup": "अधिक",
+    "modeSimple": "सरल मोड",
+    "modeFull": "पूर्ण मोड",
+    "modeSwitchLabel": "नेविगेशन मोड बदलें",
+    "businessIncome": "आय",
+    "businessCosts": "खर्च और कर",
+    "businessDocuments": "दस्तावेज़",
+    "businessAccountant": "अकाउंटेंट के लिए",
+    "connections": "कनेक्शन और डेटा",
+    "valuations": "मूल्यांकन"
+  },
+  "viewSwitcher": {
+    "label": "स्कोप दृश्य",
+    "mine": "मेरा",
+    "ours": "हमारा",
+    "all": "सभी",
+    "hintMine": "केवल आपके अपने निजी खाते, लेन-देन, बजट और रिपोर्ट",
+    "hintOurs": "केवल साझा पारिवारिक खाते, लेन-देन, बजट और रिपोर्ट",
+    "hintAll": "आपके लिए दृश्यमान सभी डेटा: साझा पारिवारिक रिकॉर्ड और आपके निजी रिकॉर्ड"
+  },
+  "appearance": {
+    "button": "रूप-रंग",
+    "title": "थीम व रूप-रंग",
+    "description": "अपनी विज़ुअल थीम, कलर मोड और नेविगेशन लेआउट का प्रीव्यू देखें और सहेजें।",
+    "themeLabel": "विज़ुअल थीम",
+    "modeLabel": "कलर मोड",
+    "layoutLabel": "नेविगेशन लेआउट",
+    "save": "रूप-रंग सहेजें",
+    "saving": "सहेजा जा रहा है…",
+    "saveError": "रूप-रंग प्राथमिकताएं सहेजी नहीं जा सकीं।",
+    "themes": {
+      "emerald": "एमराल्ड नियो",
+      "cobalt": "कोबाल्ट ग्लास",
+      "swiss": "स्विस प्राइवेट बैंक",
+      "nordic": "नॉर्डिक क्वाइट",
+      "terminal": "फिनटेक प्रो",
+      "organic": "ऑर्गेनिक क्राफ्ट"
+    },
+    "modes": {
+      "light": "लाइट",
+      "dark": "डार्क",
+      "system": "सिस्टम"
+    },
+    "layouts": {
+      "sidebar": "साइडबार",
+      "top-nav": "टॉप मेनू"
+    },
+    "motionLabel": "एनिमेशन",
+    "motion": {
+      "full": "पूर्ण",
+      "reduced": "कम",
+      "off": "बंद"
+    }
+  },
+  "countries": {
+    "PL": "पोलैंड (PL)",
+    "DE": "जर्मनी (DE)",
+    "GB": "यूनाइटेड किंगडम (GB)",
+    "US": "संयुक्त राज्य अमेरिका (US)",
+    "FR": "फ़्रांस (FR)",
+    "CZ": "चेकिया (CZ)",
+    "CH": "स्विट्ज़रलैंड (CH)",
+    "NL": "नीदरलैंड (NL)",
+    "SE": "स्वीडन (SE)",
+    "CA": "कनाडा (CA)"
+  },
+  "modules": {
+    "budgets": {
+      "title": "बजट",
+      "description": "मासिक श्रेणी लिफ़ाफ़े, खर्च सीमाएं और थ्रेशोल्ड अलर्ट।"
+    },
+    "goals": {
+      "title": "बचत लक्ष्य",
+      "description": "आपातकालीन निधि और समर्पित बचत लक्ष्य।"
+    },
+    "subscriptions_cards": {
+      "title": "सदस्यताएं व कार्ड",
+      "description": "आवर्ती बिल, कार्ड समाप्ति ट्रैकिंग और नकदी प्रवाह पूर्वानुमान।"
+    },
+    "receipts_invoices": {
+      "title": "रसीदें व चालान",
+      "description": "एन्क्रिप्टेड रसीद वॉल्ट, वारंटी और VAT चालान।"
+    },
+    "investments_net_worth": {
+      "title": "निवेश व शुद्ध संपत्ति",
+      "description": "पोर्टफोलियो, बॉन्ड, कीमती धातुएं और समेकित शुद्ध संपत्ति।"
+    },
+    "household": {
+      "title": "परिवार व बंटवारा",
+      "description": "साझा बजट और निष्पक्ष पार्टनर निपटान।"
+    },
+    "country_packs": {
+      "title": "कंट्री पैक",
+      "description": "स्थानीय बैंक पार्सर, आधिकारिक FX दरें और कर ढांचे।"
+    },
+    "ai_assistant": {
+      "title": "AI सहायक",
+      "description": "वैकल्पिक स्थानीय या BYOK वित्तीय कोपायलट (डिफ़ॉल्ट रूप से बंद)।"
+    },
+    "data_health": {
+      "title": "डेटा स्वास्थ्य",
+      "description": "छूटी हुई श्रेणियों, FX अंतराल और लेजर स्वच्छता की जांच।"
+    },
+    "inbox": {
+      "title": "वित्तीय इनबॉक्स",
+      "description": "पोस्ट करने से पहले समीक्षा के लिए आने वाले ड्राफ्ट और लंबित आइटम।"
+    },
+    "projects": {
+      "title": "प्रोजेक्ट्स व इवेंट्स",
+      "description": "नवीनीकरण, यात्रा और विशेष प्रोजेक्ट्स के लिए बहु-अवधि बजट।"
+    },
+    "personal_loans": {
+      "title": "व्यक्तिगत ऋण",
+      "description": "परिवार या दोस्तों के साथ निजी ऋण और उधार।"
+    },
+    "contracts": {
+      "title": "अनुबंध व नवीनीकरण",
+      "description": "अनुबंध की समय-सीमा, नोटिस अवधि और नवीनीकरण रिमाइंडर।"
+    },
+    "asset_costs": {
+      "title": "संपत्ति स्वामित्व लागत",
+      "description": "अचल संपत्ति और वाहनों की कुल स्वामित्व लागत (निवेश व शुद्ध संपत्ति आवश्यक)।"
+    },
+    "personal_inflation": {
+      "title": "व्यक्तिगत मुद्रास्फीति",
+      "description": "आधिकारिक CPI के साथ घरेलू खर्च की मुद्रास्फीति की तुलना।"
+    },
+    "portfolio_planning": {
+      "title": "पोर्टफोलियो योजना",
+      "description": "लक्ष्य आवंटन, ड्रिफ्ट जांच और योगदान पुनर्संतुलन (निवेश व शुद्ध संपत्ति आवश्यक)।"
+    },
+    "broker_sync": {
+      "title": "ब्रोकर सिंक",
+      "description": "वैकल्पिक केवल-पठनीय ब्रोकर सिंक्रनाइज़ेशन (निवेश व शुद्ध संपत्ति आवश्यक)।"
+    },
+    "emergency_vault": {
+      "title": "आपातकालीन तिजोरी",
+      "description": "पुनः-प्रमाणीकरण सुरक्षित निरंतरता चेकलिस्ट और आवधिक समीक्षा रिमाइंडर।"
+    },
+    "family_allowances": {
+      "title": "पारिवारिक भत्ते",
+      "description": "बच्चों का जेब खर्च और भत्ता शेड्यूल (परिवार व बंटवारा आवश्यक)।"
+    },
+    "business": {
+      "title": "व्यवसाय",
+      "description": "केवल व्यवसाय वर्कस्पेस में उपलब्ध नकदी प्रवाह और कर तैयारी उपकरण।"
+    }
+  },
+  "offline": {
+    "badge": "ऑफ़लाइन मोड",
+    "title": "आप ऑफ़लाइन हैं",
+    "description": "ऑफ़लाइन रहने पर वित्तीय डेटा छिपा रहता है और इस डिवाइस पर कभी सहेजा नहीं जाता। अपना सत्र सत्यापित करने और आगे बढ़ने के लिए नेटवर्क से पुनः जुड़ें।",
+    "privacyNote": "केवल-ऑनलाइन वर्कस्पेस · डिवाइस पर शून्य वित्तीय संग्रहण",
+    "retry": "कनेक्शन पुनः जांचें",
+    "retrying": "कनेक्शन जांचा जा रहा है…"
+  },
+  "security": {
+    "patScopes": {
+      "legend": "स्कोप",
+      "readFinance": "केवल-पठनीय वित्त (सहायक व MCP)",
+      "readTransactions": "लेन-देन पढ़ें",
+      "writeTransactions": "लेन-देन लिखें",
+      "readAccounts": "खाते पढ़ें",
+      "writeAccounts": "खाते लिखें",
+      "readBudgets": "बजट पढ़ें",
+      "readReports": "रिपोर्ट पढ़ें",
+      "readDocuments": "दस्तावेज़ पढ़ें",
+      "readReceipts": "रसीदें पढ़ें",
+      "writeReceipts": "रसीदें लिखें"
+    },
+    "never": "कभी नहीं",
+    "copy": "कॉपी करें",
+    "copyAll": "सभी कॉपी करें",
+    "copied": "कॉपी हो गया",
+    "header": {
+      "subtitle": "पहचान और सुरक्षा नियंत्रण",
+      "protectedBadge": "सुरक्षित साइन-इन"
+    },
+    "auth": {
+      "heroTitle": "आपके घरेलू वित्त के लिए निजी और शांत सुरक्षा।",
+      "heroDescription": "पासवर्ड, पासकी या दो-चरणीय सत्यापन से सुरक्षित रूप से साइन इन करें।",
+      "bulletPasskey": "फ़िशिंग-रोधी पासकी से तेज़ साइन-इन",
+      "bulletTwoFactor": "वैकल्पिक ऑथेंटिकेटर ऐप (2FA) और एकल-उपयोग रिकवरी कोड",
+      "bulletPrivacy": "कड़ा कार्यक्षेत्र अलगाव और एन्क्रिप्टेड स्टोरेज",
+      "techArchitecture": "Argon2id, WebAuthn, एन्क्रिप्टेड TOTP और PostgreSQL RLS द्वारा सुरक्षित।",
+      "backToSignIn": "साइन इन पर वापस जाएं",
+      "twoFactorTitle": "दो-चरणीय सत्यापन",
+      "twoFactorDescription": "अपना ऑथेंटिकेटर कोड या रिकवरी कोड दर्ज करें।",
+      "totpModeTab": "ऑथेंटिकेटर कोड",
+      "recoveryModeTab": "रिकवरी कोड",
+      "totpCodeLabel": "6-अंकीय कोड",
+      "verifyTotpAction": "कोड सत्यापित करें",
+      "recoveryCodeLabel": "एकल-उपयोग रिकवरी कोड",
+      "verifyRecoveryAction": "कोड सत्यापित करें",
+      "signInTab": "साइन इन",
+      "signUpTab": "खाता बनाएं",
+      "emailLabel": "ईमेल पता",
+      "emailPlaceholder": "you@example.in",
+      "passwordLabel": "पासवर्ड",
+      "passwordPlaceholder": "पासवर्ड दर्ज करें",
+      "signInPasswordAction": "पासवर्ड से साइन इन करें",
+      "orSeparator": "या",
+      "signInPasskeyAction": "पासकी से साइन इन करें",
+      "fullNameLabel": "पूरा नाम",
+      "fullNamePlaceholder": "आरव शर्मा",
+      "newPasswordLabel": "पासवर्ड (न्यूनतम 8 अक्षर)",
+      "newPasswordPlaceholder": "मज़बूत पासफ़्रेज़",
+      "createAccountAction": "खाता बनाएं",
+      "signInHeading": "Tresorium में साइन इन करें",
+      "signUpHeading": "अपना Tresorium खाता बनाएं",
+      "heroTitleSignUp": "30 सेकंड में अपनी निजी वित्तीय तिजोरी शुरू करें।",
+      "heroDescriptionSignUp": "मजबूत पासवर्ड के साथ खाता बनाएं। आप सुरक्षा सेटिंग्स में कभी भी पासकी या 2FA जोड़ सकते हैं।",
+      "authTabsLabel": "साइन इन या खाता बनाएं",
+      "twoFactorTabsLabel": "दो-चरणीय सत्यापन विधि",
+      "showPassword": "पासवर्ड दिखाएं",
+      "hidePassword": "पासवर्ड छिपाएं",
+      "signingIn": "साइन इन हो रहा है…",
+      "signingInPasskey": "पासकी की प्रतीक्षा…",
+      "creatingAccount": "खाता बन रहा है…",
+      "verifyingCode": "सत्यापन हो रहा है…",
+      "validation": {
+        "emailRequired": "कृपया मान्य ईमेल पता दर्ज करें।",
+        "passwordRequired": "अपना पासवर्ड दर्ज करें।",
+        "nameRequired": "अपना नाम दर्ज करें।",
+        "passwordTooShort": "पासवर्ड कम से कम 8 अक्षरों का होना चाहिए।",
+        "codeRequired": "सत्यापन कोड दर्ज करें।",
+        "termsRequired": "खाता बनाने के लिए सेवा की शर्तें स्वीकार करें।",
+        "turnstileRequired": "आगे बढ़ने से पहले सत्यापन जांच पूरी करें।",
+        "passwordMismatch": "पासवर्ड मेल नहीं खाते।"
+      },
+      "forgotPasswordLink": "पासवर्ड भूल गए?",
+      "termsAcceptPrefix": "मैं स्वीकार करता/करती हूँ",
+      "termsLinkLabel": "सेवा की शर्तें",
+      "termsAndSeparator": "और",
+      "privacyLinkLabel": "गोपनीयता नीति",
+      "updatesOptInLabel": "ईमेल द्वारा कभी-कभी उत्पाद अपडेट प्राप्त करें (वैकल्पिक)",
+      "verification": {
+        "title": "अपना इनबॉक्स जांचें",
+        "description": "हमने {{email}} पर एक सत्यापन लिंक भेजा है। अपना खाता सक्रिय करने के लिए 24 घंटे के भीतर लिंक खोलें।",
+        "resendAction": "सत्यापन ईमेल फिर से भेजें",
+        "resending": "भेजा जा रहा है…",
+        "resentStatus": "सत्यापन ईमेल फिर से भेज दिया गया है। अपना इनबॉक्स जांचें।"
+      },
+      "forgot": {
+        "title": "पासवर्ड रीसेट करें",
+        "description": "अपना खाता ईमेल दर्ज करें और हम आपको पासवर्ड रीसेट लिंक भेजेंगे।",
+        "submitAction": "रीसेट लिंक भेजें",
+        "submitting": "भेजा जा रहा है…",
+        "sentStatus": "यदि उस ईमेल से कोई खाता जुड़ा है, तो पासवर्ड रीसेट लिंक भेज दिया गया है।"
+      },
+      "reset": {
+        "title": "नया पासवर्ड सेट करें",
+        "description": "एक मजबूत नया पासवर्ड चुनें। सभी सक्रिय सत्र साइन आउट हो जाएंगे।",
+        "newPasswordLabel": "नया पासवर्ड (न्यूनतम 8 अक्षर)",
+        "confirmPasswordLabel": "नए पासवर्ड की पुष्टि करें",
+        "submitAction": "पासवर्ड अपडेट करें",
+        "submitting": "अपडेट हो रहा है…",
+        "successStatus": "पासवर्ड अपडेट हो गया है। अपने नए पासवर्ड से साइन इन करें।"
+      }
+    },
+    "session": {
+      "checking": "सत्र की जांच हो रही है…",
+      "authenticated": "प्रमाणित",
+      "totpEnabled": "2FA चालू",
+      "totpOff": "2FA बंद",
+      "title": "सुरक्षा और साइन-इन",
+      "signedInAs": "{{email}} के रूप में साइन इन",
+      "accountIdDetails": "खाता पहचानकर्ता"
+    },
+    "reauth": {
+      "title": "सुरक्षा सेटिंग बदलने के लिए पासवर्ड पुष्टि करें",
+      "description": "संवेदनशील बदलावों के लिए हालिया सत्यापन आवश्यक है।",
+      "passwordPlaceholder": "वर्तमान पासवर्ड",
+      "passwordAria": "सत्यापन के लिए वर्तमान पासवर्ड",
+      "confirmAction": "पहचान की पुष्टि करें"
+    },
+    "passkeys": {
+      "title": "पासकी",
+      "description": "Face ID, Touch ID, Windows Hello या सुरक्षा कुंजी से तुरंत साइन इन करें।",
+      "label": "पासकी नाम",
+      "defaultDeviceName": "मुख्य डिवाइस",
+      "defaultName": "Tresorium पासकी",
+      "placeholder": "डिवाइस नाम (जैसे Laptop Touch ID)",
+      "registerAction": "पासकी जोड़ें",
+      "registeredCount": "पंजीकृत पासकी ({{count}})",
+      "empty": "अभी कोई पासकी पंजीकृत नहीं है।",
+      "synced": "सिंक पासकी",
+      "deviceBound": "केवल यह डिवाइस",
+      "removeAction": "हटाएं"
+    },
+    "totp": {
+      "title": "ऑथेंटिकेटर ऐप और रिकवरी कोड",
+      "description": "6-अंकीय सुरक्षा जोड़ें और बैकअप कोड सुरक्षित रखें।",
+      "enablePasswordLabel": "2FA चालू करने के लिए वर्तमान पासवर्ड पुष्टि करें",
+      "enableAction": "2FA चालू करें",
+      "setupKeyTitle": "सेटअप कुंजी",
+      "recoveryCodesSaveTitle": "एकल-उपयोग रिकवरी कोड (सुरक्षित रखें)",
+      "confirmCodeLabel": "ऑथेंटिकेटर ऐप से 6-अंकीय कोड दर्ज करें",
+      "confirmAction": "2FA पुष्टि करें",
+      "activeRecoveryCodes": "सक्रिय रिकवरी कोड",
+      "managePasswordLabel": "2FA बदलाव के लिए वर्तमान पासवर्ड पुष्टि करें",
+      "regenerateAction": "नए कोड बनाएं",
+      "disableAction": "2FA बंद करें"
+    },
+    "sessions": {
+      "title": "सक्रिय डिवाइस और सत्र",
+      "description": "साइन इन किए गए ब्राउज़र देखें और किसी भी डिवाइस को दूर से लॉग आउट करें।",
+      "refreshAria": "सक्रिय सत्र रीफ्रेश करें",
+      "refresh": "रीफ्रेश",
+      "activeCount": "सक्रिय सत्र ({{count}})",
+      "empty": "कोई सक्रिय सत्र नहीं मिला।",
+      "browserFallback": "ब्राउज़र सत्र",
+      "currentDevice": "यह डिवाइस",
+      "ipAndActive": "IP: {{ip}} · सक्रिय {{activeAt}}",
+      "unknownIp": "अज्ञात",
+      "expiresAt": "समाप्ति {{expiresAt}}",
+      "revokeAction": "लॉग आउट",
+      "technicalDetails": "Technical details"
+    },
+    "pat": {
+      "title": "व्यक्तिगत एक्सेस टोकन",
+      "description": "स्क्रिप्ट, बैकअप और एकीकरण के लिए सीमित टोकन।",
+      "createdTitle": "टोकन अभी कॉपी करें — यह केवल एक बार दिखता है",
+      "createdMeta": "{{name}} · समाप्ति {{expiresAt}}",
+      "dismissAria": "टोकन सूचना बंद करें",
+      "nameLabel": "टोकन नाम",
+      "namePlaceholder": "बैकअप स्क्रिप्ट / केवल-पढ़ने सिंक",
+      "expirationLabel": "वैधता",
+      "daysOption": "{{count}} दिन",
+      "createAction": "टोकन बनाएं",
+      "activeCount": "सक्रिय टोकन ({{count}})",
+      "empty": "अभी कोई सक्रिय टोकन नहीं है।",
+      "expiresAndUsed": "समाप्ति {{expiresAt}} · अंतिम उपयोग {{lastUsedAt}}",
+      "revokeAction": "निरस्त करें"
+    },
+    "status": {
+      "accountCreated": "खाता बन गया और व्यक्तिगत कार्यक्षेत्र तैयार है।",
+      "twoFactorRequired": "पासवर्ड स्वीकृत। दो-चरणीय सत्यापन पूरा करें।",
+      "signedIn": "सफलतापूर्वक साइन इन हुआ।",
+      "signedInPasskey": "पासकी से साइन इन हुआ।",
+      "twoFactorVerified": "दो-चरणीय सत्यापन पूर्ण।",
+      "signedInRecovery": "एकल-उपयोग रिकवरी कोड से साइन इन हुआ।",
+      "signedOut": "साइन आउट हो गया।",
+      "reauthSuccess": "पहचान की पुष्टि हो गई।",
+      "passkeyRegistered": "पासकी जुड़ गई।",
+      "passkeyRemoved": "पासकी हटा दी गई।",
+      "totpPendingConfirm": "रिकवरी कोड सहेजें और 6-अंकीय कोड दर्ज करें।",
+      "totpEnabled": "2FA अब सक्रिय है।",
+      "recoveryRegenerated": "नए रिकवरी कोड बनाए गए।",
+      "totpDisabled": "2FA बंद कर दिया गया।",
+      "currentSessionRevoked": "वर्तमान सत्र लॉग आउट किया गया।",
+      "sessionRevoked": "डिवाइस सत्र लॉग आउट किया गया।",
+      "patCreated": "टोकन बन गया। अभी कॉपी करें।",
+      "patRevoked": "टोकन निरस्त किया गया।"
+    },
+    "errors": {
+      "signUpFailed": "खाता नहीं बनाया जा सका।",
+      "invalidCredentials": "अमान्य ईमेल या पासवर्ड।",
+      "signInFailed": "साइन इन विफल।",
+      "passkeyFailed": "पासकी साइन इन विफल।",
+      "invalidTotp": "अमान्य ऑथेंटिकेटर कोड।",
+      "invalidRecovery": "रिकवरी कोड अमान्य या पहले उपयोग किया जा चुका है।",
+      "signOutFailed": "साइन आउट विफल।",
+      "csrfUnavailable": "सुरक्षा टोकन उपलब्ध नहीं। पृष्ठ रीफ्रेश करें।",
+      "reauthFailed": "पासवर्ड सत्यापन विफल।",
+      "passkeyRegisterFailed": "पासकी जोड़ी नहीं जा सकी।",
+      "passkeyDeleteFailed": "पासकी हटाई नहीं जा सकी।",
+      "totpInitFailed": "2FA सेटअप शुरू नहीं हो सका।",
+      "totpMissingUri": "2FA कुंजी उत्पन्न नहीं हो सकी।",
+      "recoveryRegenFailed": "नए कोड नहीं बनाए जा सके।",
+      "totpDisableFailed": "2FA बंद नहीं हो सका।",
+      "sessionRevokeFailed": "सत्र बंद नहीं हो सका।",
+      "patScopeRequired": "कम से कम एक अनुमति चुनें।",
+      "patCreateFailed": "टोकन नहीं बनाया जा सका।",
+      "patRevokeFailed": "टोकन निरस्त नहीं किया जा सका।",
+      "emailNotVerified": "साइन इन करने से पहले अपना ईमेल पता सत्यापित करें।",
+      "registrationCapReached": "पंजीकरण क्षमता वर्तमान में पूर्ण है।",
+      "registrationClosed": "नए खातों का पंजीकरण अभी बंद है।",
+      "turnstileFailed": "सत्यापन जांच विफल रही। पुनः प्रयास करें।",
+      "resendVerificationFailed": "सत्यापन ईमेल दोबारा नहीं भेजा जा सका।",
+      "passwordResetRequestFailed": "पासवर्ड रीसेट ईमेल नहीं भेजा जा सका।",
+      "passwordResetFailed": "पासवर्ड रीसेट नहीं हो सका। लिंक की समय-सीमा समाप्त हो सकती है।",
+      "invalidResetToken": "यह पासवर्ड रीसेट लिंक अमान्य या समाप्त हो चुका है।"
+    },
+    "accountStatus": {
+      "title": "खाता और स्टोरेज स्थिति",
+      "statusActive": "सक्रिय",
+      "statusExpiringSoon": "जल्द समाप्त",
+      "statusExpired": "केवल पढ़ने योग्य",
+      "statusSuspended": "निलंबित",
+      "activeUntil": "{{date}} तक सक्रिय",
+      "expiredOn": "{{date}} को समाप्त",
+      "graceUntil": "{{date}} तक केवल पढ़ने योग्य पहुँच",
+      "exportAlwaysAvailable": "पूर्ण पोर्टेबल ZIP निर्यात किसी भी समय उपलब्ध रहता है।",
+      "exportZipAction": "ZIP निर्यात डाउनलोड करें",
+      "storageLabel": "दस्तावेज़ स्टोरेज",
+      "storageUsage": "{{used}} MB / {{limit}} MB",
+      "bannerExpiringSoon": "आपके खाते की पहुँच {{date}} को समाप्त होगी। पूर्ण ZIP निर्यात हमेशा उपलब्ध है।",
+      "bannerGrace": "केवल-पढ़ने का मोड सक्रिय है। आपका डेटा {{date}} तक पढ़ने और ZIP निर्यात के लिए उपलब्ध रहेगा।",
+      "bannerGraceNoDate": "केवल-पढ़ने का मोड सक्रिय है। आपका डेटा पढ़ने और ZIP निर्यात के लिए उपलब्ध है।",
+      "bannerSuspended": "वर्कस्पेस में बदलाव रोके गए हैं। आप अभी भी रिकॉर्ड देख सकते हैं और पूर्ण ZIP निर्यात डाउनलोड कर सकते हैं।",
+      "bannerManageLink": "खाता स्थिति"
+    },
+    "deleteAccount": {
+      "title": "खाता हटाएं",
+      "description": "अपना खाता, स्वामित्व वाले वर्कस्पेस, निजी डेटा और एन्क्रिप्टेड दस्तावेज़ स्थायी रूप से हटाएं।",
+      "openAction": "खाता हटाएं",
+      "dialogTitle": "अपना खाता स्थायी रूप से हटाएं?",
+      "dialogDescription": "इससे आपके स्वामित्व वाले वर्कस्पेस, निजी रिकॉर्ड और सहेजे गए दस्तावेज़ तुरंत हट जाते हैं। सुरक्षा ऑडिट प्रविष्टियाँ छद्मनामित रहती हैं।",
+      "exportReminder": "अपना खाता हटाने से पहले एक पोर्टेबल ZIP बैकअप डाउनलोड करें।",
+      "exportAction": "ZIP बैकअप डाउनलोड करें",
+      "activeWorkspaceExportNote": "यह ZIP केवल वर्तमान में सक्रिय कार्यक्षेत्र ({{workspace}}) को निर्यात करता है।",
+      "otherWorkspacesNote": "हटाने से पहले अपने अन्य कार्यक्षेत्रों पर स्विच करें और उन्हें अलग से निर्यात करें: {{workspaces}}।",
+      "personalWorkspaceFallback": "व्यक्तिगत कार्यक्षेत्र",
+      "householdWorkspaceFallback": "पारिवारिक कार्यक्षेत्र",
+      "businessWorkspaceFallback": "व्यावसायिक कार्यक्षेत्र",
+      "passwordLabel": "जारी रखने के लिए वर्तमान पासवर्ड की पुष्टि करें",
+      "passwordPlaceholder": "वर्तमान पासवर्ड",
+      "confirmAction": "खाता हटाएं",
+      "deleting": "हटाया जा रहा है…",
+      "errors": {
+        "ownershipTransferRequired": "अपना खाता हटाने से पहले अन्य सक्रिय सदस्यों वाले साझा घरेलू वर्कस्पेस का स्वामित्व हस्तांतरित करें।",
+        "reauthRequired": "खाता हटाने की पुष्टि करने के लिए अपना वर्तमान पासवर्ड दर्ज करें।",
+        "deleteFailed": "आपका खाता नहीं हटाया जा सका।"
+      }
+    },
+    "blikPreferences": {
+      "title": "निपटान अनुस्मारक के लिए BLIK फ़ोन नंबर",
+      "description": "निजी ऋण में मैन्युअल अनुस्मारक लिखते समय वैकल्पिक रूप से शामिल किया जाने वाला फ़ोन नंबर।",
+      "label": "आपका BLIK फ़ोन नंबर (वैकल्पिक)",
+      "placeholder": "+48 501 234 567",
+      "saveAction": "BLIK नंबर सहेजें",
+      "clearAction": "साफ़ करें",
+      "privacyNote": "केवल आपकी निजी उपयोगकर्ता प्राथमिकताओं में सहेजा जाता है — अन्य सदस्यों के साथ साझा नहीं होता, दूसरे पक्ष पर सहेजा नहीं जाता और वित्तीय निर्यात से बाहर रहता है।",
+      "savedNotice": "BLIK फ़ोन नंबर सहेजा गया।",
+      "clearedNotice": "BLIK फ़ोन नंबर हटाया गया।",
+      "cardSecretError": "कार्ड नंबर, CVV और PIN सख्ती से प्रतिबंधित हैं।",
+      "invalidError": "शुरुआत में वैकल्पिक '+' के साथ 9 से 15 अंक दर्ज करें (जैसे +48501234567)।",
+      "saveError": "आपका BLIK फ़ोन नंबर सहेजा नहीं जा सका। कृपया पुनः प्रयास करें।"
+    }
+  },
+  "onboarding": {
+    "badge": "30-सेकंड सेटअप",
+    "title": "अपना Tresorium वर्कस्पेस सेट करें",
+    "subtitle": "अपनी भाषा, क्षेत्र, मॉड्यूल और रूप-रंग चुनें। आप बिना डेटा खोए बाद में सब कुछ बदल सकते हैं।",
+    "languageLabel": "इंटरफ़ेस भाषा",
+    "languageEn": "English",
+    "languagePl": "Polski",
+    "regionSection": "क्षेत्र व मुद्रा",
+    "countryLabel": "देश",
+    "countryPlaceholder": "देश चुनें",
+    "countryPackAvailable": "{{pack}} कंट्री पैक शामिल है",
+    "timezoneLabel": "समय क्षेत्र",
+    "timezonePlaceholder": "समय क्षेत्र चुनें",
+    "currencyLabel": "आधार मुद्रा",
+    "currencyPlaceholder": "मुद्रा चुनें",
+    "presetSection": "वर्कस्पेस स्तर",
+    "presets": {
+      "simple": {
+        "title": "सरल",
+        "description": "बजट और उपलब्ध होने पर आपका स्थानीय कंट्री पैक।"
+      },
+      "standard": {
+        "title": "मानक",
+        "description": "बजट, लक्ष्य, सदस्यताएं, कार्ड, रसीदें और कंट्री पैक।"
+      },
+      "full": {
+        "title": "पूर्ण",
+        "description": "सभी मुख्य वित्त, संपत्ति और पारिवारिक मॉड्यूल (AI वैकल्पिक रहता है)।"
+      },
+      "custom": {
+        "title": "कस्टम चयन",
+        "description": "अभी सक्रिय रखने के लिए सटीक मॉड्यूल चुनें।"
+      }
+    },
+    "customModulesTitle": "सक्रिय मॉड्यूल चुनें",
+    "customModulesHint": "किसी मॉड्यूल को बंद करने से केवल उसके टूल छिपते हैं और डेटा कभी नहीं मिटता।",
+    "workspaceKinds": {
+      "personal": "व्यक्तिगत",
+      "household": "पारिवारिक",
+      "business": "व्यवसाय"
+    },
+    "moduleDependencies": {
+      "requires": "आवश्यकता: {{modules}}",
+      "usedBy": "इनके द्वारा आवश्यक: {{modules}}",
+      "workspaceKindOnly": "केवल {{kind}} वर्कस्पेस",
+      "disableConfirmTitle": "{{module}} और आश्रित मॉड्यूल बंद करें?",
+      "disableConfirmDescription": "{{module}} को बंद करने से ये आश्रित मॉड्यूल भी बंद हो जाएंगे: {{dependents}}। मौजूदा डेटा सुरक्षित रहेगा।",
+      "disableConfirmAction": "सूचीबद्ध सभी बंद करें"
+    },
+    "appearanceSection": "विज़ुअल थीम व लेआउट",
+    "submit": "सेटअप पूरा करें व डैशबोर्ड खोलें",
+    "submitting": "वर्कस्पेस सहेजा जा रहा है…",
+    "errorTitle": "प्राथमिकताएं सहेजी नहीं जा सकीं",
+    "errorFallback": "कृपया अपने चयन की जांच करें और पुनः प्रयास करें।",
+    "stepIndicator": "Step {{current}} of {{total}}",
+    "nextStep": "Next",
+    "prevStep": "Back",
+    "finishQuick": "डिफ़ॉल्ट के साथ पूरा करें",
+    "steps": {
+      "language": "Language",
+      "region": "Country & currency",
+      "goals": "Your goals",
+      "appearance": "Appearance"
+    },
+    "tresoStep1": "Hi! I'm Treso. Pick the language that feels most natural to you.",
+    "tresoStep2": "देश और मुख्य मुद्रा चुनें, फिर समय क्षेत्र की पुष्टि करें।",
+    "tresoStep3": "What do you want to organize first? I'll enable only the tools you need.",
+    "tresoStep4": "Pick the mood of your financial studio — tap any theme to preview it live.",
+    "timezoneAutoSummary": "Auto-detected time zone: {{tz}}",
+    "timezoneChangeToggle": "Change time zone",
+    "goalsSectionTitle": "What would you like to track?",
+    "goalsSectionHint": "Pick any combination of goals or choose a preset below.",
+    "advancedPresetsToggle": "Presets & manual module switches",
+    "lifeGoals": {
+      "everyday": {
+        "title": "Everyday spending & budget",
+        "desc": "Monthly category limits and cashflow pulse."
+      },
+      "savings": {
+        "title": "Cushion & savings goals",
+        "desc": "Build an emergency fund or save for a milestone."
+      },
+      "bills": {
+        "title": "Bills, contracts & receipts",
+        "desc": "Reminders for subscriptions, warranties, and renewals."
+      },
+      "wealth": {
+        "title": "Wealth, investing & retirement",
+        "desc": "Portfolios, bonds, metals, property, and retirement limits."
+      },
+      "household": {
+        "title": "Shared household finances",
+        "desc": "Shared budgets and calm household settlements."
+      },
+      "local": {
+        "title": "Local country pack",
+        "desc": "Official FX rates, local bank parsers, and tax limits."
+      }
+    },
+    "revisitBadge": "वर्कस्पेस सेटिंग्स",
+    "revisitTitle": "वर्कस्पेस सेटअप संपादित करें",
+    "saveSettings": "सेटिंग्स सहेजें",
+    "allLanguagesLabel": "सभी 22 भाषाएँ",
+    "showAllLanguages": "सभी {{count}} भाषाएँ दिखाएँ",
+    "showPopularLanguages": "प्रमुख भाषाएँ दिखाएँ",
+    "timezoneDeviceSummary": "इस डिवाइस से पहचाना गया: {{tz}}",
+    "timezoneCountrySummary": "चुने गए देश के लिए सुझाया गया: {{tz}}",
+    "timezoneSavedSummary": "सहेजा गया समय क्षेत्र: {{tz}}",
+    "timezoneManualSummary": "चयनित समय क्षेत्र: {{tz}}",
+    "countryPackNames": {
+      "PL": "पोलैंड (NBP दरें, PIT-38, IKE/IKZE)"
+    },
+    "previewSampleLabel": "नमूना तिजोरी शेष",
+    "previewLiquidBadge": "नकद और खाते",
+    "previewGoalBadge": "आपातकालीन निधि",
+    "layoutDesktopHint": "साइडबार और शीर्ष नेविगेशन लेआउट टैबलेट और डेस्कटॉप स्क्रीन पर लागू होते हैं।"
+  },
+  "accounts": {
+    "title": "खाते",
+    "subtitle": "चेकिंग, बचत, नकद, क्रेडिट, भुगतान और उप-खातों को सटीक लघु-इकाई बैलेंस के साथ ट्रैक करें।",
+    "addAccount": "नया खाता",
+    "showArchived": "संग्रहीत दिखाएं",
+    "asOfDate": "{{day}} तक",
+    "activeCount": "{{count}} सक्रिय",
+    "summaryTitle": "मुद्रा के अनुसार कुल बैलेंस",
+    "loadingTitle": "खाते लोड हो रहे हैं…",
+    "loadingDescription": "दृश्यमान वर्कस्पेस खाते और सटीक बैलेंस प्राप्त किए जा रहे हैं।",
+    "errorTitle": "खाते लोड नहीं हो सके",
+    "errorDescription": "सर्वर ने आपकी खातों की सूची नहीं भेजी। कृपया पुनः प्रयास करें।",
+    "emptyTitle": "अभी कोई खाता नहीं है",
+    "emptyDescription": "अपना लेजर ट्रैक करना शुरू करने के लिए शुरुआती बैलेंस के साथ पहला चेकिंग, बचत, नकद या भुगतान खाता बनाएं।",
+    "createFirst": "पहला खाता बनाएं",
+    "kinds": {
+      "checking": "चेकिंग",
+      "savings": "बचत",
+      "cash": "नकद",
+      "credit": "क्रेडिट",
+      "payment": "भुगतान",
+      "subaccount": "उप-खाता"
+    },
+    "scopes": {
+      "shared": "साझा",
+      "private": "निजी"
+    },
+    "archivedBadge": "संग्रहीत",
+    "openingInfo": "{{day}} को शुरुआती बैलेंस {{amount}}",
+    "parentInfo": "{{parent}} का उप-खाता",
+    "edit": "संपादित करें",
+    "archive": "संग्रहीत करें",
+    "unarchive": "पुनर्स्थापित करें",
+    "archiveHistoryHint": "संग्रहीत करने से खाता सक्रिय दृश्य से छिप जाता है, जबकि उसका पूरा लेजर इतिहास सुरक्षित रहता है।",
+    "dialog": {
+      "createTitle": "खाता बनाएं",
+      "createDescription": "किसी विशेष तिथि पर खाता प्रकार, मुद्रा, स्कोप और शुरुआती बैलेंस सेट करें।",
+      "editTitle": "खाता संपादित करें",
+      "editDescription": "खाते का विवरण या शुरुआती बैलेंस अपडेट करें। निर्माण के बाद स्कोप स्थिर रहता है।",
+      "nameLabel": "खाते का नाम",
+      "namePlaceholder": "उदा. मुख्य चेकिंग खाता",
+      "kindLabel": "खाता प्रकार",
+      "currencyLabel": "मुद्रा",
+      "scopeLabel": "स्कोप",
+      "scopeImmutableHint": "निर्माण के बाद स्कोप बदला नहीं जा सकता।",
+      "parentLabel": "मूल खाता (वैकल्पिक)",
+      "parentNone": "कोई नहीं (शीर्ष-स्तरीय खाता)",
+      "openingBalanceLabel": "शुरुआती बैलेंस",
+      "openingBalanceHint": "दशमलव बिंदु का उपयोग करें ({{currency}} के लिए {{scale}} दशमलव स्थान)।",
+      "openingDateLabel": "शुरुआती बैलेंस की तिथि",
+      "submitCreate": "खाता बनाएं",
+      "submitEdit": "परिवर्तन सहेजें",
+      "submitting": "सहेजा जा रहा है…",
+      "errors": {
+        "nameRequired": "खाते का नाम दर्ज करें (1–120 अक्षर)।",
+        "invalidAmount": "{{currency}} के लिए मान्य दशमलव राशि दर्ज करें (अधिकतम {{scale}} दशमलव स्थान)।",
+        "overflow": "राशि समर्थित अधिकतम लेजर पूर्णांक सीमा से अधिक है।",
+        "dateRequired": "मान्य शुरुआती बैलेंस तिथि चुनें।",
+        "revisionConflict": "यह खाता कहीं और संपादित किया गया था। रीफ़्रेश करें और पुनः प्रयास करें।",
+        "currencyConflict": "इस खाते पर लेन-देन दर्ज होने के बाद मुद्रा बदली नहीं जा सकती।",
+        "forbidden": "आपकी वर्कस्पेस भूमिका खातों में बदलाव की अनुमति नहीं देती।",
+        "generic": "खाता सहेजा नहीं जा सका। कृपया फ़ील्ड जांचें और पुनः प्रयास करें।"
+      }
+    }
+  },
+  "quickEntry": {
+    "title": "त्वरित प्रविष्टि व लेजर",
+    "subtitle": "सटीक लघु इकाइयों के साथ सेकंडों में खर्च या आय दर्ज करें, श्रेणियों में विभाजित करें, या इतिहास खोए बिना रद्द करें।",
+    "expense": "खर्च",
+    "income": "आय",
+    "amountLabel": "राशि",
+    "amountPlaceholder": "0.00",
+    "accountLabel": "खाता",
+    "dateLabel": "तिथि",
+    "categoryLabel": "श्रेणी",
+    "uncategorized": "अवर्गीकृत",
+    "addCategory": "नई श्रेणी",
+    "newCategoryPlaceholder": "श्रेणी का नाम",
+    "createCategory": "जोड़ें",
+    "payeeLabel": "प्राप्तकर्ता (वैकल्पिक)",
+    "payeePlaceholder": "उदा. बेकरी, किराना स्टोर",
+    "noteLabel": "नोट (वैकल्पिक)",
+    "notePlaceholder": "संक्षिप्त विवरण",
+    "taxDeductibleLabel": "कर कटौती योग्य (%)",
+    "costCenterLabel": "लागत केंद्र",
+    "submit": "प्रविष्टि सहेजें",
+    "submitting": "सहेजा जा रहा है…",
+    "savedToast": "लेन-देन दर्ज किया गया।",
+    "noAccountsTitle": "पहले एक खाता बनाएं",
+    "noAccountsDescription": "लेन-देन दर्ज करना शुरू करने के लिए कम से कम एक सक्रिय खाता जोड़ें।",
+    "goToAccounts": "खाते खोलें",
+    "loadingTitle": "लेजर लोड हो रहा है…",
+    "loadingDescription": "आपके सक्रिय खाते, श्रेणियां और हालिया प्रविष्टियां लोड की जा रही हैं।",
+    "errorTitle": "लेजर लोड नहीं हो सका",
+    "errorDescription": "सर्वर ने आपका लेजर डेटा नहीं भेजा। कृपया पुनः प्रयास करें।",
+    "listTitle": "हालिया लेन-देन",
+    "filteredTitle": "फ़िल्टर किए गए लेन-देन",
+    "activeFiltersLabel": "सक्रिय विश्लेषण फ़िल्टर",
+    "filterRangeBadge": "अवधि: [{{from}}, {{to}})",
+    "filterViewBadge": "दृश्य: {{view}}",
+    "filterCategoryBadge": "श्रेणी: {{category}}",
+    "filterUncategorizedBadge": "केवल अवर्गीकृत",
+    "filterDirectionInflow": "केवल अंतर्वाह (+)",
+    "filterDirectionOutflow": "केवल बहिर्वाह (−)",
+    "clearFilters": "फ़िल्टर साफ़ करें",
+    "showVoided": "अमान्य दिखाएं",
+    "emptyTitle": "अभी कोई लेन-देन नहीं",
+    "emptyDescription": "अपना पहला लेन-देन दर्ज करने के लिए ऊपर दिए गए त्वरित फ़ॉर्म का उपयोग करें।",
+    "loadMore": "और लोड करें",
+    "loadingMore": "लोड हो रहा है…",
+    "splitButton": "विभाजित करें",
+    "tagsButton": "टैग",
+    "voidButton": "अमान्य करें",
+    "voidedBadge": "अमान्य",
+    "splitBadge": "विभाजित ({{count}})",
+    "baseConverted": "आधार: {{amount}}",
+    "changeCategoryLabel": "श्रेणी बदलें",
+    "learnBanner": {
+      "titleCreate": "\"{{match}}\" के लिए स्वचालित नियम बनाएं?",
+      "titleUpdate": "\"{{match}}\" के लिए नियम अपडेट करें?",
+      "categoryArrow": "{{category}} में असाइन करें",
+      "hitsSummary": "{{total}} लेन-देन मेल खाते हैं ({{uncategorized}} अवर्गीकृत)। मौजूदा लेन-देन बदले नहीं जाएंगे।",
+      "saveButton": "नियम सहेजें",
+      "updateButton": "नियम अपडेट करें",
+      "saving": "नियम सहेजा जा रहा है…",
+      "savedToast": "भविष्य के लेन-देन के लिए नियम सहेजा गया।",
+      "updatedToast": "भविष्य के लेन-देन के लिए मौजूदा नियम अपडेट किया गया।",
+      "unchangedToast": "नियम पहले से सक्रिय है।",
+      "dismiss": "ख़ारिज करें"
+    },
+    "tagsDialog": {
+      "title": "लेन-देन टैग",
+      "description": "इस लेन-देन के स्कोप में टैग जोड़ें या हटाएं।",
+      "empty": "इस स्कोप में अभी कोई टैग नहीं है। श्रेणियां व नियम में टैग बनाएं।",
+      "submit": "टैग सहेजें",
+      "submitting": "सहेजा जा रहा है…"
+    },
+    "splitDialog": {
+      "title": "लेन-देन विभाजित करें",
+      "description": "श्रेणियों में सटीक कुल राशि आवंटित करें। बची हुई शेष लघु इकाइयां सबसे बड़े शेष के आधार पर बांटी जाती हैं।",
+      "totalLabel": "लक्ष्य",
+      "allocatedLabel": "आवंटित",
+      "remainingLabel": "शेष",
+      "balanced": "संतुलित",
+      "categoryLabel": "श्रेणी",
+      "toggleSign": "चिह्न बदलें",
+      "amountLabel": "राशि",
+      "noteLabel": "नोट",
+      "notePlaceholder": "वैकल्पिक नोट",
+      "addRow": "पंक्ति जोड़ें",
+      "removeRow": "पंक्ति हटाएं",
+      "submit": "विभाजन सहेजें",
+      "submitting": "सहेजा जा रहा है…",
+      "privacyHiddenNotice": "गोपनीयता मोड सक्रिय है — लेन-देन का मूल्य उजागर न हो इसलिए विभाजित राशियाँ छिपी हुई हैं।",
+      "revealToEdit": "विभाजन संपादित करने के लिए राशियाँ दिखाएँ"
+    },
+    "errors": {
+      "accountRequired": "एक सक्रिय खाता चुनें।",
+      "amountRequired": "{{currency}} के लिए मान्य गैर-शून्य राशि दर्ज करें (अधिकतम {{scale}} दशमलव)।",
+      "dateRequired": "मान्य बुकिंग तिथि चुनें।",
+      "categoryNameRequired": "श्रेणी का नाम दर्ज करें (1–80 अक्षर)।",
+      "splitPartsInvalid": "प्रत्येक विभाजन पंक्ति में एक श्रेणी और मान्य दशमलव राशि आवश्यक है।",
+      "splitSumMismatch": "विभाजन पंक्तियों का योग लेन-देन की कुल राशि के बिल्कुल बराबर होना चाहिए।",
+      "revisionConflict": "यह लेन-देन कहीं और बदला गया था। रीफ़्रेश करें और पुनः प्रयास करें।",
+      "voidedConflict": "अमान्य किए गए लेन-देन में बदलाव नहीं किया जा सकता।",
+      "missingFx": "इस तिथि के लिए अभी कोई आधिकारिक FX दर उपलब्ध नहीं है।",
+      "overflow": "राशि समर्थित अधिकतम लेजर पूर्णांक सीमा से अधिक है।",
+      "forbidden": "आपकी वर्कस्पेस भूमिका लेन-देन दर्ज या संपादित करने की अनुमति नहीं देती।",
+      "generic": "लेन-देन सहेजा नहीं जा सका। कृपया पुनः प्रयास करें।",
+      "transferTargetRequired": "उसी दायरे में एक अलग गंतव्य खाता चुनें।"
+    },
+    "transfer": "ट्रांसफ़र",
+    "transferFromAccount": "किस खाते से",
+    "transferToAccount": "किस खाते में",
+    "transferNoTargetAccount": "आंतरिक ट्रांसफ़र दर्ज करने के लिए इस दायरे में दूसरा सक्रिय खाता जोड़ें।",
+    "transferTargetAmountLabel": "प्राप्त राशि ({{currency}})",
+    "transferDefaultTitle": "आंतरिक ट्रांसफ़र",
+    "saveExpense": "खर्च सहेजें",
+    "saveIncome": "आय सहेजें",
+    "saveTransfer": "ट्रांसफ़र सहेजें",
+    "addAccountAndReturn": "खाता जोड़ें और प्रविष्टि शुरू करें",
+    "filterQueryBadge": "खोज: \"{{query}}\"",
+    "filterAccountBadge": "खाता: {{account}}"
+  },
+  "dashboard": {
+    "greeting": "वर्कस्पेस सारांश",
+    "loadingTitle": "वर्कस्पेस लोड हो रहा है…",
+    "loadingDescription": "आपकी प्राथमिकताएं, थीम और सक्रिय मॉड्यूल लोड किए जा रहे हैं।",
+    "errorTitle": "वर्कस्पेस प्राथमिकताएं लोड नहीं हो सकीं",
+    "errorDescription": "सर्वर ने आपकी वर्कस्पेस सेटिंग्स नहीं भेजीं। रीफ़्रेश करने का प्रयास करें।"
+  },
+  "cashflow": {
+    "loadingTitle": "नकदी प्रवाह विश्लेषण लोड हो रहा है…",
+    "loadingDescription": "सटीक लघु-इकाई प्रवाह, श्रेणी पदानुक्रम और बैलेंस की गणना की जा रही है।"
+  },
+  "import": {
+    "loadingTitle": "आयात विज़ार्ड लोड हो रहा है…",
+    "loadingDescription": "आपके सक्रिय खाते, सहेजे गए मैपिंग टेम्पलेट और बैंक पार्सर लोड किए जा रहे हैं।"
+  },
+  "banks": {
+    "loadingTitle": "बैंक कनेक्शन लोड हो रहे हैं…",
+    "loadingDescription": "दृश्यमान बैंक कनेक्शन और Enable Banking कॉन्फ़िगरेशन स्थिति पढ़ी जा रही है।"
+  },
+  "rules": {
+    "loadingTitle": "श्रेणियां व नियम लोड हो रहे हैं…",
+    "loadingDescription": "आपके वर्कस्पेस की श्रेणियां, टैग और वर्गीकरण नियम लोड किए जा रहे हैं।"
+  },
+  "export": {
+    "loadingTitle": "निर्यात टूल लोड हो रहे हैं…",
+    "loadingDescription": "संग्रह निर्यात नियंत्रण और OpenAPI 3.0.3 मेटाडेटा तैयार किया जा रहा है।"
+  },
+  "budgets": {
+    "loadingTitle": "बजट लोड हो रहे हैं…",
+    "loadingDescription": "श्रेणी खर्च, रोलओवर कैरीओवर और सक्रिय थ्रेशोल्ड अलर्ट की गणना की जा रही है।",
+    "disabledTitle": "बजट मॉड्यूल बंद है",
+    "disabledDescription": "खर्च लिफ़ाफ़े देखने और प्रबंधित करने के लिए वर्कस्पेस सेटअप में बजट मॉड्यूल सक्षम करें। बंद करने पर ऐतिहासिक बजट डेटा कभी नहीं मिटता।",
+    "enableModuleAction": "वर्कस्पेस सेटअप खोलें"
+  },
+  "goals": {
+    "loadingTitle": "लक्ष्य लोड हो रहे हैं…",
+    "loadingDescription": "आधार मुद्रा में प्रगति, आवश्यक मासिक बचत और 3-माह की गति से अनुमानित समय की गणना की जा रही है।"
+  },
+  "subscriptions": {
+    "loadingTitle": "सदस्यताएं लोड हो रही हैं…",
+    "loadingDescription": "आपके सक्रिय स्कोप में सदस्यताएं, प्रस्ताव और अलर्ट लोड किए जा रहे हैं।"
+  },
+  "methods": {
+    "loadingTitle": "भुगतान माध्यम लोड हो रहे हैं…",
+    "loadingDescription": "आपके सक्रिय स्कोप में दृश्यमान कार्ड और भुगतान माध्यम लोड किए जा रहे हैं।"
+  },
+  "forecast": {
+    "loadingTitle": "पूर्वानुमान लोड हो रहा है…",
+    "loadingDescription": "बैलेंस प्रक्षेपवक्र और परिवर्तनीय खर्च आधाररेखा की गणना की जा रही है।"
+  },
+  "capture": {
+    "loadingTitle": "रसीद कैप्चर लोड हो रहा है…",
+    "loadingDescription": "कैमरा कैप्चर और अपलोड-पूर्व अस्थायी रिडैक्शन टूल तैयार किए जा रहे हैं।"
+  },
+  "receipt": {
+    "loadingTitle": "दस्तावेज़ विवरण लोड हो रहा है…",
+    "loadingDescription": "मेटाडेटा, रैंक किए गए लेन-देन सुझाव, लिंक और रसीद लाइन आइटम लोड किए जा रहे हैं।"
+  },
+  "archive": {
+    "loadingTitle": "दस्तावेज़ संग्रह लोड हो रहा है…",
+    "loadingDescription": "दृश्यमान दस्तावेज़, पूर्ण-पाठ मिलान और वारंटी रिमाइंडर खोजे जा रहे हैं।"
+  },
+  "household": {
+    "loadingTitle": "वर्कस्पेस व सदस्य लोड हो रहे हैं…",
+    "loadingDescription": "आपके सक्रिय वर्कस्पेस, पारिवारिक सदस्य और लंबित आमंत्रण लोड किए जा रहे हैं।"
+  },
+  "settlements": {
+    "loadingTitle": "साझा निपटान लोड हो रहे हैं…",
+    "loadingDescription": "इस वर्कस्पेस के एन्क्रिप्टेड पारिवारिक निपटान स्नैपशॉट खोले जा रहे हैं।"
+  },
+  "aiSettings": {
+    "loadingTitle": "AI सेटिंग्स लोड हो रही हैं…",
+    "loadingDescription": "आपकी निजी ऑप्ट-इन सहमति स्थिति और प्रदाता स्थिति लोड की जा रही है।"
+  },
+  "suggestions": {
+    "loadingTitle": "AI ड्राफ्ट लोड हो रहे हैं…",
+    "loadingDescription": "लंबित सुझाव, सहमति स्थिति और दृश्यमान श्रेणियां लोड की जा रही हैं।"
+  },
+  "assistant": {
+    "loadingTitle": "AI सहायक लोड हो रहा है…",
+    "loadingDescription": "पारदर्शी Agent Skills, लंबित प्रस्ताव और केवल-पठनीय MCP विवरण तैयार किए जा रहे हैं।"
+  },
+  "portfolio": {
+    "loadingTitle": "पोर्टफोलियो लोड हो रहे हैं",
+    "loadingDescription": "ब्रोकरेज खाते, खुली पोजीशन और ट्रेड लेजर पढ़े जा रहे हैं..."
+  },
+  "crypto": {
+    "loadingTitle": "क्रिप्टो होल्डिंग्स लोड हो रही हैं…",
+    "loadingDescription": "केवल-देखने योग्य पते, मैन्युअल पोजीशन और स्पॉट मूल्यांकन लोड किए जा रहे हैं।"
+  },
+  "metals": {
+    "loadingTitle": "कीमती धातुएं लोड हो रही हैं",
+    "loadingDescription": "सटीक भार मूल्यांकन और बाज़ार चार्ट तैयार किया जा रहा है।"
+  },
+  "property": {
+    "loadingTitle": "संपत्तियां व ऋण लोड हो रहे हैं…",
+    "loadingDescription": "सटीक ऋण बैलेंस और भुगतान सिमुलेशन की गणना की जा रही है।"
+  },
+  "netWorth": {
+    "loadingTitle": "शुद्ध संपत्ति इतिहास लोड हो रहा है",
+    "loadingDescription": "प्रकाशित दैनिक मूल्यांकन पंक्तियां लोड की जा रही हैं।"
+  },
+  "retirement": {
+    "loadingTitle": "रिटायरमेंट सीमाएं लोड हो रही हैं",
+    "loadingDescription": "रैपर सीमाओं और योगदानों का मूल्यांकन किया जा रहा है।"
+  },
+  "bonds": {
+    "loadingTitle": "बॉन्ड लोड हो रहे हैं",
+    "loadingDescription": "धारित श्रृंखलाओं और मैक्रो फिक्सिंग का मूल्यांकन किया जा रहा है।"
+  },
+  "taxReport": {
+    "loadingTitle": "PIT-38 की गणना हो रही है",
+    "loadingDesc": "सामान्य FIFO मिलान, विदेशी लाभांश और अपवादों को समेकित किया जा रहा है।"
+  },
+  "techNote": {
+    "legalSource": "कानूनी आधार और विवरण",
+    "securityDetails": "सुरक्षा तकनीकी विवरण",
+    "details": "तकनीकी विवरण"
+  },
+  "pickers": {
+    "transactionSearchPlaceholder": "लेनदेन खोजें…",
+    "transactionUntitled": "लेनदेन",
+    "transactionSelected": "चयनित लेनदेन",
+    "clearSelection": "चयन हटाएं",
+    "noTransactionsFound": "कोई मेल खाता लेनदेन नहीं मिला",
+    "splitSelectLabel": "विभाजन चुनें (वैकल्पिक)",
+    "splitSelectTransactionFirst": "पहले लेनदेन चुनें",
+    "splitNoneAvailable": "पूरा लेनदेन (कोई विभाजन नहीं)",
+    "splitWholeTransaction": "पूरा लेनदेन (वैकल्पिक विभाजन)",
+    "splitCategoryFallback": "विभाजन",
+    "memberSearchPlaceholder": "परिवार का सदस्य चुनें…",
+    "householdMember": "परिवार का सदस्य",
+    "noMembersFound": "कोई मेल खाता सदस्य नहीं मिला",
+    "selectedCategory": "चयनित श्रेणी",
+    "unknownAccount": "खाता",
+    "untitledDocument": "दस्तावेज़",
+    "untitledAsset": "संपत्ति",
+    "untitledSubscription": "सदस्यता",
+    "unknownParty": "ऋण"
+  },
+  "issues": {
+    "actions": {
+      "addSalary": "वेतन जोड़ें",
+      "openSetup": "सेटअप खोलें",
+      "signIn": "साइन इन करें"
+    },
+    "missingPayroll": {
+      "title": "PPK गणना के लिए सकल वेतन आवश्यक है",
+      "explanation": "यदि आप PPK उपयोग करते हैं तो मासिक सकल वेतन जोड़ें, या PPK छुपाएं।"
+    },
+    "missingLimit": {
+      "title": "वार्षिक सीमा अभी घोषित नहीं हुई है",
+      "explanation": "इस वर्ष के लिए आधिकारिक सीमाएं अभी प्रकाशित नहीं हुई हैं।"
+    },
+    "limitExceeded": {
+      "title": "वार्षिक योगदान सीमा पार हो गई",
+      "explanation": "दर्ज योगदान कानूनी वार्षिक सीमा से अधिक हैं।"
+    },
+    "moduleDisabled": {
+      "title": "यह अनुभाग बंद है",
+      "explanation": "डेटा खोए बिना आप इसे सेटअप में कभी भी चालू कर सकते हैं।"
+    },
+    "conflict": {
+      "title": "अन्य दृश्य में डेटा बदल गया है",
+      "explanation": "सहेजने से पहले रीफ्रेश करें और नवीनतम मान जांचें।"
+    },
+    "inconsistent": {
+      "title": "प्रविष्टियों की जांच आवश्यक है",
+      "explanation": "दो जुड़ी हुई प्रविष्टियां अभी मेल नहीं खातीं।"
+    },
+    "forbidden": {
+      "title": "आपकी भूमिका के लिए अनुमति नहीं है",
+      "explanation": "आपकी वर्तमान भूमिका केवल देखने की अनुमति देती है।"
+    },
+    "unauthorized": {
+      "title": "सत्र समाप्त हो गया",
+      "explanation": "जारी रखने के लिए कृपया फिर से साइन इन करें।"
+    },
+    "notFound": {
+      "title": "आइटम नहीं मिला",
+      "explanation": "यह रिकॉर्ड हटाया गया हो सकता है या किसी अन्य दायरे में है।"
+    },
+    "networkError": {
+      "title": "कनेक्शन समस्या",
+      "explanation": "सर्वर से संपर्क नहीं हो सका। अपना कनेक्शन जांचें।"
+    },
+    "validationError": {
+      "title": "दर्ज विवरण जांचें",
+      "explanation": "एक या अधिक फ़ील्ड अधूरे या अमान्य हैं।"
+    },
+    "rateLimited": {
+      "title": "बहुत अधिक अनुरोध",
+      "explanation": "पुनः प्रयास से पहले कुछ क्षण प्रतीक्षा करें।"
+    },
+    "aiConsentRequired": {
+      "title": "AI पहुंच बंद है",
+      "explanation": "उपयोग करने के लिए पहले AI सेटिंग्स में इसे सक्षम करें।"
+    },
+    "aiKeyRotationRequired": {
+      "title": "नए प्रदाता के लिए नई API कुंजी आवश्यक है",
+      "explanation": "AI प्रदाता बदलते समय नई API कुंजी दर्ज करें।"
+    },
+    "aiCapabilityUnsupported": {
+      "title": "इस AI प्रोफ़ाइल द्वारा समर्थित नहीं",
+      "explanation": "यह प्रदाता सीधी PDF निष्कर्षण का समर्थन नहीं करता। CSV/XLSX उपयोग करें।"
+    },
+    "generic": {
+      "title": "आपका ध्यान आवश्यक है",
+      "explanation": "यह डेटा अभी लोड नहीं हो सका। थोड़ी देर में पुनः प्रयास करें।"
+    }
+  },
+  "wealthHub": {
+    "heroLabel": "आपकी संपत्ति का अवलोकन",
+    "heroDescription": "सभी खाते, निवेश, बॉन्ड, रिटायरमेंट सीमाएँ और भौतिक संपत्तियाँ एक शांत दृश्य में।",
+    "noBalancesYet": "कुल संपत्ति देखने के लिए अपना पहला खाता जोड़ें।",
+    "manageAccounts": "खाते प्रबंधित करें",
+    "enableInvestmentsTitle": "निवेश, बॉन्ड और रिटायरमेंट ट्रैक करें",
+    "enableInvestmentsDescription": "पोर्टफोलियो, बॉन्ड, क्रिप्टो, धातु और संपत्ति ट्रैक करने के लिए निवेश मॉड्यूल चालू करें।",
+    "enableInvestmentsAction": "निवेश मॉड्यूल चालू करें",
+    "tiles": {
+      "accountsDesc": "{{count}} सक्रिय खाते।",
+      "netWorthDesc": "दैनिक समेकित इतिहास और संरचना।",
+      "investmentsDesc": "पोर्टफोलियो, लॉट और लाभांश।",
+      "bondsDesc": "सरकारी बॉन्ड और ब्याज।",
+      "retirementDesc": "वार्षिक सीमाएँ और योगदान।",
+      "cryptoDesc": "वॉच वॉलेट और मैन्युअल स्थिति।",
+      "metalsDesc": "भौतिक सोना और चांदी।",
+      "propertyDesc": "संपत्ति, वाहन और ऋण।",
+      "taxDesc": "वार्षिक कर सारांश।",
+      "valuationsDesc": "शेयर, ETF, क्रिप्टो और धातुओं की कीमतें एक साथ अपडेट करें।"
+    },
+    "updateValuations": "मूल्यांकन अपडेट करें",
+    "dataConnections": "कनेक्शन और डेटा",
+    "heroCashOnlyLabel": "केवल नकद शेष ({{currency}})",
+    "statusComplete": "{{day}} तक पूर्ण मूल्यांकन",
+    "statusPartial": "आंशिक मूल्यांकन ({{day}}) — {{count}} मूल्य या विनिमय दरें अनुपलब्ध",
+    "statusCashOnlyNoSnapshot": "केवल {{currency}} नकद — अभी तक निवल संपत्ति स्नैपशॉट नहीं",
+    "statusCashOnlyModuleOff": "केवल {{currency}} नकद — पूर्ण मूल्यांकन के लिए निवेश और निवल संपत्ति मॉड्यूल सक्षम करें",
+    "statusNetWorthError": "निवल संपत्ति मूल्यांकन अनुपलब्ध — केवल {{currency}} नकद दिखाया जा रहा है",
+    "statusForeignExcluded": "{{count}} विदेशी मुद्रा खाते इस नकद योग में शामिल नहीं हैं",
+    "tileNoValuation": "कोई मूल्यांकन नहीं",
+    "tilePartialBadge": "आंशिक मूल्यांकन",
+    "day0Title": "आप कहाँ से शुरुआत करना चाहेंगे?",
+    "day0Subtitle": "अपना पहला खाता, निवेश या संपत्ति जोड़ें — बाकी विवरण अपने आप भर जाएंगे।",
+    "showAllTools": "सभी संपत्ति उपकरण दिखाएँ ({{count}})",
+    "hideAllTools": "अतिरिक्त उपकरण छिपाएँ",
+    "toolsHeading": "संपत्ति और परिसंपत्ति मॉड्यूल"
+  },
+  "cmdk": {
+    "button": "खोजें",
+    "title": "कमांड पैलेट",
+    "description": "किसी भी स्क्रीन पर जाएँ, त्वरित कार्रवाई करें या Treso से पूछें।",
+    "placeholder": "स्क्रीन, क्रियाएँ, खाते या लेन-देन खोजें…",
+    "empty": "कोई परिणाम नहीं मिला।",
+    "footerHints": "↑↓ चुनें · ↵ खोलें · Esc बंद करें",
+    "askTreso": "Treso से मदद लें",
+    "askTresoWithQuery": "Treso से पूछें: {{query}}",
+    "groups": {
+      "actions": "त्वरित क्रियाएँ",
+      "destinations": "यहाँ जाएँ",
+      "transactions": "लेन-देन"
+    },
+    "actions": {
+      "addExpense": "खर्च जोड़ें",
+      "addIncome": "आय जोड़ें",
+      "importStatement": "बैंक स्टेटमेंट आयात करें",
+      "scanReceipt": "रसीद स्कैन करें",
+      "toggleThemeMode": "लाइट / डार्क मोड बदलें",
+      "toggleNavMode": "सरल / पूर्ण मोड बदलें",
+      "togglePrivacy": "राशियाँ छिपाएँ",
+      "showAmounts": "राशियाँ दिखाएँ"
+    },
+    "txSearching": "लेनदेन खोजे जा रहे हैं…",
+    "txSearchError": "अभी लेनदेन नहीं खोजे जा सके। कृपया कनेक्शन जांचें।",
+    "txSearchEmpty": "\"{{query}}\" से मेल खाने वाला कोई लेनदेन नहीं मिला।"
+  },
+  "mobileDock": {
+    "quickAdd": "जोड़ें",
+    "sheetTitle": "वॉल्ट में जोड़ें",
+    "sheetDescription": "लेन-देन दर्ज करें, रसीद स्कैन करें या स्टेटमेंट आयात करें।",
+    "expense": "खर्च",
+    "income": "आय",
+    "receipt": "रसीद",
+    "import": "आयात",
+    "transfer": "स्वयं ट्रांसफ़र"
+  },
+  "treso": {
+    "drawerTitle": "Treso",
+    "modeABadge": "स्थानीय मोड (बिना AI)",
+    "modeASubtitle": "Local contextual guide — zero external data sent",
+    "privacyActiveSubtitle": "Privacy Mode — amounts hidden",
+    "openLabel": "Open Treso guide",
+    "openHint": "Guide · ⌘J",
+    "mutedRestore": "Show Treso",
+    "searchPlaceholder": "Search tips (e.g. PPK, CSV, shortcuts)…",
+    "privacyHide": "राशि छिपाएँ",
+    "privacyShow": "राशि दिखाएँ",
+    "privacyToggle": "Toggle amount privacy mask",
+    "dismissTip": "Dismiss tip",
+    "restoreTips": "Restore tips",
+    "noTipsTitle": "No matching tips",
+    "noTipsDescription": "Try another keyword or restore dismissed tips.",
+    "upgradeTitle": "Want to chat with Treso about your numbers?",
+    "upgradeDescription": "Right now I run 100% locally. You can optionally connect your own key (Claude, ChatGPT, Gemini, OpenRouter) or local Ollama with explicit per-purpose consent.",
+    "upgradeCta": "Configure optional AI",
+    "zeroAiFooter": "स्थानीय मोड (बिना AI)",
+    "muteCta": "Treso म्यूट करें",
+    "unmuteCta": "Unmute Treso",
+    "snapHalf": "Half height",
+    "snapFull": "Full height",
+    "privacyAmountHidden": "राशि छिपाई गई",
+    "openHintShortcut": "गाइड · {{shortcut}}",
+    "footerHint": "हर बदलाव केवल आपकी पुष्टि के बाद सहेजा जाता है",
+    "pendingReviewBadge": "समीक्षा के लिए ({{count}})",
+    "pendingReviewTitle": "आपकी स्वीकृति के लिए प्रतीक्षारत आइटम",
+    "pendingProposalsLabel": "क्रियाएं और नियम (Treso)",
+    "pendingProposalsHint": "लेन-देन, बजट, लक्ष्य और नियम",
+    "pendingDraftsLabel": "दस्तावेज़ और AI सुझाव",
+    "pendingDraftsHint": "रसीद OCR, श्रेणियां और PDF पूर्वावलोकन",
+    "searchPlaceholderGlobal": "सुझाव खोजें (जैसे CSV, बजट, शॉर्टकट)…",
+    "footerHintMobile": "केवल पुष्टि के बाद सहेजा जाता है",
+    "pendingReviewSplitBoth": "क्रियाएँ ({{ops}}) · दस्तावेज़ व सुझाव ({{drafts}})",
+    "pendingReviewSplitOps": "क्रियाएँ ({{count}})",
+    "pendingReviewSplitDrafts": "दस्तावेज़ व सुझाव ({{count}})"
+  },
+  "confirm": {
+    "deleting": "हटाया जा रहा है…",
+    "archiving": "संग्रहीत किया जा रहा है…",
+    "revoking": "रद्द किया जा रहा है…",
+    "processing": "प्रक्रिया जारी है…",
+    "budgetDeleteTitle": "बजट \"{{name}}\" हटाएं?",
+    "budgetDeleteDesc": "यह बजट और इसके अलर्ट को स्थायी रूप से हटा देता है। आपके लेनदेन सुरक्षित रहेंगे।",
+    "budgetArchiveInstead": "इसके बजाय संग्रहीत करें",
+    "ruleDeleteTitle": "वर्गीकरण नियम हटाएं?",
+    "ruleDeleteDesc": "भविष्य के लेनदेन अब \"{{name}}\" से स्वतः वर्गीकृत नहीं होंगे।",
+    "ruleDisableInstead": "इसके बजाय अक्षम करें",
+    "tagDeleteTitle": "टैग \"{{name}}\" हटाएं?",
+    "tagDeleteDesc": "टैग हट जाएगा और लेनदेन से अलग हो जाएगा; लेनदेन सुरक्षित रहेंगे।",
+    "txVoidTitle": "क्या यह लेनदेन अमान्य करें?",
+    "txVoidDesc": "{{label}} ({{amount}}) शेष और रिपोर्ट से बाहर रहेगा, पर ऑडिट इतिहास में दिखाई देगा।",
+    "txVoidAction": "लेनदेन अमान्य करें",
+    "accountArchiveTitle": "खाता \"{{name}}\" संग्रहीत करें?",
+    "accountArchiveDesc": "संग्रहीत खाते सक्रिय योग से छिप जाते हैं। पूरा इतिहास सुरक्षित रहता है और कभी भी बहाल किया जा सकता है।",
+    "accountArchiveAction": "खाता संग्रहीत करें",
+    "inboxRejectTitle": "आने वाला आइटम अस्वीकार करें?",
+    "inboxRejectDesc": "\"{{label}}\" अस्वीकृत के रूप में चिह्नित होगा और खाते में दर्ज नहीं होगा।",
+    "inboxRejectAction": "अस्वीकार करें",
+    "projectPartDetachTitle": "प्रोजेक्ट से लेनदेन अलग करें?",
+    "projectPartDetachDesc": "\"{{label}}\" इस प्रोजेक्ट से हट जाएगा, मूल लेनदेन सुरक्षित रहेगा।",
+    "projectPartDeleteTitle": "योजनाबद्ध प्रोजेक्ट आइटम हटाएं?",
+    "projectPartDeleteDesc": "\"{{label}}\" योजनाबद्ध लागत से स्थायी रूप से हट जाएगा।",
+    "projectPartDetachAction": "प्रोजेक्ट से अलग करें",
+    "retirementDeleteTitle": "सेवानिवृत्ति योगदान हटाएं?",
+    "retirementDeleteDesc": "{{day}} का {{amount}} योगदान हटाएं? वार्षिक सीमा तुरंत पुनः गणना होगी।",
+    "retirementDeleteAria": "{{day}} का योगदान हटाएं",
+    "energyDeleteTitle": "ईंधन / चार्जिंग प्रविष्टि हटाएं?",
+    "energyDeleteDesc": "{{day}} की प्रविष्टि ({{amount}}) हटाएं? खपत आँकड़े पुनः गणना होंगे।",
+    "energyDeleteAria": "{{day}} की ऊर्जा प्रविष्टि हटाएं",
+    "securitySessionRevokeTitle": "इस डिवाइस से साइन आउट करें?",
+    "securitySessionRevokeDesc": "दूरस्थ सत्र ({{device}}) तुरंत साइन आउट हो जाएगा।",
+    "securityCurrentSessionRevokeTitle": "इस वर्तमान डिवाइस से साइन आउट करें?",
+    "securityCurrentSessionRevokeDesc": "आप इस ब्राउज़र का सक्रिय सत्र समाप्त कर रहे हैं और लॉगिन स्क्रीन पर लौटेंगे।",
+    "securityPatRevokeTitle": "एक्सेस टोकन \"{{name}}\" रद्द करें?",
+    "securityPatRevokeDesc": "इस टोकन का उपयोग करने वाली स्क्रिप्ट और MCP एकीकरण तुरंत पहुँच खो देंगे।",
+    "securityInboxPatRevokeTitle": "इनबॉक्स टोकन \"{{name}}\" रद्द करें?",
+    "securityInboxPatRevokeDesc": "इस टोकन से फॉरवर्डिंग बंद हो जाएगी।",
+    "securityPasskeyRemoveTitle": "पासकी \"{{name}}\" हटाएं?",
+    "securityPasskeyRemoveDesc": "दोबारा पंजीकरण के बिना आप इस पासकी से साइन इन नहीं कर पाएंगे।",
+    "securityTotpDisableTitle": "दो-चरणीय सत्यापन (2FA) बंद करें?",
+    "securityTotpDisableDesc": "आपका खाता 6-अंकीय कोड के बिना केवल पासवर्ड या पासकी पर निर्भर रहेगा।",
+    "methodArchiveTitle": "भुगतान विधि \"{{name}}\" संग्रहीत करें?",
+    "methodArchiveDesc": "कार्ड समाप्ति अनुस्मारक बंद हो जाएंगे। पुराने लेनदेन सुरक्षित रहेंगे।",
+    "methodArchiveLinkedWarning": "{{count}} सक्रिय सब्सक्रिप्शन इस विधि से जुड़े हैं — उनमें भुगतान विधि अपडेट करें।",
+    "methodArchiveViewSubs": "सब्सक्रिप्शन देखें",
+    "methodArchiveAction": "विधि संग्रहीत करें",
+    "contractNoticeTitle": "रद्दीकरण नोटिस भेजा गया चिह्नित करें?",
+    "contractNoticeDesc": "\"{{name}}\" के लिए नोटिस भेजने की वास्तविक तिथि सत्यापित करें।",
+    "contractNoticeDateLabel": "नोटिस भेजने की तिथि",
+    "contractNoticeAction": "तिथि सहेजें",
+    "contractCancelConfirmTitle": "अनुबंध रद्दीकरण की पुष्टि करें?",
+    "contractCancelConfirmDesc": "\"{{name}}\" के लिए पुष्टि तिथि जांचें।",
+    "contractCancelConfirmDateLabel": "रद्दीकरण पुष्टि तिथि",
+    "contractCancelConfirmAction": "रद्दीकरण की पुष्टि करें"
+  }
+}

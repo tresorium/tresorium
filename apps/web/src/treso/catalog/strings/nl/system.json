@@ -1,0 +1,255 @@
+{
+  "export-backup-guide": {
+    "title": "Draagbare volledige kluisback-up op elk moment",
+    "body": "Exporteer je volledige grootboek, documenten en OpenAPI-schema lokaal zonder leveranciersbinding. Bewaar een offline kopie naast je herstelpakket.",
+    "actionLabel": "Gids back-up & herstellen",
+    "keywords": [
+      "exporteren",
+      "back-up",
+      "archief",
+      "openapi",
+      "zip",
+      "kopie"
+    ]
+  },
+  "connections-test-failed-help": {
+    "title": "Verbindingstest mislukt — controleer plan en sleutel",
+    "body": "De meeste fouten ontstaan door een verkeerd gekozen plan (bijv. CoinGecko Demo vs. Pro) of onbedoelde spaties in de sleutel. Open de installatiegids op de kaart van de aanbieder.",
+    "actionLabel": "Gids Enable Banking",
+    "keywords": [
+      "fout",
+      "test",
+      "koppeling",
+      "api",
+      "sleutel",
+      "coingecko",
+      "twelvedata"
+    ]
+  },
+  "security-passkeys-2fa": {
+    "title": "Passkeys, 2FA, sessies & PAT's met minimale rechten",
+    "body": "Voeg een Passkey of TOTP 2FA-authenticator toe, controleer actieve sessies en beperk Personal Access Tokens strikt tot de functie die ze nodig heeft.",
+    "actionLabel": "Gids aliassen & Inbox",
+    "keywords": [
+      "beveiliging",
+      "passkey",
+      "2fa",
+      "totp",
+      "sessies",
+      "pat",
+      "token",
+      "aliassen"
+    ]
+  },
+  "security-2fa-off-help": {
+    "title": "Schakel 2FA (TOTP) in of registreer een Passkey",
+    "body": "Je account vertrouwt momenteel alleen op een wachtwoord. Een tweede factor of Passkey versterkt de bescherming van je financiële kluis aanzienlijk.",
+    "keywords": [
+      "2fa",
+      "totp",
+      "passkey",
+      "wachtwoord",
+      "beveiliging"
+    ]
+  },
+  "emergency-age-bundle": {
+    "title": "Offline versleuteld .zip.age-herstelpakket voor naasten",
+    "body": "Maak een overzicht van rekeningen, polissen en contactpersonen versleuteld voor de publieke age-sleutel van je ontvanger — volledig offline te ontsleutelen zonder serverafhankelijkheid.",
+    "actionLabel": "Stappenplan age-herstel",
+    "keywords": [
+      "noodkluis",
+      "kluis",
+      "age",
+      "herstel",
+      "naasten",
+      "offline"
+    ]
+  },
+  "emergency-no-secrets-rule": {
+    "title": "Houd wachtwoorden, PIN's en crypto-seeds uit de Noodkluis",
+    "body": "Sla hier nooit privésleutels van age, bankwachtwoorden of herstelzinnen van 12/24 woorden op — noteer uitsluitend waar ze veilig bewaard worden.",
+    "actionLabel": "Naar noodpakket",
+    "keywords": [
+      "noodkluis",
+      "geheimen",
+      "seed",
+      "wachtwoord",
+      "privésleutel",
+      "beveiliging"
+    ]
+  },
+  "emergency-review-due-help": {
+    "title": "Tijd voor een periodieke controle van de Noodkluis",
+    "body": "Het is al een tijdje geleden sinds je laatste check. Loop instellingen en age-ontvangers na en doe een korte offline ontsleutelingsoefening.",
+    "actionLabel": "Gids offline ontsleutelen",
+    "keywords": [
+      "controle",
+      "noodkluis",
+      "kluis",
+      "oefening",
+      "age"
+    ]
+  },
+  "data-health-fix-priority": {
+    "title": "Wat je als eerste oplost bij Datakwaliteit",
+    "body": "Begin bij rode afschriftgaten, beginsaldi en importconflicten — die beïnvloeden direct je saldi en belastingoverzichten. Ontbrekende marktkoersen staan apart hieronder zodat ze nooit kernproblemen verbergen.",
+    "actionLabel": "Naar lijst met meldingen",
+    "keywords": [
+      "datakwaliteit",
+      "gaten",
+      "afschriften",
+      "beginsaldo",
+      "conflicten"
+    ]
+  },
+  "data-health-critical-signal": {
+    "title": "Kritieke integriteitsmeldingen beïnvloeden de volledigheid",
+    "body": "Volg de directe Oplossen-link bij elk kritiek punt om afschriftgaten te dichten of saldi af te stemmen voordat je op jaarlijkse belasting- of vermogenstotalen vertrouwt.",
+    "actionLabel": "Belangrijkste meldingen bekijken",
+    "keywords": [
+      "datakwaliteit",
+      "kritiek",
+      "fout",
+      "oplossen"
+    ]
+  },
+  "ai-settings-byok-local": {
+    "title": "100% opt-in AI: BYOK-cloud of lokale Ollama",
+    "body": "Tresorium blijft strikt lokaal totdat je een aanbieder kiest en per functie toestemming geeft. Cloud-API-sleutels worden versleuteld in je werkruimtekluis opgeslagen en je trekt alle toestemmingen met één klik in.",
+    "actionLabel": "AI-installatiegids",
+    "keywords": [
+      "ai",
+      "instellingen",
+      "byok",
+      "ollama",
+      "toestemming",
+      "privacy"
+    ]
+  },
+  "ai-settings-local-unavailable-signal": {
+    "title": "Lokale AI-engine is niet bereikbaar op deze server",
+    "body": "Tresorium valt nooit stilzwijgend terug op cloud-API's. Kies een BYOK-cloudaanbieder of vraag je serverbeheerder om het lokale Ollama-eindpunt te configureren.",
+    "keywords": [
+      "ollama",
+      "lokaal",
+      "niet beschikbaar",
+      "ai-instellingen"
+    ]
+  },
+  "assistant-proposals-workflow": {
+    "title": "Alleen-lezen tools, directe voorstellen & tijdelijke chat",
+    "body": "Elk getal komt uit deterministische alleen-lezen tools binnen je actieve weergave. Chatberichten blijven uitsluitend in het browsergeheugen, terwijl voorgestelde transacties, budgetten, regels of doelen hieronder wachten op jouw controle en 1-klikbevestiging.",
+    "actionLabel": "Naar voorstellen",
+    "keywords": [
+      "assistent",
+      "treso",
+      "voorstellen",
+      "skills",
+      "chat",
+      "mcp"
+    ]
+  },
+  "assistant-disabled-mode-a-signal": {
+    "title": "Gebruik lokale Treso zonder AI in te schakelen",
+    "body": "Open het Treso-paneel op elk moment voor directe uitgaven- en budgetoverzichten, snel boeken, lokale bonnen toevoegen en contextuele gidsen met nul AI-aanroepen.",
+    "actionLabel": "AI-installatiegids",
+    "keywords": [
+      "assistent",
+      "lokaal",
+      "geen ai",
+      "treso"
+    ]
+  },
+  "suggestions-vs-assistant-queue": {
+    "title": "Document- & categorieconcepten versus Treso-voorstellen",
+    "body": "Deze rij verzamelt optionele AI-concepten voor bon-OCR, ongecategoriseerde transacties en PDF-afschriftvoorbeelden — vaste regels draaien altijd eerst. Actievoorstellen uit chat of snelle opdrachten vind je op /assistant.",
+    "actionLabel": "Treso-acties openen",
+    "keywords": [
+      "suggesties",
+      "concepten",
+      "ocr",
+      "categorieën",
+      "wachtrij",
+      "goedkeuring"
+    ]
+  },
+  "suggestions-pending-signal": {
+    "title": "Openstaande AI-concepten wachten op je controle",
+    "body": "Bewerk leverancier, bedrag of categorie direct inline voordat je goedkeurt. Niets verandert in je grootboek of documenten totdat je op Goedkeuren & opslaan klikt.",
+    "actionLabel": "Concepten bekijken",
+    "keywords": [
+      "suggesties",
+      "openstaand",
+      "beoordelen",
+      "goedkeuren"
+    ]
+  },
+  "export-restore-verify": {
+    "title": "Bekijk altijd eerst een herstelvoorbeeld vóór uitvoering",
+    "body": "Selecteer je ZIP-back-up en doelbereiken om een alleen-lezen herstelvoorbeeld met SHA-256-controlesom en recordaantallen per tabel te maken. Definitief herstellen vereist herauthenticatie met het wachtwoord van de Eigenaar.",
+    "actionLabel": "Gids back-up & herstellen",
+    "keywords": [
+      "exporteren",
+      "herstellen",
+      "voorbeeld",
+      "controlesom",
+      "herauthenticatie"
+    ]
+  },
+  "export-scope-warning-signal": {
+    "title": "Volledige back-up exporteert alle toegankelijke bereiken",
+    "body": "Zelfs wanneer je actieve weergave is gefilterd op Privé of Samen, bevat de draagbare ZIP-export alle gegevens waartoe je toegang hebt in deze werkruimte.",
+    "actionLabel": "Gids back-up & herstellen",
+    "keywords": [
+      "exporteren",
+      "bereik",
+      "alles",
+      "back-up",
+      "privacy"
+    ]
+  },
+  "onboarding-step-1-locale": {
+    "title": "Stap 1: Taal, land & basisvaluta",
+    "body": "Kies je werkruimtetaal, land (dat bepaalt welke landenpakketten actief zijn), tijdzone en basisvaluta. Je kunt dit scherm op elk moment opnieuw openen.",
+    "keywords": [
+      "instellen",
+      "taal",
+      "land",
+      "valuta",
+      "tijdzone"
+    ]
+  },
+  "onboarding-step-2-goals": {
+    "title": "Stap 2: Kies levensdoelen of een rustige voorinstelling",
+    "body": "Begin met Eenvoudig of Standaard om je navigatie overzichtelijk te houden — schakel alleen functies in die je vandaag echt gebruikt.",
+    "keywords": [
+      "instellen",
+      "voorinstelling",
+      "doelen",
+      "eenvoudig",
+      "standaard"
+    ]
+  },
+  "onboarding-step-3-modules": {
+    "title": "Stap 3: Optionele modules veilig aan- of uitzetten",
+    "body": "Een module inschakelen voegt het bijbehorende scherm en widgets toe; uitschakelen verbergt ze netjes zonder ooit historische gegevens te verwijderen.",
+    "keywords": [
+      "instellen",
+      "modules",
+      "configuratie",
+      "inschakelen",
+      "uitschakelen"
+    ]
+  },
+  "onboarding-step-4-appearance": {
+    "title": "Stap 4: Thema, indeling & optioneel regelpakket",
+    "body": "Bekijk lichte/donkere kleurmodi en zijbalk versus bovennavigatie live vóór het opslaan. Je kunt ook een startpakket met categorieregels toepassen voor snelle categorisatie vanaf dag één.",
+    "keywords": [
+      "instellen",
+      "thema",
+      "weergave",
+      "indeling",
+      "regelpakket"
+    ]
+  }
+}

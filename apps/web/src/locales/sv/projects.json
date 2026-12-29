@@ -1,0 +1,152 @@
+{
+  "projects": {
+    "title": "Projekt & händelser",
+    "description": "Följ flermånadersrenoveringar, resor och engångssatsningar över tre valutor utan att snedvrida ditt verkliga kassaflöde i huvudboken.",
+    "emptyTitle": "Inga projekt ännu",
+    "emptyDescription": "Skapa en projekt- eller resebudget för att följa utgifter, planerade delmål och återbetalningar i projektets avräkningsvaluta.",
+    "activeCount": "{{count}} aktivt/aktiva projekt",
+    "loadingTitle": "Läser in projekt",
+    "loadingDescription": "Läser dina projektbudgetar och trevalutaallokeringar.",
+    "errorTitle": "Det gick inte att läsa in projekt",
+    "errorDescription": "Något gick fel vid inläsning av projekt. Försök igen.",
+    "createButton": "Nytt projekt",
+    "editButton": "Redigera projekt",
+    "addPlannedButton": "Lägg till planerad post",
+    "assignTxButton": "Koppla till projekt",
+    "openProjectsButton": "Öppna projekt",
+    "showArchived": "Visa arkiverade",
+    "statuses": {
+      "planned": "Planerat",
+      "active": "Aktivt",
+      "completed": "Avslutat",
+      "archived": "Arkiverat"
+    },
+    "partKinds": {
+      "expense": "Utgift",
+      "refund": "Återbetalning",
+      "planned_expense": "Planerad utgift",
+      "expected_refund": "Förväntad återbetalning"
+    },
+    "kpi": {
+      "budget": "Budget",
+      "spent": "Förbrukat",
+      "baseSpent": "Förbrukat i basvaluta",
+      "received": "Mottagna återbetalningar",
+      "planned": "Planerade kostnader",
+      "expected": "Förväntade återbetalningar",
+      "remaining": "Återstående budget",
+      "estimate": "Beräknad slutkostnad",
+      "incompleteValue": "Ofullständig (saknar FX)"
+    },
+    "flags": {
+      "excludedFromTypical": "Exkluderat ur typisk månadsutgift",
+      "includedInTypical": "Inkluderat i typisk månadsutgift",
+      "linkedAsset": "Kopplat till en tillgång"
+    },
+    "provenance": {
+      "trigger": "Var kommer den här siffran ifrån?",
+      "period": "Analysperiod: {{from}} – {{to}}",
+      "asOf": "Värderat per: {{day}}",
+      "currency": "Projektvaluta: {{currency}}",
+      "version": "Formelversion: {{version}}",
+      "sourcesTitle": "Data- & FX-källor",
+      "assumptionsTitle": "Antaganden",
+      "incompleteTitle": "Ofullständig FX-data — inga tysta nollor",
+      "incompleteDescription": "En eller flera planerade poster i utländsk valuta saknar scenario- eller officiell FX-kurs: {{missing}}"
+    },
+    "overruns": {
+      "title": "Kategorigränser & överskridanden",
+      "empty": "Inga gränser per kategori har konfigurerats för det här projektet.",
+      "colCategory": "Kategori",
+      "colLimit": "Gräns",
+      "colSpent": "Förbrukat netto",
+      "colStatus": "Status",
+      "overrunBadge": "Över med {{amount}}",
+      "withinLimitBadge": "Inom gräns"
+    },
+    "topExpenses": {
+      "title": "Största utgiftsposter",
+      "empty": "Inga faktiska utgifter har allokerats till det här projektet ännu.",
+      "colItem": "Post",
+      "colDate": "Datum",
+      "colOriginal": "Original",
+      "colProject": "Projektvärde",
+      "colBase": "Basvärde",
+      "colFx": "FX-källa"
+    },
+    "parts": {
+      "title": "Projektposter & planerade delmål",
+      "empty": "Inga poster kopplade eller planerade ännu.",
+      "colKind": "Typ",
+      "colLabel": "Beskrivning",
+      "colDate": "Datum",
+      "colOriginal": "Original",
+      "colProject": "Projektvärde",
+      "colFx": "FX / Scenario",
+      "colActions": "Åtgärder",
+      "removeButton": "Ta bort",
+      "scenarioTag": "Scenario: {{source}}",
+      "frozenTag": "Fryst: {{source}}",
+      "cachedTag": "Cachad fixing: {{source}}",
+      "filterLabel": "Filter project items",
+      "filterAll": "All",
+      "filterLargest": "Largest expenses",
+      "filterPlanned": "Planned"
+    },
+    "documents": {
+      "title": "Projektdokument",
+      "empty": "Inga dokument kopplade till det här projektet ännu."
+    },
+    "typical": {
+      "title": "Jämförelse av typiska månadsutgifter",
+      "description": "Projekt som markerats som exkluderade utelämnas från typisk konsumtion, prognosbaslinje och standard-FIRE — medan historiskt kassaflöde, saldon och årssummor förblir oförändrade.",
+      "withoutExcluded": "Typiska utgifter (utan exkluderade projekt)",
+      "withProjects": "Totala utgifter (med alla projekt)",
+      "delta": "Exkluderade projektutgifter under perioden"
+    },
+    "form": {
+      "createTitle": "Skapa projektbudget",
+      "editTitle": "Redigera projektbudget",
+      "nameLabel": "Projektnamn",
+      "namePlaceholder": "t.ex. Pragresa eller Badrumsrenovering",
+      "currencyLabel": "Projektvaluta",
+      "budgetLabel": "Totalbudget ({{currency}})",
+      "statusLabel": "Status",
+      "startsOnLabel": "Startdatum (valfritt)",
+      "endsOnLabel": "Slutdatum (valfritt)",
+      "visibilityLabel": "Omfång",
+      "visibilityPrivate": "Privat",
+      "visibilityShared": "Delat",
+      "excludeTypicalLabel": "Exkludera från typiska månadsutgifter",
+      "excludeTypicalHint": "Exkluderar det här projektet ur genomsnittliga månadsutgifter och prognosens baslinje utan att ändra historiskt kassaflöde eller kontosaldon.",
+      "saveButton": "Spara projekt",
+      "saving": "Sparar…",
+      "cancelButton": "Avbryt",
+      "plannedTitle": "Lägg till planerad post eller förväntad återbetalning",
+      "plannedKindLabel": "Posttyp",
+      "plannedLabel": "Beskrivning",
+      "plannedLabelPlaceholder": "t.ex. Slutbetalning hotell eller återbetald flygbiljett",
+      "plannedDateLabel": "Förväntat datum",
+      "plannedCurrencyLabel": "Valuta",
+      "plannedAmountLabel": "Belopp",
+      "scenarioFxLabel": "Scenario-FX-kurs till {{currency}} (valfritt, t.ex. 0.04)",
+      "scenarioFxHint": "Gäller endast framtida planerade poster; ändrar aldrig historiska utgifter.",
+      "addPlannedSubmit": "Lägg till planerad post",
+      "quickAssignLabel": "Projekt (valfritt)",
+      "quickAssignNone": "Inget projekt"
+    },
+    "errors": {
+      "overAllocation": "Allokeringen överskrider det återstående oallokerade beloppet på källtransaktionen.",
+      "notFound": "Projektet eller källposten hittades inte i ditt synliga omfång.",
+      "revisionConflict": "Projektet ändrades i en annan flik. Ladda om och försök igen.",
+      "invalidAmount": "Ange ett giltigt belopp i {{currency}}.",
+      "nameRequired": "Ange ett projektnamn.",
+      "quickAssignFailed": "Transaktionen sparades, men kopplingen till projektet misslyckades. Koppla den under Projekt.",
+      "generic": "Åtgärden misslyckades. Försök igen."
+    },
+    "fxSources": {
+      "identity": "No FX conversion",
+      "scenarioUser": "Custom rate"
+    }
+  }
+}

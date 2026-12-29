@@ -1,0 +1,39 @@
+{
+  "title": "Enable Banking (Open Banking PSD2)",
+  "badge": "Darmowy tryb osobisty · Tylko odczyt",
+  "summary": "Podłącz własne rachunki bankowe w Europie w trybie osobistym (Restricted Mode) — Tresorium pobiera wyłącznie historię i salda, bez uprawnień do przelewów.",
+  "steps": {
+    "open_panel": {
+      "title": "Zaloguj się do Enable Banking Control Panel",
+      "body": "Utwórz bezpłatną aplikację w trybie osobistym (Restricted Mode) przeznaczoną do odczytu Twoich własnych kont bankowych."
+    },
+    "register_callback": {
+      "title": "Wpisz Redirect URL z ramki powyżej i pobierz klucz RSA",
+      "body": "Skopiuj adres przekierowania pokazany powyżej w tej instrukcji, dodaj go do dozwolonych adresów w panelu Enable Banking oraz wygeneruj i pobierz plik klucza prywatnego RSA (PEM)."
+    },
+    "save_credentials": {
+      "title": "Zapisz Application ID i klucz PEM w sejfie",
+      "body": "Wklej Application ID oraz zawartość pliku PEM w formularzu Enable Banking w Tresorium, zapisz w szyfrowanym sejfie i przejdź do ekranu Połączenia bankowe."
+    }
+  },
+  "copyBoxes": {
+    "enable_banking_callback": {
+      "label": "Stały adres przekierowania (Redirect URL)"
+    }
+  },
+  "externalLinks": {
+    "signup": "Otwórz Enable Banking Control Panel"
+  },
+  "caveat": "Dostęp PSD2 jest wyłącznie do odczytu i wymaga okresowego odnowienia zgody w banku (zwykle co 90–180 dni). W środowisku produkcyjnym adres Redirect URL musi wskazywać docelową domenę HTTPS Twojego Tresorium.",
+  "primaryCtaLabel": "Przejdź do formularza Enable Banking",
+  "keywords": [
+    "enable banking",
+    "psd2",
+    "open banking",
+    "bank",
+    "callback",
+    "redirect",
+    "rsa",
+    "pem"
+  ]
+}

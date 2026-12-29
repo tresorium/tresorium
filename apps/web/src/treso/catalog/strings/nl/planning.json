@@ -1,0 +1,225 @@
+{
+  "budgets-goals-guide": {
+    "title": "Rustige budgetten & noodbuffer",
+    "body": "Volg maandlimieten voor je 3–5 belangrijkste categorieën en combineer ze met een noodbufferdoel om elke maand rustig vooruitgang te zien.",
+    "actionLabel": "Doelen openen",
+    "keywords": [
+      "budget",
+      "doel",
+      "noodbuffer",
+      "sparen"
+    ]
+  },
+  "budgets-rollover-alerts": {
+    "title": "Maandbudgetten, doorschuiven & rustige drempelmeldingen",
+    "body": "Stel limieten in voor de 3–5 categorieën die het zwaarst wegen. Schakel doorschuiven in om ongebruikte ruimte mee te nemen naar de volgende maand en kies je eigen waarschuwingsdrempels (bijv. 80% en 100%).",
+    "actionLabel": "Categorieën beheren",
+    "keywords": [
+      "budgetten",
+      "doorschuiven",
+      "limiet",
+      "meldingen",
+      "drempels"
+    ]
+  },
+  "budgets-over-limit-signal": {
+    "title": "Een of meer budgetten hebben 100% bereikt",
+    "body": "Bekijk welke transacties de categorie over de limiet duwden of controleer of een eenmalige projectuitgave beter buiten je normale maanduitgaven valt.",
+    "actionLabel": "Transacties bekijken",
+    "keywords": [
+      "budget",
+      "over limiet",
+      "melding",
+      "overschrijding"
+    ]
+  },
+  "goals-envelope-vs-account": {
+    "title": "Virtuele potjes versus aparte spaarrekeningen",
+    "body": "Gebruik een potjesdoel om een deel van een bestaande rekening te reserveren zonder nieuwe bankrekening te openen, of koppel een aparte spaarrekening om het volledige saldo automatisch te volgen.",
+    "actionLabel": "Rekeningen bekijken",
+    "keywords": [
+      "doelen",
+      "potje",
+      "spaarrekening",
+      "sparen",
+      "noodfonds"
+    ]
+  },
+  "goals-balance-unknown-signal": {
+    "title": "Doelvoortgang vereist een bekend beginsaldo",
+    "body": "Minstens één gekoppelde rekening heeft een onbekend beginsaldo. Vul het beginsaldo in op het scherm Rekeningen zodat je doelvoortgang en verwachte einddatum nauwkeurig worden berekend.",
+    "actionLabel": "Rekeningen openen",
+    "keywords": [
+      "doelen",
+      "beginsaldo",
+      "onbekend",
+      "rekeningen"
+    ]
+  },
+  "subscriptions-recurring-audit": {
+    "title": "Terugkerende afschrijvingen per betaalkaart controleren",
+    "body": "Houd maandelijkse en jaarlijkse abonnementen bij naast de kaart waarmee ze worden afgeschreven. Tresorium herkent ook automatisch terugkerende transactiepatronen zodat niets ongemerkt doorloopt.",
+    "actionLabel": "Betaalmethoden beheren",
+    "keywords": [
+      "abonnementen",
+      "terugkerend",
+      "kaarten",
+      "controle",
+      "maandelijks",
+      "jaarlijks"
+    ]
+  },
+  "subscriptions-upcoming-signal": {
+    "title": "Aankomende abonnementsverlengingen gedetecteerd",
+    "body": "Controleer verlengingen in de komende 1, 7 of 30 dagen om abonnementen die je niet meer gebruikt tijdig te pauzeren of op te zeggen.",
+    "keywords": [
+      "abonnementen",
+      "verlenging",
+      "aankomend",
+      "melding"
+    ]
+  },
+  "methods-last4-safety": {
+    "title": "Alleen laatste 4 cijfers & impactcheck bij kaartverlies",
+    "body": "Sla alleen een naam, de laatste 4 cijfers en de vervalmaand op — volledige kaartnummers (PAN), CVV en PIN worden strikt geblokkeerd. Gebruik de impactsimulator om direct te zien welke abonnementen geraakt worden als een kaart verloren raakt of vervangen wordt.",
+    "actionLabel": "Abonnementen openen",
+    "keywords": [
+      "methoden",
+      "kaarten",
+      "laatste 4",
+      "vervaldatum",
+      "impact",
+      "pan"
+    ]
+  },
+  "methods-expired-card-signal": {
+    "title": "Een actieve betaalkaart is verlopen",
+    "body": "Controleer gekoppelde abonnementen en werk hun betaalmethode bij zodat terugkerende betalingen niet onverwacht mislukken.",
+    "actionLabel": "Abonnementen controleren",
+    "keywords": [
+      "kaart",
+      "verlopen",
+      "betaalmethode",
+      "abonnementen"
+    ]
+  },
+  "forecast-horizon-whatif": {
+    "title": "Kasstroomprognose & tijdelijke wat-als-scenario's",
+    "body": "Prognose combineert je startsaldo, geplande stromen, abonnementen, leningen en historische variabele uitgaven over 1–12 maanden. Wat-als-aanpassingen blijven strikt in het geheugen en wijzigen nooit je grootboek.",
+    "keywords": [
+      "prognose",
+      "projectie",
+      "wat-als",
+      "horizon",
+      "kasstroom"
+    ]
+  },
+  "forecast-insufficient-history-signal": {
+    "title": "Voeg minstens één volle maand historie toe voor variabele uitgaven",
+    "body": "Zonder een volledige kalendermaand aan geboekte transacties staan variabele uitgaven standaard op nul. Importeer een recent CSV-afschrift voor een realistische basislijn.",
+    "actionLabel": "Gids CSV-import",
+    "keywords": [
+      "prognose",
+      "historie",
+      "basislijn",
+      "csv",
+      "importeren"
+    ]
+  },
+  "projects-envelope-exclude-typical": {
+    "title": "Verbouwingen & reizen scheiden van maandbudgetten",
+    "body": "Bundel echte transacties, terugbetalingen en geplande uitgaven in één projectpotje. Zet 'Uitsluiten van normale uitgaven' aan zodat grote eenmalige projecten je gewone maandgemiddelden niet vertekenen.",
+    "keywords": [
+      "projecten",
+      "verbouwing",
+      "reis",
+      "normale uitgaven",
+      "potje"
+    ]
+  },
+  "projects-incomplete-signal": {
+    "title": "Projecttotalen missen wisselkoersen",
+    "body": "Een of meer posten in vreemde valuta binnen dit project hebben nog geen wisselkoers voor hun datum. Ververs gratis wisselkoersen of leg een handmatige koers vast zodat de totalen compleet zijn.",
+    "actionLabel": "Waarderingen openen",
+    "keywords": [
+      "projecten",
+      "wisselkoers",
+      "onvolledig",
+      "valuta"
+    ]
+  },
+  "personal-loans-pseudonyms": {
+    "title": "Gedeelde rekeningen & voorschotten met lokale bijnamen",
+    "body": "Leg vrienden of familie vast met korte lokale bijnamen (nooit e-mailadres of telefoonnummer). Wissel tussen standaard- en voorzichtige modus om te bepalen of openstaande vorderingen meetellen voor je nettovermogen.",
+    "keywords": [
+      "persoonlijke leningen",
+      "voorschot",
+      "splitten",
+      "vorderingen",
+      "bijnaam"
+    ]
+  },
+  "personal-loans-open-signal": {
+    "title": "Deelbetalingen afrekenen of saldi verrekenen",
+    "body": "Gebruik Afrekenen bij een openstaande vordering om bankoverschrijvingen, contante terugbetalingen of onderlinge verrekeningen vast te leggen zonder je oorspronkelijke uitgave te wijzigen.",
+    "keywords": [
+      "persoonlijke leningen",
+      "afrekenen",
+      "terugbetaling",
+      "verrekenen"
+    ]
+  },
+  "contracts-notice-windows": {
+    "title": "Mis nooit een opzegtermijn van een contract",
+    "body": "Houd verzekeringen, huurcontracten, energie en telecom bij met duidelijke opzegtermijnen. Tresorium berekent de uiterste opzegdatum voordat stilzwijgende verlenging ingaat.",
+    "keywords": [
+      "contracten",
+      "opzegtermijn",
+      "deadline",
+      "automatische verlenging",
+      "verzekering"
+    ]
+  },
+  "contracts-expiring-signal": {
+    "title": "Opzegtermijn van een contract nadert",
+    "body": "Bekijk contracten met naderende opzegdeadlines zodat je op tijd kunt heronderhandelen, overstappen of opzeggen vóór automatische verlenging.",
+    "keywords": [
+      "contracten",
+      "verloopt",
+      "deadline",
+      "verlenging"
+    ]
+  },
+  "inflation-l1-categories": {
+    "title": "Niveau 1: persoonlijke inflatie uit terugkerende uitgaven",
+    "body": "Niveau 1 vergelijkt automatisch je werkelijke jaar-op-jaaruitgaven over terugkerende categorieën en abonnementen en scheidt prijseffecten van veranderingen in hoeveelheid.",
+    "keywords": [
+      "inflatie",
+      "persoonlijke inflatie",
+      "jaar-op-jaar",
+      "categorieën",
+      "niveau 1"
+    ]
+  },
+  "inflation-l2-basket": {
+    "title": "Niveau 2: productmandje & krimpflatie volgen",
+    "body": "Niveau 2 volgt exacte eenheidsprijzen (per kg, liter of stuk) uit je bevestigde bonregels en signaleert krimpflatie wanneer verpakkingen kleiner worden bij dezelfde prijs.",
+    "keywords": [
+      "inflatie",
+      "mandje",
+      "krimpflatie",
+      "bonregels",
+      "niveau 2"
+    ]
+  },
+  "inflation-consent-signal": {
+    "title": "Bevestig toestemming voor je privémandje om Niveau 2 te openen",
+    "body": "Je productmandje blijft strikt privé. Geef op dit scherm expliciet toestemming om bonregels te normaliseren naar je persoonlijke inflatiemandje.",
+    "keywords": [
+      "inflatie",
+      "toestemming",
+      "mandje",
+      "privacy"
+    ]
+  }
+}

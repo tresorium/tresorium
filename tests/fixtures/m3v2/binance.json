@@ -1,0 +1,52 @@
+{
+  "provider": "binance",
+  "docsUrl": "https://developers.binance.com/en/docs/catalog/core-trading-wallet/api/rest-api/account",
+  "verifiedDate": "2026-12-22",
+  "authMethod": "api",
+  "account": "BINANCE-SPOT",
+  "expectedAccounts": ["BINANCE-SPOT"],
+  "expectedFills": 2,
+  "expectedGaps": 0,
+  "apiRestrictions": {
+    "ipRestrict": true,
+    "enableReading": true,
+    "enableWithdrawals": false,
+    "enableInternalTransfer": false,
+    "enableMargin": false,
+    "enableFutures": false,
+    "permitsUniversalTransfer": false,
+    "enableVanillaOptions": false,
+    "enableSpotAndMarginTrading": false,
+    "portfolioMarginTrading": false
+  },
+  "tradesBySymbol": {
+    "BTCUSDT": [
+      {
+        "symbol": "BTCUSDT",
+        "id": 42,
+        "orderId": 1001,
+        "price": "50000.00",
+        "qty": "0.01000000",
+        "quoteQty": "500.00",
+        "commission": "0.00000001",
+        "commissionAsset": "BNB",
+        "time": 1781517600000,
+        "isBuyer": true
+      }
+    ],
+    "ETHUSDT": [
+      {
+        "symbol": "ETHUSDT",
+        "id": 42,
+        "orderId": 1002,
+        "price": "3000.00",
+        "qty": "0.10000000",
+        "quoteQty": "300.00",
+        "commission": "0.00000001",
+        "commissionAsset": "BNB",
+        "time": 1781517660000,
+        "isBuyer": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "dash-day0-start": {
+    "title": "Démarrer en 2 minutes",
+    "body": "Ajoutez votre compte bancaire principal ou importez un relevé CSV — votre coffre calcule aussitôt les soldes exacts, vos catégories et votre rythme mensuel.",
+    "actionLabel": "Importer un relevé CSV",
+    "keywords": [
+      "démarrer",
+      "compte",
+      "csv",
+      "import",
+      "premiers pas"
+    ]
+  },
+  "dash-vault-overview": {
+    "title": "Votre coffre d'un seul coup d'œil",
+    "body": "La carte supérieure affiche votre solde net exact et la tendance sur 12 mois. Les éléments en attente restent regroupés proprement dans le bouton de validation unique.",
+    "actionLabel": "Ouvrir Patrimoine",
+    "keywords": [
+      "tableau de bord",
+      "coffre",
+      "patrimoine net",
+      "tendance"
+    ]
+  },
+  "tx-quick-entry": {
+    "title": "Saisie rapide et règles automatiques",
+    "body": "Dès que vous associez une catégorie à un bénéficiaire, Tresorium peut enregistrer une règle afin que les prochaines opérations soient classées automatiquement.",
+    "actionLabel": "Catégories & règles",
+    "keywords": [
+      "opérations",
+      "dépense",
+      "revenu",
+      "règles",
+      "catégories"
+    ]
+  },
+  "import-banks-guide": {
+    "title": "Aperçu sécurisé avant tout import",
+    "body": "Chaque import CSV affiche d'abord un aperçu complet et signale les doublons éventuels avant qu'une seule ligne ne touche votre grand livre.",
+    "actionLabel": "Guide d'import CSV",
+    "keywords": [
+      "import",
+      "csv",
+      "banque",
+      "doublons",
+      "relevé"
+    ]
+  },
+  "dash-day0-first-tx": {
+    "title": "Compte prêt — ajoutez votre première opération ou un CSV",
+    "body": "Votre compte est configuré, mais le grand livre est encore vide. Importez un relevé CSV récent ou saisissez une dépense dans Treso (ex. « 45,50 Boulangerie ») pour donner vie aux graphiques.",
+    "actionLabel": "Guide pas à pas CSV",
+    "keywords": [
+      "démarrer",
+      "première",
+      "opération",
+      "csv",
+      "import"
+    ]
+  },
+  "accounts-opening-balance": {
+    "title": "Solde d'ouverture et séparation Moi / Nous",
+    "body": "Définissez un solde d'ouverture exact au jour où vous commencez le suivi afin que Tresorium corresponde au centime près à votre banque. Moi et Nous contrôlent la visibilité dans le foyer.",
+    "actionLabel": "Comprendre la confidentialité du foyer",
+    "keywords": [
+      "comptes",
+      "compte",
+      "ouverture",
+      "solde",
+      "moi",
+      "nous"
+    ]
+  },
+  "accounts-opening-unknown": {
+    "title": "Compléter le solde d'ouverture manquant",
+    "body": "Un ou plusieurs comptes n'ont pas encore de solde d'ouverture. Sans lui, le solde affiché ne reflète que les écritures importées plutôt que votre vrai solde bancaire.",
+    "actionLabel": "Ouvrir Comptes",
+    "keywords": [
+      "ouverture",
+      "solde",
+      "manquant",
+      "compte"
+    ]
+  },
+  "tx-transfer-vs-expense": {
+    "title": "Les virements internes ne sont pas des dépenses",
+    "body": "Lorsque vous déplacez de l'argent entre vos propres comptes (épargne ou remboursement de carte), choisissez Virement plutôt que Dépense pour garder vos dépenses mensuelles exactes.",
+    "actionLabel": "Aller au champ catégorie",
+    "keywords": [
+      "virement",
+      "dépense",
+      "opérations",
+      "double comptage",
+      "catégorie"
+    ]
+  },
+  "import-conflicts-help": {
+    "title": "Résoudre les conflits signalés avant validation",
+    "body": "L'aperçu a détecté des lignes correspondant à des opérations déjà présentes. Examinez chaque conflit et choisissez Ignorer ou Importer quand même avant d'enregistrer le lot.",
+    "actionLabel": "Ouvrir le guide CSV",
+    "keywords": [
+      "import",
+      "conflits",
+      "doublons",
+      "csv",
+      "aperçu"
+    ]
+  },
+  "import-invalid-rows-help": {
+    "title": "Corriger les lignes mal formatées du fichier CSV",
+    "body": "Certaines lignes comportent une date, un montant ou une devise invalide. Vérifiez le mappage des colonnes dans l'aperçu — les lignes invalides ne sont jamais importées en silence.",
+    "actionLabel": "Voir l'exemple de format CSV",
+    "keywords": [
+      "import",
+      "invalide",
+      "lignes",
+      "csv",
+      "format",
+      "séparateur"
+    ]
+  },
+  "inbox-automation-overview": {
+    "title": "Boîte : file de contrôle pour alertes mobiles",
+    "body": "Les alertes de paiement issues de MacroDroid, Tasker ou Apple Shortcuts arrivent ici pour vérification. Rien n'entre dans votre grand livre sans votre validation.",
+    "actionLabel": "Configuration mobile étape par étape",
+    "keywords": [
+      "boîte",
+      "téléphone",
+      "macrodroid",
+      "tasker",
+      "shortcuts",
+      "automatisation",
+      "notifications"
+    ]
+  },
+  "inbox-review-queue-help": {
+    "title": "Des événements en attente dans la Boîte",
+    "body": "Approuvez les alertes de paiement valides, attribuez une catégorie ou écartez les doublons. Les événements écartés partageant le même Idempotency-Key ne réapparaîtront pas.",
+    "actionLabel": "Comment fonctionne la Boîte",
+    "keywords": [
+      "boîte",
+      "file",
+      "en attente",
+      "validation"
+    ]
+  },
+  "cashflow-sankey-overview": {
+    "title": "Lire le diagramme de trésorerie Sankey",
+    "body": "Le flux sépare vos entrées à gauche des dépenses et de l'épargne à droite. Les virements internes confirmés entre vos propres comptes sont exclus automatiquement pour éviter toute surestimation.",
+    "actionLabel": "Consulter les opérations",
+    "keywords": [
+      "trésorerie",
+      "sankey",
+      "revenus",
+      "dépenses",
+      "épargne",
+      "virements"
+    ]
+  },
+  "cashflow-bars-mobile": {
+    "title": "Barres par catégorie et accès direct au détail",
+    "body": "Touchez une barre de catégorie pour accéder directement aux opérations sous-jacentes sur la période sélectionnée. Vous pouvez basculer à tout moment entre la vue compacte en barres et le flux Sankey complet.",
+    "keywords": [
+      "trésorerie",
+      "barres",
+      "mobile",
+      "catégories",
+      "détail"
+    ]
+  },
+  "cashflow-compare-yearly": {
+    "title": "Comparer les mois et suivre la tendance annuelle",
+    "body": "Utilisez Comparer pour repérer les variations exactes d'un mois à l'autre par catégorie, ou passez en vue Annuelle pour comparer les 12 mois côte à côte au centime près.",
+    "keywords": [
+      "trésorerie",
+      "comparer",
+      "annuel",
+      "tendance",
+      "mois"
+    ]
+  },
+  "cashflow-uncategorized-signal": {
+    "title": "Des opérations non catégorisées sur cette période",
+    "body": "Certaines opérations de cette plage n'ont pas encore de catégorie. Classez-les ou ajoutez une règle déterministe afin que vos prochains rapports restent propres automatiquement.",
+    "actionLabel": "Ouvrir Catégories & règles",
+    "keywords": [
+      "non catégorisé",
+      "règles",
+      "catégories",
+      "trésorerie"
+    ]
+  },
+  "banks-ais-readonly": {
+    "title": "Open banking en lecture seule (AIS) et consentement 90 jours",
+    "body": "Les connexions bancaires utilisent uniquement un accès en lecture seule (AIS) — Tresorium ne peut jamais initier de paiement. Les consentements bancaires durent généralement 90 jours et peuvent être renouvelés ou révoqués à tout moment.",
+    "actionLabel": "Guide Enable Banking",
+    "keywords": [
+      "banques",
+      "enable banking",
+      "ais",
+      "psd2",
+      "consentement",
+      "lecture seule"
+    ]
+  },
+  "banks-consent-expiring-signal": {
+    "title": "Un consentement bancaire expire sous 14 jours",
+    "body": "Renouvelez votre autorisation bancaire avant son expiration afin que l'import automatique de vos opérations se poursuive sans interruption.",
+    "keywords": [
+      "banque",
+      "consentement",
+      "expiration",
+      "renouveler",
+      "90 jours"
+    ]
+  },
+  "banks-connection-expired-signal": {
+    "title": "Une connexion bancaire a expiré",
+    "body": "Reconnectez votre banque pour reprendre la récupération des nouveaux relevés. Les opérations déjà synchronisées restent conservées en sécurité dans votre grand livre.",
+    "keywords": [
+      "banque",
+      "expiré",
+      "reconnecter",
+      "synchronisation"
+    ]
+  },
+  "rules-priority-order": {
+    "title": "Comment fonctionne la priorité des règles déterministes",
+    "body": "Les règles s'exécutent toujours avant toute suggestion IA optionnelle, selon leur priorité (le plus petit numéro l'emporte). Vous pouvez tester des expressions régulières ou installer un pack régional à tout moment.",
+    "keywords": [
+      "règles",
+      "priorité",
+      "regex",
+      "catégorisation",
+      "pack de règles"
+    ]
+  },
+  "rules-categories-hierarchy": {
+    "title": "Catégories à deux niveaux et archivage sans perte",
+    "body": "Gardez des catégories principales claires (ex. Logement, Alimentation, Transport) avec des sous-catégories optionnelles. Archiver une catégorie la masque des sélecteurs tout en préservant vos rapports passés.",
+    "keywords": [
+      "catégories",
+      "hiérarchie",
+      "archiver",
+      "sous-catégories"
+    ]
+  },
+  "rules-tags-crosscut": {
+    "title": "Étiquettes transversales sans dupliquer les catégories",
+    "body": "Utilisez les étiquettes pour des thèmes qui recoupent plusieurs catégories — voyage, déduction fiscale ou frais remboursables — au lieu de multiplier votre arborescence de catégories.",
+    "keywords": [
+      "étiquettes",
+      "tags",
+      "filtre",
+      "catégories"
+    ]
+  },
+  "rules-empty-signal": {
+    "title": "Aucune règle de catégorisation active pour l'instant",
+    "body": "Créez votre première règle pour un bénéficiaire récurrent ou appliquez un pack de démarrage afin que les opérations importées se classent toutes seules.",
+    "keywords": [
+      "règles",
+      "démarrage",
+      "vide",
+      "automatisation"
+    ]
+  }
+}

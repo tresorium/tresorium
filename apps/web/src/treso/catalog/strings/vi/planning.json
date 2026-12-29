@@ -1,0 +1,225 @@
+{
+  "budgets-goals-guide": {
+    "title": "Ngân sách nhẹ nhàng & quỹ dự phòng",
+    "body": "Theo dõi hạn mức hằng tháng cho 3–5 danh mục có tác động lớn nhất và kết hợp với một mục tiêu quỹ khẩn cấp để thấy đà tích lũy đều đặn mỗi tháng.",
+    "actionLabel": "Mở Mục tiêu",
+    "keywords": [
+      "ngân sách",
+      "mục tiêu",
+      "quỹ dự phòng",
+      "tiết kiệm"
+    ]
+  },
+  "budgets-rollover-alerts": {
+    "title": "Ngân sách tháng, chuyển số dư & cảnh báo ngưỡng nhẹ nhàng",
+    "body": "Đặt hạn mức cho 3–5 danh mục quan trọng nhất. Bật chuyển số dư (rollover) để cộng phần chưa dùng sang tháng sau và tùy chỉnh ngưỡng cảnh báo (vd. 80% và 100%).",
+    "actionLabel": "Quản lý danh mục",
+    "keywords": [
+      "ngân sách",
+      "chuyển số dư",
+      "hạn mức",
+      "cảnh báo",
+      "ngưỡng"
+    ]
+  },
+  "budgets-over-limit-signal": {
+    "title": "Một hoặc nhiều ngân sách đã chạm 100%",
+    "body": "Kiểm tra xem giao dịch nào đã đẩy danh mục vượt hạn mức, hoặc cân nhắc tách một khoản chi dự án đột xuất khỏi mức chi tiêu hằng tháng thông thường.",
+    "actionLabel": "Kiểm tra giao dịch",
+    "keywords": [
+      "ngân sách",
+      "vượt hạn mức",
+      "cảnh báo",
+      "vượt chi"
+    ]
+  },
+  "goals-envelope-vs-account": {
+    "title": "Phong bì ảo so với tài khoản tiết kiệm riêng",
+    "body": "Dùng mục tiêu dạng phong bì ảo để dành riêng một phần số dư trong tài khoản sẵn có mà không cần mở thêm tài khoản ngân hàng, hoặc liên kết tài khoản tiết kiệm riêng để tự động theo dõi toàn bộ số dư.",
+    "actionLabel": "Kiểm tra tài khoản",
+    "keywords": [
+      "mục tiêu",
+      "phong bì",
+      "tài khoản riêng",
+      "tiết kiệm",
+      "quỹ khẩn cấp"
+    ]
+  },
+  "goals-balance-unknown-signal": {
+    "title": "Tiến độ mục tiêu cần biết số dư đầu kỳ tài khoản",
+    "body": "Ít nhất một tài khoản liên kết chưa có số dư đầu kỳ. Hãy cập nhật số dư đầu kỳ tại màn hình Tài khoản để tiến độ và ngày dự kiến hoàn thành (ETA) tính toán chính xác.",
+    "actionLabel": "Mở Tài khoản",
+    "keywords": [
+      "mục tiêu",
+      "số dư đầu kỳ",
+      "chưa rõ",
+      "tài khoản"
+    ]
+  },
+  "subscriptions-recurring-audit": {
+    "title": "Rà soát các khoản thu định kỳ theo từng thẻ thanh toán",
+    "body": "Theo dõi các gói đăng ký hằng tháng và hằng năm gắn với đúng chiếc thẻ bị trừ tiền. Tresorium cũng tự động nhận diện giao dịch lặp lại để không khoản phí nào bị bỏ sót.",
+    "actionLabel": "Quản lý thẻ & phương thức",
+    "keywords": [
+      "gói đăng ký",
+      "định kỳ",
+      "thẻ",
+      "rà soát",
+      "hằng tháng",
+      "hằng năm"
+    ]
+  },
+  "subscriptions-upcoming-signal": {
+    "title": "Phát hiện gói đăng ký sắp gia hạn",
+    "body": "Xem các kỳ gia hạn trong 1, 7 hoặc 30 ngày tới để kịp tạm dừng hoặc hủy những dịch vụ bạn không còn dùng trước kỳ thanh toán kế tiếp.",
+    "keywords": [
+      "gói đăng ký",
+      "gia hạn",
+      "sắp tới",
+      "cảnh báo"
+    ]
+  },
+  "methods-last4-safety": {
+    "title": "Chỉ lưu 4 số cuối & kiểm tra ảnh hưởng khi mất thẻ",
+    "body": "Chỉ lưu tên gợi nhớ, 4 số cuối và tháng hết hạn — số thẻ đầy đủ (PAN), CVV và PIN bị chặn tuyệt đối. Dùng công cụ mô phỏng tác động để thấy ngay toàn bộ gói đăng ký bị ảnh hưởng nếu thẻ bị mất hoặc đổi mới.",
+    "actionLabel": "Mở Gói đăng ký",
+    "keywords": [
+      "phương thức",
+      "thẻ",
+      "4 số cuối",
+      "hết hạn",
+      "ảnh hưởng",
+      "pan"
+    ]
+  },
+  "methods-expired-card-signal": {
+    "title": "Một thẻ thanh toán đang hoạt động đã hết hạn",
+    "body": "Rà soát các gói đăng ký đang liên kết và cập nhật phương thức thanh toán để tránh hóa đơn định kỳ bị gián đoạn ngoài ý muốn.",
+    "actionLabel": "Rà soát Gói đăng ký",
+    "keywords": [
+      "thẻ",
+      "hết hạn",
+      "phương thức thanh toán",
+      "gói đăng ký"
+    ]
+  },
+  "forecast-horizon-whatif": {
+    "title": "Dự báo dòng tiền & kịch bản giả định tạm thời",
+    "body": "Dự báo kết hợp số dư hiện tại, dòng tiền định kỳ, gói đăng ký, khoản vay và mức chi tiêu biến đổi lịch sử trong 1–12 tháng. Các điều chỉnh giả định chỉ nằm trong bộ nhớ tạm và không bao giờ sửa sổ cái.",
+    "keywords": [
+      "dự báo",
+      "mô phỏng",
+      "giả định",
+      "khung thời gian",
+      "dòng tiền"
+    ]
+  },
+  "forecast-insufficient-history-signal": {
+    "title": "Cần ít nhất một tháng lịch sử đầy đủ cho chi tiêu biến đổi",
+    "body": "Nếu chưa có đủ một tháng dương lịch giao dịch đã ghi sổ, chi tiêu biến đổi sẽ mặc định bằng 0. Hãy nhập một sao kê CSV gần đây để đường cơ sở sát thực tế hơn.",
+    "actionLabel": "Hướng dẫn nhập CSV",
+    "keywords": [
+      "dự báo",
+      "lịch sử",
+      "đường cơ sở",
+      "csv",
+      "nhập sao kê"
+    ]
+  },
+  "projects-envelope-exclude-typical": {
+    "title": "Tách riêng sửa chữa & du lịch khỏi ngân sách tháng",
+    "body": "Gom giao dịch thực tế, khoản hoàn tiền và chi phí dự kiến vào chung một phong bì dự án. Bật «Loại khỏi chi tiêu thông thường» để các dự án lớn không làm méo mức chi bình quân hằng tháng.",
+    "keywords": [
+      "dự án",
+      "sửa nhà",
+      "du lịch",
+      "chi tiêu thông thường",
+      "phong bì"
+    ]
+  },
+  "projects-incomplete-signal": {
+    "title": "Tổng dự án đang thiếu tỷ giá ngoại tệ",
+    "body": "Một hoặc nhiều khoản ngoại tệ trong dự án này chưa có tỷ giá cho ngày phát sinh. Làm mới tỷ giá miễn phí hoặc nhập tỷ giá thủ công để tính đủ tổng chi phí.",
+    "actionLabel": "Mở Định giá",
+    "keywords": [
+      "dự án",
+      "tỷ giá",
+      "chưa đầy đủ",
+      "tiền tệ"
+    ]
+  },
+  "personal-loans-pseudonyms": {
+    "title": "Chia hóa đơn & khoản vay thân quen bằng biệt danh cục bộ",
+    "body": "Đánh dấu bạn bè hoặc người thân bằng biệt danh ngắn cục bộ (không lưu email hay số điện thoại cá nhân PII). Chuyển đổi giữa chế độ chuẩn và thận trọng để chọn có tính các khoản phải thu đang mở vào tài sản ròng hay không.",
+    "keywords": [
+      "khoản vay cá nhân",
+      "giấy nợ",
+      "chia tiền",
+      "phải thu",
+      "biệt danh"
+    ]
+  },
+  "personal-loans-open-signal": {
+    "title": "Ghi nhận hoàn trả một phần hoặc cấn trừ số dư",
+    "body": "Dùng nút Tất toán trên khoản vay đang mở để ghi chuyển khoản, tiền mặt hoàn trả hoặc cấn trừ hai chiều mà không làm thay đổi giao dịch chi tiêu gốc.",
+    "keywords": [
+      "khoản vay cá nhân",
+      "tất toán",
+      "hoàn trả",
+      "cấn trừ"
+    ]
+  },
+  "contracts-notice-windows": {
+    "title": "Không bao giờ bỏ lỡ hạn báo trước hợp đồng",
+    "body": "Theo dõi hợp đồng bảo hiểm, thuê nhà, điện nước và viễn thông kèm thời hạn báo trước rõ ràng. Tresorium tự tính ngày hủy muộn nhất trước khi hợp đồng âm thầm gia hạn tự động.",
+    "keywords": [
+      "hợp đồng",
+      "báo trước",
+      "hạn chót",
+      "tự động gia hạn",
+      "bảo hiểm"
+    ]
+  },
+  "contracts-expiring-signal": {
+    "title": "Sắp đến hạn báo trước hợp đồng",
+    "body": "Rà soát các hợp đồng sắp chạm hạn báo trước để kịp thời thương lượng lại, đổi nhà cung cấp hoặc hủy trước kỳ gia hạn tự động.",
+    "keywords": [
+      "hợp đồng",
+      "sắp hết hạn",
+      "hạn chót",
+      "gia hạn"
+    ]
+  },
+  "inflation-l1-categories": {
+    "title": "Lạm phát cá nhân Cấp 1 từ chi tiêu định kỳ",
+    "body": "Cấp 1 tự động so sánh mức chi thực tế cùng kỳ năm trước theo từng danh mục và gói đăng ký định kỳ, tách bạch biến động giá khỏi thay đổi số lượng.",
+    "keywords": [
+      "lạm phát",
+      "lạm phát cá nhân",
+      "cùng kỳ",
+      "danh mục",
+      "cấp 1"
+    ]
+  },
+  "inflation-l2-basket": {
+    "title": "Giỏ hàng hóa Cấp 2 & phát hiện giảm định lượng",
+    "body": "Cấp 2 theo dõi đơn giá chuẩn xác (theo kg, lít hoặc cái) từ các dòng mục hàng trên biên lai đã xác nhận và cảnh báo khi bao bì bị thu nhỏ mà giá vẫn giữ nguyên (shrinkflation).",
+    "keywords": [
+      "lạm phát",
+      "giỏ hàng",
+      "giảm định lượng",
+      "mục hàng biên lai",
+      "cấp 2"
+    ]
+  },
+  "inflation-consent-signal": {
+    "title": "Xác nhận chấp thuận giỏ hàng riêng tư để mở Cấp 2",
+    "body": "Giỏ hàng hóa là dữ liệu hoàn toàn riêng tư của bạn. Hãy cấp chấp thuận rõ ràng tại màn hình này để bắt đầu chuẩn hóa các mục hàng trên biên lai vào chỉ số lạm phát cá nhân.",
+    "keywords": [
+      "lạm phát",
+      "chấp thuận",
+      "giỏ hàng",
+      "riêng tư"
+    ]
+  }
+}

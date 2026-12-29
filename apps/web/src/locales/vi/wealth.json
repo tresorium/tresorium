@@ -1,0 +1,901 @@
+{
+  "crypto": {
+    "title": "Số dư tiền mã hóa",
+    "watchOnlyBadge": "Chỉ theo dõi",
+    "subtitle": "Theo dõi địa chỉ công khai, vị thế thủ công, nhập CSV từ sàn giao dịch và đối soát số dư.",
+    "includeArchived": "Hiện đã lưu trữ",
+    "disabledTitle": "Mô-đun Đầu tư đang tắt",
+    "disabledDescription": "Bật Đầu tư & tài sản ròng trong Thiết lập không gian để theo dõi số dư tiền mã hóa.",
+    "enableModuleAction": "Mở Thiết lập không gian",
+    "errorTitle": "Không thể tải dữ liệu tiền mã hóa",
+    "errorDescription": "Kiểm tra kết nối và thử làm mới.",
+    "securityNoticeTitle": "Chỉ dùng địa chỉ công khai — không bao giờ dán khóa riêng hay cụm từ hạt giống",
+    "securityNoticeBody": "Thêm địa chỉ công khai sẽ tiết lộ địa chỉ đó cho nhà cung cấp RPC/Esplora blockchain đã cấu hình khi kiểm tra số dư. Khóa riêng (WIF, hex, xprv, cặp khóa Solana), tệp keystore và cụm từ hạt giống 12–24 từ bị từ chối nghiêm ngặt.",
+    "actions": {
+      "addAddress": "Thêm địa chỉ công khai",
+      "addManual": "Thêm vị thế thủ công",
+      "importCsv": "Nhập CSV sàn giao dịch",
+      "refreshBalance": "Làm mới số dư",
+      "archive": "Lưu trữ",
+      "retry": "Thử lại",
+      "cancel": "Hủy",
+      "save": "Lưu",
+      "updateValuations": "Cập nhật định giá",
+      "openConnections": "Nguồn dữ liệu"
+    },
+    "toasts": {
+      "addressAdded": "Đã lưu địa chỉ công khai chỉ theo dõi.",
+      "balanceRefreshed": "Đã ghi nhận ảnh chụp số dư quan sát được.",
+      "addressArchived": "Đã lưu trữ địa chỉ; lịch sử quan sát được giữ nguyên.",
+      "manualAdded": "Đã lưu vị thế tiền mã hóa thủ công.",
+      "csvImported": "Đã nhập {{imported}} dòng (bỏ qua {{duplicates}} bản trùng).",
+      "reconciled": "Đã ghi nhận quyết định đối soát."
+    },
+    "addresses": {
+      "title": "Địa chỉ công khai đang theo dõi",
+      "description": "Số dư giao ngay gốc chỉ đọc được truy vấn trực tiếp từ các nút chuỗi công khai.",
+      "emptyTitle": "Chưa có địa chỉ chỉ theo dõi nào",
+      "emptyDescription": "Thêm địa chỉ công khai Bitcoin, EVM hoặc Solana sau khi xác nhận thông báo về nhà cung cấp.",
+      "archived": "Đã lưu trữ",
+      "neverObserved": "Chưa truy vấn",
+      "observedAt": "Quan sát lúc {{time}}",
+      "historyCount": "Lịch sử ({{count}})",
+      "showEmpty": "Thêm địa chỉ chỉ xem",
+      "hideEmpty": "Ẩn"
+    },
+    "manual": {
+      "title": "Vị thế thủ công & CSV sàn giao dịch",
+      "description": "Tài sản tự ghi nhận được giữ tách biệt khỏi ảnh chụp nút quan sát.",
+      "emptyTitle": "Chưa có vị thế thủ công nào",
+      "emptyDescription": "Thêm lô tiền mã hóa thủ công hoặc nhập sao kê CSV từ sàn giao dịch.",
+      "costBasis": "Giá vốn",
+      "source": {
+        "manual": "Thủ công",
+        "exchange_csv": "CSV sàn giao dịch"
+      }
+    },
+    "reconciliation": {
+      "title": "Đối soát số dư",
+      "description": "Lượng nắm giữ sổ cái thủ công và số dư chuỗi quan sát có thể lệch khi có giao dịch chuyển hoặc phí mới.",
+      "conflictCount": "{{count}} sai lệch",
+      "manualVsObserved": "Thủ công: {{manual}} {{symbol}} · Quan sát: {{observed}} {{symbol}} · Lệch: {{delta}} {{symbol}}",
+      "preferObserved": "Ưu tiên quan sát",
+      "preferManual": "Ưu tiên thủ công",
+      "status": {
+        "aligned": "Đã khớp",
+        "conflict": "Sai lệch",
+        "resolved": "Đã xử lý",
+        "pending_observation": "Chờ quan sát",
+        "manual_only": "Chỉ nhập thủ công"
+      },
+      "manualOnlyDetail": "Chưa theo dõi địa chỉ on-chain — số dư thủ công: {{manual}} {{symbol}}"
+    },
+    "prices": {
+      "title": "Giá giao ngay & lịch sử CoinGecko",
+      "description": "Định giá lưu đệm cho các tài sản bạn đang theo dõi.",
+      "points": "{{count}} điểm giá",
+      "spotAt": "Báo giá {{time}} · {{source}}",
+      "dayCol": "Ngày",
+      "timestampCol": "Thời điểm báo giá",
+      "priceCol": "Giá",
+      "noHistory": "Chưa có điểm giá lịch sử nào.",
+      "stale": "Bộ đệm cũ",
+      "entitlementMissing": "Làm mới báo giá yêu cầu quyền truy cập nguồn giá",
+      "sources": {
+        "manual_entry": "Manual entry"
+      }
+    },
+    "addressDialog": {
+      "title": "Thêm địa chỉ công khai chỉ theo dõi",
+      "description": "Chỉ nhập địa chỉ nhận công khai. Không bao giờ dán khóa riêng hay cụm từ khôi phục.",
+      "secretWarning": "Kiểm tra bảo mật: khóa WIF, khóa riêng 64-hex, xprv, keystore và cụm từ hạt giống 12–24 từ bị chặn trước mọi yêu cầu RPC.",
+      "labelPlaceholder": "VD: Ví cứng lạnh BTC",
+      "addressPlaceholder": "bc1q..., 0x... hoặc địa chỉ Solana",
+      "disclosureCheckbox": "Tôi hiểu rằng truy vấn số dư này sẽ tiết lộ địa chỉ công khai cho nhà cung cấp RPC/Esplora bên ngoài.",
+      "fetchInitial": "Lấy số dư on-chain hiện tại ngay lập tức"
+    },
+    "manualDialog": {
+      "title": "Thêm vị thế tiền mã hóa thủ công",
+      "description": "Ghi nhận tài sản nắm giữ mà không thay đổi ảnh chụp RPC quan sát."
+    },
+    "csvDialog": {
+      "title": "Nhập CSV sàn giao dịch",
+      "description": "Phân tích xác định giao dịch mua, bán, nạp, rút và phí giao ngay.",
+      "useTemplate": "Điền CSV mẫu"
+    },
+    "fields": {
+      "chain": "Mạng lưới",
+      "visibility": "Hiển thị",
+      "label": "Nhãn",
+      "address": "Địa chỉ công khai",
+      "symbol": "Mã tài sản",
+      "tradeKind": "Chiều",
+      "quantity": "Số lượng",
+      "acquiredAt": "Thời điểm",
+      "costBasis": "Giá vốn",
+      "currency": "Tiền tệ",
+      "externalId": "Mã ngoài (tùy chọn)",
+      "notes": "Ghi chú (tùy chọn)",
+      "csvText": "Nội dung CSV"
+    },
+    "errors": {
+      "secretForbidden": "Nghiêm cấm khóa riêng, cụm từ hạt giống và keystore.",
+      "cardSecretForbidden": "Nghiêm cấm thông tin bí mật thẻ.",
+      "disclosureRequired": "Hãy xác nhận việc tiết lộ địa chỉ công khai cho nhà cung cấp RPC/Esplora trước.",
+      "invalidAddress": "Nhập địa chỉ công khai hợp lệ cho mạng lưới đã chọn.",
+      "unsupportedChain": "Mạng blockchain không được hỗ trợ.",
+      "duplicateAddress": "Địa chỉ công khai này đã được đăng ký trong phạm vi này.",
+      "chainMismatch": "Nút RPC trả về chain ID khác dự kiến.",
+      "duplicateExternalId": "Đã tồn tại vị thế có mã ngoài này.",
+      "coingeckoMismatch": "ID tài sản CoinGecko phải khớp với đồng tiền gốc của mạng lưới.",
+      "invalidCsv": "Không thể phân tích các dòng CSV sàn giao dịch.",
+      "invalidQuantity": "Kiểm tra số lượng, giá và định dạng ngày.",
+      "moduleDisabled": "Hãy bật Đầu tư & tài sản ròng trong Thiết lập không gian trước.",
+      "forbidden": "Vai trò không gian của bạn không cho phép thao tác này.",
+      "generic": "Không thể hoàn tất yêu cầu tiền mã hóa. Vui lòng thử lại."
+    },
+    "summary": {
+      "holdingsValue": "Giá trị tiền mã hóa",
+      "observedValue": "Giá trị ví đang theo dõi",
+      "manualValue": "Giá trị nhập thủ công",
+      "observedAlso": "Ví đang theo dõi: {{amount}}",
+      "noValuationYet": "Chưa có định giá thị trường",
+      "valuedCount": "{{valued}} vị thế đã định giá",
+      "positionsCount": "Mục đang theo dõi",
+      "positionsSub": "{{manual}} thủ công · {{addresses}} theo dõi",
+      "observedAlsoLabel": "Ví theo dõi:",
+      "closedManualPositions": "Tất cả vị thế thủ công đã đóng",
+      "partialValuation": "Định giá một phần: {{valued}} trên {{open}} tài sản đang mở"
+    },
+    "chains": {
+      "other": "Other network"
+    },
+    "tradeKinds": {
+      "buy": "Buy",
+      "sell": "Sell",
+      "deposit": "Deposit",
+      "withdrawal": "Withdrawal",
+      "fee": "Fee"
+    }
+  },
+  "metals": {
+    "title": "Kim loại quý vật chất",
+    "subtitle": "Tiền xu, thỏi, khối lượng nguyên chất chính xác, định giá chênh lệch mua lại và tỷ giá chốt chính thức NBP.",
+    "refresh": "Làm mới báo giá",
+    "refreshing": "Đang làm mới…",
+    "addLot": "Thêm lô kim loại",
+    "disabled": {
+      "title": "Đầu tư & tài sản ròng đang tắt",
+      "description": "Bật Đầu tư & tài sản ròng trong Thiết lập không gian để theo dõi vàng, bạc, bạch kim và paladi vật chất.",
+      "action": "Mở thiết lập không gian"
+    },
+    "controls": {
+      "unitLabel": "Đơn vị hiển thị",
+      "unitGrams": "Gam (g)",
+      "unitOunces": "Ounce troy (t oz)",
+      "currencyLabel": "Tiền tệ",
+      "metalLabel": "Kim loại biểu đồ",
+      "includeArchived": "Hiện đã lưu trữ"
+    },
+    "metalNames": {
+      "XAU": "Vàng (XAU)",
+      "XAG": "Bạc (XAG)",
+      "XPT": "Bạch kim (XPT)",
+      "XPD": "Paladi (XPD)"
+    },
+    "forms": {
+      "coin": "Tiền xu",
+      "bar": "Thỏi / miếng",
+      "other": "Khác"
+    },
+    "visibility": {
+      "shared": "Chung",
+      "private": "Riêng tư"
+    },
+    "summary": {
+      "costLabel": "Giá vốn mua vào",
+      "spotLabel": "Giá trị giao ngay",
+      "buybackLabel": "Giá trị mua lại (sau chênh lệch)",
+      "spreadCostLabel": "Chi phí chênh lệch đại lý",
+      "spotGainLabel": "so với giao ngay",
+      "buybackGainLabel": "so với mua lại",
+      "lotsCount": "Đã định giá {{valued}} / {{total}} lô",
+      "pureMassLabel": "Khối lượng nguyên chất",
+      "fxOrQuoteMissing": "Đang chờ báo giá hoặc tỷ giá FX",
+      "byMetalTitle": "Nắm giữ theo kim loại"
+    },
+    "chart": {
+      "title": "Giá giao ngay quốc tế & lịch sử",
+      "description": "Đơn vị hiển thị ({{unit}}) và tiền tệ ({{currency}}) chỉ quy đổi giá; khối lượng nguyên chất đã lưu không bao giờ thay đổi.",
+      "spotNow": "Giao ngay: {{price}}",
+      "delayedNotice": "Độ trễ nguồn: ~{{seconds}} giây ({{tier}} · {{source}})",
+      "delayLive": "Nguồn dữ liệu: {{tier}} · {{source}}",
+      "stale": "Bộ đệm cũ",
+      "entitlementMissing": "Làm mới trực tiếp yêu cầu quyền truy cập báo giá; đang hiển thị dữ liệu đệm hoặc thủ công.",
+      "pollHint": "Tự động làm mới mỗi {{seconds}} giây khi thẻ đang mở.",
+      "tradingViewNotice": "Biểu đồ tương tác hỗ trợ bởi TradingView Lightweight Charts™ (Apache-2.0, Copyright TradingView, Inc.).",
+      "tradingViewLinkLabel": "TradingView",
+      "noHistory": "Chưa có điểm giá lịch sử nào được lưu đệm cho kim loại đã chọn.",
+      "tableCaption": "Bảng lịch sử giá truy cập dễ dàng khớp chuỗi biểu đồ",
+      "colDay": "Ngày",
+      "colQuotedAt": "Báo giá lúc",
+      "colPricePerUnit": "Giá ({{currency}} / {{unit}})",
+      "colSource": "Nguồn",
+      "scopeLabel": "Phạm vi chuỗi giá"
+    },
+    "nbp": {
+      "title": "Tham chiếu vàng chính thức NBP (PLN/g)",
+      "badge": "goldPL:XAU · Chốt giá",
+      "description": "Giá chốt vàng nguyên chất (1000‰) chính thức theo gam của Narodowy Bank Polski, tách biệt và không bao giờ trộn lẫn với nguồn giao ngay XAU quốc tế.",
+      "noQuote": "Chưa có giá vàng NBP chính thức nào trong bộ đệm.",
+      "rateLabel": "Giá chốt chính thức",
+      "effectiveDayLabel": "Ngày hiệu lực: {{day}}",
+      "separationNote": "Chỉ để tham chiếu — tài sản giao ngay quốc tế ở trên vẫn theo {{instrument}}.",
+      "colDay": "Ngày hiệu lực",
+      "colRate": "Giá NBP (PLN/g)"
+    },
+    "lots": {
+      "title": "Các lô kim loại vật chất",
+      "description": "Khối lượng thô hữu tỷ chính xác, độ tinh khiết (‰) và khối lượng nguyên chất được bảo toàn bất biến khi đổi đơn vị và tiền tệ.",
+      "emptyTitle": "Chưa ghi nhận lô kim loại nào",
+      "emptyDescription": "Thêm tiền xu, thỏi hoặc lô kim loại quý vật chất khác để theo dõi khối lượng nguyên chất và giá trị mua lại.",
+      "viewerNotice": "Quyền người xem là chỉ đọc. Nhờ chủ sở hữu hoặc biên tập viên không gian thêm hoặc cập nhật lô.",
+      "pureLabel": "Khối lượng nguyên chất",
+      "grossLabel": "Thô × độ tinh khiết",
+      "spreadLabel": "Chênh lệch mua lại",
+      "acquiredLabel": "Ngày mua",
+      "costLabel": "Giá vốn",
+      "spotLabel": "Giao ngay",
+      "buybackLabel": "Mua lại",
+      "archivedBadge": "Đã lưu trữ",
+      "edit": "Sửa",
+      "archive": "Lưu trữ",
+      "archiveConfirmTitle": "Lưu trữ lô kim loại?",
+      "archiveConfirmDescription": "Lưu trữ sẽ loại {{name}} khỏi tổng đang hoạt động nhưng vẫn giữ bản ghi lịch sử.",
+      "archiveConfirmAction": "Lưu trữ lô"
+    },
+    "dialog": {
+      "createTitle": "Thêm lô kim loại vật chất",
+      "createDescription": "Ghi nhận trọng lượng xu hoặc thỏi, độ tinh khiết theo phần nghìn (‰), giá mua và chênh lệch mua lại của đại lý.",
+      "editTitle": "Sửa lô kim loại",
+      "editDescription": "Cập nhật trọng lượng, độ tinh khiết, giá vốn mua hoặc chênh lệch đại lý đã ghi.",
+      "unitMassNote": "Khối lượng nguyên chất được tính một lần bằng số hữu tỷ chính xác từ khối lượng thô và độ tinh khiết."
+    },
+    "fields": {
+      "visibility": "Hiển thị",
+      "metalCode": "Kim loại",
+      "form": "Dạng",
+      "name": "Tên lô",
+      "namePlaceholder": "VD: Xu vàng Britannia 1 oz",
+      "units": "Số lượng",
+      "grossWeight": "Khối lượng thô mỗi đơn vị",
+      "grossUnit": "Đơn vị khối lượng nhập",
+      "purityPerMille": "Độ tinh khiết (‰)",
+      "acquiredOn": "Ngày mua",
+      "costAmount": "Tổng giá vốn mua",
+      "costCurrency": "Tiền tệ giá vốn",
+      "spreadPercent": "Chênh lệch mua lại (%)",
+      "notes": "Ghi chú (tùy chọn)"
+    },
+    "errors": {
+      "moduleDisabled": "Hãy bật Đầu tư & tài sản ròng trong Thiết lập không gian trước.",
+      "forbidden": "Vai trò không gian của bạn không cho phép chỉnh sửa lô kim loại.",
+      "notFound": "Không tìm thấy lô kim loại này trong phạm vi hiện hành.",
+      "cardSecretForbidden": "Nghiêm cấm thông tin bí mật thẻ.",
+      "invalidLot": "Kiểm tra khối lượng, độ tinh khiết (0 < ‰ ≤ 1000), giá vốn và chênh lệch (0–100%).",
+      "generic": "Không thể tải hoặc cập nhật dữ liệu kim loại quý. Vui lòng thử lại."
+    },
+    "actions": {
+      "updateValuations": "Cập nhật định giá",
+      "openConnections": "Nguồn dữ liệu"
+    }
+  },
+  "property": {
+    "title": "Bất động sản, phương tiện & nợ",
+    "subtitle": "Định giá bất động sản & phương tiện, lịch trả nợ chính xác và kế hoạch tất toán nợ.",
+    "errorTitle": "Không thể tải dữ liệu bất động sản & nợ",
+    "moduleDisabledTitle": "Đầu tư & tài sản ròng đang tắt",
+    "moduleDisabledDescription": "Bật mô-đun trong Thiết lập không gian để theo dõi bất động sản, khoản vay và kế hoạch trả nợ.",
+    "openSetup": "Mở Thiết lập không gian",
+    "refresh": "Làm mới",
+    "addProperty": "Thêm tài sản",
+    "editProperty": "Sửa tài sản",
+    "propertyDialogDesc": "Theo dõi mua vào, tiền thu thanh lý tùy chọn và chi tiết tài sản.",
+    "addAppraisal": "Định giá",
+    "addLoan": "Thêm khoản vay",
+    "editLoan": "Sửa khoản vay",
+    "loanDialogDesc": "Khấu hao hữu tỷ chính xác; cập nhật lãi suất hoặc chế độ sẽ tính lại các kỳ trả góp tương lai.",
+    "recordPayment": "Ghi thanh toán",
+    "kpiAssets": "Giá trị tài sản",
+    "kpiAssetsSub": "{{active}} đang giữ · {{disposed}} đã bán",
+    "kpiDebt": "Dư nợ còn lại",
+    "kpiDebtSub": "{{active}} đang mở · {{closed}} đã tất toán",
+    "kpiEquity": "Giá trị BĐS ròng",
+    "fxMissingNote": "{{count}} mục thiếu tỷ giá FX sang tiền tệ cơ sở",
+    "assetsTitle": "Bất động sản & phương tiện",
+    "assetsDescription": "Ngày mua/bán và dòng thời gian định giá định kỳ.",
+    "assetsEmptyTitle": "Chưa có bất động sản hoặc phương tiện nào",
+    "assetsEmptyDescription": "Thêm bất động sản hoặc phương tiện để ghi định giá và khoản vay liên kết.",
+    "disposedBadge": "Đã bán {{day}}",
+    "acquiredMeta": "Mua {{day}} · Giá vốn {{cost}}",
+    "proceedsMeta": "Thu về {{amount}}",
+    "gainLossLabel": "Lãi/Lỗ {{amount}}",
+    "equityLabel": "Vốn ròng {{amount}}",
+    "appraisalTimelineTitle": "Lịch sử định giá",
+    "loansTitle": "Khoản vay & thế chấp",
+    "loansDescription": "Các kỳ trả thực tế đã ghi sổ luôn tách biệt nghiêm ngặt khỏi lịch dự báo tương lai.",
+    "loansEmptyTitle": "Chưa ghi nhận khoản vay nào",
+    "loansEmptyDescription": "Thêm khoản vay mua nhà, vay mua xe hoặc vay cá nhân để theo dõi trả góp và trả trước.",
+    "closedBadge": "Đã tất toán",
+    "loanMeta": "{{rate}}/năm · Kỳ trả {{payment}} · còn {{remaining}}/{{term}} tháng",
+    "principalMeta": "Gốc ban đầu {{amount}}",
+    "actualTab": "Thực tế ({{count}})",
+    "forecastTab": "Dự báo ({{months}}T)",
+    "actualSummary": "Đã trả {{total}} (lãi {{interest}})",
+    "forecastSummary": "Lãi dự báo còn lại {{interest}}",
+    "actualEmpty": "Chưa ghi nhận kỳ trả thực tế nào.",
+    "forecastEmpty": "Không còn kỳ trả góp nào theo lịch.",
+    "plannerTitle": "Kế hoạch trả nợ",
+    "plannerDescription": "So sánh avalanche và snowball với tự động dồn khoản trả của các khoản vay đã xong.",
+    "extraMonthlyLabel": "Ngân sách trả thêm hằng tháng ({{currency}})",
+    "simulate": "Mô phỏng",
+    "simulating": "Đang mô phỏng…",
+    "plannerEmpty": "Thêm một khoản vay đang mở có dư nợ dương để mô phỏng chiến lược trả nợ.",
+    "baselineCard": "Chỉ trả tối thiểu",
+    "monthsCount": "{{months}} tháng",
+    "totalInterestLabel": "Tiền lãi {{amount}}",
+    "debtFreeDateLabel": "Hết nợ {{date}}",
+    "recommendedBadge": "Lãi thấp nhất",
+    "savedSummary": "Tiết kiệm {{interest}} · nhanh hơn {{months}} tháng",
+    "visPrivate": "Riêng tư",
+    "visShared": "Chung",
+    "noneProperty": "Không có",
+    "colDate": "Ngày",
+    "colMethod": "Phương pháp",
+    "colValue": "Giá trị",
+    "colNotes": "Ghi chú",
+    "colOpening": "Đầu kỳ",
+    "colPrincipal": "Gốc",
+    "colInterest": "Lãi",
+    "colExtra": "Trả thêm",
+    "colTotal": "Tổng",
+    "colOutstanding": "Dư nợ",
+    "colLoan": "Khoản vay",
+    "colBalance": "Dư nợ",
+    "colRate": "Lãi suất",
+    "colPayoffMonth": "Tháng",
+    "colDebtFreeDate": "Ngày hết nợ",
+    "assetKinds": {
+      "real_estate": "Bất động sản",
+      "vehicle": "Phương tiện"
+    },
+    "methods": {
+      "manual": "Thủ công",
+      "appraisal": "Thẩm định",
+      "market_index": "Chỉ số thị trường",
+      "purchase": "Giá mua",
+      "disposal": "Thanh lý"
+    },
+    "loanKinds": {
+      "mortgage": "Vay mua nhà",
+      "auto": "Vay mua xe",
+      "personal": "Vay tiêu dùng",
+      "credit_card": "Thẻ tín dụng",
+      "student": "Vay sinh viên",
+      "other": "Khác"
+    },
+    "modes": {
+      "shorten": "Rút ngắn kỳ hạn",
+      "reduce": "Giảm tiền trả hằng tháng"
+    },
+    "strategies": {
+      "avalanche": "Avalanche (lãi suất cao nhất)",
+      "snowball": "Snowball (dư nợ nhỏ nhất)"
+    },
+    "fields": {
+      "visibility": "Hiển thị",
+      "currency": "Tiền tệ",
+      "kind": "Loại",
+      "name": "Tên",
+      "lender": "Bên cho vay (tùy chọn)",
+      "acquiredOn": "Ngày mua",
+      "acquisitionCost": "Giá mua",
+      "disposedOn": "Ngày bán / thanh lý",
+      "disposalProceeds": "Tiền thu thanh lý",
+      "notes": "Ghi chú",
+      "prepaymentMode": "Hiệu ứng trả trước",
+      "principal": "Tiền gốc",
+      "ratePct": "Lãi suất năm (%)",
+      "termMonths": "Kỳ hạn (tháng)",
+      "remainingMonths": "Còn lại (tháng)",
+      "linkedProperty": "Tài sản liên kết",
+      "startedOn": "Ngày bắt đầu",
+      "extraPrepayment": "Trả trước thêm",
+      "extraOnly": "Chỉ trả trước (ngoài ngày đến hạn hằng tháng)",
+      "paymentOverride": "Ghi đè số tiền trả (tùy chọn)"
+    },
+    "errors": {
+      "moduleDisabled": "Hãy bật Đầu tư & tài sản ròng trong Thiết lập không gian trước.",
+      "forbidden": "Vai trò của bạn không cho phép chỉnh sửa tài sản hoặc khoản vay.",
+      "notFound": "Không tìm thấy tài sản hoặc khoản vay trong phạm vi hiện hành.",
+      "cardSecretForbidden": "Nghiêm cấm thông tin bí mật thẻ.",
+      "conflict": "Thao tác này xung đột với trạng thái tài sản hoặc khoản vay hiện tại.",
+      "invalidInput": "Kiểm tra lại ngày, số tiền, lãi suất và kỳ hạn.",
+      "generic": "Không thể tải hoặc cập nhật dữ liệu bất động sản và khoản vay."
+    },
+    "plannerToggle": "Mở mô phỏng",
+    "acquiredDayPrefix": "Mua ngày {{day}} · Giá vốn",
+    "proceedsPrefix": "Tiền thu bán",
+    "gainLossPrefix": "Lãi/lỗ",
+    "equityPrefix": "Vốn chủ sở hữu"
+  },
+  "netWorth": {
+    "title": "Lịch sử tài sản ròng",
+    "subtitle": "Tái dựng tài sản đa lớp hằng ngày không nhìn trước dữ liệu và không lùi ngày ví.",
+    "recompute": "Tính lại lịch sử",
+    "recomputing": "Đang tính lại…",
+    "openSetup": "Mở thiết lập không gian",
+    "disabledTitle": "Đầu tư & tài sản ròng đang tắt",
+    "disabledDescription": "Bật mô-đun trong Thiết lập không gian để xem lịch sử tài sản ròng hằng ngày.",
+    "errorTitle": "Không thể tải lịch sử tài sản ròng",
+    "emptyTitle": "Chưa có lịch sử tài sản ròng",
+    "emptyDescription": "Chạy tính lại để tái dựng tài sản, nợ phải trả và tài sản ròng hằng ngày.",
+    "kpi": {
+      "total": "Tài sản ròng",
+      "assets": "Tổng tài sản",
+      "liabilities": "Nợ phải trả",
+      "status": "Độ đầy đủ",
+      "change": "Thay đổi trong kỳ: {{delta}}",
+      "generation": "Thế hệ #{{gen}}",
+      "twr": "Lợi suất theo thời gian (TWR)",
+      "xirr": "Lợi suất theo dòng tiền (XIRR)",
+      "twrSub": "{{count}} tiểu kỳ",
+      "xirrSub": "{{flows}} dòng tiền ngoài, đã loại {{transfers}} chuyển khoản",
+      "unavailable": "Không khả dụng",
+      "changeIncludesContributions": "Thay đổi kỳ (gồm tiền nạp): {{delta}}"
+    },
+    "perfWarn": {
+      "EMPTY_PERIODS": "Cần ít nhất 2 ngày",
+      "MISSING_BOUNDARY_VALUATION": "Thiếu định giá mốc biên",
+      "NON_POSITIVE_START": "Số dư đầu kỳ không dương",
+      "INSUFFICIENT_FLOWS": "Cần các dòng tiền ngược chiều",
+      "NO_SIGN_CHANGE": "Dòng tiền không đổi dấu",
+      "MULTIPLE_SIGN_CHANGES": "Nhiều nghiệm — cần phân tích thủ công",
+      "UNRESOLVED_BRACKET": "Ngoài miền giải",
+      "UNRESOLVED_CONVERGENCE": "Không hội tụ"
+    },
+    "status": {
+      "complete": "Đầy đủ",
+      "gaps": "Thiếu {{count}} báo giá"
+    },
+    "chart": {
+      "title": "Tài sản ròng theo thời gian",
+      "attribution": "Biểu đồ bởi TradingView",
+      "partialNotice": "Biểu đồ dùng định giá một phần: {{instruments}} tài sản thiếu giá ({{gaps}} khoảng trống).",
+      "insufficientHistory": "Cần ít nhất 2 bản ghi theo ngày để vẽ đường xu hướng.",
+      "includesContributionsNote": "Biến động tài sản ròng phản ánh cả thị trường lẫn khoản nạp/rút của bạn."
+    },
+    "breakdown": {
+      "title": "Cơ cấu tài sản & nợ phải trả",
+      "cash": "Tiền mặt & tiền gửi",
+      "broker": "Chứng khoán môi giới",
+      "wallet": "Ví đang theo dõi",
+      "walletUnobserved": "Chưa quan sát",
+      "manualCrypto": "Tiền mã hóa thủ công",
+      "metals": "Kim loại quý",
+      "property": "Bất động sản & phương tiện",
+      "bonds": "Trái phiếu",
+      "receivables": "Phải thu cá nhân",
+      "loans": "Khoản vay",
+      "payables": "Phải trả cá nhân",
+      "unvalued": "Chưa định giá",
+      "partial": "Định giá một phần"
+    },
+    "gaps": {
+      "title": "Khoảng trống định giá",
+      "description": "Phát hiện {{count}} báo giá thị trường bị thiếu mà không thay thế bằng 0.",
+      "noneDescription": "Mọi tài sản định giá đều có giá cập nhật trong khoảng thời gian chọn.",
+      "groupedDescription": "{{instruments}} tài sản có tổng cộng {{count}} ngày thiếu giá.",
+      "fixInValuations": "Cập nhật định giá",
+      "lastKnown": "Gần nhất: {{day}}",
+      "daysMissing": "Thiếu {{count}} ngày"
+    },
+    "table": {
+      "title": "Ảnh chụp hằng ngày",
+      "day": "Ngày"
+    },
+    "errors": {
+      "moduleDisabled": "Hãy bật Đầu tư & tài sản ròng trong Thiết lập không gian trước.",
+      "forbidden": "Vai trò của bạn không cho phép tính lại tài sản ròng.",
+      "staleEpoch": "Thành viên không gian thay đổi trong lúc tính lại. Hãy thử lại.",
+      "staleRevision": "Bản ghi nền thay đổi trong lúc tính lại. Hãy thử lại.",
+      "generic": "Không thể tải hoặc tính lại lịch sử tài sản ròng."
+    },
+    "tabs": {
+      "overview": "Tổng quan & biểu đồ",
+      "daily": "Chi tiết theo ngày",
+      "fire": "Mô phỏng FIRE",
+      "diagnostics": "Chẩn đoán"
+    },
+    "ranges": {
+      "1M": "1T",
+      "6M": "6T",
+      "1Y": "1N",
+      "3Y": "3N",
+      "ALL": "Tất cả"
+    }
+  },
+  "connections": {
+    "title": "Kết nối & nguồn dữ liệu",
+    "subtitle": "Làm mới nguồn dữ liệu chính thức miễn phí chỉ với một lần nhấp hoặc kết nối khóa API BYOK của riêng bạn — được niêm phong trong két của không gian làm việc.",
+    "byokBadge": "Tự mang khóa (BYOK)",
+    "refreshPage": "Làm mới trạng thái",
+    "loadingTitle": "Đang tải nguồn dữ liệu",
+    "loadingDescription": "Đang kiểm tra nguồn chính thức và trạng thái nhà cung cấp…",
+    "errorTitle": "Không thể tải nguồn dữ liệu",
+    "errorDescription": "Hãy kiểm tra kết nối tới Tresorium và thử lại.",
+    "readOnlyBannerTitle": "Trạng thái kết nối chỉ đọc",
+    "readOnlyBannerMember": "Chỉ chủ sở hữu không gian làm việc mới có thể lưu, kiểm tra hoặc xóa khóa API. Bạn vẫn có thể làm mới các nguồn chính thức miễn phí.",
+    "readOnlyBannerViewer": "Bạn có quyền xem — bạn có thể xem trạng thái nhà cung cấp mà không có quyền truy cập khóa hay làm mới dữ liệu.",
+    "free": {
+      "title": "Nguồn chính thức miễn phí (không cần khóa API)",
+      "description": "Hoạt động sẵn trong mọi không gian làm việc — không cần đăng ký bên ngoài.",
+      "badge": "Không cần khóa API",
+      "refreshButton": "Làm mới nguồn miễn phí ngay",
+      "refreshing": "Đang làm mới…",
+      "viewerDisabledHint": "Làm mới nguồn dữ liệu yêu cầu quyền thành viên hoặc chủ sở hữu.",
+      "fxTitle": "Tỷ giá ngoại tệ NBP / ECB",
+      "fxLatest": "Tỷ giá mới nhất: {{date}}",
+      "fxCurrencies": "Tiền tệ: {{currencies}}",
+      "fxNone": "Không có ngoại tệ trong các tài khoản đang hoạt động",
+      "goldTitle": "Giá vàng NBP (PLN/g)",
+      "goldLatest": "{{price}} PLN/g ({{date}})",
+      "goldPending": "Sẵn sàng làm mới từ NBP",
+      "walletsTitle": "Ví tiền mã hóa on-chain",
+      "walletsCount": "Địa chỉ chỉ xem đang hoạt động: {{count}}",
+      "bondsTitle": "Trái phiếu kho bạc Ba Lan",
+      "bondsCount": "Tính cục bộ (EDO/COI/TOS/ROR/DOR): {{count}}",
+      "refreshedOk": "Đã làm mới nguồn miễn phí (tỷ giá FX: {{fxCount}}, ví: {{walletsCount}}).",
+      "refreshedPartial": "Đã làm mới một phần nguồn miễn phí (tỷ giá FX: {{fxCount}}, ví: {{walletsCount}}). Các giá trị đã lưu đệm vẫn được giữ nguyên.",
+      "cooldownError": "Làm mới nguồn miễn phí đang trong thời gian chờ. Thử lại sau {{seconds}} giây."
+    },
+    "byok": {
+      "sectionTitle": "Khóa API cá nhân tùy chọn (BYOK)",
+      "sectionDescription": "Chỉ kết nối những nguồn bạn cần. Mỗi khóa được niêm phong bằng DEK của không gian làm việc và không bao giờ trả về dạng văn bản thuần."
+    },
+    "status": {
+      "connected": "Đã kết nối",
+      "envConnected": "Biến máy chủ",
+      "notConfigured": "Chưa cấu hình",
+      "keyHint": "Khóa: {{hint}}",
+      "tierLabel": "Gói: {{tier}}",
+      "lastTestedOk": "Kiểm tra gần nhất: OK ({{date}})",
+      "lastTestedError": "Kiểm tra gần nhất: lỗi ({{date}})"
+    },
+    "tiers": {
+      "demo": "Demo (api.coingecko.com)",
+      "coingeckoPro": "Pro (pro-api.coingecko.com)",
+      "free": "Basic / Miễn phí",
+      "paid": "Trả phí",
+      "pro": "Pro"
+    },
+    "actions": {
+      "connectWithTreso": "Hướng dẫn thiết lập ({{minutes}} phút)",
+      "rotateKey": "Đổi khóa",
+      "saveKey": "Niêm phong & lưu",
+      "testKey": "Kiểm tra kết nối",
+      "testing": "Đang kiểm tra…",
+      "deleteKey": "Xóa khóa",
+      "deleting": "Đang xóa…",
+      "openBanks": "Mở kết nối ngân hàng",
+      "openAiSettings": "Mở cài đặt AI",
+      "openValuations": "Định giá hàng loạt",
+      "copyCallbackUrl": "Sao chép URL chuyển hướng",
+      "copied": "Đã sao chép",
+      "configure": "Cấu hình",
+      "copiedNotice": "Đã sao chép vào bộ nhớ tạm.",
+      "copyFailedNotice": "Không thể sao chép — hãy sao chép thủ công."
+    },
+    "form": {
+      "apiKeyLabel": "Khóa API của bạn",
+      "apiKeyPlaceholder": "Dán khóa API…",
+      "tierSelectLabel": "Hạng gói API",
+      "missingApiKey": "Hãy dán khóa API trước khi lưu.",
+      "envManagedNote": "Nhà cung cấp này đang dùng biến môi trường máy chủ. Lưu khóa không gian làm việc sẽ ghi đè trong két đã mã hóa.",
+      "enableAppIdLabel": "Enable Banking Application ID",
+      "enableAppIdPlaceholder": "Dán mã ứng dụng…",
+      "enablePrivateKeyLabel": "Khóa riêng RSA (PEM)",
+      "enablePrivateKeyPlaceholder": "-----BEGIN PRIVATE KEY-----",
+      "enableRedirectLabel": "URL gọi lại cố định (Redirect URL)",
+      "enableMissingFields": "Nhập cả Application ID và khóa riêng RSA (PEM)."
+    },
+    "notices": {
+      "keySaved": "Khóa {{provider}} đã được niêm phong và lưu vào két không gian làm việc.",
+      "keyDeleted": "Đã xóa khóa {{provider}}. Các mức giá đã lưu đệm trước đó vẫn được giữ lại.",
+      "bankConfigSaved": "Thông tin Enable Banking đã được niêm phong trong két không gian làm việc.",
+      "bankConfigDeleted": "Đã xóa cấu hình Enable Banking khỏi két không gian làm việc.",
+      "testOk": "Đã kết nối {{provider}} ({{latencyMs}} ms · {{instrument}}: {{price}} {{currency}}).",
+      "testOkUnsaved": "Khóa {{provider}} đã xác minh ({{latencyMs}} ms · {{instrument}}: {{price}} {{currency}}). Nhấn «Niêm phong & lưu» để lưu lại.",
+      "testRateLimited": "Đã đạt giới hạn kiểm tra cho {{provider}}. Đợi {{seconds}} giây rồi thử lại."
+    },
+    "deleteDialog": {
+      "title": "Xóa thông tin xác thực {{provider}}?",
+      "marketDescription": "Khóa sẽ bị xóa vĩnh viễn khỏi két không gian làm việc. Dữ liệu giá lịch sử đã lưu đệm cho không gian này vẫn được giữ nguyên.",
+      "bankDescription": "Chỉ cho phép xóa cấu hình Enable Banking khi không còn kết nối ngân hàng đang hoạt động hay ủy quyền chờ xử lý trong không gian làm việc này.",
+      "confirm": "Xóa khỏi két"
+    },
+    "techNote": {
+      "summary": "Cách Tresorium bảo vệ khóa API và bộ nhớ đệm giá của bạn",
+      "encryptionBody": "Mỗi khóa đều được mã hóa phong bì (AES-256-GCM) dưới DEK dùng chung của không gian làm việc trước khi lưu vào PostgreSQL có FORCE RLS. Khóa văn bản thuần không bao giờ gửi về trình duyệt hay ghi nhật ký, và bản nháp chưa lưu tự động xóa khi đổi không gian hoặc đăng xuất.",
+      "isolationBody": "Giá tải bằng khóa BYOK của bạn chỉ lưu trong bộ đệm tách biệt theo không gian và phạm vi (riêng tư vs dùng chung) — không bao giờ chia sẻ chéo và không nằm trong tệp xuất ZIP."
+    },
+    "errors": {
+      "notConfigured": "Chưa cấu hình khóa API cho nhà cung cấp này. Hãy dán khóa trước khi kiểm tra.",
+      "rateLimited": "Đã chạm giới hạn tốc độ từ nhà cung cấp hoặc thời gian chờ an toàn. Vui lòng đợi một lát rồi thử lại.",
+      "invalidApiKey": "Nhà cung cấp từ chối khóa API này (HTTP 401). Hãy kiểm tra lại khóa và hạng gói đã chọn.",
+      "entitlementDenied": "Khóa này không có quyền truy cập hạng gói hoặc thị trường được yêu cầu (ví dụ sàn ngoài Mỹ trên gói Basic, hoặc khóa Demo thử ở mức Pro).",
+      "timeout": "Nhà cung cấp không phản hồi trong thời gian quy định. Vui lòng thử lại sau ít phút.",
+      "providerError": "Nhà cung cấp bên ngoài trả về lỗi kỹ thuật khi kiểm tra. Vui lòng thử lại sau.",
+      "invalidTier": "Hạng gói đã chọn không hợp lệ đối với nhà cung cấp này.",
+      "credentialIntegrity": "Kiểm tra toàn vẹn thông tin lưu trong két thất bại. Vui lòng lưu lại khóa.",
+      "bankConfigInUse": "Không thể thay thế hoặc xóa cấu hình Enable Banking khi còn kết nối ngân hàng đang hoạt động, ủy quyền chờ xử lý hoặc tác vụ thu hồi phiên.",
+      "bankConfigChanged": "Cấu hình Enable Banking đã thay đổi trong lúc xử lý. Hãy tải lại trang và thử lại.",
+      "invalidRsaKey": "Hãy cung cấp khóa riêng RSA định dạng PEM hợp lệ (PKCS#1 hoặc PKCS#8).",
+      "invalidRedirectUrl": "Redirect URL phải là một địa chỉ HTTPS hợp lệ.",
+      "forbidden": "Thao tác này yêu cầu quyền chủ sở hữu không gian làm việc.",
+      "generic": "Thao tác thất bại. Vui lòng thử lại."
+    },
+    "providers": {
+      "enable_banking": {
+        "name": "Enable Banking (PSD2)",
+        "shortDescription": "Đọc trực tiếp số dư và giao dịch chỉ đọc từ các ngân hàng châu Âu qua ngân hàng mở (chỉ AIS).",
+        "planLabel": "Cá nhân (Restricted Mode)",
+        "caveat": "Thời hạn đồng ý PSD2 phụ thuộc vào ngân hàng của bạn và cần gia hạn định kỳ. Restricted Mode kết nối tài khoản cá nhân của chính bạn ở chế độ chỉ đọc.",
+        "signupLabel": "Mở bảng điều khiển Enable Banking"
+      },
+      "coingecko": {
+        "name": "CoinGecko",
+        "shortDescription": "Định giá tiền mã hóa tự động cho ví chỉ xem on-chain và vị thế tiền mã hóa nhập thủ công.",
+        "planLabel": "Gói Demo hoặc Pro",
+        "caveat": "Chọn hạng khớp với khóa của bạn: Demo (api.coingecko.com) hoặc Pro trả phí (pro-api.coingecko.com). Số dư ví on-chain vẫn làm mới được mà không cần khóa.",
+        "signupLabel": "Mở CoinGecko Developer Dashboard"
+      },
+      "twelvedata": {
+        "name": "Twelve Data",
+        "shortDescription": "Báo giá cổ phiếu và ETF tự động cho danh mục đầu tư chứng khoán.",
+        "planLabel": "Gói Basic (Mỹ) hoặc trả phí",
+        "caveat": "Gói Basic miễn phí chủ yếu hỗ trợ các sàn Mỹ với giới hạn mỗi ngày. ETF châu Âu và sàn Warsaw (XETR/XWAR) cần gói trả phí hoặc định giá thủ công hàng loạt.",
+        "signupLabel": "Đăng ký tại Twelve Data"
+      },
+      "metalpriceapi": {
+        "name": "MetalpriceAPI",
+        "shortDescription": "Giá giao ngay toàn cầu cho bạc (XAG), bạch kim (XPT), paladi (XPD) và vàng tính theo ounce troy.",
+        "planLabel": "Hạn mức miễn phí hoặc trả phí",
+        "caveat": "Giá vàng NBP chính thức (PLN/g) đã hoạt động mà không cần khóa API. MetalpriceAPI là tùy chọn cho bạc, bạch kim, paladi hoặc giá ounce troy USD/EUR.",
+        "signupLabel": "Đăng ký tại MetalpriceAPI"
+      },
+      "ai_byok": {
+        "name": "Trợ lý AI & Treso (Chế độ B)",
+        "shortDescription": "Trò chuyện Treso tùy chọn, OCR hóa đơn và gợi ý danh mục bằng khóa riêng của bạn (Claude, OpenAI, Gemini, OpenRouter) hoặc Ollama cục bộ.",
+        "planLabel": "Khóa API riêng hoặc Ollama cục bộ",
+        "caveat": "AI mặc định tắt. Mỗi tính năng cần sự đồng ý riêng và hội thoại Treso chỉ tồn tại trong bộ nhớ trình duyệt.",
+        "signupLabel": "Mở bảng điều khiển nhà cung cấp AI",
+        "activeStatus": "Đang bật (BYOK)",
+        "localStatus": "Cục bộ (Ollama)",
+        "disabledStatus": "Đã tắt",
+        "unknownStatus": "Không rõ trạng thái AI"
+      }
+    },
+    "guide": {
+      "subtitle": "Từng bước · không dùng AI (không gửi dữ liệu tới AI)",
+      "backToTreso": "Quay lại Treso",
+      "estimatedTime": "Khoảng {{minutes}} phút",
+      "stepsHeading": "3 bước thiết lập",
+      "copyCallbackHeading": "Redirect URL cố định",
+      "copyCallbackHint": "Sao chép URL này và thêm vào danh sách redirect URL được phép trong Enable Banking Control Panel.",
+      "caveatHeading": "Lưu ý hữu ích",
+      "focusFormButton": "Chuyển tới biểu mẫu khóa",
+      "openAiSettingsButton": "Mở cài đặt AI",
+      "statusTesting": "Đang kiểm tra kết nối nhà cung cấp…",
+      "statusOk": "Tuyệt vời! Khóa nhà cung cấp đã phản hồi bình thường.",
+      "statusError": "Kiểm tra báo lỗi — hãy xem thông báo trên thẻ hoặc xác nhận lại hạng gói đã chọn.",
+      "zeroAiNotice": "Hướng dẫn này chạy 100% cục bộ. Không có khóa hay dữ liệu tài chính nào được gửi tới trò chuyện AI.",
+      "enable_banking": {
+        "step1": {
+          "title": "Đăng nhập Enable Banking Control Panel",
+          "body": "Tạo ứng dụng cá nhân ở chế độ Restricted Mode — dành riêng để kết nối tài khoản ngân hàng của chính bạn."
+        },
+        "step2": {
+          "title": "Thêm Redirect URL và tải khóa RSA",
+          "body": "Dán URL gọi lại đã sao chép bên trên vào cài đặt ứng dụng, rồi tạo và tải tệp khóa riêng RSA (PEM)."
+        },
+        "step3": {
+          "title": "Niêm phong Application ID và khóa PEM vào két",
+          "body": "Dán cả hai giá trị vào Tresorium và lưu — sau khi niêm phong, kết nối ngân hàng tại màn hình Kết nối ngân hàng."
+        }
+      },
+      "coingecko": {
+        "step1": {
+          "title": "Mở CoinGecko Developer Dashboard",
+          "body": "Đăng nhập CoinGecko và chọn gói Demo API (đăng ký miễn phí) hoặc gói Pro trả phí."
+        },
+        "step2": {
+          "title": "Tạo khóa API mới",
+          "body": "Trong thẻ API Keys, tạo khóa mới và sao chép mã token được sinh ra."
+        },
+        "step3": {
+          "title": "Chọn hạng Demo hoặc Pro rồi kiểm tra",
+          "body": "Dán khóa vào Tresorium, chọn đúng hạng Demo hoặc Pro theo gói của bạn, chạy kiểm tra và niêm phong vào két."
+        }
+      },
+      "twelvedata": {
+        "step1": {
+          "title": "Tạo tài khoản Twelve Data",
+          "body": "Đăng ký tại Twelve Data — gói Basic cung cấp hạn mức miễn phí hằng ngày chủ yếu cho các sàn Mỹ."
+        },
+        "step2": {
+          "title": "Sao chép khóa từ mục API Keys",
+          "body": "Mở bảng điều khiển tài khoản, vào mục API Keys và sao chép khóa chính của bạn."
+        },
+        "step3": {
+          "title": "Kiểm tra kết nối và lưu vào két",
+          "body": "Dán khóa vào thẻ Twelve Data, chọn gói của bạn (Basic / Trả phí / Pro), kiểm tra và niêm phong vào không gian làm việc."
+        }
+      },
+      "metalpriceapi": {
+        "step1": {
+          "title": "Tạo tài khoản MetalpriceAPI",
+          "body": "Đăng ký nếu bạn muốn cập nhật tự động giá bạc, bạch kim, paladi hoặc vàng ounce troy theo USD/EUR."
+        },
+        "step2": {
+          "title": "Sao chép khóa API từ bảng điều khiển",
+          "body": "Sau khi đăng nhập, tìm khóa API của bạn trên bảng điều khiển MetalpriceAPI và sao chép."
+        },
+        "step3": {
+          "title": "Dán, kiểm tra và niêm phong trong Tresorium",
+          "body": "Dán khóa vào thẻ MetalpriceAPI, kiểm tra kết nối và lưu vào két không gian làm việc."
+        }
+      },
+      "ai_byok": {
+        "step1": {
+          "title": "Chọn nhà cung cấp AI hoặc Ollama cục bộ",
+          "body": "Tạo khóa API từ nhà cung cấp bạn chọn (Anthropic Claude, OpenAI, Google AI Studio, OpenRouter) hoặc cấu hình Ollama cục bộ."
+        },
+        "step2": {
+          "title": "Lưu khóa trong cài đặt AI & đồng ý",
+          "body": "Mở cài đặt AI, chọn nhà cung cấp và niêm phong khóa riêng tư trong két."
+        },
+        "step3": {
+          "title": "Chỉ bật các quyền đồng ý bạn muốn",
+          "body": "Chọn bật riêng lẻ cho trò chuyện Treso, OCR hóa đơn và gợi ý danh mục — bạn có thể quay lại không dùng AI bất cứ lúc nào chỉ với một nhấp chuột."
+        }
+      }
+    }
+  },
+  "valuations": {
+    "title": "Định giá hàng loạt",
+    "subtitle": "Cập nhật giá cổ phiếu, ETF, tiền mã hóa và kim loại trong một lượt — không cần khóa API. Tài sản riêng tư và dùng chung luôn được tách biệt nghiêm ngặt.",
+    "readOnlyBadge": "Chỉ đọc",
+    "readOnlyTitle": "Chế độ xem — định giá chỉ đọc",
+    "readOnlyDescription": "Bạn có thể xem các vị thế đang hoạt động và giá lưu đệm mới nhất, nhưng lưu định giá hoặc làm mới nguồn đòi hỏi quyền thành viên hoặc chủ sở hữu.",
+    "loadingTitle": "Đang tải định giá",
+    "loadingDescription": "Đang tổng hợp các vị thế hoạt động, giá mới nhất theo phạm vi và trạng thái nguồn chính thức…",
+    "errorTitle": "Không thể tải định giá",
+    "errorDescription": "Hãy kiểm tra kết nối tới Tresorium và thử lại.",
+    "valuationDayLabel": "Ngày định giá",
+    "currencyVsBase": "Niêm yết bằng {{listing}} (cơ sở: {{base}})",
+    "missingMicHint": "Thiếu mã sàn MIC — hãy gán MIC trên công cụ danh mục trước khi nhập giá.",
+    "fixMicAction": "Sửa trong Đầu tư",
+    "staleDays": "Cách đây {{days}} ngày",
+    "staleNever": "Chưa có giá",
+    "inputLabel": "Giá mới cho {{name}} ({{currency}}, {{unit}})",
+    "outlierConfirmLabel": "Giá chênh lệch {{percent}} so với lần trước — xác nhận giá trị này là chủ ý",
+    "autoAvailableBadge": "Có thể làm mới tự động",
+    "manualOnlyBadge": "Nhập thủ công",
+    "actions": {
+      "refreshFree": "Làm mới nguồn miễn phí",
+      "refreshByok": "Làm mới bằng khóa API của tôi",
+      "refreshingByok": "Đang làm mới BYOK…",
+      "importCsv": "Nhập giá CSV",
+      "openConnections": "Kết nối & khóa",
+      "clearDrafts": "Xóa bản nháp",
+      "saveBatch": "Lưu toàn bộ định giá"
+    },
+    "summary": {
+      "holdingsCount": "{{count}} vị thế",
+      "staleCount": "{{count}} cần cập nhật",
+      "skippedCount": "{{count}} chưa ánh xạ",
+      "pendingEdits": "{{count}} đã sửa"
+    },
+    "filters": {
+      "label": "Lọc theo nhóm tài sản",
+      "all": "Tất cả",
+      "equity": "Cổ phiếu & ETF",
+      "crypto": "Tiền mã hóa",
+      "metal": "Kim loại",
+      "emptyFiltered": "Không có tài sản nào khớp bộ lọc hiện tại.",
+      "clearFilter": "Xóa bộ lọc"
+    },
+    "list": {
+      "title": "Vị thế đang định giá",
+      "description": "Để trống các dòng không đổi. Giá nhập thủ công được ưu tiên hơn nguồn tự động trong ngày đã chọn và tự động tính lại tài sản ròng."
+    },
+    "columns": {
+      "asset": "Tài sản & phạm vi",
+      "holding": "Vị thế mở",
+      "lastPrice": "Giá gần nhất",
+      "newPrice": "Giá mới",
+      "status": "Chế độ nguồn"
+    },
+    "units": {
+      "perUnit": "mỗi đơn vị / cổ phiếu",
+      "troyOz": "mỗi ounce troy (t oz)",
+      "nbpGram": "PLN / g (tỷ giá NBP)"
+    },
+    "saveBar": {
+      "idleHint": "Nhập ít nhất một mức giá mới ở trên để bật lưu hàng loạt.",
+      "readySummary": "Sẵn sàng lưu {{count}} định giá cho ngày {{day}}."
+    },
+    "empty": {
+      "title": "Chưa có vị thế định giá nào",
+      "description": "Sau khi thêm cổ phiếu, ETF, tiền mã hóa hoặc kim loại vật chất, bạn có thể cập nhật toàn bộ giá tại đây trong vài giây mà không cần khóa API.",
+      "openInvestments": "Mở Đầu tư"
+    },
+    "sources": {
+      "none": "Chưa có giá",
+      "manualEntry": "Nhập thủ công",
+      "manualCsv": "Giá CSV",
+      "nbpGold": "Vàng NBP",
+      "twelvedata": "Twelve Data",
+      "coingecko": "CoinGecko",
+      "metalpriceapi": "MetalpriceAPI",
+      "marketFeed": "Nguồn thị trường"
+    },
+    "byokStatus": {
+      "refreshed": "Đã làm mới",
+      "skippedNoKey": "Chưa có khóa",
+      "entitlementLimited": "Ngoài gói API — nhập thủ công",
+      "rateLimited": "Đạt giới hạn",
+      "missingMic": "Thiếu MIC",
+      "deadlineExceeded": "Hết thời gian chờ",
+      "failed": "Làm mới thất bại"
+    },
+    "notices": {
+      "batchSaved": "Đã lưu {{saved}} định giá cho ngày {{day}} (không đổi: {{unchanged}}). Lịch sử tài sản ròng đã được tính lại.",
+      "byokRefreshedOk": "Đã làm mới {{refreshed}} vị thế bằng khóa BYOK của bạn.",
+      "byokRefreshedPartial": "Đã làm mới {{refreshed}} vị thế (ngoài gói: {{limited}}, lỗi hoặc bị giới hạn: {{failed}}). Bạn có thể điền thủ công các dòng còn lại.",
+      "byokCooldownError": "Làm mới BYOK đang tạm thời bị giới hạn. Thử lại sau {{seconds}} giây.",
+      "csvImported": "Đã nhập {{imported}} mức giá CSV (không đổi: {{unchanged}})."
+    },
+    "csvDialog": {
+      "title": "Nhập giá CSV",
+      "description": "Dán các dòng giá cuối ngày (day, instrument, currency, price, basis) vào kho giá tách biệt theo phạm vi của không gian làm việc.",
+      "visibilityLabel": "Phạm vi đích",
+      "csvLabel": "Nội dung CSV",
+      "fillSample": "Điền mẫu",
+      "placeholder": "day,instrument,currency,price,basis",
+      "emptyError": "Hãy dán ít nhất một dòng giá CSV trước khi nhập.",
+      "submit": "Nhập giá"
+    },
+    "errors": {
+      "invalidDate": "Hãy chọn một ngày định giá hợp lệ.",
+      "futureDate": "Ngày định giá không được ở tương lai.",
+      "invalidDecimal": "Nhập số thập phân hợp lệ (ví dụ 412.50 hoặc 412,50).",
+      "nonPositive": "Giá phải lớn hơn không.",
+      "invalidRows": "Hãy sửa các mục giá không hợp lệ trước khi lưu.",
+      "duplicateEntries": "Phát hiện mục trùng lặp cho cùng phạm vi, công cụ, MIC và tiền tệ.",
+      "confirmOutliersFirst": "Hãy xác nhận mọi ô kiểm cho biến động giá >50% trước khi lưu.",
+      "noEntries": "Nhập ít nhất một mức giá trước khi lưu.",
+      "invalidBatchSize": "Bạn có thể lưu tối đa 200 định giá trong mỗi lượt.",
+      "instrumentNotHeld": "Một hoặc nhiều công cụ được yêu cầu không phải vị thế hoạt động trong các phạm vi hiển thị của bạn.",
+      "missingMic": "Hãy gán mã sàn MIC hợp lệ trước khi lưu hoặc làm mới cổ phiếu/ETF này.",
+      "invalidCurrency": "Tiền tệ không khớp với đồng tiền niêm yết của công cụ.",
+      "moduleDisabled": "Hãy bật mục Đầu tư & tài sản ròng trong Thiết lập không gian để nhập giá CSV.",
+      "forbidden": "Vai trò không gian làm việc của bạn không cho phép lưu hoặc làm mới định giá.",
+      "rateLimited": "Quá nhiều yêu cầu làm mới. Vui lòng đợi một lát rồi thử lại.",
+      "writerUnavailable": "Bộ ghi giá thị trường công khai tạm thời không khả dụng.",
+      "generic": "Không thể hoàn tất yêu cầu định giá. Vui lòng thử lại."
+    },
+    "inputLabelWithScope": "Price for {{name}} ({{scope}}, {{currency}} / {{unit}})"
+  }
+}

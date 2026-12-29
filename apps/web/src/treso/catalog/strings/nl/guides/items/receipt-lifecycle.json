@@ -1,0 +1,55 @@
+{
+  "title": "Levenscyclus van bonnen & facturen: vastleggen, koppelen, garantie",
+  "badge": "Lokaal zonder AI · Versleuteld archief",
+  "summary": "Volg een document vanaf foto of PDF-opname via veilig afschermen en veldcontrole tot koppeling aan een banktransactie en garantiebewaking.",
+  "steps": {
+    "choose_file": {
+      "title": "Upload een bonfoto of PDF-factuur",
+      "body": "Voeg een duidelijke JPEG-, PNG- of WebP-afbeelding of een PDF-document tot 20 MB toe. Bestanden worden versleuteld bewaard in je werkruimtekluis."
+    },
+    "redact_scope": {
+      "title": "Kies het bereik Privé/Samen en scherm gevoelige delen af",
+      "body": "Maak op afbeeldingen laatste kaartcijfers of privéadressen zwart vóór het opslaan en controleer het zichtbaarheidsbereik."
+    },
+    "verify_fields": {
+      "title": "Controleer leverancier, datum, totaal en bonregels",
+      "body": "Controleer het totaalbedrag en optionele artikelregels. Als de som van de regels afwijkt van het documenttotaal, markeert Tresorium het verschil."
+    },
+    "link_transactions": {
+      "title": "Koppel aan een bestaande transactie of boek een uitgave",
+      "body": "Bestaat de banktransactie al, koppel de bon er dan aan in plaats van de uitgave dubbel te boeken — of bewaar het document als Alleen archief."
+    },
+    "warranty": {
+      "title": "Voeg garantieduur en tags toe",
+      "body": "Leg bij elektronica, apparaten of diensten het aantal garantiemaanden vast zodat je aankoopbewijs met één zoekopdracht klaarstaat."
+    }
+  },
+  "copyBoxes": {
+    "receipt_checklist": {
+      "label": "Checklist voor archiefdocumenten",
+      "content": "1. Juiste zichtbaarheidsbereik gekozen (Privé / Samen)\n2. Gevoelige gegevens op foto's afgeschermd\n3. Datum en totaalbedrag gecontroleerd\n4. Gekoppeld aan banktransactie (geen duplicaat)\n5. Garantieduur toegevoegd voor duurzame aankopen"
+    }
+  },
+  "conditionalWarnings": {
+    "pdf_no_redaction": {
+      "title": "PDF-bestanden ondersteunen geen pixelmaskering",
+      "body": "In tegenstelling tot afbeeldingen worden PDF's ongewijzigd opgeslagen. Controleer vóór het uploaden of het document geen onnodige gevoelige gegevens bevat."
+    },
+    "items_mismatch": {
+      "title": "Som van bonregels wijkt af van het documenttotaal",
+      "body": "Controleer kortingen, statiegeld of typefouten in de bonregels zodat opgesplitste categorieën exact kloppen."
+    }
+  },
+  "caveat": "Standaard verwerking van bonnen draait 100% lokaal zonder bestanden naar externe AI te sturen, tenzij je expliciet OCR-toestemming inschakelt.",
+  "primaryCtaLabel": "Naar documentkoppelingen",
+  "keywords": [
+    "bon",
+    "factuur",
+    "archief",
+    "vastleggen",
+    "afschermen",
+    "garantie",
+    "pdf",
+    "koppelen"
+  ]
+}

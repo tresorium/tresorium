@@ -1,0 +1,58 @@
+{
+  "title": "Acil Durum Kasası ve Çevrimdışı age Kurtarma",
+  "badge": "Çevrimdışı .zip.age şifrelemesi · Sıfır parola",
+  "summary": "Tresorium sunucularına gerek kalmadan tamamen çevrimdışı çözülebilen age açık anahtar şifrelemesiyle sevdikleriniz için temel talimatların şifreli bir haritasını hazırlayın.",
+  "steps": {
+    "add_instructions": {
+      "title": "Hesapları, kişileri ve konumları belgeleyin (parola olmadan!)",
+      "body": "Varlıklarınızın hangi bankalarda, sigorta şirketlerinde ve danışmanlarda tutulduğunu ve basılı belgelerin nerede bulunduğunu listeleyin — parola veya PIN yazmayın."
+    },
+    "recipient_keygen": {
+      "title": "Güvenilir alıcı bir age anahtar çifti oluşturur",
+      "body": "Bir anahtar çifti üretmek için çevrimdışı olarak age-keygen çalıştırın. Özel anahtar dosyasını kesinlikle Tresorium dışında (örneğin fiziksel bir kasada) saklayın."
+    },
+    "verify_public_key": {
+      "title": "Tresorium'a yalnızca açık anahtarı (age1…) yapıştırın",
+      "body": "Acil durum kasası alıcılarınıza yalnızca age1… ile başlayan açık anahtarı ekleyin — özel anahtarı asla yapıştırmayın."
+    },
+    "export_bundle": {
+      "title": "Şifreli .zip.age paketini dışa aktarın",
+      "body": "Yeniden kimlik doğrulamayı onaylayın, şifreli .zip.age arşivini indirin ve güvenilir kişinize teslim edin veya çevrimdışı saklayın."
+    },
+    "offline_drill": {
+      "title": "Çevrimdışı şifre çözme tatbikatı yapın",
+      "body": "Acil bir durumda kurtarmanın sorunsuz çalıştığından emin olmak için her 6–12 ayda bir aşağıdaki komutla paketin şifresini çözmeyi test edin."
+    }
+  },
+  "copyBoxes": {
+    "age_keygen_cmd": {
+      "label": "Bir age anahtar çifti oluşturun (yerel olarak çalıştırın)",
+      "hint": "emergency-recipient.key dosyasını güvenle çevrimdışı saklayın. Tresorium'a yalnızca ekrana yazdırılan açık anahtarı (age1…) yapıştırın."
+    },
+    "age_decrypt_cmd": {
+      "label": "Kurtarma paketinin şifresini çevrimdışı çözün",
+      "hint": "Tresorium sunucularına sıfır bağımlılıkla tamamen çevrimdışı çalışır."
+    }
+  },
+  "conditionalWarnings": {
+    "never_store_secrets": {
+      "title": "Özel anahtarları, PIN'leri veya kripto tohum ifadelerini ASLA burada saklamayın",
+      "body": "Acil durum kasası bir parola yöneticisi değil, bir talimat haritasıdır (neyin nerede olduğu ve kiminle iletişime geçileceği). İçine asla özel age anahtarları, banka parolaları, CVV kodları veya 12/24 kelimelik tohum ifadeleri koymayın."
+    }
+  },
+  "externalLinks": {
+    "age_docs": "Resmî age şifreleme belgeleri"
+  },
+  "caveat": "Talimatları her 6–12 ayda bir gözden geçirmek ve şifre çözmeyi bir kez denemek, kurtarma kitinizin gerçekten gerektiğinde sorunsuz çalışmasını sağlar.",
+  "primaryCtaLabel": "Acil durum paketi dışa aktarımına git",
+  "keywords": [
+    "acil durum",
+    "kasa",
+    "age",
+    "age-keygen",
+    "şifre çözme",
+    "kurtarma",
+    "çevrimdışı",
+    "yedek"
+  ]
+}

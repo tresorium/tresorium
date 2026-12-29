@@ -1,0 +1,126 @@
+{
+  "emergencyVault": {
+    "title": "Núdzový trezor",
+    "description": "Kontrolný zoznam kontinuity chránený opätovným overením a základné pokyny pre dôveryhodné rodinné kontakty.",
+    "emptyTitle": "Núdzový trezor je prázdny",
+    "emptyDescription": "Uložte kľúčové odkazy na inštitúcie a pravidelné pripomienky kontroly za čerstvým opätovným overením.",
+    "reviewInterval": "Pravidelná kontrola každých {{days}} dní",
+    "reviewNeeded": "Odporúča sa kontrola",
+    "upToDate": "Aktuálne",
+    "reviewReasonsTitle": "Dôvody na kontrolu",
+    "reviewReasons": {
+      "empty_vault": "Zatiaľ nie sú uložené žiadne položky kontinuity",
+      "review_date_due": "Nastal plánovaný dátum kontroly",
+      "wealth_changed": "Účty alebo aktíva sa od poslednej aktualizácie trezoru zmenili"
+    },
+    "forbiddenTitle": "Heslá, PIN kódy, celé čísla kariet, CVV, tajomstvá 2FA, obnovovacie kódy, API tokeny, súkromné kľúče a seed frázy sú prísne zakázané.",
+    "limitationNotice": "Kontrola vzorov blokuje známe formáty prihlasovacích údajov, čísla kariet, súkromné kľúče, seed frázy a tokeny, ale nemôže zaručiť rozpoznanie ľubovoľných hesiel zapísaných ako bežné slová. Nikdy nezadávajte heslá ani tajné údaje; surové poznámky a text príloh sa nikdy neimportujú automaticky.",
+    "addItemTitle": "Pridať kontrolovaný záznam kontinuity",
+    "editItemTitle": "Upraviť záznam kontinuity",
+    "formHint": "Krátke popisy do 240 znakov. Prijímajú sa iba posledné 4 číslice a sieťovo overené verejné krypto adresy.",
+    "itemsTitle": "Uložené položky kontinuity",
+    "itemsDescription": "Šifrované vaším DEK rozsahu; nikdy nie sú súčasťou štandardných ZIP záloh.",
+    "inventoryTitle": "Zistené referencie aktív a zmlúv",
+    "inventoryDescription": "Prehľadové referencie z vašich viditeľných rozsahov (bez surových poznámok a textu príloh).",
+    "inventoryCount": "{{count}} viditeľných položiek",
+    "actions": "Akcie",
+    "saveBtn": "Uložiť záznam",
+    "updateBtn": "Aktualizovať záznam",
+    "saving": "Ukladám…",
+    "editBtn": "Upraviť",
+    "cancelEdit": "Zrušiť",
+    "savedNotice": "Záznam kontinuity bol zašifrovaný a uložený.",
+    "updatedNotice": "Záznam kontinuity bol aktualizovaný.",
+    "loadError": "Nepodarilo sa načítať záznamy Núdzového trezoru.",
+    "saveError": "Nepodarilo sa uložiť záznam Núdzového trezoru.",
+    "visibility": {
+      "private": "Súkromné (len ja)",
+      "shared": "Zdieľané (domácnosť)"
+    },
+    "fields": {
+      "section": "Sekcia",
+      "visibility": "Rozsah",
+      "label": "Názov inštitúcie alebo položky",
+      "contact": "Kontaktný kanál",
+      "instruction": "Pokyn pre kontinuitu",
+      "last4": "Posledné 4 číslice (voliteľné)",
+      "location": "Umiestnenie dokumentov alebo hardvéru (voliteľné)",
+      "publicAddress": "Verejná krypto adresa (voliteľné)",
+      "reviewOn": "Dátum ďalšej kontroly (voliteľné)"
+    },
+    "placeholders": {
+      "label": "napr. Hlavný bežný bankový účet",
+      "contact": "napr. Infolinka pre dedičské konanie alebo telefón poradcu",
+      "instruction": "napr. Predložte doklady na pobočke; bez hesiel a PINov",
+      "location": "napr. Domáci zakladač, polica 2",
+      "publicAddress": "napr. bc1... alebo 0x... alebo solana:..."
+    },
+    "sections": {
+      "banks": "Banky",
+      "brokers": "Brokery",
+      "bonds": "Štátne dlhopisy",
+      "crypto": "Kryptomeny",
+      "metals": "Drahé kovy",
+      "real_estate": "Nehnuteľnosti",
+      "vehicles": "Vozidlá",
+      "loans": "Úvery a záväzky",
+      "policies": "Poistenie a poistky",
+      "business": "Podnikanie a účtovníctvo",
+      "instructions": "Pokyny a kontakty"
+    },
+    "export": {
+      "title": "Tlačiteľný HTML/PDF export s opätovným overením",
+      "description": "Vygeneruje samostatný offline HTML dokument na lokálnu tlač do PDF bez externých zdrojov, bez PWA cache a s prísnou izoláciou rozsahu.",
+      "scopeLabel": "Zahrnutý rozsah majetku",
+      "views": {
+        "mine": "Môj majetok (len súkromný)",
+        "ours": "Zdieľaný (len domácnosť)",
+        "all": "Môj + Zdieľaný (nikdy súkromný majetok partnera)"
+      },
+      "amountsLabel": "Zverejnenie súm",
+      "amounts": {
+        "none": "Bez súm (predvolené)",
+        "approximate": "Približné (zaokrúhlené na tisíce)",
+        "full": "Úplné presné sumy"
+      },
+      "includeLocations": "Zahrnúť fyzické umiestnenie cenností a hardvéru",
+      "includeAddresses": "Zahrnúť verejné krypto adresy",
+      "selectCol": "Zahrnúť",
+      "selectionModeLabel": "Režim výberu exportu",
+      "selectionModes": {
+        "explicit": "Len výslovne začiarknuté záznamy ({{items}} položiek trezoru, {{inventory}} referencií aktív)",
+        "allInView": "Všetko viditeľné vo zvolenom rozsahu (výslovné potvrdenie)"
+      },
+      "selectionRequired": "Vyberte vyššie aspoň jednu položku trezoru alebo referenciu aktíva, alebo výslovne prepnite režim výberu na export všetkého v rozsahu.",
+      "reauthPasswordLabel": "Potvrďte svoje heslo na autorizáciu tohto jednorazového exportu",
+      "noAutoDeliveryNotice": "Tresorium nikdy neposiela súbory Núdzového trezoru automaticky a neimplementuje žiadne „dead-man's switch“ mechanizmy. Každý partner potvrdzuje a exportuje vlastnú súkromnú časť.",
+      "downloadHtmlBtn": "Potvrdiť a stiahnuť tlačiteľné HTML",
+      "exporting": "Autorizujem a exportujem…",
+      "downloadedNotice": "Tlačiteľné HTML Núdzového trezoru bolo lokálne stiahnuté. Otvorte ho offline a podľa potreby vytlačte do PDF.",
+      "passwordRequired": "Na potvrdenie tohto exportu zadajte svoje aktuálne heslo.",
+      "reauthFailed": "Opätovné overenie zlyhalo. Skontrolujte svoje heslo a skúste to znova.",
+      "failed": "Export Núdzového trezoru zlyhal alebo bol zablokovaný.",
+      "outOfScopeBadge": "Mimo rozsahu exportu",
+      "summaryTitle": "Súhrn exportu",
+      "summaryIncluded": "Exportuje sa {{total}} záznamov ({{items}} položiek trezoru, {{inventory}} položiek inventára) v rozsahu: {{scope}}.",
+      "scopeMismatchWarning": "{{excluded}} vybraných položiek leží mimo zvoleného rozsahu ({{scope}}) a bolo by vynechaných. Rozšírte rozsah na Všetko alebo ich pred exportom odoberte.",
+      "expandScopeAction": "Zahrnúť všetky rozsahy",
+      "pruneExcludedAction": "Odznačiť položky mimo rozsahu",
+      "scopeSyncing": "Synchronizácia súhrnu pre vybraný rozsah…",
+      "scopeSyncError": "Nepodarilo sa načítať položky pre vybraný rozsah exportu. Skúste to znova."
+    },
+    "bundle": {
+      "recipientLabel": "Offline verejný príjemca age (voliteľné, pre balík .zip.age)",
+      "recipientPlaceholder": "age1pq1... alebo age1...",
+      "separateChannelHint": "Vložte IBA verejného príjemcu age (nikdy AGE-SECRET-KEY-...). Súkromný dešifrovací kľúč doručte samostatným fyzickým alebo mimopásmovým kanálom a raz otestujte offline dešifrovanie.",
+      "downloadAgeBtn": "Potvrdiť a stiahnuť šifrovaný balík .zip.age",
+      "recipientRequired": "Na vytvorenie šifrovaného balíka zadajte platného verejného príjemcu age (age1pq1... alebo age1...).",
+      "downloadedNotice": "Šifrovaný balík .zip.age Núdzového trezoru bol stiahnutý. Otestujte offline dešifrovanie oficiálnym nástrojom age v1.4.0 a overte SHA-256 hashe v manifest.json.",
+      "failed": "Export šifrovaného balíka Núdzového trezoru zlyhal alebo bol zablokovaný."
+    },
+    "statusChecking": "Kontrolujem...",
+    "statusError": "Stav nedostupný",
+    "statusEmpty": "Zatiaľ nenastavené",
+    "closeFormBtn": "Skryť formulár"
+  }
+}

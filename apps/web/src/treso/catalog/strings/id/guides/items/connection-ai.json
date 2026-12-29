@@ -1,0 +1,40 @@
+{
+  "title": "AI Opsional (Kunci BYOK sendiri atau Ollama lokal)",
+  "badge": "Nonaktif secara bawaan · Izin per fitur",
+  "summary": "Seluruh Tresorium, perintah lokal Treso, dan panduan bekerja tanpa AI. Jika ingin analisis percakapan atau OCR struk, hubungkan kunci penyedia cloud Anda sendiri atau Ollama lokal.",
+  "steps": {
+    "choose_mode": {
+      "title": "Pilih cloud BYOK atau Ollama lokal",
+      "body": "Tentukan apakah akan menggunakan kunci API Anda sendiri (Claude, OpenAI, Gemini, OpenRouter) atau server Ollama lokal yang dikonfigurasi operator."
+    },
+    "save_provider": {
+      "title": "Simpan konfigurasi di pengaturan AI & izin",
+      "body": "Segel kunci API Anda di brankas ruang kerja atau pilih Ollama lokal, lalu pastikan host penerima yang aktif sudah benar."
+    },
+    "enable_consents": {
+      "title": "Aktifkan hanya izin yang Anda inginkan",
+      "body": "Nyalakan obrolan Treso, OCR struk, dan saran kategori secara terpisah — Anda dapat kembali ke mode ketat lokal kapan saja dalam satu klik."
+    }
+  },
+  "copyBoxes": {
+    "ai_checklist": {
+      "label": "Pagar privasi AI",
+      "content": "• Percakapan obrolan hanya hidup di memori peramban\n• Nomor kartu (PAN), CVV, dan PIN diblokir di kedua sisi\n• Alat AI tidak pernah mengubah catatan buku besar tanpa klik Konfirmasi eksplisit Anda"
+    }
+  },
+  "externalLinks": {
+    "signup": "Buka konsol penyedia AI (Anthropic)"
+  },
+  "caveat": "Bahkan saat AI aktif, setiap aksi tulis melewati kartu usulan pratinjau dengan selisih pasti dan memerlukan konfirmasi eksplisit Anda.",
+  "primaryCtaLabel": "Buka pengaturan AI & izin",
+  "keywords": [
+    "ai",
+    "byok",
+    "ollama",
+    "claude",
+    "openai",
+    "gemini",
+    "izin",
+    "obrolan"
+  ]
+}

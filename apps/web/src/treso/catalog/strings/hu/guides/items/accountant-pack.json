@@ -1,0 +1,51 @@
+{
+  "title": "Könyvelői csomag: sima ZIP vs. titkosított .zip.age",
+  "badge": "Újrahitelesítés · Biztonságos átadás",
+  "summary": "Exportálj teljes havi csomagot a számlákból és CSV/PDF összesítőkből, választva a sima ZIP és a végponttól végpontig titkosított .zip.age között.",
+  "steps": {
+    "select_period": {
+      "title": "Válaszd ki az elszámolási hónapot vagy negyedévet",
+      "body": "Jelöld ki pontosan az átadni kívánt könyvelési időszakot — a Tresorium automatikusan összegyűjti a hozzá tartozó számlákat és összesítő kimutatásokat."
+    },
+    "verify_invoices": {
+      "title": "Ellenőrizd a számlák teljességét és végösszegeit",
+      "body": "Győződj meg róla, hogy a kiválasztott időszak minden kimenő és bejövő számlája csatolva van pontos dátumokkal és összegekkel."
+    },
+    "choose_encryption": {
+      "title": "Válassz sima ZIP vagy titkosított .zip.age formátumot",
+      "body": "Válaszd a .zip.age formátumot a könyvelőd nyilvános age kulcsával, ha e-mailben vagy üzenetben küldöd a fájlt. A sima ZIP-et kizárólag titkosított könyvelői portálra való közvetlen feltöltéshez használd."
+    },
+    "reauthenticate": {
+      "title": "Erősítsd meg a személyazonosságodat letöltés előtt",
+      "body": "A csomag létrehozásához friss jelszavas vagy Passkey megerősítés szükséges az üzleti dokumentumok védelme érdekében."
+    },
+    "deliver_safely": {
+      "title": "Add át biztonságos csatornán",
+      "body": "Küldd el a letöltött archívumot a könyvelődnek, és soha ne továbbíts kulcsokat vagy jelszavakat ugyanabban az üzenetben a fájllal együtt."
+    }
+  },
+  "copyBoxes": {
+    "accountant_checklist": {
+      "label": "ZIP vs. .zip.age összehasonlítás",
+      "content": "• ZIP — kizárólag a könyvelőd HTTPS portáljára való közvetlen feltöltéshez\n• .zip.age — végponttól végpontig titkosítva a címzett nyilvános age kulcsával (hagyományos e-mailben is biztonságos)"
+    }
+  },
+  "conditionalWarnings": {
+    "zip_vs_age": {
+      "title": "Mikor válassz ZIP-et és mikor titkosított .zip.age-t",
+      "body": "A szabványos ZIP nincs titkosítva — csak megbízható HTTPS könyvelői portálra töltsd fel. E-mailes melléklethez válaszd a könyvelőd nyilvános age kulcsával titkosított .zip.age formátumot."
+    }
+  },
+  "caveat": "A csomagok igény szerint készülnek a vállalkozási munkaterület aktuális adataiból — küldés előtt mindig ellenőrizd az összesítő végösszegeket.",
+  "primaryCtaLabel": "Ugrás az időszakválasztóhoz",
+  "keywords": [
+    "könyvelő",
+    "csomag",
+    "zip",
+    "age",
+    "titkosítás",
+    "számlák",
+    "újrahitelesítés",
+    "export"
+  ]
+}

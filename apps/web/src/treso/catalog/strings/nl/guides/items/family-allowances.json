@@ -1,0 +1,51 @@
+{
+  "title": "Gezinszakgeld & spaarpotjes voor kinderen",
+  "badge": "Beheerd door ouders · Geen kinderaccounts",
+  "summary": "Stel terugkerend zakgeld, procentuele potjesverdelingen (uitgeven, sparen, geven) en een helder overzicht in zonder inlogaccounts voor kinderen aan te maken.",
+  "steps": {
+    "create_program": {
+      "title": "Maak een zakgeldprogramma aan",
+      "body": "Vul de naam van het kind, de valuta en het bereik in. Ouders en verzorgers beheren het overzicht samen in één rustige weergave."
+    },
+    "cadence_amount": {
+      "title": "Stel frequentie en vast bedrag in",
+      "body": "Kies wekelijkse of maandelijkse uitbetalingen en een vast basisbedrag zodat budgetteren overzichtelijk en voorspelbaar blijft."
+    },
+    "jar_split": {
+      "title": "Stel potjespercentages in (totaal 100%)",
+      "body": "Verdeel elke uitbetaling over potjes zoals uitgeven, spaardoel en delen. De percentages van alle potjes moeten samen precies 100% zijn."
+    },
+    "record_entry": {
+      "title": "Leg uitbetalingen, uitgaven of verplaatsingen vast",
+      "body": "Elke uitbetaling, aankoop of overboeking tussen potjes wordt vastgelegd in de geschiedenis met een duidelijk controlespoor."
+    },
+    "guardians": {
+      "title": "Controleer de rechten van beheerders",
+      "body": "Open Beheerders om na te kijken welke huishoudleden boekingen mogen invoeren en wie alleen leesrechten heeft."
+    }
+  },
+  "copyBoxes": {
+    "jar_split_template": {
+      "label": "Klassieke verdeling in 3 potjes (60 / 30 / 10)",
+      "hint": "Een eenvoudige startverdeling — pas de verhoudingen aan op de leeftijd van je kind.",
+      "content": "Potje uitgeven: 60%\nSparen / groot doel: 30%\nGeven / cadeaus: 10%"
+    }
+  },
+  "conditionalWarnings": {
+    "guardian_managed_only": {
+      "title": "Uitsluitend beheerd door ouders of verzorgers",
+      "body": "Kinderen krijgen geen eigen inloggegevens en geen toegang tot volwassen rekeningen — bekijk de potjes samen op het apparaat van een ouder of verzorger."
+    }
+  },
+  "caveat": "Zakgeldpotjes werken als een apart gezinslogboek en wijzigen nooit je echte banksaldi, tenzij je daar apart een transactie voor boekt.",
+  "primaryCtaLabel": "Naar zakgeldpotjes",
+  "keywords": [
+    "zakgeld",
+    "potjes",
+    "kinderen",
+    "gezin",
+    "beheerders",
+    "geschiedenis",
+    "verdelen"
+  ]
+}

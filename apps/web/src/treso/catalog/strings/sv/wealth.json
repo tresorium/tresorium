@@ -1,0 +1,411 @@
+{
+  "wealth-overview-exclusive": {
+    "title": "Förmögenhet — håll värderingar och totalsummor i synk",
+    "body": "Vyn Förmögenhet samlar investeringar, obligationer, metaller, krypto och fastigheter på ett ställe. Uppdatera gratis valuta- och guldkurser under Värderingar så att varje tillgångsslag räknas om korrekt till arbetsytans basvaluta.",
+    "actionLabel": "Öppna Värderingar & kurser",
+    "keywords": [
+      "förmögenhet",
+      "värderingar",
+      "kurser",
+      "basvaluta",
+      "tillgångsslag"
+    ]
+  },
+  "ret-ppk-calm": {
+    "title": "Hur fungerar PPK-utrymmet?",
+    "body": "PPK beräknas som en procentandel av din månatliga bruttolön (upp till 4 % anställd + 4 % arbetsgivare). Om du inte deltar i PPK klickar du bara på Dölj på kortet — din data förblir orörd.",
+    "actionLabel": "Granska Pensionsgränser",
+    "keywords": [
+      "ppk",
+      "lön",
+      "bruttolön",
+      "gräns",
+      "pension"
+    ]
+  },
+  "ret-wrappers-guide": {
+    "title": "IKE, IKZE, PPK, PPE & OIPE förklarade",
+    "body": "IKE och OIPE undantar pensionsavkastning från kapitalskatt, medan IKZE minskar årets inkomstskatt. Använd väljaren högst upp för att enbart visa de skatteskal du faktiskt använder.",
+    "keywords": [
+      "ike",
+      "ikze",
+      "ppk",
+      "ppe",
+      "oipe",
+      "pension",
+      "skatt"
+    ]
+  },
+  "wealth-hub-guide": {
+    "title": "Hela din förmögenhet i en lugn samlingsvy",
+    "body": "Förmögenhet samlar konton, portföljer, obligationer, ädelmetaller, krypto och fastigheter. Du kan när som helst slå på eller av investeringsmoduler i arbetsytans inställningar utan att förlora historik.",
+    "actionLabel": "Hantera Konton",
+    "keywords": [
+      "förmögenhet",
+      "investeringar",
+      "obligationer",
+      "metaller",
+      "fastigheter"
+    ]
+  },
+  "valuations-batch-guide": {
+    "title": "Uppdatera alla värderingar utan API-nyckel",
+    "body": "Använd Massvärderingar för att ange aktuella priser för aktier, ETF:er, krypto och metaller i ett svep — privata och delade innehav hålls strikt åtskilda, prishopp över 50 % ber om bekräftelse och din nettoförmögenhet räknas om direkt.",
+    "actionLabel": "Öppna Massvärderingar",
+    "keywords": [
+      "värderingar",
+      "massvärderingar",
+      "priser",
+      "manuellt",
+      "etf",
+      "aktier",
+      "krypto",
+      "metaller",
+      "csv",
+      "nettoförmögenhet"
+    ]
+  },
+  "valuations-missing-prices": {
+    "title": "Vissa innehav saknar ännu värdering",
+    "body": "Minst ett innehav saknar marknadspris. Öppna Massvärderingar för att ange aktuella priser manuellt eller uppdatera kostnadsfria officiella källor — nettoförmögenheten räknas om omedelbart.",
+    "actionLabel": "Öppna Massvärderingar",
+    "keywords": [
+      "värderingar",
+      "saknas",
+      "pris",
+      "nettoförmögenhet",
+      "massvärderingar"
+    ]
+  },
+  "valuations-stale-prices": {
+    "title": "Uppdatera äldre marknadsvärderingar",
+    "body": "Vissa kurser är äldre än rekommenderad gräns. Kör den kostnadsfria officiella uppdateringen för NBP/ECB-valutor, guld och obligationer, eller skriv in färska priser i Massvärderingar.",
+    "actionLabel": "Öppna Kopplingar & data",
+    "keywords": [
+      "inaktuella",
+      "kurser",
+      "uppdatera",
+      "nbp",
+      "ecb",
+      "värderingar"
+    ]
+  },
+  "tax-pit38-guide": {
+    "title": "Så byggs arbetsutkastet för PIT-38",
+    "body": "Tresorium matchar avslutade poster enligt FIFO och officiella NBP D-1-valutakurser. Kontrollera alltid fullständighet och varningar om saknade växelkurser innan du lämnar in din officiella deklaration.",
+    "actionLabel": "Genomgång av PIT-38",
+    "keywords": [
+      "pit38",
+      "pit-38",
+      "skatt",
+      "fifo",
+      "utdelningar",
+      "nbp"
+    ]
+  },
+  "tax-oki-guide": {
+    "title": "Så fungerar årsöversikten för OKI",
+    "body": "OKI-beräkningar stannar helt i ditt privata omfång och följer värderingsluckor, preliminära nämnare och årsavstämningar utan att blanda in delad hushållsdata.",
+    "actionLabel": "OKI-guide (5 statusar)",
+    "keywords": [
+      "oki",
+      "skatt",
+      "årlig",
+      "simulering",
+      "avstämning"
+    ]
+  },
+  "investments-holdings-guide": {
+    "title": "Öppna innehav & börskoder (MIC)",
+    "body": "Se till att varje aktie och ETF har rätt börs-MIC och noteringsvaluta så att massvärderingar och valutaomräkningar stämmer exakt.",
+    "actionLabel": "Öppna Massvärderingar",
+    "keywords": [
+      "innehav",
+      "investeringar",
+      "portfölj",
+      "mic",
+      "etf",
+      "aktier"
+    ]
+  },
+  "investments-trades-fifo": {
+    "title": "Affärshistoriken driver exakta FIFO-poster",
+    "body": "Fullständiga köp, sälj och courtage låter Tresorium beräkna exakt anskaffningsvärde enligt FIFO i både handels- och basvaluta.",
+    "actionLabel": "Gå till portföljloggen",
+    "keywords": [
+      "affärer",
+      "fifo",
+      "poster",
+      "anskaffningsvärde",
+      "courtage"
+    ]
+  },
+  "investments-dividends-wht": {
+    "title": "Registrera bruttoutdelningar tillsammans med WHT",
+    "body": "För utländska utdelningar anger du både bruttoutdelning och dragen källskatt (WHT) så att portföljens intäktssammanställningar förblir kompletta och exakta.",
+    "actionLabel": "Gå till portföljloggen",
+    "keywords": [
+      "utdelningar",
+      "wht",
+      "källskatt",
+      "brutto",
+      "netto"
+    ]
+  },
+  "investments-planning-rebalance": {
+    "title": "Målallokering utan tvångsförsäljning",
+    "body": "Ange målvikter och se vart nya insättningar bör styras för att ombalansera gradvis utan att utlösa onödig kapitalvinstskatt.",
+    "keywords": [
+      "allokering",
+      "ombalansering",
+      "planering",
+      "portfölj",
+      "vikter"
+    ]
+  },
+  "investments-broker-file-only": {
+    "title": "Filbaserad mäklarimport — inga API-nycklar",
+    "body": "Ladda upp CSV/XLSX-utdrag som exporterats från din mäklare. Tresorium ber medvetet aldrig om mäklarlösenord eller API-hemligheter.",
+    "actionLabel": "Guide för filimport från mäklare",
+    "keywords": [
+      "mäklare",
+      "import",
+      "fil",
+      "csv",
+      "xlsx",
+      "ibkr",
+      "xtb",
+      "endast filer"
+    ]
+  },
+  "investments-fx-missing-help": {
+    "title": "Valutakurser saknas för vissa innehav",
+    "body": "Uppdatera kostnadsfria NBP/ECB-valutakurser eller komplettera värderingar så att portföljsummorna i basvaluta inte har några luckor.",
+    "actionLabel": "Öppna Massvärderingar",
+    "keywords": [
+      "valutakurs",
+      "kurser",
+      "valuta",
+      "nbp",
+      "investeringar"
+    ]
+  },
+  "tax-pit38-rules-mismatch": {
+    "title": "Obs: beskattningsåret skiljer sig från PIT-38-regelverket",
+    "body": "Behandla resultatet enbart som ett vägledande arbetsutkast och dubbelkolla gällande lagregler innan du lämnar in deklarationen.",
+    "actionLabel": "Steg-för-steg-guide för PIT-38",
+    "keywords": [
+      "pit-38",
+      "regler",
+      "varning",
+      "utkast",
+      "skatt"
+    ]
+  },
+  "tax-oki-provisional-help": {
+    "title": "OKI-nämnaren är preliminär just nu",
+    "body": "Tills beskattningsåret och de officiella parametrarna har fastställts förblir OKI-beloppet preliminärt och kan fortfarande ändras.",
+    "actionLabel": "Läs om alla 5 OKI-statusar",
+    "keywords": [
+      "oki",
+      "preliminär",
+      "nämnare",
+      "status",
+      "skatt"
+    ]
+  },
+  "net-worth-overview-twr": {
+    "title": "Daglig nettoförmögenhet, TWR & XIRR-avkastning",
+    "body": "Dagliga ögonblicksbilder kombinerar konton, mäklare, obligationer, metaller, krypto och fastighetskapital minus skulder. TWR isolerar portföljens utveckling från insättningar, medan XIRR mäter din kapitalviktade avkastning.",
+    "keywords": [
+      "nettoförmögenhet",
+      "twr",
+      "xirr",
+      "historik",
+      "daglig"
+    ]
+  },
+  "net-worth-fire-tab": {
+    "title": "Simulator för ekonomisk frihet (FIRE)",
+    "body": "Modellera målkapital, säker uttagstakt, pensionskonton och den likviditetsbrygga du behöver fram till pensionsåldern — allt beräknat deterministiskt i din verkliga basvaluta.",
+    "keywords": [
+      "fire",
+      "ekonomisk frihet",
+      "uttag",
+      "brygga",
+      "pension"
+    ]
+  },
+  "net-worth-diagnostics-tab": {
+    "title": "Åtgärda historiska värderingsluckor",
+    "body": "Diagnostik pekar ut exakta dagar med saknade valutakurser, marknadspriser eller ingående saldon. Fyll i saknade värderingar eller kör en omräkning för 100 % komplett historik.",
+    "actionLabel": "Öppna Datahälsa",
+    "keywords": [
+      "nettoförmögenhet",
+      "diagnostik",
+      "luckor",
+      "återfyllnad",
+      "ofullständig"
+    ]
+  },
+  "net-worth-incomplete-signal": {
+    "title": "Vissa historiska dagar för nettoförmögenhet saknar värdering",
+    "body": "Byt till fliken Diagnostik eller öppna Massvärderingar för att fylla i saknade priser och valutakurser för de datumen.",
+    "actionLabel": "Öppna Massvärderingar",
+    "keywords": [
+      "nettoförmögenhet",
+      "ofullständig",
+      "värderingar",
+      "luckor"
+    ]
+  },
+  "bonds-polish-treasury-guide": {
+    "title": "Polska statsobligationer & simulator för förtida inlösen",
+    "body": "Följ serierna OTS, ROR, DOR, TOS, COI, EDO, ROS och ROD med exakta nominella belopp, KPI/NBP-indexering och Belka-skatteregler. Jämför i simulatorn mellan att behålla till förfall och avgifter vid förtida inlösen.",
+    "keywords": [
+      "obligationer",
+      "edo",
+      "coi",
+      "tos",
+      "statsobligationer",
+      "förtida inlösen"
+    ]
+  },
+  "bonds-maturing-signal": {
+    "title": "Obligationspost förfaller inom 90 dagar",
+    "body": "Bestäm om du vill rulla över den förfallande serien till en ny emission eller flytta likviden tillbaka till kontot.",
+    "keywords": [
+      "obligationer",
+      "förfall",
+      "överrullning",
+      "inlösen"
+    ]
+  },
+  "crypto-public-addresses-only": {
+    "title": "Bevakade publika adresser & CSV-poster från börser",
+    "body": "Följ on-chain-saldon med publika adresser eller importera CSV-poster från kryptobörser. Seed-fraser, privata nycklar och börs-API-hemligheter är strikt förbjudna och blockerade.",
+    "actionLabel": "CoinGecko API-guide",
+    "keywords": [
+      "krypto",
+      "plånbok",
+      "publik adress",
+      "csv",
+      "coingecko"
+    ]
+  },
+  "crypto-reconciliation-signal": {
+    "title": "Lös avstämningskonflikt för kryptosaldo",
+    "body": "Det observerade on-chain-saldot skiljer sig från dina manuella eller importerade CSV-poster. Välj uttryckligen vilket saldo som ska styra värderingen eller registrera den saknade överföringen eller avgiften.",
+    "keywords": [
+      "krypto",
+      "avstämning",
+      "konflikt",
+      "saldo"
+    ]
+  },
+  "metals-purity-spread-nbp": {
+    "title": "Ädelmetaller: finvikt, återköpsspread & NBP-guld",
+    "body": "Registrera mynt och tackor med bruttovikt, finhalt (t.ex. 999,9 ‰) och handlarspread. Daglig NBP-guldfixing fungerar gratis utan API-nyckel; lägg valfritt till MetalpriceAPI för silver, platina eller palladium.",
+    "actionLabel": "Guide för MetalpriceAPI",
+    "keywords": [
+      "metaller",
+      "guld",
+      "silver",
+      "nbp",
+      "finhalt",
+      "spread",
+      "uns"
+    ]
+  },
+  "metals-no-lots-signal": {
+    "title": "Lägg till ditt första mynt eller din första tacka",
+    "body": "Ange vikt i gram eller troy ounces samt finhalt och inköpspris för att se både spotvärde och realistiskt återköpsvärde efter spread.",
+    "keywords": [
+      "metaller",
+      "post",
+      "mynt",
+      "tacka",
+      "guld"
+    ]
+  },
+  "property-equity-loans": {
+    "title": "Fastigheter, fordon, värderingar & eget kapital",
+    "body": "Följ marknadsvärderingar för fastigheter och fordon sida vid sida med kopplade lån för att beräkna verkligt eget kapital. Fäll ut valfritt tillgångskort för att granska kostnader, TCO eller hyresavkastning.",
+    "keywords": [
+      "fastigheter",
+      "bostad",
+      "fordon",
+      "eget kapital",
+      "värdering",
+      "lån"
+    ]
+  },
+  "property-loan-actual-vs-forecast": {
+    "title": "Faktiska amorteringar mot prognostiserad avbetalningsplan",
+    "body": "Faktiska avbetalningar visar bokförda lånebetalningar i din historik, medan fliken Prognos simulerar framtida räntebesparingar vid extra månadsamorteringar (lavin mot snöboll).",
+    "keywords": [
+      "lån",
+      "bolån",
+      "faktiskt",
+      "prognos",
+      "extraamortering",
+      "lavin",
+      "snöboll"
+    ]
+  },
+  "property-vehicle-tco-tab": {
+    "title": "Fordonets TCO & logg för bränsle / elbilsladdning",
+    "body": "Fordonets TCO skiljer kassautflöde, driftkostnader, finansieringsränta och värdeminskning till ekonomisk TCO och kostnad per kilometer. Logga mätarställning samt tankningar eller laddningar för skarpare siffror.",
+    "keywords": [
+      "fordon",
+      "tco",
+      "bil",
+      "bränsle",
+      "elbil",
+      "mätarställning",
+      "kostnad per km"
+    ]
+  },
+  "property-rental-tab": {
+    "title": "Hyresfastighetens resultat: driftsnetto, kassaflöde, ROI & XIRR",
+    "body": "Hyresanalysen skiljer driftsnetto (NOI), finansieringskostnader, investeringar, skatter och marknadsvärdeförändring så att du ser både kassaflödesavkastning och totalavkastning.",
+    "keywords": [
+      "uthyrning",
+      "noi",
+      "roi",
+      "kassaflöde",
+      "fastighet",
+      "avkastning"
+    ]
+  },
+  "retirement-neutral-overview": {
+    "title": "Pensionssparande & landspaket",
+    "body": "Lagstadgade gränser för pensionsinsättningar aktiveras enbart när ett landspaket som stöds matchar arbetsytans land. I övriga länder följer du långsiktigt sparande via Sparmål, Investeringar och Nettoförmögenhet.",
+    "keywords": [
+      "pension",
+      "landspaket",
+      "sparande",
+      "långsiktigt"
+    ]
+  },
+  "bonds-neutral-overview": {
+    "title": "Räntebärande & katalog över statsobligationer",
+    "body": "Landsspecifika statsobligationsserier aktiveras enbart för landspaket som stöds. I övriga länder följer du obligationer och ränte-ETF:er direkt under Investeringar och Värderingar.",
+    "keywords": [
+      "obligationer",
+      "räntebärande",
+      "landspaket",
+      "värderingar"
+    ]
+  },
+  "tax-report-neutral-overview": {
+    "title": "Skatteunderlag beror på arbetsytans land",
+    "body": "Landsspecifika skatteunderlag aktiveras strikt när arbetsytans land matchar ett landspaket som stöds. Oavsett land kan du alltid exportera rena affärs- och utdelningsloggar.",
+    "keywords": [
+      "skatt",
+      "landspaket",
+      "export",
+      "huvudbok"
+    ]
+  }
+}

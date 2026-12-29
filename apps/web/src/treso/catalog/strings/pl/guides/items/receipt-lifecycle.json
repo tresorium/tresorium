@@ -1,0 +1,55 @@
+{
+  "title": "Obieg paragonu i faktury: skan, powiązanie, gwarancja",
+  "badge": "Lokalnie bez AI · Szyfrowane Archiwum",
+  "summary": "Przejdź pełną ścieżkę dokumentu od zdjęcia lub PDF, przez bezpieczną redakcję i sprawdzenie pozycji, aż po dopięcie do transakcji bankowej i przypomnienie o gwarancji.",
+  "steps": {
+    "choose_file": {
+      "title": "Dodaj zdjęcie paragonu albo plik PDF",
+      "body": "Wgraj czytelny obraz (JPEG, PNG, WebP) lub fakturę PDF do 20 MB. Plik jest szyfrowany w sejfie Twojej przestrzeni."
+    },
+    "redact_scope": {
+      "title": "Ustaw zakres (Moje / Nasze) i ukryj wrażliwe pola",
+      "body": "Dla zdjęć możesz zamazać fragmenty (np. końcówkę karty lub adres) przed zapisem. Zawsze wybierz właściwy zakres widoczności."
+    },
+    "verify_fields": {
+      "title": "Sprawdź sprzedawcę, datę, kwotę i pozycje",
+      "body": "Zweryfikuj sumę dokumentu oraz opcjonalne pozycje z paragonu. Jeśli suma pozycji różni się od kwoty całkowitej, Tresorium wskaże różnicę."
+    },
+    "link_transactions": {
+      "title": "Dopnij do transakcji albo utwórz nowy wydatek",
+      "body": "Jeśli płatność już przyszła z banku, dopnij dokument do istniejącej transakcji zamiast tworzyć duplikat. Możesz też zachować plik wyłącznie w Archiwum."
+    },
+    "warranty": {
+      "title": "Uzupełnij okres gwarancji i etykiety",
+      "body": "Dla elektroniki, sprzętu AGD lub usług wpisz czas gwarancji w miesiącach — Archiwum pozwoli szybko odnaleźć dowód zakupu przy reklamacji."
+    }
+  },
+  "copyBoxes": {
+    "receipt_checklist": {
+      "label": "Checklista dokumentu w Archiwum",
+      "content": "1. Wybrany poprawny zakres (Moje / Nasze)\n2. Zamazane wrażliwe dane na zdjęciu\n3. Zgodna data i kwota całkowita\n4. Powiązanie z transakcją bankową (bez duplikatu)\n5. Wpisana data gwarancji dla ważnych zakupów"
+    }
+  },
+  "conditionalWarnings": {
+    "pdf_no_redaction": {
+      "title": "Plik PDF nie obsługuje ręcznej redakcji pikseli",
+      "body": "W przeciwieństwie do zdjęć, plik PDF zapisywany jest w oryginalnej postaci. Przed wgraniem sprawdź, czy nie zawiera zbędnych danych wrażliwych."
+    },
+    "items_mismatch": {
+      "title": "Suma pozycji różni się od kwoty dokumentu",
+      "body": "Sprawdź rabaty, kaucje lub literówki w pozycjach paragonu — poprawienie pozycji zapewni dokładny podział na kategorie."
+    }
+  },
+  "caveat": "Domyślny zapis paragonu działa w 100% lokalnie bez wysyłania pliku do żadnego zewnętrznego AI, dopóki sam nie włączysz zgody na OCR.",
+  "primaryCtaLabel": "Przejdź do powiązań dokumentu",
+  "keywords": [
+    "paragon",
+    "faktura",
+    "archiwum",
+    "skan",
+    "redakcja",
+    "gwarancja",
+    "pdf",
+    "powiązanie"
+  ]
+}

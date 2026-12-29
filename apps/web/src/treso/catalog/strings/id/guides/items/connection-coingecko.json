@@ -1,0 +1,40 @@
+{
+  "title": "CoinGecko (Kuotasi pasar kripto)",
+  "badge": "Paket Demo gratis saat daftar atau Pro",
+  "summary": "Segarkan harga kripto secara otomatis memakai kunci BYOK Anda sendiri — tanpa kunci pun Anda tetap bisa memperbarui harga secara manual atau lewat CSV di Valuasi massal.",
+  "steps": {
+    "open_dashboard": {
+      "title": "Buka CoinGecko Developer Dashboard",
+      "body": "Masuk ke CoinGecko lalu pilih paket Demo API gratis atau paket Pro berbayar."
+    },
+    "generate_key": {
+      "title": "Buat kunci API baru",
+      "body": "Buka tab API Keys, buat kunci baru, lalu salin langsung ke Tresorium."
+    },
+    "select_tier_test": {
+      "title": "Cocokkan tingkat Demo atau Pro lalu uji",
+      "body": "Pilih tingkat paket yang sesuai dengan akun CoinGecko Anda, jalankan uji koneksi, lalu segel kunci ke brankas ruang kerja."
+    }
+  },
+  "copyBoxes": {
+    "coingecko_checklist": {
+      "label": "Pemeriksaan cepat sebelum uji",
+      "content": "• Cocokkan tingkat paket: Demo API vs Pro API\n• Pastikan tidak ada spasi di awal atau akhir saat menempel\n• Valuasi massal manual dan CSV selalu bekerja tanpa kunci apa pun"
+    }
+  },
+  "externalLinks": {
+    "signup": "Buka CoinGecko Developer Dashboard"
+  },
+  "caveat": "Kunci API Anda disegel di brankas ruang kerja dan hanya dipakai untuk kuotasi harga publik — tidak pernah untuk akses bursa atau dompet.",
+  "primaryCtaLabel": "Ke formulir CoinGecko",
+  "keywords": [
+    "coingecko",
+    "kripto",
+    "bitcoin",
+    "eth",
+    "api",
+    "kunci",
+    "demo",
+    "pro"
+  ]
+}

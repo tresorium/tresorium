@@ -1,0 +1,65 @@
+{
+  "title": "Hane Gizliliği: Benim, Bizim ve Tümü",
+  "badge": "Sıkı üye yalıtımı",
+  "summary": "Ortak bir hane çalışma alanında kimin neyi gördüğünü tam olarak anlayın ve özel hesaplarınızı açığa çıkarmadan ortak faturaları koordine edin.",
+  "steps": {
+    "check_role": {
+      "title": "Hane üyesi rollerini gözden geçirin",
+      "body": "Sahipler çalışma alanı kurulumunu yönetir; Üyeler özel Benim kapsamlarının yanında ortak öğeleri düzenler; İzleyiciler ise ortak verilere salt okunur erişir."
+    },
+    "pick_view": {
+      "title": "Üst görünüm seçicisini anlayın",
+      "body": "Her görünümün kesin gizlilik sınırını görmek için aşağıda Benim, Bizim ve Tümü arasında geçiş yapın."
+    },
+    "check_target_visibility": {
+      "title": "Kayıt oluştururken hedef kapsamı her zaman kontrol edin",
+      "body": "Tümü görünümünde formlar yeni kayıtların Benim mi yoksa Bizim kapsamına mı kaydedileceğini açıkça gösterir — Tresorium kapsamı asla sessizce değiştirmez."
+    },
+    "preview_settlement": {
+      "title": "Hesaplaşmalar asla özel hesapları açığa çıkarmaz",
+      "body": "Hane hesaplaşmaları yalnızca ortak işlemleri veya ortak bölüşüm için açıkça işaretlenmiş tutarları okur."
+    },
+    "republish_or_revoke": {
+      "title": "Davetleri iptal edin veya istediğiniz zaman ayrılın",
+      "body": "Erişimi iptal etmek, özel sınırları korurken ortak çalışma alanı görünürlüğünü anında keser."
+    }
+  },
+  "copyBoxes": {
+    "privacy_checklist": {
+      "label": "3 kesin hane gizliliği kuralı",
+      "content": "• Benim = kesinlikle yalnızca size özel hesaplar, işlemler ve belgeler\n• Bizim = ortak hane hesapları, bütçeleri ve fişleri\n• Tümü = sizin Benim + Bizim verileriniz (başka bir üyenin özel verilerini ASLA göstermez)"
+    }
+  },
+  "variants": {
+    "mine": {
+      "label": "Görünüm: Benim",
+      "body": "Kesinlikle yalnızca sizin özel hesaplarınızı, işlemlerinizi, belgelerinizi ve portföylerinizi gösterir. Başka hiçbir hane üyesi bu kapsama erişemez."
+    },
+    "ours": {
+      "label": "Görünüm: Bizim",
+      "body": "Yetkili hane üyelerinin görebildiği ortak hane hesaplarını, bütçelerini, faturalarını ve fişlerini gösterir."
+    },
+    "all": {
+      "label": "Görünüm: Tümü",
+      "body": "Kişisel genel bakışınız için kendi Benim kapsamınızı ortak Bizim verileriyle birleştirir — başka bir kişinin özel finansını asla göstermez."
+    }
+  },
+  "conditionalWarnings": {
+    "all_never_exposes_others": {
+      "title": "Tümü görünümü asla başkasının özel finansını göstermez",
+      "body": "Tümü görünümüne bakan her üye yalnızca kendi Benim verileri ile ortak Bizim verilerinin birleşimini görür."
+    }
+  },
+  "caveat": "Özel ve ortak yalıtımı, hızlı işlemler ve Treso sohbeti dahil olmak üzere her API sorgusunda sunucu tarafında uygulanır.",
+  "primaryCtaLabel": "Hane gizliliği kartına git",
+  "keywords": [
+    "hane",
+    "aile",
+    "benim",
+    "bizim",
+    "tümü",
+    "gizlilik",
+    "görünürlük",
+    "roller"
+  ]
+}

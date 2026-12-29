@@ -1,0 +1,58 @@
+{
+  "title": "Vészhelyzeti trezor és offline age helyreállítás",
+  "badge": "Offline .zip.age titkosítás · Jelszavak nélkül",
+  "summary": "Készíts titkosított térképet a legfontosabb útmutatásokról szeretteid számára age nyilvános kulcsú titkosítással, amely Tresorium szerverek nélkül, teljesen offline visszafejthető.",
+  "steps": {
+    "add_instructions": {
+      "title": "Jegyezd fel a számlákat, kapcsolatokat és helyeket (jelszavak nélkül!)",
+      "body": "Sorold fel, mely bankoknál, biztosítóknál és tanácsadóknál vannak az eszközeid, és hol találhatók a papírdokumentumok — jelszavak vagy PIN-ek leírása nélkül."
+    },
+    "recipient_keygen": {
+      "title": "A megbízható címzett generál egy age kulcspárt",
+      "body": "Futtasd offline az age-keygen parancsot egy kulcspár létrehozásához. A privát kulcsfájlt szigorúan a Tresoriumon kívül tárold (például fizikai széfben)."
+    },
+    "verify_public_key": {
+      "title": "Csak a nyilvános kulcsot (age1…) illeszd be a Tresoriumba",
+      "body": "Csak az age1… kezdetű nyilvános kulcsot add hozzá a Vészhelyzeti trezor címzettjeihez — soha ne illeszd be a privát kulcsot."
+    },
+    "export_bundle": {
+      "title": "Exportáld a titkosított .zip.age csomagot",
+      "body": "Erősítsd meg az újrahitelesítést, töltsd le a titkosított .zip.age archívumot, és add át a megbízható kapcsolatodnak vagy tárold offline."
+    },
+    "offline_drill": {
+      "title": "Futtass offline visszafejtési próbát",
+      "body": "6–12 havonta teszteld a csomag visszafejtését az alábbi paranccsal, hogy biztosan tudd: vészhelyzetben zökkenőmentesen működik a helyreállítás."
+    }
+  },
+  "copyBoxes": {
+    "age_keygen_cmd": {
+      "label": "age kulcspár generálása (helyben futtatva)",
+      "hint": "Tárold biztonságosan, offline az emergency-recipient.key fájlt. A Tresoriumba kizárólag a kiírt nyilvános kulcsot (age1…) illeszd be."
+    },
+    "age_decrypt_cmd": {
+      "label": "A helyreállító csomag offline visszafejtése",
+      "hint": "Teljesen offline működik, a Tresorium szervereitől való függőség nélkül."
+    }
+  },
+  "conditionalWarnings": {
+    "never_store_secrets": {
+      "title": "SOHA ne tárolj itt privát kulcsokat, PIN-eket vagy kripto-seed kifejezéseket",
+      "body": "A Vészhelyzeti trezor egy útmutató térkép (mi hol található és kit kell keresni), nem jelszókezelő. Soha ne tegyél bele privát age kulcsokat, banki jelszavakat, CVV kódokat vagy 12/24 szavas seed kifejezéseket."
+    }
+  },
+  "externalLinks": {
+    "age_docs": "Hivatalos age titkosítási dokumentáció"
+  },
+  "caveat": "Ha 6–12 havonta áttekinted az útmutatásokat és egyszer kipróbálod a visszafejtést, biztos lehetsz benne, hogy a helyreállító csomagod akkor működik, amikor valóban kell.",
+  "primaryCtaLabel": "Ugrás a vészhelyzeti csomag exportálásához",
+  "keywords": [
+    "vészhelyzeti",
+    "trezor",
+    "age",
+    "age-keygen",
+    "visszafejtés",
+    "helyreállítás",
+    "offline",
+    "biztonsági mentés"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "title": "Cadangan ruang kerja & pemulihan aman",
+  "badge": "Lokal tanpa AI · Pratinjau dulu sebelum menulis",
+  "summary": "Unduh arsip portabel lengkap (CSV, JSON, lampiran, dan manifes SHA-256) atau jalankan pratinjau simulasi pemulihan untuk memeriksa jumlah setiap tabel sebelum menulis data apa pun.",
+  "steps": {
+    "choose_archive_type": {
+      "title": "Pilih jenis arsip yang tepat sesuai kebutuhan",
+      "body": "Cadangan Aplikasi di sini mengekspor dan memulihkan seluruh ruang kerja Tresorium Anda. Paket Akuntan (/business/accountant) mengekspor faktur dan ringkasan bisnis bulanan untuk akuntan, sedangkan Brankas darurat (/emergency-vault) membuat bundel pemulihan terenkripsi age untuk keluarga."
+    },
+    "download_zip_verify": {
+      "title": "Unduh arsip ZIP lengkap dan periksa manifesnya",
+      "body": "Klik Unduh cadangan data — secara bawaan arsip menyertakan semua data yang dapat Anda akses di ruang kerja (cakupan Semua), terlepas dari tab tampilan Milik saya / Bersama yang aktif, beserta manifes SHA-256."
+    },
+    "store_offline": {
+      "title": "Simpan arsip dengan aman (dokumen di dalamnya tidak terenkripsi)",
+      "body": "ZIP cadangan berisi struk dan dokumen yang sudah didekripsi, jadi simpan di media penyimpanan terenkripsi. Rahasia login, kunci API penyedia BYOK, dan data pasar komersial yang tidak dapat didistribusikan ulang dikecualikan dari ekspor."
+    },
+    "preview_restore": {
+      "title": "Jalankan pratinjau simulasi pemulihan terlebih dahulu",
+      "body": "Pada bagian Pemulihan di bawah, pilih berkas ZIP dan cakupan target (pribadi / bersama), lalu klik Pratinjau rencana pemulihan untuk memverifikasi digest SHA-256, jumlah baris data, dan feed pasar komersial yang dilewati sebelum menerapkan."
+    },
+    "reauth_commit": {
+      "title": "Lakukan autentikasi ulang dan terapkan pemulihan",
+      "body": "Memulihkan data memerlukan peran Pemilik ruang kerja dan autentikasi ulang kata sandi terbaru. Terapkan pemulihan hanya setelah memeriksa jumlah data di pratinjau."
+    }
+  },
+  "copyBoxes": {
+    "backup_restore_checklist": {
+      "label": "Daftar periksa cadangan & pemulihan",
+      "content": "• Cadangan aplikasi (/export): CSV + JSON portabel lengkap + lampiran + manifes SHA-256\n• Paket akuntan (/business/accountant): faktur & ringkasan bisnis bulanan untuk akuntan Anda\n• Brankas darurat (/emergency-vault): bundel pemulihan terenkripsi age untuk anggota keluarga tepercaya\n• Selalu jalankan Pratinjau rencana pemulihan dan siapkan kata sandi Pemilik untuk autentikasi ulang"
+    }
+  },
+  "conditionalWarnings": {
+    "archive_vs_packs": {
+      "title": "Cadangan Aplikasi ≠ Paket Akuntan ≠ Brankas Darurat",
+      "body": "Gunakan layar ini untuk cadangan portabel penuh dan pemulihan ruang kerja. Gunakan Paket Akuntan untuk serah terima ke akuntan dan Brankas darurat untuk pemulihan keluarga terenkripsi. Kunci API penyedia dan feed pasar komersial memang dikecualikan."
+    },
+    "scope_all_default": {
+      "title": "Cadangan mencakup seluruh data ruang kerja yang dapat diakses",
+      "body": "Meskipun pengalih tampilan disetel ke Milik saya atau Bersama, ZIP cadangan penuh mengekspor semua cakupan yang dapat Anda akses. Data pribadi anggota rumah tangga lain tetap terisolasi ketat."
+    }
+  },
+  "caveat": "Pemulihan tidak pernah menulis data hingga Anda menerapkannya secara eksplisit setelah mempratinjau rencana dan menyelesaikan autentikasi ulang kata sandi Pemilik.",
+  "primaryCtaLabel": "Ke bagian Pemulihan",
+  "keywords": [
+    "cadangan",
+    "ekspor",
+    "pemulihan",
+    "zip",
+    "arsip",
+    "sha256",
+    "manifes",
+    "backup"
+  ]
+}

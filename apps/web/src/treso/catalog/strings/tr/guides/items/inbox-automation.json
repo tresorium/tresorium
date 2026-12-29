@@ -1,0 +1,78 @@
+{
+  "title": "Telefon Gelen Kutusu Otomasyonu",
+  "badge": "Yapay zekasız yerel · Yalnızca takma ad + belirteç",
+  "summary": "Android veya iOS cihazınızdaki ödeme uyarılarını doğrudan Tresorium Gelen Kutusu inceleme kuyruğuna yönlendirin. Gelen olaylar deftere işlenmeden önce onayınızı bekler.",
+  "steps": {
+    "enable_module": {
+      "title": "Gelen Kutusu modülünün etkin olduğunu doğrulayın",
+      "body": "Hedef çalışma alanı için Gelen Kutusu modülünün açık olduğundan emin olmak üzere Alan kurulumunu kontrol edin."
+    },
+    "create_alias": {
+      "title": "Güvenlik ekranında bir hesap takma adı oluşturun",
+      "body": "Güvenlik ekranında bir hesaba bağlı kısa ve okunaklı bir takma ad (örn. kisisel-kart) ekleyin — telefonunuz asla ham IBAN veya dahili kimlik göndermez."
+    },
+    "create_token": {
+      "title": "En az yetkili bir cihaz belirteci oluşturun",
+      "body": "Yalnızca Gelen Kutusu yazma yetkisine sahip özel bir Kişisel Erişim Belirteci (PAT) oluşturun ve bir kez doğrudan telefon otomasyon uygulamanıza kopyalayın."
+    },
+    "configure_device": {
+      "title": "Telefonunuzda HTTP POST isteğini yapılandırın",
+      "body": "Aşağıdaki üstbilgi ve JSON gövde şablonlarını kullanın (her olay için benzersiz bir idempotency anahtarıyla) ve otomasyon uygulaması seçeneğinizi belirleyin."
+    },
+    "test_event": {
+      "title": "Bir test olayı gönderip Gelen Kutusunda onaylayın",
+      "body": "Küçük bir test bildirimi gönderin, Tresorium'da Gelen Kutusunu açın ve onaylayın ya da reddedin — aynı idempotency anahtarını paylaşan yeniden denemeler güvenle tekilleştirilir."
+    }
+  },
+  "copyBoxes": {
+    "inbox_json_template": {
+      "label": "JSON veri şablonu (gizli bilgi içermez)",
+      "hint": "Negatif en küçük birim bir gideri temsil eder (örn. -4299 = -42,99). accountAlias alanını Güvenlik ekranında oluşturduğunuz takma adla değiştirin."
+    },
+    "inbox_headers_template": {
+      "label": "HTTP üstbilgileri şablonu",
+      "hint": "<device-inbox-token> yer tutucusunu yalnızca telefon uygulamanızda kendi PAT belirtecinizle değiştirin — gerçek belirteçleri asla notlara veya sohbete yapıştırmayın."
+    }
+  },
+  "variants": {
+    "macrodroid": {
+      "label": "MacroDroid (Android)",
+      "body": "Tetikleyici: Banka uygulamanızdan bildirim alındı. Eylem: application/json gövdesi, Authorization Bearer üstbilgisi ve zaman damgası + tutardan oluşan bir Idempotency-Key ile HTTP İsteği (POST)."
+    },
+    "tasker": {
+      "label": "Tasker (Android)",
+      "body": "Profil: Event → UI → Notification (banka uygulaması). Görev: Tutar ve işyeri için yerel değişkenler kullanarak yukarıdaki JSON gövdesiyle HTTP Request POST."
+    },
+    "apple_shortcuts": {
+      "label": "Apple Shortcuts (iOS)",
+      "body": "Otomasyon: Apple Pay İşlemi (Cüzdan). Eylem: POST yöntemiyle URL İçeriğini Al, Authorization ve Idempotency-Key üstbilgilerini ayarla ve işlem tutarı ile işyerini aktar."
+    },
+    "custom": {
+      "label": "Özel betik / webhook",
+      "body": "Ağ yeniden denemelerinin asla yinelenen kayıt oluşturmaması için benzersiz bir Idempotency-Key üstbilgisiyle Tresorium örneğinizdeki /api/v1/inbox adresine HTTPS POST isteği gönderin."
+    }
+  },
+  "conditionalWarnings": {
+    "no_sensitive_payload": {
+      "title": "Asla tam kart numarası veya SMS kodu göndermeyin",
+      "body": "JSON gövdenize yalnızca tutar, para birimi, zaman damgası, işyeri ve takma adı ekleyin. Kart numaraları (PAN), CVV/CVC ve tek kullanımlık güvenlik kodları kesinlikle yasaktır."
+    },
+    "no_aliases": {
+      "title": "Henüz yapılandırılmış hesap takma adı yok",
+      "body": "Güvenlik ekranında henüz bir gelen kutusu takma adı oluşturmadınız. Telefonunuzdan olay göndermeden önce en az bir takma ad ekleyin."
+    }
+  },
+  "caveat": "Her Gelen Kutusu olayı önce inceleme kuyruğuna düşer — Tresorium onayınız veya açık bir kural olmadan dış bildirimleri asla deftere işlemez.",
+  "primaryCtaLabel": "Güvenlik ekranındaki takma adlara git",
+  "keywords": [
+    "gelen kutusu",
+    "macrodroid",
+    "tasker",
+    "apple shortcuts",
+    "kısayollar",
+    "takma ad",
+    "telefon",
+    "otomasyon",
+    "belirteç"
+  ]
+}

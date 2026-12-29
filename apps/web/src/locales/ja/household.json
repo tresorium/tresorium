@@ -1,0 +1,232 @@
+{
+  "household": {
+    "title": "世帯・ワークスペース",
+    "subtitle": "ワークスペースの切り替え、共有世帯ボールトの作成、48時間有効な1回限りリンクによる認証済みメンバー招待、即時エポック無効化付きの権限管理を行えます。",
+    "errorTitle": "世帯ワークスペースを読み込めませんでした",
+    "errorDescription": "サーバーからワークスペース所属一覧を取得できませんでした。もう一度お試しください。",
+    "kinds": {
+      "personal": "個人",
+      "household": "世帯",
+      "business": "ビジネス"
+    },
+    "roles": {
+      "owner": "オーナー",
+      "member": "メンバー",
+      "viewer": "閲覧者"
+    },
+    "disabledNotice": {
+      "title": "世帯モジュールが無効です",
+      "description": "メンバーの招待や権限管理を行うには、ワークスペース設定で「世帯」モジュールを有効にしてください。ワークスペース切替、招待の受諾、データエクスポート、自主退出はいつでも利用できます。",
+      "openSetup": "ワークスペース設定を開く"
+    },
+    "workspaces": {
+      "title": "所属ワークスペース",
+      "description": "切り替えるとメモリ上の金融ビューは即座に消去され、切り替え先ワークスペースのデータのみが厳格に再読み込みされます。",
+      "createButton": "新規世帯を作成",
+      "current": "現在選択中",
+      "switch": "切り替え",
+      "switching": "切替中…",
+      "isolationHint": "各ワークスペースには独立したPostgreSQLの行レベル分離（RLS）が適用されます。個人記録は所有者に厳密に紐付きます。"
+    },
+    "createDialog": {
+      "title": "世帯ワークスペースを作成",
+      "description": "個人ワークスペースは単一オーナー専用のまま保たれます。共有スコープと個人スコープを併用して協働するには、専用の世帯ワークスペースを作成してください。",
+      "nameLabel": "世帯名",
+      "namePlaceholder": "例：ファミリー家計簿",
+      "currencyLabel": "基準通貨",
+      "countryLabel": "国",
+      "timezoneLabel": "タイムゾーン",
+      "nameRequired": "世帯名を入力してください（1〜120文字）。",
+      "submit": "作成して切り替え",
+      "submitting": "作成中…",
+      "createdToast": "世帯ワークスペース「{{name}}」を作成して切り替えました。"
+    },
+    "accept": {
+      "title": "招待を受諾",
+      "description": "認証済みメールアドレス宛に発行された世帯招待リンクまたはトークンを貼り付けてください。",
+      "tokenLabel": "招待リンクまたはトークン",
+      "tokenPlaceholder": "リンクまたは trs_inv_… を貼り付け",
+      "submit": "招待を受諾",
+      "submitting": "受諾中…",
+      "securityNote": "招待は48時間で失効し、1回限り有効です。招待先と一致する認証済みメールアドレスが必要です。",
+      "joinedToast": "{{workspace}}に{{role}}として参加しました。"
+    },
+    "members": {
+      "title": "ワークスペースメンバー",
+      "description": "権限の変更やメンバー削除は、セッション・PAT・バックグラウンドジョブ全体に即時反映されます。",
+      "count": "有効 {{count}}名",
+      "youBadge": "あなた",
+      "joinedOn": "{{date}}に参加",
+      "roleSelectAria": "{{member}}の権限を変更",
+      "remove": "削除",
+      "roleUpdatedToast": "メンバー権限を更新し、エポックを進めました。",
+      "memberRemovedToast": "メンバーを削除し、ワークスペースへのアクセス権を剥奪しました。",
+      "privateDataGuarantee": "メンバーを削除・降格しても、そのメンバーの個人記録や個人暗号化鍵が削除されたり、オーナーへ譲渡されたりすることは一切ありません。"
+    },
+    "invites": {
+      "title": "招待管理",
+      "description": "招待を発行できるのはワークスペースオーナーのみです。データベースにはSHA-256ハッシュのみが保存されます。コピーしたリンクを手動で共有してください。",
+      "personalOnlyTitle": "個人ワークスペースにはメンバーを招待できません",
+      "personalOnlyDescription": "共有スコープと個人スコープでパートナーや家族と連携するには、世帯ワークスペースを作成または切り替えてください。",
+      "emailLabel": "招待先メールアドレス",
+      "emailPlaceholder": "partner@example.com",
+      "roleLabel": "権限",
+      "createButton": "招待リンクを作成",
+      "creating": "作成中…",
+      "generatedTitle": "{{email}}向けの1回限り招待リンクを作成しました",
+      "shownOnceHint": "このリンクをコピーして手動で送付してください。セキュリティのため完全なリンクは1回のみ表示され、48時間で失効します。",
+      "linkInputAria": "生成された招待リンク",
+      "copyLink": "リンクをコピー",
+      "copied": "コピー済み",
+      "expiresAt": "有効期限 {{time}}",
+      "listTitle": "招待履歴",
+      "empty": "このワークスペースで発行された招待はまだありません。",
+      "revoke": "失効",
+      "statuses": {
+        "pending": "保留中",
+        "accepted": "受諾済み",
+        "revoked": "失効済み",
+        "expired": "期限切れ"
+      },
+      "headerInviteCta": "Invite household member"
+    },
+    "removeDialog": {
+      "title": "ワークスペースメンバーを削除",
+      "description": "{{member}}のこのワークスペースへのアクセス権を直ちに剥奪しますか？アクティブなエポック、ワークスペーストークン、保留中の招待、キュー内のジョブが即座に停止されます。",
+      "privacyNote": "対象メンバーの個人口座、個人取引、個人スコープDEKはそのまま保持され、他のメンバーからは一切アクセスできません。",
+      "confirm": "メンバーを削除"
+    },
+    "leave": {
+      "button": "ワークスペースを退出"
+    },
+    "leaveDialog": {
+      "title": "このワークスペースを退出",
+      "description": "{{workspace}}を退出する前に、共有記録とご自身の個人記録をすべて含むポータブルZIPエクスポートをダウンロードできます。",
+      "exportTitle": "先にデータをエクスポート（推奨）",
+      "exportDescription": "メンバーシップが終了する前に、UTF-8 CSV、可逆JSON、SHA-256マニフェストを含むアーカイブをダウンロードしてください。",
+      "exportButton": "エクスポートをダウンロード (.zip)",
+      "exporting": "アーカイブを準備中…",
+      "openExportPage": "完全エクスポートを開く",
+      "exportSuccess": "{{filename}}（{{size}}）をダウンロードしました。",
+      "exportError": "アーカイブをダウンロードできませんでした。再試行するか、完全エクスポート画面を開いてください。",
+      "soleOwnerWarning": "あなたがこのワークスペース最後の有効なオーナーです。退出する前に別のメンバーをオーナーに昇格させてください。",
+      "confirm": "ワークスペースを退出",
+      "leaving": "退出中…",
+      "leftToast": "ワークスペースを退出し、デフォルトのワークスペースへ戻りました。"
+    },
+    "errors": {
+      "personalWorkspaceForbidden": "個人ワークスペースには追加メンバーを招待できません。代わりに世帯ワークスペースを作成してください。",
+      "moduleDisabled": "メンバー招待や権限変更を行う前に、ワークスペース設定で「世帯」モジュールを有効にしてください。",
+      "forbidden": "この操作を実行する権限がありません。",
+      "lastOwnerRequired": "すべてのワークスペースには最低1名の有効なオーナーが必要です。先に別のオーナーを昇格させてください。",
+      "alreadyMember": "既にこのワークスペースの有効なメンバーです。権限変更はメンバー一覧からオーナーが実行してください。",
+      "emailNotVerified": "招待を受諾する前にメールアドレスの認証を完了してください。",
+      "emailMismatch": "この招待は別のメールアドレス宛に発行されています。",
+      "inviteExpired": "この招待は有効期限切れです（有効期間48時間）。",
+      "inviteRevoked": "この招待は失効済みです。",
+      "inviteAlreadyUsed": "この招待は既に受諾済みです。",
+      "invalidInvite": "招待トークンまたはリンクが無効です。",
+      "invalidEmail": "有効な招待先メールアドレスを入力してください。",
+      "memberLimitReached": "ワークスペースのメンバー上限に達しました。",
+      "generic": "操作に失敗しました。入力内容を確認してもう一度お試しください。"
+    },
+    "privacy": {
+      "title": "How family privacy works",
+      "technicalDetails": "Technical security details",
+      "technicalBody": "Each workspace enforces independent PostgreSQL row-level security (RLS) with per-user private encryption keys (DEK) and immediate epoch invalidation on role changes."
+    },
+    "roleConfirmDialog": {
+      "title": "Confirm role change",
+      "description": "Change {{member}}'s role to {{role}}? Owners can manage invitations, shared settings, and member roles.",
+      "confirm": "Update role"
+    }
+  },
+  "settlements": {
+    "title": "単一項目精算",
+    "subtitle": "他の取引や個人口座残高、個人IDを公開することなく、1件の個人支出の最小限スナップショット（ラベル、日付、金額、独立ID）のみを世帯メンバーと共有できます。残高やキャッシュフローで二重計上されることはありません。",
+    "isolationBadge": "独立ビュー · 残高への影響ゼロ",
+    "refresh": "更新",
+    "errorTitle": "精算一覧を読み込めませんでした",
+    "errorDescription": "サーバーから共有精算スナップショットを取得できませんでした。もう一度お試しください。",
+    "disabledNotice": {
+      "title": "世帯モジュールが無効です",
+      "description": "新規項目の共有や更新の再公開を行うには、ワークスペース設定で「世帯」モジュールを有効にしてください。過去に共有したスナップショットの閲覧と取り消しはいつでも可能です。",
+      "openSetup": "ワークスペース設定を開く"
+    },
+    "shareForm": {
+      "title": "個人支出を1件共有",
+      "description": "個人取引を1件選択し、公開前に正確な4項目の共有プロジェクションをプレビューします。",
+      "transactionLabel": "個人取引",
+      "transactionPlaceholder": "個人支出を選択…",
+      "noPrivateTransactions": "未共有の個人取引はありません",
+      "labelOverride": "共有ラベル（任意）",
+      "labelPlaceholder": "未入力時は支払先・件名を使用",
+      "receiptLabel": "レシートのコピーを添付",
+      "receiptOffBadge": "初期設定オフ",
+      "receiptUnavailableHint": "レシート添付共有は初期設定でオフになっており、暗号化ドキュメントストレージ（M2-12）で有効になります。",
+      "privacyGuarantee": "元データとの対応付けは個人スコープ内に厳重に保持され、他のメンバーが関連取引や口座残高を見ることはありません。",
+      "personalLoanShareHint": "個人間ローンや割り勘立替債権の確定部分も、ローカルニックネームや個人精算履歴を公開せずに「個人間ローン」から選択的に公開できます。",
+      "previewButton": "スナップショットをプレビュー",
+      "previewing": "プレビューを準備中…",
+      "selectRequired": "先にプレビューする個人取引を選択してください。",
+      "publishedToast": "独立IDを付与して共有精算スナップショットを公開しました。"
+    },
+    "previewDialog": {
+      "title": "最小限の共有スナップショットをプレビュー",
+      "description": "世帯メンバーに公開されるのは下の4項目のみです。個人口座のその他の情報は一切含まれません。",
+      "fieldLabel": "ラベル",
+      "fieldDay": "日付",
+      "fieldAmount": "金額",
+      "fieldId": "スナップショットID",
+      "newIdAssigned": "公開時に全く新しい独立UUIDを割り当て",
+      "receiptOffNote": "レシート添付は無効です（M2-12まで初期設定オフ）。",
+      "noAutoSyncNote": "元の個人取引を編集してもこのスナップショットは自動更新されません。更新するには明示的に再公開する必要があります。",
+      "downloadedCopyCaveat": "このスナップショットはいつでも取り消せますが、既に他所へダウンロードまたは保存されたコピーは回収できません。",
+      "confirmPublish": "スナップショットを公開",
+      "publishing": "公開中…"
+    },
+    "republishDialog": {
+      "title": "更新後の共有スナップショットをプレビュー",
+      "description": "更新を公開する前に、世帯メンバーに表示される4項目を確認してください。カスタム伏せ字ラベルはここで編集しない限り保持されます。",
+      "labelInputLabel": "共有ラベル",
+      "keepCurrentLabel": "現在の共有ラベルを維持",
+      "labelRequired": "再公開する前に共有ラベルを入力してください（1〜240文字）。",
+      "customLabelPreservedNote": "明示的に設定されたカスタムラベルは保護され、変更しない限り個人の支払先や件名で上書きされることはありません。",
+      "confirmRepublish": "確認して再公開"
+    },
+    "list": {
+      "title": "共有精算スナップショット",
+      "description": "口座・予算・キャッシュフローレポートとは分離して保存される最小限の世帯精算項目です。",
+      "count": "共有済み {{count}}件",
+      "emptyTitle": "共有精算がまだありません",
+      "emptyDescription": "上から個人支出を1件共有すると、個人台帳の他の情報を明かさずに共有費用を精算できます。",
+      "sharedByYou": "あなたが共有",
+      "outdatedBadge": "元取引が編集済み",
+      "sourceVoidedBadge": "元取引が無効化済み",
+      "snapshotId": "ID {{id}}…",
+      "republish": "再公開",
+      "republishing": "再公開中…",
+      "republishedToast": "個人取引の内容から共有スナップショットを更新しました。",
+      "revoke": "取り消す"
+    },
+    "revokeDialog": {
+      "title": "共有精算を取り消す",
+      "description": "共有スナップショット「{{label}}」を削除し、共有リンクを即座に無効化して共有コピーの削除をキュー登録しますか？",
+      "downloadedCopyCaveat": "取り消し後、共有コピーとリンクは即座に404を返します。受信者が既にダウンロードまたは保存したコピーは回収できません。",
+      "confirm": "スナップショットを取り消す",
+      "revoking": "取り消し中…",
+      "revokedToast": "共有スナップショットを取り消し、リンクを無効化しました。"
+    },
+    "errors": {
+      "moduleDisabled": "精算の共有や再公開を行う前に、ワークスペース設定で「世帯」モジュールを有効にしてください。",
+      "receiptNotAvailable": "暗号化ドキュメントストレージ（M2-12）が有効になるまでレシート添付共有は利用できません。",
+      "alreadyShared": "この個人取引は既に共有済みです。既存のスナップショットを再公開または取り消してください。",
+      "privateRequired": "精算スナップショットとして共有できるのは個人取引のみです。",
+      "transactionVoided": "無効化済みの取引は共有・再公開できません。",
+      "forbidden": "このスナップショットを変更・取り消しできるのは共有した本人のみです。",
+      "notFound": "この共有精算スナップショットは存在しないか、既に取り消されています。",
+      "generic": "精算操作に失敗しました。もう一度お試しください。",
+      "previewStale": "プレビュー作成後に元の取引が変更されました。プレビューを更新しましたので、公開前に新しい金額・日付・ラベルをご確認ください。"
+    }
+  }
+}

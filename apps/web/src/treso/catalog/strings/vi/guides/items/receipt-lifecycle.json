@@ -1,0 +1,55 @@
+{
+  "title": "Vòng đời biên lai & hóa đơn: Chụp, Liên kết, Bảo hành",
+  "badge": "Nội bộ không dùng AI · Kho lưu trữ mã hóa",
+  "summary": "Theo dõi chứng từ xuyên suốt từ bước chụp ảnh hoặc tải PDF, che thông tin nhạy cảm và kiểm tra trường dữ liệu đến liên kết với giao dịch ngân hàng và quản lý bảo hành.",
+  "steps": {
+    "choose_file": {
+      "title": "Tải lên ảnh biên lai hoặc hóa đơn PDF",
+      "body": "Đính kèm ảnh JPEG, PNG, WebP rõ nét hoặc tệp PDF tối đa 20 MB. Mọi tệp đều được mã hóa trong két không gian làm việc của bạn."
+    },
+    "redact_scope": {
+      "title": "Chọn phạm vi Của tôi/Chung và che vùng nhạy cảm",
+      "body": "Trên ảnh chụp, bạn có thể che phần số thẻ hoặc địa chỉ cá nhân trước khi lưu, đồng thời kiểm tra lại phạm vi hiển thị."
+    },
+    "verify_fields": {
+      "title": "Kiểm tra nhà cung cấp, ngày, tổng tiền và từng mục hàng",
+      "body": "Rà lại tổng số tiền và các dòng mục hàng tùy chọn. Nếu tổng các mục hàng lệch với tổng chứng từ, Tresorium sẽ đánh dấu rõ phần chênh lệch."
+    },
+    "link_transactions": {
+      "title": "Liên kết với giao dịch sẵn có hoặc tạo khoản chi",
+      "body": "Nếu giao dịch ngân hàng đã có trong sổ, hãy liên kết biên lai thay vì tạo khoản chi trùng lặp — hoặc chọn chỉ cất vào Kho lưu trữ."
+    },
+    "warranty": {
+      "title": "Thêm thời hạn bảo hành và gắn thẻ",
+      "body": "Với đồ điện tử, gia dụng hoặc dịch vụ, hãy ghi lại số tháng bảo hành để tìm lại chứng từ mua hàng chỉ trong một lần tìm kiếm."
+    }
+  },
+  "copyBoxes": {
+    "receipt_checklist": {
+      "label": "Danh sách kiểm tra lưu trữ chứng từ",
+      "content": "1. Chọn đúng phạm vi hiển thị (Của tôi / Chung)\n2. Che các vùng nhạy cảm trên ảnh chụp\n3. Kiểm tra chính xác ngày và tổng số tiền\n4. Liên kết với giao dịch ngân hàng (không tạo trùng)\n5. Ghi nhận thời hạn bảo hành cho hàng hóa bền lâu"
+    }
+  },
+  "conditionalWarnings": {
+    "pdf_no_redaction": {
+      "title": "Tệp PDF không hỗ trợ che phủ theo điểm ảnh",
+      "body": "Khác với ảnh chụp, tệp PDF được lưu nguyên vẹn. Hãy xác nhận chứng từ không chứa thông tin nhạy cảm không cần thiết trước khi tải lên."
+    },
+    "items_mismatch": {
+      "title": "Tổng các mục hàng khác với tổng chứng từ",
+      "body": "Kiểm tra lại khoản giảm giá, tiền đặt cọc hoặc lỗi gõ số trong các dòng mục hàng để việc tách danh mục luôn chuẩn xác."
+    }
+  },
+  "caveat": "Mặc định, quy trình xử lý biên lai chạy 100% nội bộ mà không gửi tệp ra AI bên ngoài trừ khi bạn chủ động bật chấp thuận OCR.",
+  "primaryCtaLabel": "Đi tới liên kết chứng từ",
+  "keywords": [
+    "biên lai",
+    "hóa đơn",
+    "lưu trữ",
+    "chụp biên lai",
+    "che thông tin",
+    "bảo hành",
+    "pdf",
+    "liên kết"
+  ]
+}

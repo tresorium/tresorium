@@ -1,0 +1,232 @@
+{
+  "household": {
+    "title": "Gospodarstwo domowe i przestrzenie",
+    "subtitle": "Przełączaj sejfy osobiste i rodzinne, zapraszaj domowników jednorazowym linkiem ważnym 48 h i spokojnie zarządzaj dostępem.",
+    "errorTitle": "Nie udało się pobrać przestrzeni",
+    "errorDescription": "Serwer nie zwrócił listy członkostw. Spróbuj ponownie.",
+    "kinds": {
+      "personal": "Osobista",
+      "household": "Gospodarstwo",
+      "business": "Firmowa"
+    },
+    "roles": {
+      "owner": "Właściciel",
+      "member": "Członek",
+      "viewer": "Podgląd"
+    },
+    "disabledNotice": {
+      "title": "Moduł Gospodarstwo domowe jest wyłączony",
+      "description": "Włącz moduł Gospodarstwo domowe w Konfiguracji przestrzeni, aby zapraszać członków i zarządzać rolami. Przełączanie przestrzeni, akceptacja zaproszeń, eksport danych i dobrowolne odejście są zawsze dostępne.",
+      "openSetup": "Otwórz konfigurację"
+    },
+    "workspaces": {
+      "title": "Twoje przestrzenie",
+      "description": "Przełączenie natychmiast czyści dane w pamięci przeglądarki i wczytuje wyłącznie wybraną przestrzeń.",
+      "createButton": "Nowe gospodarstwo",
+      "current": "Aktywna",
+      "switch": "Przełącz",
+      "switching": "Przełączanie…",
+      "isolationHint": "Każda przestrzeń działa całkowicie oddzielnie. Prywatne konta i wpisy zawsze widzi wyłącznie ich właściciel."
+    },
+    "createDialog": {
+      "title": "Utwórz przestrzeń gospodarstwa domowego",
+      "description": "Przestrzeń osobista jest przeznaczona wyłącznie dla jednego właściciela. Utwórz osobną przestrzeń gospodarstwa domowego, aby współdzielić finanse z zachowaniem prywatnych zakresów.",
+      "nameLabel": "Nazwa gospodarstwa",
+      "namePlaceholder": "np. Domowy skarbiec",
+      "currencyLabel": "Waluta bazowa",
+      "countryLabel": "Kraj",
+      "timezoneLabel": "Strefa czasowa",
+      "nameRequired": "Podaj nazwę gospodarstwa (1–120 znaków).",
+      "submit": "Utwórz i przełącz",
+      "submitting": "Tworzenie…",
+      "createdToast": "Utworzono i przełączono na przestrzeń „{{name}}”."
+    },
+    "accept": {
+      "title": "Przyjmij zaproszenie",
+      "description": "Wklej link zaproszenia lub token wystawiony dla Twojego potwierdzonego adresu e-mail.",
+      "tokenLabel": "Link lub token zaproszenia",
+      "tokenPlaceholder": "Wklej link lub trs_inv_…",
+      "submit": "Przyjmij zaproszenie",
+      "submitting": "Akceptowanie…",
+      "securityNote": "Zaproszenia wygasają po 48 godzinach, działają wyłącznie raz i wymagają zweryfikowanego adresu e-mail zgodnego z odbiorcą.",
+      "joinedToast": "Dołączono do przestrzeni {{workspace}} w roli: {{role}}."
+    },
+    "members": {
+      "title": "Członkowie przestrzeni",
+      "description": "Zmiana roli lub usunięcie działa natychmiast w sesjach, tokenach PAT oraz zadaniach w tle.",
+      "count": "Aktywni: {{count}}",
+      "youBadge": "Ty",
+      "joinedOn": "Dołączył(a): {{date}}",
+      "roleSelectAria": "Zmień rolę użytkownika {{member}}",
+      "remove": "Usuń",
+      "roleUpdatedToast": "Rola członka została zmieniona, a epoka zaktualizowana.",
+      "memberRemovedToast": "Członek został usunięty, a dostęp do przestrzeni odebrany.",
+      "privateDataGuarantee": "Usunięcie domownika lub zmiana jego roli nigdy nie kasuje ani nie udostępnia jego prywatnych danych nikomu innemu."
+    },
+    "invites": {
+      "title": "Zaproszenia",
+      "description": "Tylko właściciel może tworzyć zaproszenia. W bazie zapisywany jest wyłącznie skrót SHA-256; skopiowany link przekaż ręcznie.",
+      "personalOnlyTitle": "Przestrzeń osobista nie obsługuje zaproszeń",
+      "personalOnlyDescription": "Utwórz przestrzeń gospodarstwa domowego lub przełącz się na nią, aby zapraszać partnera lub członków rodziny.",
+      "emailLabel": "Adres e-mail odbiorcy",
+      "emailPlaceholder": "partner@example.com",
+      "roleLabel": "Rola",
+      "createButton": "Utwórz link zaproszenia",
+      "creating": "Tworzenie…",
+      "generatedTitle": "Jednorazowy link zaproszenia gotowy dla {{email}}",
+      "shownOnceHint": "Skopiuj i przekaż link ręcznie. Ze względów bezpieczeństwa pełny link wyświetla się tylko raz i wygasa po 48 godzinach.",
+      "linkInputAria": "Wygenerowany link zaproszenia",
+      "copyLink": "Kopiuj link",
+      "copied": "Skopiowano",
+      "expiresAt": "Wygasa: {{time}}",
+      "listTitle": "Historia zaproszeń",
+      "empty": "Nie wystawiono jeszcze żadnych zaproszeń w tej przestrzeni.",
+      "revoke": "Unieważnij",
+      "statuses": {
+        "pending": "Oczekujące",
+        "accepted": "Zaakceptowane",
+        "revoked": "Unieważnione",
+        "expired": "Wygasłe"
+      },
+      "headerInviteCta": "Zaproś domownika"
+    },
+    "removeDialog": {
+      "title": "Usuń członka z przestrzeni",
+      "description": "Natychmiast odebrać dostęp użytkownika {{member}} do tej przestrzeni? Jego epoka, tokeny przestrzeni, otwarte zaproszenia i zadania w tle zostaną od razu unieważnione.",
+      "privacyNote": "Jego prywatne konta, prywatne transakcje oraz prywatny klucz DEK pozostaną nienaruszone i niedostępne dla pozostałych członków.",
+      "confirm": "Usuń członka"
+    },
+    "leave": {
+      "button": "Opuść przestrzeń"
+    },
+    "leaveDialog": {
+      "title": "Opuść tę przestrzeń",
+      "description": "Zanim opuścisz przestrzeń {{workspace}}, możesz pobrać kompletne archiwum ZIP ze wszystkimi danymi wspólnymi oraz swoimi prywatnymi rekordami.",
+      "exportTitle": "Najpierw wyeksportuj swoje dane (zalecane)",
+      "exportDescription": "Pobierz archiwum UTF-8 CSV, bezstratny JSON oraz manifest SHA-256 zanim Twój dostęp zostanie odebrany.",
+      "exportButton": "Pobierz eksport (.zip)",
+      "exporting": "Przygotowywanie archiwum…",
+      "openExportPage": "Otwórz pełny eksport",
+      "exportSuccess": "Pobrano {{filename}} ({{size}}).",
+      "exportError": "Nie udało się pobrać archiwum. Spróbuj ponownie lub otwórz ekran Eksportu.",
+      "soleOwnerWarning": "Jesteś ostatnim aktywnym właścicielem tej przestrzeni. Przed odejściem nadaj rolę Właściciela innemu członkowi.",
+      "confirm": "Opuść przestrzeń",
+      "leaving": "Opuszczanie…",
+      "leftToast": "Opuszczono przestrzeń i przywrócono domyślną przestrzeń."
+    },
+    "errors": {
+      "personalWorkspaceForbidden": "Do przestrzeni osobistej nie można zapraszać innych osób. Utwórz przestrzeń gospodarstwa domowego.",
+      "moduleDisabled": "Włącz moduł Gospodarstwo domowe w Konfiguracji przestrzeni, aby zapraszać członków lub zmieniać role.",
+      "forbidden": "Nie masz uprawnień do wykonania tej operacji.",
+      "lastOwnerRequired": "Każda przestrzeń musi mieć co najmniej jednego aktywnego właściciela. Najpierw awansuj inną osobę.",
+      "alreadyMember": "Jesteś już aktywnym członkiem tej przestrzeni. Zmiana roli wymaga akcji właściciela na liście członków.",
+      "emailNotVerified": "Potwierdź swój adres e-mail przed przyjęciem zaproszenia.",
+      "emailMismatch": "To zaproszenie zostało wystawione dla innego adresu e-mail.",
+      "inviteExpired": "To zaproszenie wygasło (ważność 48 godzin).",
+      "inviteRevoked": "To zaproszenie zostało unieważnione.",
+      "inviteAlreadyUsed": "To zaproszenie zostało już wykorzystane.",
+      "invalidInvite": "Nieprawidłowy link lub token zaproszenia.",
+      "invalidEmail": "Podaj poprawny adres e-mail odbiorcy.",
+      "memberLimitReached": "Osiągnięto limit członków dla tej przestrzeni.",
+      "generic": "Operacja nie powiodła się. Sprawdź dane i spróbuj ponownie."
+    },
+    "privacy": {
+      "title": "Jak działa prywatność w rodzinie",
+      "technicalDetails": "Szczegóły techniczne zabezpieczeń",
+      "technicalBody": "Każda przestrzeń ma odrębną izolację wierszy PostgreSQL RLS, indywidualne klucze szyfrowania danych prywatnych (DEK) oraz natychmiastowe odświeżanie uprawnień przy zmianie roli."
+    },
+    "roleConfirmDialog": {
+      "title": "Potwierdź zmianę roli",
+      "description": "Zmienić rolę użytkownika {{member}} na {{role}}? Właściciel może zarządzać zaproszeniami, wspólnymi ustawieniami i rolami pozostałych osób.",
+      "confirm": "Zmień rolę"
+    }
+  },
+  "settlements": {
+    "title": "Rozliczenie jednej pozycji",
+    "subtitle": "Udostępnij domownikom minimalną migawkę jednego prywatnego zakupu (etykieta, data, kwota, odrębne ID) bez ujawniania pozostałych transakcji, sald konta ani prywatnych identyfikatorów. Pozycje nie są liczone drugi raz w saldach ani przepływach.",
+    "isolationBadge": "Osobny widok · Bez wpływu na salda",
+    "refresh": "Odśwież",
+    "errorTitle": "Nie udało się pobrać rozliczeń",
+    "errorDescription": "Serwer nie zwrócił listy udostępnionych pozycji. Spróbuj ponownie.",
+    "disabledNotice": {
+      "title": "Moduł Gospodarstwo domowe jest wyłączony",
+      "description": "Włącz moduł Gospodarstwo domowe w Konfiguracji przestrzeni, aby udostępniać nowe pozycje lub publikować zmiany. Podgląd i cofanie wcześniej udostępnionych pozycji są zawsze dostępne.",
+      "openSetup": "Otwórz konfigurację"
+    },
+    "shareForm": {
+      "title": "Udostępnij jeden prywatny zakup",
+      "description": "Wybierz jedną prywatną transakcję, aby zobaczyć dokładny podgląd 4 pól przed publikacją.",
+      "transactionLabel": "Prywatna transakcja",
+      "transactionPlaceholder": "Wybierz prywatny zakup…",
+      "noPrivateTransactions": "Brak prywatnych transakcji do udostępnienia",
+      "labelOverride": "Etykieta wspólna (opcjonalnie)",
+      "labelPlaceholder": "Domyślnie odbiorca i tytuł",
+      "receiptLabel": "Dołącz kopię paragonu",
+      "receiptOffBadge": "Domyślnie wyłączone",
+      "receiptUnavailableHint": "Udostępnianie paragonów jest domyślnie wyłączone i zostanie odblokowane wraz z szyfrowanym magazynem dokumentów (M2-12).",
+      "privacyGuarantee": "Mapowanie z oryginału pozostaje wyłącznie w Twoim prywatnym zakresie; domownicy nigdy nie widzą rodzeństwa ani salda konta.",
+      "personalLoanShareHint": "Zatwierdzone części wspólnych wydatków lub pożyczek prywatnych można też udostępnić selektywnie z modułu Pożyczki prywatne — bez ujawniania lokalnych pseudonimów ani prywatnej historii rozliczeń.",
+      "previewButton": "Podgląd migawki",
+      "previewing": "Przygotowywanie podglądu…",
+      "selectRequired": "Najpierw wybierz prywatną transakcję do podglądu.",
+      "publishedToast": "Udostępniono minimalną migawkę rozliczeniową z nowym ID."
+    },
+    "previewDialog": {
+      "title": "Podgląd minimalnej migawki",
+      "description": "Domownicy zobaczą WYŁĄCZNIE poniższe 4 pola — nic więcej z Twojego prywatnego konta.",
+      "fieldLabel": "Etykieta",
+      "fieldDay": "Data",
+      "fieldAmount": "Kwota",
+      "fieldId": "ID migawki",
+      "newIdAssigned": "Nowe, odrębne UUID nadane przy publikacji",
+      "receiptOffNote": "Dołączanie paragonu jest wyłączone (domyślnie niedostępne do M2-12).",
+      "noAutoSyncNote": "Edycja oryginalnej prywatnej transakcji nie zmieni automatycznie tej migawki; wymaga jawnej ponownej publikacji.",
+      "downloadedCopyCaveat": "Udostępnienie możesz cofnąć w dowolnym momencie, ale wcześniej pobranych ani zapisanych kopii nie można wycofać.",
+      "confirmPublish": "Opublikuj migawkę",
+      "publishing": "Publikowanie…"
+    },
+    "republishDialog": {
+      "title": "Podgląd zaktualizowanej migawki",
+      "description": "Sprawdź dokładnie 4 pola widoczne dla domowników przed publikacją aktualizacji. Własne zredagowane etykiety pozostają zachowane, dopóki ich tutaj nie zmienisz.",
+      "labelInputLabel": "Etykieta wspólna",
+      "keepCurrentLabel": "Zachowaj obecną etykietę",
+      "labelRequired": "Podaj wspólną etykietę (1–240 znaków) przed ponowną publikacją.",
+      "customLabelPreservedNote": "Własne etykiety pozostają zredagowane i nigdy nie są nadpisywane prywatnym odbiorcą ani tytułem, dopóki jawnie ich nie zmienisz.",
+      "confirmRepublish": "Potwierdź i opublikuj ponownie"
+    },
+    "list": {
+      "title": "Udostępnione migawki rozliczeń",
+      "description": "Minimalne pozycje rozliczeniowe przechowywane osobno względem kont, budżetów i raportów przepływów.",
+      "count": "Udostępnione: {{count}}",
+      "emptyTitle": "Brak udostępnionych rozliczeń",
+      "emptyDescription": "Udostępnij jeden prywatny zakup powyżej, aby rozliczyć wspólny wydatek bez ujawniania reszty prywatnej księgi.",
+      "sharedByYou": "Udostępnione przez Ciebie",
+      "outdatedBadge": "Zmieniono oryginał",
+      "sourceVoidedBadge": "Oryginał unieważniony",
+      "snapshotId": "ID {{id}}…",
+      "republish": "Opublikuj ponownie",
+      "republishing": "Publikowanie…",
+      "republishedToast": "Zaktualizowano migawkę na podstawie Twojej prywatnej transakcji.",
+      "revoke": "Cofnij udostępnienie"
+    },
+    "revokeDialog": {
+      "title": "Cofnij udostępnienie pozycji",
+      "description": "Usunąć wspólną migawkę „{{label}}”, natychmiast unieważnić link i zakolejkować usunięcie kopii?",
+      "downloadedCopyCaveat": "Po cofnięciu zarówno kopia, jak i link natychmiast zwracają 404. Pobranych lub zapisanych już kopii nie można wycofać.",
+      "confirm": "Cofnij udostępnienie",
+      "revoking": "Cofanie…",
+      "revokedToast": "Cofnięto udostępnienie i unieważniono linki."
+    },
+    "errors": {
+      "moduleDisabled": "Włącz moduł Gospodarstwo domowe w Konfiguracji przestrzeni, aby udostępniać lub ponownie publikować pozycje.",
+      "receiptNotAvailable": "Udostępnianie paragonów nie jest jeszcze dostępne do wdrożenia szyfrowanego magazynu dokumentów (M2-12).",
+      "alreadyShared": "Ta prywatna transakcja jest już udostępniona. Opublikuj ją ponownie lub cofnij istniejącą migawkę.",
+      "privateRequired": "Jako migawkę rozliczeniową można udostępnić wyłącznie prywatną transakcję.",
+      "transactionVoided": "Unieważnionych transakcji nie można udostępniać ani ponownie publikować.",
+      "forbidden": "Tylko osoba, która udostępniła tę pozycję, może ją zaktualizować lub cofnąć.",
+      "notFound": "Ta migawka rozliczeniowa już nie istnieje lub została cofnięta.",
+      "generic": "Operacja rozliczenia nie powiodła się. Spróbuj ponownie.",
+      "previewStale": "Dane źródłowej transakcji zmieniły się od momentu wygenerowania podglądu. Zaktualizowano podgląd — zweryfikuj nową kwotę, datę i etykietę przed publikacją."
+    }
+  }
+}

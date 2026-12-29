@@ -1,0 +1,901 @@
+{
+  "crypto": {
+    "title": "Kryptomeny",
+    "watchOnlyBadge": "Len na sledovanie",
+    "subtitle": "Sledovanie verejných adries, manuálne pozície, importy CSV z búrz a odsúhlasenie zostatkov.",
+    "includeArchived": "Zobraziť archivované",
+    "disabledTitle": "Modul Investície je vypnutý",
+    "disabledDescription": "Zapnite Investície a čisté imanie v Nastavení priestoru, aby ste mohli sledovať kryptomeny.",
+    "enableModuleAction": "Otvoriť nastavenie priestoru",
+    "errorTitle": "Nepodarilo sa načítať údaje o kryptomenách",
+    "errorDescription": "Skontrolujte pripojenie a skúste stránku obnoviť.",
+    "securityNoticeTitle": "Len verejné adresy — nikdy nevkladajte súkromné kľúče ani seed frázy",
+    "securityNoticeBody": "Pridanie verejnej adresy ju pri kontrole zostatkov prezrádza nakonfigurovanému blockchainovému RPC/Esplora poskytovateľovi. Súkromné kľúče (WIF, hex, xprv, Solana keypairs), keystory a 12–24-slovné seed frázy sú prísne odmietnuté.",
+    "actions": {
+      "addAddress": "Pridať verejnú adresu",
+      "addManual": "Pridať manuálnu pozíciu",
+      "importCsv": "Importovať CSV z burzy",
+      "refreshBalance": "Obnoviť zostatok",
+      "archive": "Archivovať",
+      "retry": "Skúsiť znova",
+      "cancel": "Zrušiť",
+      "save": "Uložiť",
+      "updateValuations": "Aktualizovať ocenenia",
+      "openConnections": "Zdroje dát"
+    },
+    "toasts": {
+      "addressAdded": "Verejná adresa na sledovanie bola uložená.",
+      "balanceRefreshed": "Zaznamenaná snímka zisteného zostatku.",
+      "addressArchived": "Adresa bola archivovaná; história sledovania zostala zachovaná.",
+      "manualAdded": "Manuálna kryptomenová pozícia bola uložená.",
+      "csvImported": "Importovaných {{imported}} riadkov (preskočených {{duplicates}} duplicít).",
+      "reconciled": "Rozhodnutie odsúhlasenia bolo zaznamenané."
+    },
+    "addresses": {
+      "title": "Sledované verejné adresy",
+      "description": "Natívne spotové zostatky iba na čítanie získavané priamo z verejných blockchainových uzlov.",
+      "emptyTitle": "Zatiaľ žiadne sledované adresy",
+      "emptyDescription": "Po potvrdení upozornenia o poskytovateľovi pridajte verejnú adresu Bitcoin, EVM alebo Solana.",
+      "archived": "Archivovaná",
+      "neverObserved": "Zatiaľ nedopytované",
+      "observedAt": "Zistené {{time}}",
+      "historyCount": "História ({{count}})",
+      "showEmpty": "Pridať sledovanú adresu",
+      "hideEmpty": "Skryť"
+    },
+    "manual": {
+      "title": "Manuálne pozície a CSV z búrz",
+      "description": "Ručne evidované držby udržiavané oddelene od snímok z blockchainových uzlov.",
+      "emptyTitle": "Zatiaľ žiadne manuálne pozície",
+      "emptyDescription": "Pridajte manuálny kryptomenový lot alebo importujte CSV výpis z burzy.",
+      "costBasis": "Nákladová báza",
+      "source": {
+        "manual": "Manuálne",
+        "exchange_csv": "CSV z burzy"
+      }
+    },
+    "reconciliation": {
+      "title": "Odsúhlasenie zostatkov",
+      "description": "Manuálne držby v evidencii a zistené zostatky na blockchaine sa líšia pri nových prevodoch alebo poplatkoch.",
+      "conflictCount": "{{count}} konfliktov",
+      "manualVsObserved": "Manuálne: {{manual}} {{symbol}} · Zistené: {{observed}} {{symbol}} · Rozdiel: {{delta}} {{symbol}}",
+      "preferObserved": "Uprednostniť zistené",
+      "preferManual": "Uprednostniť manuálne",
+      "status": {
+        "aligned": "Zosúladené",
+        "conflict": "Konflikt",
+        "resolved": "Vyriešené",
+        "pending_observation": "Čaká na zistenie",
+        "manual_only": "Iba ručný záznam"
+      },
+      "manualOnlyDetail": "Žiadna sledovaná on-chain adresa — ručný zostatok: {{manual}} {{symbol}}"
+    },
+    "prices": {
+      "title": "CoinGecko spot a história",
+      "description": "Ocenenia z vyrovnávacej pamäte pre vaše sledované aktíva.",
+      "points": "{{count}} cenových bodov",
+      "spotAt": "Kótované {{time}} · {{source}}",
+      "dayCol": "Deň",
+      "timestampCol": "Čas kotácie",
+      "priceCol": "Cena",
+      "noHistory": "Zatiaľ žiadne historické cenové body.",
+      "stale": "Zastaraná cache",
+      "entitlementMissing": "Obnovenie kurzov vyžaduje oprávnenie",
+      "sources": {
+        "manual_entry": "Manual entry"
+      }
+    },
+    "addressDialog": {
+      "title": "Pridať verejnú adresu na sledovanie",
+      "description": "Zadajte iba verejnú prijímaciu adresu. Nikdy nevkladajte kľúče ani obnovovacie frázy.",
+      "secretWarning": "Bezpečnostná kontrola: WIF kľúče, 64-znakové hex súkromné kľúče, xprv, keystory a 12–24-slovné seed frázy sú zablokované pred akoukoľvek RPC požiadavkou.",
+      "labelPlaceholder": "napr. Hardvérová peňaženka cold BTC",
+      "addressPlaceholder": "bc1q..., 0x... alebo adresa Solana",
+      "disclosureCheckbox": "Rozumiem, že overenie tohto zostatku odhalí verejnú adresu externému RPC/Esplora poskytovateľovi.",
+      "fetchInitial": "Okamžite načítať aktuálny on-chain zostatok"
+    },
+    "manualDialog": {
+      "title": "Pridať manuálnu kryptomenovú pozíciu",
+      "description": "Zaznamenajte držbu bez úpravy zistených RPC snímok."
+    },
+    "csvDialog": {
+      "title": "Importovať CSV z burzy",
+      "description": "Deterministicky spracuje spotové nákupy, predaje, vklady, výbery a poplatky.",
+      "useTemplate": "Vyplniť ukážkové CSV"
+    },
+    "fields": {
+      "chain": "Sieť",
+      "visibility": "Viditeľnosť",
+      "label": "Názov",
+      "address": "Verejná adresa",
+      "symbol": "Symbol aktíva",
+      "tradeKind": "Strana",
+      "quantity": "Množstvo",
+      "acquiredAt": "Časová pečiatka",
+      "costBasis": "Nákladová báza",
+      "currency": "Mena",
+      "externalId": "Externé ID (voliteľné)",
+      "notes": "Poznámky (voliteľné)",
+      "csvText": "Obsah CSV"
+    },
+    "errors": {
+      "secretForbidden": "Súkromné kľúče, seed frázy a keystory sú prísne zakázané.",
+      "cardSecretForbidden": "Tajné údaje kariet sú zakázané.",
+      "disclosureRequired": "Najprv potvrďte upozornenie o sprístupnení verejnej adresy RPC/Esplora poskytovateľovi.",
+      "invalidAddress": "Zadajte platnú verejnú adresu pre zvolenú sieť.",
+      "unsupportedChain": "Nepodporovaná blockchainová sieť.",
+      "duplicateAddress": "Táto verejná adresa je už v tomto rozsahu zaregistrovaná.",
+      "chainMismatch": "RPC uzol vrátil iné ID siete, než sa očakávalo.",
+      "duplicateExternalId": "Pozícia s týmto externým ID už existuje.",
+      "coingeckoMismatch": "CoinGecko ID aktíva musí zodpovedať natívnej mene siete.",
+      "invalidCsv": "Nepodarilo sa spracovať riadky CSV z burzy.",
+      "invalidQuantity": "Skontrolujte formát množstva, ceny a dátumu.",
+      "moduleDisabled": "Najprv zapnite Investície a čisté imanie v Nastavení priestoru.",
+      "forbidden": "Vaša rola v pracovnom priestore neumožňuje túto akciu.",
+      "generic": "Nepodarilo sa dokončiť kryptomenovú požiadavku. Skúste to znova."
+    },
+    "summary": {
+      "holdingsValue": "Hodnota držaných kryptomien",
+      "observedValue": "Hodnota sledovaných peňaženiek",
+      "manualValue": "Hodnota ručných záznamov",
+      "observedAlso": "Sledované peňaženky: {{amount}}",
+      "noValuationYet": "Zatiaľ bez trhového ocenenia",
+      "valuedCount": "Ocenených pozícií: {{valued}}",
+      "positionsCount": "Sledované položky",
+      "positionsSub": "{{manual}} ručných · {{addresses}} sledovaných",
+      "observedAlsoLabel": "Sledované peňaženky:",
+      "closedManualPositions": "Všetky ručné pozície sú uzavreté",
+      "partialValuation": "Čiastočné ocenenie: {{valued}} z {{open}} otvorených aktív"
+    },
+    "chains": {
+      "other": "Other network"
+    },
+    "tradeKinds": {
+      "buy": "Buy",
+      "sell": "Sell",
+      "deposit": "Deposit",
+      "withdrawal": "Withdrawal",
+      "fee": "Fee"
+    }
+  },
+  "metals": {
+    "title": "Fyzické drahé kovy",
+    "subtitle": "Mince, tehličky, presná čistá hmotnosť, ocenenie s výkupným spreadom a oficiálny fixing NBP.",
+    "refresh": "Obnoviť kurzy",
+    "refreshing": "Obnovujem…",
+    "addLot": "Pridať lot kovu",
+    "disabled": {
+      "title": "Modul Investície a čisté imanie je vypnutý",
+      "description": "Zapnite Investície a čisté imanie v Nastavení priestoru, aby ste mohli sledovať fyzické zlato, striebro, platinu a paládium.",
+      "action": "Otvoriť nastavenie priestoru"
+    },
+    "controls": {
+      "unitLabel": "Jednotka zobrazenia",
+      "unitGrams": "Gramy (g)",
+      "unitOunces": "Trojské unce (t oz)",
+      "currencyLabel": "Mena",
+      "metalLabel": "Kov v grafe",
+      "includeArchived": "Zobraziť archivované"
+    },
+    "metalNames": {
+      "XAU": "Zlato (XAU)",
+      "XAG": "Striebro (XAG)",
+      "XPT": "Platina (XPT)",
+      "XPD": "Paládium (XPD)"
+    },
+    "forms": {
+      "coin": "Minca",
+      "bar": "Tehlička",
+      "other": "Iné"
+    },
+    "visibility": {
+      "shared": "Zdieľané",
+      "private": "Súkromné"
+    },
+    "summary": {
+      "costLabel": "Obstarávacia cena",
+      "spotLabel": "Spotová hodnota",
+      "buybackLabel": "Výkupná hodnota (po spreade)",
+      "spreadCostLabel": "Náklad dealerského spreadu",
+      "spotGainLabel": "vs. spot",
+      "buybackGainLabel": "vs. výkup",
+      "lotsCount": "Ocenených {{valued}} z {{total}} lotov",
+      "pureMassLabel": "Čistá hmotnosť",
+      "fxOrQuoteMissing": "Čaká sa na kurz alebo FX",
+      "byMetalTitle": "Držby podľa kovu"
+    },
+    "chart": {
+      "title": "Medzinárodný spot a história",
+      "description": "Jednotka zobrazenia ({{unit}}) a mena ({{currency}}) prepočítavajú iba ceny; uložená čistá hmotnosť sa nikdy nemení.",
+      "spotNow": "Spot: {{price}}",
+      "delayedNotice": "Oneskorenie zdroja: ~{{seconds}} s ({{tier}} · {{source}})",
+      "delayLive": "Zdroj dát: {{tier}} · {{source}}",
+      "stale": "Zastaraná cache",
+      "entitlementMissing": "Živé obnovenie vyžaduje oprávnenie ku kurzom; zobrazujú sa dáta z cache alebo manuálne dáta.",
+      "pollHint": "Automatické obnovenie každých {{seconds}} s, kým je karta aktívna.",
+      "tradingViewNotice": "Interaktívny graf poháňa TradingView Lightweight Charts™ (Apache-2.0, Copyright TradingView, Inc.).",
+      "tradingViewLinkLabel": "TradingView",
+      "noHistory": "Pre vybraný kov zatiaľ nie sú v cache žiadne historické cenové body.",
+      "tableCaption": "Prístupná tabuľka histórie cien zodpovedajúca sérii v grafe",
+      "colDay": "Deň",
+      "colQuotedAt": "Čas kotácie",
+      "colPricePerUnit": "Cena ({{currency}} / {{unit}})",
+      "colSource": "Zdroj",
+      "scopeLabel": "Rozsah cenovej série"
+    },
+    "nbp": {
+      "title": "Oficiálna referencia zlata NBP (PLN/g)",
+      "badge": "goldPL:XAU · Fixing",
+      "description": "Samostatný oficiálny fixing čistého zlata Narodowy Bank Polski za gram (1000‰), nikdy sa nemieša s medzinárodnými XAU spotovými zdrojmi.",
+      "noQuote": "Zatiaľ nie je v cache žiadny oficiálny kurz zlata NBP.",
+      "rateLabel": "Oficiálny kurz fixingu",
+      "effectiveDayLabel": "Deň platnosti: {{day}}",
+      "separationNote": "Iba orientačné — medzinárodné spotové držby vyššie zostávajú na {{instrument}}.",
+      "colDay": "Deň platnosti",
+      "colRate": "Kurz NBP (PLN/g)"
+    },
+    "lots": {
+      "title": "Fyzické loty kovov",
+      "description": "Presná racionálna hrubá hmotnosť, rýdzosť (‰) a čistá hmotnosť nemenne zachované pri prepínaní jednotiek a mien.",
+      "emptyTitle": "Zatiaľ nie sú zaznamenané žiadne loty kovov",
+      "emptyDescription": "Pridajte mincu, tehličku alebo iný fyzický lot drahého kovu na sledovanie čistej hmotnosti a výkupnej hodnoty.",
+      "viewerNotice": "Prístup pozorovateľa je iba na čítanie. O pridanie alebo úpravu lotov požiadajte vlastníka alebo editora priestoru.",
+      "pureLabel": "Čistá hmotnosť",
+      "grossLabel": "Hrubá × rýdzosť",
+      "spreadLabel": "Výkupný spread",
+      "acquiredLabel": "Nadobudnuté",
+      "costLabel": "Náklad",
+      "spotLabel": "Spot",
+      "buybackLabel": "Výkup",
+      "archivedBadge": "Archivované",
+      "edit": "Upraviť",
+      "archive": "Archivovať",
+      "archiveConfirmTitle": "Archivovať lot kovu?",
+      "archiveConfirmDescription": "Archivácia odstráni {{name}} z aktívnych súčtov pri zachovaní historického záznamu.",
+      "archiveConfirmAction": "Archivovať lot"
+    },
+    "dialog": {
+      "createTitle": "Pridať fyzický lot kovu",
+      "createDescription": "Zaznamenajte hmotnosť mince alebo tehličky, rýdzosť v promile (‰), nákupnú cenu a výkupný spread dealera.",
+      "editTitle": "Upraviť lot kovu",
+      "editDescription": "Aktualizujte zaznamenanú hmotnosť, rýdzosť, obstarávaciu cenu alebo dealerský spread.",
+      "unitMassNote": "Čistá hmotnosť sa počíta raz ako presné racionálne číslo z hrubej hmotnosti a rýdzosti."
+    },
+    "fields": {
+      "visibility": "Viditeľnosť",
+      "metalCode": "Kov",
+      "form": "Forma",
+      "name": "Názov lotu",
+      "namePlaceholder": "napr. Zlatá minca Britannia 1 oz",
+      "units": "Kusy",
+      "grossWeight": "Hrubá hmotnosť na kus",
+      "grossUnit": "Vstupná jednotka hmotnosti",
+      "purityPerMille": "Rýdzosť (‰)",
+      "acquiredOn": "Dátum nadobudnutia",
+      "costAmount": "Celková obstarávacia cena",
+      "costCurrency": "Mena obstarania",
+      "spreadPercent": "Výkupný spread (%)",
+      "notes": "Poznámky (voliteľné)"
+    },
+    "errors": {
+      "moduleDisabled": "Najprv zapnite Investície a čisté imanie v Nastavení priestoru.",
+      "forbidden": "Vaša rola v pracovnom priestore neumožňuje upravovať loty kovov.",
+      "notFound": "Tento lot kovu sa v aktívnom rozsahu nenašiel.",
+      "cardSecretForbidden": "Tajné údaje kariet sú prísne zakázané.",
+      "invalidLot": "Skontrolujte hmotnosť, rýdzosť (0 < ‰ ≤ 1000), cenu a spread (0–100 %).",
+      "generic": "Nepodarilo sa načítať alebo aktualizovať údaje o drahých kovoch. Skúste to znova."
+    },
+    "actions": {
+      "updateValuations": "Aktualizovať ocenenia",
+      "openConnections": "Zdroje dát"
+    }
+  },
+  "property": {
+    "title": "Nehnuteľnosti, vozidlá a dlhy",
+    "subtitle": "Ocenenia nehnuteľností a vozidiel, presné splátkové kalendáre a plánovanie splácania dlhov.",
+    "errorTitle": "Nepodarilo sa načítať údaje o majetku a dlhoch",
+    "moduleDisabledTitle": "Modul Investície a čisté imanie je vypnutý",
+    "moduleDisabledDescription": "Zapnite modul v Nastavení priestoru, aby ste mohli sledovať nehnuteľnosti, úvery a plány splácania dlhov.",
+    "openSetup": "Otvoriť nastavenie priestoru",
+    "refresh": "Obnoviť",
+    "addProperty": "Pridať aktívum",
+    "editProperty": "Upraviť aktívum",
+    "propertyDialogDesc": "Sledujte nadobudnutie, prípadný výnos z predaja a detaily aktíva.",
+    "addAppraisal": "Ocenenie",
+    "addLoan": "Pridať úver",
+    "editLoan": "Upraviť úver",
+    "loanDialogDesc": "Presná racionálna amortizácia; zmeny úrokovej sadzby alebo režimu prepočítajú budúce splátky.",
+    "recordPayment": "Zapísať splátku",
+    "kpiAssets": "Hodnota aktív",
+    "kpiAssetsSub": "{{active}} aktívnych · {{disposed}} predaných",
+    "kpiDebt": "Zostatkový dlh",
+    "kpiDebtSub": "{{active}} aktívnych · {{closed}} splatených",
+    "kpiEquity": "Čistá hodnota majetku",
+    "fxMissingNote": "{{count}} položkám chýba FX kurz do základnej meny",
+    "assetsTitle": "Nehnuteľnosti a vozidlá",
+    "assetsDescription": "Dátumy nadobudnutia/predaja a časová os pravidelných ocenení.",
+    "assetsEmptyTitle": "Zatiaľ žiadne nehnuteľnosti ani vozidlá",
+    "assetsEmptyDescription": "Pridajte nehnuteľnosť alebo vozidlo na evidenciu ocenení a prepojeného dlhu.",
+    "disposedBadge": "Predané {{day}}",
+    "acquiredMeta": "Nadobudnuté {{day}} · Cena {{cost}}",
+    "proceedsMeta": "Výnos {{amount}}",
+    "gainLossLabel": "Zisk/strata {{amount}}",
+    "equityLabel": "Vlastný kapitál {{amount}}",
+    "appraisalTimelineTitle": "História ocenení",
+    "loansTitle": "Úvery a hypotéky",
+    "loansDescription": "Skutočne zaúčtované splátky zostávajú prísne oddelené od výhľadových splátkových kalendárov.",
+    "loansEmptyTitle": "Zatiaľ žiadne evidované úvery",
+    "loansEmptyDescription": "Pridajte hypotéku, autoúver alebo spotrebný úver na sledovanie splátok a mimoriadnych splátok.",
+    "closedBadge": "Splatené",
+    "loanMeta": "{{rate}} p.a. · Splátka {{payment}} · zostáva {{remaining}}/{{term}} mes.",
+    "principalMeta": "Pôvodná istina {{amount}}",
+    "actualTab": "Skutočné ({{count}})",
+    "forecastTab": "Prognóza ({{months}} mes.)",
+    "actualSummary": "Zaplatené {{total}} (úrok {{interest}})",
+    "forecastSummary": "Odh. zostávajúci úrok {{interest}}",
+    "actualEmpty": "Zatiaľ nie sú zaznamenané žiadne skutočné splátky.",
+    "forecastEmpty": "Žiadne zostávajúce naplánované splátky.",
+    "plannerTitle": "Plánovač splácania dlhov",
+    "plannerDescription": "Porovnajte metódu lavíny a snehovej gule s automatickým presunom uvoľnených splátok.",
+    "extraMonthlyLabel": "Extra mesačný rozpočet ({{currency}})",
+    "simulate": "Simulovať",
+    "simulating": "Simulujem…",
+    "plannerEmpty": "Na simuláciu stratégií splácania pridajte aktívny úver s kladným zostatkom.",
+    "baselineCard": "Len minimálne splátky",
+    "monthsCount": "{{months}} mesiacov",
+    "totalInterestLabel": "Úroky {{amount}}",
+    "debtFreeDateLabel": "Bez dlhov {{date}}",
+    "recommendedBadge": "Najnižší úrok",
+    "savedSummary": "Úspora {{interest}} · o {{months}} mes. skôr",
+    "visPrivate": "Súkromné",
+    "visShared": "Zdieľané",
+    "noneProperty": "Žiadne",
+    "colDate": "Dátum",
+    "colMethod": "Metóda",
+    "colValue": "Hodnota",
+    "colNotes": "Poznámky",
+    "colOpening": "Počiatočný",
+    "colPrincipal": "Istina",
+    "colInterest": "Úrok",
+    "colExtra": "Mimoriadna",
+    "colTotal": "Spolu",
+    "colOutstanding": "Zostatok",
+    "colLoan": "Úver",
+    "colBalance": "Zostatok",
+    "colRate": "Sadzba",
+    "colPayoffMonth": "Mesiac",
+    "colDebtFreeDate": "Bez dlhov",
+    "assetKinds": {
+      "real_estate": "Nehnuteľnosť",
+      "vehicle": "Vozidlo"
+    },
+    "methods": {
+      "manual": "Manuálne",
+      "appraisal": "Znalecký posudok",
+      "market_index": "Trhový index",
+      "purchase": "Kúpa",
+      "disposal": "Predaj"
+    },
+    "loanKinds": {
+      "mortgage": "Hypotéka",
+      "auto": "Autoúver",
+      "personal": "Spotrebný úver",
+      "credit_card": "Kreditná karta",
+      "student": "Študentský úver",
+      "other": "Iný"
+    },
+    "modes": {
+      "shorten": "Skrátiť splatnosť",
+      "reduce": "Znížiť splátku"
+    },
+    "strategies": {
+      "avalanche": "Lavína (najvyšší úrok)",
+      "snowball": "Snehová guľa (najnižší zostatok)"
+    },
+    "fields": {
+      "visibility": "Viditeľnosť",
+      "currency": "Mena",
+      "kind": "Typ",
+      "name": "Názov",
+      "lender": "Veriteľ (voliteľné)",
+      "acquiredOn": "Dátum nadobudnutia",
+      "acquisitionCost": "Obstarávacia cena",
+      "disposedOn": "Dátum predaja",
+      "disposalProceeds": "Výnos z predaja",
+      "notes": "Poznámky",
+      "prepaymentMode": "Účinok mimoriadnej splátky",
+      "principal": "Istina",
+      "ratePct": "Ročná sadzba (%)",
+      "termMonths": "Splatnosť (mesiace)",
+      "remainingMonths": "Zostáva (mesiace)",
+      "linkedProperty": "Prepojené aktívum",
+      "startedOn": "Dátum začiatku",
+      "extraPrepayment": "Mimoriadna splátka",
+      "extraOnly": "Len mimoriadna splátka (mimo mesačného termínu)",
+      "paymentOverride": "Prepísanie splátky (voliteľné)"
+    },
+    "errors": {
+      "moduleDisabled": "Najprv zapnite Investície a čisté imanie v Nastavení priestoru.",
+      "forbidden": "Vaša rola neumožňuje upravovať aktíva ani úvery.",
+      "notFound": "Aktívum alebo úver sa v aktívnom rozsahu nenašli.",
+      "cardSecretForbidden": "Tajné údaje kariet sú prísne zakázané.",
+      "conflict": "Táto operácia koliduje s aktuálnym stavom aktíva alebo úveru.",
+      "invalidInput": "Skontrolujte dátumy, sumy, sadzby a polia splatnosti.",
+      "generic": "Nepodarilo sa načítať alebo aktualizovať údaje o majetku a úveroch."
+    },
+    "plannerToggle": "Otvoriť simulátor",
+    "acquiredDayPrefix": "Nadobudnuté {{day}} · Náklad",
+    "proceedsPrefix": "Výnos z predaja",
+    "gainLossPrefix": "Zisk/strata",
+    "equityPrefix": "Vlastný kapitál"
+  },
+  "netWorth": {
+    "title": "História čistého imania",
+    "subtitle": "Denná rekonštrukcia majetku naprieč všetkými triedami aktív bez spätného dokresľovania budúcich dát.",
+    "recompute": "Prepočítať históriu",
+    "recomputing": "Prepočítavam…",
+    "openSetup": "Otvoriť nastavenie priestoru",
+    "disabledTitle": "Modul Investície a čisté imanie je vypnutý",
+    "disabledDescription": "Zapnite modul v Nastavení priestoru na zobrazenie dennej histórie čistého imania.",
+    "errorTitle": "Nepodarilo sa načítať históriu čistého imania",
+    "emptyTitle": "Zatiaľ žiadna história čistého imania",
+    "emptyDescription": "Spustite prepočet na rekonštrukciu denných aktív, záväzkov a čistého imania.",
+    "kpi": {
+      "total": "Čisté imanie",
+      "assets": "Celkové aktíva",
+      "liabilities": "Záväzky",
+      "status": "Úplnosť",
+      "change": "Zmena v období: {{delta}}",
+      "generation": "Generácia #{{gen}}",
+      "twr": "Časovo vážený výnos (TWR)",
+      "xirr": "Peňažne vážený výnos (XIRR)",
+      "twrSub": "{{count}} podobdobí",
+      "xirrSub": "{{flows}} externých tokov, {{transfers}} prevodov vylúčených",
+      "unavailable": "Nedostupné",
+      "changeIncludesContributions": "Zmena za obdobie (vrát. vkladov): {{delta}}"
+    },
+    "perfWarn": {
+      "EMPTY_PERIODS": "Potrebné aspoň 2 dni",
+      "MISSING_BOUNDARY_VALUATION": "Chýba hraničné ocenenie",
+      "NON_POSITIVE_START": "Nekladný počiatočný zostatok",
+      "INSUFFICIENT_FLOWS": "Potrebné protismerné toky",
+      "NO_SIGN_CHANGE": "Bez zmeny znamienka tokov",
+      "MULTIPLE_SIGN_CHANGES": "Viacero koreňov — analyzujte ručne",
+      "UNRESOLVED_BRACKET": "Mimo hraníc riešiča",
+      "UNRESOLVED_CONVERGENCE": "Výpočet nekonvergoval"
+    },
+    "status": {
+      "complete": "Kompletné",
+      "gaps": "{{count}} chýbajúcich kurzov"
+    },
+    "chart": {
+      "title": "Vývoj čistého imania v čase",
+      "attribution": "Grafy od TradingView",
+      "partialNotice": "Graf využíva čiastočné ocenenia: {{instruments}} nástroj(ov) bez plných kurzov ({{gaps}} medzier).",
+      "insufficientHistory": "Na vykreslenie trendu sú potrebné aspoň 2 denné snímky.",
+      "includesContributionsNote": "Zmena čistého majetku zahŕňa trhový vývoj aj vaše vklady a výbery."
+    },
+    "breakdown": {
+      "title": "Rozpis aktív a záväzkov",
+      "cash": "Hotovosť a vklady",
+      "broker": "Cenné papiere u brokera",
+      "wallet": "Sledované peňaženky",
+      "walletUnobserved": "Zatiaľ nezistené",
+      "manualCrypto": "Manuálne kryptomeny",
+      "metals": "Drahé kovy",
+      "property": "Nehnuteľnosti a vozidlá",
+      "bonds": "Dlhopisy",
+      "receivables": "Súkromné pohľadávky",
+      "loans": "Úvery",
+      "payables": "Súkromné záväzky",
+      "unvalued": "Neocenené",
+      "partial": "Čiastočné ocenenie"
+    },
+    "gaps": {
+      "title": "Medzery v ocenení",
+      "description": "Zistených {{count}} chýbajúcich trhových kurzov bez nahrádzania nulou.",
+      "noneDescription": "Všetky oceňované aktíva majú pre zvolené obdobie aktuálne kurzy.",
+      "groupedDescription": "{{instruments}} nástroj(ov) má spolu {{count}} chýbajúcich denných kurzov.",
+      "fixInValuations": "Doplniť ocenenia",
+      "lastKnown": "Posledný známy: {{day}}",
+      "daysMissing": "Chýba {{count}} dní"
+    },
+    "table": {
+      "title": "Denné snímky",
+      "day": "Deň"
+    },
+    "errors": {
+      "moduleDisabled": "Najprv zapnite Investície a čisté imanie v Nastavení priestoru.",
+      "forbidden": "Vaša rola neumožňuje prepočítavať čisté imanie.",
+      "staleEpoch": "Členstvo v pracovnom priestore sa počas prepočtu zmenilo. Skúste to znova.",
+      "staleRevision": "Podkladové záznamy sa počas prepočtu zmenili. Skúste to znova.",
+      "generic": "Nepodarilo sa načítať alebo prepočítať históriu čistého imania."
+    },
+    "tabs": {
+      "overview": "Prehľad a graf",
+      "daily": "Denný prehľad",
+      "fire": "FIRE simulátor",
+      "diagnostics": "Diagnostika"
+    },
+    "ranges": {
+      "1M": "1M",
+      "6M": "6M",
+      "1Y": "1R",
+      "3Y": "3R",
+      "ALL": "Všetko"
+    }
+  },
+  "connections": {
+    "title": "Prepojenia a zdroje dát",
+    "subtitle": "Obnovujte bezplatné oficiálne kurzy jedným kliknutím alebo pripojte vlastné API kľúče (BYOK) — zapečatené v trezore vášho priestoru.",
+    "byokBadge": "Vlastné kľúče (BYOK)",
+    "refreshPage": "Obnoviť stav",
+    "loadingTitle": "Načítavanie zdrojov dát",
+    "loadingDescription": "Kontrola oficiálnych kurzov a stavu poskytovateľov…",
+    "errorTitle": "Nepodarilo sa načítať zdroje dát",
+    "errorDescription": "Skontrolujte pripojenie k Tresorium a skúste to znova.",
+    "readOnlyBannerTitle": "Stav prepojení len na čítanie",
+    "readOnlyBannerMember": "API kľúče môže ukladať, testovať a mazať iba vlastník priestoru. Bezplatné oficiálne zdroje môžete naďalej obnovovať.",
+    "readOnlyBannerViewer": "Máte oprávnenie pozorovateľa — vidíte stav poskytovateľov bez prístupu ku kľúčom a obnove dát.",
+    "free": {
+      "title": "Bezplatné oficiálne zdroje (bez API kľúča)",
+      "description": "Fungujú ihneď v každom priestore — bez registrácie u tretích strán.",
+      "badge": "Bez API kľúča",
+      "refreshButton": "Obnoviť bezplatné kurzy",
+      "refreshing": "Obnovovanie…",
+      "viewerDisabledHint": "Obnovenie kurzov vyžaduje rolu člena alebo vlastníka.",
+      "fxTitle": "Kurzy mien NBP / ECB",
+      "fxLatest": "Posledný kurz: {{date}}",
+      "fxCurrencies": "Meny: {{currencies}}",
+      "fxNone": "Žiadne cudzie meny v aktívnych účtoch",
+      "goldTitle": "Cena zlata NBP (PLN/g)",
+      "goldLatest": "{{price}} PLN/g ({{date}})",
+      "goldPending": "Pripravené na obnovenie z NBP",
+      "walletsTitle": "On-chain kryptopeňaženky",
+      "walletsCount": "Aktívne adresy (len čítanie): {{count}}",
+      "bondsTitle": "Poľské štátne dlhopisy",
+      "bondsCount": "Počítané lokálne (EDO/COI/TOS/ROR/DOR): {{count}}",
+      "refreshedOk": "Bezplatné zdroje obnovené (kurzy mien: {{fxCount}}, peňaženky: {{walletsCount}}).",
+      "refreshedPartial": "Bezplatné zdroje čiastočne obnovené (kurzy mien: {{fxCount}}, peňaženky: {{walletsCount}}). Uložené hodnoty v pamäti zostali zachované.",
+      "cooldownError": "Obnovenie bezplatných zdrojov je dočasne obmedzené. Skúste to o {{seconds}} s."
+    },
+    "byok": {
+      "sectionTitle": "Voliteľné vlastné API kľúče (BYOK)",
+      "sectionDescription": "Pripojte len zdroje, ktoré potrebujete. Každý kľúč je zašifrovaný pod DEK priestoru a nikdy sa nevracia v čitateľnej podobe."
+    },
+    "status": {
+      "connected": "Pripojené",
+      "envConnected": "Serverové prostredie",
+      "notConfigured": "Nenastavené",
+      "keyHint": "Kľúč: {{hint}}",
+      "tierLabel": "Tarifa: {{tier}}",
+      "lastTestedOk": "Posledný test: OK ({{date}})",
+      "lastTestedError": "Posledný test: chyba ({{date}})"
+    },
+    "tiers": {
+      "demo": "Demo (api.coingecko.com)",
+      "coingeckoPro": "Pro (pro-api.coingecko.com)",
+      "free": "Basic / Zadarmo",
+      "paid": "Platený",
+      "pro": "Pro"
+    },
+    "actions": {
+      "connectWithTreso": "Sprievodca nastavením ({{minutes}} min)",
+      "rotateKey": "Zmeniť kľúč",
+      "saveKey": "Zašifrovať a uložiť",
+      "testKey": "Otestovať pripojenie",
+      "testing": "Testovanie…",
+      "deleteKey": "Odstrániť kľúč",
+      "deleting": "Odstraňovanie…",
+      "openBanks": "Otvoriť bankové pripojenia",
+      "openAiSettings": "Otvoriť nastavenia AI",
+      "openValuations": "Hromadné ocenenia",
+      "copyCallbackUrl": "Kopírovať presmerovaciu URL",
+      "copied": "Skopírované",
+      "configure": "Nastaviť",
+      "copiedNotice": "Skopírované do schránky.",
+      "copyFailedNotice": "Kopírovanie zlyhalo — skopírujte ručne."
+    },
+    "form": {
+      "apiKeyLabel": "Váš API kľúč",
+      "apiKeyPlaceholder": "Vložte API kľúč…",
+      "tierSelectLabel": "Úroveň tarify API",
+      "missingApiKey": "Pred uložením vložte API kľúč.",
+      "envManagedNote": "Tento poskytovateľ používa premennú servera. Uložením kľúča priestoru ju prepíšete v šifrovanom trezore.",
+      "enableAppIdLabel": "Enable Banking Application ID",
+      "enableAppIdPlaceholder": "Vložte ID aplikácie…",
+      "enablePrivateKeyLabel": "Súkromný kľúč RSA (PEM)",
+      "enablePrivateKeyPlaceholder": "-----BEGIN PRIVATE KEY-----",
+      "enableRedirectLabel": "Pevná spätná URL (Redirect URL)",
+      "enableMissingFields": "Zadajte Application ID aj súkromný kľúč RSA (PEM)."
+    },
+    "notices": {
+      "keySaved": "Kľúč pre {{provider}} bol zašifrovaný a uložený v trezore priestoru.",
+      "keyDeleted": "Kľúč pre {{provider}} bol odstránený. Doteraz uložené kurzy zostali zachované.",
+      "bankConfigSaved": "Údaje Enable Banking boli zašifrované v trezore.",
+      "bankConfigDeleted": "Konfigurácia Enable Banking bola odstránená z trezoru.",
+      "testOk": "{{provider}} pripojený ({{latencyMs}} ms · {{instrument}}: {{price}} {{currency}}).",
+      "testOkUnsaved": "Kľúč {{provider}} overený ({{latencyMs}} ms · {{instrument}}: {{price}} {{currency}}). Kliknite na „Zašifrovať a uložiť“ na uloženie.",
+      "testRateLimited": "Limit testov pre {{provider}} vyčerpaný. Počkajte {{seconds}} s a skúste znova."
+    },
+    "deleteDialog": {
+      "title": "Odstrániť údaje {{provider}}?",
+      "marketDescription": "Kľúč bude natrvalo odstránený z trezoru priestoru. Historické kurzy uložené v pamäti priestoru zostanú zachované.",
+      "bankDescription": "Odstránenie Enable Banking je povolené len bez aktívnych bankových pripojení a čakajúcich autorizácií.",
+      "confirm": "Odstrániť z trezoru"
+    },
+    "techNote": {
+      "summary": "Ako Tresorium chráni vaše API kľúče a vyrovnávaciu pamäť kurzov",
+      "encryptionBody": "Každý kľúč je obálkovo šifrovaný (AES-256-GCM) pod zdieľaným DEK priestoru pred uložením do PostgreSQL s vynúteným RLS. Otvorený kľúč sa nikdy nevracia do prehliadača ani logov a neuložené koncepty sa zmažú pri prepnutí alebo odhlásení.",
+      "isolationBody": "Kurzy stiahnuté vaším BYOK kľúčom sa ukladajú výlučne do izolovanej pamäte priestoru a rozsahu (súkromné vs zdieľané) — nikdy sa nezdieľajú medzi účtami ani nevkladajú do ZIP exportov."
+    },
+    "errors": {
+      "notConfigured": "Pre tohto poskytovateľa nie je uložený API kľúč. Vložte kľúč pred testom.",
+      "rateLimited": "Poskytovateľ alebo ochranný limit dočasne obmedzil požiadavky. Chvíľu počkajte a skúste znova.",
+      "invalidApiKey": "Poskytovateľ odmietol tento API kľúč (HTTP 401). Skontrolujte kľúč a zvolenú tarifu.",
+      "entitlementDenied": "Kľúč nezahŕňa prístup k požadovanej tarife alebo trhu (napr. mimous burzy v Basic alebo Demo kľúč testovaný ako Pro).",
+      "timeout": "Poskytovateľ neodpovedal v časovom limite. Skúste to o chvíľu znova.",
+      "providerError": "Poskytovateľ vrátil pri teste technickú chybu. Skúste neskôr.",
+      "invalidTier": "Zvolená úroveň tarify nezodpovedá tomuto poskytovateľovi.",
+      "credentialIntegrity": "Overenie integrity uložených údajov zlyhalo. Uložte kľúč znova.",
+      "bankConfigInUse": "Konfiguráciu Enable Banking nemožno meniť ani mazať, kým existujú aktívne bankové pripojenia, otvorené autorizácie alebo úlohy odvolania.",
+      "bankConfigChanged": "Konfigurácia Enable Banking sa medzitým zmenila. Obnovte stránku a skúste znova.",
+      "invalidRsaKey": "Zadajte platný súkromný kľúč RSA vo formáte PEM (PKCS#1 alebo PKCS#8).",
+      "invalidRedirectUrl": "Redirect URL musí byť platná adresa HTTPS.",
+      "forbidden": "Táto operácia vyžaduje rolu vlastníka priestoru.",
+      "generic": "Operácia zlyhala. Skúste to znova."
+    },
+    "providers": {
+      "enable_banking": {
+        "name": "Enable Banking (PSD2)",
+        "shortDescription": "Priame čítanie zostatkov a transakcií z európskych bánk cez otvorené bankovníctvo (iba AIS).",
+        "planLabel": "Osobný (Restricted Mode)",
+        "caveat": "Platnosť súhlasu PSD2 závisí od banky a vyžaduje pravidelné obnovenie. Restricted Mode pripája vaše osobné účty výhradne na čítanie.",
+        "signupLabel": "Otvoriť panel Enable Banking"
+      },
+      "coingecko": {
+        "name": "CoinGecko",
+        "shortDescription": "Automatické ceny kryptomien pre sledované peňaženky a ručné kryptopozície.",
+        "planLabel": "Tarifa Demo alebo Pro",
+        "caveat": "Vyberte úroveň zodpovedajúcu kľúču: Demo (api.coingecko.com) alebo platený Pro (pro-api.coingecko.com). Zostatky on-chain sa obnovujú aj bez kľúča.",
+        "signupLabel": "Otvoriť CoinGecko Developer Dashboard"
+      },
+      "twelvedata": {
+        "name": "Twelve Data",
+        "shortDescription": "Automatické kurzy akcií a ETF pre maklérske portfóliá.",
+        "planLabel": "Tarifa Basic (US) alebo platená",
+        "caveat": "Bezplatný plán Basic pokrýva najmä americké burzy s denným limitom. Európske ETF a Varšava (XETR/XWAR) vyžadujú platený plán alebo hromadné ručné ocenenie.",
+        "signupLabel": "Registrovať sa v Twelve Data"
+      },
+      "metalpriceapi": {
+        "name": "MetalpriceAPI",
+        "shortDescription": "Globálne spotové ceny striebra (XAG), platiny (XPT), paládia (XPD) a zlata za trojskú uncu.",
+        "planLabel": "Bezplatný limit alebo platená tarifa",
+        "caveat": "Oficiálne zlato NBP (PLN/g) funguje úplne bez kľúča. MetalpriceAPI je voliteľné pre striebro, platinu, paládium alebo kurzy v USD/EUR za trojskú uncu.",
+        "signupLabel": "Registrovať sa v MetalpriceAPI"
+      },
+      "ai_byok": {
+        "name": "AI asistent a Treso (Režim B)",
+        "shortDescription": "Voliteľný chat s Tresom, OCR bločkov a návrhy kategórií s vlastným kľúčom (Claude, OpenAI, Gemini, OpenRouter) alebo lokálnou Ollamou.",
+        "planLabel": "Vlastný API kľúč alebo lokálna Ollama",
+        "caveat": "AI je predvolene vypnuté (Režim bez AI). Každá funkcia vyžaduje samostatný súhlas a rozhovory zostávajú len v pamäti prehliadača.",
+        "signupLabel": "Otvoriť konzolu AI poskytovateľa",
+        "activeStatus": "Aktívny (BYOK)",
+        "localStatus": "Lokálny (Ollama)",
+        "disabledStatus": "Vypnuté (Režim bez AI)",
+        "unknownStatus": "Stav AI nedostupný"
+      }
+    },
+    "guide": {
+      "subtitle": "Krok za krokom · Režim bez AI (žiadne dáta do AI)",
+      "backToTreso": "Späť na Treso",
+      "estimatedTime": "Cca {{minutes}} min",
+      "stepsHeading": "3 kroky nastavenia",
+      "copyCallbackHeading": "Pevná Redirect URL",
+      "copyCallbackHint": "Skopírujte túto URL a pridajte ju medzi povolené presmerovacie adresy v Enable Banking Control Panel.",
+      "caveatHeading": "Dobré vedieť",
+      "focusFormButton": "Prejsť na formulár kľúča",
+      "openAiSettingsButton": "Otvoriť nastavenia AI",
+      "statusTesting": "Testujem pripojenie k poskytovateľovi…",
+      "statusOk": "Výborne! Kľúč poskytovateľa odpovedal v poriadku.",
+      "statusError": "Test hlási chybu — skontrolujte správu na karte alebo zvolenú tarifu.",
+      "zeroAiNotice": "Tento sprievodca beží 100 % lokálne (Režim bez AI). Žiadne kľúče ani finančné dáta nejdú do AI chatu.",
+      "enable_banking": {
+        "step1": {
+          "title": "Prihláste sa do Enable Banking Control Panel",
+          "body": "Vytvorte osobnú aplikáciu v Restricted Mode — určenú na pripojenie vašich vlastných bankových účtov."
+        },
+        "step2": {
+          "title": "Zadajte Redirect URL a stiahnite RSA kľúč",
+          "body": "Vložte vyššie skopírovanú callback adresu do nastavení aplikácie a vygenerujte a stiahnite súbor súkromného RSA kľúča (PEM)."
+        },
+        "step3": {
+          "title": "Zapečaťte Application ID a PEM kľúč v trezore",
+          "body": "Vložte oba údaje do Tresorium a uložte — potom pripojte banky na obrazovke „Bankové pripojenia“."
+        }
+      },
+      "coingecko": {
+        "step1": {
+          "title": "Otvorte CoinGecko Developer Dashboard",
+          "body": "Prihláste sa do CoinGecko a vyberte Demo API (zadarmo po registrácii) alebo platený plán Pro."
+        },
+        "step2": {
+          "title": "Vygenerujte nový API kľúč",
+          "body": "Na karte API Keys vytvorte nový kľúč a skopírujte vygenerovaný token."
+        },
+        "step3": {
+          "title": "Vyberte Demo alebo Pro a otestujte",
+          "body": "Vložte kľúč do Tresorium, vyberte zodpovedajúcu úroveň Demo alebo Pro, spustite test a uložte do trezoru."
+        }
+      },
+      "twelvedata": {
+        "step1": {
+          "title": "Vytvorte účet Twelve Data",
+          "body": "Zaregistrujte sa v Twelve Data — plán Basic ponúka bezplatný denný limit predovšetkým pre americké burzy."
+        },
+        "step2": {
+          "title": "Skopírujte kľúč zo sekcie API Keys",
+          "body": "Otvorte prehľad účtu, prejdite na API Keys a skopírujte hlavný kľúč."
+        },
+        "step3": {
+          "title": "Otestujte pripojenie a uložte do trezoru",
+          "body": "Vložte kľúč na kartu Twelve Data, zvoľte tarifu (Basic / Platený / Pro), otestujte a uložte do trezoru."
+        }
+      },
+      "metalpriceapi": {
+        "step1": {
+          "title": "Vytvorte účet MetalpriceAPI",
+          "body": "Zaregistrujte sa, ak chcete automatické kurzy striebra, platiny, paládia alebo zlata v USD/EUR za trojskú uncu."
+        },
+        "step2": {
+          "title": "Skopírujte API kľúč z prehľadu",
+          "body": "Po prihlásení nájdite svoj API kľúč na hlavnom paneli MetalpriceAPI a skopírujte ho."
+        },
+        "step3": {
+          "title": "Vložte, otestujte a zapečaťte v Tresorium",
+          "body": "Vložte kľúč na kartu MetalpriceAPI, otestujte pripojenie a uložte do trezoru priestoru."
+        }
+      },
+      "ai_byok": {
+        "step1": {
+          "title": "Vyberte AI poskytovateľa alebo lokálnu Ollamu",
+          "body": "Vygenerujte API kľúč u vybraného poskytovateľa (Anthropic Claude, OpenAI, Google AI Studio, OpenRouter) alebo nastavte lokálnu Ollamu."
+        },
+        "step2": {
+          "title": "Uložte kľúč v „AI a súhlasy“",
+          "body": "Otvorte nastavenia AI, vyberte poskytovateľa a zapečaťte kľúč súkromne v trezore."
+        },
+        "step3": {
+          "title": "Zapnite len požadované súhlasy",
+          "body": "Rozhodnite zvlášť o chate Treso, OCR bločkov a návrhoch — kedykoľvek sa vrátite do Režimu bez AI jedným kliknutím."
+        }
+      }
+    }
+  },
+  "valuations": {
+    "title": "Hromadné ocenenia",
+    "subtitle": "Aktualizujte ceny akcií, ETF, krypta a kovov naraz — bez API kľúča. Súkromné a zdieľané pozície zostávajú prísne oddelené.",
+    "readOnlyBadge": "Len na čítanie",
+    "readOnlyTitle": "Režim prezerania — ocenenia len na čítanie",
+    "readOnlyDescription": "Vidíte aktívne pozície a posledné ceny z pamäte, ale ukladanie alebo obnova vyžaduje rolu člena alebo vlastníka.",
+    "loadingTitle": "Načítavanie ocenení",
+    "loadingDescription": "Načítavanie aktívnych pozícií, posledných izolovaných cien a stavu zdrojov…",
+    "errorTitle": "Nepodarilo sa načítať ocenenia",
+    "errorDescription": "Skontrolujte pripojenie k Tresorium a skúste to znova.",
+    "valuationDayLabel": "Dátum ocenenia",
+    "currencyVsBase": "Kótované v {{listing}} (základná: {{base}})",
+    "missingMicHint": "Chýba kód burzy MIC — doplňte MIC pri nástroji v Investíciách pred zadaním cien.",
+    "fixMicAction": "Upraviť v Investíciách",
+    "staleDays": "pred {{days}} d",
+    "staleNever": "Zatiaľ bez ceny",
+    "inputLabel": "Nová cena pre {{name}} ({{currency}}, {{unit}})",
+    "outlierConfirmLabel": "Cena sa líši o {{percent}} od poslednej — potvrdzujem správnosť hodnoty",
+    "autoAvailableBadge": "Auto-obnova dostupná",
+    "manualOnlyBadge": "Ručné zadanie",
+    "actions": {
+      "refreshFree": "Obnoviť bezplatné zdroje",
+      "refreshByok": "Obnoviť mojím API kľúčom",
+      "refreshingByok": "Obnovovanie BYOK…",
+      "importCsv": "Importovať CSV kurzov",
+      "openConnections": "Prepojenia a kľúče",
+      "clearDrafts": "Vymazať koncepty",
+      "saveBatch": "Uložiť všetky ocenenia"
+    },
+    "summary": {
+      "holdingsCount": "Pozícií: {{count}}",
+      "staleCount": "Na aktualizáciu: {{count}}",
+      "skippedCount": "Preskočené nemapované: {{count}}",
+      "pendingEdits": "Upravené: {{count}}"
+    },
+    "filters": {
+      "label": "Filtrovať podľa triedy aktív",
+      "all": "Všetky",
+      "equity": "Akcie a ETF",
+      "crypto": "Krypto",
+      "metal": "Kovy",
+      "emptyFiltered": "Aktívnemu filtru nezodpovedajú žiadne položky.",
+      "clearFilter": "Vymazať filter"
+    },
+    "list": {
+      "title": "Aktívne oceňované pozície",
+      "description": "Nezmenené riadky nechajte prázdne. Ručné ceny majú prednosť pred automatickými pre zvolený deň a hneď prepočítajú čisté imanie."
+    },
+    "columns": {
+      "asset": "Aktívum a rozsah",
+      "holding": "Otvorená pozícia",
+      "lastPrice": "Posledná cena",
+      "newPrice": "Nová cena",
+      "status": "Režim zdroja"
+    },
+    "units": {
+      "perUnit": "za kus / jednotku",
+      "troyOz": "za trojskú uncu (t oz)",
+      "nbpGram": "PLN / g (fixing NBP)"
+    },
+    "saveBar": {
+      "idleHint": "Zadajte vyššie aspoň jednu novú cenu pre hromadné uloženie.",
+      "readySummary": "Pripravené na uloženie {{count}} ocenení k dňu {{day}}."
+    },
+    "empty": {
+      "title": "Zatiaľ žiadne oceňované pozície",
+      "description": "Keď pridáte akcie, ETF, krypto alebo fyzické kovy, tu všetky ceny aktualizujete za sekundy bez API kľúča.",
+      "openInvestments": "Otvoriť Investície"
+    },
+    "sources": {
+      "none": "Bez kurzu",
+      "manualEntry": "Ručné zadanie",
+      "manualCsv": "CSV kurzy",
+      "nbpGold": "Zlato NBP",
+      "twelvedata": "Twelve Data",
+      "coingecko": "CoinGecko",
+      "metalpriceapi": "MetalpriceAPI",
+      "marketFeed": "Trhový zdroj"
+    },
+    "byokStatus": {
+      "refreshed": "Obnovené",
+      "skippedNoKey": "Bez kľúča",
+      "entitlementLimited": "Mimo tarify API — zadajte ručne",
+      "rateLimited": "Limit požiadaviek",
+      "missingMic": "Chýba MIC",
+      "deadlineExceeded": "Vypršal čas",
+      "failed": "Chyba obnovenia"
+    },
+    "notices": {
+      "batchSaved": "Uložených {{saved}} ocenení pre {{day}} (bez zmeny: {{unchanged}}). História čistého imania bola prepočítaná.",
+      "byokRefreshedOk": "Obnovených {{refreshed}} pozícií pomocou vašich BYOK kľúčov.",
+      "byokRefreshedPartial": "Obnovených {{refreshed}} pozícií (mimo tarify: {{limited}}, chyby či limity: {{failed}}). Zvyšné riadky môžete doplniť ručne.",
+      "byokCooldownError": "Obnovovanie BYOK je dočasne obmedzené. Skúste to o {{seconds}} s.",
+      "csvImported": "Importovaných {{imported}} CSV kurzov (bez zmeny: {{unchanged}})."
+    },
+    "csvDialog": {
+      "title": "Importovať CSV kurzov",
+      "description": "Vložte riadky záverečných cien (day, instrument, currency, price, basis) do izolovaného úložiska priestoru.",
+      "visibilityLabel": "Cieľový rozsah",
+      "csvLabel": "Obsah CSV",
+      "fillSample": "Vložiť vzor",
+      "placeholder": "day,instrument,currency,price,basis",
+      "emptyError": "Pred importom vložte aspoň jeden riadok CSV.",
+      "submit": "Importovať kurzy"
+    },
+    "errors": {
+      "invalidDate": "Vyberte platný dátum ocenenia.",
+      "futureDate": "Dátum ocenenia nemôže byť v budúcnosti.",
+      "invalidDecimal": "Zadajte platné desatinné číslo (napr. 412,50 alebo 412.50).",
+      "nonPositive": "Cena musí byť väčšia ako nula.",
+      "invalidRows": "Pred uložením opravte neplatné ceny.",
+      "duplicateEntries": "Zistené duplicitné záznamy pre rovnaký rozsah, nástroj, MIC a menu.",
+      "confirmOutliersFirst": "Pred uložením potvrďte každú zmenu ceny nad 50 %.",
+      "noEntries": "Pred uložením zadajte aspoň jednu cenu.",
+      "invalidBatchSize": "V jednej dávke možno uložiť najviac 200 ocenení.",
+      "instrumentNotHeld": "Jeden alebo viac požadovaných nástrojov nie sú aktívnymi pozíciami vo vašich rozsahoch.",
+      "missingMic": "Priraďte platný kód burzy MIC pred uložením alebo obnovením tejto akcie/ETF.",
+      "invalidCurrency": "Mena nezodpovedá kótovacej mene nástroja.",
+      "moduleDisabled": "Zapnite modul Investície a majetok v nastavení na import CSV kurzov.",
+      "forbidden": "Vaša rola neumožňuje ukladať ani obnovovať ocenenia.",
+      "rateLimited": "Príliš veľa pokusov o obnovenie. Chvíľu počkajte a skúste znova.",
+      "writerUnavailable": "Zápis verejných kurzov je dočasne nedostupný.",
+      "generic": "Operáciu ocenenia sa nepodarilo dokončiť. Skúste to znova."
+    },
+    "inputLabelWithScope": "Price for {{name}} ({{scope}}, {{currency}} / {{unit}})"
+  }
+}

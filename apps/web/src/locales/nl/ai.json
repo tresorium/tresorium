@@ -1,0 +1,978 @@
+{
+  "aiSettings": {
+    "title": "AI-verkeer & opt-in-toestemming",
+    "subtitle": "AI staat standaard uit. Koppel je eigen API-sleutel of lokale Ollama in 3 stappen, kies waarbij AI mag helpen of schakel alles in één klik uit.",
+    "errorTitle": "Kan AI-instellingen niet laden",
+    "errorDescription": "De server heeft je privé AI-toestemmingsconfiguratie niet geretourneerd. Probeer het opnieuw.",
+    "viewerReadOnlyBadge": "Alleen-lezen",
+    "viewerReadOnlyNotice": "Je werkruimterol is alleen-lezen. Alleen-lezen leden kunnen privacyverklaringen inzien, maar kunnen geen AI-verkeer inschakelen of API-sleutels opslaan.",
+    "status": {
+      "disabled": "Uitgeschakeld · Geen uitgaand verkeer",
+      "cloudByok": "Cloud BYOK actief",
+      "localOperator": "Lokale beheerdersengine actief"
+    },
+    "disclosure": {
+      "recipientTitle": "Gegevensontvanger / host",
+      "recipientNone": "Geen (AI uitgeschakeld)",
+      "recipientRemoteHint": "Versleutelde directe HTTPS-verbinding uitsluitend met deze aanbieder.",
+      "recipientLocalHint": "Strikt geconfigureerd door de serverbeheerder. Je cloud BYOK-sleutel wordt nooit naar de lokale engine verzonden.",
+      "recipientDisabledHint": "Er vinden geen DNS-opzoekingen of uitgaande AI-verzoeken plaats zolang AI uitstaat.",
+      "transmissionTitle": "Verzendbereik",
+      "activePurposesCount": "{{count}} van 4 doelen ingeschakeld",
+      "transmissionZeroByDefault": "Er verlaat niets Tresorium tenzij zowel de transportmodus als de specifieke taaktoestemming hieronder expliciet zijn ingeschakeld.",
+      "costTitle": "Kostenbeleid provider",
+      "costCloudByok": "Cloud BYOK gebruikt je eigen API-sleutel en wordt rechtstreeks door je gekozen AI-provider gefactureerd op basis van tokenprijzen.",
+      "costLocalOperator": "De lokale beheerdersengine draait op infrastructuur van je serverbeheerder zonder API-kosten van cloudproviders.",
+      "previewDraftLabel": "Conceptvoorbeeld (niet opgeslagen)",
+      "savedActiveLabel": "Opgeslagen actieve configuratie",
+      "currentlySavedSummary": "Momenteel opgeslagen: {{status}} · host: {{host}} · toestemmingen: {{count}}"
+    },
+    "consents": {
+      "heading": "Opt-in-toestemming per doel",
+      "description": "Elk doel staat standaard uit en is strikt gekoppeld aan jouw privé-gebruikersaccount. Schakel alleen de taken in die je expliciet wilt.",
+      "lastUpdated": "Toestemmingsvoorkeuren laatst bijgewerkt: {{date}}",
+      "receiptOcr": {
+        "title": "OCR-concepten voor bonnen & facturen",
+        "scope": "Verzendt alleen het geselecteerde opgeschoonde bon- of factuurbestand om concept-leverancier, datum, totalen en bonregels ter controle te extraheren."
+      },
+      "categorySuggestions": {
+        "title": "Categoriesuggesties",
+        "scope": "Verzendt alleen opgeschoonde tegenpartij, omschrijving, bedrag en je categorielijst om conceptcategorieën voor te stellen. Kaartnummers en inloggegevens worden nooit verzonden."
+      },
+      "bankPdfPreview": {
+        "title": "Voorvertoning bankafschrift-PDF",
+        "scope": "Verzendt het volledige geselecteerde PDF-afschriftbestand om een bewerkbare conceptvoorvertoning vóór handmatige import te maken."
+      },
+      "assistant": {
+        "title": "Financiële AI-assistent",
+        "scope": "Verzendt alleen je expliciete vraag en minimale kengetallen binnen je bereik om vragen te beantwoorden of tijdelijke conceptvoorstellen aan te maken."
+      }
+    },
+    "provider": {
+      "heading": "Provider & BYOK-sleutelkluis",
+      "description": "Kies tussen geen uitgaande AI, je eigen HTTPS BYOK-provider of een door de beheerder ingestelde lokale engine.",
+      "modeLabel": "Transportmodus",
+      "modes": {
+        "disabled": "Uitgeschakeld — geen uitgaand AI-verkeer",
+        "cloudByok": "Cloud BYOK — je eigen HTTPS-provider & API-sleutel",
+        "localOperatorAvailable": "Lokale beheerdersengine ({{host}})",
+        "localOperatorUnavailable": "Lokale beheerdersengine (niet ingesteld door serverbeheerder)"
+      },
+      "localOperatorNotice": "Origins van de lokale AI-engine worden strikt ingesteld door de serverbeheerder (TRESORIUM_LOCAL_AI_ORIGIN) en kunnen niet door eindgebruikers worden opgegeven.",
+      "cloudProviderLabel": "Formaat cloudprovider",
+      "cloudProviders": {
+        "openai": "OpenAI (https://api.openai.com/v1)",
+        "openaiCompatible": "OpenAI-compatibele HTTPS-host"
+      },
+      "modelLabel": "Extern model",
+      "modelPlaceholder": "bijv. gpt-4.1-mini",
+      "baseUrlLabel": "Externe HTTPS-basis-URL",
+      "baseUrlHint": "Alleen HTTPS, publieke DNS-hostnaam op poort 443, geen ruwe IP-adressen, geen inloggegevens in URL en geen omleidingen.",
+      "apiKeyLabel": "Je API-sleutel",
+      "apiKeyStored": "Sleutel verzegeld ({{hint}})",
+      "apiKeyNotSet": "Geen sleutel opgeslagen",
+      "apiKeyPlaceholder": "Plak de API-sleutel van je provider…",
+      "apiKeyReplacePlaceholder": "Voer een nieuwe sleutel in om de verzegelde sleutel te roteren…",
+      "removeKey": "Sleutel verwijderen",
+      "removingKey": "Verwijderen…",
+      "apiKeySecurityHint": "Je sleutel wordt met AES-256-GCM versleuteld onder je privé-DEK, wordt nooit teruggegeven in API-antwoorden of exports en direct na opslaan uit het browsergeheugen gewist.",
+      "localConfiguredTitle": "Lokale beheerdersengine gereed: {{host}}",
+      "localUnconfiguredTitle": "Lokale beheerdersengine is niet geconfigureerd",
+      "localNoCloudKeyHint": "Tresorium verwijdert alle cloud Authorization-headers bij het aanroepen van de lokale beheerdersengine.",
+      "localModelLabel": "Lokaal model",
+      "localModelPlaceholder": "bijv. llama3.2-vision"
+    },
+    "actions": {
+      "save": "AI-instellingen opslaan",
+      "discardDraft": "Concept negeren"
+    },
+    "revoke": {
+      "heading": "Alle AI-toestemming intrekken",
+      "description": "Schakel alle vier AI-doelen en AI-verkeer direct met één klik uit.",
+      "wipeKeyLabel": "Verwijder ook definitief mijn opgeslagen BYOK API-sleutel",
+      "guarantee": "Treedt direct in werking — na intrekking zijn nul uitgaande AI-verzoeken toegestaan.",
+      "button": "Alle AI-toestemming intrekken",
+      "revoking": "Intrekken…"
+    },
+    "notices": {
+      "saved": "AI-instellingen en privé-toestemmingsvoorkeuren opgeslagen.",
+      "keyRemoved": "Verzegelde BYOK API-sleutel definitief verwijderd.",
+      "consentRevoked": "Alle AI-toestemmingen ingetrokken en AI-verkeer uitgeschakeld."
+    },
+    "errors": {
+      "urlForbidden": "De externe basis-URL moet een geldige publieke HTTPS-hostnaam op poort 443 zijn zonder inloggegevens, IP-adressen of lokale adressen.",
+      "localUnconfigured": "De serverbeheerder heeft geen lokale AI-engine op deze instantie geconfigureerd.",
+      "cardSecretForbidden": "Kaartnummers (PAN), CVV/CVC of pincodes zijn strikt verboden in instellingsvelden.",
+      "revisionConflict": "Je instellingen zijn op een ander tabblad gewijzigd. Vernieuw en probeer het opnieuw.",
+      "forbidden": "Je werkruimterol staat het wijzigen van AI-instellingen niet toe.",
+      "keyTooShort": "De BYOK API-sleutel moet minimaal 8 tekens lang zijn.",
+      "generic": "Kan AI-instellingen niet bijwerken. Probeer het opnieuw.",
+      "keyRotationRequired": "Overstappen naar een andere aanbieder of server vereist een nieuwe API-sleutel in dezelfde opslagactie.",
+      "capabilityUnsupported": "De gekozen aanbieder of het verbindingsformaat ondersteunt dit documenttype (zoals volledige PDF-afschriften) niet."
+    },
+    "steps": {
+      "step1Title": "Stap 1 · Kies je AI-aanbieder",
+      "step1Desc": "Tresorium werkt 100% zonder AI. Kies een cloudaanbieder met eigen sleutel, lokale Ollama of laat AI uit staan.",
+      "step2Title": "Stap 2 · Sleutel, model en verbinding",
+      "step2Desc": "Vul je API-sleutel in en kies een model. Je sleutel wordt veilig opgeslagen en nooit meer getoond.",
+      "step3Title": "Stap 3 · Kies waarbij AI mag helpen",
+      "step3Desc": "Elke taak heeft een eigen toestemming. AI maakt altijd eerst een concept ter controle.",
+      "step2LocalTitle": "2. Status lokale engine (geen cloudsleutel nodig)",
+      "step2LocalDesc": "Deze modus gebruikt de zelf-gehoste lokale operator — geen externe API-sleutel nodig."
+    },
+    "cards": {
+      "disabledTitle": "AI uit",
+      "disabledDesc": "Geen uitgaand verkeer. Tresorium blijft volledig zonder AI.",
+      "anthropicTitle": "Anthropic Claude",
+      "anthropicDesc": "Sterke financiële analyse, bonnetjes-OCR en volledige PDF-afschriften.",
+      "openaiTitle": "OpenAI ChatGPT",
+      "openaiDesc": "Snelle assistent, bonnetjes lezen en PDF-afschriftvoorbeelden.",
+      "geminiTitle": "Google Gemini",
+      "geminiDesc": "Snel en voordelig model met bonnetjes-OCR en native PDF-ondersteuning.",
+      "openaiCompatibleTitle": "OpenRouter / eigen server",
+      "openaiCompatibleDesc": "Elke compatibele HTTPS-server zoals OpenRouter, Groq of Mistral.",
+      "localOperatorTitle": "Lokale Ollama",
+      "localOperatorDesc": "Privé-engine beheerd door je serverbeheerder zonder tokenkosten.",
+      "selectedBadge": "Gekozen",
+      "pinnedHostBadge": "Officieel adres: {{host}}",
+      "unavailableBadge": "Niet ingesteld",
+      "pdfSupportedTag": "Bonnetjes + PDF",
+      "imageOnlyTag": "Bonnetjes (afbeeldingen)"
+    },
+    "protocol": {
+      "label": "Verbindingsformaat",
+      "chatCompletions": "Standaard chat (OpenRouter / Groq / Mistral)",
+      "responses": "OpenAI Responses (ondersteunt ook PDF-afschriften)",
+      "hint": "De meeste aanbieders zoals OpenRouter gebruiken het standaard chatformaat.",
+      "suggestedModels": "Aanbevolen modellen:"
+    },
+    "recipientChange": {
+      "title": "Je wijzigt de AI-gegevensontvanger",
+      "description": "Je schakelt over van {{from}} naar {{to}}. Plak voor de veiligheid een nieuwe API-sleutel en bevestig je toestemming.",
+      "confirmLabel": "Ik bevestig het verzenden van geselecteerde taken naar {{host}} met deze nieuwe sleutel",
+      "freshKeyRequiredHint": "Plak hierboven een nieuwe API-sleutel voor {{host}} om op te slaan."
+    },
+    "capabilities": {
+      "bankPdfUnsupportedBadge": "Niet beschikbaar in dit formaat",
+      "bankPdfUnsupportedNote": "Dit formaat ondersteunt de assistent, categorieën en bonfoto's, maar geen volledige PDF-afschriften. Kies Anthropic Claude, OpenAI of Google Gemini voor PDF."
+    },
+    "disabledCardHint": "AI staat momenteel uit. Kies een aanbieder in Stap 1 of sla op om zonder AI te blijven werken.",
+    "techNote": {
+      "summary": "Technische beveiligings- en privacydetails",
+      "encryption": "Je API-sleutel wordt versleuteld met AES-256-GCM onder je privé-kluissleutel, uitgesloten van exports en logs en direct na opslaan uit het browsergeheugen gewist.",
+      "network": "Cloudverzoeken gebruiken uitsluitend HTTPS op poort 443 met vastgezette DNS, TLS/SNI-controle, blokkade van privé-IP's en omleidingen zonder proxy."
+    },
+    "unsavedBannerTitle": "Je hebt niet-opgeslagen wijzigingen",
+    "unsavedBannerDesc": "Actieve instellingen blijven ongewijzigd totdat je op Opslaan klikt."
+  },
+  "suggestions": {
+    "title": "AI-suggesties & beoordelingsrij",
+    "subtitle": "Elke AI-extractie blijft een openstaand concept totdat je deze controleert, bewerkt en expliciet goedkeurt. Deterministische M1-regels draaien altijd eerst zonder AI-aanroepen.",
+    "humanInLoopBadge": "AI-concept · menselijke goedkeuring vereist",
+    "readOnlyBadge": "Alleen-lezen",
+    "errorTitle": "Kan AI-suggesties niet laden",
+    "errorDescription": "Probeer de AI-suggestierij van je werkruimte opnieuw te laden.",
+    "emptyTitle": "Geen AI-concepten voor deze filters",
+    "emptyDescription": "Start een optioneel AI OCR-concept vanaf een bon of vraag een categoriesuggestie aan wanneer je privé AI-toestemming aanstaat.",
+    "modulePartialNotice": "Een of meer optionele modules (Bonnen & facturen of AI-assistent) staan uit. Je kunt concepten bekijken, maar goedkeuring is vergrendeld voor uitgeschakelde modules.",
+    "untitledReceipt": "Bon OCR-concept",
+    "bankPdfTitle": "Voorvertoning bankafschrift-PDF ({{count}} rijen)",
+    "expiresAt": "Verloopt: {{date}}",
+    "optInBanner": {
+      "offTitle": "AI-suggesties staan standaard uit (geen uitgaand verkeer)",
+      "offDescription": "Tresorium werkt 100% zonder AI. Schakel opt-in-toestemming per doel in en configureer je BYOK-provider of lokale beheerdersengine om concepten te genereren.",
+      "configureCta": "AI & toestemming instellen",
+      "activeLabel": "Privé AI opt-in:",
+      "on": "AAN",
+      "off": "UIT",
+      "partialOffTitle": "Automatische document- en categoriesuggesties staan uit",
+      "partialOffDescription": "AI-chat blijft actief, maar de toestemmingen voor bon-OCR, categoriesuggesties en voorvertoningen van PDF-afschriften staan uit. Schakel de gewenste toestemmingen in bij AI-instellingen om concepten in deze rij aan te maken."
+    },
+    "badges": {
+      "aiDraftRequiresApproval": "AI-suggestie (concept — goedkeuring vereist)"
+    },
+    "kinds": {
+      "receipt_ocr": "Bon-OCR",
+      "category_suggestion": "Categoriesuggestie",
+      "bank_pdf_preview": "Bank-PDF-voorvertoning"
+    },
+    "kindDescriptions": {
+      "receipt_ocr": "Bewerk winkelier, datum, totaal en bonregels voordat je opslaat in het document. Niets wordt automatisch gekoppeld of geboekt.",
+      "category_suggestion": "Alleen voorgesteld wanneer geen enkele deterministische regel overeenkwam. Kies of bevestig een categorie uit hetzelfde bereik vóór goedkeuring.",
+      "bank_pdf_preview": "Bewerkbare voorvertoningsrijen geëxtraheerd uit een PDF-bankafschrift. Goedkeuren bevestigt alleen voorvertoningsrijen en boekt nooit automatisch transacties."
+    },
+    "statuses": {
+      "pending": "Wacht op controle",
+      "approved": "Goedgekeurd",
+      "rejected": "Afgewezen",
+      "expired": "Verlopen"
+    },
+    "providers": {
+      "cloud_byok": "Cloud BYOK",
+      "local_operator": "Lokale engine"
+    },
+    "filters": {
+      "statusLabel": "Conceptstatus",
+      "allStatuses": "Alle statussen",
+      "kindLabel": "Type suggestie",
+      "allKinds": "Alle typen",
+      "documentScoped": "Gefilterd op document",
+      "clearDocument": "Alle documenten tonen"
+    },
+    "receipt": {
+      "vendorLabel": "Winkelier / leverancier",
+      "vendorPlaceholder": "bijv. Apotheek, Supermarkt",
+      "dayLabel": "Bondatum",
+      "totalLabel": "Totaalbedrag",
+      "currencyLabel": "Valuta",
+      "itemsHeading": "Geëxtraheerde bonregels ({{count}})",
+      "addItem": "Regel toevoegen",
+      "noItems": "Geen bonregels geëxtraheerd. Je kunt alleen metadata goedkeuren of handmatig regels toevoegen.",
+      "itemLabel": "Artikelnaam",
+      "itemAmount": "Bedrag",
+      "itemCategory": "Categorie",
+      "noCategory": "Geen categorie",
+      "removeItem": "Regel verwijderen",
+      "sumMismatchHint": "De som van de bonregels ({{itemsSum}}) moet vóór opslaan gelijk zijn aan het bontotaal.",
+      "suggestedHints": "{{count}} overeenkomstige geboekte transactiekandidaat/-kandidaten gevonden (alleen-lezen hint).",
+      "suggestedHintsNote": "Kandidaten worden nooit automatisch gekoppeld — bekijk en koppel ze expliciet op de bondetailpagina.",
+      "applySplitsLabel": "Bonregels ook toepassen als splitsingen op de gekoppelde transactie (zonder wijziging van rekeningsaldo)"
+    },
+    "category": {
+      "rationaleLabel": "Onderbouwing model",
+      "selectLabel": "Toe te wijzen categorie bij goedkeuring"
+    },
+    "bankPdf": {
+      "noAutoPostNote": "Goedkeuren bevestigt deze bewerkbare voorvertoningsrijen voor handmatige import — er worden nul transacties automatisch in het grootboek geboekt.",
+      "emptyRows": "Geen afschriftrijen geëxtraheerd.",
+      "bookedOn": "Boekingsdatum",
+      "amount": "Bedrag",
+      "payee": "Tegenpartij",
+      "memo": "Omschrijving / titel",
+      "removeRow": "Rij verwijderen",
+      "openImport": "Afschriftimport openen"
+    },
+    "actions": {
+      "refresh": "Vernieuwen",
+      "openAiSettings": "AI & toestemming",
+      "openSetup": "Werkruimte instellen",
+      "openDocument": "Document openen",
+      "reject": "Concept afwijzen",
+      "approveAndSave": "Goedkeuren & opslaan",
+      "saving": "Opslaan…",
+      "openAssistantQueue": "Treso-acties",
+      "showAllDrafts": "Alle statussen tonen",
+      "addReceiptCta": "Bon toevoegen",
+      "openTransactionsCta": "Transacties openen"
+    },
+    "notices": {
+      "approved": "AI-concept goedgekeurd en wijzigingen opgeslagen.",
+      "bankPdfApproved": "Voorvertoningsrijen van bank-PDF goedgekeurd voor handmatige import (nul transacties automatisch geboekt).",
+      "rejected": "AI-concept afgewezen zonder wijzigingen aan je gegevens."
+    },
+    "errors": {
+      "cardSecretForbidden": "Kaartnummers (PAN), CVV/CVC en pincodes zijn strikt verboden.",
+      "draftExpired": "Dit AI-concept is verlopen. Genereer desgewenst een nieuw concept.",
+      "alreadyDecided": "Dit AI-concept is al goedgekeurd of afgewezen.",
+      "settlementManaged": "Documenten beheerd via verrekeningen kunnen niet via AI OCR-concepten worden gewijzigd.",
+      "splitCategoryConflict": "Deze transactie bevat al splitsingen en kan geen enkele categorie krijgen.",
+      "transferCategoryForbidden": "Bevestigde interne overboekingen kunnen geen categorie krijgen.",
+      "moduleDisabled": "Schakel eerst de vereiste werkruimtemodule in bij Werkruimte instellen voordat je dit concept goedkeurt.",
+      "invalidDraft": "Conceptwaarden voldeden niet aan strikte validatie (controleer totalen, datums en categorieën).",
+      "invalidCategory": "Kies een actieve categorie binnen exact hetzelfde bereik.",
+      "itemLabelRequired": "Elke bonregel moet een niet-lege naam hebben.",
+      "invalidAmount": "Voer een geldig decimaal bedrag in dat past bij de valutaprecisie.",
+      "sumMismatch": "De som van de bonregels moet vóór goedkeuring gelijk zijn aan het bontotaal.",
+      "forbidden": "Je werkruimterol staat het goedkeuren of afwijzen van AI-concepten niet toe.",
+      "generic": "Kan dit AI-concept niet verwerken. Controleer je invoer en probeer het opnieuw."
+    },
+    "emptyQueueTitle": "Uw suggestiewachtrij is leeg"
+  },
+  "assistant": {
+    "loadErrorTitle": "Kan assistentwerkruimte niet laden",
+    "loadErrorDescription": "Controleer je verbinding en probeer het opnieuw.",
+    "retry": "Opnieuw",
+    "eyebrow": "Alleen-lezen tools · 1-klikvoorstellen · Ingebouwde MCP",
+    "title": "AI-assistent & open skills",
+    "subtitle": "Stel vragen ondersteund door deterministische berekeningen in subeenheden binnen je actieve weergave. De assistent kan nooit rechtstreeks rekeningen, transacties, budgetten, regels of doelen wijzigen.",
+    "viewBadge": "Actieve weergave: {{view}}",
+    "moduleDisabledTitle": "Module AI-assistent staat uit",
+    "moduleDisabledDescription": "Schakel de module AI-assistent & MCP in bij Werkruimte instellen om vragen te stellen, voorstellen te beoordelen of externe MCP-clients te koppelen. Zolang deze uitstaat worden nul AI-verzoeken verzonden.",
+    "openSetup": "Werkruimte instellen openen",
+    "optInRequiredTitle": "AI-assistent vereist jouw expliciete opt-in",
+    "optInRequiredDescription": "AI-aanroepen blijven strikt uitgeschakeld totdat je een provider kiest (BYOK cloud of lokale Ollama van beheerder) en toestemming geeft voor de AI-assistent bij AI & toestemming. Er zijn geen verzoeken verzonden.",
+    "localUnavailableTitle": "Lokale AI-engine is niet geconfigureerd op deze server",
+    "localUnavailableDescription": "Je profiel staat op Lokale beheerdersengine, die momenteel niet beschikbaar is. Tresorium valt nooit stilzwijgend terug op cloud-API's — wissel van provider of vraag je serverbeheerder.",
+    "openAiSettings": "AI & toestemming openen",
+    "providerBadgeLocal": "Lokale engine · {{model}}",
+    "providerBadgeCloud": "Cloud BYOK · {{model}}",
+    "providerBadgeOff": "AI uitgeschakeld",
+    "skillsTitle": "Open Agent Skills (SKILL.md)",
+    "skillsDescription": "Inzichtelijke analyse-draaiboeken meegeleverd met Tresorium. Elke skill gebruikt uitsluitend goedgekeurde deterministische tools zonder externe aanroepen.",
+    "skillGeneral": "Algemene vraag",
+    "skillGeneralDescription": "Stel vrij vragen met maximaal {{count}} deterministische alleen-lezen financiële tools die voor deze werkruimte zijn ingeschakeld.",
+    "skillToolsLabel": "Toegestane tools",
+    "skillSelectedBadge": "Geselecteerd",
+    "skillCatalog": {
+      "subscription-audit": {
+        "title": "Abonnementenaudit",
+        "description": "Controleer actieve terugkerende abonnementen per betaalmethode, bereken jaarkosten en stel optioneel budget- of regelvoorstellen op."
+      },
+      "monthly-review": {
+        "title": "Maandoverzicht",
+        "description": "Vat maandelijkse inkomsten, uitgaven, categorieverdeling, budgetvoortgang en gekoppelde bonnen samen met optionele regel- of budgetvoorstellen."
+      },
+      "lifestyle-creep": {
+        "title": "Levensstijlinflatie-check",
+        "description": "Vergelijk recente uitgaven met een eerdere basislijn, controleer groei van abonnementen en budgetdruk en stel limieten of spaardoelen voor."
+      },
+      "big-purchase": {
+        "title": "Simulator grote aankoop",
+        "description": "Simuleer een geplande grote aankoop in de deterministische kasstroomprognose en stel optioneel een spaardoel voor."
+      },
+      "debt-payoff": {
+        "title": "Aflossingsplanner schulden",
+        "description": "Vergelijk deterministische lawine- versus sneeuwbal-aflossingsschema's met automatische doorrol van betalingen over zichtbare leningen."
+      },
+      "pl-ike-ikze-year-end": {
+        "title": "PL IKE / IKZE eindejaarscontrole",
+        "description": "Beoordeel resterende jaarlijkse stortingsruimte voor Poolse IKE, IKZE, OIPE, PPE en PPK en bekijk concept PIT-38-belastingpositie via alleen-lezen tools."
+      },
+      "pl-mortgage-vs-edo": {
+        "title": "PL extra hypotheekaflossing vs. EDO-obligaties",
+        "description": "Vergelijk deterministische rentebesparing bij extra hypotheekaflossing met gesimuleerde 10-jarige inflatiegekoppelde Poolse EDO-staatsobligaties en 19% Belka-belasting."
+      },
+      "vehicle-tco": {
+        "title": "Totale bezitskosten voertuig (TCO)",
+        "description": "Analyseer echte eigendomskosten van een voertuig door kasuitstroom, gebruikskosten, financieringsrente, waardeverandering, economische TCO en kosten per kilometer te scheiden."
+      },
+      "rental-performance": {
+        "title": "Rendementsanalyse verhuurvastgoed",
+        "description": "Beoordeel netto bedrijfsresultaat, kasstroom na financiering, ROI, cash-on-cash-rendement, XIRR, aflossing en waardeverandering van verhuurvastgoed."
+      },
+      "contribution-rebalance": {
+        "title": "Planner herbalancering via inleg",
+        "description": "Bereken een exacte alleen-kopen verdeling voor nieuwe portefeuille-inleg op basis van doelgewichten, discrete stuks en brokerkosten zonder verkopen."
+      },
+      "financial-independence": {
+        "title": "Simulator financiële onafhankelijkheid",
+        "description": "Modelleer FIRE-doelkapitaal, dekkingsgraad, verwacht doeljaar, vereiste extra maandelijkse besparing, liquiditeitsbrug en reëel vermogenspad."
+      },
+      "pl-oki-year-end": {
+        "title": "PL eindejaarscontrole vermogenswaardebelasting",
+        "description": "Bekijk Poolse jaarlijkse spaar- en beleggingsdrempels, projectie vermogenswaardebelasting, buitenlandse bronbelasting, afstemmingsverschillen en scheiding van PIT-38."
+      },
+      "contract-deadlines": {
+        "title": "Controle opzeg- & verlengingsdeadlines",
+        "description": "Bekijk aankomende opzegvensters, laatste opzegdagen, verlengingskosten en het effect ervan op je komende huishoudkasstroom."
+      },
+      "accountant-checklist": {
+        "title": "Volledigheidscheck facturen boekhouder",
+        "description": "Controleer liquiditeit van de zakelijke werkruimte, onbetaalde ZUS-/PIT-/VAT-reserves en openstaande onbevestigde facturen vóór handmatige overdracht aan de boekhouder."
+      },
+      "receipt-intake": {
+        "title": "Receipt intake & companion actions",
+        "description": "Inspect a staged receipt or invoice, match accounts, categories, and assets, and draft optional split, loan, or cost proposals."
+      },
+      "quick-ledger-entry": {
+        "title": "Quick ledger entry & edit",
+        "description": "Look up visible accounts, categories, and recent transactions, then prepare a draft proposal to add or update an entry."
+      },
+      "inbox-triage": {
+        "title": "Inbox notification triage",
+        "description": "Review pending private inbox events, match them with visible accounts and categories, and draft booking proposals for approval."
+      },
+      "wealth-valuation-checkup": {
+        "title": "Wealth valuation checkup",
+        "description": "Inspect FX, gold, portfolio, and asset valuations for staleness and draft free quote refreshes or manual valuation updates."
+      },
+      "household-split-helper": {
+        "title": "Household & shared split helper",
+        "description": "Inspect visible accounts, shared transactions, personal loans, and subscriptions to draft settlements, IOUs, or split subscriptions."
+      },
+      "workspace-setup-coach": {
+        "title": "Workspace setup coach",
+        "description": "Review enabled workspace modules and help workspace owners draft safe proposals to enable or disable optional domain modules."
+      }
+    },
+    "skillStarterPrompts": {
+      "subscription-audit": "Controleer alle terugkerende abonnementen per betaalkaart en licht overlappende of dure plannen uit.",
+      "monthly-review": "Geef mij een deterministisch maandoverzicht van uitgaven en budgetten voor de huidige maand.",
+      "lifestyle-creep": "Vergelijk mijn recente uitgavencategorieën en terugkerende lasten om sluipende uitgavenstijging te ontdekken.",
+      "big-purchase": "Modelleer een grote aankomende aankoop in de 6-maands kasstroomprognose en controleer of het saldo positief blijft.",
+      "debt-payoff": "Vergelijk lawine- versus sneeuwbal-aflossingsschema's over mijn actieve leningen met een extra maandelijkse aflossing.",
+      "pl-ike-ikze-year-end": "Controleer mijn resterende Poolse IKE-, IKZE-, OIPE-, PPE- en PPK-limieten voor dit jaar en vat het concept PIT-38 samen.",
+      "pl-mortgage-vs-edo": "Vergelijk rentebesparing van extra hypotheekaflossing met 10-jarige inflatiegekoppelde Poolse EDO-staatsobligaties na 19% Belka-belasting.",
+      "vehicle-tco": "Wat kost mijn voertuig werkelijk aan kasuitstroom, economische TCO en per kilometer in deze periode?",
+      "rental-performance": "Loont mijn verhuurpand nog zodra exploitatiekosten, financiering, capex, belastingen en waardeverandering gescheiden worden bekeken?",
+      "contribution-rebalance": "Hoe kan ik mijn volgende portefeuille-inleg het beste verdelen over mijn doelen met discrete stuks en kosten zonder te verkopen?",
+      "financial-independence": "Wanneer bereik ik financiële onafhankelijkheid met mijn huidige aannames en welke liquiditeitsbrug heb ik nodig?",
+      "pl-oki-year-end": "Geef een eindejaarsoverzicht voor Poolse vermogenswaardebelasting met drempels, belastingprojectie, buitenlandse bronbelasting en afstemmingsverschillen.",
+      "contract-deadlines": "Welke opzegvensters en laatste opzegdagen komen eraan en hoe beïnvloeden verlengingen mijn kasstroom?",
+      "accountant-checklist": "Zijn alle zakelijke facturen bevestigd voor mijn boekhouder en zijn mijn ZUS-, PIT- en VAT-reserves gedekt voor deze periode?",
+      "receipt-intake": "Review my latest staged receipt and prepare a matching expense, asset cost, or shared split proposal.",
+      "quick-ledger-entry": "Help me draft a new transaction or update an existing uncategorized entry in my ledger.",
+      "inbox-triage": "Review my pending inbox notifications and draft booking proposals with matching accounts and categories.",
+      "wealth-valuation-checkup": "Check which asset valuations or market quotes are stale and draft a free refresh or manual valuation update.",
+      "household-split-helper": "Review recent shared expenses and subscriptions, and draft a household settlement or personal loan split proposal.",
+      "workspace-setup-coach": "Review which workspace modules are enabled and suggest safe optional modules I might enable or turn off."
+    },
+    "composerTitle": "Vraag het de assistent",
+    "composerDescription": "Alle totalen worden deterministisch door Tresorium in subeenheden berekend. Transactieteksten worden als niet-vertrouwde data behandeld zodat prompt-injectie geen schrijfacties kan activeren.",
+    "promptLabel": "Je financiële vraag",
+    "promptPlaceholder": "bijv. Hoeveel geef ik maandelijks uit aan streamingabonnementen per kaart, en wat gebeurt er met mijn saldo over 6 maanden als ik volgende maand 2.000 PLN uitgeef?",
+    "submitButton": "Vraag stellen",
+    "submittingButton": "Deterministisch analyseren…",
+    "clearSkill": "Skill wissen",
+    "safetyNote": "Geen directe DB-schrijfacties · store=false · Plak nooit kaartnummer (PAN), CVV of pincode.",
+    "answerTitle": "Antwoord assistent",
+    "answerMeta": "{{provider}} · {{model}} · Weergave: {{view}}",
+    "answerUntrustedReminder": "Controleer aanbevelingen voordat je een voorgestelde wijziging goedkeurt.",
+    "toolCitationsTitle": "Uitgevoerde deterministische tools ({{count}})",
+    "toolCitationReadonly": "Alleen-lezen",
+    "toolCitationProposal": "Conceptvoorstel",
+    "toolCitationError": "Geblokkeerd / fout",
+    "proposalsCreatedBanner": "{{count}} openstaand(e) voorstel(len) hieronder opgesteld — beoordeel en keur expliciet goed met 1 klik.",
+    "proposalsTitle": "Openstaande voorstellen (1-klik goedkeuring)",
+    "proposalsDescription": "De assistent kan alleen tijdelijke conceptvoorstellen aanmaken (geldig <= 7 dagen). Niets verandert in je grootboek, regels, budgetten of doelen totdat je expliciet goedkeurt.",
+    "proposalsEmptyTitle": "Nog geen voorstellen",
+    "proposalsEmptyDescription": "Wanneer de assistent een nieuwe categorisatieregel, budgetlimiet of spaardoel aanbeveelt, verschijnt het concept hier voor jouw 1-klikbeoordeling.",
+    "viewerReadOnlyNote": "Je werkruimterol is Alleen-lezen. Alleen Eigenaren en Leden kunnen voorstellen goedkeuren of afwijzen.",
+    "proposalKinds": {
+      "propose_rule": "Regelvoorstel",
+      "propose_budget": "Budgetvoorstel",
+      "propose_goal": "Spaardoelvoorstel",
+      "propose_transaction": "Transaction proposal",
+      "propose_transaction_update": "Transaction update",
+      "propose_receipt_commit": "Receipt commit",
+      "propose_refresh_free_quotes": "Free quote refresh",
+      "propose_account": "Account proposal",
+      "propose_account_archive": "Archive / restore account",
+      "propose_category": "Category proposal",
+      "propose_tag": "Tag proposal",
+      "propose_subscription": "Subscription proposal",
+      "propose_subscription_update": "Subscription update",
+      "propose_contract": "Contract proposal",
+      "propose_contract_update": "Contract update",
+      "propose_project": "Project proposal",
+      "propose_personal_loan": "Personal loan / split proposal",
+      "propose_household_settlement": "Household settlement share",
+      "propose_inbox_book": "Inbox item booking",
+      "propose_manual_valuation": "Manual valuation",
+      "propose_crypto_holding": "Crypto holding proposal",
+      "propose_metal_holding": "Precious metal holding",
+      "propose_bond_lot": "Treasury bond lot",
+      "propose_portfolio_trade": "Portfolio trade",
+      "propose_property_asset": "Property / vehicle asset",
+      "propose_asset_cost": "Asset cost allocation",
+      "propose_business_cost": "Business cost allocation",
+      "propose_budget_update": "Budget update",
+      "propose_goal_update": "Goal update",
+      "propose_rule_update": "Rule update",
+      "propose_workspace_modules": "Workspace module change"
+    },
+    "proposalStatus": {
+      "pending": "Wacht op controle",
+      "approved": "Goedgekeurd",
+      "rejected": "Afgewezen",
+      "expired": "Verlopen",
+      "applying": "Applying…"
+    },
+    "proposalFields": {
+      "rationale": "Onderbouwing",
+      "scope": "Bereik",
+      "scopePrivate": "Privé",
+      "scopeShared": "Gedeeld",
+      "pattern": "Patroon",
+      "matchField": "Vergelijkingsveld",
+      "priority": "Prioriteit",
+      "categoryId": "Categorie-ID",
+      "limit": "Maandlimiet",
+      "month": "Startmaand",
+      "goalName": "Doelnaam",
+      "target": "Doelbedrag",
+      "targetDate": "Streefdatum",
+      "notes": "Notities",
+      "expiresAt": "Verloopt: {{time}}",
+      "appliedResource": "Toegepaste bron-ID: {{id}}",
+      "matchFieldValues": {
+        "payee": "Ontvanger",
+        "title": "Omschrijving",
+        "both": "Ontvanger & omschrijving"
+      }
+    },
+    "approveButton": "Goedkeuren & toepassen",
+    "approvingButton": "Toepassen…",
+    "rejectButton": "Afwijzen",
+    "rejectingButton": "Afwijzen…",
+    "refreshProposals": "Vernieuwen",
+    "mcpTitle": "Ingebouwde alleen-lezen MCP-server",
+    "mcpDescription": "Koppel externe AI-agenten (Claude Desktop, Cursor, OpenAI Agents) via Streamable HTTP met een Personal Access Token met beperkt bereik. Strikt alleen-lezen — nul wijzigings- of voorsteltools zijn blootgesteld.",
+    "mcpEndpointLabel": "Streamable HTTP-eindpunt",
+    "mcpCopyEndpoint": "URL kopiëren",
+    "mcpCopiedEndpoint": "Gekopieerd",
+    "mcpAuthRequirement": "Vereiste header: Authorization: Bearer <PAT> met machtiging read:finance (cookiesessies worden geweigerd; elke aanroep wordt gelogd).",
+    "mcpToolsHeading": "Alleen-lezen toolcatalogus (gefilterd op actieve werkruimtemodules & land, max. {{count}})",
+    "mcpCreatePatButton": "read:finance-tokens beheren bij Beveiliging",
+    "feedback": {
+      "approved": "Voorstel goedgekeurd en toegepast op je werkruimte.",
+      "rejected": "Voorstel afgewezen zonder wijzigingen aan je gegevens."
+    },
+    "errors": {
+      "cardSecretForbidden": "Kaartnummers (PAN), CVV/CVC en pincodes zijn strikt verboden.",
+      "moduleDisabled": "Schakel eerst de module AI-assistent in bij Werkruimte instellen.",
+      "consentRequired": "Schakel eerst opt-in-toestemming voor de AI-assistent in bij AI & toestemming.",
+      "localUnavailable": "Lokale AI-beheerdersengine is niet geconfigureerd op deze server.",
+      "proposalExpired": "Dit voorstel is verlopen en kan niet meer worden toegepast.",
+      "alreadyDecided": "Dit voorstel is al goedgekeurd of afgewezen.",
+      "forbidden": "Je werkruimterol staat deze actie niet toe.",
+      "queryFailed": "Kan assistentvraag niet voltooien. Controleer je AI-providerinstellingen en probeer het opnieuw.",
+      "decisionFailed": "Kan dit voorstel niet bijwerken. Vernieuw en probeer het opnieuw."
+    },
+    "openLocalTreso": "Lokale Treso openen (geen AI)",
+    "disabledSkillsHint": "Beschikbaar zodra AI is ingeschakeld ({{count}} vaardigheden)",
+    "mcpAdvancedTitle": "Voor gevorderden (MCP)",
+    "mcpExpandToggle": "MCP-details tonen",
+    "mcpCollapseToggle": "MCP-details verbergen",
+    "reviewInQueueBelow": "Hieronder bekijken",
+    "openSuggestionsQueue": "Document- & categorieconcepten",
+    "proposalsHistoryTitle": "Geschiedenis van voorstellen ({{count}})",
+    "proposalsHistoryShow": "Geschiedenis tonen",
+    "proposalsHistoryHide": "Geschiedenis verbergen",
+    "skillOperationalBadge": "Action"
+  },
+  "tresoChat": {
+    "modeBBadge": "AI-chat",
+    "modeBSubtitle": "Financieel analist · tijdelijke sessie in geheugen",
+    "tabChat": "AI-chat",
+    "tabGuide": "Gids",
+    "expandFullView": "Volledige assistentweergave openen",
+    "clearConversation": "Chat wissen",
+    "privacyShieldButton": "Wat wordt verzonden?",
+    "privacyShieldTitle": "Wat verlaat Tresorium nu?",
+    "privacyShieldRecipient": "Actieve ontvanger: {{host}}",
+    "privacyShieldScope": "Alleen je vraag, maximaal 6 recente beurten in geheugen en minimale exacte cijfers verlaten Tresorium. Kaartnummers en wachtwoorden worden geblokkeerd.",
+    "privacyShieldEphemeralNote": "Dit gesprek bestaat alleen in het geheugen — nooit opgeslagen in database of browser en direct gewist bij uitloggen, werkruimte-/weergavewissel, providerwissel of offline gaan.",
+    "privacyShieldDisableAi": "AI uitschakelen",
+    "privacyShieldDisablingAi": "Uitschakelen…",
+    "privacyShieldTechSummary": "Technische beveiligingsdetails",
+    "privacyShieldTechBody": "Verzoeken lopen via het gepinde HTTPS-transport van Tresorium (DNS/TLS-validatie, geen omleidingen, store=false). Tools blijven alleen-lezen.",
+    "contextScreenLabel": "Scherm: {{screen}}",
+    "topicsHeading": "Voorgestelde onderwerpen",
+    "topicsShowAll": "Alle onderwerpen ({{count}})",
+    "topicsShowLess": "Minder tonen",
+    "emptyGreetingTitle": "Vraag Treso naar je cijfers",
+    "emptyGreetingBody": "Kies hierboven een onderwerp of stel je vraag in gewone taal. Elk bedrag komt uit exacte berekeningen in de actieve weergave.",
+    "composerPlaceholder": "Vraag naar uitgaven, abonnementen, limieten of prognoses…",
+    "sendButton": "Versturen",
+    "citationsSummary": "Exacte tools geraadpleegd ({{count}})",
+    "inFlightError": "Treso werkt nog aan je vorige bericht. Wacht heel even.",
+    "offlineClearedNotice": "Verbinding verbroken — gesprek uit het geheugen gewist voor je privacy.",
+    "providerPills": {
+      "anthropic": "Claude · cloud",
+      "openai": "GPT · cloud",
+      "gemini": "Gemini · cloud",
+      "openai_compatible": "Eigen server · cloud",
+      "local_operator": "Ollama · lokaal"
+    },
+    "thinkingStages": {
+      "stage1": "Je transacties controleren…",
+      "stage2": "Budgetten en categorieën vergelijken…",
+      "stage3": "Overzicht voorbereiden…"
+    },
+    "receiptAttachedUserMessage": "Attached receipt: {{filename}}",
+    "receiptStagedAssistantMessage": "Receipt staged safely. Review the fields below and confirm how to save it.",
+    "receiptWithPromptPlaceholder": "Optional note for Treso about this receipt (or press Send to review)…",
+    "multiProposalHeading": "Voorgestelde wijzigingen ({{count}})",
+    "multiProposalReview": "Bekijken",
+    "multiProposalCollapse": "Inklappen",
+    "multiProposalMaskedItem": "Voorstel #{{index}} (bedrag verborgen)",
+    "multiProposalStatusPending": "Openstaand",
+    "multiProposalStatusApproved": "Goedgekeurd",
+    "multiProposalStatusRejected": "Afgewezen",
+    "multiProposalStatusExpired": "Verlopen",
+    "privacyShieldAttachmentsNote": "Bijgevoegde bonnen worden lokaal versleuteld opgeslagen; een afbeelding wordt alleen naar AI gestuurd als OCR-toestemming aanstaat en alleen-lokaal uitstaat.",
+    "privacyShieldRevokeDetail": "Alle AI uitschakelen trekt direct alle AI-toestemmingen in (chat, OCR, categorieën, PDF). Uw API-sleutel kunt u apart verwijderen in AI-instellingen.",
+    "privacyShieldMaskNote": "Bedragen verbergen beschermt uw scherm. Het verandert uw AI-toestemmingen niet.",
+    "partialProposalFailure": "{{saved}} voorstel(len) opgeslagen · {{failed}} konden niet worden voorbereid. Controleer ontbrekende gegevens of probeer het opnieuw.",
+    "allProposalsFailed": "Kon {{failed}} voorstel(len) niet voorbereiden — er zijn geen wijzigingen opgeslagen."
+  },
+  "tresoProposal": {
+    "affectedCount": "Komt overeen met {{count}} zichtbare transacties in dit bereik",
+    "approveAction": "Goedkeuren",
+    "editAction": "Bewerken",
+    "rejectAction": "Afwijzen",
+    "approvedTitle": "Goedgekeurd en toegepast — overzicht bijgewerkt",
+    "rejectedTitle": "Afgewezen zonder wijzigingen",
+    "editingHintBanner": "Vooraf ingevuld uit Treso's voorstel. Opslaan vervangt het openstaande voorstel.",
+    "categoryLabel": "Categorie"
+  },
+  "tresoAction": {
+    "deterministicImpactLabel": "Exact change preview",
+    "cautionBanner": "High-impact action — verify amounts, accounts, and scope carefully before confirming.",
+    "confirmAction": "Confirm",
+    "reviewInApp": "Open view",
+    "conflictBanner": "This record was modified elsewhere while you were reviewing it. Refresh to load the latest version before trying again.",
+    "cooldownBanner": "Free quotes were refreshed recently. Wait {{seconds}} seconds and try again.",
+    "diffField": "Field",
+    "diffBefore": "Before",
+    "diffAfter": "After",
+    "pickAccount": "Select account",
+    "transactionKindLabel": "Entry type",
+    "fromAccountLabel": "From account",
+    "toAccountLabel": "To account",
+    "counterAmountLabel": "Destination amount",
+    "refreshHint": "Refreshes free NBP/ECB exchange rates, NBP gold price, and local Polish retail bond valuations.",
+    "refreshSummary": "Updated {{fx}} FX rates and {{bonds}} bond series.",
+    "txKinds": {
+      "expense": "Expense",
+      "income": "Income",
+      "transfer": "Transfer"
+    },
+    "receipt": {
+      "thumbnailAlt": "Staged receipt preview",
+      "ocrBadgeActive": "OCR extracted",
+      "ocrBadgeLocal": "Local staging",
+      "ocrFallbackNotice": "Automatic reading was unavailable — enter the amount manually or link this file to an existing bank transaction.",
+      "commitModeLabel": "How to save this receipt",
+      "modes": {
+        "create_transaction": "Expense + Archive",
+        "link_existing": "Link to transaction",
+        "archive_only": "Archive only"
+      },
+      "linkTransactionLabel": "Matching transaction",
+      "linkTransactionPlaceholder": "Choose a transaction to link",
+      "noCandidatesHint": "No recent unlinked transactions found in this scope — create a new expense or archive only.",
+      "docTypeLabel": "Document type",
+      "docTypes": {
+        "receipt": "Receipt",
+        "invoice": "Invoice",
+        "bill": "Bill"
+      },
+      "warrantyMonthsLabel": "Warranty (months)",
+      "warrantyPlaceholder": "e.g. 24"
+    },
+    "validation": {
+      "accountRequired": "Select an account matching the chosen scope.",
+      "counterAccountRequired": "Select a different destination account in the same scope.",
+      "amountRequired": "Enter a valid positive amount.",
+      "counterAmountRequired": "Enter a valid positive destination amount.",
+      "dateRequired": "Select a valid date.",
+      "categoryRequired": "Select a category matching the chosen scope.",
+      "patternRequired": "Enter a matching pattern.",
+      "nameRequired": "Enter a name.",
+      "linkTransactionRequired": "Choose a transaction to link this receipt to.",
+      "warrantyInvalid": "Enter a warranty duration between 0 and 240 months.",
+      "moduleRequired": "Keep at least one module to enable or disable.",
+      "splitAmountInvalid": "Het abonnementsbedrag komt niet overeen met de ingestelde kostenverdeling."
+    },
+    "errors": {
+      "scopeMismatch": "Selected account or category does not match the chosen scope. Pick a matching item and confirm again."
+    },
+    "modifiedBadge": "Aangepast vóór goedkeuring",
+    "fieldModifiedTag": "bewerkt",
+    "invalidDraftSummary": "Corrigeer de gemarkeerde velden om de exacte impact opnieuw te berekenen en te bevestigen.",
+    "applyingBanner": "Bewerking wordt uitgevoerd. Vernieuw de status als de verbinding werd onderbroken.",
+    "applyingRefreshAction": "Status vernieuwen",
+    "fields": {
+      "name": "Name",
+      "kind": "Type",
+      "currency": "Currency",
+      "openingBalance": "Opening balance",
+      "color": "Color",
+      "cadence": "Cadence",
+      "nextDueOn": "Next due date",
+      "status": "Status",
+      "paymentMethod": "Payment method",
+      "noneSelected": "None",
+      "provider": "Provider",
+      "decision": "Decision",
+      "endsOn": "End date",
+      "renewalAmount": "Renewal amount",
+      "noticePeriod": "Notice period",
+      "noticeUnit": "Unit",
+      "autoRenew": "Auto-renew",
+      "budget": "Budget",
+      "party": "Person / counterparty",
+      "dueOn": "Due date",
+      "label": "Label",
+      "includeReceipt": "Include attached receipt",
+      "price": "Unit price",
+      "valuationDay": "Valuation date",
+      "quantityAtoms": "Quantity (base units)",
+      "costBasis": "Acquisition cost",
+      "form": "Form",
+      "units": "Units",
+      "weight": "Gross weight",
+      "weightUnit": "Weight unit",
+      "series": "Bond series",
+      "portfolio": "Portfolio",
+      "postCashMovement": "Post settlement cash movement",
+      "asset": "Asset",
+      "netAmount": "Net amount",
+      "vatAmount": "VAT amount",
+      "costCenter": "Cost center",
+      "period": "Period",
+      "rollover": "Carry over unused balance",
+      "fundingMode": "Funding mode",
+      "ruleEnabled": "Rule active",
+      "enableModules": "Modules to enable",
+      "disableModules": "Modules to disable",
+      "autoAddedParents": "Also enables required: {{modules}}",
+      "subscriptionSplitTitle": "Terugkerende kostenverdeling",
+      "dueOffsetBadge": "Vervaldag +{{days}} d",
+      "autoAccrueOn": "Automatisch boeken",
+      "autoAccrueOff": "Handmatig boeken",
+      "splitDisabled": "Verdeling uitgeschakeld",
+      "ownShareBadge": "Jouw aandeel: {{amount}}",
+      "shareToHousehold": "Ook publiceren in gedeelde huishoudverrekeningen",
+      "shareToHouseholdWarning": "Waarschuwing: bij bevestigen wordt deze privétransactie gepubliceerd in het gedeelde huishoudboek voor alle leden.",
+      "shareLabelPlaceholder": "Optioneel label voor gedeelde verrekening",
+      "forcePostNew": "Forceer boeking als nieuwe transactie (koppeling overslaan)",
+      "matchTransactionDisclosure": "Wordt gekoppeld aan een bestaande overeenkomende transactie in plaats van een nieuwe aan te maken.",
+      "unlinkTransaction": "Koppeling wissen"
+    },
+    "archiveActions": {
+      "archive": "Archive account",
+      "restore": "Restore account"
+    },
+    "accountKinds": {
+      "checking": "Checking",
+      "savings": "Savings",
+      "cash": "Cash",
+      "credit": "Credit card",
+      "payment": "Payment wallet",
+      "subaccount": "Sub-account"
+    },
+    "cadences": {
+      "weekly": "Weekly",
+      "monthly": "Monthly",
+      "quarterly": "Quarterly",
+      "yearly": "Yearly",
+      "custom": "Custom"
+    },
+    "subscriptionStatuses": {
+      "active": "Active",
+      "paused": "Paused",
+      "cancelled": "Cancelled"
+    },
+    "contractKinds": {
+      "life_insurance": "Life insurance",
+      "home_insurance": "Home insurance",
+      "auto_insurance": "Auto insurance",
+      "telecom": "Internet & telecom",
+      "utilities": "Utilities",
+      "lease": "Lease / rental",
+      "loyalty": "Membership",
+      "other": "Other"
+    },
+    "contractDecisions": {
+      "undecided": "Undecided",
+      "keep": "Keep",
+      "cancel": "Cancel",
+      "renewed": "Renewed"
+    },
+    "noticeUnits": {
+      "days": "Days",
+      "months": "Months",
+      "manual": "Manual date"
+    },
+    "projectStatuses": {
+      "planned": "Planned",
+      "active": "Active",
+      "completed": "Completed"
+    },
+    "loanKinds": {
+      "expense": "Shared expense",
+      "lent": "Lent",
+      "borrowed": "Borrowed"
+    },
+    "inboxActions": {
+      "book": "Book to ledger",
+      "dismiss": "Dismiss without booking"
+    },
+    "inboxDismissNote": "Marks the inbox notification dismissed with zero ledger entries.",
+    "metalForms": {
+      "coin": "Coin",
+      "bar": "Bar",
+      "other": "Other"
+    },
+    "propertyKinds": {
+      "real_estate": "Real estate",
+      "vehicle": "Vehicle"
+    },
+    "assetCostKinds": {
+      "fuel": "Fuel",
+      "charging": "EV charging",
+      "insurance": "Insurance",
+      "service": "Service",
+      "tires": "Tires",
+      "parking_tolls": "Parking & tolls",
+      "inspection": "Inspection",
+      "wash_other": "Wash & other",
+      "financing_fee": "Financing fee",
+      "utilities": "Utilities",
+      "admin_hoa": "HOA / admin",
+      "property_tax": "Property tax",
+      "maintenance": "Maintenance",
+      "renovation": "Renovation",
+      "capex": "Capital expenditure",
+      "other": "Other"
+    },
+    "goalFundingModes": {
+      "envelope": "Virtual envelope",
+      "dedicated_account": "Dedicated account"
+    },
+    "visibility": {
+      "private": "Privé",
+      "shared": "Gedeeld"
+    }
+  },
+  "tresoWorkbench": {
+    "tabWorkbench": "Actions",
+    "commandPlaceholder": "48.20 Coffee · +5000 salary · spending…",
+    "commandSubmit": "Run local command",
+    "attachReceipt": "Attach receipt or PDF",
+    "scopeToggleLabel": "Switch scope between Mine and Ours",
+    "noAiToggle": "Alleen lokaal (geen AI)",
+    "stagingReceiptStatus": "Encrypting and preparing receipt…",
+    "receiptsDisabledNotice": "The Receipts & invoices module is turned off for this workspace. Enable it in Workspace setup to attach and archive receipts.",
+    "quickActionsHeading": "Quick actions & instant reports",
+    "zeroLlmBadge": "Lokale modus (geen AI)",
+    "localDraftRationale": "Prepared locally in Mode A — review fields and confirm to save.",
+    "transferTemplate": "transfer 100 ",
+    "defaultGoalName": "Savings goal",
+    "quickActions": {
+      "new_expense": "+ Expense",
+      "new_income": "+ Income",
+      "new_transfer": "+ Transfer",
+      "attach_receipt": "Receipt / PDF",
+      "new_budget": "+ Budget",
+      "new_goal": "+ Goal",
+      "refresh_free_quotes": "Refresh free quotes",
+      "report_spending": "Spending",
+      "report_budgets": "Budgets",
+      "report_forecast": "Forecast"
+    },
+    "reports": {
+      "get_spending_breakdown": "Spending summary",
+      "get_budget_status": "Budget progress",
+      "run_cashflow_forecast": "Cashflow forecast",
+      "get_subscriptions_by_card": "Recurring subscriptions",
+      "get_data_health": "Data health",
+      "generic": "Instant report"
+    },
+    "reportLabels": {
+      "expenses": "Expenses",
+      "income": "Income",
+      "net": "Net",
+      "noBudgets": "No active budgets in this view yet.",
+      "closingBalance": "Projected closing",
+      "lowestBalance": "Lowest point",
+      "forecastNegativeWarning": "Projected balance dips below zero during this horizon.",
+      "readySummary": "Report calculated locally from your ledger.",
+      "uncategorizedCategory": "Zonder categorie"
+    },
+    "ambiguous": {
+      "defaultHint": "I could not match that phrase locally. Pick one of the quick actions below or connect optional AI for natural language.",
+      "accountNotFound": "No matching active account found in this currency and scope. Create an account or pick a quick action below.",
+      "transferAccountsNotFound": "Could not match two accounts in the same scope for this transfer. Try the transfer quick action below.",
+      "crossCurrencyTransfer": "Cross-currency transfers need the destination amount — open the transfer card below to fill both currencies.",
+      "categoryNotFound": "Could not match that category in this scope. Pick a quick action below.",
+      "ambiguousAccount": "Er komen meerdere rekeningen overeen binnen dit bereik. Geef een specifiekere naam op of kies handmatig.",
+      "ambiguousTransferAccounts": "Er komen meerdere rekeningparen overeen voor deze overboeking. Geef specifiekere namen op.",
+      "ambiguousCategory": "Er komen meerdere categorieën overeen binnen dit bereik. Geef een specifiekere naam op."
+    },
+    "errors": {
+      "fileTooLarge": "File exceeds the 20 MB limit. Choose a smaller image or PDF.",
+      "unsupportedFile": "Unsupported file format. Attach a JPEG, PNG, WebP image, or PDF document.",
+      "generic": "Could not complete this local action. Please check your input and try again."
+    },
+    "targetVisibilityToggle": "Nieuwe boekingen opslaan als: {{scope}} (klik om te wisselen)",
+    "targetVisibilityReadonly": "Nieuwe boekingen opslaan als: {{scope}}",
+    "localOnlyReceiptBadge": "Alleen lokaal (0 AI-OCR)",
+    "scopeMissing": {
+      "noAccountInScope": "Geen actieve rekening in het geselecteerde bereik ({{scope}}). Het bereik wordt niet automatisch gewijzigd.",
+      "noTransferAccountsInScope": "Je hebt minstens 2 actieve rekeningen in het bereik {{scope}} nodig voor een overboeking.",
+      "noCategoryInScope": "Geen actieve uitgavencategorie in het geselecteerde bereik ({{scope}}). Het bereik wordt niet automatisch gewijzigd.",
+      "switchScopeCta": "Wissel naar bereik: {{scope}}",
+      "openAccountsCta": "Rekening toevoegen",
+      "openRulesCta": "Categorie toevoegen"
+    },
+    "quickForm": {
+      "title_new_expense": "Nieuwe uitgave",
+      "title_new_income": "Nieuwe inkomst",
+      "title_new_transfer": "Nieuwe overboeking",
+      "title_new_budget": "Nieuw budget",
+      "title_new_goal": "Nieuw spaardoel",
+      "hint": "Vul een echt bedrag in — het voorstel wordt pas aangemaakt nadat je op \"Voorstel voorbereiden\" klikt.",
+      "amountLabel": "Bedrag ({{currency}})",
+      "amountPlaceholder": "bijv. 45,50",
+      "counterAmountLabel": "Doelbedrag ({{currency}})",
+      "limitLabel": "Maandlimiet ({{currency}})",
+      "targetLabel": "Doelbedrag ({{currency}})",
+      "accountLabel": "Rekening",
+      "fromAccountLabel": "Van rekening",
+      "toAccountLabel": "Naar rekening",
+      "categoryLabel": "Categorie",
+      "payeeLabel": "Ontvanger of notitie (optioneel)",
+      "payeePlaceholder": "bijv. Boodschappen, koffie, huur",
+      "goalNameLabel": "Naam van doel",
+      "goalNamePlaceholder": "bijv. Noodbuffer",
+      "dateLabel": "Datum",
+      "submitAction": "Voorstel voorbereiden",
+      "cancelAction": "Annuleren",
+      "privacyBlockedHint": "Toon dit formulier om een bedrag in te voeren tijdens Privacymodus."
+    },
+    "securityScreenHelpHint": "U bent op een beveiligingsscherm — de lokale gids heeft hier voorrang.",
+    "commandPlaceholderMasked": "Typ een opdracht (bijv. uitgave, budget, rapport)…",
+    "showQuickActions": "Acties tonen",
+    "hideQuickActions": "Acties verbergen",
+    "receiptsDisabledMemberNotice": "The Receipts & invoices module is turned off for this workspace. Ask a workspace owner to enable it in Workspace setup.",
+    "enableReceiptsQuickProposal": "Prepare proposal to enable Receipts",
+    "enableReceiptsProposalTitle": "Enable Receipts & invoices module",
+    "enableReceiptsProposalRationale": "Owner requested enabling the Receipts & invoices module to attach and archive receipts in Treso.",
+    "enableReceiptsProposalChatMessage": "I prepared a workspace module proposal below. Confirm it to enable Receipts & invoices."
+  },
+  "tresoPrivacy": {
+    "maskedNotice": "De privacymodus verbergt bedragen op dit scherm.",
+    "revealAction": "Bedragen tonen",
+    "hideAction": "Opnieuw verbergen",
+    "confirmBlockedHint": "Toon eerst de bedragen op deze kaart om te controleren en te bevestigen.",
+    "receiptThumbnailHidden": "Documentvoorbeeld verborgen in privacymodus",
+    "chatMaskedPlaceholder": "Bericht verborgen in privacymodus",
+    "chatRevealAction": "Chat tonen",
+    "chatHideAction": "Chat verbergen",
+    "attachmentHidden": "Bijlage verborgen",
+    "amountPlaceholderNeutral": "Voer bedrag in"
+  },
+  "tresoGuide": {
+    "stripHeading": "Gids voor dit scherm",
+    "openTopic": "Gids openen",
+    "collapseStrip": "Gidsbalk inklappen",
+    "expandStrip": "Toon gids voor dit scherm",
+    "focusedTopicBadge": "Geselecteerd onderwerp",
+    "howItWorksButton": "Hoe werkt dit?",
+    "interactiveBadge": "Stap-voor-stap gids",
+    "loopbackCallbackWarning": "Deze URL verwijst naar een lokale omgeving (localhost/127.0.0.1). Gebruik in productie de openbare HTTPS-URL van je Tresorium-instantie.",
+    "copyFailedManualHint": "Automatisch kopiëren is geblokkeerd — selecteer de tekst hierboven en kopieer handmatig (Ctrl/Cmd+C).",
+    "copyTemplateLabel": "Sjabloon om te kopiëren",
+    "copyButton": "Kopiëren",
+    "stepsHeadingCount": "{{count}} instelstappen",
+    "variantsHeading": "Kies variant",
+    "statusMeaningsHeading": "Betekenis van statussen",
+    "sectionActiveSignals": "Actieve tips nu",
+    "sectionForScreen": "Voor dit scherm",
+    "sectionInteractiveGuides": "Stap-voor-stap gidsen",
+    "sectionRelated": "Gerelateerd",
+    "sectionGeneral": "Algemeen",
+    "openInteractiveGuide": "Gids openen",
+    "hiddenTipsHeading": "Verborgen tips ({{count}})",
+    "restoreSingleTip": "Herstellen",
+    "restoreScreenTips": "Herstellen voor dit scherm",
+    "dragHandleLabel": "Treso-paneel uitvouwen of samenvouwen",
+    "moduleDisabledTitle": "Deze module is momenteel uitgeschakeld",
+    "moduleDisabledBody": "Een optionele module uitschakelen verbergt het scherm zonder gegevens te verwijderen. U kunt deze altijd weer inschakelen.",
+    "readOnlyFallbackNote": "Uw rol is Kijker (alleen-lezen). De gids toont veilige tips zonder schrijfacties."
+  }
+}

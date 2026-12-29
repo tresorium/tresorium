@@ -1,0 +1,232 @@
+{
+  "household": {
+    "title": "Hane ve çalışma alanları",
+    "subtitle": "Çalışma alanları arasında geçiş yapın, ortak bir hane kasası oluşturun, tek kullanımlık 48 saatlik bağlantılarla doğrulanmış üyeler davet edin ve anlık dönem geçersiz kılmayla rolleri yönetin.",
+    "errorTitle": "Hane çalışma alanları yüklenemedi",
+    "errorDescription": "Sunucu çalışma alanı üyeliklerinizi döndürmedi. Lütfen tekrar deneyin.",
+    "kinds": {
+      "personal": "Bireysel",
+      "household": "Hane",
+      "business": "İşletme"
+    },
+    "roles": {
+      "owner": "Sahip",
+      "member": "Üye",
+      "viewer": "Görüntüleyici"
+    },
+    "disabledNotice": {
+      "title": "Hane modülü kapalı",
+      "description": "Üye davet etmek veya rolleri yönetmek için Alan kurulumundan Hane modülünü etkinleştirin. Alan değiştirme, davet kabul etme, veri dışa aktarma ve gönüllü ayrılma her zaman kullanılabilir.",
+      "openSetup": "Alan kurulumunu aç"
+    },
+    "workspaces": {
+      "title": "Çalışma alanlarınız",
+      "description": "Geçiş yapmak bellekteki finansal görünümleri anında temizler ve yalnızca hedef çalışma alanı içinde yeniden yükler.",
+      "createButton": "Yeni hane",
+      "current": "Geçerli",
+      "switch": "Geç",
+      "switching": "Geçiliyor…",
+      "isolationHint": "Her çalışma alanı bağımsız PostgreSQL satır düzeyi yalıtımı uygular. Özel kayıtlar yalnızca sahibine bağlı kalır."
+    },
+    "createDialog": {
+      "title": "Hane çalışma alanı oluştur",
+      "description": "Bireysel çalışma alanları tek bir sahibe özel kalır. Ortak ve özel kapsamlarla işbirliği yapmak için ayrı bir hane çalışma alanı oluşturun.",
+      "nameLabel": "Hane adı",
+      "namePlaceholder": "örn. Aile Kasası",
+      "currencyLabel": "Temel para birimi",
+      "countryLabel": "Ülke",
+      "timezoneLabel": "Saat dilimi",
+      "nameRequired": "Bir hane adı girin (1–120 karakter).",
+      "submit": "Oluştur ve geç",
+      "submitting": "Oluşturuluyor…",
+      "createdToast": "\"{{name}}\" hane çalışma alanı oluşturuldu ve geçildi."
+    },
+    "accept": {
+      "title": "Daveti kabul et",
+      "description": "Doğrulanmış e-posta adresinize gönderilen hane davet bağlantısını veya belirtecini yapıştırın.",
+      "tokenLabel": "Davet bağlantısı veya belirteci",
+      "tokenPlaceholder": "Bağlantıyı veya trs_inv_… yapıştırın",
+      "submit": "Daveti kabul et",
+      "submitting": "Kabul ediliyor…",
+      "securityNote": "Davetler 48 saat sonra sona erer, yalnızca bir kez çalışır ve davet edilen alıcıyla eşleşen doğrulanmış bir e-posta gerektirir.",
+      "joinedToast": "{{workspace}} çalışma alanına {{role}} olarak katıldınız."
+    },
+    "members": {
+      "title": "Çalışma alanı üyeleri",
+      "description": "Rol güncellemeleri ve üye çıkarmalar oturumlar, PAT anahtarları ve arka plan işlerinde anında geçerli olur.",
+      "count": "{{count}} etkin",
+      "youBadge": "Siz",
+      "joinedOn": "Katılım: {{date}}",
+      "roleSelectAria": "{{member}} için rol değiştir",
+      "remove": "Çıkar",
+      "roleUpdatedToast": "Üye rolü güncellendi ve güvenlik dönemi artırıldı.",
+      "memberRemovedToast": "Üye çıkarıldı ve çalışma alanı erişimi iptal edildi.",
+      "privateDataGuarantee": "Bir üyeyi çıkarmak veya yetkisini düşürmek, onun özel kayıtlarını ya da özel şifreleme anahtarlarını asla silmez veya başka bir sahibe devretmez."
+    },
+    "invites": {
+      "title": "Davetler",
+      "description": "Yalnızca çalışma alanı sahipleri davet oluşturabilir. Veritabanında yalnızca SHA-256 özeti saklanır; kopyalanan bağlantıyı manuel paylaşın.",
+      "personalOnlyTitle": "Bireysel çalışma alanları üye davet edemez",
+      "personalOnlyDescription": "Eşinizi veya aile üyelerinizi ortak ve özel kapsamlarla davet etmek için bir hane çalışma alanı oluşturun ya da ona geçin.",
+      "emailLabel": "Alıcı e-postası",
+      "emailPlaceholder": "es@ornek.com",
+      "roleLabel": "Rol",
+      "createButton": "Davet bağlantısı oluştur",
+      "creating": "Oluşturuluyor…",
+      "generatedTitle": "{{email}} için tek kullanımlık davet bağlantısı hazır",
+      "shownOnceHint": "Bu bağlantıyı kopyalayıp manuel gönderin. Güvenlik nedeniyle tam bağlantı yalnızca bir kez gösterilir ve 48 saatte sona erer.",
+      "linkInputAria": "Oluşturulan davet bağlantısı",
+      "copyLink": "Bağlantıyı kopyala",
+      "copied": "Kopyalandı",
+      "expiresAt": "Bitiş: {{time}}",
+      "listTitle": "Davet geçmişi",
+      "empty": "Bu çalışma alanı için henüz davet oluşturulmadı.",
+      "revoke": "İptal et",
+      "statuses": {
+        "pending": "Bekliyor",
+        "accepted": "Kabul edildi",
+        "revoked": "İptal edildi",
+        "expired": "Süresi doldu"
+      },
+      "headerInviteCta": "Invite household member"
+    },
+    "removeDialog": {
+      "title": "Çalışma alanı üyesini çıkar",
+      "description": "{{member}} kullanıcısının bu çalışma alanına erişimi anında iptal edilsin mi? Etkin dönemi, çalışma alanı belirteçleri, bekleyen davetleri ve kuyruktaki işleri derhal durdurulur.",
+      "privacyNote": "Özel hesapları, özel işlemleri ve özel kapsam DEK anahtarı dokunulmadan ve diğer üyelere kapalı kalır.",
+      "confirm": "Üyeyi çıkar"
+    },
+    "leave": {
+      "button": "Çalışma alanından ayrıl"
+    },
+    "leaveDialog": {
+      "title": "Bu çalışma alanından ayrıl",
+      "description": "{{workspace}} alanından ayrılmadan önce tüm ortak kayıtların ve kendi özel kayıtlarınızın taşınabilir tam ZIP dışa aktarımını indirebilirsiniz.",
+      "exportTitle": "Önce verilerinizi dışa aktarın (önerilir)",
+      "exportDescription": "Üyeliğiniz iptal edilmeden önce UTF-8 CSV, kayıpsız JSON ve SHA-256 bildirim arşivinizi indirin.",
+      "exportButton": "Dışa aktarımı indir (.zip)",
+      "exporting": "Arşiv hazırlanıyor…",
+      "openExportPage": "Tam dışa aktarımı aç",
+      "exportSuccess": "{{filename}} ({{size}}) indirildi.",
+      "exportError": "Arşiv indirilemedi. Tekrar deneyebilir veya tam Dışa aktarma sayfasını açabilirsiniz.",
+      "soleOwnerWarning": "Bu çalışma alanının son etkin sahibisiniz. Ayrılmadan önce başka bir üyeyi Sahip yapın.",
+      "confirm": "Çalışma alanından ayrıl",
+      "leaving": "Ayrılıyor…",
+      "leftToast": "Çalışma alanından ayrıldınız ve varsayılan çalışma alanınıza döndünüz."
+    },
+    "errors": {
+      "personalWorkspaceForbidden": "Bireysel çalışma alanlarına ek üye davet edilemez. Bunun yerine bir hane çalışma alanı oluşturun.",
+      "moduleDisabled": "Üye davet etmeden veya rolleri değiştirmeden önce Alan kurulumundan Hane modülünü etkinleştirin.",
+      "forbidden": "Bu işlemi gerçekleştirme yetkiniz yok.",
+      "lastOwnerRequired": "Her çalışma alanında en az bir etkin sahip bulunmalıdır. Önce başka bir üyeyi sahip yapın.",
+      "alreadyMember": "Bu çalışma alanının zaten etkin bir üyesisiniz. Rol değişiklikleri bir sahip tarafından üyeler listesinden yapılmalıdır.",
+      "emailNotVerified": "Daveti kabul etmeden önce e-posta adresinizi doğrulayın.",
+      "emailMismatch": "Bu davet farklı bir e-posta adresi için oluşturuldu.",
+      "inviteExpired": "Bu davetin süresi doldu (48 saat geçerlilik).",
+      "inviteRevoked": "Bu davet iptal edildi.",
+      "inviteAlreadyUsed": "Bu davet zaten kabul edildi.",
+      "invalidInvite": "Geçersiz davet belirteci veya bağlantısı.",
+      "invalidEmail": "Geçerli bir alıcı e-posta adresi girin.",
+      "memberLimitReached": "Çalışma alanı üye sınırına ulaşıldı.",
+      "generic": "İşlem başarısız oldu. Ayrıntıları kontrol edip tekrar deneyin."
+    },
+    "privacy": {
+      "title": "How family privacy works",
+      "technicalDetails": "Technical security details",
+      "technicalBody": "Each workspace enforces independent PostgreSQL row-level security (RLS) with per-user private encryption keys (DEK) and immediate epoch invalidation on role changes."
+    },
+    "roleConfirmDialog": {
+      "title": "Confirm role change",
+      "description": "Change {{member}}'s role to {{role}}? Owners can manage invitations, shared settings, and member roles.",
+      "confirm": "Update role"
+    }
+  },
+  "settlements": {
+    "title": "Tek kalem hesaplaşmalar",
+    "subtitle": "Diğer işlemleri, özel hesap bakiyelerini veya özel kimlikleri açığa çıkarmadan tek bir özel harcamanın minimal özetini (etiket, tarih, tutar, yalıtılmış kimlik) hane üyeleriyle paylaşın. Bakiyelerde veya nakit akışında asla çift sayılmaz.",
+    "isolationBadge": "Ayrı görünüm · Bakiye etkisi yok",
+    "refresh": "Yenile",
+    "errorTitle": "Hesaplaşmalar yüklenemedi",
+    "errorDescription": "Sunucu ortak hesaplaşma özetlerini döndürmedi. Lütfen tekrar deneyin.",
+    "disabledNotice": {
+      "title": "Hane modülü kapalı",
+      "description": "Yeni kalem paylaşmak veya değişiklikleri yeniden yayımlamak için Alan kurulumundan Hane modülünü etkinleştirin. Önceden paylaşılan özetleri görüntüleme ve iptal etme her zaman kullanılabilir.",
+      "openSetup": "Alan kurulumunu aç"
+    },
+    "shareForm": {
+      "title": "Tek bir özel harcama paylaş",
+      "description": "Yayımlamadan önce 4 alanlı ortak özetini önizlemek için tek bir özel işlem seçin.",
+      "transactionLabel": "Özel işlem",
+      "transactionPlaceholder": "Bir özel harcama seçin…",
+      "noPrivateTransactions": "Paylaşılmamış uygun özel işlem yok",
+      "labelOverride": "Ortak etiket (isteğe bağlı)",
+      "labelPlaceholder": "Varsayılan olarak alıcı ve başlık kullanılır",
+      "receiptLabel": "Fiş kopyası ekle",
+      "receiptOffBadge": "Varsayılan kapalı",
+      "receiptUnavailableHint": "Fiş eki paylaşımı varsayılan olarak kapalıdır ve şifreli belge depolama (M2-12) ile açılır.",
+      "privacyGuarantee": "Kaynak eşlemesi yalnızca özel kapsamınızda kalır; diğer üyeler kardeş kalemleri veya hesap bakiyelerini asla görmez.",
+      "personalLoanShareHint": "Bireysel borçların veya ortak harcama alacaklarının onaylı kısımları da yerel takma adları veya özel hesaplaşma geçmişini açığa çıkarmadan Bireysel borçlar sayfasından seçilerek yayımlanabilir.",
+      "previewButton": "Özeti önizle",
+      "previewing": "Önizleme hazırlanıyor…",
+      "selectRequired": "Önce önizlemek için bir özel işlem seçin.",
+      "publishedToast": "Ortak hesaplaşma özeti yalıtılmış bir kimlikle yayımlandı."
+    },
+    "previewDialog": {
+      "title": "Minimal ortak özeti önizle",
+      "description": "Hane üyeleri özel hesabınızdan başka hiçbir şey değil, YALNIZCA aşağıdaki 4 alanı görür.",
+      "fieldLabel": "Etiket",
+      "fieldDay": "Tarih",
+      "fieldAmount": "Tutar",
+      "fieldId": "Özet kimliği",
+      "newIdAssigned": "Yayımlanırken yepyeni yalıtılmış bir UUID atanır",
+      "receiptOffNote": "Fiş eki kapalıdır (M2-12'ye kadar varsayılan kapalı).",
+      "noAutoSyncNote": "Orijinal özel işlemi düzenlemek bu özeti otomatik güncellemez; açıkça yeniden yayımlamanız gerekir.",
+      "downloadedCopyCaveat": "Bu özeti dilediğiniz zaman iptal edebilirsiniz ancak başka bir yere indirilmiş veya kaydedilmiş kopyalar geri alınamaz.",
+      "confirmPublish": "Özeti yayımla",
+      "publishing": "Yayımlanıyor…"
+    },
+    "republishDialog": {
+      "title": "Güncellenmiş ortak özeti önizle",
+      "description": "Güncellemeyi yayımlamadan önce hane üyelerinin göreceği tam 4 alanı inceleyin. Burada değiştirmediğiniz sürece özel sansürlü etiketler korunur.",
+      "labelInputLabel": "Ortak etiket",
+      "keepCurrentLabel": "Mevcut ortak etiketi koru",
+      "labelRequired": "Yeniden yayımlamadan önce bir ortak etiket girin (1–240 karakter).",
+      "customLabelPreservedNote": "Açıkça belirlenen özel etiketler gizli kalır ve siz değiştirmeyi seçmedikçe özel alıcı veya başlığınızla asla üzerine yazılmaz.",
+      "confirmRepublish": "Onayla ve yeniden yayımla"
+    },
+    "list": {
+      "title": "Ortak hesaplaşma özetleri",
+      "description": "Hesaplardan, bütçelerden ve nakit akışı raporlarından ayrı saklanan minimal hane hesaplaşma kalemleri.",
+      "count": "{{count}} paylaşılan",
+      "emptyTitle": "Henüz ortak hesaplaşma yok",
+      "emptyDescription": "Özel defterinizin geri kalanını açığa çıkarmadan ortak bir harcamayı bölüşmek için yukarıdan tek bir özel harcama paylaşın.",
+      "sharedByYou": "Sizin paylaştığınız",
+      "outdatedBadge": "Aslı düzenlendi",
+      "sourceVoidedBadge": "Aslı iptal edildi",
+      "snapshotId": "Kimlik {{id}}…",
+      "republish": "Yeniden yayımla",
+      "republishing": "Yeniden yayımlanıyor…",
+      "republishedToast": "Ortak özet özel işleminizden güncellendi.",
+      "revoke": "İptal et"
+    },
+    "revokeDialog": {
+      "title": "Ortak hesaplaşmayı iptal et",
+      "description": "\"{{label}}\" ortak özeti silinsin, paylaşım bağlantısı anında geçersiz kılınsın ve tüm ortak kopyaların temizlenmesi kuyruğa alınsın mı?",
+      "downloadedCopyCaveat": "İptalden sonra ortak kopya ve bağlantı hemen 404 döndürür. Alıcıların önceden indirip kaydettiği kopyalar geri alınamaz.",
+      "confirm": "Özeti iptal et",
+      "revoking": "İptal ediliyor…",
+      "revokedToast": "Ortak özet iptal edildi ve bağlantılar geçersiz kılındı."
+    },
+    "errors": {
+      "moduleDisabled": "Hesaplaşma paylaşmadan veya yeniden yayımlamadan önce Alan kurulumundan Hane modülünü etkinleştirin.",
+      "receiptNotAvailable": "Şifreli belge depolama (M2-12) etkinleştirilene kadar fiş eki paylaşımı kullanılamaz.",
+      "alreadyShared": "Bu özel işlem zaten paylaşılmış. Bunun yerine mevcut özeti yeniden yayımlayın veya iptal edin.",
+      "privateRequired": "Yalnızca özel işlemler hesaplaşma özeti olarak paylaşılabilir.",
+      "transactionVoided": "İptal edilmiş işlemler paylaşılamaz veya yeniden yayımlanamaz.",
+      "forbidden": "Bu özeti yalnızca paylaşan üye düzenleyebilir veya iptal edebilir.",
+      "notFound": "Bu ortak hesaplaşma özeti artık mevcut değil veya zaten iptal edilmiş.",
+      "generic": "Hesaplaşma işlemi başarısız oldu. Lütfen tekrar deneyin.",
+      "previewStale": "Bu önizleme oluşturulduktan sonra kaynak işlem değişti. Önizleme yenilendi — yayınlamadan önce güncellenen tutar, tarih ve etiketi kontrol edin."
+    }
+  }
+}

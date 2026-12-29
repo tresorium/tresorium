@@ -1,0 +1,39 @@
+{
+  "title": "Enable Banking (Open Banking / PSD2)",
+  "badge": "Gratis personligt läge · Skrivskyddat",
+  "summary": "Anslut dina europeiska bankkonton i personligt Restricted Mode — Tresorium läser enbart saldon och historik utan några betalningsbehörigheter.",
+  "steps": {
+    "open_panel": {
+      "title": "Logga in i Enable Banking Control Panel",
+      "body": "Skapa en kostnadsfri personlig app i Restricted Mode avsedd för att ansluta dina egna bankkonton."
+    },
+    "register_callback": {
+      "title": "Vitlista Redirect URL ovan och ladda ned RSA-nyckel",
+      "body": "Kopiera den fasta återanrops-URL:en ovan i guiden, lägg till den bland tillåtna omdirigeringsadresser i Enable Banking och generera samt ladda ned din privata RSA-nyckel (PEM)."
+    },
+    "save_credentials": {
+      "title": "Försegla Application ID och PEM-nyckel i valvet",
+      "body": "Klistra in båda värdena i Enable Banking-kortet i Tresorium, spara i det krypterade valvet och anslut dina banker i vyn Bankkopplingar."
+    }
+  },
+  "copyBoxes": {
+    "enable_banking_callback": {
+      "label": "Fast Redirect URL"
+    }
+  },
+  "externalLinks": {
+    "signup": "Öppna Enable Banking Control Panel"
+  },
+  "caveat": "PSD2-åtkomst är strikt skrivskyddad och kräver regelbunden förnyelse av banksamtycket (normalt var 90–180 dag). I produktion registrerar du din Tresorium-instans publika HTTPS-domän.",
+  "primaryCtaLabel": "Gå till Enable Banking-formuläret",
+  "keywords": [
+    "enable banking",
+    "psd2",
+    "open banking",
+    "bank",
+    "återanrop",
+    "redirect",
+    "rsa",
+    "pem"
+  ]
+}

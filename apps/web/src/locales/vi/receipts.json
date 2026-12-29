@@ -1,0 +1,320 @@
+{
+  "capture": {
+    "title": "Chụp ảnh & nạp tài liệu an toàn",
+    "subtitle": "Chụp ảnh biên lai hoặc tải lên JPEG, PNG, WebP hoặc PDF (tối đa 20 MiB). Ảnh được tự động xoay đúng chiều và mã hóa lại sang WebP với toàn bộ EXIF, GPS và siêu dữ liệu máy ảnh bị xóa sạch.",
+    "badgeExifStrip": "Đã xóa EXIF & GPS",
+    "badgeMaxSize": "Tối đa 20 MiB · 30 MP",
+    "disabledTitle": "Mô-đun Hóa đơn & biên lai đang tắt",
+    "disabledDescription": "Bật mô-đun Hóa đơn & biên lai trong Thiết lập không gian để chụp hoặc tải lên biên lai và hóa đơn.",
+    "enableModuleAction": "Mở thiết lập không gian",
+    "privacyWarning": {
+      "title": "Kiểm tra dữ liệu nhạy cảm trước khi tải lên (không tự động OCR hay AI)",
+      "body": "Khi không dùng OCR, Tresorium không thể đảm bảo phát hiện số thẻ (PAN), CVV/CVC hoặc văn bản nhạy cảm bên trong điểm ảnh hay PDF scan. Hãy bôi đen vùng nhạy cảm bên dưới hoặc hủy tệp trước khi tải lên.",
+      "noAutoAi": "AI không bao giờ tự động bật để quét hay kiểm tra tài liệu khi chưa có sự chấp thuận tự chọn rõ ràng của bạn."
+    },
+    "stage": {
+      "title": "Chụp hoặc chọn tệp",
+      "description": "JPEG, PNG, WebP một khung hình hoặc tệp PDF đính kèm không tin cậy. SVG, WebP/APNG động và phần mở rộng giả mạo đều bị chặn.",
+      "emptyTitle": "Chưa chọn tệp nào",
+      "emptyHint": "Dùng camera sau hoặc chọn tệp JPEG, PNG, WebP hay PDF tối đa 20 MiB. Vẽ ô đen che thông tin nhạy cảm trên ảnh trước khi tải lên.",
+      "ephemeralMemoryNote": "Bản xem trước chỉ tồn tại trong RAM tạm thời và bị xóa ngay khi hủy, tải lên, đóng trang, chuyển không gian, đăng xuất hoặc mất mạng."
+    },
+    "actions": {
+      "takePhoto": "Chụp ảnh",
+      "chooseFile": "Chọn tệp",
+      "discard": "Hủy tệp",
+      "verifyAndUpload": "Làm sạch & xác minh tệp",
+      "verifying": "Đang làm sạch…",
+      "verifyAndUploadPrivate": "Tải lên dạng Riêng tư",
+      "verifyAndUploadShared": "Tải lên dạng Dùng chung"
+    },
+    "redaction": {
+      "hint": "Kéo trên ảnh bên dưới để che vĩnh viễn số thẻ, địa chỉ hoặc thông tin cá nhân bằng ô đen trước khi tải lên.",
+      "canvasAria": "Khung vẽ che thông tin trước khi tải ảnh lên",
+      "countBadge": "{{count}} vùng che",
+      "undo": "Hoàn tác",
+      "clear": "Xóa hết"
+    },
+    "pdf": {
+      "untrustedNotice": "Tệp đính kèm không tin cậy chỉ để tải xuống: Tresorium không bao giờ hiển thị PDF trực tiếp, không thực thi tập lệnh PDF và không phân tích PDF làm sao kê ngân hàng. Hãy hủy tệp nếu có số thẻ nhạy cảm."
+    },
+    "metadata": {
+      "title": "Chi tiết tài liệu",
+      "description": "Chọn loại tài liệu và siêu dữ liệu hóa đơn tùy chọn. Thông tin bí mật thẻ bị chặn nghiêm ngặt.",
+      "docTypeLabel": "Loại tài liệu",
+      "scopeLabel": "Phạm vi",
+      "notesLabel": "Ghi chú (tùy chọn)",
+      "notesPlaceholder": "Mô tả ngắn (không bao giờ nhập đủ số thẻ hay CVV)"
+    },
+    "docTypes": {
+      "receipt": "Biên lai (hộ gia đình)",
+      "invoice": "Hóa đơn (B2B / VAT)",
+      "bill": "Hóa đơn tiện ích"
+    },
+    "scopes": {
+      "shared": "Chung (hộ gia đình)",
+      "private": "Riêng tư (của tôi)",
+      "privateHint": "Chỉ hiển thị với bạn",
+      "sharedHint": "Hiển thị với thành viên gia đình"
+    },
+    "b2b": {
+      "heading": "Trường B2B / VAT tùy chọn",
+      "hint": "Lưu ở các cột có thể rỗng; để trống cho biên lai hộ gia đình.",
+      "taxIdLabel": "Mã số thuế đối tác (NIP / VAT)",
+      "taxIdPlaceholder": "VD: PL5261040828",
+      "netLabel": "Giá trước thuế ({{currency}})",
+      "vatLabel": "Tiền VAT ({{currency}})",
+      "vatRateLabel": "Thuế suất VAT (%)"
+    },
+    "result": {
+      "title": "Đã làm sạch và xác minh tài liệu",
+      "mime": "MIME đầu ra",
+      "size": "Kích thước sau làm sạch",
+      "dimensions": "Kích thước đã xoay",
+      "exif": "Siêu dữ liệu",
+      "exifStrippedYes": "Đã xóa EXIF / GPS / ICC",
+      "pdfUntrusted": "PDF không tin cậy (chỉ tải xuống)",
+      "sha256": "SHA-256",
+      "memoryCleared": "Bản xem trước gốc và bộ đệm tệp đã bị xóa khỏi bộ nhớ trình duyệt.",
+      "openDetails": "Mở chi tiết biên lai"
+    },
+    "errors": {
+      "noFile": "Hãy chọn hoặc chụp tệp trước.",
+      "empty": "Tệp đã chọn bị trống.",
+      "tooLarge": "Tệp vượt quá giới hạn tối đa 20 MiB.",
+      "unsupportedType": "Loại tệp không được hỗ trợ. Chỉ cho phép JPEG, PNG, WebP một khung hình và PDF (SVG và GIF bị chặn).",
+      "spoofedType": "Phần mở rộng hoặc loại MIME không khớp với chữ ký nhị phân thực tế của tệp.",
+      "animatedNotAllowed": "Không cho phép ảnh PNG động (APNG) và WebP động. Hãy tải lên ảnh một khung hình.",
+      "pixelLimitExceeded": "Ảnh vượt quá giới hạn an toàn 30 megapixel (30 MP).",
+      "decodeTimeout": "Quá thời gian giải mã ảnh an toàn.",
+      "decodeFailed": "Không thể giải mã ảnh một cách an toàn; tệp có thể bị hỏng.",
+      "invalidPdf": "Tệp PDF có vẻ sai định dạng hoặc bị cắt cụt.",
+      "cardSecretForbidden": "Nghiêm cấm số thẻ đầy đủ (PAN), CVV/CVC và mã PIN trong tên tệp, mã số thuế và ghi chú.",
+      "invalidB2bAmount": "Nhập số tiền hợp lệ khớp độ chính xác của tiền tệ.",
+      "invalidVatRate": "Nhập thuế suất VAT hợp lệ từ 0 đến 100% (tối đa 2 chữ số thập phân).",
+      "moduleDisabled": "Hãy bật mô-đun Hóa đơn & biên lai trong Thiết lập không gian trước.",
+      "forbidden": "Vai trò hoặc token của bạn không có quyền tải lên biên lai (cần quyền write:receipts).",
+      "generic": "Xác minh tài liệu thất bại. Vui lòng thử lại."
+    },
+    "privacyShortNote": "Xử lý cục bộ trên máy chủ của bạn; siêu dữ liệu EXIF/GPS được xóa trước khi lưu."
+  },
+  "receipt": {
+    "untitled": "Tài liệu chưa đặt tên",
+    "subtitle": "Khớp biên lai hoặc hóa đơn này với giao dịch đã ghi sổ, chỉnh phân bổ liên kết N:M và tách dòng mặt hàng theo danh mục mà không trừ tiền lại vào số dư tài khoản.",
+    "backToCapture": "Quay lại chụp ảnh",
+    "readOnlyBadge": "Chỉ đọc",
+    "moduleDisabledReadonly": "Mô-đun Hóa đơn & biên lai hiện đang tắt. Bạn vẫn có thể xem và tải xuống tài liệu hiện có, nhưng thao tác chỉnh sửa đang bị khóa.",
+    "errorTitle": "Không thể tải tài liệu",
+    "errorDescription": "Tài liệu này có thể đã bị xóa hoặc thuộc phạm vi bạn không có quyền truy cập.",
+    "actions": {
+      "download": "Tải tệp đã xác minh",
+      "downloading": "Đang xác minh & tải…",
+      "saveMetadata": "Lưu siêu dữ liệu",
+      "runAiOcr": "Tạo bản nháp AI OCR",
+      "runningAiOcr": "Đang tạo bản nháp AI…",
+      "viewSuggestions": "Gợi ý AI",
+      "openAiSettings": "Mở AI & chấp thuận"
+    },
+    "metadata": {
+      "title": "Siêu dữ liệu & bảo hành",
+      "description": "Chỉnh cửa hàng, ngày, tổng tiền, bảo hành và ghi chú. Chỉ mục tìm kiếm toàn văn cập nhật ngay khi lưu.",
+      "vendorLabel": "Cửa hàng / Nhà cung cấp",
+      "vendorPlaceholder": "VD: Siêu thị, Cửa hàng điện máy",
+      "dateLabel": "Ngày tài liệu",
+      "totalLabel": "Tổng tiền tài liệu",
+      "currencyLabel": "Tiền tệ",
+      "warrantyHeading": "Ngày bảo hành & bảo đảm luật định",
+      "warrantyUntilLabel": "Bảo hành nhà sản xuất đến",
+      "statutoryWarrantyLabel": "Bảo hành luật định đến"
+    },
+    "matching": {
+      "title": "Khớp & liên kết giao dịch",
+      "description": "Ứng viên khớp chính xác số tiền và tiền tệ, xếp hạng theo khoảng cách ngày. Không có gì được liên kết cho đến khi bạn xác nhận rõ ràng.",
+      "suggestionsHeading": "Ứng viên khớp đã xếp hạng",
+      "noAutoLinkBadge": "Không tự động liên kết",
+      "noCandidates": "Không tìm thấy giao dịch đã ghi sổ khớp trong phạm vi ±7 ngày với số tiền và tiền tệ này.",
+      "unnamedTx": "Giao dịch chưa đặt tên",
+      "sameDay": "Đúng ngày",
+      "dayDistance": "±{{days}} ngày",
+      "remainingHint": "Chưa phân bổ: {{amount}}",
+      "confirmLink": "Xác nhận liên kết",
+      "linkedBadge": "Đã liên kết",
+      "createNewTx": "Giao dịch mới"
+    },
+    "createTx": {
+      "title": "Tạo & liên kết giao dịch chi mới",
+      "expenseAmountLabel": "Số tiền chi",
+      "submit": "Ghi sổ & liên kết giao dịch"
+    },
+    "links": {
+      "heading": "Giao dịch đã liên kết (phân bổ N:M)",
+      "allocatedTotal": "Đã phân bổ: {{amount}}",
+      "empty": "Chưa liên kết giao dịch nào. Xác nhận một gợi ý đã xếp hạng, chọn giao dịch hiện có hoặc tạo giao dịch mới.",
+      "allocatedLabel": "Số tiền phân bổ",
+      "remove": "Gỡ liên kết",
+      "addExistingLabel": "Chọn giao dịch cùng phạm vi",
+      "addExistingPlaceholder": "Chọn giao dịch để liên kết…",
+      "addButton": "Thêm liên kết",
+      "saveAtomic": "Lưu liên kết nguyên tử",
+      "noRedebitNote": "Sửa hoặc thay thế liên kết chạy trong một giao dịch cơ sở dữ liệu nguyên tử và không bao giờ thay đổi số dư tài khoản."
+    },
+    "items": {
+      "title": "Dòng mặt hàng biên lai & tách thủ công",
+      "description": "Nhập từng mặt hàng, giảm giá và danh mục thủ công. Tổng ròng được kiểm tra nghiêm ngặt trước khi áp dụng phân tách vào giao dịch liên kết.",
+      "netSumBadge": "Tổng ròng mặt hàng: {{amount}}",
+      "balancedBadge": "Khớp chính xác",
+      "mismatchBadge": "Lệch: {{delta}}",
+      "empty": "Chưa có dòng mặt hàng nào. Thêm mặt hàng bên dưới để theo dõi chi tiết mua sắm, giảm giá và tách danh mục.",
+      "colLabel": "Tên mặt hàng",
+      "labelPlaceholder": "VD: Bánh mì nguyên cám",
+      "colQty": "SL",
+      "colGross": "Giá gốc",
+      "colDiscount": "Giảm giá",
+      "notesPlaceholder": "Ghi chú mặt hàng tùy chọn",
+      "removeRow": "Xóa dòng mặt hàng",
+      "addRow": "Thêm dòng mặt hàng",
+      "saveItems": "Lưu mặt hàng",
+      "applySplits": "Áp dụng mặt hàng vào tách giao dịch",
+      "splitInvariantNote": "Áp dụng mặt hàng biên lai sẽ cập nhật phân tách danh mục giao dịch qua M1-11 split() mà không trừ lại hay đổi số dư tài khoản.",
+      "moreFields": "Giảm giá / tài sản / ghi chú",
+      "hideMoreFields": "Ẩn trường bổ sung"
+    },
+    "toasts": {
+      "metadataSaved": "Đã lưu siêu dữ liệu tài liệu và chỉ mục tìm kiếm.",
+      "linksSaved": "Đã cập nhật liên kết giao dịch nguyên tử.",
+      "transactionCreated": "Đã ghi sổ và liên kết giao dịch mới.",
+      "itemsSaved": "Đã lưu các dòng mặt hàng biên lai.",
+      "splitsApplied": "Đã áp dụng {{count}} dòng tách vào giao dịch liên kết.",
+      "aiDraftCreated": "Đã tạo bản nháp AI OCR — hãy rà soát và phê duyệt trong Gợi ý AI trước khi lưu bất kỳ thay đổi nào."
+    },
+    "errors": {
+      "itemsSumMismatch": "Tổng mặt hàng biên lai không khớp tổng tài liệu hoặc giao dịch liên kết (422).",
+      "itemsEmpty": "Thêm ít nhất một dòng mặt hàng trước khi áp dụng phân tách.",
+      "notLinked": "Liên kết tài liệu này với một giao dịch đã ghi sổ trước khi áp dụng phân tách.",
+      "multipleLinks": "Tài liệu đang liên kết với nhiều giao dịch; hãy dùng liên kết đầy đủ 1:1 trước khi áp dụng tách mặt hàng biên lai.",
+      "categoryRequired": "Gán danh mục cho mọi dòng mặt hàng biên lai trước khi áp dụng phân tách.",
+      "exceedsTransaction": "Các liên kết phân bổ sẽ vượt quá tổng số tiền của giao dịch.",
+      "exceedsDocument": "Các liên kết phân bổ sẽ vượt quá tổng số tiền của tài liệu.",
+      "scopeMismatch": "Tài liệu, tài khoản, danh mục và giao dịch phải thuộc chính xác cùng một phạm vi.",
+      "currencyMismatch": "Tiền tệ tài liệu phải khớp tiền tệ của giao dịch hoặc tài khoản liên kết.",
+      "transferForbidden": "Không thể liên kết giao dịch chuyển khoản nội bộ với biên lai hoặc hóa đơn.",
+      "cardSecretForbidden": "Nghiêm cấm số thẻ đầy đủ (PAN), CVV/CVC và mã PIN.",
+      "moduleDisabled": "Bật mô-đun Hóa đơn & biên lai trong Thiết lập không gian để thực hiện thay đổi.",
+      "accountRequired": "Chọn một tài khoản đang hoạt động trong phạm vi của tài liệu này.",
+      "itemLabelRequired": "Mỗi dòng mặt hàng biên lai phải có tên không để trống.",
+      "invalidAmount": "Nhập số tiền thập phân hợp lệ khớp độ chính xác của tiền tệ.",
+      "downloadFailed": "Không thể xác minh và tải xuống tài liệu được mã hóa.",
+      "forbidden": "Vai trò không gian của bạn không cho phép chỉnh sửa biên lai.",
+      "aiConsentRequired": "AI OCR biên lai đang tắt. Hãy bật chấp thuận OCR biên lai và nhà cung cấp trong cài đặt AI & chấp thuận trước.",
+      "aiLocalUnavailable": "Động cơ AI cục bộ không khả dụng hoặc không tương thích với chuẩn Responses OCR nghiêm ngặt.",
+      "aiExtractionInvalid": "Phản hồi AI không vượt qua kiểm tra lược đồ hoặc an toàn nghiêm ngặt. Không có thay đổi nào được lưu.",
+      "itemInBasketError": "Mặt hàng biên lai này đang dùng trong giỏ lạm phát cá nhân của bạn. Hãy gỡ nó khỏi giỏ trước khi xóa dòng.",
+      "resourceInUse": "Mặt hàng biên lai này đang được sử dụng và không thể xóa.",
+      "generic": "Thao tác thất bại. Vui lòng kiểm tra dữ liệu nhập và thử lại."
+    },
+    "unsavedBadge": "Thay đổi chưa lưu",
+    "backToArchive": "Quay lại Kho lưu trữ",
+    "tabs": {
+      "summary": "Tổng quan & liên kết",
+      "items": "Mục hàng ({{count}})",
+      "metadata": "Siêu dữ liệu & bảo hành"
+    },
+    "summaryKpi": {
+      "total": "Tổng chứng từ",
+      "date": "Ngày phát hành",
+      "links": "Giao dịch liên kết",
+      "items": "Số dòng",
+      "unset": "Chưa đặt",
+      "itemsSum": "Tổng mục hàng:"
+    },
+    "dirtyNavDialog": {
+      "title": "Hủy các thay đổi chưa lưu?",
+      "description": "Bạn có thay đổi chưa lưu trong chứng từ này. Nếu rời đi ngay bây giờ, các chỉnh sửa chưa lưu sẽ bị mất.",
+      "stay": "Ở lại trang",
+      "discard": "Hủy và rời đi"
+    }
+  },
+  "archive": {
+    "title": "Kho lưu trữ tài liệu & bảo hành",
+    "subtitle": "Tìm kiếm toàn văn trên nhà cung cấp, mặt hàng biên lai, ghi chú và mã số thuế hiển thị. Tài liệu và số lượng riêng tư không bao giờ lộ sang thành viên khác.",
+    "readOnlyBadge": "Chỉ đọc",
+    "moduleDisabledReadonly": "Mô-đun Hóa đơn & biên lai hiện đang tắt. Bạn vẫn có thể tìm, xem và tải xuống tài liệu hiện có, nhưng thao tác cảnh báo bị khóa.",
+    "enableModuleAction": "Mở thiết lập không gian",
+    "errorTitle": "Không thể tải kho lưu trữ tài liệu",
+    "errorDescription": "Máy chủ không trả về kết quả lưu trữ. Hãy thử lại.",
+    "actions": {
+      "captureNew": "Chụp hoặc tải lên",
+      "openDocument": "Mở chi tiết",
+      "download": "Tải xuống"
+    },
+    "alerts": {
+      "title": "Nhắc nhở bảo hành & bảo đảm luật định",
+      "description": "Nhắc tự động trước 30 ngày và 7 ngày cho hạn bảo hành nhà sản xuất và bảo hành luật định. Mỗi liên kết mở đúng tài liệu được cấp quyền.",
+      "checkNow": "Kiểm tra cảnh báo bảo hành",
+      "showAcknowledged": "Hiện đã xác nhận",
+      "hideAcknowledged": "Ẩn đã xác nhận",
+      "loading": "Đang tải cảnh báo bảo hành…",
+      "empty": "Không có nhắc nhở bảo hành 30 ngày hoặc 7 ngày nào đang hoạt động trong chế độ xem này.",
+      "windowBadge": "Khung {{days}} ngày",
+      "acknowledgedBadge": "Đã xác nhận",
+      "acknowledge": "Xác nhận",
+      "acknowledgedToast": "Đã xác nhận nhắc nhở bảo hành.",
+      "evaluatedToast": "Đã làm mới nhắc nhở bảo hành ({{count}} mới).",
+      "compactEmptyTitle": "Không có cảnh báo bảo hành sắp tới",
+      "expandToggle": "Hiện chi tiết",
+      "collapseToggle": "Ẩn"
+    },
+    "warranty": {
+      "kind": {
+        "warranty": "Bảo hành",
+        "statutory": "Bảo hành luật định"
+      },
+      "today": "Hết hạn hôm nay",
+      "inDays": "Còn {{count}} ngày",
+      "expiredDaysAgo": "Hết hạn {{count}} ngày trước",
+      "warrantyDateBadge": "Bảo hành {{date}} ({{remaining}})",
+      "statutoryDateBadge": "Luật định {{date}} ({{remaining}})"
+    },
+    "search": {
+      "title": "Tìm kiếm kho lưu trữ",
+      "description": "Tìm tên cửa hàng, dòng mặt hàng biên lai thủ công, ghi chú, tên tệp và mã số thuế nghiêm ngặt trong phạm vi xem hiện hành.",
+      "label": "Tìm tài liệu",
+      "placeholder": "Tìm cửa hàng, mặt hàng, ghi chú hoặc mã số thuế…",
+      "submit": "Tìm kiếm",
+      "clear": "Xóa"
+    },
+    "filters": {
+      "docTypeLabel": "Loại tài liệu",
+      "docTypeAll": "Tất cả loại",
+      "warrantyLabel": "Trạng thái bảo hành",
+      "warrantyAll": "Mọi trạng thái bảo hành",
+      "warrantyActive": "Còn hạn ({{count}})",
+      "warrantyExpiring30": "Hết hạn trong 30 ngày ({{count}})",
+      "warrantyExpiring7": "Hết hạn trong 7 ngày ({{count}})",
+      "warrantyExpired": "Đã hết hạn ({{count}})",
+      "fromLabel": "Ngày tài liệu từ",
+      "toLabel": "Ngày tài liệu đến",
+      "reset": "Đặt lại bộ lọc"
+    },
+    "results": {
+      "heading": "Tài liệu ({{count}})",
+      "queryActive": "Khớp \"{{query}}\"",
+      "emptyTitle": "Chưa có tài liệu nào trong chế độ xem này",
+      "emptyDescription": "Chụp hoặc tải lên biên lai, hóa đơn hoặc phiếu thu để bắt đầu xây dựng kho mã hóa có thể tìm kiếm.",
+      "noMatchTitle": "Không có tài liệu khớp",
+      "noMatchDescription": "Điều chỉnh từ khóa tìm kiếm, loại tài liệu, bộ lọc bảo hành hoặc khoảng ngày.",
+      "dateLabel": "Ngày: {{date}}",
+      "taxIdLabel": "Mã số thuế: {{taxId}}",
+      "itemsCount": "{{count}} dòng mặt hàng",
+      "activeAlertsBadge": "{{count}} cảnh báo",
+      "limitNotice": "Đang hiển thị {{shown}} tài liệu đầu tiên trong tổng số {{total}}. Thu hẹp bộ lọc để xem thêm."
+    },
+    "errors": {
+      "invalidDateRange": "Ngày kết thúc phải lớn hơn hoặc bằng ngày bắt đầu.",
+      "moduleDisabled": "Bật Hóa đơn & biên lai trong Thiết lập không gian để cập nhật cảnh báo bảo hành.",
+      "forbidden": "Vai trò không gian của bạn không cho phép cập nhật cảnh báo bảo hành.",
+      "downloadFailed": "Không thể xác minh và tải xuống tài liệu được mã hóa.",
+      "generic": "Thao tác kho lưu trữ thất bại. Vui lòng thử lại."
+    }
+  }
+}

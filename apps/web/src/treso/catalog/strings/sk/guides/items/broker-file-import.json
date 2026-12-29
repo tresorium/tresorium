@@ -1,0 +1,54 @@
+{
+  "title": "Import histórie od brokera (pravidlo iba súborov)",
+  "badge": "Len súbory CSV/XLSX · Bez API kľúčov brokera",
+  "summary": "Importujte obchody s cennými papiermi, dividendy a peňažné pohyby z výpisov brokera bez toho, aby ste niekedy zdieľali heslá alebo API kľúče maklérskeho účtu.",
+  "steps": {
+    "choose_portfolio": {
+      "title": "Vyberte cieľové portfólio a rozsah",
+      "body": "Pred nahratím vyberte presné investičné portfólio, aby sa bežné zdaniteľné maklérske účty nikdy nemiešali s dôchodkovými obalmi."
+    },
+    "upload_file": {
+      "title": "Exportujte výpis u brokera a nahrajte ho",
+      "body": "Stiahnite si históriu obchodov vo formáte CSV alebo XLSX priamo z portálu vášho brokera (napr. IBKR, XTB, Trading 212) a vložte súbor do Tresorium."
+    },
+    "resolve_instruments": {
+      "title": "Overte spárované inštrumenty (ISIN, ticker, MIC)",
+      "body": "Potvrďte kód burzy MIC a menu obchodovania každého cenného papiera, aby sa ocenenia a daňové dávky počítali presne."
+    },
+    "check_cash_fees": {
+      "title": "Skontrolujte poplatky, dividendy a zrazenú daň",
+      "body": "Pred uložením overte, že poplatky, prepočty FX a zrážková daň z dividend (WHT) zodpovedajú výpisu."
+    },
+    "verify_lots": {
+      "title": "Potvrďte import a skontrolujte otvorené pozície",
+      "body": "Porovnajte výsledný počet kusov na karte Pozície s výpisom od brokera — prekrývajúce sa importy bezpečne preskočia duplicity."
+    }
+  },
+  "copyBoxes": {
+    "broker_checklist": {
+      "label": "Kontrolný zoznam importu od brokera",
+      "content": "1. Vybrané správne portfólio (bežné zdaniteľné vs. dôchodkové)\n2. Výpis exportovaný ako CSV/XLSX priamo od brokera\n3. Overené ISIN, MIC a mena obchodovania\n4. Výsledný počet kusov sedí s výpisom brokera"
+    }
+  },
+  "conditionalWarnings": {
+    "file_only_policy": {
+      "title": "Zámerná politika iba súborov (žiadne API kľúče brokera)",
+      "body": "Tresorium zámerne NIKDY nežiada maklérske API kľúče, tajomstvá Flex ani prihlasovacie údaje na obchodovanie. Import výhradne zo súborov eliminuje riziko úniku prístupových údajov."
+    }
+  },
+  "caveat": "Importy zo súborov sú bezpečne opakovateľné — nikdy nikomu neodovzdávajte heslá k maklérskemu účtu ani obchodné API tokeny.",
+  "primaryCtaLabel": "Prejsť na import súboru od brokera",
+  "keywords": [
+    "broker",
+    "import",
+    "súbor",
+    "csv",
+    "xlsx",
+    "ibkr",
+    "xtb",
+    "trading212",
+    "isin",
+    "mic",
+    "portfólio"
+  ]
+}

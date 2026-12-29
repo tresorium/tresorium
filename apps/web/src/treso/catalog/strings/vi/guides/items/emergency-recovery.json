@@ -1,0 +1,58 @@
+{
+  "title": "Kho dự phòng khẩn cấp & khôi phục ngoại tuyến bằng age",
+  "badge": "Mã hóa .zip.age ngoại tuyến · Không lưu mật khẩu",
+  "summary": "Chuẩn bị bản đồ hướng dẫn quan trọng đã mã hóa dành cho người thân bằng mã hóa khóa công khai age — có thể giải mã hoàn toàn ngoại tuyến mà không cần máy chủ Tresorium.",
+  "steps": {
+    "add_instructions": {
+      "title": "Ghi lại tài khoản, đầu mối liên hệ và vị trí giấy tờ (không ghi mật khẩu!)",
+      "body": "Liệt kê ngân hàng, công ty bảo hiểm, cố vấn đang giữ tài sản và nơi cất giữ hồ sơ giấy — tuyệt đối không ghi mật khẩu hay mã PIN."
+    },
+    "recipient_keygen": {
+      "title": "Người nhận tin cậy tự tạo cặp khóa age",
+      "body": "Chạy age-keygen ngoại tuyến để sinh cặp khóa. Cất tệp khóa riêng tuyệt đối bên ngoài Tresorium (ví dụ trong két sắt vật lý)."
+    },
+    "verify_public_key": {
+      "title": "Chỉ dán khóa công khai (age1…) vào Tresorium",
+      "body": "Chỉ thêm khóa công khai bắt đầu bằng age1… vào danh sách người nhận của Kho dự phòng khẩn cấp — tuyệt đối không dán khóa riêng."
+    },
+    "export_bundle": {
+      "title": "Xuất gói .zip.age đã mã hóa",
+      "body": "Xác nhận bước xác thực lại, tải tệp lưu trữ .zip.age đã mã hóa rồi trao cho người liên hệ tin cậy hoặc lưu giữ ngoại tuyến."
+    },
+    "offline_drill": {
+      "title": "Diễn tập giải mã ngoại tuyến định kỳ",
+      "body": "Mỗi 6–12 tháng hãy thử giải mã gói lưu trữ bằng câu lệnh bên dưới để chắc chắn quy trình khôi phục vận hành trơn tru khi hữu sự."
+    }
+  },
+  "copyBoxes": {
+    "age_keygen_cmd": {
+      "label": "Tạo cặp khóa age (chạy cục bộ)",
+      "hint": "Cất giữ emergency-recipient.key an toàn ngoại tuyến. Chỉ dán khóa công khai được in ra (age1…) vào Tresorium."
+    },
+    "age_decrypt_cmd": {
+      "label": "Giải mã gói khôi phục ngoại tuyến",
+      "hint": "Hoạt động hoàn toàn ngoại tuyến, không hề phụ thuộc vào máy chủ Tresorium."
+    }
+  },
+  "conditionalWarnings": {
+    "never_store_secrets": {
+      "title": "TUYỆT ĐỐI KHÔNG lưu khóa riêng, PIN hay cụm từ ví tiền mã hóa tại đây",
+      "body": "Kho dự phòng khẩn cấp là bản đồ hướng dẫn (có những gì và liên hệ ai), không phải trình quản lý mật khẩu. Không bao giờ đưa khóa riêng age, mật khẩu ngân hàng, mã CVV hay cụm từ khôi phục 12/24 từ vào đây."
+    }
+  },
+  "externalLinks": {
+    "age_docs": "Tài liệu chính thức về mã hóa age"
+  },
+  "caveat": "Rà soát hướng dẫn mỗi 6–12 tháng và diễn tập giải mã một lần sẽ đảm bảo bộ khôi phục hoạt động hiệu quả đúng lúc cần nhất.",
+  "primaryCtaLabel": "Đi tới xuất gói khẩn cấp",
+  "keywords": [
+    "khẩn cấp",
+    "kho dự phòng",
+    "age",
+    "age-keygen",
+    "giải mã",
+    "khôi phục",
+    "ngoại tuyến",
+    "sao lưu"
+  ]
+}

@@ -1,0 +1,901 @@
+{
+  "crypto": {
+    "title": "加密资产余额",
+    "watchOnlyBadge": "仅观察",
+    "subtitle": "公开地址余额观察、手动持仓、交易所 CSV 导入与余额核对。",
+    "includeArchived": "显示已归档",
+    "disabledTitle": "投资模块已禁用",
+    "disabledDescription": "请在工作区设置中启用“投资与净资产”以追踪加密资产余额。",
+    "enableModuleAction": "打开工作区设置",
+    "errorTitle": "无法加载加密资产数据",
+    "errorDescription": "请检查网络连接并尝试刷新。",
+    "securityNoticeTitle": "仅限公开地址 — 绝勿粘贴私钥或助记词",
+    "securityNoticeBody": "添加公开地址会在查询余额时将该地址披露给已配置的区块链 RPC/Esplora 节点服务商。系统严格拒绝私钥（WIF、十六进制、xprv、Solana 密钥对）、Keystore 及 12–24 词助记词。",
+    "actions": {
+      "addAddress": "添加公开地址",
+      "addManual": "添加手动持仓",
+      "importCsv": "导入交易所 CSV",
+      "refreshBalance": "刷新余额",
+      "archive": "归档",
+      "retry": "重试",
+      "cancel": "取消",
+      "save": "保存",
+      "updateValuations": "更新估值",
+      "openConnections": "数据源"
+    },
+    "toasts": {
+      "addressAdded": "观察用公开地址已保存。",
+      "balanceRefreshed": "链上观察余额快照已记录。",
+      "addressArchived": "地址已归档，历史观察记录已保留。",
+      "manualAdded": "手动加密资产持仓已保存。",
+      "csvImported": "已导入 {{imported}} 行（跳过 {{duplicates}} 条重复）。",
+      "reconciled": "对账决定已记录。"
+    },
+    "addresses": {
+      "title": "观察中的公开地址",
+      "description": "直接从公开区块链节点查询的只读原生资产现货余额。",
+      "emptyTitle": "暂无观察地址",
+      "emptyDescription": "确认节点披露声明后，可添加 Bitcoin、EVM 或 Solana 公开地址。",
+      "archived": "已归档",
+      "neverObserved": "尚未查询",
+      "observedAt": "观察于 {{time}}",
+      "historyCount": "历史记录 ({{count}})",
+      "showEmpty": "添加观察地址",
+      "hideEmpty": "隐藏"
+    },
+    "manual": {
+      "title": "手动持仓与交易所 CSV",
+      "description": "自行登记的持仓，与链上节点观察快照保持分离。",
+      "emptyTitle": "暂无手动持仓",
+      "emptyDescription": "添加手动加密资产批次或导入交易所 CSV 对账单。",
+      "costBasis": "成本基础",
+      "source": {
+        "manual": "手动",
+        "exchange_csv": "交易所 CSV"
+      }
+    },
+    "reconciliation": {
+      "title": "余额对账",
+      "description": "发生新转账或链上手续费时，手动账本持仓与链上观察余额可能产生偏差。",
+      "conflictCount": "{{count}} 处冲突",
+      "manualVsObserved": "手动：{{manual}} {{symbol}} · 观察：{{observed}} {{symbol}} · 差额：{{delta}} {{symbol}}",
+      "preferObserved": "以链上观察为准",
+      "preferManual": "以手动账本为准",
+      "status": {
+        "aligned": "已一致",
+        "conflict": "有差异",
+        "resolved": "已解决",
+        "pending_observation": "等待链上查询",
+        "manual_only": "仅手动记录"
+      },
+      "manualOnlyDetail": "未监控链上地址 — 手动余额：{{manual}} {{symbol}}"
+    },
+    "prices": {
+      "title": "CoinGecko 现货与历史价格",
+      "description": "您追踪资产的缓存行情估值。",
+      "points": "{{count}} 个价格点",
+      "spotAt": "报价于 {{time}} · {{source}}",
+      "dayCol": "日期",
+      "timestampCol": "报价时间",
+      "priceCol": "价格",
+      "noHistory": "暂无历史价格点。",
+      "stale": "缓存已过时",
+      "entitlementMissing": "刷新行情需要相应权限",
+      "sources": {
+        "manual_entry": "Manual entry"
+      }
+    },
+    "addressDialog": {
+      "title": "添加观察用公开地址",
+      "description": "仅输入公开收款地址，绝勿粘贴私钥或恢复助记词。",
+      "secretWarning": "安全拦截：在发起任何 RPC 请求前，系统会自动拦截 WIF 私钥、64 位十六进制私钥、xprv、Keystore 及 12–24 词助记词。",
+      "labelPlaceholder": "例如：硬件钱包冷存 BTC",
+      "addressPlaceholder": "bc1q...、0x... 或 Solana 地址",
+      "disclosureCheckbox": "我理解查询此余额会将该公开地址披露给外部 RPC/Esplora 服务商。",
+      "fetchInitial": "立即获取当前链上余额"
+    },
+    "manualDialog": {
+      "title": "添加手动加密资产持仓",
+      "description": "记录一笔持仓而不修改链上 RPC 观察快照。"
+    },
+    "csvDialog": {
+      "title": "导入交易所 CSV",
+      "description": "以确定性方式解析现货买入、卖出、充值、提现与手续费。",
+      "useTemplate": "填充示例 CSV"
+    },
+    "fields": {
+      "chain": "网络",
+      "visibility": "可见范围",
+      "label": "标签",
+      "address": "公开地址",
+      "symbol": "资产代码",
+      "tradeKind": "方向",
+      "quantity": "数量",
+      "acquiredAt": "时间戳",
+      "costBasis": "成本基础",
+      "currency": "币种",
+      "externalId": "外部 ID（可选）",
+      "notes": "备注（可选）",
+      "csvText": "CSV 内容"
+    },
+    "errors": {
+      "secretForbidden": "严禁提交私钥、助记词或 Keystore 文件。",
+      "cardSecretForbidden": "严禁填写银行卡敏感信息。",
+      "disclosureRequired": "请先确认向 RPC/Esplora 服务商披露公开地址的声明。",
+      "invalidAddress": "请输入所选网络的有效公开地址。",
+      "unsupportedChain": "不支持的区块链网络。",
+      "duplicateAddress": "当前范围内已登记该公开地址。",
+      "chainMismatch": "RPC 节点返回的链 ID 与预期不符。",
+      "duplicateExternalId": "已存在相同外部 ID 的持仓记录。",
+      "coingeckoMismatch": "CoinGecko 资产 ID 必须与该网络原生币匹配。",
+      "invalidCsv": "无法解析交易所 CSV 内容。",
+      "invalidQuantity": "请检查数量、价格和日期格式。",
+      "moduleDisabled": "请先在工作区设置中启用“投资与净资产”。",
+      "forbidden": "您的工作区角色无权执行此操作。",
+      "generic": "无法完成加密资产请求，请重试。"
+    },
+    "summary": {
+      "holdingsValue": "加密资产价值",
+      "observedValue": "观察钱包价值",
+      "manualValue": "手动持仓价值",
+      "observedAlso": "观察钱包：{{amount}}",
+      "noValuationYet": "暂无市场估值",
+      "valuedCount": "已估值持仓：{{valued}}",
+      "positionsCount": "追踪条目",
+      "positionsSub": "{{manual}} 手动 · {{addresses}} 观察",
+      "observedAlsoLabel": "观察钱包：",
+      "closedManualPositions": "所有手动持仓已平仓",
+      "partialValuation": "部分估值：{{open}} 项持仓中已估值 {{valued}} 项"
+    },
+    "chains": {
+      "other": "Other network"
+    },
+    "tradeKinds": {
+      "buy": "Buy",
+      "sell": "Sell",
+      "deposit": "Deposit",
+      "withdrawal": "Withdrawal",
+      "fee": "Fee"
+    }
+  },
+  "metals": {
+    "title": "实物贵金属",
+    "subtitle": "金币、金条、精确纯重、回购点差估值与波兰央行 NBP 官方定盘价。",
+    "refresh": "刷新行情",
+    "refreshing": "刷新中…",
+    "addLot": "添加贵金属批次",
+    "disabled": {
+      "title": "投资与净资产模块已关闭",
+      "description": "请在工作区设置中启用“投资与净资产”以追踪实物黄金、白银、铂金和钯金。",
+      "action": "打开工作区设置"
+    },
+    "controls": {
+      "unitLabel": "显示单位",
+      "unitGrams": "克 (g)",
+      "unitOunces": "金衡盎司 (t oz)",
+      "currencyLabel": "币种",
+      "metalLabel": "图表品种",
+      "includeArchived": "显示已归档"
+    },
+    "metalNames": {
+      "XAU": "黄金 (XAU)",
+      "XAG": "白银 (XAG)",
+      "XPT": "铂金 (XPT)",
+      "XPD": "钯金 (XPD)"
+    },
+    "forms": {
+      "coin": "贵金属币",
+      "bar": "金/银条",
+      "other": "其他"
+    },
+    "visibility": {
+      "shared": "共享",
+      "private": "私有"
+    },
+    "summary": {
+      "costLabel": "购入成本",
+      "spotLabel": "现货估值",
+      "buybackLabel": "回购估值（扣点差）",
+      "spreadCostLabel": "交易商点差成本",
+      "spotGainLabel": "较现货",
+      "buybackGainLabel": "较回购",
+      "lotsCount": "已估值 {{valued}} / {{total}} 批次",
+      "pureMassLabel": "纯重",
+      "fxOrQuoteMissing": "等待报价或汇率",
+      "byMetalTitle": "按品种持仓"
+    },
+    "chart": {
+      "title": "国际现货与历史走势",
+      "description": "切换显示单位 ({{unit}}) 与币种 ({{currency}}) 仅换算价格，底层存储的精确纯重永不改变。",
+      "spotNow": "现货：{{price}}",
+      "delayedNotice": "行情延迟：约 {{seconds}} 秒 ({{tier}} · {{source}})",
+      "delayLive": "行情源：{{tier}} · {{source}}",
+      "stale": "缓存已过时",
+      "entitlementMissing": "实时刷新需要行情权限；当前展示缓存或手动数据。",
+      "pollHint": "标签页激活时每 {{seconds}} 秒自动刷新。",
+      "tradingViewNotice": "交互式图表由 TradingView Lightweight Charts™ 提供支持（Apache-2.0, Copyright TradingView, Inc.）。",
+      "tradingViewLinkLabel": "TradingView",
+      "noHistory": "所选贵金属暂无缓存的历史价格点。",
+      "tableCaption": "与图表序列一致的无障碍价格历史表",
+      "colDay": "日期",
+      "colQuotedAt": "报价时间",
+      "colPricePerUnit": "价格 ({{currency}} / {{unit}})",
+      "colSource": "来源",
+      "scopeLabel": "价格序列范围"
+    },
+    "nbp": {
+      "title": "NBP 官方黄金基准价 (PLN/g)",
+      "badge": "goldPL:XAU · 定盘价",
+      "description": "波兰国家银行 (NBP) 单独发布的每克纯金 (1000‰) 官方定盘价，绝不与国际 XAU 现货行情混用。",
+      "noQuote": "尚未缓存 NBP 官方黄金基准价。",
+      "rateLabel": "官方定盘价",
+      "effectiveDayLabel": "生效日：{{day}}",
+      "separationNote": "仅供参考 — 上方国际现货持仓继续基于 {{instrument}} 计价。",
+      "colDay": "生效日",
+      "colRate": "NBP 基准价 (PLN/g)"
+    },
+    "lots": {
+      "title": "实物贵金属批次",
+      "description": "以精确有理数保存毛重、成色 (‰) 与纯重，在切换单位与币种时保持零精度损失。",
+      "emptyTitle": "暂未记录贵金属批次",
+      "emptyDescription": "添加贵金属币、金条或其他实物批次以追踪纯重与回购净值。",
+      "viewerNotice": "只读成员无修改权限，请联系工作区所有者或编辑者添加或更新批次。",
+      "pureLabel": "纯重",
+      "grossLabel": "毛重 × 成色",
+      "spreadLabel": "回购点差",
+      "acquiredLabel": "购入日",
+      "costLabel": "成本",
+      "spotLabel": "现货",
+      "buybackLabel": "回购",
+      "archivedBadge": "已归档",
+      "edit": "编辑",
+      "archive": "归档",
+      "archiveConfirmTitle": "归档该贵金属批次？",
+      "archiveConfirmDescription": "归档将把“{{name}}”移出当前活跃汇总，同时完整保留历史记录。",
+      "archiveConfirmAction": "归档批次"
+    },
+    "dialog": {
+      "createTitle": "添加实物贵金属批次",
+      "createDescription": "记录币/条毛重、千分比成色 (‰)、购入成本与交易商回购点差。",
+      "editTitle": "编辑贵金属批次",
+      "editDescription": "更新已记录的重量、成色、购入成本或回购点差。",
+      "unitMassNote": "纯重由毛重与成色一次性精确算为有理数。"
+    },
+    "fields": {
+      "visibility": "可见范围",
+      "metalCode": "贵金属品种",
+      "form": "形态",
+      "name": "批次名称",
+      "namePlaceholder": "例如：不列颠尼亚 1 盎司金币",
+      "units": "数量（枚/条）",
+      "grossWeight": "单件毛重",
+      "grossUnit": "录入重量单位",
+      "purityPerMille": "成色 (‰)",
+      "acquiredOn": "购入日期",
+      "costAmount": "总购入成本",
+      "costCurrency": "成本币种",
+      "spreadPercent": "回购点差 (%)",
+      "notes": "备注（可选）"
+    },
+    "errors": {
+      "moduleDisabled": "请先在工作区设置中启用“投资与净资产”。",
+      "forbidden": "您的工作区角色无权修改贵金属批次。",
+      "notFound": "当前范围内未找到该贵金属批次。",
+      "cardSecretForbidden": "严禁填写银行卡敏感信息。",
+      "invalidLot": "请检查重量、成色 (0 < ‰ ≤ 1000)、成本与点差 (0–100%)。",
+      "generic": "无法加载或更新贵金属数据，请重试。"
+    },
+    "actions": {
+      "updateValuations": "更新估值",
+      "openConnections": "数据源"
+    }
+  },
+  "property": {
+    "title": "房产、车辆与负债",
+    "subtitle": "房产与车辆估值、精确贷款摊还计划以及债务清偿规划。",
+    "errorTitle": "无法加载房产与负债数据",
+    "moduleDisabledTitle": "投资与净资产模块已禁用",
+    "moduleDisabledDescription": "请在工作区设置中启用该模块以追踪房产、贷款与清偿计划。",
+    "openSetup": "打开工作区设置",
+    "refresh": "刷新",
+    "addProperty": "添加资产",
+    "editProperty": "编辑资产",
+    "propertyDialogDesc": "追踪购置信息、可选处置变现收入及资产详情。",
+    "addAppraisal": "添加估值",
+    "addLoan": "添加贷款",
+    "editLoan": "编辑贷款",
+    "loanDialogDesc": "精确有理数摊还；修改利率或还款方式时自动重算后续各期。",
+    "recordPayment": "记录还款",
+    "kpiAssets": "资产总值",
+    "kpiAssetsSub": "持有 {{active}} · 已处置 {{disposed}}",
+    "kpiDebt": "未偿负债",
+    "kpiDebtSub": "在还 {{active}} · 已结清 {{closed}}",
+    "kpiEquity": "房产车辆净权益",
+    "fxMissingNote": "{{count}} 项缺少折算基准币种的汇率",
+    "assetsTitle": "房产与车辆",
+    "assetsDescription": "购置/处置日期与定期估值时间线。",
+    "assetsEmptyTitle": "暂无房产或车辆",
+    "assetsEmptyDescription": "添加房产或车辆以记录历史估值与关联贷款。",
+    "disposedBadge": "已于 {{day}} 处置",
+    "acquiredMeta": "购于 {{day}} · 成本 {{cost}}",
+    "proceedsMeta": "变现 {{amount}}",
+    "gainLossLabel": "盈亏 {{amount}}",
+    "equityLabel": "净权益 {{amount}}",
+    "appraisalTimelineTitle": "估值历史",
+    "loansTitle": "贷款与房贷",
+    "loansDescription": "实际已入账还款与未来预测还款计划严格分离。",
+    "loansEmptyTitle": "暂无贷款记录",
+    "loansEmptyDescription": "添加房贷、车贷或消费贷以追踪按期还款与提前还款。",
+    "closedBadge": "已还清",
+    "loanMeta": "年化 {{rate}} · 月供 {{payment}} · 剩 {{remaining}}/{{term}} 期",
+    "principalMeta": "原始本金 {{amount}}",
+    "actualTab": "实际已还 ({{count}})",
+    "forecastTab": "未来计划 ({{months}} 期)",
+    "actualSummary": "累计已还 {{total}}（其中利息 {{interest}}）",
+    "forecastSummary": "预计剩余利息 {{interest}}",
+    "actualEmpty": "尚未记录实际还款期次。",
+    "forecastEmpty": "无剩余计划还款期次。",
+    "plannerTitle": "债务清偿规划器",
+    "plannerDescription": "对比雪崩法与雪球法，自动将还清贷款释放的月供滚存至下一笔债务。",
+    "extraMonthlyLabel": "每月额外还款预算 ({{currency}})",
+    "simulate": "模拟",
+    "simulating": "模拟中…",
+    "plannerEmpty": "请添加一笔尚有余额的活跃贷款以模拟清偿策略。",
+    "baselineCard": "仅还最低月供",
+    "monthsCount": "{{months}} 个月",
+    "totalInterestLabel": "总利息 {{amount}}",
+    "debtFreeDateLabel": "{{date}} 无债",
+    "recommendedBadge": "总利息最低",
+    "savedSummary": "省息 {{interest}} · 提前 {{months}} 个月",
+    "visPrivate": "私有",
+    "visShared": "共享",
+    "noneProperty": "无",
+    "colDate": "日期",
+    "colMethod": "方式",
+    "colValue": "估值",
+    "colNotes": "备注",
+    "colOpening": "期初",
+    "colPrincipal": "本金",
+    "colInterest": "利息",
+    "colExtra": "提前还",
+    "colTotal": "合计",
+    "colOutstanding": "余款",
+    "colLoan": "贷款",
+    "colBalance": "余额",
+    "colRate": "利率",
+    "colPayoffMonth": "期数",
+    "colDebtFreeDate": "还清日",
+    "assetKinds": {
+      "real_estate": "房产",
+      "vehicle": "车辆"
+    },
+    "methods": {
+      "manual": "手动",
+      "appraisal": "专业评估",
+      "market_index": "市场指数",
+      "purchase": "购入价",
+      "disposal": "处置价"
+    },
+    "loanKinds": {
+      "mortgage": "房贷",
+      "auto": "车贷",
+      "personal": "个人贷款",
+      "credit_card": "信用卡分期",
+      "student": "助学贷款",
+      "other": "其他"
+    },
+    "modes": {
+      "shorten": "缩短期限",
+      "reduce": "降低月供"
+    },
+    "strategies": {
+      "avalanche": "雪崩法（高利率优先）",
+      "snowball": "雪球法（小余额优先）"
+    },
+    "fields": {
+      "visibility": "可见范围",
+      "currency": "币种",
+      "kind": "类型",
+      "name": "名称",
+      "lender": "贷款机构（可选）",
+      "acquiredOn": "购置日期",
+      "acquisitionCost": "购置成本",
+      "disposedOn": "处置日期",
+      "disposalProceeds": "处置变现额",
+      "notes": "备注",
+      "prepaymentMode": "提前还款方式",
+      "principal": "本金",
+      "ratePct": "年利率 (%)",
+      "termMonths": "总期数（月）",
+      "remainingMonths": "剩余期数（月）",
+      "linkedProperty": "关联资产",
+      "startedOn": "起息日期",
+      "extraPrepayment": "额外提前还款",
+      "extraOnly": "仅提前还款（非月供扣款日）",
+      "paymentOverride": "自定义还款额（可选）"
+    },
+    "errors": {
+      "moduleDisabled": "请先在工作区设置中启用“投资与净资产”。",
+      "forbidden": "您的角色无权修改资产或贷款。",
+      "notFound": "当前范围内未找到该资产或贷款。",
+      "cardSecretForbidden": "严禁填写银行卡敏感信息。",
+      "conflict": "此操作与当前资产或贷款状态冲突。",
+      "invalidInput": "请核对日期、金额、利率与期数字段。",
+      "generic": "无法加载或更新房产与贷款数据。"
+    },
+    "plannerToggle": "打开模拟器",
+    "acquiredDayPrefix": "购入 {{day}} · 成本",
+    "proceedsPrefix": "出售所得",
+    "gainLossPrefix": "盈亏",
+    "equityPrefix": "净值权益"
+  },
+  "netWorth": {
+    "title": "净资产历史",
+    "subtitle": "每日多资产财富重建，杜绝前视偏差与链上钱包倒签。",
+    "recompute": "重算历史",
+    "recomputing": "重算中…",
+    "openSetup": "打开工作区设置",
+    "disabledTitle": "投资与净资产模块已禁用",
+    "disabledDescription": "请在工作区设置中启用该模块以查看每日净资产历史。",
+    "errorTitle": "无法加载净资产历史",
+    "emptyTitle": "暂无净资产历史",
+    "emptyDescription": "运行重算以重建每日资产、负债与净资产曲线。",
+    "kpi": {
+      "total": "净资产",
+      "assets": "总资产",
+      "liabilities": "总负债",
+      "status": "完整度",
+      "change": "区间变动：{{delta}}",
+      "generation": "批次 #{{gen}}",
+      "twr": "时间加权收益率 (TWR)",
+      "xirr": "资金加权收益率 (XIRR)",
+      "twrSub": "{{count}} 个子区间",
+      "xirrSub": "{{flows}} 笔外部资金流，已排除 {{transfers}} 笔内部转账",
+      "unavailable": "不可用",
+      "changeIncludesContributions": "期间变动（含转入）：{{delta}}"
+    },
+    "perfWarn": {
+      "EMPTY_PERIODS": "至少需要 2 天数据",
+      "MISSING_BOUNDARY_VALUATION": "缺少边界日期估值",
+      "NON_POSITIVE_START": "期初余额非正",
+      "INSUFFICIENT_FLOWS": "需要正反双向资金流",
+      "NO_SIGN_CHANGE": "资金流无正负号变化",
+      "MULTIPLE_SIGN_CHANGES": "存在多个解 — 请人工分析",
+      "UNRESOLVED_BRACKET": "超出求解区间",
+      "UNRESOLVED_CONVERGENCE": "迭代未收敛"
+    },
+    "status": {
+      "complete": "完整",
+      "gaps": "缺失 {{count}} 条报价"
+    },
+    "chart": {
+      "title": "净资产趋势",
+      "attribution": "图表由 TradingView 提供",
+      "partialNotice": "图表包含部分估值：{{instruments}} 项标的缺少完整行情（{{gaps}} 处缺失）。",
+      "insufficientHistory": "至少需要 2 天快照才能绘制趋势线。",
+      "includesContributionsNote": "净资产变化同时包含市场波动以及您的资金转入与转出。"
+    },
+    "breakdown": {
+      "title": "资产与负债构成",
+      "cash": "现金与存款",
+      "broker": "券商证券",
+      "wallet": "链上观察钱包",
+      "walletUnobserved": "尚未观察",
+      "manualCrypto": "手动加密资产",
+      "metals": "贵金属",
+      "property": "房产与车辆",
+      "bonds": "国债",
+      "receivables": "私人应收款",
+      "loans": "贷款",
+      "payables": "私人应付款",
+      "unvalued": "暂无估值",
+      "partial": "部分估值"
+    },
+    "gaps": {
+      "title": "估值缺口",
+      "description": "检测到 {{count}} 条缺失行情报价，系统绝不以零替代。",
+      "noneDescription": "所选范围内所有估值资产均具备最新行情。",
+      "groupedDescription": "{{instruments}} 项标的存在 {{count}} 条每日行情缺失记录。",
+      "fixInValuations": "更新估值",
+      "lastKnown": "最近已知：{{day}}",
+      "daysMissing": "缺 {{count}} 天"
+    },
+    "table": {
+      "title": "每日快照",
+      "day": "日期"
+    },
+    "errors": {
+      "moduleDisabled": "请先在工作区设置中启用“投资与净资产”。",
+      "forbidden": "您的角色无权重算净资产。",
+      "staleEpoch": "重算期间工作区成员关系已变动，请重试。",
+      "staleRevision": "重算期间底层记录已变动，请重试。",
+      "generic": "无法加载或重算净资产历史。"
+    },
+    "tabs": {
+      "overview": "概览与趋势",
+      "daily": "每日明细",
+      "fire": "FIRE 模拟器",
+      "diagnostics": "诊断"
+    },
+    "ranges": {
+      "1M": "1月",
+      "6M": "6月",
+      "1Y": "1年",
+      "3Y": "3年",
+      "ALL": "全部"
+    }
+  },
+  "connections": {
+    "title": "连接与数据源",
+    "subtitle": "一键刷新免费官方行情，或连接您自己的 BYOK API 密钥 — 密封保存在工作区保险库中。",
+    "byokBadge": "自有密钥 (BYOK)",
+    "refreshPage": "刷新状态",
+    "loadingTitle": "正在加载数据源",
+    "loadingDescription": "正在检查官方行情与工作区提供商状态…",
+    "errorTitle": "无法加载数据源",
+    "errorDescription": "请检查与 Tresorium 的连接后重试。",
+    "readOnlyBannerTitle": "只读连接状态",
+    "readOnlyBannerMember": "仅工作区所有者可保存、测试或删除 API 密钥。您仍可刷新免费官方数据源。",
+    "readOnlyBannerViewer": "您当前为只读权限 — 可查看提供商状态，无法访问密钥或触发刷新。",
+    "free": {
+      "title": "免费官方数据源（无需 API 密钥）",
+      "description": "在每个工作区开箱即用 — 无需注册外部账号。",
+      "badge": "无需 API 密钥",
+      "refreshButton": "立即刷新免费行情",
+      "refreshing": "正在刷新…",
+      "viewerDisabledHint": "刷新行情需要成员或所有者权限。",
+      "fxTitle": "NBP / 欧洲央行汇率",
+      "fxLatest": "最新汇率日期：{{date}}",
+      "fxCurrencies": "币种：{{currencies}}",
+      "fxNone": "活跃账户中暂无外币",
+      "goldTitle": "NBP 黄金基准价 (PLN/g)",
+      "goldLatest": "{{price}} PLN/g（{{date}}）",
+      "goldPending": "已就绪，可从 NBP 刷新",
+      "walletsTitle": "链上加密钱包",
+      "walletsCount": "活跃只读地址数：{{count}}",
+      "bondsTitle": "波兰国债",
+      "bondsCount": "本地计算（EDO/COI/TOS/ROR/DOR）：{{count}}",
+      "refreshedOk": "已刷新免费数据源（汇率：{{fxCount}}，钱包：{{walletsCount}}）。",
+      "refreshedPartial": "已部分刷新免费数据源（汇率：{{fxCount}}，钱包：{{walletsCount}}）。已保留缓存数据。",
+      "cooldownError": "免费数据源刷新冷却中，请在 {{seconds}} 秒后重试。"
+    },
+    "byok": {
+      "sectionTitle": "可选个人 API 密钥 (BYOK)",
+      "sectionDescription": "按需连接所需数据源。每个密钥均由工作区 DEK 加密封装，绝不以明文返回。"
+    },
+    "status": {
+      "connected": "已连接",
+      "envConnected": "服务器环境变量",
+      "notConfigured": "未配置",
+      "keyHint": "密钥：{{hint}}",
+      "tierLabel": "套餐：{{tier}}",
+      "lastTestedOk": "上次测试：正常（{{date}}）",
+      "lastTestedError": "上次测试：失败（{{date}}）"
+    },
+    "tiers": {
+      "demo": "Demo (api.coingecko.com)",
+      "coingeckoPro": "Pro (pro-api.coingecko.com)",
+      "free": "Basic / 免费",
+      "paid": "付费",
+      "pro": "Pro"
+    },
+    "actions": {
+      "connectWithTreso": "配置指南（{{minutes}} 分钟）",
+      "rotateKey": "更换密钥",
+      "saveKey": "加密并保存",
+      "testKey": "测试连接",
+      "testing": "正在测试…",
+      "deleteKey": "移除密钥",
+      "deleting": "正在移除…",
+      "openBanks": "打开银行连接",
+      "openAiSettings": "打开 AI 设置",
+      "openValuations": "批量估值",
+      "copyCallbackUrl": "复制回调 URL",
+      "copied": "已复制",
+      "configure": "配置",
+      "copiedNotice": "已复制到剪贴板。",
+      "copyFailedNotice": "复制失败，请手动复制。"
+    },
+    "form": {
+      "apiKeyLabel": "您的 API 密钥",
+      "apiKeyPlaceholder": "粘贴 API 密钥…",
+      "tierSelectLabel": "API 套餐级别",
+      "missingApiKey": "保存前请先粘贴 API 密钥。",
+      "envManagedNote": "该提供商当前使用服务器环境变量。保存工作区密钥将在加密保险库中覆盖该配置。",
+      "enableAppIdLabel": "Enable Banking Application ID",
+      "enableAppIdPlaceholder": "粘贴应用 ID…",
+      "enablePrivateKeyLabel": "RSA 私钥 (PEM)",
+      "enablePrivateKeyPlaceholder": "-----BEGIN PRIVATE KEY-----",
+      "enableRedirectLabel": "固定回调地址 (Redirect URL)",
+      "enableMissingFields": "请输入 Application ID 和 RSA 私钥 (PEM)。"
+    },
+    "notices": {
+      "keySaved": "{{provider}} 密钥已加密保存在工作区保险库中。",
+      "keyDeleted": "已移除 {{provider}} 密钥。此前缓存的历史行情已保留。",
+      "bankConfigSaved": "Enable Banking 凭据已加密保存在保险库中。",
+      "bankConfigDeleted": "已从保险库移除 Enable Banking 配置。",
+      "testOk": "{{provider}} 连接成功（{{latencyMs}} ms · {{instrument}}：{{price}} {{currency}}）。",
+      "testOkUnsaved": "{{provider}} 密钥验证通过（{{latencyMs}} ms · {{instrument}}：{{price}} {{currency}}）。点击“加密并保存”以持久化。",
+      "testRateLimited": "{{provider}} 测试频率已达上限，请等待 {{seconds}} 秒后重试。"
+    },
+    "deleteDialog": {
+      "title": "移除 {{provider}} 凭据？",
+      "marketDescription": "该密钥将从工作区保险库永久删除。工作区已缓存的历史行情将会保留。",
+      "bankDescription": "仅当工作区没有活跃银行连接或待处理授权时，才允许移除 Enable Banking 配置。",
+      "confirm": "从保险库移除"
+    },
+    "techNote": {
+      "summary": "Tresorium 如何保护您的 API 密钥与行情缓存",
+      "encryptionBody": "每个密钥在存入启用强制 RLS 的 PostgreSQL 前，均使用工作区共享 DEK 进行信封加密 (AES-256-GCM)。明文密钥绝不返回浏览器或写入日志，切换工作区或登出时未保存草稿会自动清空。",
+      "isolationBody": "使用您的 BYOK 密钥拉取的行情严格保存在当前工作区与可见范围（私密 vs 共享）的隔离缓存中，绝不跨账号共享，也不包含在可再分发 ZIP 导出中。"
+    },
+    "errors": {
+      "notConfigured": "该提供商尚未配置 API 密钥，请先粘贴密钥再测试。",
+      "rateLimited": "已触发提供商限流或安全冷却，请稍候重试。",
+      "invalidApiKey": "提供商拒绝了该 API 密钥 (HTTP 401)。请核对密钥及所选套餐级别。",
+      "entitlementDenied": "该密钥无权访问所选套餐或市场（例如 Basic 套餐访问非美股交易所，或用 Demo 密钥测试 Pro）。",
+      "timeout": "提供商响应超时，请稍后重试。",
+      "providerError": "测试期间上游提供商返回技术错误，请稍后重试。",
+      "invalidTier": "所选套餐级别不适用于该提供商。",
+      "credentialIntegrity": "保险库凭据完整性校验失败，请重新保存密钥。",
+      "bankConfigInUse": "存在活跃银行连接、待处理授权或会话撤销任务时，无法更改或删除 Enable Banking 配置。",
+      "bankConfigChanged": "操作期间 Enable Banking 配置已发生变更，请刷新页面后重试。",
+      "invalidRsaKey": "请提供有效的 PEM 格式 RSA 私钥（PKCS#1 或 PKCS#8）。",
+      "invalidRedirectUrl": "回调 URL 必须是有效的 HTTPS 地址。",
+      "forbidden": "此操作需要工作区所有者权限。",
+      "generic": "操作失败，请重试。"
+    },
+    "providers": {
+      "enable_banking": {
+        "name": "Enable Banking (PSD2)",
+        "shortDescription": "通过开放银行直接只读获取欧洲银行余额与交易（仅限 AIS）。",
+        "planLabel": "个人模式 (Restricted Mode)",
+        "caveat": "PSD2 授权有效期因银行而异，需要定期续期。Restricted Mode 仅用于以只读方式连接您自己的个人账户。",
+        "signupLabel": "打开 Enable Banking 控制台"
+      },
+      "coingecko": {
+        "name": "CoinGecko",
+        "shortDescription": "为链上观察钱包和手动加密持仓自动获取行情。",
+        "planLabel": "Demo 或 Pro 套餐",
+        "caveat": "请选择与密钥匹配的级别：Demo (api.coingecko.com) 或付费 Pro (pro-api.coingecko.com)。链上钱包余额无需密钥也可刷新。",
+        "signupLabel": "打开 CoinGecko 开发者后台"
+      },
+      "twelvedata": {
+        "name": "Twelve Data",
+        "shortDescription": "为券商投资组合提供自动股票与 ETF 行情。",
+        "planLabel": "Basic (美股) 或付费套餐",
+        "caveat": "免费 Basic 套餐带有每日限额且主要覆盖美国交易所。欧洲 ETF 与华沙交易所 (XETR/XWAR) 需付费套餐或使用批量手动估值。",
+        "signupLabel": "注册 Twelve Data"
+      },
+      "metalpriceapi": {
+        "name": "MetalpriceAPI",
+        "shortDescription": "白银 (XAG)、铂金 (XPT)、钯金 (XPD) 及金衡盎司黄金的全球现货报价。",
+        "planLabel": "免费额度或付费套餐",
+        "caveat": "NBP 官方黄金 (PLN/g) 已完全免密钥可用。MetalpriceAPI 仅在需要白银、铂金、钯金或 USD/EUR 金衡盎司报价时可选。",
+        "signupLabel": "注册 MetalpriceAPI"
+      },
+      "ai_byok": {
+        "name": "AI 助手与 Treso（模式 B）",
+        "shortDescription": "使用自有密钥（Claude、OpenAI、Gemini、OpenRouter）或本地 Ollama 启用可选 Treso 对话、票据 OCR 与分类建议。",
+        "planLabel": "自有 API 密钥或本地 Ollama",
+        "caveat": "AI 默认关闭。每项能力均需单独授权，Treso 对话仅驻留在浏览器内存中。",
+        "signupLabel": "打开 AI 提供商控制台",
+        "activeStatus": "已启用 (BYOK)",
+        "localStatus": "本地 (Ollama)",
+        "disabledStatus": "已关闭",
+        "unknownStatus": "AI 状态不可用"
+      }
+    },
+    "guide": {
+      "subtitle": "分步指引 · 无 AI（零数据发送至 AI）",
+      "backToTreso": "返回 Treso",
+      "estimatedTime": "约 {{minutes}} 分钟",
+      "stepsHeading": "3 步完成配置",
+      "copyCallbackHeading": "固定 Redirect URL",
+      "copyCallbackHint": "复制此地址并添加到 Enable Banking Control Panel 的允许回调列表中。",
+      "caveatHeading": "温馨提示",
+      "focusFormButton": "跳转到密钥表单",
+      "openAiSettingsButton": "打开 AI 设置",
+      "statusTesting": "正在测试提供商连接…",
+      "statusOk": "太棒了！提供商密钥响应正常。",
+      "statusError": "测试返回错误 — 请查看卡片提示或核对所选套餐级别。",
+      "zeroAiNotice": "本指引 100% 本地运行，绝不向 AI 聊天发送任何密钥或财务数据。",
+      "enable_banking": {
+        "step1": {
+          "title": "登录 Enable Banking Control Panel",
+          "body": "创建一个个人 Restricted Mode 应用 — 专用于连接您自己的银行账户。"
+        },
+        "step2": {
+          "title": "填写 Redirect URL 并下载 RSA 私钥",
+          "body": "将上方复制的回调地址粘贴到应用设置中，并生成下载 RSA 私钥 (PEM) 文件。"
+        },
+        "step3": {
+          "title": "在保险库中加密保存 Application ID 与 PEM 密钥",
+          "body": "将两项填入 Tresorium 并保存 — 封装后即可在“银行连接”页面绑定银行。"
+        }
+      },
+      "coingecko": {
+        "step1": {
+          "title": "打开 CoinGecko Developer Dashboard",
+          "body": "登录 CoinGecko 并选择 Demo API（免费注册）或付费 Pro 套餐。"
+        },
+        "step2": {
+          "title": "生成新的 API 密钥",
+          "body": "在 API Keys 标签页创建新密钥并复制生成的令牌。"
+        },
+        "step3": {
+          "title": "选择 Demo 或 Pro 并测试",
+          "body": "将密钥粘贴到 Tresorium，选择匹配的 Demo 或 Pro 级别，运行测试并加密保存。"
+        }
+      },
+      "twelvedata": {
+        "step1": {
+          "title": "创建 Twelve Data 账号",
+          "body": "在 Twelve Data 注册 — Basic 套餐提供免费每日额度，主要涵盖美国交易所。"
+        },
+        "step2": {
+          "title": "从 API Keys 复制密钥",
+          "body": "打开账户面板，进入 API Keys 并复制主密钥。"
+        },
+        "step3": {
+          "title": "测试连接并保存至保险库",
+          "body": "将密钥粘贴到 Twelve Data 卡片，选择套餐（Basic / 付费 / Pro），测试并加密保存。"
+        }
+      },
+      "metalpriceapi": {
+        "step1": {
+          "title": "创建 MetalpriceAPI 账号",
+          "body": "如需白银、铂金、钯金或美元/欧元金衡盎司黄金自动报价，请注册账号。"
+        },
+        "step2": {
+          "title": "从面板复制 API 密钥",
+          "body": "登录后在 MetalpriceAPI 主面板找到您的 API 密钥并复制。"
+        },
+        "step3": {
+          "title": "粘贴、测试并密封保存在 Tresorium",
+          "body": "将密钥粘贴到 MetalpriceAPI 卡片，测试连通性并保存至工作区保险库。"
+        }
+      },
+      "ai_byok": {
+        "step1": {
+          "title": "选择您的 AI 提供商或本地 Ollama",
+          "body": "在常用提供商（Anthropic Claude、OpenAI、Google AI Studio、OpenRouter）生成 API 密钥，或配置本地 Ollama。"
+        },
+        "step2": {
+          "title": "在“AI 与授权”中保存密钥",
+          "body": "打开 AI 设置，选择提供商并将密钥私密加密保存在保险库中。"
+        },
+        "step3": {
+          "title": "仅开启您需要的授权项",
+          "body": "分别决定是否启用 Treso 对话、票据 OCR 与分类建议 — 随时可一键恢复 无 AI。"
+        }
+      }
+    }
+  },
+  "valuations": {
+    "title": "批量估值",
+    "subtitle": "一次更新股票、ETF、加密资产与贵金属价格 — 无需任何 API 密钥。私密与共享持仓严格隔离。",
+    "readOnlyBadge": "只读",
+    "readOnlyTitle": "只读模式 — 无法编辑估值",
+    "readOnlyDescription": "您可以查看活跃持仓与最新缓存价格，但保存估值或刷新行情需要成员或所有者权限。",
+    "loadingTitle": "正在加载估值",
+    "loadingDescription": "正在获取活跃持仓、各范围最新价格及官方行情状态…",
+    "errorTitle": "无法加载估值",
+    "errorDescription": "请检查与 Tresorium 的连接后重试。",
+    "valuationDayLabel": "估值日期",
+    "currencyVsBase": "标价币种 {{listing}}（本币：{{base}}）",
+    "missingMicHint": "缺少交易所 MIC — 请先在“投资”页面为该标的填写 MIC 再录入价格。",
+    "fixMicAction": "前往投资页面编辑",
+    "staleDays": "{{days}} 天前",
+    "staleNever": "暂无价格",
+    "inputLabel": "{{name}} 的新价格（{{currency}}，{{unit}}）",
+    "outlierConfirmLabel": "与上次报价相差 {{percent}} — 确认此数值无误",
+    "autoAvailableBadge": "支持自动刷新",
+    "manualOnlyBadge": "手动录入",
+    "actions": {
+      "refreshFree": "刷新免费数据源",
+      "refreshByok": "用我的 API 密钥刷新",
+      "refreshingByok": "正在刷新 BYOK…",
+      "importCsv": "导入 CSV 行情",
+      "openConnections": "连接与密钥",
+      "clearDrafts": "清空草稿",
+      "saveBatch": "保存全部估值"
+    },
+    "summary": {
+      "holdingsCount": "{{count}} 项持仓",
+      "staleCount": "{{count}} 项待更新",
+      "skippedCount": "已跳过 {{count}} 项未映射",
+      "pendingEdits": "已编辑 {{count}} 项"
+    },
+    "filters": {
+      "label": "按资产类别筛选",
+      "all": "全部",
+      "equity": "股票与 ETF",
+      "crypto": "加密资产",
+      "metal": "贵金属",
+      "emptyFiltered": "没有符合当前筛选条件的持仓。",
+      "clearFilter": "清除筛选"
+    },
+    "list": {
+      "title": "活跃可估值持仓",
+      "description": "未变动的行保持留空即可。手动价格在所选日期优先于自动行情，并会立即重算净资产历史。"
+    },
+    "columns": {
+      "asset": "资产与范围",
+      "holding": "当前持仓",
+      "lastPrice": "最新价格",
+      "newPrice": "新价格",
+      "status": "来源模式"
+    },
+    "units": {
+      "perUnit": "每份 / 每股",
+      "troyOz": "每金衡盎司 (t oz)",
+      "nbpGram": "PLN / g（NBP 定盘价）"
+    },
+    "saveBar": {
+      "idleHint": "在上方输入至少一个新价格即可批量保存。",
+      "readySummary": "准备保存 {{day}} 的 {{count}} 条估值。"
+    },
+    "empty": {
+      "title": "暂无需要估值的持仓",
+      "description": "添加股票、ETF、加密资产或实物贵金属后，无需任何 API 密钥即可在此数秒内批量更新价格。",
+      "openInvestments": "打开投资页面"
+    },
+    "sources": {
+      "none": "无报价",
+      "manualEntry": "手动录入",
+      "manualCsv": "CSV 行情",
+      "nbpGold": "NBP 黄金",
+      "twelvedata": "Twelve Data",
+      "coingecko": "CoinGecko",
+      "metalpriceapi": "MetalpriceAPI",
+      "marketFeed": "市场行情"
+    },
+    "byokStatus": {
+      "refreshed": "已刷新",
+      "skippedNoKey": "未配置密钥",
+      "entitlementLimited": "超出 API 套餐 — 请手动填写",
+      "rateLimited": "触发限流",
+      "missingMic": "缺少 MIC",
+      "deadlineExceeded": "超时",
+      "failed": "刷新失败"
+    },
+    "notices": {
+      "batchSaved": "已保存 {{day}} 的 {{saved}} 条估值（未变更：{{unchanged}}）。净资产历史已重算。",
+      "byokRefreshedOk": "已使用您的 BYOK 密钥刷新 {{refreshed}} 项持仓。",
+      "byokRefreshedPartial": "已刷新 {{refreshed}} 项持仓（套餐外：{{limited}}，失败或限流：{{failed}}）。其余条目可手动填写。",
+      "byokCooldownError": "BYOK 刷新暂时受限，请在 {{seconds}} 秒后重试。",
+      "csvImported": "已导入 {{imported}} 条 CSV 行情（未变更：{{unchanged}}）。"
+    },
+    "csvDialog": {
+      "title": "导入 CSV 行情",
+      "description": "将收盘价行（day, instrument, currency, price, basis）粘贴到当前工作区的隔离行情库中。",
+      "visibilityLabel": "目标范围",
+      "csvLabel": "CSV 内容",
+      "fillSample": "填入示例",
+      "placeholder": "day,instrument,currency,price,basis",
+      "emptyError": "导入前请至少粘贴一行 CSV 行情。",
+      "submit": "导入行情"
+    },
+    "errors": {
+      "invalidDate": "请选择有效的估值日期。",
+      "futureDate": "估值日期不能晚于今天。",
+      "invalidDecimal": "请输入有效小数（例如 412.50 或 412,50）。",
+      "nonPositive": "价格必须大于零。",
+      "invalidRows": "保存前请修正无效的价格条目。",
+      "duplicateEntries": "检测到同一范围、标的、MIC 与币种的重复条目。",
+      "confirmOutliersFirst": "保存前请勾选确认所有变动超过 50% 的价格。",
+      "noEntries": "保存前请至少输入一个价格。",
+      "invalidBatchSize": "每批最多可保存 200 条估值。",
+      "instrumentNotHeld": "所请求的标的中有部分不在您可见范围的活跃持仓中。",
+      "missingMic": "保存或刷新该股票/ETF 前请先指定有效的交易所 MIC。",
+      "invalidCurrency": "币种与标的挂牌币种不一致。",
+      "moduleDisabled": "请在工作区设置中启用“投资与净资产”模块以导入 CSV 行情。",
+      "forbidden": "您的角色无权保存或刷新估值。",
+      "rateLimited": "刷新请求过于频繁，请稍候再试。",
+      "writerUnavailable": "公共行情写入服务暂时不可用。",
+      "generic": "无法完成估值操作，请重试。"
+    },
+    "inputLabelWithScope": "Price for {{name}} ({{scope}}, {{currency}} / {{unit}})"
+  }
+}

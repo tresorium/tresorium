@@ -1,0 +1,58 @@
+{
+  "provider": "bybit",
+  "docsUrl": "https://bybit-exchange.github.io/docs/v5/user/apikey-info",
+  "verifiedDate": "2026-12-22",
+  "authMethod": "api",
+  "account": "BYBIT-UID-99",
+  "expectedAccounts": ["BYBIT-UID-99"],
+  "expectedFills": 1,
+  "expectedGaps": 1,
+  "apiKeyInfo": {
+    "retCode": 0,
+    "retMsg": "OK",
+    "result": {
+      "userID": "BYBIT-UID-99",
+      "readOnly": 1,
+      "permissions": {
+        "Spot": ["SpotTrade"],
+        "Wallet": ["AccountTransfer"],
+        "ContractTrade": [],
+        "Derivatives": []
+      }
+    }
+  },
+  "executions": {
+    "retCode": 0,
+    "retMsg": "OK",
+    "result": {
+      "category": "spot",
+      "list": [
+        {
+          "execId": "EXEC-SPOT-1",
+          "orderId": "ORD-BYB-1",
+          "symbol": "BTCUSDT",
+          "category": "spot",
+          "side": "Buy",
+          "execQty": "0.02000000",
+          "execValue": "1000.00",
+          "execFee": "0.50",
+          "feeCurrency": "USDT",
+          "execTime": "1781517600000"
+        },
+        {
+          "execId": "EXEC-LINEAR-1",
+          "orderId": "ORD-BYB-2",
+          "symbol": "BTCUSDT",
+          "category": "linear",
+          "side": "Buy",
+          "execQty": "1.00000000",
+          "execValue": "50000.00",
+          "execFee": "5.00",
+          "feeCurrency": "USDT",
+          "execTime": "1781517660000"
+        }
+      ],
+      "nextPageCursor": ""
+    }
+  }
+}

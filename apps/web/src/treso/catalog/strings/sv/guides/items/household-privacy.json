@@ -1,0 +1,65 @@
+{
+  "title": "Hushållsintegritet: Mitt, Vårt och Alla",
+  "badge": "Strikt isolering per medlem",
+  "summary": "Se exakt vem som kan se vad i en delad hushållsarbetsyta och hur ni samordnar gemensamma utgifter utan att avslöja privata konton.",
+  "steps": {
+    "check_role": {
+      "title": "Granska rollerna i hushållet",
+      "body": "Ägare hanterar arbetsytans inställningar, Medlemmar redigerar delade poster vid sidan av sitt privata Mitt-omfång och Läsare har enbart läsbehörighet till delad data."
+    },
+    "pick_view": {
+      "title": "Förstå omfångsväljaren högst upp",
+      "body": "Växla mellan Mitt, Vårt och Alla nedan för att se exakt synlighetsgräns för varje vy."
+    },
+    "check_target_visibility": {
+      "title": "Kontrollera alltid målomfång när du skapar poster",
+      "body": "I vyn Alla visar formulären alltid tydligt om nya poster sparas i Mitt eller Vårt — Tresorium byter aldrig omfång i smyg."
+    },
+    "preview_settlement": {
+      "title": "Avräkningar avslöjar aldrig privata konton",
+      "body": "Hushållsavräkningar läser bara delade transaktioner eller belopp som uttryckligen har valts ut för delning."
+    },
+    "republish_or_revoke": {
+      "title": "Återkalla inbjudningar eller lämna när som helst",
+      "body": "När åtkomst återkallas stängs synligheten till den delade arbetsytan av direkt, medan privata gränser förblir intakta."
+    }
+  },
+  "copyBoxes": {
+    "privacy_checklist": {
+      "label": "3 orubbliga regler för hushållsintegritet",
+      "content": "• Mitt = enbart dina privata konton, transaktioner och dokument\n• Vårt = delade hushållskonton, budgetar och kvitton\n• Alla = ditt eget Mitt + Vårt (visar ALDRIG en annan medlems privata data)"
+    }
+  },
+  "variants": {
+    "mine": {
+      "label": "Vy: Mitt",
+      "body": "Visar strikt dina privata konton, transaktioner, dokument och portföljer. Ingen annan i hushållet kan nå detta omfång."
+    },
+    "ours": {
+      "label": "Vy: Vårt",
+      "body": "Visar delade hushållskonton, budgetar, räkningar och kvitton som är synliga för behöriga hushållsmedlemmar."
+    },
+    "all": {
+      "label": "Vy: Alla",
+      "body": "Kombinerar ditt eget Mitt-omfång med delat Vårt för din personliga överblick — visar aldrig någon annans privatekonomi."
+    }
+  },
+  "conditionalWarnings": {
+    "all_never_exposes_others": {
+      "title": "Vyn Alla visar aldrig någon annans privata ekonomi",
+      "body": "Varje medlem som väljer Alla ser enbart sin egen Mitt-data kombinerad med gemensam Vårt-data."
+    }
+  },
+  "caveat": "Isoleringen mellan privat och delat upprätthålls på serversidan i varje API-anrop, inklusive snabbåtgärder och Treso-chatt.",
+  "primaryCtaLabel": "Gå till hushållets integritetskort",
+  "keywords": [
+    "hushåll",
+    "familj",
+    "mitt",
+    "vårt",
+    "alla",
+    "integritet",
+    "synlighet",
+    "roller"
+  ]
+}

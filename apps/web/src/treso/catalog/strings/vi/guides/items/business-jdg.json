@@ -1,0 +1,60 @@
+{
+  "title": "Hộ kinh doanh cá thể (JDG): ZUS, PIT, VAT & Chi phí",
+  "badge": "Không gian kinh doanh riêng biệt",
+  "summary": "Giữ ranh giới rõ ràng giữa tổng tiền mặt doanh nghiệp và khoản tiền thực sự khả dụng sau khi trích lập quỹ dự phòng ZUS, PIT và VAT hằng tháng.",
+  "steps": {
+    "workspace_month": {
+      "title": "Xác nhận bạn đang ở trong Không gian kinh doanh",
+      "body": "Các công cụ doanh nghiệp chỉ hoạt động trong Không gian kinh doanh riêng biệt để hóa đơn và quỹ dự phòng thuế luôn tách bạch khỏi ngân sách gia đình."
+    },
+    "profile_or_manual": {
+      "title": "Cấu hình hồ sơ thuế hoặc tự nhập quỹ dự phòng",
+      "body": "Thiết lập hình thức thuế, tình trạng VAT và mức đóng bảo hiểm xã hội mặc định trong thẻ Hồ sơ công ty & cài đặt — hoặc nhập tay mức dự phòng hằng tháng."
+    },
+    "invoices_costs": {
+      "title": "Ghi nhận hóa đơn bán ra và xác nhận chi phí mua vào",
+      "body": "Đính kèm hóa đơn mua hàng trong thẻ Chi phí & phương tiện và đánh dấu đã xác nhận — các bản nháp chưa xác nhận sẽ được tách riêng để dễ theo dõi."
+    },
+    "check_reserves": {
+      "title": "Kiểm tra tiền mặt khả dụng sau quỹ dự phòng thuế",
+      "body": "Mục Dự phòng ZUS / PIT / VAT trừ các nghĩa vụ ZUS, PIT và VAT sắp phải nộp khỏi số dư tiền mặt kinh doanh để bạn biết chính xác phần có thể sử dụng an toàn."
+    },
+    "record_payment": {
+      "title": "Đánh dấu đã nộp thuế và xuất bộ hồ sơ cho kế toán",
+      "body": "Sau khi chuyển khoản xong, đánh dấu khoản dự phòng đã thanh toán và tạo gói chứng từ hằng tháng trong thẻ Bộ hồ sơ kế toán."
+    }
+  },
+  "copyBoxes": {
+    "jdg_checklist": {
+      "label": "Nhịp kiểm soát kinh doanh hằng tháng",
+      "content": "1. Ghi nhận đầy đủ hóa đơn doanh thu và hóa đơn mua vào trong tháng\n2. Xác nhận hóa đơn trong thẻ Chi phí & phương tiện\n3. Rà lại quỹ dự phòng ZUS / PIT / VAT và tiền mặt khả dụng\n4. Đánh dấu đã nộp các khoản chuyển khoản thuế/bảo hiểm\n5. Xuất Bộ hồ sơ kế toán"
+    }
+  },
+  "conditionalWarnings": {
+    "workspace_required": {
+      "title": "Cần chuyển sang Không gian kinh doanh riêng",
+      "body": "Bạn hiện đang ở không gian cá nhân hoặc hộ gia đình. Hãy chuyển sang hoặc tạo Không gian kinh doanh để sử dụng bộ công cụ hộ kinh doanh cá thể."
+    },
+    "unpaid_reserves": {
+      "title": "Bạn còn các khoản dự phòng ZUS / PIT / VAT chưa thanh toán",
+      "body": "Hãy giữ riêng khoản tiền dự phòng thuế trước khi rút phần lợi nhuận thặng dư sang tài khoản cá nhân."
+    },
+    "unconfirmed_invoices": {
+      "title": "Một số hóa đơn đang chờ xác nhận",
+      "body": "Hãy xác nhận các hóa đơn mua vào còn chờ trong thẻ Chi phí & phương tiện trước khi tạo gói chứng từ kế toán hằng tháng."
+    }
+  },
+  "caveat": "Các ước tính quỹ dự phòng giúp bạn chủ động bảo vệ dòng tiền — số liệu kê khai chính thức luôn cần được kế toán của bạn xác nhận.",
+  "primaryCtaLabel": "Đi tới quỹ dự phòng kinh doanh",
+  "keywords": [
+    "kinh doanh",
+    "jdg",
+    "zus",
+    "pit",
+    "vat",
+    "dự phòng",
+    "chi phí",
+    "hóa đơn",
+    "dòng tiền"
+  ]
+}

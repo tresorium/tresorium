@@ -1,0 +1,67 @@
+{
+  "title": "Riepilogo annuale OKI (Polonia)",
+  "badge": "Polonia (PL) · Solo ambito privato",
+  "summary": "Comprendi i cinque stati di calcolo OKI, perché contano le valutazioni giornaliere e come riconciliare la stima di Tresorium con il rendiconto annuale ufficiale del tuo istituto.",
+  "steps": {
+    "account_classification": {
+      "title": "Verifica la classificazione dei conti OKI",
+      "body": "Contrassegna solo i conti idonei nel tuo ambito privato — i dati familiari condivisi non vengono mai mescolati nei calcoli OKI."
+    },
+    "daily_valuations": {
+      "title": "Colma le lacune nelle valutazioni giornaliere",
+      "body": "La base imponibile si basa sul valore giornaliero medio degli attivi. Prezzi mancanti in una parte dell'anno attivano un avviso di lacuna di valutazione."
+    },
+    "denominator_compare": {
+      "title": "Controlla i denominatori provvisori",
+      "body": "In corso d'anno o prima della definizione ufficiale dei parametri di legge, il denominatore resta provvisorio e l'importo finale può ancora variare."
+    },
+    "statements": {
+      "title": "Riconcilia con il rendiconto annuale del provider",
+      "body": "Inserisci il valore annuale ufficiale del tuo istituto così Tresorium evidenzia subito eventuali differenze di riconciliazione."
+    },
+    "forecast_payment": {
+      "title": "Pianifica la tua riserva di liquidità fiscale",
+      "body": "Usa l'indicatore di stato per pianificare la cassa ricordando che gli stati simulati o stimati non sostituiscono i documenti fiscali ufficiali."
+    }
+  },
+  "copyBoxes": {
+    "oki_checklist": {
+      "label": "Checklist annuale OKI",
+      "content": "1. Inclusi solo i conti dell'ambito privato\n2. Nessuna lacuna di valutazione nelle posizioni quotate\n3. Stato verificato: simulazione / incompleto / provvisorio / stimato / finale\n4. Riconciliato con il rendiconto ufficiale dell'istituto"
+    }
+  },
+  "conditionalWarnings": {
+    "simulation": {
+      "title": "Stato: Simulazione",
+      "body": "Calcolo illustrativo eseguito per uno scenario di prova o prima dell'entrata in vigore dei parametri di legge definitivi."
+    },
+    "incomplete": {
+      "title": "Stato: Incompleto (lacune nei dati)",
+      "body": "Valutazioni giornaliere, cambi valutari o operazioni mancanti impediscono una stima completa — aggiorna prima Valutazioni in blocco."
+    },
+    "provisional": {
+      "title": "Stato: Provvisorio (anno aperto)",
+      "body": "Il denominatore di calendario o l'aliquota di legge non sono ancora definitivi per l'intero anno fiscale."
+    },
+    "estimated": {
+      "title": "Stato: Stimato",
+      "body": "I dati locali sono completi, ma il valore non è ancora stato riconciliato con il rendiconto annuale ufficiale dell'istituto."
+    },
+    "final": {
+      "title": "Stato: Finale (riconciliato)",
+      "body": "La copertura delle valutazioni è completa e riconciliata con il rendiconto annuale ufficiale."
+    }
+  },
+  "caveat": "I calcoli OKI restano rigorosamente nel tuo ambito privato e supportano monitoraggio e riconciliazione senza sostituire le dichiarazioni ufficiali.",
+  "primaryCtaLabel": "Vai al riepilogo annuale OKI",
+  "keywords": [
+    "oki",
+    "tasse",
+    "annuale",
+    "simulazione",
+    "provvisorio",
+    "stimato",
+    "finale",
+    "valutazioni"
+  ]
+}

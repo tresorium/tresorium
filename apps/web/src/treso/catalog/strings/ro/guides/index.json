@@ -1,0 +1,259 @@
+{
+  "csv-import": {
+    "title": "Import sigur al extraselor CSV",
+    "badge": "Local fără AI · Previzualizare înainte de salvare",
+    "summary": "Importă tranzacțiile bancare fără riscul duplicatelor. Tresorium construiește mai întâi o previzualizare completă, verifică datele și sumele și semnalează conflictele înainte ca ceva să atingă registrul.",
+    "keywords": [
+      "csv",
+      "import",
+      "extras",
+      "bancă",
+      "duplicate",
+      "conflicte",
+      "mapare",
+      "coloane"
+    ]
+  },
+  "inbox-automation": {
+    "title": "Automatizarea Inbox de pe telefon",
+    "badge": "Local fără AI · Doar alias + token",
+    "summary": "Redirecționează alertele de plată de pe Android sau iOS direct în coada de verificare Inbox din Tresorium. Evenimentele primite așteaptă confirmarea ta înainte să intre în registru.",
+    "keywords": [
+      "inbox",
+      "macrodroid",
+      "tasker",
+      "apple shortcuts",
+      "shortcuts",
+      "alias",
+      "telefon",
+      "automatizare",
+      "token"
+    ]
+  },
+  "tax-pit38": {
+    "title": "Raport fiscal de lucru PIT-38 (Polonia)",
+    "badge": "Polonia (PL) · Doar ciornă de lucru",
+    "summary": "Vezi pas cu pas cum potrivește Tresorium loturile închise prin FIFO, convertește valutele la cursurile NBP D-1 și semnalează lipsurile înainte să depui declarația oficială.",
+    "keywords": [
+      "pit-38",
+      "pit38",
+      "taxe",
+      "fifo",
+      "nbp",
+      "dividende",
+      "wht",
+      "pit-8c"
+    ]
+  },
+  "tax-oki": {
+    "title": "Rezumat anual OKI (Polonia)",
+    "badge": "Polonia (PL) · Doar domeniul privat",
+    "summary": "Înțelege cele cinci stări ale calculului OKI, de ce contează evaluările zilnice și cum să reconciliezi estimarea din Tresorium cu situația anuală oficială a instituției tale.",
+    "keywords": [
+      "oki",
+      "taxe",
+      "anual",
+      "simulare",
+      "provizoriu",
+      "estimat",
+      "final",
+      "evaluări"
+    ]
+  },
+  "receipt-lifecycle": {
+    "title": "Ciclul de viață al bonurilor și facturilor: Captură, Legătură, Garanție",
+    "badge": "Local fără AI · Arhivă criptată",
+    "summary": "Urmărește un document de la fotografia bonului sau fișierul PDF, prin mascarea sigură și verificarea câmpurilor, până la asocierea cu o tranzacție bancară și urmărirea garanției.",
+    "keywords": [
+      "bon",
+      "factură",
+      "arhivă",
+      "captură",
+      "cenzurare",
+      "garanție",
+      "pdf",
+      "legătură"
+    ]
+  },
+  "family-allowances": {
+    "title": "Alocații de familie și borcanele copiilor",
+    "badge": "Gestionat de tutori · Fără conturi pentru copii",
+    "summary": "Configurează alocații recurente, împărțiri procentuale pe borcane (cheltuieli, economii, dăruire) și un registru transparent fără a crea conturi de conectare pentru copii.",
+    "keywords": [
+      "alocații",
+      "borcane",
+      "copii",
+      "familie",
+      "tutori",
+      "istoric",
+      "împărțire"
+    ]
+  },
+  "household-privacy": {
+    "title": "Confidențialitatea în gospodărie: Ale mele, Ale noastre și Toate",
+    "badge": "Izolare strictă între membri",
+    "summary": "Înțelege exact cine vede ce într-un spațiu partajat de gospodărie și cum să coordonezi facturile comune fără a expune conturile private.",
+    "keywords": [
+      "gospodărie",
+      "familie",
+      "ale mele",
+      "ale noastre",
+      "toate",
+      "confidențialitate",
+      "vizibilitate",
+      "roluri"
+    ]
+  },
+  "business-jdg": {
+    "title": "Activitate independentă (JDG): ZUS, PIT, VAT și costuri",
+    "badge": "Spațiu dedicat de afaceri",
+    "summary": "Păstrează o delimitare clară între totalul numerarului firmei și fondurile cu adevărat disponibile după punerea deoparte a rezervelor lunare ZUS, PIT și VAT.",
+    "keywords": [
+      "afacere",
+      "jdg",
+      "zus",
+      "pit",
+      "vat",
+      "rezerve",
+      "costuri",
+      "facturi",
+      "flux de numerar"
+    ]
+  },
+  "accountant-pack": {
+    "title": "Pachet pentru contabil: ZIP simplu vs. .zip.age criptat",
+    "badge": "Re-autentificare · Livrare sigură",
+    "summary": "Exportă un pachet lunar complet de facturi și rezumate CSV/PDF, alegând între o arhivă ZIP simplă și un fișier .zip.age criptat cap-la-cap.",
+    "keywords": [
+      "contabil",
+      "pachet",
+      "zip",
+      "age",
+      "criptare",
+      "facturi",
+      "reautentificare",
+      "export"
+    ]
+  },
+  "broker-file-import": {
+    "title": "Import istoric de la broker (politică exclusiv prin fișiere)",
+    "badge": "Doar fișiere CSV/XLSX · Fără chei API broker",
+    "summary": "Importă tranzacții cu acțiuni, dividende și mișcări de numerar din extrasele brokerului, fără să oferi vreodată parole de brokeraj sau chei API.",
+    "keywords": [
+      "broker",
+      "import",
+      "fișier",
+      "csv",
+      "xlsx",
+      "ibkr",
+      "xtb",
+      "trading212",
+      "isin",
+      "mic",
+      "portofoliu"
+    ]
+  },
+  "emergency-recovery": {
+    "title": "Seif de urgență și recuperare offline cu age",
+    "badge": "Criptare offline .zip.age · Fără parole",
+    "summary": "Pregătește o hartă criptată cu instrucțiuni esențiale pentru cei dragi folosind criptarea cu cheie publică age, decriptabilă complet offline fără serverele Tresorium.",
+    "keywords": [
+      "urgență",
+      "seif",
+      "age",
+      "age-keygen",
+      "decriptare",
+      "recuperare",
+      "offline",
+      "backup"
+    ]
+  },
+  "connection-enable-banking": {
+    "title": "Enable Banking (Conexiuni bancare PSD2)",
+    "badge": "Mod personal gratuit · Doar-citire",
+    "summary": "Conectează-ți conturile bancare europene în Restricted Mode personal — Tresorium citește doar soldurile și istoricul, fără permisiuni de plată.",
+    "keywords": [
+      "enable banking",
+      "psd2",
+      "open banking",
+      "bancă",
+      "callback",
+      "redirecționare",
+      "rsa",
+      "pem"
+    ]
+  },
+  "connection-coingecko": {
+    "title": "CoinGecko (Cotații piețe crypto)",
+    "badge": "Plan Demo gratuit la înregistrare sau Pro",
+    "summary": "Actualizează automat prețurile crypto cu propria cheie BYOK — fără cheie poți actualiza în continuare prețurile manual sau prin CSV în Evaluări în lot.",
+    "keywords": [
+      "coingecko",
+      "cripto",
+      "bitcoin",
+      "eth",
+      "api",
+      "cheie",
+      "demo",
+      "pro"
+    ]
+  },
+  "connection-twelvedata": {
+    "title": "Twelve Data (Acțiuni și ETF-uri)",
+    "badge": "Plan Basic gratuit, în principal pentru bursele din SUA",
+    "summary": "Cheie opțională pentru actualizarea cotațiilor de acțiuni și ETF-uri. Pentru simbolurile din afara planului tău, Tresorium nu ghicește niciodată prețuri — le actualizezi în câteva secunde prin Evaluări în lot.",
+    "keywords": [
+      "twelvedata",
+      "twelve data",
+      "acțiuni",
+      "etf",
+      "bursă",
+      "mic",
+      "cotații"
+    ]
+  },
+  "connection-metalpriceapi": {
+    "title": "MetalpriceAPI (Metale prețioase)",
+    "badge": "Aur NBP gratuit · Cheie opțională",
+    "summary": "Fixingul NBP pentru aur în PLN/g funcționează complet gratuit, fără cheie API. Adaugă MetalpriceAPI dacă dorești cotații automate pentru argint, platină, paladiu sau aur în USD/EUR pe uncie troy.",
+    "keywords": [
+      "metalpriceapi",
+      "metale",
+      "aur",
+      "argint",
+      "platină",
+      "uncie",
+      "nbp"
+    ]
+  },
+  "connection-ai": {
+    "title": "AI opțional (Cheie BYOK proprie sau Ollama local)",
+    "badge": "Oprit implicit · Consimțăminte opționale",
+    "summary": "Întregul Tresorium, comenzile locale Treso și ghidurile funcționează fără AI. Dacă vrei analiză conversațională sau OCR pentru bonuri, conectează propria cheie cloud sau Ollama local.",
+    "keywords": [
+      "ai",
+      "byok",
+      "ollama",
+      "claude",
+      "openai",
+      "gemini",
+      "consimțământ",
+      "chat"
+    ]
+  },
+  "backup-restore": {
+    "title": "Backup și restaurare sigură",
+    "badge": "Local fără AI · Previzualizare înainte de scriere",
+    "summary": "Descarcă o arhivă portabilă completă (CSV, JSON, atașamente și manifest SHA-256) sau rulează o previzualizare de restaurare pentru a verifica numărul de înregistrări din fiecare tabel înainte de a scrie date.",
+    "keywords": [
+      "backup",
+      "export",
+      "restaurare",
+      "zip",
+      "arhivă",
+      "sha256",
+      "manifest",
+      "recuperare"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Volitelná AI (Vlastní klíč BYOK nebo lokální Ollama)",
+  "badge": "Ve výchozím nastavení vypnuto · Volitelné souhlasy",
+  "summary": "Celé Tresorium, lokální příkazy Treso i průvodci fungují bez AI. Pokud chcete konverzační analýzy nebo OCR účtenek, připojte vlastní klíč cloudového poskytovatele nebo lokální Ollama.",
+  "steps": {
+    "choose_mode": {
+      "title": "Zvolte cloud BYOK nebo lokální Ollama",
+      "body": "Vyberte mezi vlastním API klíčem (Claude, OpenAI, Gemini, OpenRouter) nebo lokálním serverem Ollama nakonfigurovaným správcem."
+    },
+    "save_provider": {
+      "title": "Uložte konfiguraci v nastavení AI a souhlas",
+      "body": "Zapečeťte svůj API klíč v trezoru pracovního prostoru nebo zvolte lokální Ollama a ověřte aktivního hostitele příjemce dat."
+    },
+    "enable_consents": {
+      "title": "Zapněte pouze ty souhlasy, které chcete",
+      "body": "Přepínejte AI chat, OCR účtenek a návrhy kategorií nezávisle — kdykoli se jedním kliknutím vrátíte do přísně lokálního režimu."
+    }
+  },
+  "copyBoxes": {
+    "ai_checklist": {
+      "label": "Bezpečnostní pojistky ochrany soukromí AI",
+      "content": "• Konverzace v chatu žijí výhradně v paměti prohlížeče\n• Čísla karet (PAN), CVV a PIN jsou blokována na obou stranách\n• Nástroje AI nikdy neupravují záznamy účetní knihy bez vašeho výslovného kliknutí na Potvrdit"
+    }
+  },
+  "externalLinks": {
+    "signup": "Otevřít konzoli AI poskytovatele (Anthropic)"
+  },
+  "caveat": "I se zapnutou AI prochází každá zápisová akce kartou náhledu návrhu s přesným rozdílem změn a vyžaduje vaše výslovné potvrzení.",
+  "primaryCtaLabel": "Otevřít nastavení AI a souhlas",
+  "keywords": [
+    "ai",
+    "byok",
+    "ollama",
+    "claude",
+    "openai",
+    "gemini",
+    "souhlasy",
+    "chat"
+  ]
+}

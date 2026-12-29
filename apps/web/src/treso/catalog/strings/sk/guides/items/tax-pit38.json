@@ -1,0 +1,59 @@
+{
+  "title": "Pracovný daňový podklad PIT-38 (Poľsko)",
+  "badge": "Poľsko (PL) · Len pracovný podklad",
+  "summary": "Prejdite si krok za krokom, ako Tresorium páruje uzavreté dávky metódou FIFO, prepočítava meny kurzami NBP D-1 a upozorňuje na medzery pred podaním oficiálneho priznania.",
+  "steps": {
+    "year_rules": {
+      "title": "Vyberte daňový rok a overte súlad pravidiel",
+      "body": "Potvrďte, že zvolený daňový rok zodpovedá implementovanej sade pravidiel. Ak sa zobrazí upozornenie na nesúlad pravidiel, berte sumy iba ako orientačné."
+    },
+    "lots_fifo": {
+      "title": "Skontrolujte uzavreté dávky a nadobúdaciu cenu FIFO",
+      "body": "Tresorium páruje predaje s najstaršími nákupnými dávkami (FIFO) a prepočítava príjmy aj náklady na PLN oficiálnym kurzom NBP z predchádzajúceho pracovného dňa (D-1)."
+    },
+    "dividends_wht": {
+      "title": "Overte zahraničné dividendy a zrážkovú daň WHT",
+      "body": "Skontrolujte, či každá zahraničná dividenda obsahuje hrubú sumu aj zrazenú daň (WHT) v mene výplaty, aby sa správne vypočítal doplatok dane v Poľsku."
+    },
+    "exclusions": {
+      "title": "Potvrďte vylúčenie IKE, IKZE, PPK a OIPE",
+      "body": "Daňovo zvýhodnené poľské dôchodkové obaly sú z PIT-38 automaticky vylúčené. Skontrolujte priradenie portfólií, aby boli účty správne klasifikované."
+    },
+    "reconcile": {
+      "title": "Odsúhlaste s formulárom PIT-8C a výpismi brokera",
+      "body": "Pred podaním oficiálneho daňového priznania vždy porovnajte pracovné súčty s oficiálnymi formulármi PIT-8C alebo ročnými výpismi brokera."
+    }
+  },
+  "copyBoxes": {
+    "pit38_checklist": {
+      "label": "Kontrolný zoznam pred podaním priznania",
+      "content": "1. Daňový rok zodpovedá implementovaným pravidlám zostavy\n2. Všetky nákupy a predaje sú zapísané bez medzier\n3. Úplné kurzy NBP D-1 pre cudzie meny\n4. Zahraničné dividendy obsahujú zrazenú daň WHT\n5. Odsúhlasené s PIT-8C / ročným výpisom brokera"
+    }
+  },
+  "conditionalWarnings": {
+    "draft_only": {
+      "title": "Iba pracovný podklad — nie oficiálne daňové priznanie",
+      "body": "Tresorium pripravuje pomocný pracovný prehľad, nie oficiálne daňové podanie ani daňové poradenstvo. Pred podaním vždy overte čísla podľa PIT-8C alebo s kvalifikovaným poradcom."
+    },
+    "rules_mismatch": {
+      "title": "Nesúlad daňového roka so sadou pravidiel",
+      "body": "Zvolený daňový rok nezodpovedá overenej sade pravidiel pre daný rok — zákonné sadzby a prahy skontrolujte ručne."
+    },
+    "incomplete": {
+      "title": "Zistené chýbajúce údaje alebo kurzy NBP",
+      "body": "Jednej alebo viacerým transakciám chýbajú FX snímky alebo nákupné dávky. Doplňte chýbajúce obchody v Investíciách alebo obnovte bezplatné kurzy NBP."
+    }
+  },
+  "caveat": "PIT-38 sa vzťahuje výlučne na poľskú daňovú rezidenciu (PL) a závisí od úplnej evidencie obchodov a dividend.",
+  "primaryCtaLabel": "Prejsť na stav zostavy PIT-38",
+  "keywords": [
+    "pit-38",
+    "pit38",
+    "daň",
+    "fifo",
+    "nbp",
+    "dividendy",
+    "wht",
+    "pit-8c"
+  ]
+}

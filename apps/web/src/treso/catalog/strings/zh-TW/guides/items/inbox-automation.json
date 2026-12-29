@@ -1,0 +1,78 @@
+{
+  "title": "手機收件匣自動記帳",
+  "badge": "本機無 AI · 僅需別名與權杖",
+  "summary": "將 Android 或 iOS 的付款通知直接轉送至 Tresorium 財務收件匣審核佇列。所有傳入事件皆須經您確認後才會入帳。",
+  "steps": {
+    "enable_module": {
+      "title": "確認已啟用財務收件匣模組",
+      "body": "請於「工作區設定」確認目標工作區已開啟「財務收件匣」模組。"
+    },
+    "create_alias": {
+      "title": "於安全性畫面建立帳戶別名",
+      "body": "在「安全與存取」畫面建立連結至帳戶的簡短別名（例如 personal-card）— 手機端無須傳送原始 IBAN 或內部 ID。"
+    },
+    "create_token": {
+      "title": "產生最小權限裝置權杖",
+      "body": "建立僅限收件匣寫入權限的專用個人存取權杖 (PAT)，並一次性直接複製至手機自動化應用程式中。"
+    },
+    "configure_device": {
+      "title": "於手機設定 HTTP POST 請求",
+      "body": "套用下方的標頭與 JSON 內容範本（每筆事件皆須附帶唯一 Idempotency-Key），並依下方對應工具說明進行設定。"
+    },
+    "test_event": {
+      "title": "傳送測試事件並於收件匣核准",
+      "body": "傳送一筆小額測試通知，開啟 Tresorium 收件匣進行核准或略過 — 具有相同 Idempotency-Key 的重試請求會安全去重。"
+    }
+  },
+  "copyBoxes": {
+    "inbox_json_template": {
+      "label": "JSON 內容範本（不含機密資料）",
+      "hint": "負的最小貨幣單位代表支出（例如 -4299 = -42.99）。請將 accountAlias 替換為在安全性頁面建立的別名。"
+    },
+    "inbox_headers_template": {
+      "label": "HTTP 標頭範本",
+      "hint": "僅於手機自動化應用程式內將 <device-inbox-token> 替換為您的 PAT — 切勿將有效權杖貼入備忘錄或聊天室。"
+    }
+  },
+  "variants": {
+    "macrodroid": {
+      "label": "MacroDroid（Android）",
+      "body": "觸發條件：收到銀行應用程式通知。動作：HTTP 請求 (POST)，搭配 application/json、Authorization Bearer 標頭，以及以時間戳記 + 金額組成的 Idempotency-Key。"
+    },
+    "tasker": {
+      "label": "Tasker（Android）",
+      "body": "設定檔：Event → UI → Notification（銀行應用程式）。任務：使用金額與商家的區域變數，透過 HTTP Request POST 傳送上述 JSON 內容。"
+    },
+    "apple_shortcuts": {
+      "label": "Apple Shortcuts（iOS）",
+      "body": "自動化：Apple Pay 交易（錢包）。動作：以 POST 方式執行「取得 URL 內容」，設定 Authorization 與 Idempotency-Key 標頭，並帶入交易金額與商家名稱。"
+    },
+    "custom": {
+      "label": "自訂指令碼 / Webhook",
+      "body": "向您的 Tresorium 執行個體 /api/v1/inbox 發送 HTTPS POST 請求，並附帶唯一的 Idempotency-Key 標頭，確保網路重試不致重複建帳。"
+    }
+  },
+  "conditionalWarnings": {
+    "no_sensitive_payload": {
+      "title": "切勿傳送完整卡號或簡訊驗證碼",
+      "body": "JSON 內容僅可包含金額、幣別、時間戳記、商家與別名。嚴格禁止傳送信用卡號 (PAN)、CVV/CVC 或一次性驗證碼。"
+    },
+    "no_aliases": {
+      "title": "尚未設定任何帳戶別名",
+      "body": "您尚未於「安全與存取」畫面建立收件匣別名。從手機傳送事件前，請先新增至少一個別名。"
+    }
+  },
+  "caveat": "每筆收件匣事件都會先進入審核佇列 — 未經您核准或明確規則授權，外部通知絕不會自動登錄至帳本。",
+  "primaryCtaLabel": "前往安全性畫面設定別名",
+  "keywords": [
+    "收件匣",
+    "macrodroid",
+    "tasker",
+    "apple shortcuts",
+    "捷徑",
+    "別名",
+    "手機",
+    "自動化",
+    "權杖"
+  ]
+}

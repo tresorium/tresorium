@@ -1,0 +1,51 @@
+{
+  "title": "Pacote para o contador: ZIP padrão vs. .zip.age criptografado",
+  "badge": "Reautenticação · Entrega segura",
+  "summary": "Exporte um pacote mensal completo de faturas e resumos em CSV/PDF, escolhendo entre ZIP comum e .zip.age com criptografia ponta a ponta.",
+  "steps": {
+    "select_period": {
+      "title": "Selecione o mês ou trimestre contábil",
+      "body": "Escolha o período exato para envio — o Tresorium reúne automaticamente as faturas correspondentes e os livros de resumo."
+    },
+    "verify_invoices": {
+      "title": "Verifique a integridade e os totais das faturas",
+      "body": "Confira se todas as faturas de venda e compra do período selecionado estão anexadas com datas e valores exatos."
+    },
+    "choose_encryption": {
+      "title": "Escolha ZIP comum ou .zip.age criptografado",
+      "body": "Escolha .zip.age sempre que enviar o arquivo por e-mail ou mensageiro usando a chave pública age do seu contador. Use ZIP comum apenas para upload direto em um portal contábil criptografado."
+    },
+    "reauthenticate": {
+      "title": "Faça reautenticação antes de baixar",
+      "body": "Gerar o pacote exige uma confirmação recente por senha ou Passkey para proteger documentos empresariais em sessões abertas."
+    },
+    "deliver_safely": {
+      "title": "Envie por um canal seguro",
+      "body": "Encaminhe o arquivo baixado ao seu contador e nunca envie chaves ou senhas na mesma mensagem que o arquivo."
+    }
+  },
+  "copyBoxes": {
+    "accountant_checklist": {
+      "label": "Comparação: ZIP vs. .zip.age",
+      "content": "• ZIP — apenas para envio direto no portal HTTPS do seu contador\n• .zip.age — criptografado ponta a ponta com a chave pública age do destinatário (seguro até por e-mail comum)"
+    }
+  },
+  "conditionalWarnings": {
+    "zip_vs_age": {
+      "title": "Quando escolher ZIP vs. .zip.age criptografado",
+      "body": "O ZIP padrão não é criptografado — envie-o apenas para um portal contábil HTTPS confiável. Para anexos de e-mail, escolha .zip.age criptografado com a chave pública age do seu contador."
+    }
+  },
+  "caveat": "Os pacotes são gerados sob demanda a partir dos registros atuais do Espaço empresarial — revise os totais do resumo antes de enviar.",
+  "primaryCtaLabel": "Ir para o seletor de período do pacote",
+  "keywords": [
+    "contador",
+    "pacote",
+    "zip",
+    "age",
+    "criptografia",
+    "faturas",
+    "reautenticação",
+    "exportar"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Podnikání (JDG): ZUS, PIT, VAT a náklady",
+  "badge": "Vyhrazený Podnikatelský prostor",
+  "summary": "Udržujte jasnou hranici mezi celkovou firemní hotovostí a skutečně volnými prostředky po odložení měsíčních rezerv na ZUS, PIT a VAT.",
+  "steps": {
+    "workspace_month": {
+      "title": "Ověřte, že jste v Podnikatelském prostoru",
+      "body": "Podnikatelské nástroje fungují výhradně uvnitř vyhrazeného Podnikatelského prostoru, aby faktury a daňové rezervy zůstaly oddělené od rozpočtů domácnosti."
+    },
+    "profile_or_manual": {
+      "title": "Nastavte daňový profil nebo ruční rezervy",
+      "body": "V Profilu zadejte formu zdanění, status plátce VAT a výchozí sociální odvody — nebo zadávejte cílové měsíční rezervy ručně."
+    },
+    "invoices_costs": {
+      "title": "Zapisujte vydané faktury a potvrzujte nákupní náklady",
+      "body": "Přikládejte nákupní faktury na kartě Náklady a daně a označujte je jako potvrzené — nepotvrzené koncepty se zobrazují zvlášť."
+    },
+    "check_reserves": {
+      "title": "Zkontrolujte volnou hotovost po odečtení rezerv",
+      "body": "Přehled rezerv odečítá neuhrazené závazky ZUS, PIT a VAT od firemní hotovosti, takže vidíte, kolik peněz máte skutečně k dispozici."
+    },
+    "record_payment": {
+      "title": "Označte zaplacené daně a exportujte podklady pro účetní",
+      "body": "Po odeslání plateb označte rezervy jako uhrazené a na kartě Pro účetní vygenerujte měsíční balíček."
+    }
+  },
+  "copyBoxes": {
+    "jdg_checklist": {
+      "label": "Měsíční podnikatelský rytmus",
+      "content": "1. Zapsat všechny měsíční příjmové a nákladové faktury\n2. Potvrdit faktury na kartě Náklady a daně\n3. Zkontrolovat rezervy ZUS / PIT / VAT a volnou hotovost\n4. Označit uhrazené zákonné odvody\n5. Exportovat balíček Pro účetní"
+    }
+  },
+  "conditionalWarnings": {
+    "workspace_required": {
+      "title": "Vyžaduje vyhrazený Podnikatelský prostor",
+      "body": "Právě se nacházíte v osobním nebo rodinném prostoru. Chcete-li používat nástroje pro JDG, přepněte se do Podnikatelského prostoru nebo si jej vytvořte."
+    },
+    "unpaid_reserves": {
+      "title": "Máte neuhrazené rezervy ZUS / PIT / VAT",
+      "body": "Nechte vyčleněné daňové prostředky oddělené dříve, než si převedete přebytečný zisk na osobní účet."
+    },
+    "unconfirmed_invoices": {
+      "title": "Některé faktury čekají na potvrzení",
+      "body": "Před vytvořením měsíčního balíčku pro účetní potvrďte čekající nákupní faktury na kartě Náklady a daně."
+    }
+  },
+  "caveat": "Odhady rezerv pomáhají chránit peněžní tok — oficiální daňová podání by měla vždy potvrdit vaše účetní.",
+  "primaryCtaLabel": "Přejít na podnikatelské rezervy",
+  "keywords": [
+    "podnikání",
+    "jdg",
+    "zus",
+    "pit",
+    "vat",
+    "rezervy",
+    "náklady",
+    "faktury",
+    "peněžní tok"
+  ]
+}

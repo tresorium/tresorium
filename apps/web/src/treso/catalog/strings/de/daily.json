@@ -1,0 +1,268 @@
+{
+  "dash-day0-start": {
+    "title": "So startest du in 2 Minuten",
+    "body": "Lege dein Hauptkonto an oder lade einen CSV-Kontoauszug hoch — dein Tresor berechnet sofort exakte Salden, Kategorien und deinen Monatsüberblick.",
+    "actionLabel": "CSV-Auszug importieren",
+    "keywords": [
+      "start",
+      "konto",
+      "csv",
+      "import",
+      "einstieg"
+    ]
+  },
+  "dash-vault-overview": {
+    "title": "Dein Tresor ruhig auf einen Blick",
+    "body": "Die obere Tresor-Karte zeigt deinen exakten Nettosaldo und den 12-Monats-Verlauf. Offene Einträge bleiben ordentlich im zentralen Prüf-Button gebündelt.",
+    "actionLabel": "Vermögens-Hub öffnen",
+    "keywords": [
+      "übersicht",
+      "tresor",
+      "nettovermögen",
+      "verlauf"
+    ]
+  },
+  "tx-quick-entry": {
+    "title": "Schnelleingabe & automatische Regeln",
+    "body": "Sobald du einem Empfänger eine Kategorie zuweist, kann Tresorium eine Regel speichern, damit künftige Buchungen automatisch kategorisiert werden.",
+    "actionLabel": "Kategorien & Regeln",
+    "keywords": [
+      "buchungen",
+      "ausgabe",
+      "einnahme",
+      "regeln",
+      "kategorien"
+    ]
+  },
+  "import-banks-guide": {
+    "title": "Sichere Vorschau vor dem Import",
+    "body": "Jeder CSV-Import zeigt zuerst eine vollständige Vorschau und markiert mögliche Duplikate, bevor auch nur eine Buchung dein Hauptbuch berührt.",
+    "actionLabel": "CSV-Import-Anleitung",
+    "keywords": [
+      "import",
+      "csv",
+      "bank",
+      "duplikate",
+      "kontoauszug"
+    ]
+  },
+  "dash-day0-first-tx": {
+    "title": "Konto bereit — erste Buchung oder CSV hinzufügen",
+    "body": "Dein Konto ist angelegt, das Hauptbuch ist aber noch leer. Lade einen aktuellen CSV-Auszug hoch oder gib eine Ausgabe in Treso ein (z. B. „45,50 Bäckerei“), um die Diagramme mit Leben zu füllen.",
+    "actionLabel": "CSV-Import Schritt für Schritt",
+    "keywords": [
+      "start",
+      "erste",
+      "buchung",
+      "csv",
+      "import"
+    ]
+  },
+  "accounts-opening-balance": {
+    "title": "Anfangssaldo & Grenze zwischen Privat und Gemeinsam",
+    "body": "Trage für den Starttag einen exakten Anfangssaldo ein, damit Tresorium centgenau zu deiner Bank passt. Privat vs. Gemeinsam steuert die Sichtbarkeit im Haushalt.",
+    "actionLabel": "Wie Haushalts-Privatsphäre funktioniert",
+    "keywords": [
+      "konten",
+      "konto",
+      "anfangssaldo",
+      "saldo",
+      "privat",
+      "gemeinsam"
+    ]
+  },
+  "accounts-opening-unknown": {
+    "title": "Fehlenden Anfangssaldo ergänzen",
+    "body": "Bei mindestens einem Konto fehlt noch der Anfangssaldo. Ohne diesen Wert spiegelt der berechnete Saldo nur importierte Buchungen statt deines echten Kontostands wider.",
+    "actionLabel": "Konten öffnen",
+    "keywords": [
+      "anfangssaldo",
+      "saldo",
+      "fehlt",
+      "konto"
+    ]
+  },
+  "tx-transfer-vs-expense": {
+    "title": "Eigene Umbuchungen sind keine Ausgaben",
+    "body": "Wenn du Geld zwischen eigenen Konten verschiebst (Tagesgeld oder Kreditkartenausgleich), wähle Umbuchung statt Ausgabe, damit deine Monatsausgaben exakt bleiben.",
+    "actionLabel": "Kategoriefeld fokussieren",
+    "keywords": [
+      "umbuchung",
+      "ausgabe",
+      "buchungen",
+      "doppelzählung",
+      "kategorie"
+    ]
+  },
+  "import-conflicts-help": {
+    "title": "Markierte Konflikte vor dem Speichern klären",
+    "body": "Die Vorschau hat Zeilen erkannt, die zu bestehenden Buchungen passen. Prüfe jeden Konflikt und wähle Überspringen oder Trotzdem importieren, bevor du den Stapel speicherst.",
+    "actionLabel": "CSV-Anleitung öffnen",
+    "keywords": [
+      "import",
+      "konflikte",
+      "duplikate",
+      "csv",
+      "vorschau"
+    ]
+  },
+  "import-invalid-rows-help": {
+    "title": "Fehlerhafte Zeilen in deiner CSV-Datei beheben",
+    "body": "Einige Zeilen enthalten ein ungültiges Datum, einen fehlerhaften Betrag oder eine unbekannte Währung. Prüfe die Spaltenzuordnung in der Vorschau — fehlerhafte Zeilen werden niemals stillschweigend importiert.",
+    "actionLabel": "CSV-Beispiellayout anzeigen",
+    "keywords": [
+      "import",
+      "ungültig",
+      "zeilen",
+      "csv",
+      "format",
+      "trennzeichen"
+    ]
+  },
+  "inbox-automation-overview": {
+    "title": "Posteingang: sichere Prüfliste für Handy-Benachrichtigungen",
+    "body": "Zahlungshinweise von MacroDroid, Tasker oder Apple Shortcuts landen hier zuerst zur Prüfung. Nichts gelangt ins Hauptbuch, bis du es freigibst.",
+    "actionLabel": "Handy-Einrichtung Schritt für Schritt",
+    "keywords": [
+      "posteingang",
+      "handy",
+      "macrodroid",
+      "tasker",
+      "shortcuts",
+      "automatisierung",
+      "benachrichtigungen"
+    ]
+  },
+  "inbox-review-queue-help": {
+    "title": "Offene Posteingangs-Ereignisse warten auf deine Entscheidung",
+    "body": "Gib gültige Zahlungshinweise frei, weise Kategorien zu oder verwerfe Duplikate. Verworfene Ereignisse mit demselben Idempotency-Key tauchen nicht erneut auf.",
+    "actionLabel": "Wie der Posteingang funktioniert",
+    "keywords": [
+      "posteingang",
+      "warteschlange",
+      "offen",
+      "prüfung"
+    ]
+  },
+  "cashflow-sankey-overview": {
+    "title": "Das Sankey-Cashflow-Diagramm richtig lesen",
+    "body": "Das Diagramm trennt Einnahmen links von Ausgaben und Ersparnissen rechts. Bestätigte interne Umbuchungen zwischen eigenen Konten werden automatisch ausgeschlossen, damit Summen nicht verfälscht werden.",
+    "actionLabel": "Buchungen prüfen",
+    "keywords": [
+      "cashflow",
+      "sankey",
+      "einnahmen",
+      "ausgaben",
+      "ersparnisse",
+      "umbuchungen"
+    ]
+  },
+  "cashflow-bars-mobile": {
+    "title": "Kategoriebalken und schneller Detailblick",
+    "body": "Tippe auf einen Kategoriebalken, um direkt zu den zugrunde liegenden Buchungen im gewählten Zeitraum zu springen. Zwischen kompakten Balken und dem vollständigen Sankey-Fluss kannst du jederzeit wechseln.",
+    "keywords": [
+      "cashflow",
+      "balken",
+      "mobil",
+      "kategorien",
+      "details"
+    ]
+  },
+  "cashflow-compare-yearly": {
+    "title": "Monate vergleichen und Jahrestrends erkennen",
+    "body": "Nutze den Vergleich, um genaue Veränderungen von Monat zu Monat je Kategorie zu sehen, oder wechsle zur Jahresansicht für alle 12 Monate nebeneinander in exakten Cent-Einheiten.",
+    "keywords": [
+      "cashflow",
+      "vergleich",
+      "jahresansicht",
+      "trend",
+      "monat"
+    ]
+  },
+  "cashflow-uncategorized-signal": {
+    "title": "Unkategorisierte Buchungen in diesem Zeitraum",
+    "body": "Einige Buchungen in diesem Zeitraum haben noch keine Kategorie. Ordne sie zu oder lege eine deterministische Regel an, damit künftige Berichte automatisch sauber bleiben.",
+    "actionLabel": "Kategorien & Regeln öffnen",
+    "keywords": [
+      "unkategorisiert",
+      "regeln",
+      "kategorien",
+      "cashflow"
+    ]
+  },
+  "banks-ais-readonly": {
+    "title": "Schreibgeschütztes Open Banking (AIS) & 90-Tage-Freigabe",
+    "body": "Bankverbindungen nutzen ausschließlich schreibgeschützten Kontoinformationszugriff (AIS) — Tresorium kann niemals Zahlungen auslösen. Bankfreigaben gelten meist 90 Tage und lassen sich jederzeit erneuern oder widerrufen.",
+    "actionLabel": "Enable-Banking-Anleitung",
+    "keywords": [
+      "banken",
+      "enable banking",
+      "ais",
+      "psd2",
+      "freigabe",
+      "schreibgeschützt"
+    ]
+  },
+  "banks-consent-expiring-signal": {
+    "title": "Bankfreigabe läuft innerhalb von 14 Tagen ab",
+    "body": "Erneuere deine Bankautorisierung rechtzeitig vor Ablauf, damit automatische Umsatzabrufe lückenlos weiterlaufen.",
+    "keywords": [
+      "bank",
+      "freigabe",
+      "läuft ab",
+      "erneuern",
+      "90 tage"
+    ]
+  },
+  "banks-connection-expired-signal": {
+    "title": "Eine Bankverbindung ist abgelaufen",
+    "body": "Verbinde die Bank erneut, um wieder aktuelle Auszüge abzurufen. Bereits synchronisierte Buchungen bleiben sicher in deinem Hauptbuch gespeichert.",
+    "keywords": [
+      "bank",
+      "abgelaufen",
+      "neu verbinden",
+      "sync"
+    ]
+  },
+  "rules-priority-order": {
+    "title": "So funktioniert die Priorität deterministischer Regeln",
+    "body": "Regeln greifen immer vor jedem optionalen KI-Vorschlag, sortiert nach Priorität (kleinere Zahl gewinnt zuerst). Du kannst Regex-Muster testen oder jederzeit ein regionales Starterpaket installieren.",
+    "keywords": [
+      "regeln",
+      "priorität",
+      "regex",
+      "kategorisierung",
+      "regelpaket"
+    ]
+  },
+  "rules-categories-hierarchy": {
+    "title": "Zweistufige Kategorien und sicheres Archivieren",
+    "body": "Halte Hauptkategorien übersichtlich (z. B. Wohnen, Lebensmittel, Mobilität) mit optionalen Unterkategorien darunter. Durch Archivieren verschwindet eine Kategorie aus Auswahlmenüs, historische Berichte bleiben aber vollständig erhalten.",
+    "keywords": [
+      "kategorien",
+      "hierarchie",
+      "archivieren",
+      "unterkategorien"
+    ]
+  },
+  "rules-tags-crosscut": {
+    "title": "Übergreifende Tags ohne doppelte Kategorien",
+    "body": "Nutze Tags für Themen über mehrere Kategorien hinweg — etwa eine Reise, steuerlich absetzbare Kosten oder erstattungsfähige Auslagen — statt deinen Kategoriebaum aufzublähen.",
+    "keywords": [
+      "tags",
+      "schlagwörter",
+      "filter",
+      "kategorien"
+    ]
+  },
+  "rules-empty-signal": {
+    "title": "Noch keine aktiven Kategorisierungsregeln",
+    "body": "Erstelle deine erste Regel für einen wiederkehrenden Empfänger oder wende ein Starter-Regelpaket an, damit importierte Buchungen sich selbst kategorisieren.",
+    "keywords": [
+      "regeln",
+      "starter",
+      "leer",
+      "automatisierung"
+    ]
+  }
+}

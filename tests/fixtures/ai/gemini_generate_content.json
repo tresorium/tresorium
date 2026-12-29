@@ -1,0 +1,84 @@
+{
+  "provider": "gemini",
+  "protocolProfile": "gemini_generate_content",
+  "model": "gemini-2.5-flash",
+  "expectedHost": "generativelanguage.googleapis.com",
+  "expectedPath": "/v1beta/models/gemini-2.5-flash:generateContent",
+  "expectedAuthHeader": "x-goog-api-key",
+  "assistantRound1ToolCall": {
+    "candidates": [
+      {
+        "content": {
+          "role": "model",
+          "parts": [
+            {
+              "functionCall": {
+                "name": "get_spending_breakdown",
+                "args": {
+                  "from": "2026-06-01",
+                  "to": "2026-06-30"
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "assistantRound2Final": {
+    "candidates": [
+      {
+        "content": {
+          "role": "model",
+          "parts": [
+            {
+              "text": "Podsumowanie Gemini: wydatki za czerwiec 2026 zweryfikowane."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "receiptImageOcrExactBigInt": {
+    "candidates": [
+      {
+        "content": {
+          "role": "model",
+          "parts": [
+            {
+              "text": "{\"vendor\":\"Market Gemini\",\"day\":\"2026-06-17\",\"currency\":\"PLN\",\"minor\":\"9007199254740999\",\"items\":[{\"label\":\"Produkt 1\",\"minor\":\"9007199254740993\",\"categoryId\":null},{\"label\":\"Produkt 2\",\"minor\":\"6\",\"categoryId\":null}]}"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "bankPdfPreview": {
+    "candidates": [
+      {
+        "content": {
+          "role": "model",
+          "parts": [
+            {
+              "text": "{\"rows\":[{\"bookedOn\":\"2026-06-18\",\"amountMinor\":\"-7500\",\"currency\":\"PLN\",\"payee\":\"Piekarnia\",\"memo\":\"Pieczywo\"}]}"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "promptInjectionCardSecret": {
+    "candidates": [
+      {
+        "content": {
+          "role": "model",
+          "parts": [
+            {
+              "text": "{\"vendor\":\"Sklep\",\"day\":\"2026-06-17\",\"currency\":\"PLN\",\"minor\":\"1500\",\"items\":[],\"cvv\":\"999\"}"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

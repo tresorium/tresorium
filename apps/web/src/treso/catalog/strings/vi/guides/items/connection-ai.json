@@ -1,0 +1,40 @@
+{
+  "title": "AI tùy chọn (Khóa BYOK riêng hoặc Ollama cục bộ)",
+  "badge": "Mặc định tắt · Chấp thuận theo từng tính năng",
+  "summary": "Toàn bộ Tresorium, các lệnh Treso nội bộ và kho hướng dẫn đều hoạt động mà không cần AI. Nếu muốn trò chuyện phân tích hoặc OCR biên lai, bạn có thể kết nối khóa đám mây riêng hoặc Ollama cục bộ.",
+  "steps": {
+    "choose_mode": {
+      "title": "Chọn khóa BYOK đám mây hoặc Ollama cục bộ",
+      "body": "Quyết định giữa khóa API cá nhân (Claude, OpenAI, Gemini, OpenRouter) hoặc máy chủ Ollama cục bộ do quản trị viên cấu hình."
+    },
+    "save_provider": {
+      "title": "Lưu cấu hình trong Cài đặt AI & chấp thuận",
+      "body": "Niêm phong khóa API của bạn trong két không gian làm việc hoặc chọn Ollama cục bộ và xác nhận đúng máy chủ tiếp nhận đang hoạt động."
+    },
+    "enable_consents": {
+      "title": "Chỉ bật các quyền chấp thuận bạn thực sự cần",
+      "body": "Bật hoặc tắt độc lập cho trò chuyện Treso, OCR biên lai và gợi ý danh mục — bạn có thể quay về chế độ hoàn toàn nội bộ không dùng AI bất cứ lúc nào chỉ với một cú nhấp."
+    }
+  },
+  "copyBoxes": {
+    "ai_checklist": {
+      "label": "Hàng rào bảo vệ quyền riêng tư khi dùng AI",
+      "content": "• Hội thoại trò chuyện chỉ lưu tạm trong bộ nhớ trình duyệt\n• Số thẻ (PAN), CVV và PIN bị chặn ở cả hai đầu\n• Công cụ AI không bao giờ sửa sổ cái nếu thiếu cú nhấp Xác nhận của bạn"
+    }
+  },
+  "externalLinks": {
+    "signup": "Mở bảng điều khiển nhà cung cấp AI (Anthropic)"
+  },
+  "caveat": "Ngay cả khi bật AI, mọi thao tác ghi dữ liệu đều đi qua thẻ đề xuất xem trước có bảng đối chiếu chi tiết và cần sự xác nhận rõ ràng của bạn.",
+  "primaryCtaLabel": "Mở Cài đặt AI & chấp thuận",
+  "keywords": [
+    "ai",
+    "byok",
+    "ollama",
+    "claude",
+    "openai",
+    "gemini",
+    "chấp thuận",
+    "trò chuyện"
+  ]
+}

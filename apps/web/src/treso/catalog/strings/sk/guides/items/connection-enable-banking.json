@@ -1,0 +1,39 @@
+{
+  "title": "Enable Banking (otvorené bankovníctvo PSD2)",
+  "badge": "Bezplatný osobný režim · Len na čítanie",
+  "summary": "Pripojte svoje európske bankové účty v osobnom Restricted Mode — Tresorium číta iba zostatky a históriu, bez oprávnenia zadávať platby.",
+  "steps": {
+    "open_panel": {
+      "title": "Prihláste sa do Enable Banking Control Panel",
+      "body": "Vytvorte bezplatnú osobnú aplikáciu v režime Restricted Mode určenú na pripojenie vašich vlastných bankových účtov."
+    },
+    "register_callback": {
+      "title": "Povoľte vyššie uvedenú Redirect URL a stiahnite RSA kľúč",
+      "body": "Skopírujte pevnú adresu spätného volania zobrazenú vyššie v tomto sprievodcovi, pridajte ju medzi povolené Redirect URL v Enable Banking a potom vygenerujte a stiahnite súkromný RSA kľúč (PEM)."
+    },
+    "save_credentials": {
+      "title": "Zapečaťte Application ID a PEM kľúč v trezore",
+      "body": "Vložte obe hodnoty do karty Enable Banking v Tresorium, uložte ich do šifrovaného trezoru a pripojte svoje banky na obrazovke Bankové prepojenia."
+    }
+  },
+  "copyBoxes": {
+    "enable_banking_callback": {
+      "label": "Pevná Redirect URL"
+    }
+  },
+  "externalLinks": {
+    "signup": "Otvoriť Enable Banking Control Panel"
+  },
+  "caveat": "Prístup PSD2 je striktne len na čítanie a vyžaduje pravidelné obnovenie bankového súhlasu (zvyčajne každých 90–180 dní). V produkcii zaregistrujte verejnú HTTPS doménu vašej inštancie Tresorium.",
+  "primaryCtaLabel": "Prejsť na formulár Enable Banking",
+  "keywords": [
+    "enable banking",
+    "psd2",
+    "otvorené bankovníctvo",
+    "banka",
+    "callback",
+    "redirect",
+    "rsa",
+    "pem"
+  ]
+}

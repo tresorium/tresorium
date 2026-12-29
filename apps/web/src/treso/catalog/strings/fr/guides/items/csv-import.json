@@ -1,0 +1,56 @@
+{
+  "title": "Import sécurisé de relevés CSV",
+  "badge": "Local sans IA · Aperçu avant enregistrement",
+  "summary": "Importez vos opérations bancaires sans risque de doublon. Tresorium génère d'abord un aperçu complet, vérifie dates et montants et signale les conflits avant toute écriture dans le grand livre.",
+  "steps": {
+    "select_file": {
+      "title": "Choisissez le compte cible et le fichier CSV",
+      "body": "Sélectionnez un compte précis dans le périmètre choisi (Moi ou Nous) et chargez le relevé CSV exporté depuis votre banque (UTF-8 ou Windows-1250)."
+    },
+    "mapping": {
+      "title": "Vérifiez le mappage des colonnes et le séparateur",
+      "body": "Confirmez que les colonnes date, montant, devise et bénéficiaire correspondent à votre relevé. Consultez l'exemple minimal ci-dessous."
+    },
+    "preview": {
+      "title": "Lancez l'aperçu d'import",
+      "body": "Cliquez sur Aperçu — rien n'est encore inscrit dans le grand livre. Passez en revue les nouvelles lignes, doublons potentiels et éventuelles erreurs de format."
+    },
+    "conflicts": {
+      "title": "Résolvez les conflits et lignes invalides",
+      "body": "Pour chaque doublon signalé, choisissez Ignorer ou Importer quand même. Corrigez les dates ou montants invalides dans votre fichier ou laissez les lignes erronées exclues."
+    },
+    "verify": {
+      "title": "Validez le lot et contrôlez le solde",
+      "body": "Après validation, comparez le solde obtenu avec votre relevé bancaire. S'il manque l'historique antérieur, définissez un solde d'ouverture sur l'écran Comptes."
+    }
+  },
+  "copyBoxes": {
+    "csv_sample": {
+      "label": "Exemple minimal de structure CSV",
+      "hint": "Utilisez cette ligne d'en-tête si vous préparez votre propre tableur avant l'import.",
+      "content": "date,amount,currency,payee,title\n2026-12-10,-42.50,PLN,Boulangerie,Pain\n2026-12-11,4500.00,PLN,Employeur,Salaire"
+    }
+  },
+  "conditionalWarnings": {
+    "conflicts": {
+      "title": "Doublons potentiels détectés dans l'aperçu",
+      "body": "Certaines lignes correspondent à des opérations déjà enregistrées dans votre grand livre. Vérifiez les conflits avant validation pour éviter tout double comptage."
+    },
+    "invalid_rows": {
+      "title": "Certaines lignes contiennent des erreurs de format",
+      "body": "Vérifiez les séparateurs décimaux, les dates YYYY-MM-DD et les devises sur les lignes signalées — les entrées invalides ne sont jamais importées en silence."
+    }
+  },
+  "caveat": "L'import CSV ne modifie jamais les opérations existantes sans votre accord et écrit toujours strictement dans le périmètre du compte sélectionné.",
+  "primaryCtaLabel": "Aller à l'aperçu d'import",
+  "keywords": [
+    "csv",
+    "import",
+    "relevé",
+    "banque",
+    "doublons",
+    "conflits",
+    "mappage",
+    "colonnes"
+  ]
+}

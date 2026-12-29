@@ -1,0 +1,901 @@
+{
+  "crypto": {
+    "title": "Saldo kripto",
+    "watchOnlyBadge": "Pantau-saja",
+    "subtitle": "Pemantauan alamat publik, kepemilikan manual, impor CSV bursa, dan rekonsiliasi saldo.",
+    "includeArchived": "Tampilkan arsip",
+    "disabledTitle": "Modul Investasi dinonaktifkan",
+    "disabledDescription": "Aktifkan Investasi & kekayaan bersih di Pengaturan ruang untuk melacak saldo kripto.",
+    "enableModuleAction": "Buka Pengaturan ruang",
+    "errorTitle": "Tidak dapat memuat data kripto",
+    "errorDescription": "Periksa koneksi Anda dan coba segarkan.",
+    "securityNoticeTitle": "Hanya alamat publik — jangan pernah tempel kunci privat atau frasa seed",
+    "securityNoticeBody": "Menambahkan alamat publik mengungkapkan alamat tersebut ke penyedia RPC/Esplora blockchain yang dikonfigurasi saat memeriksa saldo. Kunci privat (WIF, hex, xprv, pasangan kunci Solana), keystore, dan frasa seed 12–24 kata ditolak ketat.",
+    "actions": {
+      "addAddress": "Tambah alamat publik",
+      "addManual": "Tambah posisi manual",
+      "importCsv": "Impor CSV bursa",
+      "refreshBalance": "Segarkan saldo",
+      "archive": "Arsipkan",
+      "retry": "Coba lagi",
+      "cancel": "Batal",
+      "save": "Simpan",
+      "updateValuations": "Perbarui valuasi",
+      "openConnections": "Sumber data"
+    },
+    "toasts": {
+      "addressAdded": "Alamat publik pantau-saja disimpan.",
+      "balanceRefreshed": "Cuplikan saldo teramati dicatat.",
+      "addressArchived": "Alamat diarsipkan; riwayat pemantauan tetap terjaga.",
+      "manualAdded": "Posisi kripto manual disimpan.",
+      "csvImported": "Mengimpor {{imported}} baris ({{duplicates}} duplikat dilewati).",
+      "reconciled": "Keputusan rekonsiliasi dicatat."
+    },
+    "addresses": {
+      "title": "Alamat publik teramati",
+      "description": "Saldo spot bawaan baca-saja yang diminta langsung dari node rantai publik.",
+      "emptyTitle": "Belum ada alamat pantau-saja",
+      "emptyDescription": "Tambahkan alamat publik Bitcoin, EVM, atau Solana setelah menyetujui pengungkapan penyedia.",
+      "archived": "Diarsipkan",
+      "neverObserved": "Belum pernah diperiksa",
+      "observedAt": "Diamati {{time}}",
+      "historyCount": "Riwayat ({{count}})",
+      "showEmpty": "Tambah alamat pantau",
+      "hideEmpty": "Sembunyikan"
+    },
+    "manual": {
+      "title": "Posisi manual & CSV bursa",
+      "description": "Kepemilikan tercatat mandiri yang disimpan terpisah dari cuplikan node teramati.",
+      "emptyTitle": "Belum ada posisi manual",
+      "emptyDescription": "Tambahkan lot kripto manual atau impor mutasi CSV bursa.",
+      "costBasis": "Biaya perolehan",
+      "source": {
+        "manual": "Manual",
+        "exchange_csv": "CSV Bursa"
+      }
+    },
+    "reconciliation": {
+      "title": "Rekonsiliasi saldo",
+      "description": "Kepemilikan buku besar manual dan saldo rantai teramati berbeda saat ada transfer atau biaya baru.",
+      "conflictCount": "{{count}} konflik",
+      "manualVsObserved": "Manual: {{manual}} {{symbol}} · Teramati: {{observed}} {{symbol}} · Selisih: {{delta}} {{symbol}}",
+      "preferObserved": "Pilih teramati",
+      "preferManual": "Pilih manual",
+      "status": {
+        "aligned": "Selaras",
+        "conflict": "Konflik",
+        "resolved": "Selesai",
+        "pending_observation": "Menunggu pengamatan",
+        "manual_only": "Hanya entri manual"
+      },
+      "manualOnlyDetail": "Tidak ada alamat on-chain dipantau — saldo manual: {{manual}} {{symbol}}"
+    },
+    "prices": {
+      "title": "Spot & riwayat CoinGecko",
+      "description": "Valuasi tembolok untuk aset yang Anda lacak.",
+      "points": "{{count}} titik harga",
+      "spotAt": "Kuotasi {{time}} · {{source}}",
+      "dayCol": "Hari",
+      "timestampCol": "Waktu kuotasi",
+      "priceCol": "Harga",
+      "noHistory": "Belum ada titik harga historis.",
+      "stale": "Tembolok usang",
+      "entitlementMissing": "Penyegaran kuotasi memerlukan hak akses",
+      "sources": {
+        "manual_entry": "Manual entry"
+      }
+    },
+    "addressDialog": {
+      "title": "Tambah alamat publik pantau-saja",
+      "description": "Masukkan hanya alamat penerima publik. Jangan pernah tempel kunci atau seed pemulihan.",
+      "secretWarning": "Cek keamanan: kunci WIF, kunci privat 64-hex, xprv, keystore, dan frasa seed 12–24 kata diblokir sebelum permintaan RPC apa pun.",
+      "labelPlaceholder": "mis. Dompet dingin hardware BTC",
+      "addressPlaceholder": "bc1q..., 0x..., atau alamat Solana",
+      "disclosureCheckbox": "Saya memahami bahwa memeriksa saldo ini mengungkapkan alamat publik ke penyedia RPC/Esplora eksternal.",
+      "fetchInitial": "Ambil saldo on-chain saat ini segera"
+    },
+    "manualDialog": {
+      "title": "Tambah posisi kripto manual",
+      "description": "Catat kepemilikan tanpa mengubah cuplikan RPC teramati."
+    },
+    "csvDialog": {
+      "title": "Impor CSV bursa",
+      "description": "Urai beli spot, jual, setoran, penarikan, dan biaya secara deterministik.",
+      "useTemplate": "Isi contoh CSV"
+    },
+    "fields": {
+      "chain": "Jaringan",
+      "visibility": "Visibilitas",
+      "label": "Label",
+      "address": "Alamat publik",
+      "symbol": "Simbol aset",
+      "tradeKind": "Sisi",
+      "quantity": "Kuantitas",
+      "acquiredAt": "Stempel waktu",
+      "costBasis": "Biaya perolehan",
+      "currency": "Mata uang",
+      "externalId": "ID Eksternal (opsional)",
+      "notes": "Catatan (opsional)",
+      "csvText": "Isi CSV"
+    },
+    "errors": {
+      "secretForbidden": "Kunci privat, frasa seed, dan keystore dilarang keras.",
+      "cardSecretForbidden": "Rahasia kartu dilarang.",
+      "disclosureRequired": "Setujui pengungkapan alamat publik ke penyedia RPC/Esplora terlebih dahulu.",
+      "invalidAddress": "Masukkan alamat publik yang valid untuk jaringan terpilih.",
+      "unsupportedChain": "Jaringan blockchain tidak didukung.",
+      "duplicateAddress": "Alamat publik ini sudah terdaftar di cakupan ini.",
+      "chainMismatch": "Node RPC melaporkan ID rantai yang berbeda dari yang diharapkan.",
+      "duplicateExternalId": "Posisi dengan ID eksternal ini sudah ada.",
+      "coingeckoMismatch": "ID aset CoinGecko harus cocok dengan koin asli jaringan.",
+      "invalidCsv": "Tidak dapat mengurai baris CSV bursa.",
+      "invalidQuantity": "Periksa format kuantitas, harga, dan tanggal.",
+      "moduleDisabled": "Aktifkan Investasi & kekayaan bersih di Pengaturan ruang terlebih dahulu.",
+      "forbidden": "Peran ruang kerja Anda tidak mengizinkan tindakan ini.",
+      "generic": "Tidak dapat menyelesaikan permintaan kripto. Silakan coba lagi."
+    },
+    "summary": {
+      "holdingsValue": "Nilai aset kripto",
+      "observedValue": "Nilai dompet terpantau",
+      "manualValue": "Nilai entri manual",
+      "observedAlso": "Dompet terpantau: {{amount}}",
+      "noValuationYet": "Belum ada valuasi pasar",
+      "valuedCount": "{{valued}} posisi tervaluasi",
+      "positionsCount": "Posisi terlacak",
+      "positionsSub": "{{manual}} manual · {{addresses}} terpantau",
+      "observedAlsoLabel": "Dompet pantauan:",
+      "closedManualPositions": "Semua posisi manual ditutup",
+      "partialValuation": "Penilaian sebagian: {{valued}} dari {{open}} aset terbuka"
+    },
+    "chains": {
+      "other": "Other network"
+    },
+    "tradeKinds": {
+      "buy": "Buy",
+      "sell": "Sell",
+      "deposit": "Deposit",
+      "withdrawal": "Withdrawal",
+      "fee": "Fee"
+    }
+  },
+  "metals": {
+    "title": "Logam mulia fisik",
+    "subtitle": "Koin, batangan, massa murni tepat, valuasi spread beli kembali, dan penetapan resmi NBP.",
+    "refresh": "Segarkan kuotasi",
+    "refreshing": "Menyegarkan…",
+    "addLot": "Tambah lot logam",
+    "disabled": {
+      "title": "Investasi & kekayaan bersih nonaktif",
+      "description": "Aktifkan Investasi & kekayaan bersih di Pengaturan ruang untuk melacak emas, perak, platina, dan paladium fisik.",
+      "action": "Buka pengaturan ruang"
+    },
+    "controls": {
+      "unitLabel": "Satuan tampilan",
+      "unitGrams": "Gram (g)",
+      "unitOunces": "Ons troy (t oz)",
+      "currencyLabel": "Mata uang",
+      "metalLabel": "Logam grafik",
+      "includeArchived": "Tampilkan arsip"
+    },
+    "metalNames": {
+      "XAU": "Emas (XAU)",
+      "XAG": "Perak (XAG)",
+      "XPT": "Platina (XPT)",
+      "XPD": "Paladium (XPD)"
+    },
+    "forms": {
+      "coin": "Koin",
+      "bar": "Batangan",
+      "other": "Lainnya"
+    },
+    "visibility": {
+      "shared": "Bersama",
+      "private": "Pribadi"
+    },
+    "summary": {
+      "costLabel": "Biaya perolehan",
+      "spotLabel": "Nilai spot",
+      "buybackLabel": "Nilai beli kembali (setelah spread)",
+      "spreadCostLabel": "Biaya spread diler",
+      "spotGainLabel": "vs spot",
+      "buybackGainLabel": "vs beli kembali",
+      "lotsCount": "{{valued}} dari {{total}} lot dinilai",
+      "pureMassLabel": "Massa murni",
+      "fxOrQuoteMissing": "Menunggu kuotasi atau kurs valas",
+      "byMetalTitle": "Kepemilikan menurut logam"
+    },
+    "chart": {
+      "title": "Spot internasional & riwayat",
+      "description": "Satuan tampilan ({{unit}}) dan mata uang ({{currency}}) hanya mengonversi harga; massa murni tersimpan tidak pernah berubah.",
+      "spotNow": "Spot: {{price}}",
+      "delayedNotice": "Jeda umpan: ~{{seconds}} dtk ({{tier}} · {{source}})",
+      "delayLive": "Sumber umpan: {{tier}} · {{source}}",
+      "stale": "Tembolok usang",
+      "entitlementMissing": "Penyegaran langsung memerlukan hak akses kuotasi; menampilkan data tembolok atau manual.",
+      "pollHint": "Segar otomatis tiap {{seconds}} dtk saat tab aktif.",
+      "tradingViewNotice": "Grafik interaktif didukung oleh TradingView Lightweight Charts™ (Apache-2.0, Hak Cipta TradingView, Inc.).",
+      "tradingViewLinkLabel": "TradingView",
+      "noHistory": "Belum ada titik harga historis di tembolok untuk logam terpilih.",
+      "tableCaption": "Tabel riwayat harga aksesibel sesuai seri grafik",
+      "colDay": "Hari",
+      "colQuotedAt": "Waktu kuotasi",
+      "colPricePerUnit": "Harga ({{currency}} / {{unit}})",
+      "colSource": "Sumber",
+      "scopeLabel": "Cakupan seri harga"
+    },
+    "nbp": {
+      "title": "Referensi Emas Resmi NBP (PLN/g)",
+      "badge": "goldPL:XAU · Penetapan",
+      "description": "Penetapan resmi terpisah Narodowy Bank Polski untuk emas murni per gram (1000‰), tidak pernah dicampur dengan umpan spot XAU internasional.",
+      "noQuote": "Belum ada kurs emas NBP resmi di tembolok.",
+      "rateLabel": "Kurs penetapan resmi",
+      "effectiveDayLabel": "Hari berlaku: {{day}}",
+      "separationNote": "Hanya referensi — kepemilikan spot internasional di atas tetap memakai {{instrument}}.",
+      "colDay": "Hari berlaku",
+      "colRate": "Kurs NBP (PLN/g)"
+    },
+    "lots": {
+      "title": "Lot logam fisik",
+      "description": "Massa bruto rasional tepat, kemurnian (‰), dan massa murni dijaga tetap tak berubah lintas peralihan satuan dan mata uang.",
+      "emptyTitle": "Belum ada lot logam tercatat",
+      "emptyDescription": "Tambahkan koin, batangan, atau lot logam mulia fisik lainnya untuk melacak massa murni dan nilai beli kembali.",
+      "viewerNotice": "Akses pengamat bersifat baca-saja. Minta pemilik atau editor ruang kerja menambah atau memperbarui lot.",
+      "pureLabel": "Massa murni",
+      "grossLabel": "Bruto × kemurnian",
+      "spreadLabel": "Spread beli kembali",
+      "acquiredLabel": "Diperoleh",
+      "costLabel": "Biaya",
+      "spotLabel": "Spot",
+      "buybackLabel": "Beli kembali",
+      "archivedBadge": "Diarsipkan",
+      "edit": "Ubah",
+      "archive": "Arsipkan",
+      "archiveConfirmTitle": "Arsipkan lot logam?",
+      "archiveConfirmDescription": "Mengarsipkan menghapus {{name}} dari total aktif sambil tetap menyimpan catatan historisnya.",
+      "archiveConfirmAction": "Arsipkan lot"
+    },
+    "dialog": {
+      "createTitle": "Tambah lot logam fisik",
+      "createDescription": "Catat bobot koin atau batangan, kemurnian dalam permil (‰), biaya beli, dan spread beli kembali diler.",
+      "editTitle": "Ubah lot logam",
+      "editDescription": "Perbarui bobot tercatat, kemurnian, biaya perolehan, atau spread diler.",
+      "unitMassNote": "Massa murni dihitung sekali sebagai bilangan rasional tepat dari massa bruto dan kemurnian."
+    },
+    "fields": {
+      "visibility": "Visibilitas",
+      "metalCode": "Logam",
+      "form": "Bentuk",
+      "name": "Nama lot",
+      "namePlaceholder": "mis. Koin emas Britannia 1 oz",
+      "units": "Unit",
+      "grossWeight": "Berat bruto per unit",
+      "grossUnit": "Satuan berat masukan",
+      "purityPerMille": "Kemurnian (‰)",
+      "acquiredOn": "Tanggal perolehan",
+      "costAmount": "Total biaya perolehan",
+      "costCurrency": "Mata uang biaya",
+      "spreadPercent": "Spread beli kembali (%)",
+      "notes": "Catatan (opsional)"
+    },
+    "errors": {
+      "moduleDisabled": "Aktifkan Investasi & kekayaan bersih di Pengaturan ruang terlebih dahulu.",
+      "forbidden": "Peran ruang kerja Anda tidak mengizinkan pengubahan lot logam.",
+      "notFound": "Lot logam ini tidak ditemukan di cakupan aktif.",
+      "cardSecretForbidden": "Rahasia kartu dilarang keras.",
+      "invalidLot": "Periksa berat, kemurnian (0 < ‰ ≤ 1000), biaya, dan spread (0–100%).",
+      "generic": "Tidak dapat memuat atau memperbarui data logam mulia. Silakan coba lagi."
+    },
+    "actions": {
+      "updateValuations": "Perbarui valuasi",
+      "openConnections": "Sumber data"
+    }
+  },
+  "property": {
+    "title": "Properti, kendaraan & utang",
+    "subtitle": "Valuasi properti & kendaraan, jadwal pinjaman tepat, dan perencanaan pelunasan utang.",
+    "errorTitle": "Tidak dapat memuat data properti & utang",
+    "moduleDisabledTitle": "Investasi & kekayaan bersih nonaktif",
+    "moduleDisabledDescription": "Aktifkan modul ini di Pengaturan ruang untuk melacak properti, pinjaman, dan rencana pelunasan utang.",
+    "openSetup": "Buka Pengaturan ruang",
+    "refresh": "Segarkan",
+    "addProperty": "Tambah aset",
+    "editProperty": "Ubah aset",
+    "propertyDialogDesc": "Lacak perolehan, hasil pelepasan opsional, dan detail aset.",
+    "addAppraisal": "Penilaian",
+    "addLoan": "Tambah pinjaman",
+    "editLoan": "Ubah pinjaman",
+    "loanDialogDesc": "Amortisasi rasional tepat; pembaruan bunga atau mode menghitung ulang cicilan mendatang.",
+    "recordPayment": "Catat pembayaran",
+    "kpiAssets": "Nilai aset",
+    "kpiAssetsSub": "{{active}} aktif · {{disposed}} dilepas",
+    "kpiDebt": "Sisa utang",
+    "kpiDebtSub": "{{active}} aktif · {{closed}} lunas",
+    "kpiEquity": "Ekuitas properti bersih",
+    "fxMissingNote": "{{count}} item kekurangan kurs valas ke mata uang dasar",
+    "assetsTitle": "Properti & kendaraan",
+    "assetsDescription": "Tanggal perolehan/pelepasan dan linimasa penilaian berkala.",
+    "assetsEmptyTitle": "Belum ada properti atau kendaraan",
+    "assetsEmptyDescription": "Tambahkan properti atau kendaraan untuk mencatat penilaian dan utang tertaut.",
+    "disposedBadge": "Dilepas {{day}}",
+    "acquiredMeta": "Diperoleh {{day}} · Biaya {{cost}}",
+    "proceedsMeta": "Hasil {{amount}}",
+    "gainLossLabel": "L/R {{amount}}",
+    "equityLabel": "Ekuitas {{amount}}",
+    "appraisalTimelineTitle": "Riwayat penilaian",
+    "loansTitle": "Pinjaman & KPR",
+    "loansDescription": "Pelunasan tercatat aktual tetap dipisahkan ketat dari jadwal proyeksi mendatang.",
+    "loansEmptyTitle": "Belum ada pinjaman tercatat",
+    "loansEmptyDescription": "Tambahkan KPR, kredit kendaraan, atau pinjaman pribadi untuk melacak cicilan dan pelunasan dipercepat.",
+    "closedBadge": "Lunas",
+    "loanMeta": "{{rate}} p.a. · Cicilan {{payment}} · sisa {{remaining}}/{{term}} bln",
+    "principalMeta": "Awal {{amount}}",
+    "actualTab": "Aktual ({{count}})",
+    "forecastTab": "Proyeksi ({{months}} bln)",
+    "actualSummary": "Dibayar {{total}} (bunga {{interest}})",
+    "forecastSummary": "Proyeksi sisa bunga {{interest}}",
+    "actualEmpty": "Belum ada cicilan aktual tercatat.",
+    "forecastEmpty": "Tidak ada sisa cicilan terjadwal.",
+    "plannerTitle": "Perencana pelunasan utang",
+    "plannerDescription": "Bandingkan avalanche vs snowball dengan pengalihan otomatis cicilan yang sudah bebas.",
+    "extraMonthlyLabel": "Anggaran bulanan tambahan ({{currency}})",
+    "simulate": "Simulasikan",
+    "simulating": "Menyimulasikan…",
+    "plannerEmpty": "Tambahkan pinjaman aktif dengan saldo positif untuk menyimulasikan strategi pelunasan.",
+    "baselineCard": "Minimum saja",
+    "monthsCount": "{{months}} bulan",
+    "totalInterestLabel": "Bunga {{amount}}",
+    "debtFreeDateLabel": "Bebas utang {{date}}",
+    "recommendedBadge": "Bunga terendah",
+    "savedSummary": "Hemat {{interest}} · {{months}} bln lebih cepat",
+    "visPrivate": "Pribadi",
+    "visShared": "Bersama",
+    "noneProperty": "Tidak ada",
+    "colDate": "Tanggal",
+    "colMethod": "Metode",
+    "colValue": "Nilai",
+    "colNotes": "Catatan",
+    "colOpening": "Awal",
+    "colPrincipal": "Pokok",
+    "colInterest": "Bunga",
+    "colExtra": "Tambahan",
+    "colTotal": "Total",
+    "colOutstanding": "Saldo",
+    "colLoan": "Pinjaman",
+    "colBalance": "Saldo",
+    "colRate": "Suku bunga",
+    "colPayoffMonth": "Bulan",
+    "colDebtFreeDate": "Bebas utang",
+    "assetKinds": {
+      "real_estate": "Properti",
+      "vehicle": "Kendaraan"
+    },
+    "methods": {
+      "manual": "Manual",
+      "appraisal": "Penilaian",
+      "market_index": "Indeks pasar",
+      "purchase": "Pembelian",
+      "disposal": "Pelepasan"
+    },
+    "loanKinds": {
+      "mortgage": "KPR",
+      "auto": "Kendaraan",
+      "personal": "Pribadi",
+      "credit_card": "Kartu kredit",
+      "student": "Pendidikan",
+      "other": "Lainnya"
+    },
+    "modes": {
+      "shorten": "Perpendek tenor",
+      "reduce": "Kurangi cicilan"
+    },
+    "strategies": {
+      "avalanche": "Avalanche (bunga tertinggi)",
+      "snowball": "Snowball (saldo terendah)"
+    },
+    "fields": {
+      "visibility": "Visibilitas",
+      "currency": "Mata uang",
+      "kind": "Jenis",
+      "name": "Nama",
+      "lender": "Pemberi pinjaman (opsional)",
+      "acquiredOn": "Tanggal perolehan",
+      "acquisitionCost": "Biaya perolehan",
+      "disposedOn": "Tanggal pelepasan",
+      "disposalProceeds": "Hasil pelepasan",
+      "notes": "Catatan",
+      "prepaymentMode": "Efek pelunasan dipercepat",
+      "principal": "Pokok",
+      "ratePct": "Suku bunga tahunan (%)",
+      "termMonths": "Tenor (bulan)",
+      "remainingMonths": "Sisa (bulan)",
+      "linkedProperty": "Aset tertaut",
+      "startedOn": "Tanggal mulai",
+      "extraPrepayment": "Pelunasan tambahan",
+      "extraOnly": "Hanya pelunasan dipercepat (di luar jatuh tempo bulanan)",
+      "paymentOverride": "Penimpaan cicilan (opsional)"
+    },
+    "errors": {
+      "moduleDisabled": "Aktifkan Investasi & kekayaan bersih di Pengaturan ruang terlebih dahulu.",
+      "forbidden": "Peran Anda tidak mengizinkan pengubahan aset atau pinjaman.",
+      "notFound": "Aset atau pinjaman tidak ditemukan di cakupan aktif.",
+      "cardSecretForbidden": "Rahasia kartu dilarang keras.",
+      "conflict": "Operasi ini berkonflik dengan status aset atau pinjaman saat ini.",
+      "invalidInput": "Periksa tanggal, jumlah, suku bunga, dan kolom tenor.",
+      "generic": "Tidak dapat memuat atau memperbarui data properti dan pinjaman."
+    },
+    "plannerToggle": "Buka simulator",
+    "acquiredDayPrefix": "Diperoleh {{day}} · Biaya",
+    "proceedsPrefix": "Hasil penjualan",
+    "gainLossPrefix": "Laba/rugi",
+    "equityPrefix": "Ekuitas"
+  },
+  "netWorth": {
+    "title": "Riwayat kekayaan bersih",
+    "subtitle": "Rekonstruksi kekayaan multiaset harian tanpa melihat masa depan atau memundurkan tanggal dompet.",
+    "recompute": "Hitung ulang riwayat",
+    "recomputing": "Menghitung ulang…",
+    "openSetup": "Buka pengaturan ruang",
+    "disabledTitle": "Investasi & kekayaan bersih nonaktif",
+    "disabledDescription": "Aktifkan modul ini di Pengaturan ruang untuk melihat riwayat kekayaan bersih harian.",
+    "errorTitle": "Tidak dapat memuat riwayat kekayaan bersih",
+    "emptyTitle": "Belum ada riwayat kekayaan bersih",
+    "emptyDescription": "Jalankan perhitungan ulang untuk merekonstruksi aset, liabilitas, dan kekayaan bersih harian.",
+    "kpi": {
+      "total": "Kekayaan bersih",
+      "assets": "Total aset",
+      "liabilities": "Liabilitas",
+      "status": "Kelengkapan",
+      "change": "Perubahan rentang: {{delta}}",
+      "generation": "Generasi #{{gen}}",
+      "twr": "Imbal hasil berbobot waktu (TWR)",
+      "xirr": "Imbal hasil berbobot uang (XIRR)",
+      "twrSub": "{{count}} subperiode",
+      "xirrSub": "{{flows}} aliran eksternal, {{transfers}} transfer dikecualikan",
+      "unavailable": "Tidak tersedia",
+      "changeIncludesContributions": "Perubahan periode (termasuk setoran): {{delta}}"
+    },
+    "perfWarn": {
+      "EMPTY_PERIODS": "Perlu minimal 2 hari",
+      "MISSING_BOUNDARY_VALUATION": "Valuasi batas hilang",
+      "NON_POSITIVE_START": "Saldo awal tidak positif",
+      "INSUFFICIENT_FLOWS": "Perlu aliran berlawanan",
+      "NO_SIGN_CHANGE": "Tidak ada perubahan tanda aliran",
+      "MULTIPLE_SIGN_CHANGES": "Beberapa akar — analisis manual",
+      "UNRESOLVED_BRACKET": "Di luar batas pemecah",
+      "UNRESOLVED_CONVERGENCE": "Tidak mencapai konvergensi"
+    },
+    "status": {
+      "complete": "Lengkap",
+      "gaps": "{{count}} kuotasi hilang"
+    },
+    "chart": {
+      "title": "Kekayaan bersih dari waktu ke waktu",
+      "attribution": "Grafik oleh TradingView",
+      "partialNotice": "Grafik memakai valuasi sebagian: {{instruments}} instrumen belum lengkap harganya ({{gaps}} celah).",
+      "insufficientHistory": "Minimal 2 snapshot harian diperlukan untuk menggambar garis tren.",
+      "includesContributionsNote": "Perubahan kekayaan bersih mencakup pergerakan pasar serta setoran/penarikan baru."
+    },
+    "breakdown": {
+      "title": "Rincian aset & liabilitas",
+      "cash": "Kas & deposito",
+      "broker": "Sekuritas broker",
+      "wallet": "Dompet teramati",
+      "walletUnobserved": "Belum diamati",
+      "manualCrypto": "Kripto manual",
+      "metals": "Logam mulia",
+      "property": "Properti & kendaraan",
+      "bonds": "Obligasi",
+      "receivables": "Piutang pribadi",
+      "loans": "Pinjaman",
+      "payables": "Utang pribadi",
+      "unvalued": "Belum dinilai",
+      "partial": "Penilaian sebagian"
+    },
+    "gaps": {
+      "title": "Celah valuasi",
+      "description": "{{count}} kuotasi pasar hilang terdeteksi tanpa menggantinya dengan nol.",
+      "noneDescription": "Semua aset tervaluasi memiliki harga terbaru pada rentang ini.",
+      "groupedDescription": "{{instruments}} instrumen memiliki {{count}} data harga harian yang kosong.",
+      "fixInValuations": "Perbarui valuasi",
+      "lastKnown": "Terakhir diketahui: {{day}}",
+      "daysMissing": "Kurang {{count}} hr"
+    },
+    "table": {
+      "title": "Cuplikan harian",
+      "day": "Hari"
+    },
+    "errors": {
+      "moduleDisabled": "Aktifkan Investasi & kekayaan bersih di Pengaturan ruang terlebih dahulu.",
+      "forbidden": "Peran Anda tidak mengizinkan perhitungan ulang kekayaan bersih.",
+      "staleEpoch": "Keanggotaan ruang kerja berubah selama perhitungan ulang. Coba lagi.",
+      "staleRevision": "Catatan dasar berubah selama perhitungan ulang. Coba lagi.",
+      "generic": "Tidak dapat memuat atau menghitung ulang riwayat kekayaan bersih."
+    },
+    "tabs": {
+      "overview": "Ringkasan & grafik",
+      "daily": "Rincian harian",
+      "fire": "Simulator FIRE",
+      "diagnostics": "Diagnostik"
+    },
+    "ranges": {
+      "1M": "1B",
+      "6M": "6B",
+      "1Y": "1T",
+      "3Y": "3T",
+      "ALL": "Semua"
+    }
+  },
+  "connections": {
+    "title": "Koneksi & sumber data",
+    "subtitle": "Segarkan feed resmi gratis dalam satu klik atau hubungkan kunci API BYOK Anda sendiri — terenkripsi di brankas ruang kerja Anda.",
+    "byokBadge": "Bawa Kunci Sendiri (BYOK)",
+    "refreshPage": "Segarkan status",
+    "loadingTitle": "Memuat sumber data",
+    "loadingDescription": "Memeriksa feed resmi dan status penyedia ruang kerja…",
+    "errorTitle": "Gagal memuat sumber data",
+    "errorDescription": "Periksa koneksi Anda ke Tresorium lalu coba lagi.",
+    "readOnlyBannerTitle": "Status koneksi baca-saja",
+    "readOnlyBannerMember": "Hanya pemilik ruang kerja yang dapat menyimpan, menguji, atau menghapus kunci API. Anda tetap dapat menyegarkan sumber resmi gratis.",
+    "readOnlyBannerViewer": "Anda memiliki akses peninjau — Anda dapat melihat status penyedia tanpa akses ke kunci atau penyegaran data.",
+    "free": {
+      "title": "Sumber resmi gratis (tanpa kunci API)",
+      "description": "Langsung berfungsi di setiap ruang kerja — tanpa pendaftaran eksternal.",
+      "badge": "Tanpa kunci API",
+      "refreshButton": "Segarkan feed gratis sekarang",
+      "refreshing": "Menyegarkan…",
+      "viewerDisabledHint": "Menyegarkan feed memerlukan izin anggota atau pemilik.",
+      "fxTitle": "Kurs valas NBP / ECB",
+      "fxLatest": "Kurs terbaru: {{date}}",
+      "fxCurrencies": "Mata uang: {{currencies}}",
+      "fxNone": "Tidak ada mata uang asing di akun aktif",
+      "goldTitle": "Harga emas NBP (PLN/g)",
+      "goldLatest": "{{price}} PLN/g ({{date}})",
+      "goldPending": "Siap disegarkan dari NBP",
+      "walletsTitle": "Dompet kripto on-chain",
+      "walletsCount": "Alamat pantau aktif: {{count}}",
+      "bondsTitle": "Obligasi negara Polandia",
+      "bondsCount": "Dihitung lokal (EDO/COI/TOS/ROR/DOR): {{count}}",
+      "refreshedOk": "Feed gratis disegarkan (kurs FX: {{fxCount}}, dompet: {{walletsCount}}).",
+      "refreshedPartial": "Feed gratis disegarkan sebagian (kurs FX: {{fxCount}}, dompet: {{walletsCount}}). Nilai cache sebelumnya tetap dipertahankan.",
+      "cooldownError": "Penyegaran feed gratis sedang dalam masa tunggu. Coba lagi dalam {{seconds}} dtk."
+    },
+    "byok": {
+      "sectionTitle": "Kunci API pribadi opsional (BYOK)",
+      "sectionDescription": "Hubungkan hanya sumber yang Anda perlukan. Setiap kunci disegel dengan DEK ruang kerja Anda dan tidak pernah dikembalikan dalam teks biasa."
+    },
+    "status": {
+      "connected": "Terhubung",
+      "envConnected": "Variabel server",
+      "notConfigured": "Belum diatur",
+      "keyHint": "Kunci: {{hint}}",
+      "tierLabel": "Paket: {{tier}}",
+      "lastTestedOk": "Tes terakhir: OK ({{date}})",
+      "lastTestedError": "Tes terakhir: gagal ({{date}})"
+    },
+    "tiers": {
+      "demo": "Demo (api.coingecko.com)",
+      "coingeckoPro": "Pro (pro-api.coingecko.com)",
+      "free": "Basic / Gratis",
+      "paid": "Berbayar",
+      "pro": "Pro"
+    },
+    "actions": {
+      "connectWithTreso": "Panduan pengaturan ({{minutes}} mnt)",
+      "rotateKey": "Ganti kunci",
+      "saveKey": "Segel & simpan",
+      "testKey": "Uji koneksi",
+      "testing": "Menguji…",
+      "deleteKey": "Hapus kunci",
+      "deleting": "Menghapus…",
+      "openBanks": "Buka koneksi bank",
+      "openAiSettings": "Buka pengaturan AI",
+      "openValuations": "Valuasi massal",
+      "copyCallbackUrl": "Salin URL pengalihan",
+      "copied": "Disalin",
+      "configure": "Konfigurasi",
+      "copiedNotice": "Disalin ke papan klip.",
+      "copyFailedNotice": "Gagal menyalin — silakan salin manual."
+    },
+    "form": {
+      "apiKeyLabel": "Kunci API Anda",
+      "apiKeyPlaceholder": "Tempel kunci API…",
+      "tierSelectLabel": "Tingkat paket API",
+      "missingApiKey": "Tempel kunci API sebelum menyimpan.",
+      "envManagedNote": "Penyedia ini memakai variabel lingkungan server. Menyimpan kunci ruang kerja akan menggantinya di brankas terenkripsi.",
+      "enableAppIdLabel": "Enable Banking Application ID",
+      "enableAppIdPlaceholder": "Tempel ID aplikasi…",
+      "enablePrivateKeyLabel": "Kunci Privat RSA (PEM)",
+      "enablePrivateKeyPlaceholder": "-----BEGIN PRIVATE KEY-----",
+      "enableRedirectLabel": "URL panggilan balik tetap (Redirect URL)",
+      "enableMissingFields": "Masukkan Application ID dan kunci privat RSA (PEM)."
+    },
+    "notices": {
+      "keySaved": "Kunci {{provider}} disegel dan disimpan di brankas ruang kerja.",
+      "keyDeleted": "Kunci {{provider}} dihapus. Harga yang sudah tersimpan di cache tetap dipertahankan.",
+      "bankConfigSaved": "Kredensial Enable Banking disegel di brankas ruang kerja.",
+      "bankConfigDeleted": "Konfigurasi Enable Banking dihapus dari brankas ruang kerja.",
+      "testOk": "{{provider}} terhubung ({{latencyMs}} ms · {{instrument}}: {{price}} {{currency}}).",
+      "testOkUnsaved": "Kunci {{provider}} terverifikasi ({{latencyMs}} ms · {{instrument}}: {{price}} {{currency}}). Klik «Segel & simpan» untuk menyimpannya.",
+      "testRateLimited": "Batas uji untuk {{provider}} tercapai. Tunggu {{seconds}} dtk lalu coba lagi."
+    },
+    "deleteDialog": {
+      "title": "Hapus kredensial {{provider}}?",
+      "marketDescription": "Kunci akan dihapus permanen dari brankas ruang kerja. Harga historis yang sudah di-cache untuk ruang kerja ini tetap dipertahankan.",
+      "bankDescription": "Penghapusan konfigurasi Enable Banking hanya diizinkan bila tidak ada koneksi bank aktif atau otorisasi tertunda di ruang kerja ini.",
+      "confirm": "Hapus dari brankas"
+    },
+    "techNote": {
+      "summary": "Bagaimana Tresorium melindungi kunci API dan cache harga Anda",
+      "encryptionBody": "Setiap kunci dienkripsi amplop (AES-256-GCM) dengan DEK bersama ruang kerja sebelum disimpan di PostgreSQL dengan FORCE RLS. Kunci teks biasa tidak pernah dikirim ke peramban atau log, dan draf yang belum disimpan otomatis dibersihkan saat ganti ruang kerja atau keluar.",
+      "isolationBody": "Harga yang diambil dengan kunci BYOK Anda disimpan khusus dalam cache terisolasi ruang kerja dan cakupan (pribadi vs bersama) — tidak pernah dibagikan antarpengguna maupun disertakan dalam ekspor ZIP."
+    },
+    "errors": {
+      "notConfigured": "Belum ada kunci API untuk penyedia ini. Tempel kunci sebelum menjalankan tes.",
+      "rateLimited": "Batas permintaan penyedia atau masa tunggu keamanan tercapai. Mohon tunggu sebentar lalu coba lagi.",
+      "invalidApiKey": "Penyedia menolak kunci API ini (HTTP 401). Periksa kunci dan paket yang dipilih.",
+      "entitlementDenied": "Kunci ini tidak mencakup akses ke paket atau pasar yang diminta (misalnya bursa non-AS pada Basic, atau kunci Demo yang diuji sebagai Pro).",
+      "timeout": "Penyedia tidak merespons dalam batas waktu. Silakan coba lagi sebentar lagi.",
+      "providerError": "Penyedia eksternal mengembalikan kesalahan teknis saat pengujian. Silakan coba lagi nanti.",
+      "invalidTier": "Tingkat paket yang dipilih tidak valid untuk penyedia ini.",
+      "credentialIntegrity": "Verifikasi integritas kredensial di brankas gagal. Silakan simpan ulang kunci Anda.",
+      "bankConfigInUse": "Konfigurasi Enable Banking tidak dapat diganti atau dihapus selama masih ada koneksi bank aktif, otorisasi tertunda, atau pencabutan sesi di ruang kerja ini.",
+      "bankConfigChanged": "Konfigurasi Enable Banking berubah saat proses berlangsung. Muat ulang halaman lalu coba lagi.",
+      "invalidRsaKey": "Berikan kunci privat RSA berformat PEM yang valid (PKCS#1 atau PKCS#8).",
+      "invalidRedirectUrl": "Redirect URL harus berupa alamat HTTPS yang valid.",
+      "forbidden": "Operasi ini memerlukan izin pemilik ruang kerja.",
+      "generic": "Operasi gagal. Silakan coba lagi."
+    },
+    "providers": {
+      "enable_banking": {
+        "name": "Enable Banking (PSD2)",
+        "shortDescription": "Saldo dan transaksi baca-saja langsung dari bank Eropa melalui open banking (khusus AIS).",
+        "planLabel": "Pribadi (Restricted Mode)",
+        "caveat": "Masa berlaku izin PSD2 bergantung pada bank Anda dan memerlukan pembaruan berkala. Restricted Mode menghubungkan rekening pribadi Anda secara baca-saja.",
+        "signupLabel": "Buka panel Enable Banking"
+      },
+      "coingecko": {
+        "name": "CoinGecko",
+        "shortDescription": "Harga mata uang kripto otomatis untuk dompet pantau on-chain dan kepemilikan kripto manual.",
+        "planLabel": "Paket Demo atau Pro",
+        "caveat": "Pilih tingkat yang sesuai dengan kunci Anda: Demo (api.coingecko.com) atau Pro berbayar (pro-api.coingecko.com). Saldo dompet on-chain tetap bisa disegarkan tanpa kunci.",
+        "signupLabel": "Buka CoinGecko Developer Dashboard"
+      },
+      "twelvedata": {
+        "name": "Twelve Data",
+        "shortDescription": "Harga saham dan ETF otomatis untuk portofolio broker.",
+        "planLabel": "Paket Basic (AS) atau berbayar",
+        "caveat": "Paket Basic gratis mencakup terutama bursa AS dengan batas harian. ETF Eropa dan bursa Warsawa (XETR/XWAR) memerlukan paket berbayar atau valuasi manual massal.",
+        "signupLabel": "Daftar di Twelve Data"
+      },
+      "metalpriceapi": {
+        "name": "MetalpriceAPI",
+        "shortDescription": "Harga spot global untuk perak (XAG), platinum (XPT), paladium (XPD), dan emas per troy ounce.",
+        "planLabel": "Kuota gratis atau paket berbayar",
+        "caveat": "Emas resmi NBP (PLN/g) sudah bekerja tanpa kunci API. MetalpriceAPI bersifat opsional untuk perak, platinum, paladium, atau harga troy ounce USD/EUR.",
+        "signupLabel": "Daftar di MetalpriceAPI"
+      },
+      "ai_byok": {
+        "name": "Asisten AI & Treso (Mode B)",
+        "shortDescription": "Obrolan Treso opsional, OCR struk, dan saran kategori dengan kunci Anda sendiri (Claude, OpenAI, Gemini, OpenRouter) atau Ollama lokal.",
+        "planLabel": "Kunci API sendiri atau Ollama lokal",
+        "caveat": "AI nonaktif secara bawaan. Setiap fitur memerlukan persetujuan terpisah, dan percakapan Treso hanya tersimpan di memori peramban.",
+        "signupLabel": "Buka konsol penyedia AI",
+        "activeStatus": "Aktif (BYOK)",
+        "localStatus": "Lokal (Ollama)",
+        "disabledStatus": "Nonaktif",
+        "unknownStatus": "Status AI tidak tersedia"
+      }
+    },
+    "guide": {
+      "subtitle": "Langkah demi langkah · tanpa AI (nol data ke AI)",
+      "backToTreso": "Kembali ke Treso",
+      "estimatedTime": "~{{minutes}} mnt",
+      "stepsHeading": "3 langkah pengaturan",
+      "copyCallbackHeading": "Redirect URL tetap",
+      "copyCallbackHint": "Salin URL ini lalu tambahkan ke daftar redirect URL yang diizinkan di Enable Banking Control Panel.",
+      "caveatHeading": "Perlu diketahui",
+      "focusFormButton": "Lompat ke formulir kunci",
+      "openAiSettingsButton": "Buka pengaturan AI",
+      "statusTesting": "Menguji koneksi penyedia…",
+      "statusOk": "Bagus! Kunci penyedia merespons dengan lancar.",
+      "statusError": "Pengujian melaporkan kesalahan — periksa pesan pada kartu atau pastikan tingkat paket Anda sesuai.",
+      "zeroAiNotice": "Panduan ini berjalan 100% lokal. Tidak ada kunci atau data keuangan yang dikirim ke obrolan AI.",
+      "enable_banking": {
+        "step1": {
+          "title": "Masuk ke Enable Banking Control Panel",
+          "body": "Buat aplikasi pribadi Restricted Mode — dirancang untuk menghubungkan rekening bank pribadi Anda."
+        },
+        "step2": {
+          "title": "Daftarkan Redirect URL dan unduh kunci RSA",
+          "body": "Tempel URL callback yang disalin di atas pada pengaturan aplikasi, lalu buat dan unduh file kunci privat RSA (PEM)."
+        },
+        "step3": {
+          "title": "Segel Application ID dan kunci PEM di brankas",
+          "body": "Tempel kedua nilai ke Tresorium dan simpan — setelah disegel, hubungkan bank Anda di halaman Koneksi bank."
+        }
+      },
+      "coingecko": {
+        "step1": {
+          "title": "Buka CoinGecko Developer Dashboard",
+          "body": "Masuk ke CoinGecko lalu pilih paket Demo API (daftar gratis) atau paket Pro berbayar."
+        },
+        "step2": {
+          "title": "Buat kunci API baru",
+          "body": "Di tab API Keys, buat kunci baru lalu salin token yang dihasilkan."
+        },
+        "step3": {
+          "title": "Pilih paket Demo atau Pro lalu uji",
+          "body": "Tempel kunci di Tresorium, samakan paket Demo atau Pro dengan akun Anda, jalankan tes, lalu segel ke brankas."
+        }
+      },
+      "twelvedata": {
+        "step1": {
+          "title": "Buat akun Twelve Data",
+          "body": "Daftar di Twelve Data — paket Basic menyediakan kuota harian gratis terutama untuk bursa AS."
+        },
+        "step2": {
+          "title": "Salin kunci Anda dari API Keys",
+          "body": "Buka dasbor akun, pilih bagian API Keys, lalu salin kunci utama Anda."
+        },
+        "step3": {
+          "title": "Uji koneksi dan simpan ke brankas",
+          "body": "Tempel kunci pada kartu Twelve Data, pilih paket Anda (Basic / Berbayar / Pro), uji, lalu segel di ruang kerja."
+        }
+      },
+      "metalpriceapi": {
+        "step1": {
+          "title": "Buat akun MetalpriceAPI",
+          "body": "Daftar jika Anda ingin harga otomatis untuk perak, platinum, paladium, atau emas troy ounce dalam USD/EUR."
+        },
+        "step2": {
+          "title": "Salin kunci API dari dasbor",
+          "body": "Setelah masuk, temukan kunci API Anda di dasbor MetalpriceAPI lalu salin."
+        },
+        "step3": {
+          "title": "Tempel, uji, dan segel di Tresorium",
+          "body": "Tempel kunci pada kartu MetalpriceAPI, uji konektivitas, lalu simpan ke brankas ruang kerja."
+        }
+      },
+      "ai_byok": {
+        "step1": {
+          "title": "Pilih penyedia AI Anda atau Ollama lokal",
+          "body": "Buat kunci API dari penyedia pilihan Anda (Anthropic Claude, OpenAI, Google AI Studio, OpenRouter) atau siapkan Ollama lokal."
+        },
+        "step2": {
+          "title": "Simpan kunci di pengaturan AI & persetujuan",
+          "body": "Buka pengaturan AI, pilih penyedia Anda, dan segel kunci secara pribadi di brankas."
+        },
+        "step3": {
+          "title": "Aktifkan hanya persetujuan yang diinginkan",
+          "body": "Aktifkan terpisah untuk obrolan Treso, OCR struk, dan saran kategori — Anda dapat kembali ke tanpa AI kapan saja dalam satu klik."
+        }
+      }
+    }
+  },
+  "valuations": {
+    "title": "Valuasi massal",
+    "subtitle": "Perbarui harga saham, ETF, kripto, dan logam sekaligus — tanpa kunci API. Aset pribadi dan bersama tetap terpisah ketat.",
+    "readOnlyBadge": "Baca-saja",
+    "readOnlyTitle": "Mode peninjau — valuasi baca-saja",
+    "readOnlyDescription": "Anda dapat meninjau aset aktif dan harga cache terbaru, namun menyimpan valuasi atau menyegarkan feed memerlukan izin anggota atau pemilik.",
+    "loadingTitle": "Memuat valuasi",
+    "loadingDescription": "Mengumpulkan kepemilikan aktif, harga terbaru per cakupan, dan status feed resmi…",
+    "errorTitle": "Gagal memuat valuasi",
+    "errorDescription": "Periksa koneksi Anda ke Tresorium lalu coba lagi.",
+    "valuationDayLabel": "Tanggal valuasi",
+    "currencyVsBase": "Tercatat dalam {{listing}} (dasar: {{base}})",
+    "missingMicHint": "MIC bursa belum diisi — tetapkan MIC pada instrumen portofolio sebelum memasukkan harga.",
+    "fixMicAction": "Ubah di Investasi",
+    "staleDays": "{{days}} hr lalu",
+    "staleNever": "Belum ada harga",
+    "inputLabel": "Harga baru untuk {{name}} ({{currency}}, {{unit}})",
+    "outlierConfirmLabel": "Harga berbeda {{percent}} dari harga terakhir — konfirmasi nilai ini disengaja",
+    "autoAvailableBadge": "Segar otomatis tersedia",
+    "manualOnlyBadge": "Input manual",
+    "actions": {
+      "refreshFree": "Segarkan sumber gratis",
+      "refreshByok": "Segarkan dengan kunci API saya",
+      "refreshingByok": "Menyegarkan BYOK…",
+      "importCsv": "Impor harga CSV",
+      "openConnections": "Koneksi & kunci",
+      "clearDrafts": "Hapus draf",
+      "saveBatch": "Simpan semua valuasi"
+    },
+    "summary": {
+      "holdingsCount": "{{count}} aset",
+      "staleCount": "{{count}} perlu pembaruan",
+      "skippedCount": "{{count}} belum dipetakan",
+      "pendingEdits": "{{count}} diubah"
+    },
+    "filters": {
+      "label": "Saring berdasarkan kelas aset",
+      "all": "Semua",
+      "equity": "Saham & ETF",
+      "crypto": "Kripto",
+      "metal": "Logam",
+      "emptyFiltered": "Tidak ada aset yang cocok dengan filter aktif.",
+      "clearFilter": "Hapus filter"
+    },
+    "list": {
+      "title": "Kepemilikan aktif dengan harga",
+      "description": "Biarkan baris yang tidak berubah kosong. Harga manual menggantikan feed otomatis pada tanggal terpilih dan langsung menghitung ulang kekayaan bersih."
+    },
+    "columns": {
+      "asset": "Aset & cakupan",
+      "holding": "Kepemilikan aktif",
+      "lastPrice": "Harga terakhir",
+      "newPrice": "Harga baru",
+      "status": "Mode sumber"
+    },
+    "units": {
+      "perUnit": "per unit / lembar",
+      "troyOz": "per troy ounce (t oz)",
+      "nbpGram": "PLN / g (fixing NBP)"
+    },
+    "saveBar": {
+      "idleHint": "Masukkan minimal satu harga baru di atas untuk mengaktifkan penyimpanan massal.",
+      "readySummary": "Siap menyimpan {{count}} valuasi untuk {{day}}."
+    },
+    "empty": {
+      "title": "Belum ada aset berharga pasar",
+      "description": "Setelah Anda menambahkan saham, ETF, posisi kripto, atau logam fisik, Anda dapat memperbarui semua harganya di sini dalam hitungan detik tanpa kunci API.",
+      "openInvestments": "Buka Investasi"
+    },
+    "sources": {
+      "none": "Tanpa harga",
+      "manualEntry": "Input manual",
+      "manualCsv": "Harga CSV",
+      "nbpGold": "Emas NBP",
+      "twelvedata": "Twelve Data",
+      "coingecko": "CoinGecko",
+      "metalpriceapi": "MetalpriceAPI",
+      "marketFeed": "Feed pasar"
+    },
+    "byokStatus": {
+      "refreshed": "Disegarkan",
+      "skippedNoKey": "Tanpa kunci",
+      "entitlementLimited": "Di luar paket API — isi manual",
+      "rateLimited": "Batas tercapai",
+      "missingMic": "MIC kosong",
+      "deadlineExceeded": "Waktu habis",
+      "failed": "Gagal menyegarkan"
+    },
+    "notices": {
+      "batchSaved": "{{saved}} valuasi disimpan untuk {{day}} (tidak berubah: {{unchanged}}). Riwayat kekayaan bersih telah dihitung ulang.",
+      "byokRefreshedOk": "{{refreshed}} aset disegarkan menggunakan kunci BYOK Anda.",
+      "byokRefreshedPartial": "{{refreshed}} aset disegarkan (di luar paket: {{limited}}, gagal atau terbatas: {{failed}}). Baris sisanya dapat diisi manual.",
+      "byokCooldownError": "Penyegaran BYOK sementara dibatasi. Coba lagi dalam {{seconds}} dtk.",
+      "csvImported": "{{imported}} harga CSV diimpor (tidak berubah: {{unchanged}})."
+    },
+    "csvDialog": {
+      "title": "Impor harga CSV",
+      "description": "Tempel baris harga penutupan harian (day, instrument, currency, price, basis) ke penyimpanan harga terisolasi per cakupan di ruang kerja Anda.",
+      "visibilityLabel": "Cakupan target",
+      "csvLabel": "Isi CSV",
+      "fillSample": "Isi contoh",
+      "placeholder": "day,instrument,currency,price,basis",
+      "emptyError": "Tempel minimal satu baris harga CSV sebelum mengimpor.",
+      "submit": "Impor harga"
+    },
+    "errors": {
+      "invalidDate": "Pilih tanggal valuasi kalender yang valid.",
+      "futureDate": "Tanggal valuasi tidak boleh di masa depan.",
+      "invalidDecimal": "Masukkan angka desimal yang valid (misalnya 412,50 atau 412.50).",
+      "nonPositive": "Harga harus lebih besar dari nol.",
+      "invalidRows": "Perbaiki entri harga yang tidak valid sebelum menyimpan.",
+      "duplicateEntries": "Entri ganda terdeteksi untuk cakupan, instrumen, MIC, dan mata uang yang sama.",
+      "confirmOutliersFirst": "Konfirmasi setiap kotak centang lonjakan harga >50% sebelum menyimpan.",
+      "noEntries": "Masukkan minimal satu harga sebelum menyimpan.",
+      "invalidBatchSize": "Anda dapat menyimpan hingga 200 valuasi per batch.",
+      "instrumentNotHeld": "Satu atau lebih instrumen yang diminta bukan kepemilikan aktif di cakupan yang Anda lihat.",
+      "missingMic": "Tetapkan MIC bursa yang valid sebelum menyimpan atau menyegarkan saham/ETF ini.",
+      "invalidCurrency": "Mata uang tidak sesuai dengan mata uang pencatatan instrumen.",
+      "moduleDisabled": "Aktifkan Investasi & kekayaan bersih di Pengaturan ruang kerja untuk mengimpor harga CSV.",
+      "forbidden": "Peran ruang kerja Anda tidak mengizinkan penyimpanan atau penyegaran valuasi.",
+      "rateLimited": "Terlalu banyak permintaan penyegaran. Mohon tunggu sebentar lalu coba lagi.",
+      "writerUnavailable": "Penulis harga pasar publik sedang tidak tersedia sementara.",
+      "generic": "Permintaan valuasi tidak dapat diselesaikan. Silakan coba lagi."
+    },
+    "inputLabelWithScope": "Price for {{name}} ({{scope}}, {{currency}} / {{unit}})"
+  }
+}

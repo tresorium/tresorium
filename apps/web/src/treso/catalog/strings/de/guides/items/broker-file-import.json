@@ -1,0 +1,54 @@
+{
+  "title": "Broker-Historie importieren (reines Datei-Prinzip)",
+  "badge": "Nur CSV/XLSX-Dateien · Keine Broker-API-Schlüssel",
+  "summary": "Importiere Wertpapierkäufe, Dividenden und Kontobewegungen aus Broker-Auszügen, ohne jemals Depot-Passwörter oder API-Schlüssel weiterzugeben.",
+  "steps": {
+    "choose_portfolio": {
+      "title": "Zieldepot und Bereich auswählen",
+      "body": "Wähle vor dem Hochladen genau das passende Depot aus, damit steuerpflichtige Depots niemals mit Vorsorgekonten vermischt werden."
+    },
+    "upload_file": {
+      "title": "Auszug beim Broker exportieren und hochladen",
+      "body": "Lade deine Handelshistorie als CSV oder XLSX direkt aus deinem Broker-Portal (z. B. IBKR, XTB, Trading 212) herunter und ziehe sie in Tresorium."
+    },
+    "resolve_instruments": {
+      "title": "Erkannte Wertpapiere prüfen (ISIN, Ticker, MIC)",
+      "body": "Bestätige Börsen-MIC und Handelswährung jedes Wertpapiers, damit Bewertungen und Steuerlose exakt berechnet werden."
+    },
+    "check_cash_fees": {
+      "title": "Gebühren, Dividenden und Quellensteuer kontrollieren",
+      "body": "Prüfe vor dem Übernehmen, ob Provisionen, Währungsumrechnungen und einbehaltene Dividenden-Quellensteuer (WHT) korrekt übernommen wurden."
+    },
+    "verify_lots": {
+      "title": "Import abschließen und Bestände abgleichen",
+      "body": "Vergleiche die Stückzahlen im Tab Positionen mit deinem Broker-Auszug — überlappende Importe überspringen Duplikate sicher."
+    }
+  },
+  "copyBoxes": {
+    "broker_checklist": {
+      "label": "Checkliste Broker-Datei-Import",
+      "content": "1. Passendes Zieldepot gewählt (regulär vs. Vorsorge)\n2. Auszug als CSV/XLSX direkt beim Broker exportiert\n3. ISIN, MIC und Handelswährung geprüft\n4. Endbestände stimmen mit dem Broker-Bericht überein"
+    }
+  },
+  "conditionalWarnings": {
+    "file_only_policy": {
+      "title": "Bewusstes Datei-Prinzip (keine Broker-API-Schlüssel)",
+      "body": "Tresorium fragt bewusst NIEMALS nach Broker-API-Schlüsseln, Flex-Geheimnissen oder Trading-Logins. Reine Datei-Importe schließen jedes Zugangsdaten-Risiko aus."
+    }
+  },
+  "caveat": "Datei-Importe sind jederzeit wiederholbar und sicher — gib niemals Depot-Passwörter oder Trading-API-Tokens weiter.",
+  "primaryCtaLabel": "Zum Broker-Datei-Import springen",
+  "keywords": [
+    "broker",
+    "import",
+    "datei",
+    "csv",
+    "xlsx",
+    "ibkr",
+    "xtb",
+    "trading212",
+    "isin",
+    "mic",
+    "depot"
+  ]
+}

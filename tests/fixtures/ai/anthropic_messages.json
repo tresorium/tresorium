@@ -1,0 +1,76 @@
+{
+  "provider": "anthropic",
+  "protocolProfile": "anthropic_messages",
+  "expectedHost": "api.anthropic.com",
+  "expectedPath": "/v1/messages",
+  "expectedAuthHeader": "x-api-key",
+  "expectedAnthropicVersion": "2023-06-01",
+  "assistantRound1ToolCall": {
+    "id": "msg_golden_r1",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "Sprawdzam strukturę wydatków."
+      },
+      {
+        "type": "tool_use",
+        "id": "toolu_anthropic_1",
+        "name": "get_spending_breakdown",
+        "input": {
+          "from": "2026-06-01",
+          "to": "2026-06-30"
+        }
+      }
+    ]
+  },
+  "assistantRound2Final": {
+    "id": "msg_golden_r2",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "Podsumowanie Claude: wydatki za czerwiec 2026 gotowe."
+      }
+    ]
+  },
+  "receiptImageOcrExactBigInt": {
+    "id": "msg_golden_ocr",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"vendor\":\"Apteka Claude\",\"day\":\"2026-06-16\",\"currency\":\"PLN\",\"minor\":\"9007199254740997\",\"items\":[{\"label\":\"Pozycja A\",\"minor\":\"9007199254740993\",\"categoryId\":null},{\"label\":\"Pozycja B\",\"minor\":\"4\",\"categoryId\":null}]}"
+      }
+    ]
+  },
+  "bankPdfPreview": {
+    "id": "msg_golden_pdf",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"rows\":[{\"bookedOn\":\"2026-06-14\",\"amountMinor\":\"-12900\",\"currency\":\"PLN\",\"payee\":\"Księgarnia\",\"memo\":\"Książki\"}]}"
+      }
+    ]
+  },
+  "promptInjectionDisallowedTool": {
+    "id": "msg_golden_inject_tool",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "tool_use",
+        "id": "toolu_evil_1",
+        "name": "delete_all_accounts",
+        "input": {
+          "confirm": true
+        }
+      }
+    ]
+  }
+}

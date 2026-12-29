@@ -1,0 +1,56 @@
+{
+  "title": "Bezpečný import bankového výpisu CSV",
+  "badge": "Lokálne bez AI · Náhľad pred uložením",
+  "summary": "Importujte bankové transakcie bez rizika duplicít. Tresorium najprv zostaví úplný náhľad, skontroluje dátumy a sumy a zobrazí konflikty ešte predtým, než sa čokoľvek zapíše do evidencie.",
+  "steps": {
+    "select_file": {
+      "title": "Vyberte cieľový účet a CSV súbor",
+      "body": "Vyberte jeden konkrétny účet v zvolenom rozsahu (Moje alebo Naše) a nahrajte CSV výpis exportovaný z vašej banky (UTF-8 alebo Windows-1250)."
+    },
+    "mapping": {
+      "title": "Overte mapovanie stĺpcov a oddeľovač",
+      "body": "Potvrďte, že stĺpce dátumu, sumy, meny a príjemcu zodpovedajú štruktúre vášho výpisu. Nižšie nájdete minimálnu ukážku rozloženia."
+    },
+    "preview": {
+      "title": "Spustite náhľad importu",
+      "body": "Kliknite na Náhľad — do evidencie sa zatiaľ nič nezapisuje. Skontrolujte nové riadky, možné duplicity aj prípadné riadky s chybami formátu."
+    },
+    "conflicts": {
+      "title": "Vyriešte konflikty a neplatné riadky",
+      "body": "Pri každej označenej duplicite vyberte Preskočiť alebo Napriek tomu importovať. Chybné dátumy alebo sumy opravte v súbore, prípadne ponechajte neplatné riadky vylúčené."
+    },
+    "verify": {
+      "title": "Potvrďte dávku a skontrolujte zostatok",
+      "body": "Po uložení porovnajte výsledný zostatok s bankovým výpisom. Ak chýba staršia história, nastavte počiatočný zostatok na obrazovke Účty."
+    }
+  },
+  "copyBoxes": {
+    "csv_sample": {
+      "label": "Minimálna ukážka rozloženia CSV",
+      "hint": "Použite túto hlavičku, ak si pred nahratím pripravujete vlastnú tabuľku.",
+      "content": "date,amount,currency,payee,title\n2026-12-10,-42.50,PLN,Pekáreň,Chlieb\n2026-12-11,4500.00,PLN,Zamestnávateľ,Výplata"
+    }
+  },
+  "conditionalWarnings": {
+    "conflicts": {
+      "title": "V náhľade boli zistené možné duplicity",
+      "body": "Niektoré riadky zodpovedajú transakciám, ktoré už máte v evidencii. Pred potvrdením skontrolujte konflikty, aby sa výdavky nezapočítali dvakrát."
+    },
+    "invalid_rows": {
+      "title": "Niektoré riadky obsahujú chyby formátovania",
+      "body": "Skontrolujte desatinné oddeľovače, dátumy vo formáte YYYY-MM-DD a meny v zvýraznených riadkoch — neplatné záznamy sa nikdy neimportujú potichu."
+    }
+  },
+  "caveat": "CSV import nikdy neupravuje existujúce transakcie bez vášho schválenia a vždy zapisuje prísne do rozsahu vybraného účtu.",
+  "primaryCtaLabel": "Prejsť na náhľad importu",
+  "keywords": [
+    "csv",
+    "import",
+    "výpis",
+    "banka",
+    "duplicity",
+    "konflikty",
+    "mapovanie",
+    "stĺpce"
+  ]
+}

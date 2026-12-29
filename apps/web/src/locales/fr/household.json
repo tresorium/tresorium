@@ -1,0 +1,232 @@
+{
+  "household": {
+    "title": "Foyer et espaces de travail",
+    "subtitle": "Changez d'espace, créez un coffre familial partagé, invitez des membres vérifiés via des liens uniques valables 48 h et gérez les rôles avec invalidation immédiate d'époque.",
+    "errorTitle": "Impossible de charger les espaces du foyer",
+    "errorDescription": "Le serveur n'a pas renvoyé vos appartenances aux espaces. Veuillez réessayer.",
+    "kinds": {
+      "personal": "Personnel",
+      "household": "Foyer",
+      "business": "Entreprise"
+    },
+    "roles": {
+      "owner": "Propriétaire",
+      "member": "Membre",
+      "viewer": "Lecteur"
+    },
+    "disabledNotice": {
+      "title": "Le module Foyer est désactivé",
+      "description": "Activez le module Foyer dans Configuration pour inviter des membres ou gérer les rôles. Changer d'espace, accepter une invitation, exporter vos données et quitter volontairement restent toujours disponibles.",
+      "openSetup": "Ouvrir la configuration"
+    },
+    "workspaces": {
+      "title": "Vos espaces de travail",
+      "description": "Le changement d'espace efface immédiatement les vues financières en mémoire et recharge strictement les données de l'espace cible.",
+      "createButton": "Nouveau foyer",
+      "current": "Actuel",
+      "switch": "Basculer",
+      "switching": "Changement…",
+      "isolationHint": "Chaque espace applique un isolement indépendant par ligne dans PostgreSQL. Les données privées restent strictement liées à leur propriétaire."
+    },
+    "createDialog": {
+      "title": "Créer un espace foyer",
+      "description": "Les espaces personnels restent privés pour un seul propriétaire. Créez un espace foyer dédié pour collaborer avec des périmètres partagés et privés.",
+      "nameLabel": "Nom du foyer",
+      "namePlaceholder": "ex. Coffre Familial",
+      "currencyLabel": "Devise de base",
+      "countryLabel": "Pays",
+      "timezoneLabel": "Fuseau horaire",
+      "nameRequired": "Saisissez un nom de foyer (1 à 120 caractères).",
+      "submit": "Créer et basculer",
+      "submitting": "Création…",
+      "createdToast": "Espace foyer « {{name}} » créé et activé."
+    },
+    "accept": {
+      "title": "Accepter une invitation",
+      "description": "Collez un lien d'invitation foyer ou un jeton émis pour votre adresse e-mail vérifiée.",
+      "tokenLabel": "Lien d'invitation ou jeton",
+      "tokenPlaceholder": "Collez le lien ou trs_inv_…",
+      "submit": "Accepter l'invitation",
+      "submitting": "Acceptation…",
+      "securityNote": "Les invitations expirent au bout de 48 heures, ne servent qu'une seule fois et exigent une adresse e-mail vérifiée correspondant au destinataire invité.",
+      "joinedToast": "Vous avez rejoint {{workspace}} en tant que {{role}}."
+    },
+    "members": {
+      "title": "Membres de l'espace",
+      "description": "Les changements de rôle et retraits prennent effet immédiatement sur toutes les sessions, jetons PAT et tâches en arrière-plan.",
+      "count": "{{count}} actif(s)",
+      "youBadge": "Vous",
+      "joinedOn": "Membre depuis le {{date}}",
+      "roleSelectAria": "Changer le rôle de {{member}}",
+      "remove": "Retirer",
+      "roleUpdatedToast": "Rôle du membre mis à jour et époque incrémentée.",
+      "memberRemovedToast": "Membre retiré et accès à l'espace révoqué.",
+      "privateDataGuarantee": "Retirer ou rétrograder un membre ne supprime ni ne transfère jamais ses écritures privées ou ses clés de chiffrement privées à un propriétaire."
+    },
+    "invites": {
+      "title": "Invitations",
+      "description": "Seuls les propriétaires d'espace peuvent émettre des invitations. Seule l'empreinte SHA-256 est stockée en base ; partagez le lien copié manuellement.",
+      "personalOnlyTitle": "Les espaces personnels ne peuvent pas inviter de membres",
+      "personalOnlyDescription": "Créez ou ouvrez un espace foyer pour inviter votre partenaire ou des proches avec des périmètres partagés et privés.",
+      "emailLabel": "E-mail du destinataire",
+      "emailPlaceholder": "partenaire@exemple.fr",
+      "roleLabel": "Rôle",
+      "createButton": "Créer un lien d'invitation",
+      "creating": "Création…",
+      "generatedTitle": "Lien d'invitation unique prêt pour {{email}}",
+      "shownOnceHint": "Copiez et envoyez ce lien manuellement. Par sécurité, le lien complet n'est affiché qu'une seule fois et expire sous 48 heures.",
+      "linkInputAria": "Lien d'invitation généré",
+      "copyLink": "Copier le lien",
+      "copied": "Copié",
+      "expiresAt": "Expire : {{time}}",
+      "listTitle": "Historique des invitations",
+      "empty": "Aucune invitation émise pour cet espace.",
+      "revoke": "Révoquer",
+      "statuses": {
+        "pending": "En attente",
+        "accepted": "Acceptée",
+        "revoked": "Révoquée",
+        "expired": "Expirée"
+      },
+      "headerInviteCta": "Invite household member"
+    },
+    "removeDialog": {
+      "title": "Retirer un membre de l'espace",
+      "description": "Révoquer immédiatement l'accès de {{member}} à cet espace ? Son époque active, ses jetons d'espace, ses invitations en attente et ses tâches en file s'arrêteront aussitôt.",
+      "privacyNote": "Ses comptes privés, transactions privées et sa clé DEK privée restent intacts et inaccessibles aux autres membres.",
+      "confirm": "Retirer le membre"
+    },
+    "leave": {
+      "button": "Quitter l'espace"
+    },
+    "leaveDialog": {
+      "title": "Quitter cet espace de travail",
+      "description": "Avant de quitter {{workspace}}, vous pouvez télécharger un export ZIP portable complet de toutes les données partagées ainsi que de vos propres données privées.",
+      "exportTitle": "Exportez d'abord vos données (recommandé)",
+      "exportDescription": "Téléchargez votre archive UTF-8 CSV, JSON sans perte et manifeste SHA-256 avant révocation de votre accès.",
+      "exportButton": "Télécharger l'export (.zip)",
+      "exporting": "Préparation de l'archive…",
+      "openExportPage": "Ouvrir l'export complet",
+      "exportSuccess": "{{filename}} téléchargé ({{size}}).",
+      "exportError": "Impossible de télécharger l'archive. Vous pouvez réessayer ou ouvrir la page Export complet.",
+      "soleOwnerWarning": "Vous êtes le dernier propriétaire actif de cet espace. Promouvez un autre membre au rôle Propriétaire avant de quitter.",
+      "confirm": "Quitter l'espace",
+      "leaving": "Départ en cours…",
+      "leftToast": "Vous avez quitté l'espace et basculé vers votre espace par défaut."
+    },
+    "errors": {
+      "personalWorkspaceForbidden": "Les espaces personnels ne peuvent pas inviter d'autres membres. Créez plutôt un espace foyer.",
+      "moduleDisabled": "Activez le module Foyer dans Configuration avant d'inviter des membres ou modifier des rôles.",
+      "forbidden": "Vous n'avez pas la permission d'effectuer cette action.",
+      "lastOwnerRequired": "Chaque espace doit conserver au moins un propriétaire actif. Promouvez d'abord un autre propriétaire.",
+      "alreadyMember": "Vous êtes déjà membre actif de cet espace. Les changements de rôle doivent être effectués par un propriétaire dans la liste des membres.",
+      "emailNotVerified": "Vérifiez votre adresse e-mail avant d'accepter une invitation.",
+      "emailMismatch": "Cette invitation a été émise pour une autre adresse e-mail.",
+      "inviteExpired": "Cette invitation a expiré (durée de 48 heures).",
+      "inviteRevoked": "Cette invitation a été révoquée.",
+      "inviteAlreadyUsed": "Cette invitation a déjà été acceptée.",
+      "invalidInvite": "Jeton ou lien d'invitation invalide.",
+      "invalidEmail": "Saisissez une adresse e-mail de destinataire valide.",
+      "memberLimitReached": "La limite de membres de cet espace est atteinte.",
+      "generic": "L'action a échoué. Vérifiez les informations et réessayez."
+    },
+    "privacy": {
+      "title": "How family privacy works",
+      "technicalDetails": "Technical security details",
+      "technicalBody": "Each workspace enforces independent PostgreSQL row-level security (RLS) with per-user private encryption keys (DEK) and immediate epoch invalidation on role changes."
+    },
+    "roleConfirmDialog": {
+      "title": "Confirm role change",
+      "description": "Change {{member}}'s role to {{role}}? Owners can manage invitations, shared settings, and member roles.",
+      "confirm": "Update role"
+    }
+  },
+  "settlements": {
+    "title": "Règlements à l'unité",
+    "subtitle": "Partagez un instantané minimal d'un achat privé (libellé, date, montant, ID isolé) avec les membres du foyer sans exposer vos autres transactions, soldes privés ou ID privés. Jamais compté en double dans les soldes ni les flux.",
+    "isolationBadge": "Vue séparée · Zéro impact solde",
+    "refresh": "Actualiser",
+    "errorTitle": "Impossible de charger les règlements",
+    "errorDescription": "Le serveur n'a pas renvoyé les instantanés partagés de règlement. Veuillez réessayer.",
+    "disabledNotice": {
+      "title": "Le module Foyer est désactivé",
+      "description": "Activez le module Foyer dans Configuration pour partager de nouveaux éléments ou republier des modifications. La consultation et la révocation des instantanés existants restent toujours disponibles.",
+      "openSetup": "Ouvrir la configuration"
+    },
+    "shareForm": {
+      "title": "Partager un achat privé",
+      "description": "Choisissez une transaction privée pour prévisualiser sa projection partagée exacte en 4 champs avant publication.",
+      "transactionLabel": "Transaction privée",
+      "transactionPlaceholder": "Sélectionner un achat privé…",
+      "noPrivateTransactions": "Aucune transaction privée non partagée disponible",
+      "labelOverride": "Libellé partagé (optionnel)",
+      "labelPlaceholder": "Par défaut : bénéficiaire et titre",
+      "receiptLabel": "Joindre une copie du reçu",
+      "receiptOffBadge": "Désactivé par défaut",
+      "receiptUnavailableHint": "Le partage de pièce jointe reçu est désactivé par défaut et se débloquera avec le stockage chiffré de documents (M2-12).",
+      "privacyGuarantee": "La correspondance source reste strictement dans votre périmètre privé ; les autres membres ne voient jamais les autres écritures ni les soldes.",
+      "personalLoanShareHint": "Les parts confirmées de prêts personnels ou de frais partagés peuvent aussi être publiées sélectivement depuis Prêts personnels sans exposer les pseudonymes locaux ni l'historique privé.",
+      "previewButton": "Prévisualiser l'instantané",
+      "previewing": "Préparation de l'aperçu…",
+      "selectRequired": "Sélectionnez d'abord une transaction privée à prévisualiser.",
+      "publishedToast": "Instantané de règlement partagé publié avec un ID isolé."
+    },
+    "previewDialog": {
+      "title": "Aperçu de l'instantané partagé minimal",
+      "description": "Les membres du foyer verront UNIQUEMENT les 4 champs ci-dessous — rien d'autre de votre compte privé.",
+      "fieldLabel": "Libellé",
+      "fieldDay": "Date",
+      "fieldAmount": "Montant",
+      "fieldId": "ID instantané",
+      "newIdAssigned": "Nouvel UUID isolé attribué à la publication",
+      "receiptOffNote": "La pièce jointe reçu est désactivée (désactivée par défaut jusqu'à M2-12).",
+      "noAutoSyncNote": "Modifier la transaction privée d'origine ne mettra pas à jour cet instantané automatiquement ; vous devrez republier explicitement.",
+      "downloadedCopyCaveat": "Vous pouvez révoquer cet instantané à tout moment, mais les copies déjà téléchargées ou enregistrées ailleurs ne peuvent pas être rappelées.",
+      "confirmPublish": "Publier l'instantané",
+      "publishing": "Publication…"
+    },
+    "republishDialog": {
+      "title": "Aperçu de l'instantané partagé mis à jour",
+      "description": "Vérifiez les 4 champs exacts que verront les membres du foyer avant de publier la mise à jour. Les libellés anonymisés personnalisés sont préservés sauf modification ici.",
+      "labelInputLabel": "Libellé partagé",
+      "keepCurrentLabel": "Conserver le libellé partagé actuel",
+      "labelRequired": "Saisissez un libellé partagé (1 à 240 caractères) avant de republier.",
+      "customLabelPreservedNote": "Les libellés personnalisés restent masqués et ne sont jamais remplacés par votre bénéficiaire ou libellé privé sauf choix explicite.",
+      "confirmRepublish": "Confirmer et republier"
+    },
+    "list": {
+      "title": "Instantanés de règlements partagés",
+      "description": "Éléments minimaux de règlement du foyer stockés séparément des comptes, budgets et rapports de trésorerie.",
+      "count": "{{count}} partagé(s)",
+      "emptyTitle": "Aucun règlement partagé pour le moment",
+      "emptyDescription": "Partagez un achat privé ci-dessus pour régler une dépense commune sans exposer le reste de votre journal privé.",
+      "sharedByYou": "Partagé par vous",
+      "outdatedBadge": "Original modifié",
+      "sourceVoidedBadge": "Original annulé",
+      "snapshotId": "ID {{id}}…",
+      "republish": "Republier",
+      "republishing": "Republication…",
+      "republishedToast": "Instantané partagé mis à jour depuis votre transaction privée.",
+      "revoke": "Révoquer"
+    },
+    "revokeDialog": {
+      "title": "Révoquer le règlement partagé",
+      "description": "Supprimer l'instantané partagé « {{label}} », invalider immédiatement son lien de partage et planifier le nettoyage de toute copie partagée ?",
+      "downloadedCopyCaveat": "Après révocation, la copie partagée et le lien renvoient immédiatement 404. Les copies déjà téléchargées ou enregistrées par les destinataires ne peuvent pas être rappelées.",
+      "confirm": "Révoquer l'instantané",
+      "revoking": "Révocation…",
+      "revokedToast": "Instantané partagé révoqué et liens invalidés."
+    },
+    "errors": {
+      "moduleDisabled": "Activez le module Foyer dans Configuration avant de partager ou republier des règlements.",
+      "receiptNotAvailable": "Le partage de pièce jointe reçu n'est disponible qu'une fois le stockage chiffré de documents (M2-12) activé.",
+      "alreadyShared": "Cette transaction privée est déjà partagée. Republiez ou révoquez l'instantané existant.",
+      "privateRequired": "Seules les transactions privées peuvent être partagées en instantané de règlement.",
+      "transactionVoided": "Les transactions annulées ne peuvent pas être partagées ni republiées.",
+      "forbidden": "Seul le membre qui a partagé cet instantané peut le modifier ou le révoquer.",
+      "notFound": "Cet instantané de règlement partagé n'existe plus ou a déjà été révoqué.",
+      "generic": "L'action de règlement a échoué. Veuillez réessayer.",
+      "previewStale": "La transaction source a changé depuis la génération de cet aperçu. L'aperçu a été actualisé — vérifiez le nouveau montant, la date et le libellé avant de publier."
+    }
+  }
+}

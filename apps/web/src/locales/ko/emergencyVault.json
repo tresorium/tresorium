@@ -1,0 +1,126 @@
+{
+  "emergencyVault": {
+    "title": "비상 보관함",
+    "description": "재인증으로 보호되는 비상 연속성 체크리스트와 신뢰하는 가족을 위한 핵심 안내 사항입니다.",
+    "emptyTitle": "비상 보관함이 비어 있습니다",
+    "emptyDescription": "새로운 재인증 뒤에 주요 금융기관 참조 정보와 정기 점검 알림을 보관하세요.",
+    "reviewInterval": "{{days}}일마다 정기 점검",
+    "reviewNeeded": "점검 권장",
+    "upToDate": "최신 상태",
+    "reviewReasonsTitle": "점검 사유",
+    "reviewReasons": {
+      "empty_vault": "아직 저장된 연속성 항목이 없습니다",
+      "review_date_due": "예정된 점검일에 도달했습니다",
+      "wealth_changed": "마지막 보관함 업데이트 이후 계좌나 자산이 변경되었습니다"
+    },
+    "forbiddenTitle": "비밀번호, PIN, 전체 카드 번호, CVV, 2FA 비밀키, 복구 코드, API 토큰, 개인 키 및 시드 구문 입력은 엄격히 금지됩니다.",
+    "limitationNotice": "패턴 검증은 알려진 자격 증명 형식, 카드 번호, 개인 키, 시드 및 토큰을 차단하지만 일반 단어처럼 적힌 임의의 비밀번호까지 모두 감지할 수는 없습니다. 비밀번호나 비밀정보는 절대 입력하지 마세요. 원본 메모와 첨부 텍스트는 자동 가져오기되지 않습니다.",
+    "addItemTitle": "관리 대상 연속성 항목 추가",
+    "editItemTitle": "연속성 항목 수정",
+    "formHint": "최대 240자 이내의 짧은 설명을 입력하세요. 마지막 4자리 숫자와 네트워크 검증을 통과한 공개 가상자산 주소만 허용됩니다.",
+    "itemsTitle": "저장된 연속성 항목",
+    "itemsDescription": "범위 DEK로 암호화되며 일반 ZIP 백업에는 포함되지 않습니다.",
+    "inventoryTitle": "감지된 자산 및 계약 참조",
+    "inventoryDescription": "조회 가능한 범위의 상위 요약 참조입니다(원본 메모나 첨부 텍스트 제외).",
+    "inventoryCount": "조회 가능 항목 {{count}}건",
+    "actions": "작업",
+    "saveBtn": "항목 저장",
+    "updateBtn": "항목 수정",
+    "saving": "저장 중...",
+    "editBtn": "편집",
+    "cancelEdit": "취소",
+    "savedNotice": "연속성 항목이 암호화되어 저장되었습니다.",
+    "updatedNotice": "연속성 항목이 업데이트되었습니다.",
+    "loadError": "비상 보관함 항목을 불러오지 못했습니다.",
+    "saveError": "비상 보관함 항목을 저장하지 못했습니다.",
+    "visibility": {
+      "private": "개인 (나만 보기)",
+      "shared": "공동 (가계)"
+    },
+    "fields": {
+      "section": "분류",
+      "visibility": "범위",
+      "label": "금융기관 또는 항목 이름",
+      "contact": "연락 채널",
+      "instruction": "비상 처리 안내",
+      "last4": "마지막 4자리 (선택)",
+      "location": "문서 또는 하드웨어 보관 위치 (선택)",
+      "publicAddress": "공개 가상자산 주소 (선택)",
+      "reviewOn": "다음 점검일 (선택)"
+    },
+    "placeholders": {
+      "label": "예: 주거래 은행 입출금 계좌",
+      "contact": "예: 상속 상담 센터 또는 담당자 전화번호",
+      "instruction": "예: 지점에 서류 제출 (비밀번호나 PIN 기재 금지)",
+      "location": "예: 집 서재 바인더 2번 선반",
+      "publicAddress": "예: bc1... 또는 0x... 또는 solana:..."
+    },
+    "sections": {
+      "banks": "은행",
+      "brokers": "증권사",
+      "bonds": "국채",
+      "crypto": "가상자산",
+      "metals": "귀금속",
+      "real_estate": "부동산",
+      "vehicles": "차량",
+      "loans": "대출 및 부채",
+      "policies": "보험 및 증권",
+      "business": "비즈니스 및 세무",
+      "instructions": "안내 및 연락처"
+    },
+    "export": {
+      "title": "재인증 인쇄용 HTML/PDF 내보내기",
+      "description": "외부 리소스나 PWA 캐시 없이 엄격한 범위 격리를 유지하며 로컬 PDF 인쇄용 독립 오프라인 HTML 문서를 생성합니다.",
+      "scopeLabel": "포함할 자산 범위",
+      "views": {
+        "mine": "내 자산 (개인만)",
+        "ours": "공동 (가계만)",
+        "all": "내 자산 + 공동 (파트너 개인 제외)"
+      },
+      "amountsLabel": "금액 공개 수준",
+      "amounts": {
+        "none": "금액 표시 안 함 (기본값)",
+        "approximate": "대략적 금액 (천 단위 반올림)",
+        "full": "전체 정확한 금액"
+      },
+      "includeLocations": "귀중품 및 하드웨어의 물리적 보관 위치 포함",
+      "includeAddresses": "공개 가상자산 주소 포함",
+      "selectCol": "포함",
+      "selectionModeLabel": "내보내기 선택 방식",
+      "selectionModes": {
+        "explicit": "직접 체크한 항목만 (보관함 항목 {{items}}건, 자산 참조 {{inventory}}건)",
+        "allInView": "선택한 범위에서 조회 가능한 모든 항목 (명시적 확인)"
+      },
+      "selectionRequired": "위에서 보관함 항목이나 자산 참조를 하나 이상 선택하거나, 범위 내 전체 내보내기 모드로 명시 전환하세요.",
+      "reauthPasswordLabel": "이 일회성 내보내기를 승인하려면 비밀번호를 확인하세요",
+      "noAutoDeliveryNotice": "Tresorium은 비상 보관함 파일을 자동으로 발송하지 않으며 데드맨 스위치를 구현하지 않습니다. 각 파트너가 본인 개인 영역을 직접 확인하고 내보내야 합니다.",
+      "downloadHtmlBtn": "확인 및 인쇄용 HTML 다운로드",
+      "exporting": "인증 및 내보내는 중...",
+      "downloadedNotice": "인쇄용 비상 보관함 HTML이 로컬에 다운로드되었습니다. 오프라인에서 열어 필요 시 PDF로 인쇄하세요.",
+      "passwordRequired": "이 내보내기를 확인하려면 현재 비밀번호를 입력하세요.",
+      "reauthFailed": "재인증에 실패했습니다. 비밀번호를 확인하고 다시 시도해 주세요.",
+      "failed": "비상 보관함 내보내기에 실패했거나 차단되었습니다.",
+      "outOfScopeBadge": "내보내기 범위 밖",
+      "summaryTitle": "내보내기 요약",
+      "summaryIncluded": "범위 '{{scope}}'에서 총 {{total}}건(금고 {{items}}건, 자산 목록 {{inventory}}건)을 내보냅니다.",
+      "scopeMismatchWarning": "선택한 {{excluded}}건이 현재 범위({{scope}}) 밖이어서 누락됩니다. 내보내기 전에 범위를 '전체'로 넓히거나 해당 선택을 해제하세요.",
+      "expandScopeAction": "모든 범위 포함",
+      "pruneExcludedAction": "범위 밖 항목 선택 해제",
+      "scopeSyncing": "선택한 범위의 요약을 동기화하는 중…",
+      "scopeSyncError": "선택한 내보내기 범위의 항목을 불러오지 못했습니다. 다시 시도하세요."
+    },
+    "bundle": {
+      "recipientLabel": "오프라인 age 공개 수신자 키 (선택, .zip.age 번들용)",
+      "recipientPlaceholder": "age1pq1... 또는 age1...",
+      "separateChannelHint": "공개 age 수신자 키만 붙여 넣으세요(AGE-SECRET-KEY-... 입력 절대 금지). 개인 복호화 키는 별도의 물리적 또는 오프라인 경로로 전달하고 오프라인 복호화를 한 번 테스트하세요.",
+      "downloadAgeBtn": "확인 및 암호화 .zip.age 번들 다운로드",
+      "recipientRequired": "암호화 번들을 만들려면 유효한 공개 age 수신자 키(age1pq1... 또는 age1...)를 입력하세요.",
+      "downloadedNotice": "암호화된 .zip.age 비상 보관함 번들이 다운로드되었습니다. 공식 age v1.4.0으로 오프라인 복호화를 테스트하고 manifest.json SHA-256 해시를 검증하세요.",
+      "failed": "암호화된 비상 보관함 번들 내보내기에 실패했거나 차단되었습니다."
+    },
+    "statusChecking": "확인 중...",
+    "statusError": "상태 확인 불가",
+    "statusEmpty": "아직 구성되지 않음",
+    "closeFormBtn": "양식 숨기기"
+  }
+}

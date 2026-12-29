@@ -1,0 +1,55 @@
+{
+  "title": "Blokkok és számlák életciklusa: rögzítés, kapcsolás, garancia",
+  "badge": "Helyi, AI nélkül · Titkosított archívum",
+  "summary": "Kövesd végig a dokumentum útját a fotó vagy PDF rögzítésétől a biztonságos kitakaráson és adatellenőrzésen át a banki tranzakcióhoz kapcsolásig és garanciakövetésig.",
+  "steps": {
+    "choose_file": {
+      "title": "Tölts fel blokkfotót vagy PDF-számlát",
+      "body": "Csatolj tiszta JPEG, PNG, WebP képet vagy PDF-dokumentumot legfeljebb 20 MB méretig. A fájlok a munkaterületi trezorban titkosítva tárolódnak."
+    },
+    "redact_scope": {
+      "title": "Válassz Saját/Közös hatókört és takard ki az érzékeny részeket",
+      "body": "Képeken mentés előtt kitakarhatod a kártyaszám-részleteket vagy személyes címeket, és mindig ellenőrizd a láthatósági hatókört."
+    },
+    "verify_fields": {
+      "title": "Ellenőrizd a kereskedőt, dátumot, végösszeget és tételsorokat",
+      "body": "Nézd át a végösszeget és az opcionális tételsorokat. Ha a tételsorok összege eltér a dokumentum végösszegétől, a Tresorium jelzi a különbséget."
+    },
+    "link_transactions": {
+      "title": "Kapcsold meglévő tranzakcióhoz vagy hozz létre kiadást",
+      "body": "Ha a banki tranzakció már létezik, kapcsold hozzá a blokkot a kiadás duplikálása helyett — vagy tárold csak Archívumként."
+    },
+    "warranty": {
+      "title": "Adj hozzá garanciaidőt és címkéket",
+      "body": "Elektronikai cikkeknél, háztartási gépeknél vagy szolgáltatásoknál rögzítsd a garancia hónapjait, hogy a vásárlási bizonylat egy keresésre legyen."
+    }
+  },
+  "copyBoxes": {
+    "receipt_checklist": {
+      "label": "Archívum-dokumentum ellenőrzőlista",
+      "content": "1. Megfelelő láthatósági hatókör (Saját / Közös)\n2. Érzékeny részek kitakarva a fotókon\n3. Dátum és végösszeg ellenőrizve\n4. Banki tranzakcióhoz kapcsolva (duplikátum nélkül)\n5. Garanciaidő megadva a tartós cikkekhez"
+    }
+  },
+  "conditionalWarnings": {
+    "pdf_no_redaction": {
+      "title": "A PDF-fájloknál nincs pixel-kitakarás",
+      "body": "A képekkel ellentétben a PDF-fájlok érintetlenül tárolódnak. Feltöltés előtt ellenőrizd, hogy a dokumentum ne tartalmazzon felesleges érzékeny adatokat."
+    },
+    "items_mismatch": {
+      "title": "A tételsorok összege eltér a bizonylat végösszegétől",
+      "body": "Ellenőrizd a kedvezményeket, betétdíjakat vagy elírásokat a blokktételek között, hogy a kategóriabontás pontos maradjon."
+    }
+  },
+  "caveat": "Az alapértelmezett blokkrögzítés 100%-ban helyben működik anélkül, hogy fájlokat küldene külső AI-nak, amíg külön nem engedélyezed az OCR-hozzájárulást.",
+  "primaryCtaLabel": "Ugrás a dokumentumkapcsolatokhoz",
+  "keywords": [
+    "blokk",
+    "számla",
+    "archívum",
+    "rögzítés",
+    "kitakarás",
+    "garancia",
+    "pdf",
+    "kapcsolás"
+  ]
+}

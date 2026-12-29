@@ -1,0 +1,54 @@
+{
+  "title": "Bróker előzmények importálása (csak fájl alapú elv)",
+  "badge": "Csak CSV/XLSX fájlok · Bróker API-kulcsok nélkül",
+  "summary": "Importálj értékpapír-ügyleteket, osztalékokat és pénzmozgásokat brókerkivonatokból anélkül, hogy valaha is megosztanál brókerjelszavakat vagy API-kulcsokat.",
+  "steps": {
+    "choose_portfolio": {
+      "title": "Válaszd ki a célportfóliót és a hatókört",
+      "body": "Feltöltés előtt válaszd ki pontosan a befektetési portfóliót, hogy az adóköteles értékpapírszámlák soha ne keveredjenek a nyugdíjkeretekkel."
+    },
+    "upload_file": {
+      "title": "Exportáld a kivonatot a brókeredtől és töltsd fel",
+      "body": "Töltsd le az ügyletelőzményedet CSV vagy XLSX formátumban közvetlenül a brókerportálodról (pl. IBKR, XTB, Trading 212), és húzd be a Tresoriumba."
+    },
+    "resolve_instruments": {
+      "title": "Ellenőrizd az azonosított eszközöket (ISIN, ticker, MIC)",
+      "body": "Erősítsd meg minden értékpapír tőzsdei MIC-kódját és jegyzési pénznemét, hogy az értékelések és adótételek pontosan számolódjanak."
+    },
+    "check_cash_fees": {
+      "title": "Ellenőrizd a díjakat, osztalékokat és levont forrásadót",
+      "body": "Véglegesítés előtt ellenőrizd a jutalékok, devizaváltások és osztalék WHT értékek pontosságát."
+    },
+    "verify_lots": {
+      "title": "Véglegesítsd az importot és ellenőrizd a nyitott pozíciókat",
+      "body": "Vesd össze a Nyitott pozíciók darabszámait a brókerkivonatoddal — az átfedő importok biztonságosan kihagyják a duplikátumokat."
+    }
+  },
+  "copyBoxes": {
+    "broker_checklist": {
+      "label": "Bróker fájlimporthoz ellenőrzőlista",
+      "content": "1. Helyes portfólió kiválasztva (adóköteles vs. nyugdíj)\n2. Kivonat közvetlenül a brókertől CSV/XLSX formátumban exportálva\n3. ISIN, MIC és jegyzési pénznem ellenőrizve\n4. A végső pozíció-darabszám megegyezik a brókerjelentéssel"
+    }
+  },
+  "conditionalWarnings": {
+    "file_only_policy": {
+      "title": "Tudatos csak fájl alapú elv (bróker API-kulcsok nélkül)",
+      "body": "A Tresorium szándékosan SOHA nem kér bróker API-kulcsokat, Flex titkokat vagy kereskedési bejelentkezéseket. A csak fájl alapú import megszünteti a hitelesítési adatok kiszivárgásának kockázatát."
+    }
+  },
+  "caveat": "A fájlimporthoz tartozó műveletek megismételhetők és biztonságosak — soha ne adj ki brókerjelszavakat vagy kereskedési API-tokeneket.",
+  "primaryCtaLabel": "Ugrás a bróker fájlimporthoz",
+  "keywords": [
+    "bróker",
+    "import",
+    "fájl",
+    "csv",
+    "xlsx",
+    "ibkr",
+    "xtb",
+    "trading 212",
+    "isin",
+    "mic",
+    "portfólió"
+  ]
+}

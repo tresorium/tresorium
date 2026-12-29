@@ -1,0 +1,59 @@
+{
+  "title": "Teczka awaryjna i szyfrowanie age dla bliskich",
+  "badge": "Szyfrowanie offline .zip.age · Zero haseł",
+  "summary": "Przygotuj bezpieczny zestaw instrukcji dla bliskich zaszyfrowany kluczem publicznym age, który da się odszyfrować offline bez serwerów Tresorium.",
+  "steps": {
+    "add_instructions": {
+      "title": "Zapisz mapę spraw i kontaktów (bez haseł!)",
+      "body": "Opisz, w jakich bankach i instytucjach masz rachunki, gdzie leżą polisy, testament i dokumenty oraz z kim się skontaktować — bez wpisywania haseł ani PIN-ów."
+    },
+    "recipient_keygen": {
+      "title": "Zaufana osoba generuje własną parę kluczy age",
+      "body": "Odbiorca (lub Ty na urządzeniu offline) uruchamia narzędzie age-keygen. Plik klucza prywatnego przechowuj wyłącznie poza Tresorium (np. w sejfie fizycznym)."
+    },
+    "verify_public_key": {
+      "title": "Wklej w Tresorium wyłącznie klucz publiczny (age1…)",
+      "body": "Do listy odbiorców w Teczce awaryjnej dodaj tylko klucz publiczny zaczynający się od age1… — nigdy nie wklejaj linii z kluczem prywatnym."
+    },
+    "export_bundle": {
+      "title": "Wygeneruj szyfrowany pakiet .zip.age",
+      "body": "Zatwierdź eksport po re-autentykacji i przekaż zaszyfrowany plik .zip.age bliskim albo zapisz go na nośniku offline."
+    },
+    "offline_drill": {
+      "title": "Przeprowadź próbę odszyfrowania offline",
+      "body": "Raz na pół roku przetestuj odszyfrowanie pakietu poleceniem poniżej, aby mieć 100% pewności, że bliscy poradzą sobie w sytuacji kryzysowej."
+    }
+  },
+  "copyBoxes": {
+    "age_keygen_cmd": {
+      "label": "Generowanie pary kluczy age (uruchom lokalnie)",
+      "hint": "Zapisz plik emergency-recipient.key w bezpiecznym miejscu offline. Do Tresorium wklej wyłącznie wyświetlony klucz publiczny (age1…)."
+    },
+    "age_decrypt_cmd": {
+      "label": "Odszyfrowanie pakietu offline",
+      "hint": "Działa całkowicie bez internetu i bez dostępu do serwerów Tresorium."
+    }
+  },
+  "conditionalWarnings": {
+    "never_store_secrets": {
+      "title": "NIGDY nie wpisuj kluczy prywatnych, PIN-ów ani fraz seed krypto",
+      "body": "Teczka awaryjna to mapa instrukcji (co gdzie jest i kogo powiadomić), a nie menedżer haseł. Nigdy nie umieszczaj tu klucza prywatnego age, haseł bankowych, CVV ani 12/24 słów seed."
+    }
+  },
+  "externalLinks": {
+    "age_docs": "Oficjalna dokumentacja narzędzia age"
+  },
+  "caveat": "Regularny przegląd co 6–12 miesięcy i krótki test odszyfrowania dają pewność, że pakiet awaryjny faktycznie zadziała, gdy będzie potrzebny.",
+  "primaryCtaLabel": "Przejdź do pakietu awaryjnego",
+  "keywords": [
+    "teczka",
+    "awaryjna",
+    "age",
+    "age-keygen",
+    "odszyfrowanie",
+    "odzyskiwanie",
+    "bliscy",
+    "backup",
+    "offline"
+  ]
+}

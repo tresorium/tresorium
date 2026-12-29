@@ -1,0 +1,126 @@
+{
+  "emergencyVault": {
+    "title": "Cofre de emergência",
+    "description": "Checklist de continuidade protegido por reautenticação e instruções essenciais para contatos familiares de confiança.",
+    "emptyTitle": "O cofre de emergência está vazio",
+    "emptyDescription": "Armazene referências críticas de instituições e lembretes periódicos de revisão protegidos por nova autenticação.",
+    "reviewInterval": "Revisão periódica a cada {{days}} dia(s)",
+    "reviewNeeded": "Revisão recomendada",
+    "upToDate": "Atualizado",
+    "reviewReasonsTitle": "Motivos para revisão",
+    "reviewReasons": {
+      "empty_vault": "Nenhum item de continuidade salvo ainda",
+      "review_date_due": "Data agendada de revisão atingida",
+      "wealth_changed": "Contas ou ativos mudaram desde a última atualização do cofre"
+    },
+    "forbiddenTitle": "Senhas, PINs, números completos de cartão, CVVs, segredos de 2FA, códigos de recuperação, tokens de API, chaves privadas e frases-semente são estritamente proibidos.",
+    "limitationNotice": "A validação por padrões bloqueia formatos conhecidos de credenciais, números de cartão, chaves privadas, seeds e tokens, mas não garante a detecção de senhas arbitrárias escritas como palavras comuns. Nunca insira senhas ou segredos; notas brutas e textos de anexos nunca são importados automaticamente.",
+    "addItemTitle": "Adicionar item controlado de continuidade",
+    "editItemTitle": "Atualizar item de continuidade",
+    "formHint": "Descrições curtas de até 240 caracteres. Apenas os 4 últimos dígitos e endereços cripto públicos validados na rede são aceitos.",
+    "itemsTitle": "Itens de continuidade salvos",
+    "itemsDescription": "Criptografados com a DEK do seu escopo; nunca incluídos em backups ZIP padrão.",
+    "inventoryTitle": "Referências detectadas de ativos e contratos",
+    "inventoryDescription": "Referências de alto nível dos seus escopos visíveis (sem notas brutas nem texto de anexos).",
+    "inventoryCount": "{{count}} item(ns) visível(is)",
+    "actions": "Ações",
+    "saveBtn": "Salvar item",
+    "updateBtn": "Atualizar item",
+    "saving": "Salvando...",
+    "editBtn": "Editar",
+    "cancelEdit": "Cancelar",
+    "savedNotice": "Item de continuidade criptografado e salvo.",
+    "updatedNotice": "Item de continuidade atualizado.",
+    "loadError": "Não foi possível carregar os itens do Cofre de emergência.",
+    "saveError": "Não foi possível salvar o item do Cofre de emergência.",
+    "visibility": {
+      "private": "Privado (somente eu)",
+      "shared": "Compartilhado (domicílio)"
+    },
+    "fields": {
+      "section": "Seção",
+      "visibility": "Escopo",
+      "label": "Instituição ou nome do item",
+      "contact": "Canal de contato",
+      "instruction": "Instrução de continuidade",
+      "last4": "Últimos 4 dígitos (opcional)",
+      "location": "Local do documento ou hardware (opcional)",
+      "publicAddress": "Endereço cripto público (opcional)",
+      "reviewOn": "Próxima data de revisão (opcional)"
+    },
+    "placeholders": {
+      "label": "ex.: Conta corrente do banco principal",
+      "contact": "ex.: Central de espólio ou telefone do gerente",
+      "instruction": "ex.: Apresentar documentos na agência; sem senhas ou PINs",
+      "location": "ex.: Pasta física na prateleira 2",
+      "publicAddress": "ex.: bc1... ou 0x... ou solana:..."
+    },
+    "sections": {
+      "banks": "Bancos",
+      "brokers": "Corretoras",
+      "bonds": "Títulos públicos",
+      "crypto": "Cripto",
+      "metals": "Metais preciosos",
+      "real_estate": "Imóveis",
+      "vehicles": "Veículos",
+      "loans": "Empréstimos e passivos",
+      "policies": "Seguros e apólices",
+      "business": "Empresa e contabilidade",
+      "instructions": "Instruções e contatos"
+    },
+    "export": {
+      "title": "Exportação imprimível HTML/PDF com reautenticação",
+      "description": "Gera um documento HTML offline independente para impressão local em PDF, sem recursos externos, sem cache PWA e com isolamento estrito de escopo.",
+      "scopeLabel": "Escopo patrimonial incluído",
+      "views": {
+        "mine": "Meu patrimônio (somente privado)",
+        "ours": "Compartilhado (somente domicílio)",
+        "all": "Meu + Compartilhado (nunca privado do parceiro)"
+      },
+      "amountsLabel": "Exibição de valores",
+      "amounts": {
+        "none": "Sem valores (padrão)",
+        "approximate": "Aproximados (arredondados aos milhares)",
+        "full": "Valores exatos completos"
+      },
+      "includeLocations": "Incluir locais físicos de bens de valor e hardware",
+      "includeAddresses": "Incluir endereços cripto públicos",
+      "selectCol": "Incluir",
+      "selectionModeLabel": "Modo de seleção na exportação",
+      "selectionModes": {
+        "explicit": "Somente itens marcados explicitamente ({{items}} item(ns) do cofre, {{inventory}} referência(s) de ativo)",
+        "allInView": "Tudo visível no escopo escolhido (confirmação explícita)"
+      },
+      "selectionRequired": "Selecione pelo menos um item do cofre ou referência de ativo acima, ou altere explicitamente o modo de seleção para exportar tudo no escopo.",
+      "reauthPasswordLabel": "Confirme sua senha para autorizar esta exportação de uso único",
+      "noAutoDeliveryNotice": "O Tresorium nunca envia arquivos do Cofre de emergência automaticamente e não implementa gatilhos de inatividade. Cada parceiro confirma e exporta sua própria parte privada.",
+      "downloadHtmlBtn": "Confirmar e baixar HTML imprimível",
+      "exporting": "Autorizando e exportando...",
+      "downloadedNotice": "HTML imprimível do Cofre de emergência baixado localmente. Abra offline e imprima em PDF se desejar.",
+      "passwordRequired": "Digite sua senha atual para confirmar esta exportação.",
+      "reauthFailed": "Falha na reautenticação. Verifique sua senha e tente novamente.",
+      "failed": "A exportação do Cofre de emergência falhou ou foi bloqueada.",
+      "outOfScopeBadge": "Fora do escopo de exportação",
+      "summaryTitle": "Resumo da exportação",
+      "summaryIncluded": "Serão exportadas {{total}} entradas ({{items}} itens do cofre, {{inventory}} registros de inventário) no escopo: {{scope}}.",
+      "scopeMismatchWarning": "{{excluded}} entradas selecionadas estão fora do escopo atual ({{scope}}) e seriam omitidas. Amplie o escopo para Todos ou remova-as antes de exportar.",
+      "expandScopeAction": "Incluir todos os escopos",
+      "pruneExcludedAction": "Desmarcar itens fora do escopo",
+      "scopeSyncing": "Sincronizando resumo para o escopo selecionado…",
+      "scopeSyncError": "Não foi possível carregar os itens para o escopo de exportação selecionado. Tente novamente."
+    },
+    "bundle": {
+      "recipientLabel": "Destinatário público age offline (opcional, para pacote .zip.age)",
+      "recipientPlaceholder": "age1pq1... ou age1...",
+      "separateChannelHint": "Cole APENAS a chave pública age (nunca AGE-SECRET-KEY-...). Entregue a chave privada de descriptografia por um canal físico ou externo separado e teste a descriptografia offline uma vez.",
+      "downloadAgeBtn": "Confirmar e baixar pacote .zip.age criptografado",
+      "recipientRequired": "Informe um destinatário público age válido (age1pq1... ou age1...) para criar um pacote criptografado.",
+      "downloadedNotice": "Pacote .zip.age criptografado do Cofre de emergência baixado. Teste a descriptografia offline com o age oficial v1.4.0 e verifique os hashes SHA-256 em manifest.json.",
+      "failed": "A exportação criptografada do Cofre de emergência falhou ou foi bloqueada."
+    },
+    "statusChecking": "Verificando...",
+    "statusError": "Status indisponível",
+    "statusEmpty": "Ainda não configurado",
+    "closeFormBtn": "Ocultar formulário"
+  }
+}

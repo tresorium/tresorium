@@ -1,0 +1,40 @@
+{
+  "title": "CoinGecko (kryptokurser)",
+  "badge": "Gratis Demo-plan vid registrering eller Pro",
+  "summary": "Uppdatera kryptopriser automatiskt med din egen BYOK-nyckel — utan nyckel kan du fortfarande uppdatera priser manuellt eller via CSV i Massvärderingar.",
+  "steps": {
+    "open_dashboard": {
+      "title": "Öppna CoinGecko Developer Dashboard",
+      "body": "Logga in på CoinGecko och välj antingen den kostnadsfria Demo API-planen eller en betald Pro-plan."
+    },
+    "generate_key": {
+      "title": "Skapa en ny API-nyckel",
+      "body": "Öppna fliken API Keys, skapa en ny nyckel och kopiera den direkt in i Tresorium."
+    },
+    "select_tier_test": {
+      "title": "Matcha Demo- eller Pro-nivå och testa",
+      "body": "Välj den nivå som motsvarar din CoinGecko-plan, kör anslutningstestet och försegla nyckeln i arbetsytans valv."
+    }
+  },
+  "copyBoxes": {
+    "coingecko_checklist": {
+      "label": "Snabbkontroll före test",
+      "content": "• Matcha plannivå: Demo API mot Pro API\n• Kontrollera att inga inledande eller avslutande mellanslag följde med\n• Manuella Massvärderingar och CSV fungerar alltid utan nyckel"
+    }
+  },
+  "externalLinks": {
+    "signup": "Öppna CoinGecko Developer Dashboard"
+  },
+  "caveat": "Din API-nyckel förseglas i arbetsytans valv och används enbart för publika priskurser — aldrig för åtkomst till börser eller plånböcker.",
+  "primaryCtaLabel": "Gå till CoinGecko-formuläret",
+  "keywords": [
+    "coingecko",
+    "krypto",
+    "bitcoin",
+    "eth",
+    "api",
+    "nyckel",
+    "demo",
+    "pro"
+  ]
+}

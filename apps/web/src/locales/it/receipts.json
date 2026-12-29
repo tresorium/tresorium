@@ -1,0 +1,320 @@
+{
+  "capture": {
+    "title": "Acquisizione fotocamera e caricamento sicuro documenti",
+    "subtitle": "Scatta una foto a uno scontrino o carica JPEG, PNG, WebP o PDF (max 20 MiB). Le immagini vengono orientate automaticamente e ricodificate in WebP rimuovendo metadati EXIF, GPS e fotocamera.",
+    "badgeExifStrip": "EXIF e GPS rimossi",
+    "badgeMaxSize": "Max 20 MiB · 30 MP",
+    "disabledTitle": "Il modulo Scontrini e fatture è disattivato",
+    "disabledDescription": "Attiva il modulo Scontrini e fatture in Configurazione per acquisire o caricare scontrini e fatture.",
+    "enableModuleAction": "Apri configurazione",
+    "privacyWarning": {
+      "title": "Controlla i dati sensibili prima del caricamento (nessun OCR o IA automatico)",
+      "body": "Senza OCR, Tresorium non può garantire il rilevamento di numeri di carta (PAN), CVV/CVC o altro testo sensibile nei pixel dell'immagine o nei PDF scansionati. Oscura le aree sensibili qui sotto o scarta il file prima del caricamento.",
+      "noAutoAi": "L'IA non viene mai attivata automaticamente per scansionare o ispezionare documenti senza il tuo consenso esplicito."
+    },
+    "stage": {
+      "title": "Acquisisci o scegli file",
+      "description": "Immagine a fotogramma singolo JPEG, PNG, WebP o allegato PDF non attendibile. SVG, WebP/APNG animati ed estensioni falsificate vengono bloccati.",
+      "emptyTitle": "Nessun file selezionato",
+      "emptyHint": "Usa la fotocamera posteriore o scegli un file JPEG, PNG, WebP o PDF fino a 20 MiB. Disegna rettangoli neri sulle aree sensibili delle immagini prima del caricamento.",
+      "ephemeralMemoryNote": "Le anteprime risiedono solo in RAM effimera e vengono cancellate subito su scarto, caricamento, chiusura, cambio spazio, uscita o modalità offline."
+    },
+    "actions": {
+      "takePhoto": "Scatta foto",
+      "chooseFile": "Scegli file",
+      "discard": "Scarta file",
+      "verifyAndUpload": "Sanifica e verifica file",
+      "verifying": "Sanificazione…",
+      "verifyAndUploadPrivate": "Salva come Privato",
+      "verifyAndUploadShared": "Salva come Condiviso"
+    },
+    "redaction": {
+      "hint": "Trascina sull'immagine qui sotto per coprire in modo permanente numeri di carta, indirizzi o dati personali con rettangoli neri prima dell'invio.",
+      "canvasAria": "Area di oscuramento immagine pre-caricamento",
+      "countBadge": "{{count}} oscuramento/i",
+      "undo": "Annulla",
+      "clear": "Pulisci"
+    },
+    "pdf": {
+      "untrustedNotice": "Allegato non attendibile solo scaricabile: Tresorium non visualizza mai PDF inline, non esegue mai script PDF e non interpreta mai PDF come estratti bancari. Scarta il file se contiene numeri di carta sensibili."
+    },
+    "metadata": {
+      "title": "Dettagli documento",
+      "description": "Scegli il tipo di documento e i metadati opzionali di fattura/bolletta. I segreti delle carte sono severamente bloccati.",
+      "docTypeLabel": "Tipo documento",
+      "scopeLabel": "Ambito",
+      "notesLabel": "Note (opzionale)",
+      "notesPlaceholder": "Breve descrizione (non inserire mai numeri di carta completi o CVV)"
+    },
+    "docTypes": {
+      "receipt": "Scontrino (famiglia)",
+      "invoice": "Fattura (B2B / VAT)",
+      "bill": "Bolletta / Utenza"
+    },
+    "scopes": {
+      "shared": "Condiviso (famiglia)",
+      "private": "Privato (mio)",
+      "privateHint": "Visibile solo a te",
+      "sharedHint": "Visibile al nucleo familiare"
+    },
+    "b2b": {
+      "heading": "Campi opzionali B2B / VAT",
+      "hint": "Salvati in colonne opzionali; lasciati vuoti per gli scontrini familiari.",
+      "taxIdLabel": "Partita IVA / Codice fiscale controparte (NIP / VAT)",
+      "taxIdPlaceholder": "es. PL5261040828",
+      "netLabel": "Importo netto ({{currency}})",
+      "vatLabel": "Importo VAT ({{currency}})",
+      "vatRateLabel": "Aliquota VAT (%)"
+    },
+    "result": {
+      "title": "Documento sanificato e verificato",
+      "mime": "MIME di output",
+      "size": "Dimensione sanificata",
+      "dimensions": "Dimensioni orientate",
+      "exif": "Metadati",
+      "exifStrippedYes": "EXIF / GPS / ICC rimossi",
+      "pdfUntrusted": "PDF non attendibile (solo download)",
+      "sha256": "SHA-256",
+      "memoryCleared": "L'anteprima originale e il buffer del file sono stati cancellati dalla memoria del browser.",
+      "openDetails": "Apri dettagli scontrino"
+    },
+    "errors": {
+      "noFile": "Seleziona o acquisisci prima un file.",
+      "empty": "Il file selezionato è vuoto.",
+      "tooLarge": "Il file supera il limite massimo di 20 MiB.",
+      "unsupportedType": "Tipo di file non supportato. Sono consentiti solo JPEG, PNG, WebP a fotogramma singolo e PDF (SVG e GIF bloccati).",
+      "spoofedType": "L'estensione o il tipo MIME del file non corrisponde alla firma binaria reale.",
+      "animatedNotAllowed": "Le immagini PNG animate (APNG) e WebP animate non sono consentite. Carica un'immagine a fotogramma singolo.",
+      "pixelLimitExceeded": "L'immagine supera il limite di sicurezza di 30 megapixel (30 MP).",
+      "decodeTimeout": "La decodifica dell'immagine ha superato il limite di tempo di sicurezza.",
+      "decodeFailed": "Impossibile decodificare l'immagine in modo sicuro; potrebbe essere danneggiata.",
+      "invalidPdf": "Il file PDF risulta malformato o troncato.",
+      "cardSecretForbidden": "Numeri di carta completi (PAN), CVV/CVC e PIN sono severamente vietati in nomi file, codici fiscali e note.",
+      "invalidB2bAmount": "Inserisci un importo monetario valido conforme alla precisione della valuta.",
+      "invalidVatRate": "Inserisci un'aliquota VAT valida tra 0 e 100% (fino a 2 decimali).",
+      "moduleDisabled": "Attiva prima il modulo Scontrini e fatture in Configurazione.",
+      "forbidden": "Il tuo ruolo o token non dispone del permesso per caricare scontrini (richiesto write:receipts).",
+      "generic": "Verifica documento non riuscita. Riprova."
+    },
+    "privacyShortNote": "Elaborato localmente sul tuo server; i metadati EXIF/GPS vengono rimossi."
+  },
+  "receipt": {
+    "untitled": "Documento senza titolo",
+    "subtitle": "Abbina questo scontrino o fattura ai movimenti contabilizzati, modifica le allocazioni di collegamento N:M e suddividi le righe categorizzate senza riaddebitare i saldi dei conti.",
+    "backToCapture": "Torna ad acquisizione",
+    "readOnlyBadge": "Sola lettura",
+    "moduleDisabledReadonly": "Il modulo Scontrini e fatture è attualmente disattivato. Puoi consultare e scaricare i documenti esistenti, ma la modifica è bloccata.",
+    "errorTitle": "Impossibile caricare il documento",
+    "errorDescription": "Questo documento potrebbe essere stato eliminato o appartenere a un ambito non accessibile.",
+    "actions": {
+      "download": "Scarica file verificato",
+      "downloading": "Verifica e download…",
+      "saveMetadata": "Salva metadati",
+      "runAiOcr": "Avvia bozza OCR IA",
+      "runningAiOcr": "Creazione bozza IA…",
+      "viewSuggestions": "Suggerimenti IA",
+      "openAiSettings": "Apri IA e consenso"
+    },
+    "metadata": {
+      "title": "Metadati e garanzie",
+      "description": "Modifica esercente, data, totale, garanzie e note. L'indice di ricerca full-text si aggiorna subito al salvataggio.",
+      "vendorLabel": "Esercente / Fornitore",
+      "vendorPlaceholder": "es. Supermercato, Negozio di elettronica",
+      "dateLabel": "Data documento",
+      "totalLabel": "Totale documento",
+      "currencyLabel": "Valuta",
+      "warrantyHeading": "Date di garanzia commerciale e garanzia legale",
+      "warrantyUntilLabel": "Garanzia produttore fino al",
+      "statutoryWarrantyLabel": "Garanzia legale fino al"
+    },
+    "matching": {
+      "title": "Abbinamento movimenti e collegamenti",
+      "description": "I candidati corrispondono per importo e valuta esatti, ordinati per distanza temporale. Nulla viene collegato finché non confermi esplicitamente.",
+      "suggestionsHeading": "Candidati ordinati",
+      "noAutoLinkBadge": "Zero collegamenti automatici",
+      "noCandidates": "Nessun movimento registrato corrispondente entro ±7 giorni per questo importo e valuta.",
+      "unnamedTx": "Movimento senza titolo",
+      "sameDay": "Stesso giorno",
+      "dayDistance": "±{{days}}g",
+      "remainingHint": "Non allocato: {{amount}}",
+      "confirmLink": "Conferma collegamento",
+      "linkedBadge": "Collegato",
+      "createNewTx": "Nuovo movimento"
+    },
+    "createTx": {
+      "title": "Crea e collega nuovo movimento di spesa",
+      "expenseAmountLabel": "Importo spesa",
+      "submit": "Registra e collega movimento"
+    },
+    "links": {
+      "heading": "Movimenti collegati (allocati N:M)",
+      "allocatedTotal": "Allocato: {{amount}}",
+      "empty": "Nessun movimento ancora collegato. Conferma un suggerimento, scegli un movimento esistente o creane uno nuovo.",
+      "allocatedLabel": "Importo allocato",
+      "remove": "Rimuovi collegamento",
+      "addExistingLabel": "Seleziona movimento nello stesso ambito",
+      "addExistingPlaceholder": "Seleziona movimento da collegare…",
+      "addButton": "Aggiungi collegamento",
+      "saveAtomic": "Salva collegamenti atomicamente",
+      "noRedebitNote": "La modifica o sostituzione dei collegamenti avviene in un'unica transazione atomica di database e non altera mai i saldi dei conti."
+    },
+    "items": {
+      "title": "Righe scontrino manuali e suddivisioni",
+      "description": "Inserisci manualmente articoli, sconti e categorie. La somma netta completa è validata rigorosamente prima di applicare le suddivisioni al movimento collegato.",
+      "netSumBadge": "Netto articoli: {{amount}}",
+      "balancedBadge": "Corrispondenza esatta",
+      "mismatchBadge": "Scarto: {{delta}}",
+      "empty": "Nessuna riga articolo presente. Aggiungi articoli qui sotto per tracciare acquisti dettagliati, sconti e suddivisioni per categoria.",
+      "colLabel": "Nome articolo",
+      "labelPlaceholder": "es. Pane biologico",
+      "colQty": "Qtà",
+      "colGross": "Lordo",
+      "colDiscount": "Sconto",
+      "notesPlaceholder": "Nota opzionale articolo",
+      "removeRow": "Rimuovi riga",
+      "addRow": "Aggiungi riga",
+      "saveItems": "Salva righe",
+      "applySplits": "Applica righe come suddivisione movimento",
+      "splitInvariantNote": "L'applicazione delle righe scontrino aggiorna le suddivisioni di categoria tramite M1-11 split() senza riaddebitare o alterare i saldi dei conti.",
+      "moreFields": "Sconto / bene / note",
+      "hideMoreFields": "Nascondi campi extra"
+    },
+    "toasts": {
+      "metadataSaved": "Metadati documento e indice di ricerca salvati.",
+      "linksSaved": "Collegamenti ai movimenti aggiornati atomicamente.",
+      "transactionCreated": "Nuovo movimento registrato e collegato.",
+      "itemsSaved": "Righe dello scontrino salvate.",
+      "splitsApplied": "Applicate {{count}} righe di suddivisione al movimento collegato.",
+      "aiDraftCreated": "Bozza OCR IA creata — verificala e approvala in Suggerimenti IA prima di salvare modifiche."
+    },
+    "errors": {
+      "itemsSumMismatch": "La somma delle righe scontrino non coincide con il totale del documento o del movimento collegato (422).",
+      "itemsEmpty": "Aggiungi almeno una riga articolo prima di applicare le suddivisioni.",
+      "notLinked": "Collega questo documento a un movimento registrato prima di applicare le suddivisioni.",
+      "multipleLinks": "Il documento è collegato a più movimenti; usa un collegamento completo 1:1 prima di applicare le suddivisioni delle righe.",
+      "categoryRequired": "Assegna una categoria a ogni riga dello scontrino prima di applicare le suddivisioni.",
+      "exceedsTransaction": "I collegamenti allocati supererebbero l'importo totale del movimento.",
+      "exceedsDocument": "I collegamenti allocati supererebbero l'importo totale del documento.",
+      "scopeMismatch": "Documento, conto, categoria e movimento devono appartenere esattamente allo stesso ambito.",
+      "currencyMismatch": "La valuta del documento deve coincidere con quella del movimento o conto collegato.",
+      "transferForbidden": "I giroconti interni non possono essere collegati a scontrini o fatture.",
+      "cardSecretForbidden": "Numeri di carta completi (PAN), CVV/CVC e PIN sono severamente vietati.",
+      "moduleDisabled": "Attiva il modulo Scontrini e fatture in Configurazione per apportare modifiche.",
+      "accountRequired": "Seleziona un conto attivo nell'ambito di questo documento.",
+      "itemLabelRequired": "Ogni riga dello scontrino deve avere un'etichetta non vuota.",
+      "invalidAmount": "Inserisci un importo decimale valido conforme alla precisione della valuta.",
+      "downloadFailed": "Impossibile verificare e scaricare il documento cifrato.",
+      "forbidden": "Il tuo ruolo nello spazio di lavoro non consente di modificare gli scontrini.",
+      "aiConsentRequired": "L'OCR scontrini IA è disattivato. Attiva prima il consenso OCR scontrini e un provider in IA e consenso.",
+      "aiLocalUnavailable": "Il motore IA locale dell'operatore non è disponibile o non è compatibile con l'OCR Responses rigoroso.",
+      "aiExtractionInvalid": "La risposta IA non ha superato la validazione rigorosa di schema o sicurezza. Nessuna modifica salvata.",
+      "itemInBasketError": "Questa riga scontrino è usata nel tuo paniere di inflazione personale. Rimuovila dal paniere prima di eliminare la riga.",
+      "resourceInUse": "Questa riga scontrino è attualmente in uso e non può essere rimossa.",
+      "generic": "Operazione non riuscita. Controlla i dati inseriti e riprova."
+    },
+    "unsavedBadge": "Modifiche non salvate",
+    "backToArchive": "Torna all’Archivio",
+    "tabs": {
+      "summary": "Riepilogo e collegamenti",
+      "items": "Voci ({{count}})",
+      "metadata": "Metadati e garanzia"
+    },
+    "summaryKpi": {
+      "total": "Totale documento",
+      "date": "Data emissione",
+      "links": "Transazioni collegate",
+      "items": "Articoli",
+      "unset": "Non impostato",
+      "itemsSum": "Somma voci:"
+    },
+    "dirtyNavDialog": {
+      "title": "Scartare le modifiche non salvate?",
+      "description": "Hai modifiche non salvate su questo documento. Se esci ora, le modifiche andranno perse.",
+      "stay": "Rimani sulla pagina",
+      "discard": "Scarta ed esci"
+    }
+  },
+  "archive": {
+    "title": "Archivio documenti e garanzie",
+    "subtitle": "Ricerca full-text tra fornitori visibili, articoli scontrino, note e partite IVA. I documenti privati e i relativi conteggi non vengono mai esposti agli altri membri.",
+    "readOnlyBadge": "Sola lettura",
+    "moduleDisabledReadonly": "Il modulo Scontrini e fatture è attualmente disattivato. Puoi comunque cercare, consultare e scaricare i documenti esistenti, mentre le azioni sugli avvisi sono bloccate.",
+    "enableModuleAction": "Apri configurazione",
+    "errorTitle": "Impossibile caricare l'archivio documenti",
+    "errorDescription": "Il server non ha restituito i risultati dell'archivio. Riprova.",
+    "actions": {
+      "captureNew": "Acquisisci o carica",
+      "openDocument": "Apri dettagli",
+      "download": "Scarica"
+    },
+    "alerts": {
+      "title": "Promemoria garanzia e garanzia legale",
+      "description": "Promemoria automatici a 30 e 7 giorni per le scadenze di garanzia produttore e garanzia legale. Ogni link apre la vista autorizzata del documento.",
+      "checkNow": "Controlla avvisi garanzia",
+      "showAcknowledged": "Mostra confermati",
+      "hideAcknowledged": "Nascondi confermati",
+      "loading": "Caricamento avvisi garanzia…",
+      "empty": "Nessun promemoria garanzia attivo a 30 o 7 giorni in questa vista.",
+      "windowBadge": "Finestra {{days}}g",
+      "acknowledgedBadge": "Confermato",
+      "acknowledge": "Conferma presa visione",
+      "acknowledgedToast": "Promemoria garanzia confermato.",
+      "evaluatedToast": "Promemoria garanzia aggiornati ({{count}} nuovi).",
+      "compactEmptyTitle": "Nessun avviso di garanzia imminente",
+      "expandToggle": "Mostra dettagli",
+      "collapseToggle": "Nascondi"
+    },
+    "warranty": {
+      "kind": {
+        "warranty": "Garanzia",
+        "statutory": "Garanzia legale"
+      },
+      "today": "Scade oggi",
+      "inDays": "Tra {{count}}g",
+      "expiredDaysAgo": "Scaduta {{count}}g fa",
+      "warrantyDateBadge": "Garanzia {{date}} ({{remaining}})",
+      "statutoryDateBadge": "Legale {{date}} ({{remaining}})"
+    },
+    "search": {
+      "title": "Cerca in archivio",
+      "description": "Cerca nomi esercenti, righe manuali scontrino, note, nomi file e codici fiscali rigorosamente entro la tua vista ambito attiva.",
+      "label": "Cerca documenti",
+      "placeholder": "Cerca fornitore, articolo, nota o P.IVA…",
+      "submit": "Cerca",
+      "clear": "Cancella"
+    },
+    "filters": {
+      "docTypeLabel": "Tipo documento",
+      "docTypeAll": "Tutti i tipi",
+      "warrantyLabel": "Stato garanzia",
+      "warrantyAll": "Tutti gli stati garanzia",
+      "warrantyActive": "Attive ({{count}})",
+      "warrantyExpiring30": "In scadenza 30g ({{count}})",
+      "warrantyExpiring7": "In scadenza 7g ({{count}})",
+      "warrantyExpired": "Scadute ({{count}})",
+      "fromLabel": "Data documento da",
+      "toLabel": "Data documento a",
+      "reset": "Azzera filtri"
+    },
+    "results": {
+      "heading": "Documenti ({{count}})",
+      "queryActive": "Corrispondenti a \"{{query}}\"",
+      "emptyTitle": "Nessun documento in questa vista",
+      "emptyDescription": "Acquisisci o carica uno scontrino, una fattura o una bolletta per costruire il tuo archivio cifrato ricercabile.",
+      "noMatchTitle": "Nessun documento corrispondente",
+      "noMatchDescription": "Modifica i termini di ricerca, il tipo di documento, il filtro garanzia o l'intervallo date.",
+      "dateLabel": "Data: {{date}}",
+      "taxIdLabel": "P.IVA / C.F.: {{taxId}}",
+      "itemsCount": "{{count}} riga/he articolo",
+      "activeAlertsBadge": "{{count}} avviso/i",
+      "limitNotice": "Visualizzati i primi {{shown}} di {{total}} documenti. Affina ricerca o filtro date."
+    },
+    "errors": {
+      "invalidDateRange": "La data di fine deve essere uguale o successiva alla data di inizio.",
+      "moduleDisabled": "Attiva Scontrini e fatture in Configurazione per aggiornare gli avvisi di garanzia.",
+      "forbidden": "Il tuo ruolo nello spazio di lavoro non consente di aggiornare gli avvisi di garanzia.",
+      "downloadFailed": "Impossibile verificare e scaricare il documento cifrato.",
+      "generic": "Operazione archivio non riuscita. Riprova."
+    }
+  }
+}

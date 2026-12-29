@@ -1,0 +1,152 @@
+{
+  "projects": {
+    "title": "Proiecte și evenimente",
+    "description": "Urmărește renovări de mai multe luni, călătorii și inițiative punctuale în trei monede fără a distorsiona fluxul real de numerar din registru.",
+    "emptyTitle": "Încă nu există proiecte",
+    "emptyDescription": "Creează un buget de proiect sau călătorie pentru a urmări cheltuielile, etapele planificate și rambursările în moneda sa de decontare.",
+    "activeCount": "{{count}} proiect(e) active",
+    "loadingTitle": "Se încarcă proiectele",
+    "loadingDescription": "Se citesc bugetele proiectelor tale și alocările în trei monede.",
+    "errorTitle": "Nu s-au putut încărca proiectele",
+    "errorDescription": "A apărut o problemă la încărcarea proiectelor. Încearcă din nou.",
+    "createButton": "Proiect nou",
+    "editButton": "Editează proiectul",
+    "addPlannedButton": "Adaugă element planificat",
+    "assignTxButton": "Atribuie la proiect",
+    "openProjectsButton": "Deschide proiectele",
+    "showArchived": "Arată arhivate",
+    "statuses": {
+      "planned": "Planificat",
+      "active": "Activ",
+      "completed": "Finalizat",
+      "archived": "Arhivat"
+    },
+    "partKinds": {
+      "expense": "Cheltuială",
+      "refund": "Rambursare",
+      "planned_expense": "Cheltuială planificată",
+      "expected_refund": "Rambursare așteptată"
+    },
+    "kpi": {
+      "budget": "Buget",
+      "spent": "Cheltuit",
+      "baseSpent": "Cheltuit în moneda de bază",
+      "received": "Rambursări primite",
+      "planned": "Costuri planificate",
+      "expected": "Rambursări așteptate",
+      "remaining": "Buget rămas",
+      "estimate": "Cost final estimat",
+      "incompleteValue": "Incomplet (FX lipsă)"
+    },
+    "flags": {
+      "excludedFromTypical": "Exclus din cheltuielile lunare obișnuite",
+      "includedInTypical": "Inclus în cheltuielile lunare obișnuite",
+      "linkedAsset": "Legat de un activ"
+    },
+    "provenance": {
+      "trigger": "De unde provine acest număr?",
+      "period": "Perioadă de analiză: {{from}} – {{to}}",
+      "asOf": "Evaluat la data de: {{day}}",
+      "currency": "Moneda proiectului: {{currency}}",
+      "version": "Versiune formulă: {{version}}",
+      "sourcesTitle": "Surse de date și FX",
+      "assumptionsTitle": "Ipoteze",
+      "incompleteTitle": "Date FX incomplete — fără zerouri tăcute",
+      "incompleteDescription": "Unul sau mai multe elemente planificate în valută nu au un curs FX de scenariu sau de fixing: {{missing}}"
+    },
+    "overruns": {
+      "title": "Limite pe categorii și depășiri",
+      "empty": "Nu există limite pe categorii configurate pentru acest proiect.",
+      "colCategory": "Categorie",
+      "colLimit": "Limită",
+      "colSpent": "Cheltuit net",
+      "colStatus": "Stare",
+      "overrunBadge": "Depășit cu {{amount}}",
+      "withinLimitBadge": "În limită"
+    },
+    "topExpenses": {
+      "title": "Cele mai mari cheltuieli",
+      "empty": "Încă nu există cheltuieli efective alocate acestui proiect.",
+      "colItem": "Element",
+      "colDate": "Dată",
+      "colOriginal": "Original",
+      "colProject": "Valoare proiect",
+      "colBase": "Valoare bază",
+      "colFx": "Sursă FX"
+    },
+    "parts": {
+      "title": "Intrări de proiect și etape planificate",
+      "empty": "Încă nu există intrări legate sau planificate.",
+      "colKind": "Tip",
+      "colLabel": "Descriere",
+      "colDate": "Dată",
+      "colOriginal": "Original",
+      "colProject": "Valoare proiect",
+      "colFx": "FX / Scenariu",
+      "colActions": "Acțiuni",
+      "removeButton": "Elimină",
+      "scenarioTag": "Scenariu: {{source}}",
+      "frozenTag": "Înghețat: {{source}}",
+      "cachedTag": "Fixing din cache: {{source}}",
+      "filterLabel": "Filter project items",
+      "filterAll": "All",
+      "filterLargest": "Largest expenses",
+      "filterPlanned": "Planned"
+    },
+    "documents": {
+      "title": "Documente ale proiectului",
+      "empty": "Încă nu există documente atașate acestui proiect."
+    },
+    "typical": {
+      "title": "Comparație cu cheltuielile lunare obișnuite",
+      "description": "Proiectele marcate ca excluse sunt omise din consumul obișnuit, baza prognozei și calculul implicit FIRE — în timp ce fluxul istoric, soldurile și totalurile anuale rămân neschimbate.",
+      "withoutExcluded": "Cheltuieli obișnuite (fără proiectele excluse)",
+      "withProjects": "Cheltuieli totale (cu toate proiectele)",
+      "delta": "Cheltuieli de proiect excluse în perioadă"
+    },
+    "form": {
+      "createTitle": "Creează buget de proiect",
+      "editTitle": "Editează bugetul de proiect",
+      "nameLabel": "Numele proiectului",
+      "namePlaceholder": "ex. Excursie Praga sau Renovare baie",
+      "currencyLabel": "Moneda proiectului",
+      "budgetLabel": "Buget total ({{currency}})",
+      "statusLabel": "Stare",
+      "startsOnLabel": "Data de început (opțional)",
+      "endsOnLabel": "Data de sfârșit (opțional)",
+      "visibilityLabel": "Domeniu",
+      "visibilityPrivate": "Privat",
+      "visibilityShared": "Partajat",
+      "excludeTypicalLabel": "Exclude din cheltuielile lunare obișnuite",
+      "excludeTypicalHint": "Exclude acest proiect din mediile cheltuielilor obișnuite și din baza prognozei, fără a modifica fluxul istoric sau soldurile conturilor.",
+      "saveButton": "Salvează proiectul",
+      "saving": "Se salvează…",
+      "cancelButton": "Anulează",
+      "plannedTitle": "Adaugă element planificat sau rambursare așteptată",
+      "plannedKindLabel": "Tip intrare",
+      "plannedLabel": "Descriere",
+      "plannedLabelPlaceholder": "ex. Rest hotel sau rambursare avans zbor",
+      "plannedDateLabel": "Data estimată",
+      "plannedCurrencyLabel": "Monedă",
+      "plannedAmountLabel": "Sumă",
+      "scenarioFxLabel": "Curs FX scenariu către {{currency}} (opțional, ex. 0.04)",
+      "scenarioFxHint": "Se aplică doar elementelor planificate viitoare; nu modifică niciodată cheltuielile istorice.",
+      "addPlannedSubmit": "Adaugă intrare planificată",
+      "quickAssignLabel": "Proiect (opțional)",
+      "quickAssignNone": "Niciun proiect"
+    },
+    "errors": {
+      "overAllocation": "Alocarea depășește suma rămasă nealocată a tranzacției sursă.",
+      "notFound": "Proiectul sau elementul sursă nu a fost găsit în domeniul tău vizibil.",
+      "revisionConflict": "Acest proiect s-a modificat în altă filă. Reîncarcă și încearcă din nou.",
+      "invalidAmount": "Introdu o sumă validă pentru {{currency}}.",
+      "nameRequired": "Introdu un nume de proiect.",
+      "quickAssignFailed": "Tranzacția a fost salvată, dar atribuirea la proiect a eșuat. Atribuie-o din Proiecte.",
+      "generic": "Acțiunea a eșuat. Încearcă din nou."
+    },
+    "fxSources": {
+      "identity": "No FX conversion",
+      "scenarioUser": "Custom rate"
+    }
+  }
+}

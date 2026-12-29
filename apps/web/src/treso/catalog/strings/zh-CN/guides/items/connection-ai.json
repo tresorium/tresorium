@@ -1,0 +1,40 @@
+{
+  "title": "可选 AI（自有 BYOK 密钥或本地 Ollama）",
+  "badge": "默认关闭 · 按项自主授权",
+  "summary": "Tresorium 全部核心功能、本地 Treso 命令与指南均无需 AI 即可使用。如需对话式分析或收据 OCR，可按需连接自有云端密钥或本地 Ollama。",
+  "steps": {
+    "choose_mode": {
+      "title": "选择云端 BYOK 或本地 Ollama",
+      "body": "自行决定使用个人 API 密钥（Claude、OpenAI、Gemini、OpenRouter）或由运维人员部署的本地 Ollama 服务。"
+    },
+    "save_provider": {
+      "title": "在“AI 与授权”中保存配置",
+      "body": "将 API 密钥加密封存到工作区保险库，或选择本地 Ollama 并确认生效的接收主机。"
+    },
+    "enable_consents": {
+      "title": "仅开启您需要的授权项",
+      "body": "可独立开关 Treso 对话、收据 OCR 与分类建议 — 随时可一键切回纯本地无 AI 模式。"
+    }
+  },
+  "copyBoxes": {
+    "ai_checklist": {
+      "label": "AI 隐私安全护栏",
+      "content": "• 对话记录严格仅保留在浏览器内存中\n• 银行卡号 (PAN)、CVV 与 PIN 在两端均被严格拦截\n• 未经您明确点击“确认”，AI 工具绝不会改动账本记录"
+    }
+  },
+  "externalLinks": {
+    "signup": "打开 AI 提供商控制台 (Anthropic)"
+  },
+  "caveat": "即便开启 AI，每一项写入操作都必须经过带精确差异对比的提案预览卡片，并由您明确确认。",
+  "primaryCtaLabel": "打开 AI 与授权设置",
+  "keywords": [
+    "ai",
+    "byok",
+    "ollama",
+    "claude",
+    "openai",
+    "gemini",
+    "授权",
+    "对话"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "title": "OKI-Jahresübersicht (Polen)",
+  "badge": "Schritt-für-Schritt-Anleitung",
+  "summary": "Verstehe die fünf OKI-Berechnungsstatus, die Bedeutung täglicher Bewertungen sowie den Abgleich mit den offiziellen Abrechnungen deiner Finanzinstitute.",
+  "steps": {
+    "account_classification": {
+      "title": "Konten und Portfolios korrekt klassifizieren",
+      "body": "Prüfe im privaten Bereich, welche Konten als OKI-relevant markiert sind. Gemeinsame Haushaltskonten bleiben strikt getrennt."
+    },
+    "daily_valuations": {
+      "title": "Tägliche Bewertungen und Marktlücken schließen",
+      "body": "OKI stützt sich auf lückenlose Tageswerte. Prüfe markierte fehlende Bewertungstage, bevor du Schätzungen auswertest."
+    },
+    "denominator_compare": {
+      "title": "Beide Durchschnittsvarianten bei Teiljahren vergleichen",
+      "body": "Bei unterjähriger Kontoführung zeigt Tresorium beide Nenner-Varianten, solange der endgültige Jahresnenner noch vorläufig ist."
+    },
+    "statements": {
+      "title": "Institutsabrechnungen und Korrekturen abgleichen",
+      "body": "Hinterlege offizielle Jahresauszüge deines Anbieters und prüfe gemeldete Abweichungen transparent."
+    },
+    "forecast_payment": {
+      "title": "Optionale Zahlungserinnerung in die Prognose übernehmen",
+      "body": "Übernehme eine ermittelte Verpflichtung erst nach eigener Prüfung bewusst in deine Cashflow-Prognose."
+    }
+  },
+  "copyBoxes": {
+    "oki_checklist": {
+      "label": "OKI-Abgleich-Checkliste",
+      "content": "Privater Bereich / Klassifizierung / Tageswerte / Nenner-Vergleich / Institutsabgleich"
+    }
+  },
+  "conditionalWarnings": {
+    "simulation": {
+      "title": "Status: Simulation (Vorschau)",
+      "body": "Vorschau auf Basis aktueller Annahmen vor Abschluss des Abrechnungsjahres."
+    },
+    "incomplete": {
+      "title": "Status: Unvollständig",
+      "body": "Fehlende Tagesbewertungen oder offene Datenlücken verhindern eine belastbare Berechnung."
+    },
+    "provisional": {
+      "title": "Status: Vorläufiger Nenner",
+      "body": "Offizielle Jahresparameter oder der volle Jahreszeitraum stehen noch nicht endgültig fest."
+    },
+    "estimated": {
+      "title": "Status: Geschätzt / Abweichung",
+      "body": "Zwischen lokaler Berechnung und Institutsauszug besteht noch eine Differenz zur Prüfung."
+    },
+    "final": {
+      "title": "Status: Abgeglichen (Final)",
+      "body": "Tageswerte und Institutsabrechnung stimmen für das ausgewählte Jahr vollständig überein."
+    }
+  },
+  "caveat": "Das OKI-Modul arbeitet strikt im privaten Bereich für polnische Arbeitsbereiche (country=PL) und ersetzt keine amtlichen Steuerbescheide.",
+  "primaryCtaLabel": "Zur OKI-Jahresübersicht springen",
+  "keywords": [
+    "oki",
+    "vermögenssteuer",
+    "tagesbewertung",
+    "nenner",
+    "polen"
+  ]
+}

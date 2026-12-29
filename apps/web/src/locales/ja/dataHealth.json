@@ -1,0 +1,187 @@
+{
+  "dataHealth": {
+    "title": "データ健全性",
+    "description": "明細カバー範囲の連続性、残高照合、インポート競合、不完全なドキュメント、振替ペア、ロット、評価額の鮮度を診断します。",
+    "emptyTitle": "データ健全性の問題はありません",
+    "emptyDescription": "選択した期間において、確認対象の口座、明細、ドキュメント、市場データはすべて整合しています。",
+    "issueCount": "確認項目 {{count}}件",
+    "loadingTitle": "データ健全性をチェック中",
+    "loadingDescription": "明細カバー範囲、残高、インポート、ドキュメント、市場データを評価しています。",
+    "errorTitle": "データ健全性を読み込めませんでした",
+    "errorDescription": "接続を確認して診断を再読み込みしてください。",
+    "disabledTitle": "データ健全性モジュールはオフです",
+    "disabledDescription": "明細の欠損期間、残高照合、評価ギャップを追跡するには、ワークスペース設定で「データ健全性」モジュールを有効にしてください。",
+    "enableModuleAction": "ワークスペース設定を開く",
+    "refresh": "更新",
+    "openFullView": "データ健全性を開く",
+    "noScoreNote": "曖昧な数値スコアではなく、具体的な対処項目のみを表示します。",
+    "period": {
+      "from": "開始日",
+      "to": "終了日（含まない）",
+      "range": "{{from}} 〜 {{to}}"
+    },
+    "summary": {
+      "coverageStatus": "明細カバー状況",
+      "continuityDate": "データ連続開始日",
+      "statementContinuity": "{{day}}以降、明細が連続しています",
+      "continuityUnknown": "未確立",
+      "affectedReports": "影響を受けるレポート",
+      "noAffectedReports": "なし",
+      "openIssues": "未解決の検出項目",
+      "asOf": "{{day}}時点のチェック"
+    },
+    "coverageStatus": {
+      "complete": "完全",
+      "gapped": "欠損あり",
+      "unknown": "不明"
+    },
+    "openingState": {
+      "known": "開始残高確定済み",
+      "unknown": "開始残高未確定"
+    },
+    "categories": {
+      "all": "すべて",
+      "statements": "明細",
+      "balances": "残高",
+      "imports": "インポート",
+      "documents": "ドキュメント",
+      "transfers": "振替",
+      "lots": "ロット・取得原価",
+      "market": "市場・価格",
+      "modules": "モジュール"
+    },
+    "severity": {
+      "error": "要対応",
+      "warning": "警告",
+      "info": "お知らせ"
+    },
+    "reports": {
+      "accounts": "口座",
+      "cashflow": "キャッシュフロー",
+      "budgets": "予算",
+      "documents": "ドキュメント",
+      "net_worth": "純資産",
+      "tax_pit38": "PIT-38"
+    },
+    "table": {
+      "coverageTitle": "口座別の明細カバー範囲",
+      "coverageDescription": "確定済みの明細期間は自動的に統合されます。取り消されたバッチは除外されます。",
+      "noAccounts": "この表示範囲に有効な口座はありません。",
+      "account": "口座",
+      "status": "カバー状況",
+      "opening": "開始残高",
+      "ranges": "確定済み期間",
+      "gaps": "欠損期間",
+      "completeSince": "連続開始日",
+      "actions": "操作",
+      "noRanges": "未申告",
+      "noGaps": "なし",
+      "importAction": "明細インポート",
+      "accountAction": "口座を開く",
+      "issuesTitle": "対応が必要な検出項目",
+      "issuesDescription": "各項目は解決可能な該当画面へ直接リンクしています。",
+      "finding": "検出内容",
+      "periodCol": "期間",
+      "reportsCol": "影響レポート",
+      "fixAction": "確認・修正",
+      "openSettings": "モジュール設定を開く",
+      "marketGapsGroupTitle": "市場評価額の欠落 {{count}} 件",
+      "marketGapsGroupDesc": "重要な帳簿エラーが見やすいよう価格欠落をまとめています。",
+      "expandGroup": "一覧を開く",
+      "collapseGroup": "折りたたむ",
+      "fixValuations": "評価額を更新"
+    },
+    "issues": {
+      "STATEMENT_GAP": {
+        "title": "明細期間の欠損",
+        "detail": "{{currency}}口座の確定済み明細間に欠損期間があります（{{from}}〜{{to}}）。"
+      },
+      "STATEMENT_COVERAGE_UNKNOWN": {
+        "title": "明細期間が未確定",
+        "detail": "取引履歴はありますが確定済みの明細期間がありません。取引がない日だけを根拠に欠損を推測することはありません。"
+      },
+      "BALANCE_UNRECONCILED": {
+        "title": "期末残高が明細と不一致",
+        "detail": "{{asOfDay}}時点で、台帳残高と確定済み明細の終値残高に差異があります（差額 {{delta}} {{currency}}）。"
+      },
+      "OPENING_BALANCE_UNKNOWN": {
+        "title": "開始残高が未設定",
+        "detail": "推移残高と純資産を検証できるよう、既知の開始残高基準点（{{day}}時点）を設定してください。"
+      },
+      "IMPORT_PARTIAL_ROLLBACK": {
+        "title": "一部取り消されたインポートバッチ",
+        "detail": "バッチ内で{{reversedCount}}件が取り消され{{blockedCount}}件がロックされたため、明細カバー範囲が無効化されました。"
+      },
+      "IMPORT_CONFLICT": {
+        "title": "未解決のインポート競合",
+        "detail": "インポート照合中に{{count}}件の競合行が検出されました。"
+      },
+      "IMPORT_CONFIRMATION_CONFLICT": {
+        "title": "記帳確定情報の競合",
+        "detail": "取引に対して{{sources}}件のソース間で{{count}}件の競合する確定記録があります。"
+      },
+      "DOCUMENT_INCOMPLETE": {
+        "title": "不完全または未紐付けのドキュメント",
+        "detail": "ドキュメント（{{docType}}）に必須メタデータまたは取引との紐付けが不足しています。"
+      },
+      "TRANSFER_PROPOSAL_PENDING": {
+        "title": "保留中の振替ペア提案",
+        "detail": "提案された内部振替ペアを確認し、承認または却下してください。"
+      },
+      "TRANSFER_PAIR_INCONSISTENT": {
+        "title": "不整合な振替ペア",
+        "detail": "紐付けられた振替ペアの片側に不整合があります（{{reason}}）。"
+      },
+      "LOT_FX_PENDING": {
+        "title": "税務ロットの為替レート未確定",
+        "detail": "{{symbol}}（{{currency}}）の公式為替換算が欠損しているため、完全な税務・取得原価計算がブロックされています。"
+      },
+      "COST_BASIS_GAP": {
+        "title": "取得原価の欠損",
+        "detail": "{{symbol}}の取得履歴または取得原価が不完全です（{{reason}}）。"
+      },
+      "MARKET_GAP": {
+        "title": "市場価格または為替レートの欠損",
+        "detail": "{{source}}（{{status}}）により{{instrument}}の価格欠損が報告されました。"
+      },
+      "BYOK_MARKET_GAP": {
+        "title": "BYOK市場価格の欠損",
+        "detail": "BYOK価格プロバイダー{{source}}が{{instrument}}について{{status}}を報告しました。"
+      },
+      "VALUATION_STALE": {
+        "title": "取引セッションに対して古い評価額",
+        "detail": "最新評価日（{{lastDay}}）が想定される取引セッション日（{{expectedDay}}）より古くなっています。"
+      },
+      "VALUATION_GAP": {
+        "title": "純資産計算における評価ギャップ",
+        "detail": "{{instrument}}の{{gapKind}}価格が欠損しています（影響日数 {{daysAffected}}日）。"
+      },
+      "SOURCE_MODULE_DISABLED": {
+        "title": "無効化されたモジュール内の追加診断",
+        "detail": "このソースからの検出項目を確認・解決するには、ワークスペース設定で対象モジュールを有効にしてください。"
+      }
+    },
+    "inline": {
+      "cleanTitle": "データ健全性は良好です",
+      "cleanContinuity": "{{day}}以降連続",
+      "issuesTitle": "データ健全性の検出項目 {{count}}件",
+      "unknownCoverage": "明細カバー範囲が未確定です",
+      "firstAction": "最優先項目を修正"
+    },
+    "statementPeriod": {
+      "toggleLabel": "明細カバー期間を確定する",
+      "toggleHint": "確定された期間のみが明細欠損の検出と期末残高照合に使用されます。CSVファイルで日付が自動確定されることはありません。",
+      "suggestedBadge": "明細ヘッダーからの提案",
+      "fromDayLabel": "明細開始日",
+      "toDayLabel": "明細終了日",
+      "closingBalanceLabel": "明細期末残高（任意）",
+      "closingBalancePlaceholder": "例：1250.00",
+      "confirmedSummary": "確定済みの明細カバー期間: {{fromDay}} – {{toDay}}"
+    },
+    "topAction": {
+      "badge": "最優先の修正"
+    },
+    "emptyFilteredTitle": "No issues in this category",
+    "emptyFilteredDescription": "Switch back to all categories to review the remaining items."
+  }
+}

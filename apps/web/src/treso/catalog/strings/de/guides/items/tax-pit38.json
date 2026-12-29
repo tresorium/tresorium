@@ -1,0 +1,58 @@
+{
+  "title": "PIT-38-Arbeitsentwurf (Polen)",
+  "badge": "Schritt-für-Schritt-Anleitung",
+  "summary": "Prüfe Schritt für Schritt, wie Tresorium geschlossene Positionen nach FIFO zuordnet, Währungen zum offiziellen NBP-D-1-Kurs umrechnet und Datenlücken vor deiner offiziellen Steuererklärung markiert.",
+  "steps": {
+    "year_rules": {
+      "title": "Steuerjahr und Regelsatz-Banner prüfen",
+      "body": "Vergewissere dich, dass das gewählte Steuerjahr zum geladenen PIT-38-Regelsatz passt. Bei Abweichungen bleibt die Ansicht ein unverbindlicher Entwurf."
+    },
+    "lots_fifo": {
+      "title": "Abgeschlossene FIFO-Lose und Kostenbasis kontrollieren",
+      "body": "Überprüfe Kauf-, Verkaufs- und Provisionsbuchungen. Fehlende Kaufdaten erzeugen offene Warnungen statt stiller Schätzungen."
+    },
+    "dividends_wht": {
+      "title": "Ausländische Dividenden und Quellensteuer (WHT) prüfen",
+      "body": "Kontrolliere Bruttobeträge, einbehaltene Quellensteuer und NBP-D-1-Wechselkurse für jede Dividende."
+    },
+    "exclusions": {
+      "title": "Ausgeschlossene Konten (IKE/IKZE/OIPE) verifizieren",
+      "body": "Steuerbegünstigte Altersvorsorgekonten werden getrennt gehalten und nicht mit dem steuerpflichtigen PIT-38-Ergebnis vermischt."
+    },
+    "reconcile": {
+      "title": "Mit offiziellen Broker-Bescheinigungen abgleichen",
+      "body": "Vergleiche den Arbeitsentwurf vor Abgabe immer mit den offiziellen Jahresbescheinigungen (z. B. PIT-8C) deiner Broker."
+    }
+  },
+  "copyBoxes": {
+    "pit38_checklist": {
+      "label": "PIT-38-Prüfliste vor Abgabe",
+      "content": "Steuerjahr / FIFO-Vollständigkeit / NBP-D-1-Kurse / WHT-Dividenden / Broker-Abgleich"
+    }
+  },
+  "conditionalWarnings": {
+    "draft_only": {
+      "title": "Unverbindlicher Arbeitsentwurf (kein Steuerbescheid)",
+      "body": "Dieser Bericht unterstützt den Abgleich deiner Unterlagen und ersetzt weder offizielle Steuerformulare noch eine Steuerberatung."
+    },
+    "rules_mismatch": {
+      "title": "Berichtsjahr weicht vom Regelsatz ab",
+      "body": "Für das gewählte Jahr liegt kein exakter Regelsatz vor — prüfe Steuersätze und Formularfelder manuell."
+    },
+    "incomplete": {
+      "title": "Unvollständige Datengrundlage erkannt",
+      "body": "Fehlende Kurse oder offene FIFO-Lose beeinflussen das Ergebnis. Schließe zuerst die markierten Lücken unter Datenqualität."
+    }
+  },
+  "caveat": "Der PIT-38-Bericht gilt ausschließlich für polnische Steueransässigkeit (country=PL) und setzt vollständige Transaktionsdaten voraus.",
+  "primaryCtaLabel": "Zum PIT-38-Status springen",
+  "keywords": [
+    "pit-38",
+    "fifo",
+    "nbp",
+    "dividenden",
+    "wht",
+    "steuer",
+    "polen"
+  ]
+}

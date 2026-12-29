@@ -1,0 +1,67 @@
+{
+  "title": "Récapitulatif annuel OKI (Pologne)",
+  "badge": "Pologne (PL) · Périmètre privé uniquement",
+  "summary": "Comprenez les cinq statuts de calcul OKI, l'importance des valorisations quotidiennes et la manière de rapprocher l'estimation Tresorium du relevé annuel officiel de votre établissement.",
+  "steps": {
+    "account_classification": {
+      "title": "Vérifiez la classification des comptes OKI",
+      "body": "Marquez uniquement les comptes éligibles dans votre périmètre privé — les données partagées du foyer ne sont jamais mêlées aux calculs OKI."
+    },
+    "daily_valuations": {
+      "title": "Comblez les lacunes de valorisations quotidiennes",
+      "body": "L'assiette imposable repose sur la valeur quotidienne moyenne des actifs. Des cours manquants sur une partie de l'année déclenchent une alerte de lacune."
+    },
+    "denominator_compare": {
+      "title": "Vérifiez les dénominateurs provisoires",
+      "body": "En cours d'année ou avant la publication définitive des paramètres légaux, le dénominateur reste provisoire et le montant final peut encore évoluer."
+    },
+    "statements": {
+      "title": "Rapprochez avec le relevé annuel de votre établissement",
+      "body": "Saisissez le montant officiel communiqué par votre prestataire afin que Tresorium signale immédiatement tout écart de rapprochement."
+    },
+    "forecast_payment": {
+      "title": "Planifiez votre réserve de trésorerie fiscale",
+      "body": "Appuyez-vous sur le badge de statut pour anticiper votre trésorerie tout en gardant à l'esprit que les états simulés ou estimés ne remplacent pas les documents fiscaux officiels."
+    }
+  },
+  "copyBoxes": {
+    "oki_checklist": {
+      "label": "Liste de contrôle annuelle OKI",
+      "content": "1. Uniquement les comptes du périmètre privé inclus\n2. Aucune lacune de valorisation sur les positions cotées\n3. Statut vérifié : simulation / incomplet / provisoire / estimé / final\n4. Rapproché avec le relevé officiel de l'établissement"
+    }
+  },
+  "conditionalWarnings": {
+    "simulation": {
+      "title": "Statut : Simulation",
+      "body": "Calcul indicatif exécuté pour un scénario d'aperçu ou avant l'entrée en vigueur des paramètres légaux définitifs."
+    },
+    "incomplete": {
+      "title": "Statut : Incomplet (données manquantes)",
+      "body": "Des valorisations quotidiennes, taux de change ou opérations manquent pour une estimation complète — mettez d'abord à jour les Valorisations groupées."
+    },
+    "provisional": {
+      "title": "Statut : Provisoire (année en cours)",
+      "body": "Le dénominateur calendaire ou le taux réglementaire n'est pas encore définitivement arrêté pour toute l'année fiscale."
+    },
+    "estimated": {
+      "title": "Statut : Estimé",
+      "body": "Les données locales sont complètes, mais le montant n'a pas encore été rapproché avec le relevé annuel officiel de votre prestataire."
+    },
+    "final": {
+      "title": "Statut : Final (rapproché)",
+      "body": "La couverture de valorisation est complète et rapprochée avec le relevé annuel officiel."
+    }
+  },
+  "caveat": "Les calculs OKI restent strictement confinés à votre périmètre privé et servent au suivi et au rapprochement sans remplacer les déclarations officielles.",
+  "primaryCtaLabel": "Aller au récapitulatif annuel OKI",
+  "keywords": [
+    "oki",
+    "fiscalité",
+    "annuel",
+    "simulation",
+    "provisoire",
+    "estimé",
+    "final",
+    "valorisations"
+  ]
+}

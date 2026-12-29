@@ -1,0 +1,262 @@
+{
+  "csv-import": {
+    "title": "안전한 CSV 명세서 가져오기",
+    "badge": "AI 없이 로컬 · 저장 전 미리보기",
+    "summary": "중복 위험 없이 은행 거래를 가져오세요. Tresorium은 장부에 기록하기 전에 전체 미리보기를 생성하고 날짜와 금액을 검증해 충돌을 미리 표시합니다.",
+    "keywords": [
+      "csv",
+      "가져오기",
+      "명세서",
+      "은행",
+      "중복",
+      "충돌",
+      "매핑",
+      "열"
+    ]
+  },
+  "inbox-automation": {
+    "title": "휴대폰 수신함 자동화",
+    "badge": "AI 없이 로컬 · 별칭 + 토큰 전용",
+    "summary": "Android나 iOS의 결제 알림을 Tresorium 재무 수신함 검토 대기열로 바로 전달하세요. 들어온 이벤트는 직접 승인하기 전까지 장부에 반영되지 않습니다.",
+    "keywords": [
+      "수신함",
+      "macrodroid",
+      "tasker",
+      "apple shortcuts",
+      "단축어",
+      "별칭",
+      "휴대폰",
+      "자동화",
+      "토큰"
+    ]
+  },
+  "tax-pit38": {
+    "title": "PIT-38 작업용 세금 리포트 (폴란드)",
+    "badge": "폴란드 (PL) · 작업 초안 전용",
+    "summary": "Tresorium이 종료된 거래 로트를 FIFO로 매칭하고 NBP D-1 환율로 환산하며 공식 신고 전 누락 항목을 표시하는 과정을 단계별로 안내합니다.",
+    "keywords": [
+      "pit-38",
+      "pit38",
+      "세금",
+      "fifo",
+      "nbp",
+      "배당",
+      "wht",
+      "pit-8c"
+    ]
+  },
+  "tax-oki": {
+    "title": "연간 OKI 요약 (폴란드)",
+    "badge": "폴란드 (PL) · 개인 범위 전용",
+    "summary": "5가지 OKI 산출 상태의 의미, 일간 평가가 중요한 이유, 그리고 금융기관의 공식 연간 명세서와 Tresorium 추정치를 대조하는 방법을 안내합니다.",
+    "keywords": [
+      "oki",
+      "세금",
+      "연간",
+      "시뮬레이션",
+      "잠정",
+      "추정",
+      "확정",
+      "평가"
+    ]
+  },
+  "receipt-lifecycle": {
+    "title": "영수증·인보이스 관리: 촬영, 거래 연결, 보증 추적",
+    "badge": "AI 없이 로컬 · 암호화 보관함",
+    "summary": "사진이나 PDF 등록부터 민감 정보 가림 처리, 항목 검증, 은행 거래 연결 및 보증 기간 관리까지 문서의 전체 흐름을 안내합니다.",
+    "keywords": [
+      "영수증",
+      "인보이스",
+      "보관함",
+      "촬영",
+      "가림 처리",
+      "보증",
+      "pdf",
+      "연결"
+    ]
+  },
+  "family-allowances": {
+    "title": "가족 용돈 및 자녀 저금통",
+    "badge": "보호자 관리 · 자녀 계정 불필요",
+    "summary": "자녀용 로그인 계정을 만들지 않고도 정기 용돈, 목적별 저금통 비율 배분(사용·저축·나눔) 및 투명한 장부를 설정할 수 있습니다.",
+    "keywords": [
+      "용돈",
+      "저금통",
+      "자녀",
+      "가족",
+      "보호자",
+      "내역",
+      "배분"
+    ]
+  },
+  "household-privacy": {
+    "title": "가계 프라이버시: 내 항목, 공동 항목, 전체",
+    "badge": "엄격한 구성원 격리",
+    "summary": "공동 가계 워크스페이스에서 누가 무엇을 볼 수 있는지 정확히 이해하고, 개인 계좌를 공개하지 않고도 공동 지출을 조율하는 방법을 안내합니다.",
+    "keywords": [
+      "가계",
+      "가족",
+      "내 항목",
+      "공동 항목",
+      "전체",
+      "프라이버시",
+      "공개 범위",
+      "역할"
+    ]
+  },
+  "business-jdg": {
+    "title": "개인사업자 (JDG): ZUS, PIT, VAT 및 비용 관리",
+    "badge": "전용 비즈니스 워크스페이스",
+    "summary": "매달 ZUS, PIT, VAT 준비금을 떼어 둔 뒤 전체 사업 현금과 실제로 자유롭게 쓸 수 있는 자금의 경계를 명확히 유지하세요.",
+    "keywords": [
+      "사업",
+      "jdg",
+      "zus",
+      "pit",
+      "vat",
+      "준비금",
+      "비용",
+      "인보이스",
+      "현금흐름"
+    ]
+  },
+  "accountant-pack": {
+    "title": "회계사 패키지: 일반 ZIP vs 암호화 .zip.age",
+    "badge": "재인증 필수 · 안전한 전달",
+    "summary": "월간 인보이스와 CSV/PDF 요약이 담긴 전체 묶음을 내보내고, 일반 ZIP과 종단간 암호화 .zip.age 중 상황에 맞게 선택하세요.",
+    "keywords": [
+      "회계사",
+      "세무사",
+      "패키지",
+      "zip",
+      "age",
+      "암호화",
+      "인보이스",
+      "재인증",
+      "내보내기"
+    ]
+  },
+  "broker-file-import": {
+    "title": "증권사 거래 내역 가져오기 (파일 전용 정책)",
+    "badge": "CSV/XLSX 파일 전용 · 증권사 API 키 없음",
+    "summary": "증권사 비밀번호나 API 키를 절대 공유하지 않고, 증권사 명세서 파일만으로 주식 매매·배당·현금 이동 내역을 가져오세요.",
+    "keywords": [
+      "증권사",
+      "브로커",
+      "가져오기",
+      "파일",
+      "csv",
+      "xlsx",
+      "ibkr",
+      "xtb",
+      "trading212",
+      "isin",
+      "mic",
+      "포트폴리오"
+    ]
+  },
+  "emergency-recovery": {
+    "title": "비상 보관함 및 오프라인 age 복구",
+    "badge": "오프라인 .zip.age 암호화 · 비밀번호 저장 금지",
+    "summary": "Tresorium 서버 없이도 완전히 오프라인에서 복호화되는 age 공개 키 암호화를 사용해 가족을 위한 핵심 안내 지도를 준비하세요.",
+    "keywords": [
+      "비상 보관함",
+      "비상",
+      "age",
+      "age-keygen",
+      "복호화",
+      "복구",
+      "오프라인",
+      "백업"
+    ]
+  },
+  "connection-enable-banking": {
+    "title": "Enable Banking (오픈뱅킹 PSD2)",
+    "badge": "무료 개인 모드 · 읽기 전용",
+    "summary": "개인용 Restricted Mode로 유럽 은행 계좌를 연결하세요 — Tresorium은 잔액과 거래 내역만 읽으며 결제 권한은 전혀 갖지 않습니다.",
+    "keywords": [
+      "enable banking",
+      "psd2",
+      "오픈뱅킹",
+      "은행",
+      "콜백",
+      "리디렉션",
+      "rsa",
+      "pem"
+    ]
+  },
+  "connection-coingecko": {
+    "title": "CoinGecko (가상자산 시장 시세)",
+    "badge": "무료 Demo 가입 또는 Pro",
+    "summary": "개인 BYOK 키로 가상자산 시세를 자동 새로고침하세요 — 키 없이도 '일괄 평가'에서 수동 또는 CSV로 가격을 업데이트할 수 있습니다.",
+    "keywords": [
+      "coingecko",
+      "가상자산",
+      "암호화폐",
+      "비트코인",
+      "eth",
+      "api",
+      "키",
+      "demo",
+      "pro"
+    ]
+  },
+  "connection-twelvedata": {
+    "title": "Twelve Data (주식 및 ETF)",
+    "badge": "무료 Basic 등급 (주로 미국 거래소)",
+    "summary": "주식·ETF 시세 자동 갱신용 선택 키입니다. 플랜 범위 밖 종목이라도 Tresorium은 가격을 임의로 추정하지 않으며 '일괄 평가'에서 몇 초 만에 업데이트할 수 있습니다.",
+    "keywords": [
+      "twelvedata",
+      "twelve data",
+      "주식",
+      "etf",
+      "거래소",
+      "mic",
+      "시세"
+    ]
+  },
+  "connection-metalpriceapi": {
+    "title": "MetalpriceAPI (귀금속)",
+    "badge": "NBP 금 시세 무료 · 키 선택",
+    "summary": "PLN/g 기준 NBP 금 고시가는 API 키 없이 완전히 무료로 작동합니다. 은, 백금, 팔라듐 또는 USD/EUR 트로이 온스 금 시세를 자동 갱신하려면 MetalpriceAPI를 추가하세요.",
+    "keywords": [
+      "metalpriceapi",
+      "귀금속",
+      "금",
+      "은",
+      "백금",
+      "온스",
+      "nbp"
+    ]
+  },
+  "connection-ai": {
+    "title": "선택적 AI (개인 BYOK 키 또는 로컬 Ollama)",
+    "badge": "기본 비활성화 · 항목별 선택 동의",
+    "summary": "Tresorium의 모든 핵심 기능, 로컬 Treso 명령 및 가이드는 AI 없이도 완벽하게 작동합니다. 대화형 분석이나 영수증 OCR이 필요할 때만 개인 클라우드 키 또는 로컬 Ollama를 연결하세요.",
+    "keywords": [
+      "ai",
+      "byok",
+      "ollama",
+      "claude",
+      "openai",
+      "gemini",
+      "동의",
+      "채팅"
+    ]
+  },
+  "backup-restore": {
+    "title": "워크스페이스 백업 및 안전한 복원",
+    "badge": "AI 없이 로컬 · 사전 모의 미리보기",
+    "summary": "완전한 이동식 아카이브(CSV, JSON, 첨부 파일 및 SHA-256 매니페스트)를 다운로드하거나, 레코드를 쓰기 전에 테이블별 건수를 검증하는 모의 복원 미리보기를 실행하세요.",
+    "keywords": [
+      "백업",
+      "내보내기",
+      "복원",
+      "zip",
+      "아카이브",
+      "sha256",
+      "매니페스트",
+      "복구"
+    ]
+  }
+}

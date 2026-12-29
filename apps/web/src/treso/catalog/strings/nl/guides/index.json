@@ -1,0 +1,261 @@
+{
+  "csv-import": {
+    "title": "Veilig CSV-afschriften importeren",
+    "badge": "Lokaal zonder AI · Voorbeeld vóór opslaan",
+    "summary": "Importeer banktransacties zonder risico op duplicaten. Tresorium bouwt eerst een volledig voorbeeld, controleert datums en bedragen en markeert conflicten voordat er iets in je grootboek komt.",
+    "keywords": [
+      "csv",
+      "importeren",
+      "afschrift",
+      "bank",
+      "duplicaten",
+      "conflicten",
+      "koppeling",
+      "kolommen"
+    ]
+  },
+  "inbox-automation": {
+    "title": "Telefoonautomatisering voor de Inbox",
+    "badge": "Lokaal zonder AI · Alleen alias + token",
+    "summary": "Stuur betaalmeldingen vanaf Android of iOS rechtstreeks door naar de wachtrij van je Financiële inbox in Tresorium. Binnenkomende meldingen wachten eerst op jouw bevestiging voordat ze in het grootboek komen.",
+    "keywords": [
+      "inbox",
+      "macrodroid",
+      "tasker",
+      "apple shortcuts",
+      "shortcuts",
+      "alias",
+      "telefoon",
+      "automatisering",
+      "token"
+    ]
+  },
+  "tax-pit38": {
+    "title": "PIT-38-belastingconcept (Polen)",
+    "badge": "Polen (PL) · Alleen werkconcept",
+    "summary": "Bekijk stap voor stap hoe Tresorium gesloten posities via FIFO koppelt, valuta's omrekent met NBP D-1-koersen en ontbrekende gegevens signaleert vóór je officiële aangifte.",
+    "keywords": [
+      "pit-38",
+      "pit38",
+      "belasting",
+      "fifo",
+      "nbp",
+      "dividenden",
+      "wht",
+      "pit-8c"
+    ]
+  },
+  "tax-oki": {
+    "title": "Jaaroverzicht OKI (Polen)",
+    "badge": "Polen (PL) · Alleen privébereik",
+    "summary": "Begrijp de vijf OKI-berekeningsstatussen, waarom dagelijkse waarderingen tellen en hoe je de schatting van Tresorium afstemt op de officiële jaaropgave van je instelling.",
+    "keywords": [
+      "oki",
+      "belasting",
+      "jaarlijks",
+      "simulatie",
+      "voorlopig",
+      "geschat",
+      "definitief",
+      "waarderingen"
+    ]
+  },
+  "receipt-lifecycle": {
+    "title": "Levenscyclus van bonnen & facturen: vastleggen, koppelen, garantie",
+    "badge": "Lokaal zonder AI · Versleuteld archief",
+    "summary": "Volg een document vanaf foto of PDF-opname via veilig afschermen en veldcontrole tot koppeling aan een banktransactie en garantiebewaking.",
+    "keywords": [
+      "bon",
+      "factuur",
+      "archief",
+      "vastleggen",
+      "afschermen",
+      "garantie",
+      "pdf",
+      "koppelen"
+    ]
+  },
+  "family-allowances": {
+    "title": "Gezinszakgeld & spaarpotjes voor kinderen",
+    "badge": "Beheerd door ouders · Geen kinderaccounts",
+    "summary": "Stel terugkerend zakgeld, procentuele potjesverdelingen (uitgeven, sparen, geven) en een helder overzicht in zonder inlogaccounts voor kinderen aan te maken.",
+    "keywords": [
+      "zakgeld",
+      "potjes",
+      "kinderen",
+      "gezin",
+      "beheerders",
+      "geschiedenis",
+      "verdelen"
+    ]
+  },
+  "household-privacy": {
+    "title": "Huishoudprivacy: Privé, Samen en Alles",
+    "badge": "Strikte scheiding per lid",
+    "summary": "Begrijp precies wie wat ziet in een gedeelde huishoudwerkruimte en hoe je gezamenlijke rekeningen regelt zonder privérekeningen bloot te geven.",
+    "keywords": [
+      "huishouden",
+      "gezin",
+      "privé",
+      "samen",
+      "alles",
+      "privacy",
+      "zichtbaarheid",
+      "rollen"
+    ]
+  },
+  "business-jdg": {
+    "title": "Eenmanszaak (JDG): ZUS, PIT, VAT & kosten",
+    "badge": "Aparte zakelijke werkruimte",
+    "summary": "Houd een duidelijke scheiding tussen je totale zakelijke kas en echt vrij besteedbaar geld nadat je maandelijks ZUS-, PIT- en VAT-reserves hebt gereserveerd.",
+    "keywords": [
+      "zakelijk",
+      "jdg",
+      "zus",
+      "pit",
+      "vat",
+      "reserves",
+      "kosten",
+      "facturen",
+      "kasstroom"
+    ]
+  },
+  "accountant-pack": {
+    "title": "Boekhoudpakket: standaard ZIP vs. versleutelde .zip.age",
+    "badge": "Herauthenticatie · Veilige levering",
+    "summary": "Exporteer een compleet maandpakket met facturen en CSV-/PDF-overzichten en kies tussen een gewone ZIP of end-to-end versleutelde .zip.age.",
+    "keywords": [
+      "boekhouder",
+      "pakket",
+      "zip",
+      "age",
+      "versleuteling",
+      "facturen",
+      "herauthenticatie",
+      "exporteren"
+    ]
+  },
+  "broker-file-import": {
+    "title": "Brokerhistorie importeren (alleen bestanden)",
+    "badge": "Alleen CSV/XLSX-bestanden · Nul broker-API-sleutels",
+    "summary": "Importeer aandelentransacties, dividenden en kasmutaties uit brokeroverzichten zonder ooit brokerwachtwoorden of API-sleutels te delen.",
+    "keywords": [
+      "broker",
+      "importeren",
+      "bestand",
+      "csv",
+      "xlsx",
+      "ibkr",
+      "xtb",
+      "trading212",
+      "isin",
+      "mic",
+      "portefeuille"
+    ]
+  },
+  "emergency-recovery": {
+    "title": "Noodkluis & offline herstel met age",
+    "badge": "Offline .zip.age-versleuteling · Nul wachtwoorden",
+    "summary": "Bereid een versleuteld overzicht met essentiële instructies voor naasten voor met publieke-sleutelversleuteling via age, volledig offline te ontsleutelen zonder Tresorium-servers.",
+    "keywords": [
+      "noodkluis",
+      "kluis",
+      "age",
+      "age-keygen",
+      "ontsleutelen",
+      "herstel",
+      "offline",
+      "back-up"
+    ]
+  },
+  "connection-enable-banking": {
+    "title": "Enable Banking (Open banking via PSD2)",
+    "badge": "Gratis persoonlijke modus · Alleen-lezen",
+    "summary": "Koppel je Europese bankrekeningen in persoonlijke Restricted Mode — Tresorium leest uitsluitend saldi en transactiehistorie, zonder enige betaalrechten.",
+    "keywords": [
+      "enable banking",
+      "psd2",
+      "open banking",
+      "bank",
+      "bankkoppeling",
+      "rekening",
+      "callback",
+      "redirect",
+      "rsa",
+      "pem"
+    ]
+  },
+  "connection-coingecko": {
+    "title": "CoinGecko (Cryptokoersen)",
+    "badge": "Gratis Demo-plan bij aanmelding of Pro",
+    "summary": "Ververs cryptokoersen automatisch met je eigen BYOK-sleutel — zonder sleutel kun je prijzen nog steeds handmatig of via CSV bijwerken in Bulkwaarderingen.",
+    "keywords": [
+      "coingecko",
+      "crypto",
+      "bitcoin",
+      "eth",
+      "api",
+      "sleutel",
+      "demo",
+      "pro"
+    ]
+  },
+  "connection-twelvedata": {
+    "title": "Twelve Data (Aandelen & ETF's)",
+    "badge": "Gratis Basic-plan vooral voor US-beurzen",
+    "summary": "Optionele sleutel om koersen van aandelen en ETF's te verversen. Voor symbolen buiten je plan raadt Tresorium nooit prijzen — werk ze in seconden bij via Bulkwaarderingen.",
+    "keywords": [
+      "twelvedata",
+      "twelve data",
+      "aandelen",
+      "etf",
+      "beurs",
+      "mic",
+      "koersen"
+    ]
+  },
+  "connection-metalpriceapi": {
+    "title": "MetalpriceAPI (Edelmetalen)",
+    "badge": "NBP-goud gratis · Sleutel optioneel",
+    "summary": "NBP-goudfixing in PLN/g werkt helemaal gratis zonder API-sleutel. Voeg MetalpriceAPI toe als je automatische koersen wilt voor zilver, platina, palladium of goud per troy ounce in USD/EUR.",
+    "keywords": [
+      "metalpriceapi",
+      "edelmetalen",
+      "goud",
+      "zilver",
+      "platina",
+      "ounce",
+      "nbp"
+    ]
+  },
+  "connection-ai": {
+    "title": "Optionele AI (eigen BYOK-sleutel of lokale Ollama)",
+    "badge": "Standaard uit · Opt-in-toestemmingen",
+    "summary": "Heel Tresorium, lokale Treso-opdrachten en alle gidsen werken zonder AI. Wil je interactieve analyses of bonnen-OCR, koppel dan je eigen cloudsleutel of lokale Ollama.",
+    "keywords": [
+      "ai",
+      "byok",
+      "ollama",
+      "claude",
+      "openai",
+      "gemini",
+      "toestemming",
+      "chat"
+    ]
+  },
+  "backup-restore": {
+    "title": "Werkruimteback-up & veilig herstellen",
+    "badge": "Lokaal zonder AI · Eerst proefvoorbeeld",
+    "summary": "Download een volledig draagbaar archief (CSV, JSON, bijlagen en SHA-256-manifest) of draai eerst een proefherstel om elk tabelaantal te controleren voordat er gegevens worden weggeschreven.",
+    "keywords": [
+      "back-up",
+      "exporteren",
+      "herstellen",
+      "zip",
+      "archief",
+      "sha256",
+      "manifest",
+      "herstel"
+    ]
+  }
+}

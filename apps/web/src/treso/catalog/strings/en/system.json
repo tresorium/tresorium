@@ -1,0 +1,255 @@
+{
+  "export-backup-guide": {
+    "title": "Portable full vault backup anytime",
+    "body": "Export your complete ledger, documents, and OpenAPI schema locally without vendor lock-in. Keep an offline copy alongside your recovery kit.",
+    "actionLabel": "Backup & restore guide",
+    "keywords": [
+      "export",
+      "backup",
+      "archive",
+      "openapi",
+      "zip",
+      "copy"
+    ]
+  },
+  "connections-test-failed-help": {
+    "title": "Connection test failed — verify plan tier & key",
+    "body": "Most failures come from a mismatched tier (e.g. CoinGecko Demo vs Pro) or stray whitespace in the key. Open the setup guide on the provider card.",
+    "actionLabel": "Enable Banking guide",
+    "keywords": [
+      "error",
+      "test",
+      "connection",
+      "api",
+      "key",
+      "coingecko",
+      "twelvedata"
+    ]
+  },
+  "security-passkeys-2fa": {
+    "title": "Passkeys, 2FA, sessions & least-privilege PATs",
+    "body": "Add a Passkey or TOTP 2FA authenticator, audit active sessions, and scope Personal Access Tokens strictly to the feature that needs them.",
+    "actionLabel": "Aliases & Inbox setup guide",
+    "keywords": [
+      "security",
+      "passkey",
+      "2fa",
+      "totp",
+      "sessions",
+      "pat",
+      "token",
+      "aliases"
+    ]
+  },
+  "security-2fa-off-help": {
+    "title": "Enable 2FA (TOTP) or register a Passkey",
+    "body": "Your account currently relies on password only. Adding a second factor or Passkey significantly hardens access to your financial vault.",
+    "keywords": [
+      "2fa",
+      "totp",
+      "passkey",
+      "password",
+      "security"
+    ]
+  },
+  "emergency-age-bundle": {
+    "title": "Offline-encrypted .zip.age recovery kit for loved ones",
+    "body": "Prepare a map of accounts, policies, and contacts encrypted to your recipient's public age key — decryptable offline with zero server dependency.",
+    "actionLabel": "age recovery walkthrough",
+    "keywords": [
+      "emergency",
+      "vault",
+      "age",
+      "recovery",
+      "loved ones",
+      "offline"
+    ]
+  },
+  "emergency-no-secrets-rule": {
+    "title": "Keep passwords, PINs, and crypto seeds out of Emergency Vault",
+    "body": "Never store private age keys, banking passwords, or 12/24-word recovery phrases here — record only where they are safely kept.",
+    "actionLabel": "Jump to emergency bundle",
+    "keywords": [
+      "emergency",
+      "secrets",
+      "seed",
+      "password",
+      "private key",
+      "security"
+    ]
+  },
+  "emergency-review-due-help": {
+    "title": "Time for a periodic Emergency Vault review",
+    "body": "It has been a while since your last check. Review institutions, age recipients, and run a quick offline decryption drill.",
+    "actionLabel": "Offline decryption guide",
+    "keywords": [
+      "review",
+      "emergency",
+      "vault",
+      "drill",
+      "age"
+    ]
+  },
+  "data-health-fix-priority": {
+    "title": "What to fix first in Data Health",
+    "body": "Start with red statement gaps, opening balances, and import conflicts — they directly affect balances and tax reports. Market quote gaps are grouped separately below so they never hide core ledger issues.",
+    "actionLabel": "Jump to issues list",
+    "keywords": [
+      "data health",
+      "gaps",
+      "statements",
+      "opening balance",
+      "conflicts"
+    ]
+  },
+  "data-health-critical-signal": {
+    "title": "Critical integrity issues affect report completeness",
+    "body": "Follow the direct Fix link on each critical item to close statement gaps or reconcile balances before relying on annual tax or net worth totals.",
+    "actionLabel": "Review top issues",
+    "keywords": [
+      "data health",
+      "critical",
+      "error",
+      "fix"
+    ]
+  },
+  "ai-settings-byok-local": {
+    "title": "100% opt-in AI: BYOK cloud or local Ollama",
+    "body": "Tresorium stays strictly local until you choose a provider and grant per-feature consents. Cloud API keys are encrypted in your workspace vault, and you can revoke all consents in one click.",
+    "actionLabel": "AI setup guide",
+    "keywords": [
+      "ai",
+      "settings",
+      "byok",
+      "ollama",
+      "consent",
+      "privacy"
+    ]
+  },
+  "ai-settings-local-unavailable-signal": {
+    "title": "Local AI engine is not reachable on this server",
+    "body": "Tresorium never falls back silently to cloud APIs. Switch to a BYOK cloud provider or ask your server operator to configure the local Ollama endpoint.",
+    "keywords": [
+      "ollama",
+      "local",
+      "unavailable",
+      "ai settings"
+    ]
+  },
+  "assistant-proposals-workflow": {
+    "title": "Read-only tools, inline proposals & ephemeral chat",
+    "body": "Every figure comes from deterministic read-only tools in your active view. Chat turns live only in browser memory, while proposed transactions, budgets, rules, or goals wait below for your explicit review and 1-click confirmation.",
+    "actionLabel": "Jump to proposals",
+    "keywords": [
+      "assistant",
+      "treso",
+      "proposals",
+      "skills",
+      "chat",
+      "mcp"
+    ]
+  },
+  "assistant-disabled-mode-a-signal": {
+    "title": "Use local Treso without enabling AI",
+    "body": "Open the Treso drawer anytime to run instant spending/budget reports, add transactions, attach local receipts, and read contextual guides with zero AI calls.",
+    "actionLabel": "AI setup guide",
+    "keywords": [
+      "assistant",
+      "local",
+      "no ai",
+      "treso"
+    ]
+  },
+  "suggestions-vs-assistant-queue": {
+    "title": "Document & category AI drafts vs Treso proposals",
+    "body": "This queue collects optional AI drafts for receipt OCR, uncategorized transactions, and bank PDF previews — deterministic rules always run first. Action proposals from chat or quick commands live in /assistant.",
+    "actionLabel": "Open Treso operations",
+    "keywords": [
+      "suggestions",
+      "drafts",
+      "ocr",
+      "categories",
+      "queue",
+      "approval"
+    ]
+  },
+  "suggestions-pending-signal": {
+    "title": "Pending AI drafts waiting for your review",
+    "body": "Edit any vendor, amount, or category inline before approving. Nothing changes in your ledger or documents until you click Approve & save.",
+    "actionLabel": "Review drafts",
+    "keywords": [
+      "suggestions",
+      "pending",
+      "review",
+      "approve"
+    ]
+  },
+  "export-restore-verify": {
+    "title": "Always preview a restore plan before committing",
+    "body": "Select your ZIP backup and target scopes to generate a read-only restore preview with SHA-256 digest and per-table record counts. Committing requires Owner password re-authentication.",
+    "actionLabel": "Backup & restore guide",
+    "keywords": [
+      "export",
+      "restore",
+      "preview",
+      "digest",
+      "reauth"
+    ]
+  },
+  "export-scope-warning-signal": {
+    "title": "Full backup exports all accessible scopes",
+    "body": "Even though your active view is filtered to Mine or Ours, the portable ZIP export includes all data you can access in this workspace.",
+    "actionLabel": "Backup & restore guide",
+    "keywords": [
+      "export",
+      "scope",
+      "all",
+      "backup",
+      "privacy"
+    ]
+  },
+  "onboarding-step-1-locale": {
+    "title": "Step 1: Language, country & base currency",
+    "body": "Choose your workspace language, country (which controls active country packs), timezone, and base currency. You can revisit this screen anytime.",
+    "keywords": [
+      "onboarding",
+      "language",
+      "country",
+      "currency",
+      "timezone"
+    ]
+  },
+  "onboarding-step-2-goals": {
+    "title": "Step 2: Pick life goals or a calm preset",
+    "body": "Start with Simple or Standard to keep navigation uncluttered — you only turn on the features you actively use today.",
+    "keywords": [
+      "onboarding",
+      "preset",
+      "goals",
+      "simple",
+      "standard"
+    ]
+  },
+  "onboarding-step-3-modules": {
+    "title": "Step 3: Toggle optional modules safely",
+    "body": "Enabling a module adds its screen and widgets; disabling hides it cleanly without ever deleting your historical records.",
+    "keywords": [
+      "onboarding",
+      "modules",
+      "setup",
+      "enable",
+      "disable"
+    ]
+  },
+  "onboarding-step-4-appearance": {
+    "title": "Step 4: Theme, layout & optional rule pack",
+    "body": "Preview light/dark color modes and sidebar vs top navigation live before saving. You can also apply a starter category rule pack for faster day-one categorization.",
+    "keywords": [
+      "onboarding",
+      "theme",
+      "appearance",
+      "layout",
+      "rule pack"
+    ]
+  }
+}
